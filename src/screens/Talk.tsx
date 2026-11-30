@@ -1,6 +1,6 @@
 import { useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { db } from '../lib/db'
+import { currentCompletions } from '../lib/course'
 import { lessonsFor } from '../lib/content'
 import { LANGUAGE_NAMES } from '../lib/types'
 import { useActiveEnrollment } from '../state/useEnrollments'
@@ -14,7 +14,7 @@ export function Talk() {
   const { enrollmentId } = useParams()
   const { enrollment: e, loading } = useActiveEnrollment(enrollmentId)
   const eid = e?.id ?? -1
-  const completions = useLiveQuery(() => db.completions.where('enrollmentId').equals(eid).toArray(), [eid])
+  const completions = useLiveQuery(() => currentCompletions(eid), [eid])
   if (loading || !e || !completions) return <Spinner />
   const lang = e.language
   const done = new Set(completions.filter((c) => c.completedAt).map((c) => c.lessonId))

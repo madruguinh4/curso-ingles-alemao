@@ -1,0 +1,320 @@
+{
+ "id": "en-w17-a6",
+ "weekId": "en-w17",
+ "language": "en",
+ "title": "Precisa ser feito",
+ "objective": "Falar do que deve ou vai ser feito.",
+ "steps": [
+  {
+   "id": "en-w17-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Minha bicicleta foi roubada.”",
+   "tokens": [
+    "My",
+    "bike",
+    "was",
+    "stolen"
+   ],
+   "answer": "My bike was stolen",
+   "explanation": "My bike was stolen. = Minha bicicleta foi roubada.",
+   "example": {
+    "text": "My bike was stolen.",
+    "translation": "Minha bicicleta foi roubada."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It must be finished today.",
+   "translation": "Isto precisa ser terminado hoje.",
+   "rule": "Depois de must, can e will: be."
+  },
+  {
+   "id": "en-w17-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “It must be finished today.”?",
+   "options": [
+    "As passagens podem ser compradas pela internet.",
+    "Isto precisa ser terminado hoje.",
+    "Você vai receber na sexta."
+   ],
+   "answer": 1,
+   "explanation": "Depois de must, can e will: be.",
+   "why": [
+    "“As passagens podem ser compradas pela internet.” se diz “Tickets can be bought online.”.",
+    "",
+    "“Você vai receber na sexta.” se diz “You will be paid on Friday.”."
+   ],
+   "example": {
+    "text": "It must be finished today.",
+    "translation": "Isto precisa ser terminado hoje."
+   },
+   "more": {
+    "text": "I've just finished.",
+    "translation": "Acabei de terminar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Tickets can be bought online.",
+   "translation": "As passagens podem ser compradas pela internet.",
+   "rule": "Can be bought = pode ser comprado.",
+   "avoid": {
+    "wrong": "can be buy",
+    "right": "can be bought"
+   }
+  },
+  {
+   "id": "en-w17-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "can be buy",
+    "can be bought"
+   ],
+   "answer": 1,
+   "explanation": "Can be bought = pode ser comprado.",
+   "example": {
+    "text": "Tickets can be bought online.",
+    "translation": "As passagens podem ser compradas pela internet."
+   },
+   "more": {
+    "text": "I shouldn't have bought it.",
+    "translation": "Eu não deveria ter comprado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "You will be paid on Friday.",
+   "translation": "Você vai receber na sexta.",
+   "rule": "Literalmente: você será pago."
+  },
+  {
+   "id": "en-w17-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “You will be paid on Friday.”?",
+   "options": [
+    "Cortei o cabelo no salão.",
+    "Você vai receber na sexta.",
+    "Isso precisa ser consertado."
+   ],
+   "answer": 1,
+   "explanation": "Literalmente: você será pago.",
+   "why": [
+    "“Cortei o cabelo no salão.” se diz “I had my hair cut.”.",
+    "",
+    "“Isso precisa ser consertado.” se diz “It needs to be repaired.”."
+   ],
+   "example": {
+    "text": "You will be paid on Friday.",
+    "translation": "Você vai receber na sexta."
+   },
+   "more": {
+    "text": "She has already paid.",
+    "translation": "Ela já pagou."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I had my hair cut.",
+   "translation": "Cortei o cabelo no salão.",
+   "rule": "Outra pessoa fez para você: had + coisa + cut."
+  },
+  {
+   "id": "en-w17-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Cortei o cabelo no salão.”",
+   "tokens": [
+    "I",
+    "had",
+    "my",
+    "hair",
+    "cut"
+   ],
+   "answer": "I had my hair cut",
+   "explanation": "Outra pessoa fez para você: had + coisa + cut.",
+   "example": {
+    "text": "I had my hair cut.",
+    "translation": "Cortei o cabelo no salão."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It needs to be repaired.",
+   "translation": "Isso precisa ser consertado.",
+   "rule": "Needs to be = precisa ser."
+  },
+  {
+   "id": "en-w17-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “It needs to be repaired.”?",
+   "options": [
+    "Isto precisa ser terminado hoje.",
+    "Isso precisa ser consertado.",
+    "As passagens podem ser compradas pela internet."
+   ],
+   "answer": 1,
+   "explanation": "Needs to be = precisa ser.",
+   "why": [
+    "“Isto precisa ser terminado hoje.” se diz “It must be finished today.”.",
+    "",
+    "“As passagens podem ser compradas pela internet.” se diz “Tickets can be bought online.”."
+   ],
+   "example": {
+    "text": "It needs to be repaired.",
+    "translation": "Isso precisa ser consertado."
+   }
+  },
+  {
+   "id": "en-w17-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I had my hair ___. (Cortei o cabelo no salão.)",
+   "answers": [
+    "cut"
+   ],
+   "explanation": "Outra pessoa fez para você: had + coisa + cut.",
+   "example": {
+    "text": "I had my hair cut.",
+    "translation": "Cortei o cabelo no salão."
+   }
+  },
+  {
+   "id": "en-w17-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It must be ___ today. (Isto precisa ser terminado hoje.)",
+   "answers": [
+    "finished"
+   ],
+   "explanation": "Depois de must, can e will: be.",
+   "example": {
+    "text": "It must be finished today.",
+    "translation": "Isto precisa ser terminado hoje."
+   },
+   "more": {
+    "text": "I've just finished.",
+    "translation": "Acabei de terminar."
+   }
+  },
+  {
+   "id": "en-w17-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It needs to be ___. (Isso precisa ser consertado.)",
+   "answers": [
+    "repaired"
+   ],
+   "explanation": "Needs to be = precisa ser.",
+   "example": {
+    "text": "It needs to be repaired.",
+    "translation": "Isso precisa ser consertado."
+   }
+  },
+  {
+   "id": "en-w17-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "As passagens podem ser compradas pela internet.",
+   "instruction": "Escreva em inglês. Use: bought",
+   "answers": [
+    "Tickets can be bought online."
+   ],
+   "explanation": "Can be bought = pode ser comprado.",
+   "example": {
+    "text": "Tickets can be bought online.",
+    "translation": "As passagens podem ser compradas pela internet."
+   },
+   "more": {
+    "text": "I shouldn't have bought it.",
+    "translation": "Eu não deveria ter comprado."
+   }
+  },
+  {
+   "id": "en-w17-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "You will be paid on Friday.",
+   "answers": [
+    "You will be paid on Friday."
+   ],
+   "explanation": "Você vai receber na sexta.",
+   "lang": "en",
+   "example": {
+    "text": "You will be paid on Friday.",
+    "translation": "Você vai receber na sexta."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "From rubbish to road",
+   "sentences": [
+    {
+     "text": "Every year, millions of plastic bottles are thrown away.",
+     "translation": "Todo ano, milhões de garrafas plásticas são jogadas fora."
+    },
+    {
+     "text": "In one Dutch city, some of them are being used in a new way: they are turned into roads.",
+     "translation": "Em uma cidade holandesa, algumas estão sendo usadas de um jeito novo: viram ruas."
+    },
+    {
+     "text": "First, the plastic is collected and cleaned.",
+     "translation": "Primeiro, o plástico é coletado e limpo."
+    },
+    {
+     "text": "Then it is melted and formed into large blocks, which can be put together like a toy.",
+     "translation": "Depois é derretido e moldado em grandes blocos, que podem ser montados como um brinquedo."
+    },
+    {
+     "text": "The first road of this kind was opened in 2018 and it was built in a few days.",
+     "translation": "A primeira via desse tipo foi aberta em 2018 e foi construída em poucos dias."
+    },
+    {
+     "text": "If a block is damaged, only that piece has to be replaced.",
+     "translation": "Se um bloco é danificado, só aquela peça precisa ser trocada."
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a vantagem dos blocos?",
+   "options": [
+    "Dá para trocar só a peça danificada",
+    "Não usam plástico",
+    "Duram para sempre"
+   ],
+   "answer": 0,
+   "explanation": "Dá para trocar só a peça danificada.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "If a block is damaged, only that piece has to be replaced.",
+    "translation": "Se um bloco é danificado, só aquela peça precisa ser trocada."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w17-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Explique em 4 frases como algo é feito.",
+  "model": "First, the coffee is collected. Then it is dried. After that, it can be sold. Finally, it is drunk!",
+  "checklist": [
+   "Usei is + feito",
+   "Usei can be",
+   "Usei first e then",
+   "Escrevi 4 frases"
+  ]
+ },
+ "vocabulary": []
+}

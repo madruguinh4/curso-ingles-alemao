@@ -1,0 +1,292 @@
+{
+ "id": "en-w07-a2",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Na loja",
+ "objective": "Comprar roupa.",
+ "steps": [
+  {
+   "id": "en-w07-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “A que horas o trem sai?”",
+   "tokens": [
+    "What",
+    "time",
+    "does",
+    "the",
+    "train",
+    "leave"
+   ],
+   "answer": "What time does the train leave",
+   "explanation": "What time does the train leave? = A que horas o trem sai?",
+   "example": {
+    "text": "What time does the train leave?",
+    "translation": "A que horas o trem sai?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "How much is this shirt?",
+   "translation": "Quanto custa esta camisa?",
+   "rule": "Um só: How much is."
+  },
+  {
+   "id": "en-w07-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “How much is this shirt?”?",
+   "options": [
+    "Quanto custa esta camisa?",
+    "Quanto custam estes sapatos?",
+    "Posso experimentar?"
+   ],
+   "answer": 0,
+   "explanation": "Um só: How much is.",
+   "why": [
+    "",
+    "“Quanto custam estes sapatos?” se diz “How much are these shoes?”.",
+    "“Posso experimentar?” se diz “Can I try it on?”."
+   ],
+   "example": {
+    "text": "How much is this shirt?",
+    "translation": "Quanto custa esta camisa?"
+   },
+   "more": {
+    "text": "How much are these shoes?",
+    "translation": "Quanto custam estes sapatos?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "How much are these shoes?",
+   "translation": "Quanto custam estes sapatos?",
+   "rule": "Vários: How much are.",
+   "avoid": {
+    "wrong": "How much is these shoes?",
+    "right": "How much are these shoes?"
+   }
+  },
+  {
+   "id": "en-w07-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "How much are these shoes?",
+    "How much is these shoes?"
+   ],
+   "answer": 0,
+   "explanation": "Vários: How much are.",
+   "example": {
+    "text": "How much are these shoes?",
+    "translation": "Quanto custam estes sapatos?"
+   },
+   "more": {
+    "text": "The keys are on the table.",
+    "translation": "As chaves estão na mesa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Can I try it on?",
+   "translation": "Posso experimentar?",
+   "rule": "Try on = experimentar roupa."
+  },
+  {
+   "id": "en-w07-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Can I try it on?”?",
+   "options": [
+    "Posso experimentar?",
+    "É grande demais para mim.",
+    "Vou levar o azul."
+   ],
+   "answer": 0,
+   "explanation": "Try on = experimentar roupa.",
+   "why": [
+    "",
+    "“É grande demais para mim.” se diz “It's too big for me.”.",
+    "“Vou levar o azul.” se diz “I'll take the blue one.”."
+   ],
+   "example": {
+    "text": "Can I try it on?",
+    "translation": "Posso experimentar?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It's too big for me.",
+   "translation": "É grande demais para mim.",
+   "rule": "For me = para mim."
+  },
+  {
+   "id": "en-w07-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É grande demais para mim.”",
+   "tokens": [
+    "It's",
+    "too",
+    "big",
+    "for",
+    "me"
+   ],
+   "answer": "It's too big for me",
+   "explanation": "For me = para mim.",
+   "example": {
+    "text": "It's too big for me.",
+    "translation": "É grande demais para mim."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'll take the blue one.",
+   "translation": "Vou levar o azul.",
+   "rule": "One evita repetir a palavra."
+  },
+  {
+   "id": "en-w07-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I'll take the blue one.”?",
+   "options": [
+    "Vou levar o azul.",
+    "Quanto custa esta camisa?",
+    "Quanto custam estes sapatos?"
+   ],
+   "answer": 0,
+   "explanation": "One evita repetir a palavra.",
+   "why": [
+    "",
+    "“Quanto custa esta camisa?” se diz “How much is this shirt?”.",
+    "“Quanto custam estes sapatos?” se diz “How much are these shoes?”."
+   ],
+   "example": {
+    "text": "I'll take the blue one.",
+    "translation": "Vou levar o azul."
+   }
+  },
+  {
+   "id": "en-w07-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's too ___ for me. (É grande demais para mim.)",
+   "answers": [
+    "big"
+   ],
+   "explanation": "For me = para mim.",
+   "example": {
+    "text": "It's too big for me.",
+    "translation": "É grande demais para mim."
+   }
+  },
+  {
+   "id": "en-w07-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How ___ is this shirt? (Quanto custa esta camisa?)",
+   "answers": [
+    "much"
+   ],
+   "explanation": "Um só: How much is.",
+   "example": {
+    "text": "How much is this shirt?",
+    "translation": "Quanto custa esta camisa?"
+   },
+   "more": {
+    "text": "How much are these shoes?",
+    "translation": "Quanto custam estes sapatos?"
+   }
+  },
+  {
+   "id": "en-w07-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'll ___ the blue one. (Vou levar o azul.)",
+   "answers": [
+    "take"
+   ],
+   "explanation": "One evita repetir a palavra.",
+   "example": {
+    "text": "I'll take the blue one.",
+    "translation": "Vou levar o azul."
+   }
+  },
+  {
+   "id": "en-w07-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Quanto custam estes sapatos?",
+   "instruction": "Escreva em inglês. Use: are",
+   "answers": [
+    "How much are these shoes?"
+   ],
+   "explanation": "Vários: How much are.",
+   "example": {
+    "text": "How much are these shoes?",
+    "translation": "Quanto custam estes sapatos?"
+   },
+   "more": {
+    "text": "The keys are on the table.",
+    "translation": "As chaves estão na mesa."
+   }
+  },
+  {
+   "id": "en-w07-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I'm going to change my shirt.",
+   "answers": [
+    "I'm going to change my shirt.",
+    "I am going to change my shirt."
+   ],
+   "explanation": "Vou trocar minha camisa.",
+   "lang": "en",
+   "example": {
+    "text": "I'm going to change my shirt.",
+    "translation": "Vou trocar minha camisa."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "How much is this shirt?",
+     "translation": "Quanto custa esta camisa?"
+    },
+    {
+     "speaker": "Man",
+     "text": "It's twenty pounds.",
+     "translation": "Custa vinte libras."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Can I try it on?",
+     "translation": "Posso experimentar?"
+    },
+    {
+     "speaker": "Man",
+     "text": "Of course, over there.",
+     "translation": "Claro, ali."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w07-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Pergunte o preço, peça para experimentar e decida.",
+  "model": "How much is this shirt? Can I try it on? I'll take the blue one.",
+  "checklist": [
+   "Perguntei How much",
+   "Usei try it on",
+   "Decidi com I'll take"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/321632"
+}

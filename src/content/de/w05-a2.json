@@ -1,0 +1,283 @@
+{
+ "id": "de-w05-a2",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "Pedindo no café",
+ "objective": "Fazer um pedido educado.",
+ "steps": [
+  {
+   "id": "de-w05-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela nunca come carne.”",
+   "tokens": [
+    "Sie",
+    "isst",
+    "nie",
+    "Fleisch"
+   ],
+   "answer": "Sie isst nie Fleisch",
+   "explanation": "Sie isst nie Fleisch. = Ela nunca come carne.",
+   "example": {
+    "text": "Sie isst nie Fleisch.",
+    "translation": "Ela nunca come carne."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich möchte einen Kaffee, bitte.",
+   "translation": "Eu queria um café, por favor.",
+   "rule": "Möchte é educado.",
+   "avoid": {
+    "wrong": "Ich will einen Kaffee.",
+    "right": "Ich möchte einen Kaffee, bitte."
+   }
+  },
+  {
+   "id": "de-w05-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich möchte einen Kaffee, bitte.",
+    "Ich will einen Kaffee."
+   ],
+   "answer": 0,
+   "explanation": "Möchte é educado.",
+   "example": {
+    "text": "Ich möchte einen Kaffee, bitte.",
+    "translation": "Eu queria um café, por favor."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich hätte gern ein Wasser.",
+   "translation": "Eu gostaria de uma água.",
+   "rule": "Hätte gern também pede com educação."
+  },
+  {
+   "id": "de-w05-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu gostaria de uma água.”",
+   "tokens": [
+    "Ich",
+    "hätte",
+    "gern",
+    "ein",
+    "Wasser"
+   ],
+   "answer": "Ich hätte gern ein Wasser",
+   "explanation": "Hätte gern também pede com educação.",
+   "example": {
+    "text": "Ich hätte gern ein Wasser.",
+    "translation": "Eu gostaria de uma água."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Möchten Sie Milch?",
+   "translation": "O senhor gostaria de leite?",
+   "rule": "Com Sie (formal), o verbo termina em -en."
+  },
+  {
+   "id": "de-w05-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Möchten Sie Milch?”?",
+   "options": [
+    "Um suco de maçã e um pãozinho, por favor.",
+    "O senhor gostaria de leite?",
+    "É só isso, obrigado."
+   ],
+   "answer": 1,
+   "explanation": "Com Sie (formal), o verbo termina em -en.",
+   "why": [
+    "“Um suco de maçã e um pãozinho, por favor.” se diz “Einen Apfelsaft und ein Brötchen, bitte.”.",
+    "",
+    "“É só isso, obrigado.” se diz “Das ist alles, danke.”."
+   ],
+   "example": {
+    "text": "Möchten Sie Milch?",
+    "translation": "O senhor gostaria de leite?"
+   },
+   "more": {
+    "text": "Guten Tag! Was möchten Sie?",
+    "translation": "Bom dia! O que a senhora gostaria?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Einen Apfelsaft und ein Brötchen, bitte.",
+   "translation": "Um suco de maçã e um pãozinho, por favor.",
+   "rule": "Und = e."
+  },
+  {
+   "id": "de-w05-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Um suco de maçã e um pãozinho, por favor.”",
+   "tokens": [
+    "Einen",
+    "Apfelsaft",
+    "und",
+    "ein",
+    "Brötchen",
+    "bitte"
+   ],
+   "answer": "Einen Apfelsaft und ein Brötchen bitte",
+   "explanation": "Und = e.",
+   "example": {
+    "text": "Einen Apfelsaft und ein Brötchen, bitte.",
+    "translation": "Um suco de maçã e um pãozinho, por favor."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist alles, danke.",
+   "translation": "É só isso, obrigado.",
+   "rule": "Alles = tudo."
+  },
+  {
+   "id": "de-w05-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Das ist alles, danke.”?",
+   "options": [
+    "Eu queria um café, por favor.",
+    "É só isso, obrigado.",
+    "Eu gostaria de uma água."
+   ],
+   "answer": 1,
+   "explanation": "Alles = tudo.",
+   "why": [
+    "“Eu queria um café, por favor.” se diz “Ich möchte einen Kaffee, bitte.”.",
+    "",
+    "“Eu gostaria de uma água.” se diz “Ich hätte gern ein Wasser.”."
+   ],
+   "example": {
+    "text": "Das ist alles, danke.",
+    "translation": "É só isso, obrigado."
+   },
+   "more": {
+    "text": "Nein, danke. Das ist alles.",
+    "translation": "Não, obrigada. É só isso."
+   }
+  },
+  {
+   "id": "de-w05-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Einen Apfelsaft ___ ein Brötchen, bitte. (Um suco de maçã e um pãozinho, por favor.)",
+   "answers": [
+    "und"
+   ],
+   "explanation": "Und = e.",
+   "example": {
+    "text": "Einen Apfelsaft und ein Brötchen, bitte.",
+    "translation": "Um suco de maçã e um pãozinho, por favor."
+   }
+  },
+  {
+   "id": "de-w05-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ einen Kaffee, bitte. (Eu queria um café, por favor.)",
+   "answers": [
+    "möchte"
+   ],
+   "explanation": "Möchte é educado.",
+   "example": {
+    "text": "Ich möchte einen Kaffee, bitte.",
+    "translation": "Eu queria um café, por favor."
+   }
+  },
+  {
+   "id": "de-w05-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist ___, danke. (É só isso, obrigado.)",
+   "answers": [
+    "alles"
+   ],
+   "explanation": "Alles = tudo.",
+   "example": {
+    "text": "Das ist alles, danke.",
+    "translation": "É só isso, obrigado."
+   },
+   "more": {
+    "text": "Nein, danke. Das ist alles.",
+    "translation": "Não, obrigada. É só isso."
+   }
+  },
+  {
+   "id": "de-w05-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu gostaria de uma água.",
+   "instruction": "Escreva em alemão. Use: hätte",
+   "answers": [
+    "Ich hätte gern ein Wasser."
+   ],
+   "explanation": "Hätte gern também pede com educação.",
+   "example": {
+    "text": "Ich hätte gern ein Wasser.",
+    "translation": "Eu gostaria de uma água."
+   }
+  },
+  {
+   "id": "de-w05-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Trinkst du Milch?",
+   "answers": [
+    "Trinkst du Milch?"
+   ],
+   "explanation": "Você toma leite?",
+   "lang": "de",
+   "example": {
+    "text": "Trinkst du Milch?",
+    "translation": "Você toma leite?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Kellner",
+     "text": "Guten Tag! Was möchten Sie?",
+     "translation": "Bom dia! O que a senhora gostaria?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ich möchte einen Kaffee, bitte.",
+     "translation": "Queria um café, por favor."
+    },
+    {
+     "speaker": "Kellner",
+     "text": "Möchten Sie Milch?",
+     "translation": "Gostaria de leite?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Nein, danke. Das ist alles.",
+     "translation": "Não, obrigada. É só isso."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w05-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Peça uma bebida e uma comida.",
+  "model": "Ich möchte einen Kaffee und ein Brötchen, bitte. Das ist alles, danke.",
+  "checklist": [
+   "Usei möchte",
+   "Usei bitte",
+   "Terminei com danke"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/2234763"
+}

@@ -56,7 +56,7 @@ export function FreeEx({ ex, lang, disabled, onSubmit }: { ex: Ex; lang: Languag
         </div>
       </fieldset>
 
-      <Button className="mt-4" disabled={disabled || (!speaking && !text.trim())} onClick={() => onSubmit({ given: speaking ? `(oral) ${n}/${ex.checklist.length} itens` : text, correct: ratio >= 0.8, expected: ex.model })}>
+      <Button className="mt-4" disabled={disabled || (!speaking && !text.trim())} onClick={() => onSubmit({ given: speaking ? `(oral) ${n}/${ex.checklist.length} itens` : text, correct: ratio >= 0.8, expected: ex.model, unchecked: ex.checklist.filter((_, i) => !checked[i]) })}>
         Pronto
       </Button>
     </Card>

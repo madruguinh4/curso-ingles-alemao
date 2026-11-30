@@ -1,0 +1,305 @@
+{
+ "id": "en-w15-a2",
+ "weekId": "en-w15",
+ "language": "en",
+ "title": "Antes disso",
+ "objective": "Dizer o que já tinha acontecido.",
+ "steps": [
+  {
+   "id": "en-w15-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Este é o ônibus que vai ao centro.”",
+   "tokens": [
+    "This",
+    "is",
+    "the",
+    "bus",
+    "that",
+    "goes",
+    "to",
+    "town"
+   ],
+   "answer": "This is the bus that goes to town",
+   "explanation": "This is the bus that goes to town. = Este é o ônibus que vai ao centro.",
+   "example": {
+    "text": "This is the bus that goes to town.",
+    "translation": "Este é o ônibus que vai ao centro."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The train had left when we arrived.",
+   "translation": "O trem já tinha partido quando chegamos.",
+   "rule": "Tinha feito = had + a forma de have done."
+  },
+  {
+   "id": "en-w15-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The train had left when we arrived.”?",
+   "options": [
+    "O trem já tinha partido quando chegamos.",
+    "Eu tinha esquecido meu passaporte.",
+    "Ela nunca tinha visto neve."
+   ],
+   "answer": 0,
+   "explanation": "Tinha feito = had + a forma de have done.",
+   "why": [
+    "",
+    "“Eu tinha esquecido meu passaporte.” se diz “I had forgotten my passport.”.",
+    "“Ela nunca tinha visto neve.” se diz “She hadn't seen snow before.”."
+   ],
+   "example": {
+    "text": "The train had left when we arrived.",
+    "translation": "O trem já tinha partido quando chegamos."
+   },
+   "more": {
+    "text": "After we had eaten, we left.",
+    "translation": "Depois que tínhamos comido, saímos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I had forgotten my passport.",
+   "translation": "Eu tinha esquecido meu passaporte.",
+   "rule": "Forget vira forgotten.",
+   "avoid": {
+    "wrong": "I had forgot",
+    "right": "I had forgotten"
+   }
+  },
+  {
+   "id": "en-w15-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I had forgotten",
+    "I had forgot"
+   ],
+   "answer": 0,
+   "explanation": "Forget vira forgotten.",
+   "example": {
+    "text": "I had forgotten my passport.",
+    "translation": "Eu tinha esquecido meu passaporte."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She hadn't seen snow before.",
+   "translation": "Ela nunca tinha visto neve.",
+   "rule": "Não tinha = hadn't."
+  },
+  {
+   "id": "en-w15-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “She hadn't seen snow before.”?",
+   "options": [
+    "Ela nunca tinha visto neve.",
+    "Depois que tínhamos comido, saímos.",
+    "Você já o tinha conhecido antes?"
+   ],
+   "answer": 0,
+   "explanation": "Não tinha = hadn't.",
+   "why": [
+    "",
+    "“Depois que tínhamos comido, saímos.” se diz “After we had eaten, we left.”.",
+    "“Você já o tinha conhecido antes?” se diz “Had you met him before?”."
+   ],
+   "example": {
+    "text": "She hadn't seen snow before.",
+    "translation": "Ela nunca tinha visto neve."
+   },
+   "more": {
+    "text": "I haven't seen her for weeks.",
+    "translation": "Não a vejo há semanas."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "After we had eaten, we left.",
+   "translation": "Depois que tínhamos comido, saímos.",
+   "rule": "After mostra o que veio antes."
+  },
+  {
+   "id": "en-w15-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Depois que tínhamos comido, saímos.”",
+   "tokens": [
+    "After",
+    "we",
+    "had",
+    "eaten",
+    "we",
+    "left"
+   ],
+   "answer": "After we had eaten we left",
+   "explanation": "After mostra o que veio antes.",
+   "example": {
+    "text": "After we had eaten, we left.",
+    "translation": "Depois que tínhamos comido, saímos."
+   },
+   "more": {
+    "text": "We haven't eaten yet.",
+    "translation": "Ainda não comemos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Had you met him before?",
+   "translation": "Você já o tinha conhecido antes?",
+   "rule": "Na pergunta, had vem primeiro."
+  },
+  {
+   "id": "en-w15-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Had you met him before?”?",
+   "options": [
+    "Você já o tinha conhecido antes?",
+    "O trem já tinha partido quando chegamos.",
+    "Eu tinha esquecido meu passaporte."
+   ],
+   "answer": 0,
+   "explanation": "Na pergunta, had vem primeiro.",
+   "why": [
+    "",
+    "“O trem já tinha partido quando chegamos.” se diz “The train had left when we arrived.”.",
+    "“Eu tinha esquecido meu passaporte.” se diz “I had forgotten my passport.”."
+   ],
+   "example": {
+    "text": "Had you met him before?",
+    "translation": "Você já o tinha conhecido antes?"
+   },
+   "more": {
+    "text": "The train had left when we arrived.",
+    "translation": "O trem já tinha partido quando chegamos."
+   }
+  },
+  {
+   "id": "en-w15-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "After we had ___, we left. (Depois que tínhamos comido, saímos.)",
+   "answers": [
+    "eaten"
+   ],
+   "explanation": "After mostra o que veio antes.",
+   "example": {
+    "text": "After we had eaten, we left.",
+    "translation": "Depois que tínhamos comido, saímos."
+   },
+   "more": {
+    "text": "We haven't eaten yet.",
+    "translation": "Ainda não comemos."
+   }
+  },
+  {
+   "id": "en-w15-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The train had ___ when we arrived. (O trem já tinha partido quando chegamos.)",
+   "answers": [
+    "left"
+   ],
+   "explanation": "Tinha feito = had + a forma de have done.",
+   "example": {
+    "text": "The train had left when we arrived.",
+    "translation": "O trem já tinha partido quando chegamos."
+   },
+   "more": {
+    "text": "After we had eaten, we left.",
+    "translation": "Depois que tínhamos comido, saímos."
+   }
+  },
+  {
+   "id": "en-w15-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ you met him before? (Você já o tinha conhecido antes?)",
+   "answers": [
+    "Had"
+   ],
+   "explanation": "Na pergunta, had vem primeiro.",
+   "example": {
+    "text": "Had you met him before?",
+    "translation": "Você já o tinha conhecido antes?"
+   },
+   "more": {
+    "text": "The train had left when we arrived.",
+    "translation": "O trem já tinha partido quando chegamos."
+   }
+  },
+  {
+   "id": "en-w15-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu tinha esquecido meu passaporte.",
+   "instruction": "Escreva em inglês. Use: forgotten",
+   "answers": [
+    "I had forgotten my passport."
+   ],
+   "explanation": "Forget vira forgotten.",
+   "example": {
+    "text": "I had forgotten my passport.",
+    "translation": "Eu tinha esquecido meu passaporte."
+   }
+  },
+  {
+   "id": "en-w15-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She hadn't seen snow before.",
+   "answers": [
+    "She hadn't seen snow before."
+   ],
+   "explanation": "Ela nunca tinha visto neve.",
+   "lang": "en",
+   "example": {
+    "text": "She hadn't seen snow before.",
+    "translation": "Ela nunca tinha visto neve."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Why were you so late?",
+     "translation": "Por que você se atrasou tanto?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "I had forgotten my passport.",
+     "translation": "Eu tinha esquecido o passaporte."
+    },
+    {
+     "speaker": "Ana",
+     "text": "And the plane?",
+     "translation": "E o avião?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "It had already left!",
+     "translation": "Já tinha partido!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w15-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte um imprevisto e o que tinha acontecido antes.",
+  "model": "I arrived late. The train had left. I had forgotten my ticket.",
+  "checklist": [
+   "Usei had",
+   "Usei passado simples",
+   "Contei em ordem"
+  ]
+ },
+ "vocabulary": []
+}

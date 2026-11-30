@@ -1,0 +1,283 @@
+{
+ "id": "en-w09-a4",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "O que estava acontecendo?",
+ "objective": "Descrever a cena de uma história.",
+ "steps": [
+  {
+   "id": "en-w09-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu comprei há dois dias.”",
+   "tokens": [
+    "I",
+    "bought",
+    "it",
+    "two",
+    "days",
+    "ago"
+   ],
+   "answer": "I bought it two days ago",
+   "explanation": "I bought it two days ago. = Eu comprei há dois dias.",
+   "example": {
+    "text": "I bought it two days ago.",
+    "translation": "Eu comprei há dois dias."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I was cooking at seven.",
+   "translation": "Eu estava cozinhando às sete.",
+   "rule": "Estava + -ndo = was + -ing."
+  },
+  {
+   "id": "en-w09-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I was cooking at seven.”?",
+   "options": [
+    "Eles estavam esperando o ônibus.",
+    "O que você estava fazendo?",
+    "Eu estava cozinhando às sete."
+   ],
+   "answer": 2,
+   "explanation": "Estava + -ndo = was + -ing.",
+   "why": [
+    "“Eles estavam esperando o ônibus.” se diz “They were waiting for the bus.”.",
+    "“O que você estava fazendo?” se diz “What were you doing?”.",
+    ""
+   ],
+   "example": {
+    "text": "I was cooking at seven.",
+    "translation": "Eu estava cozinhando às sete."
+   },
+   "more": {
+    "text": "Sorry, I was cooking.",
+    "translation": "Desculpe, eu estava cozinhando."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "They were waiting for the bus.",
+   "translation": "Eles estavam esperando o ônibus.",
+   "rule": "Esperar alguém = wait for.",
+   "avoid": {
+    "wrong": "They were waiting the bus.",
+    "right": "They were waiting for the bus."
+   }
+  },
+  {
+   "id": "en-w09-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "They were waiting the bus.",
+    "They were waiting for the bus."
+   ],
+   "answer": 1,
+   "explanation": "Esperar alguém = wait for.",
+   "example": {
+    "text": "They were waiting for the bus.",
+    "translation": "Eles estavam esperando o ônibus."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "What were you doing?",
+   "translation": "O que você estava fazendo?",
+   "rule": "Na pergunta, were vem antes de you."
+  },
+  {
+   "id": "en-w09-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “What were you doing?”?",
+   "options": [
+    "O que você estava fazendo?",
+    "Estava chovendo quando eu saí.",
+    "Eu não estava ouvindo."
+   ],
+   "answer": 0,
+   "explanation": "Na pergunta, were vem antes de you.",
+   "why": [
+    "",
+    "“Estava chovendo quando eu saí.” se diz “It was raining when I left.”.",
+    "“Eu não estava ouvindo.” se diz “I wasn't listening.”."
+   ],
+   "example": {
+    "text": "What were you doing?",
+    "translation": "O que você estava fazendo?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It was raining when I left.",
+   "translation": "Estava chovendo quando eu saí.",
+   "rule": "Cena com -ing, fato curto no passado simples."
+  },
+  {
+   "id": "en-w09-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estava chovendo quando eu saí.”",
+   "tokens": [
+    "It",
+    "was",
+    "raining",
+    "when",
+    "I",
+    "left"
+   ],
+   "answer": "It was raining when I left",
+   "explanation": "Cena com -ing, fato curto no passado simples.",
+   "example": {
+    "text": "It was raining when I left.",
+    "translation": "Estava chovendo quando eu saí."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I wasn't listening.",
+   "translation": "Eu não estava ouvindo.",
+   "rule": "Negue com wasn't ou weren't."
+  },
+  {
+   "id": "en-w09-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I wasn't listening.”?",
+   "options": [
+    "Eu não estava ouvindo.",
+    "Eu estava cozinhando às sete.",
+    "Eles estavam esperando o ônibus."
+   ],
+   "answer": 0,
+   "explanation": "Negue com wasn't ou weren't.",
+   "why": [
+    "",
+    "“Eu estava cozinhando às sete.” se diz “I was cooking at seven.”.",
+    "“Eles estavam esperando o ônibus.” se diz “They were waiting for the bus.”."
+   ],
+   "example": {
+    "text": "I wasn't listening.",
+    "translation": "Eu não estava ouvindo."
+   }
+  },
+  {
+   "id": "en-w09-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It was ___ when I left. (Estava chovendo quando eu saí.)",
+   "answers": [
+    "raining"
+   ],
+   "explanation": "Cena com -ing, fato curto no passado simples.",
+   "example": {
+    "text": "It was raining when I left.",
+    "translation": "Estava chovendo quando eu saí."
+   }
+  },
+  {
+   "id": "en-w09-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I was ___ at seven. (Eu estava cozinhando às sete.)",
+   "answers": [
+    "cooking"
+   ],
+   "explanation": "Estava + -ndo = was + -ing.",
+   "example": {
+    "text": "I was cooking at seven.",
+    "translation": "Eu estava cozinhando às sete."
+   },
+   "more": {
+    "text": "Sorry, I was cooking.",
+    "translation": "Desculpe, eu estava cozinhando."
+   }
+  },
+  {
+   "id": "en-w09-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I wasn't ___. (Eu não estava ouvindo.)",
+   "answers": [
+    "listening"
+   ],
+   "explanation": "Negue com wasn't ou weren't.",
+   "example": {
+    "text": "I wasn't listening.",
+    "translation": "Eu não estava ouvindo."
+   }
+  },
+  {
+   "id": "en-w09-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eles estavam esperando o ônibus.",
+   "instruction": "Escreva em inglês. Use: waiting",
+   "answers": [
+    "They were waiting for the bus."
+   ],
+   "explanation": "Esperar alguém = wait for.",
+   "example": {
+    "text": "They were waiting for the bus.",
+    "translation": "Eles estavam esperando o ônibus."
+   }
+  },
+  {
+   "id": "en-w09-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "What were you doing?",
+   "answers": [
+    "What were you doing?"
+   ],
+   "explanation": "O que você estava fazendo?",
+   "lang": "en",
+   "example": {
+    "text": "What were you doing?",
+    "translation": "O que você estava fazendo?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "I called you at seven.",
+     "translation": "Eu te liguei às sete."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Sorry, I was cooking.",
+     "translation": "Desculpe, eu estava cozinhando."
+    },
+    {
+     "speaker": "Tom",
+     "text": "And at eight?",
+     "translation": "E às oito?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "I was sleeping!",
+     "translation": "Eu estava dormindo!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w09-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga o que você estava fazendo ontem em 3 horários.",
+  "model": "I was sleeping at six. I was working at ten. I was cooking at seven.",
+  "checklist": [
+   "Usei was",
+   "Usei -ing",
+   "Disse os horários"
+  ]
+ },
+ "vocabulary": []
+}

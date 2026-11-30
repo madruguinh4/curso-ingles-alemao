@@ -1,0 +1,290 @@
+{
+ "id": "de-w05-a4",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "No mercado",
+ "objective": "Falar do que tem e do que falta.",
+ "steps": [
+  {
+   "id": "de-w05-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu gostaria de uma água.”",
+   "tokens": [
+    "Ich",
+    "hätte",
+    "gern",
+    "ein",
+    "Wasser"
+   ],
+   "answer": "Ich hätte gern ein Wasser",
+   "explanation": "Ich hätte gern ein Wasser. = Eu gostaria de uma água.",
+   "example": {
+    "text": "Ich hätte gern ein Wasser.",
+    "translation": "Eu gostaria de uma água."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es gibt Brot.",
+   "translation": "Tem pão.",
+   "rule": "Tem = es gibt, para um ou vários.",
+   "avoid": {
+    "wrong": "Es hat Brot.",
+    "right": "Es gibt Brot."
+   }
+  },
+  {
+   "id": "de-w05-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Es hat Brot.",
+    "Es gibt Brot."
+   ],
+   "answer": 1,
+   "explanation": "Tem = es gibt, para um ou vários.",
+   "example": {
+    "text": "Es gibt Brot.",
+    "translation": "Tem pão."
+   },
+   "more": {
+    "text": "Es gibt noch Brot.",
+    "translation": "Ainda tem pão."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir brauchen drei Eier.",
+   "translation": "Precisamos de três ovos.",
+   "rule": "Brauchen = precisar de."
+  },
+  {
+   "id": "de-w05-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Precisamos de três ovos.”",
+   "tokens": [
+    "Wir",
+    "brauchen",
+    "drei",
+    "Eier"
+   ],
+   "answer": "Wir brauchen drei Eier",
+   "explanation": "Brauchen = precisar de.",
+   "example": {
+    "text": "Wir brauchen drei Eier.",
+    "translation": "Precisamos de três ovos."
+   },
+   "more": {
+    "text": "Brauchen wir Eier?",
+    "translation": "Precisamos de ovos?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir haben keinen Reis.",
+   "translation": "Não temos arroz.",
+   "rule": "Nenhum com der, depois de ter: keinen."
+  },
+  {
+   "id": "de-w05-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wir haben keinen Reis.”?",
+   "options": [
+    "Não temos arroz.",
+    "Quantas maçãs o senhor quer?",
+    "De quanto açúcar você precisa?"
+   ],
+   "answer": 0,
+   "explanation": "Nenhum com der, depois de ter: keinen.",
+   "why": [
+    "",
+    "“Quantas maçãs o senhor quer?” se diz “Wie viele Äpfel möchten Sie?”.",
+    "“De quanto açúcar você precisa?” se diz “Wie viel Zucker brauchst du?”."
+   ],
+   "example": {
+    "text": "Wir haben keinen Reis.",
+    "translation": "Não temos arroz."
+   },
+   "more": {
+    "text": "Ich mag keinen Kaffee.",
+    "translation": "Eu não gosto de café."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wie viele Äpfel möchten Sie?",
+   "translation": "Quantas maçãs o senhor quer?",
+   "rule": "Dá para contar? Wie viele."
+  },
+  {
+   "id": "de-w05-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quantas maçãs o senhor quer?”",
+   "tokens": [
+    "Wie",
+    "viele",
+    "Äpfel",
+    "möchten",
+    "Sie"
+   ],
+   "answer": "Wie viele Äpfel möchten Sie",
+   "explanation": "Dá para contar? Wie viele.",
+   "example": {
+    "text": "Wie viele Äpfel möchten Sie?",
+    "translation": "Quantas maçãs o senhor quer?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wie viel Zucker brauchst du?",
+   "translation": "De quanto açúcar você precisa?",
+   "rule": "Não dá para contar? Wie viel."
+  },
+  {
+   "id": "de-w05-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wie viel Zucker brauchst du?”?",
+   "options": [
+    "De quanto açúcar você precisa?",
+    "Tem pão.",
+    "Precisamos de três ovos."
+   ],
+   "answer": 0,
+   "explanation": "Não dá para contar? Wie viel.",
+   "why": [
+    "",
+    "“Tem pão.” se diz “Es gibt Brot.”.",
+    "“Precisamos de três ovos.” se diz “Wir brauchen drei Eier.”."
+   ],
+   "example": {
+    "text": "Wie viel Zucker brauchst du?",
+    "translation": "De quanto açúcar você precisa?"
+   }
+  },
+  {
+   "id": "de-w05-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wie ___ Äpfel möchten Sie? (Quantas maçãs o senhor quer?)",
+   "answers": [
+    "viele"
+   ],
+   "explanation": "Dá para contar? Wie viele.",
+   "example": {
+    "text": "Wie viele Äpfel möchten Sie?",
+    "translation": "Quantas maçãs o senhor quer?"
+   }
+  },
+  {
+   "id": "de-w05-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es ___ Brot. (Tem pão.)",
+   "answers": [
+    "gibt"
+   ],
+   "explanation": "Tem = es gibt, para um ou vários.",
+   "example": {
+    "text": "Es gibt Brot.",
+    "translation": "Tem pão."
+   },
+   "more": {
+    "text": "Es gibt noch Brot.",
+    "translation": "Ainda tem pão."
+   }
+  },
+  {
+   "id": "de-w05-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wie ___ Zucker brauchst du? (De quanto açúcar você precisa?)",
+   "answers": [
+    "viel"
+   ],
+   "explanation": "Não dá para contar? Wie viel.",
+   "example": {
+    "text": "Wie viel Zucker brauchst du?",
+    "translation": "De quanto açúcar você precisa?"
+   }
+  },
+  {
+   "id": "de-w05-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Precisamos de três ovos.",
+   "instruction": "Escreva em alemão. Use: brauchen",
+   "answers": [
+    "Wir brauchen drei Eier."
+   ],
+   "explanation": "Brauchen = precisar de.",
+   "example": {
+    "text": "Wir brauchen drei Eier.",
+    "translation": "Precisamos de três ovos."
+   },
+   "more": {
+    "text": "Brauchen wir Eier?",
+    "translation": "Precisamos de ovos?"
+   }
+  },
+  {
+   "id": "de-w05-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wie viele Bücher hat er?",
+   "answers": [
+    "Wie viele Bücher hat er?"
+   ],
+   "explanation": "Quantos livros ele tem?",
+   "lang": "de",
+   "example": {
+    "text": "Wie viele Bücher hat er?",
+    "translation": "Quantos livros ele tem?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Brauchen wir Eier?",
+     "translation": "Precisamos de ovos?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ja, wir haben keine Eier.",
+     "translation": "Sim, não temos ovos."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Und Brot?",
+     "translation": "E pão?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Es gibt noch Brot.",
+     "translation": "Ainda tem pão."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w05-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga o que tem e o que falta na sua cozinha.",
+  "model": "Es gibt Brot. Wir haben keinen Reis. Wir brauchen drei Eier.",
+  "checklist": [
+   "Usei es gibt",
+   "Usei kein",
+   "Usei brauchen"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/429061"
+}

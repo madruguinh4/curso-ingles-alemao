@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, recordStudyDay } from '../lib/db'
+import { RECALL_ID } from '../lib/schema'
 import { exercisesOf, getWeek, lessonsForWeek } from '../lib/content'
 import { todayISO } from '../lib/dates'
 import type { Exercise, Skill } from '../lib/types'
@@ -10,7 +11,7 @@ import { useActiveEnrollment } from '../state/useEnrollments'
 import { Button, Card, Notice, Screen, Spinner } from '../components/ui'
 import { ExerciseRunner, type ExerciseResult } from '../components/exercises/ExerciseRunner'
 
-// Verificação da semana: 6 exercícios ainda não vistos (sorteio determinístico) + 1 produção.
+// Verificação da unidade: 6 exercícios ainda não vistos (sorteio determinístico) + 1 produção.
 
 function seeded(seed: number) {
   let s = seed >>> 0 || 1
@@ -36,7 +37,7 @@ export function Assessment() {
   const set = useMemo(() => {
     if (!attempts || !lessons.length) return null
     const seen = new Set(attempts.map((a) => a.exerciseId))
-    const all = lessons.flatMap((l) => exercisesOf(l).map((ex) => ({ ex, lessonId: l.id })))
+    const all = lessons.flatMap((l) => exercisesOf(l).filter((ex) => !RECALL_ID.test(ex.id) && ex.type !== 'match').map((ex) => ({ ex, lessonId: l.id })))
     const unseen = all.filter((x) => !seen.has(x.ex.id))
     const pool = unseen.length >= 6 ? unseen : [...unseen, ...all.filter((x) => seen.has(x.ex.id))]
     const picked = shuffle(pool, wn * 7919 + eid).slice(0, 6)
@@ -50,8 +51,8 @@ export function Assessment() {
 
   if (!week || !lessons.length) {
     return (
-      <Screen title={`Verificação da semana ${wn}`} back="/">
-        <Notice kind="warn">Esta semana ainda não tem aulas, então não há o que verificar. {week && <>O objetivo previsto é: <i>{week.canDo}</i>.</>}</Notice>
+      <Screen title={`Verificação da unidade ${wn}`} back="/">
+        <Notice kind="warn">Esta unidade ainda não tem aulas, então não há o que verificar. {week && <>O objetivo previsto é: <i>{week.canDo}</i>.</>}</Notice>
       </Screen>
     )
   }
@@ -63,16 +64,16 @@ export function Assessment() {
     }).filter((x) => x.total)
     const weak = by.filter((x) => x.ok / x.total < 0.6)
     return (
-      <Screen title={`Semana ${wn} — resultado`} back="/">
+      <Screen title={`Unidade ${wn} — resultado`} back="/">
         <div className="grid gap-4">
           <Card>
             <h2 className="font-bold mb-2">{week.title}: <i>{week.canDo}</i></h2>
             <ul className="grid gap-1">{by.map((x) => <li key={x.skill} className="flex justify-between"><span>{SKILL_NAMES[x.skill]}</span><b>{x.ok}/{x.total}</b></li>)}</ul>
           </Card>
           {weak.length ? (
-            <Notice kind="warn"><b>Antes de avançar, vale reforçar:</b> {weak.map((x) => SKILL_NAMES[x.skill]).join(', ')}. Refaça os exercícios das aulas desta semana e a revisão de cartões; os erros de hoje já entraram no seu histórico e voltam em outros contextos.</Notice>
+            <Notice kind="warn"><b>Antes de avançar, vale reforçar:</b> {weak.map((x) => SKILL_NAMES[x.skill]).join(', ')}. Refaça os exercícios das aulas desta unidade e a revisão de cartões; os erros de hoje já entraram no seu histórico e voltam em outros contextos.</Notice>
           ) : (
-            <Notice kind="ok">Bom resultado. Você pode seguir para a próxima semana com segurança.</Notice>
+            <Notice kind="ok">Bom resultado. Você pode seguir para a próxima unidade com segurança.</Notice>
           )}
           <p className="text-sm muted">Esta é uma verificação interna, com poucos itens, para orientar o estudo — não um nível oficial.</p>
           <Button to="/" block>Voltar ao início</Button>
@@ -83,7 +84,7 @@ export function Assessment() {
 
   if (!set) return <Spinner />
   return (
-    <Screen title={`Verificação da semana ${wn}`} back="/" subtitle={LANGUAGE_NAMES[lang]}>
+    <Screen title={`Verificação da unidade ${wn}`} back="/" subtitle={LANGUAGE_NAMES[lang]}>
       <p className="text-sm muted mb-3">7 itens, sem “tentar de novo”: é para ver o que ficou.</p>
       <ExerciseRunner
         exercises={set.map((x) => x.ex)}

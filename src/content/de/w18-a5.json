@@ -1,0 +1,333 @@
+{
+ "id": "de-w18-a5",
+ "weekId": "de-w18",
+ "language": "de",
+ "title": "Palavras: Ela disse que…",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w18-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu teria te ligado.”",
+   "tokens": [
+    "Ich",
+    "hätte",
+    "dich",
+    "angerufen"
+   ],
+   "answer": "Ich hätte dich angerufen",
+   "explanation": "Ich hätte dich angerufen. = Eu teria te ligado.",
+   "example": {
+    "text": "Ich hätte dich angerufen.",
+    "translation": "Eu teria te ligado."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "gesagt",
+     "translation": "dito"
+    },
+    {
+     "term": "gefragt",
+     "translation": "perguntado"
+    },
+    {
+     "term": "gebeten",
+     "translation": "pedido"
+    }
+   ]
+  },
+  {
+   "id": "de-w18-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gesagt",
+     "translation": "dito"
+    },
+    {
+     "term": "gefragt",
+     "translation": "perguntado"
+    },
+    {
+     "term": "gebeten",
+     "translation": "pedido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Sie hat gesagt, dass sie müde ist.",
+    "translation": "Ela disse que estava cansada."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "laut",
+     "translation": "segundo, conforme"
+    },
+    {
+     "term": "der Wetterbericht, die Wetterberichte",
+     "translation": "previsão do tempo"
+    },
+    {
+     "term": "schlafen",
+     "translation": "dormir"
+    },
+    {
+     "term": "soll",
+     "translation": "(eu, ele) deve"
+    }
+   ]
+  },
+  {
+   "id": "de-w18-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "laut",
+     "translation": "segundo, conforme"
+    },
+    {
+     "term": "der Wetterbericht",
+     "translation": "previsão do tempo"
+    },
+    {
+     "term": "schlafen",
+     "translation": "dormir"
+    },
+    {
+     "term": "soll",
+     "translation": "(eu, ele) deve"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Der Arzt hat gesagt, ich soll mehr schlafen.",
+    "translation": "O médico disse para eu dormir mais."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Großmutter",
+     "translation": "avó"
+    },
+    {
+     "term": "wirklich",
+     "translation": "realmente"
+    },
+    {
+     "term": "stolz",
+     "translation": "orgulhoso"
+    },
+    {
+     "term": "hören",
+     "translation": "ouvir"
+    }
+   ]
+  },
+  {
+   "id": "de-w18-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Großmutter",
+     "translation": "avó"
+    },
+    {
+     "term": "wirklich",
+     "translation": "realmente"
+    },
+    {
+     "term": "stolz",
+     "translation": "orgulhoso"
+    },
+    {
+     "term": "hören",
+     "translation": "ouvir"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w18-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “dito”?",
+   "options": [
+    "gesagt",
+    "gefragt",
+    "gebeten"
+   ],
+   "answer": 0,
+   "explanation": "gesagt = dito",
+   "why": [
+    "",
+    "“gefragt” quer dizer “perguntado”.",
+    "“gebeten” quer dizer “pedido”."
+   ],
+   "example": {
+    "text": "Sie hat gesagt, dass sie müde ist.",
+    "translation": "Ela disse que estava cansada."
+   }
+  },
+  {
+   "id": "de-w18-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “pedido”?",
+   "options": [
+    "gebeten",
+    "laut",
+    "der Wetterbericht"
+   ],
+   "answer": 0,
+   "explanation": "gebeten = pedido",
+   "why": [
+    "",
+    "“laut” quer dizer “segundo, conforme”.",
+    "“der Wetterbericht” quer dizer “previsão do tempo”."
+   ],
+   "example": {
+    "text": "Sie hat mich gebeten, zu warten.",
+    "translation": "Ela me pediu para esperar."
+   }
+  },
+  {
+   "id": "de-w18-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “previsão do tempo”?",
+   "options": [
+    "der Wetterbericht",
+    "schlafen",
+    "gesagt"
+   ],
+   "answer": 0,
+   "explanation": "der Wetterbericht = previsão do tempo",
+   "why": [
+    "",
+    "“schlafen” quer dizer “dormir”.",
+    "“gesagt” quer dizer “dito”."
+   ],
+   "example": {
+    "text": "Laut Wetterbericht regnet es morgen.",
+    "translation": "Segundo a previsão, chove amanhã."
+   }
+  },
+  {
+   "id": "de-w18-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "gefragt",
+   "answers": [
+    "gefragt"
+   ],
+   "explanation": "perguntado",
+   "lang": "de",
+   "example": {
+    "text": "Er hat gefragt, ob ich Zeit habe.",
+    "translation": "Ele perguntou se eu tinha tempo."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w18-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "gesagt\ngefragt\ngebeten\nlaut\nder Wetterbericht\nschlafen",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w18-a5-v1",
+   "term": "gesagt",
+   "translation": "dito",
+   "example": "Sie hat gesagt, dass sie müde ist.",
+   "exampleTranslation": "Ela disse que estava cansada."
+  },
+  {
+   "id": "de-w18-a5-v2",
+   "term": "gefragt",
+   "translation": "perguntado",
+   "example": "Er hat gefragt, ob ich Zeit habe.",
+   "exampleTranslation": "Ele perguntou se eu tinha tempo."
+  },
+  {
+   "id": "de-w18-a5-v3",
+   "term": "gebeten",
+   "translation": "pedido",
+   "example": "Sie hat mich gebeten, zu warten.",
+   "exampleTranslation": "Ela me pediu para esperar."
+  },
+  {
+   "id": "de-w18-a5-v4",
+   "term": "laut",
+   "translation": "segundo, conforme",
+   "example": "Laut Wetterbericht regnet es morgen.",
+   "exampleTranslation": "Segundo a previsão, chove amanhã."
+  },
+  {
+   "id": "de-w18-a5-v5",
+   "term": "Wetterbericht",
+   "translation": "previsão do tempo",
+   "example": "Laut Wetterbericht regnet es morgen.",
+   "exampleTranslation": "Segundo a previsão, chove amanhã.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Wetterberichte"
+  },
+  {
+   "id": "de-w18-a5-v6",
+   "term": "schlafen",
+   "translation": "dormir",
+   "example": "Der Arzt hat gesagt, ich soll mehr schlafen.",
+   "exampleTranslation": "O médico disse para eu dormir mais."
+  },
+  {
+   "id": "de-w18-a5-x1",
+   "term": "Großmutter",
+   "translation": "avó",
+   "example": "Nur meine Großmutter fragte mich, was ich wirklich wollte.",
+   "exampleTranslation": "Só minha avó perguntou o que eu realmente queria."
+  },
+  {
+   "id": "de-w18-a5-x2",
+   "term": "wirklich",
+   "translation": "realmente",
+   "example": "Nur meine Großmutter fragte mich, was ich wirklich wollte.",
+   "exampleTranslation": "Só minha avó perguntou o que eu realmente queria."
+  },
+  {
+   "id": "de-w18-a5-x3",
+   "term": "stolz",
+   "translation": "orgulhoso",
+   "example": "Ich sagte: eine Arbeit, auf die ich stolz sein kann.",
+   "exampleTranslation": "Eu disse: um trabalho do qual eu possa me orgulhar."
+  },
+  {
+   "id": "de-w18-a5-x4",
+   "term": "hören",
+   "translation": "ouvir",
+   "example": "Das war alles, was sie hören wollte.",
+   "exampleTranslation": "Era tudo o que ela queria ouvir."
+  }
+ ]
+}

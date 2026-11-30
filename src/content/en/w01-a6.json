@@ -1,0 +1,284 @@
+{
+ "id": "en-w01-a6",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Como vai?",
+ "objective": "Cumprimentar em cada hora do dia.",
+ "steps": [
+  {
+   "id": "en-w01-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu sou do Brasil.”",
+   "tokens": [
+    "I'm",
+    "from",
+    "Brazil"
+   ],
+   "answer": "I'm from Brazil",
+   "explanation": "I'm from Brazil. = Eu sou do Brasil.",
+   "example": {
+    "text": "I'm from Brazil.",
+    "translation": "Eu sou do Brasil."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Good morning!",
+   "translation": "Bom dia!",
+   "rule": "Até o meio-dia."
+  },
+  {
+   "id": "en-w01-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Good morning!”?",
+   "options": [
+    "Como vai você?",
+    "Estou bem, obrigado.",
+    "Bom dia!"
+   ],
+   "answer": 2,
+   "explanation": "Até o meio-dia.",
+   "why": [
+    "“Como vai você?” se diz “How are you?”.",
+    "“Estou bem, obrigado.” se diz “I'm fine, thanks.”.",
+    ""
+   ],
+   "example": {
+    "text": "Good morning!",
+    "translation": "Bom dia!"
+   },
+   "more": {
+    "text": "Good morning! How are you?",
+    "translation": "Bom dia! Como vai?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "How are you?",
+   "translation": "Como vai você?",
+   "rule": "Pergunta pronta: decore inteira."
+  },
+  {
+   "id": "en-w01-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Como vai você?”",
+   "tokens": [
+    "How",
+    "are",
+    "you"
+   ],
+   "answer": "How are you",
+   "explanation": "Pergunta pronta: decore inteira.",
+   "example": {
+    "text": "How are you?",
+    "translation": "Como vai você?"
+   },
+   "more": {
+    "text": "Good morning! How are you?",
+    "translation": "Bom dia! Como vai?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm fine, thanks.",
+   "translation": "Estou bem, obrigado.",
+   "rule": "Sou e estou são iguais: I'm."
+  },
+  {
+   "id": "en-w01-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I'm fine, thanks.”?",
+   "options": [
+    "Boa noite, até amanhã!",
+    "Eu não sou daqui.",
+    "Estou bem, obrigado."
+   ],
+   "answer": 2,
+   "explanation": "Sou e estou são iguais: I'm.",
+   "why": [
+    "“Boa noite, até amanhã!” se diz “Good night!”.",
+    "“Eu não sou daqui.” se diz “I'm not from here.”.",
+    ""
+   ],
+   "example": {
+    "text": "I'm fine, thanks.",
+    "translation": "Estou bem, obrigado."
+   },
+   "more": {
+    "text": "I'm fine, thanks. And you?",
+    "translation": "Bem, obrigado. E você?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Good night!",
+   "translation": "Boa noite, até amanhã!",
+   "rule": "Para chegar à noite, diga Good evening."
+  },
+  {
+   "id": "en-w01-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Boa noite, até amanhã!”",
+   "tokens": [
+    "Good",
+    "night"
+   ],
+   "answer": "Good night",
+   "explanation": "Para chegar à noite, diga Good evening.",
+   "example": {
+    "text": "Good night!",
+    "translation": "Boa noite, até amanhã!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm not from here.",
+   "translation": "Eu não sou daqui.",
+   "rule": "Não vem depois de am.",
+   "avoid": {
+    "wrong": "I not am from here.",
+    "right": "I'm not from here."
+   }
+  },
+  {
+   "id": "en-w01-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I'm not from here.",
+    "I not am from here."
+   ],
+   "answer": 0,
+   "explanation": "Não vem depois de am.",
+   "example": {
+    "text": "I'm not from here.",
+    "translation": "Eu não sou daqui."
+   }
+  },
+  {
+   "id": "en-w01-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Good ___! (Boa noite, até amanhã!)",
+   "answers": [
+    "night"
+   ],
+   "explanation": "Para chegar à noite, diga Good evening.",
+   "example": {
+    "text": "Good night!",
+    "translation": "Boa noite, até amanhã!"
+   }
+  },
+  {
+   "id": "en-w01-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Good ___! (Bom dia!)",
+   "answers": [
+    "morning"
+   ],
+   "explanation": "Até o meio-dia.",
+   "example": {
+    "text": "Good morning!",
+    "translation": "Bom dia!"
+   },
+   "more": {
+    "text": "Good morning! How are you?",
+    "translation": "Bom dia! Como vai?"
+   }
+  },
+  {
+   "id": "en-w01-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm ___ from here. (Eu não sou daqui.)",
+   "answers": [
+    "not"
+   ],
+   "explanation": "Não vem depois de am.",
+   "example": {
+    "text": "I'm not from here.",
+    "translation": "Eu não sou daqui."
+   }
+  },
+  {
+   "id": "en-w01-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Como vai você?",
+   "instruction": "Escreva em inglês. Use: are",
+   "answers": [
+    "How are you?"
+   ],
+   "explanation": "Pergunta pronta: decore inteira.",
+   "example": {
+    "text": "How are you?",
+    "translation": "Como vai você?"
+   },
+   "more": {
+    "text": "Good morning! How are you?",
+    "translation": "Bom dia! Como vai?"
+   }
+  },
+  {
+   "id": "en-w01-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I'm fine, thanks.",
+   "answers": [
+    "I'm fine, thanks.",
+    "I am fine, thanks."
+   ],
+   "explanation": "Estou bem, obrigado.",
+   "lang": "en",
+   "example": {
+    "text": "I'm fine, thanks.",
+    "translation": "Estou bem, obrigado."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Good morning! How are you?",
+     "translation": "Bom dia! Como vai?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "I'm fine, thanks. And you?",
+     "translation": "Bem, obrigado. E você?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "I'm fine too.",
+     "translation": "Estou bem também."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Have a nice day!",
+     "translation": "Tenha um bom dia!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w01-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Cumprimente alguém de manhã e responda como você está.",
+  "model": "Good morning! How are you? I'm fine, thanks.",
+  "checklist": [
+   "Disse Good morning",
+   "Perguntei How are you",
+   "Respondi com I'm fine"
+  ]
+ },
+ "vocabulary": []
+}

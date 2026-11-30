@@ -1,0 +1,292 @@
+{
+ "id": "de-w13-a4",
+ "weekId": "de-w13",
+ "language": "de",
+ "title": "Pode, não pode, deve",
+ "objective": "Falar de regras.",
+ "steps": [
+  {
+   "id": "de-w13-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ele lava as mãos.”",
+   "tokens": [
+    "Er",
+    "wäscht",
+    "sich",
+    "die",
+    "Hände"
+   ],
+   "answer": "Er wäscht sich die Hände",
+   "explanation": "Er wäscht sich die Hände. = Ele lava as mãos.",
+   "example": {
+    "text": "Er wäscht sich die Hände.",
+    "translation": "Ele lava as mãos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Hier darf man nicht parken.",
+   "translation": "Aqui não é permitido estacionar.",
+   "rule": "Man = a gente, qualquer um."
+  },
+  {
+   "id": "de-w13-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Hier darf man nicht parken.”?",
+   "options": [
+    "O médico disse para você beber mais.",
+    "O senhor não precisa pagar.",
+    "Aqui não é permitido estacionar."
+   ],
+   "answer": 2,
+   "explanation": "Man = a gente, qualquer um.",
+   "why": [
+    "“O médico disse para você beber mais.” se diz “Du sollst mehr trinken, sagt der Arzt.”.",
+    "“O senhor não precisa pagar.” se diz “Sie müssen nicht bezahlen.”.",
+    ""
+   ],
+   "example": {
+    "text": "Hier darf man nicht parken.",
+    "translation": "Aqui não é permitido estacionar."
+   },
+   "more": {
+    "text": "Darf ich das Fenster öffnen?",
+    "translation": "Posso abrir a janela?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Du sollst mehr trinken, sagt der Arzt.",
+   "translation": "O médico disse para você beber mais.",
+   "rule": "Sollen = alguém mandou ou recomendou."
+  },
+  {
+   "id": "de-w13-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O médico disse para você beber mais.”",
+   "tokens": [
+    "Du",
+    "sollst",
+    "mehr",
+    "trinken",
+    "sagt",
+    "der",
+    "Arzt"
+   ],
+   "answer": "Du sollst mehr trinken sagt der Arzt",
+   "explanation": "Sollen = alguém mandou ou recomendou.",
+   "example": {
+    "text": "Du sollst mehr trinken, sagt der Arzt.",
+    "translation": "O médico disse para você beber mais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie müssen nicht bezahlen.",
+   "translation": "O senhor não precisa pagar.",
+   "rule": "Muss nicht = não precisa. Proibido = darf nicht.",
+   "avoid": {
+    "wrong": "Hier man darf nicht parken.",
+    "right": "Hier darf man nicht parken."
+   }
+  },
+  {
+   "id": "de-w13-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Hier man darf nicht parken.",
+    "Hier darf man nicht parken."
+   ],
+   "answer": 1,
+   "explanation": "Muss nicht = não precisa. Proibido = darf nicht.",
+   "example": {
+    "text": "Sie müssen nicht bezahlen.",
+    "translation": "O senhor não precisa pagar."
+   },
+   "more": {
+    "text": "Nein, das müssen Sie nicht.",
+    "translation": "Não precisa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Darf ich das Fenster öffnen?",
+   "translation": "Posso abrir a janela?",
+   "rule": "Pedir permissão: Darf ich…?"
+  },
+  {
+   "id": "de-w13-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Posso abrir a janela?”",
+   "tokens": [
+    "Darf",
+    "ich",
+    "das",
+    "Fenster",
+    "öffnen"
+   ],
+   "answer": "Darf ich das Fenster öffnen",
+   "explanation": "Pedir permissão: Darf ich…?",
+   "example": {
+    "text": "Darf ich das Fenster öffnen?",
+    "translation": "Posso abrir a janela?"
+   },
+   "more": {
+    "text": "Hier darf man nicht parken.",
+    "translation": "Aqui não é permitido estacionar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Man sollte früh buchen.",
+   "translation": "Convém reservar cedo.",
+   "rule": "Sollte = deveria."
+  },
+  {
+   "id": "de-w13-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Man sollte früh buchen.”?",
+   "options": [
+    "Aqui não é permitido estacionar.",
+    "O médico disse para você beber mais.",
+    "Convém reservar cedo."
+   ],
+   "answer": 2,
+   "explanation": "Sollte = deveria.",
+   "why": [
+    "“Aqui não é permitido estacionar.” se diz “Hier darf man nicht parken.”.",
+    "“O médico disse para você beber mais.” se diz “Du sollst mehr trinken, sagt der Arzt.”.",
+    ""
+   ],
+   "example": {
+    "text": "Man sollte früh buchen.",
+    "translation": "Convém reservar cedo."
+   }
+  },
+  {
+   "id": "de-w13-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ ich das Fenster öffnen? (Posso abrir a janela?)",
+   "answers": [
+    "Darf"
+   ],
+   "explanation": "Pedir permissão: Darf ich…?",
+   "example": {
+    "text": "Darf ich das Fenster öffnen?",
+    "translation": "Posso abrir a janela?"
+   },
+   "more": {
+    "text": "Hier darf man nicht parken.",
+    "translation": "Aqui não é permitido estacionar."
+   }
+  },
+  {
+   "id": "de-w13-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Hier ___ man nicht parken. (Aqui não é permitido estacionar.)",
+   "answers": [
+    "darf"
+   ],
+   "explanation": "Man = a gente, qualquer um.",
+   "example": {
+    "text": "Hier darf man nicht parken.",
+    "translation": "Aqui não é permitido estacionar."
+   },
+   "more": {
+    "text": "Darf ich das Fenster öffnen?",
+    "translation": "Posso abrir a janela?"
+   }
+  },
+  {
+   "id": "de-w13-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Man ___ früh buchen. (Convém reservar cedo.)",
+   "answers": [
+    "sollte"
+   ],
+   "explanation": "Sollte = deveria.",
+   "example": {
+    "text": "Man sollte früh buchen.",
+    "translation": "Convém reservar cedo."
+   }
+  },
+  {
+   "id": "de-w13-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "O médico disse para você beber mais.",
+   "instruction": "Escreva em alemão. Use: sollst",
+   "answers": [
+    "Du sollst mehr trinken, sagt der Arzt."
+   ],
+   "explanation": "Sollen = alguém mandou ou recomendou.",
+   "example": {
+    "text": "Du sollst mehr trinken, sagt der Arzt.",
+    "translation": "O médico disse para você beber mais."
+   }
+  },
+  {
+   "id": "de-w13-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sie müssen nicht bezahlen.",
+   "answers": [
+    "Sie müssen nicht bezahlen."
+   ],
+   "explanation": "O senhor não precisa pagar.",
+   "lang": "de",
+   "example": {
+    "text": "Sie müssen nicht bezahlen.",
+    "translation": "O senhor não precisa pagar."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Darf man hier fotografieren?",
+     "translation": "Pode fotografar aqui?"
+    },
+    {
+     "speaker": "Mann",
+     "text": "Nein, das ist verboten.",
+     "translation": "Não, é proibido."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Muss ich die Tasche abgeben?",
+     "translation": "Preciso entregar a bolsa?"
+    },
+    {
+     "speaker": "Mann",
+     "text": "Nein, das müssen Sie nicht.",
+     "translation": "Não precisa."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w13-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 3 regras do seu trabalho ou escola.",
+  "model": "Man darf nicht rauchen. Man muss früh kommen. Man muss keine Uniform tragen.",
+  "checklist": [
+   "Usei darf nicht",
+   "Usei muss",
+   "Usei man"
+  ]
+ },
+ "vocabulary": []
+}

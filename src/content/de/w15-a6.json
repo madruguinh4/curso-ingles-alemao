@@ -1,0 +1,321 @@
+{
+ "id": "de-w15-a6",
+ "weekId": "de-w15",
+ "language": "de",
+ "title": "Quando: als ou wenn?",
+ "objective": "Situar fatos no tempo.",
+ "steps": [
+  {
+   "id": "de-w15-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu tinha esquecido meu passaporte.”",
+   "tokens": [
+    "Ich",
+    "hatte",
+    "meinen",
+    "Pass",
+    "vergessen"
+   ],
+   "answer": "Ich hatte meinen Pass vergessen",
+   "explanation": "Ich hatte meinen Pass vergessen. = Eu tinha esquecido meu passaporte.",
+   "example": {
+    "text": "Ich hatte meinen Pass vergessen.",
+    "translation": "Eu tinha esquecido meu passaporte."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Als ich klein war, wohnte ich in Bonn.",
+   "translation": "Quando eu era pequeno, morava em Bonn.",
+   "rule": "Uma vez ou uma época no passado: als.",
+   "avoid": {
+    "wrong": "Wenn ich klein war",
+    "right": "Als ich klein war"
+   }
+  },
+  {
+   "id": "de-w15-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Wenn ich klein war",
+    "Als ich klein war"
+   ],
+   "answer": 1,
+   "explanation": "Uma vez ou uma época no passado: als.",
+   "example": {
+    "text": "Als ich klein war, wohnte ich in Bonn.",
+    "translation": "Quando eu era pequeno, morava em Bonn."
+   },
+   "more": {
+    "text": "Ich trinke lieber Tee als Kaffee.",
+    "translation": "Prefiro chá a café."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Immer wenn es regnete, lasen wir.",
+   "translation": "Sempre que chovia, nós líamos.",
+   "rule": "Repetido: wenn."
+  },
+  {
+   "id": "de-w15-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sempre que chovia, nós líamos.”",
+   "tokens": [
+    "Immer",
+    "wenn",
+    "es",
+    "regnete",
+    "lasen",
+    "wir"
+   ],
+   "answer": "Immer wenn es regnete lasen wir",
+   "explanation": "Repetido: wenn.",
+   "example": {
+    "text": "Immer wenn es regnete, lasen wir.",
+    "translation": "Sempre que chovia, nós líamos."
+   },
+   "more": {
+    "text": "Was machst du, wenn der Bus nicht kommt?",
+    "translation": "O que você faz se o ônibus não vier?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Plötzlich ging das Licht aus.",
+   "translation": "De repente a luz apagou.",
+   "rule": "Depois de plötzlich vem logo o verbo."
+  },
+  {
+   "id": "de-w15-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Plötzlich ging das Licht aus.”?",
+   "options": [
+    "Assim que me viu, ele fugiu.",
+    "De repente a luz apagou.",
+    "Por sorte, nada aconteceu."
+   ],
+   "answer": 1,
+   "explanation": "Depois de plötzlich vem logo o verbo.",
+   "why": [
+    "“Assim que me viu, ele fugiu.” se diz “Sobald er mich sah, lief er weg.”.",
+    "",
+    "“Por sorte, nada aconteceu.” se diz “Zum Glück ist nichts passiert.”."
+   ],
+   "example": {
+    "text": "Plötzlich ging das Licht aus.",
+    "translation": "De repente a luz apagou."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sobald er mich sah, lief er weg.",
+   "translation": "Assim que me viu, ele fugiu.",
+   "rule": "Sobald = assim que."
+  },
+  {
+   "id": "de-w15-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Assim que me viu, ele fugiu.”",
+   "tokens": [
+    "Sobald",
+    "er",
+    "mich",
+    "sah",
+    "lief",
+    "er",
+    "weg"
+   ],
+   "answer": "Sobald er mich sah lief er weg",
+   "explanation": "Sobald = assim que.",
+   "example": {
+    "text": "Sobald er mich sah, lief er weg.",
+    "translation": "Assim que me viu, ele fugiu."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Zum Glück ist nichts passiert.",
+   "translation": "Por sorte, nada aconteceu.",
+   "rule": "Zum Glück = por sorte."
+  },
+  {
+   "id": "de-w15-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Zum Glück ist nichts passiert.”?",
+   "options": [
+    "Quando eu era pequeno, morava em Bonn.",
+    "Sempre que chovia, nós líamos.",
+    "Por sorte, nada aconteceu."
+   ],
+   "answer": 2,
+   "explanation": "Zum Glück = por sorte.",
+   "why": [
+    "“Quando eu era pequeno, morava em Bonn.” se diz “Als ich klein war, wohnte ich in Bonn.”.",
+    "“Sempre que chovia, nós líamos.” se diz “Immer wenn es regnete, lasen wir.”.",
+    ""
+   ],
+   "example": {
+    "text": "Zum Glück ist nichts passiert.",
+    "translation": "Por sorte, nada aconteceu."
+   }
+  },
+  {
+   "id": "de-w15-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ er mich sah, lief er weg. (Assim que me viu, ele fugiu.)",
+   "answers": [
+    "Sobald"
+   ],
+   "explanation": "Sobald = assim que.",
+   "example": {
+    "text": "Sobald er mich sah, lief er weg.",
+    "translation": "Assim que me viu, ele fugiu."
+   }
+  },
+  {
+   "id": "de-w15-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ ich klein war, wohnte ich in Bonn. (Quando eu era pequeno, morava em Bonn.)",
+   "answers": [
+    "Als"
+   ],
+   "explanation": "Uma vez ou uma época no passado: als.",
+   "example": {
+    "text": "Als ich klein war, wohnte ich in Bonn.",
+    "translation": "Quando eu era pequeno, morava em Bonn."
+   },
+   "more": {
+    "text": "Ich trinke lieber Tee als Kaffee.",
+    "translation": "Prefiro chá a café."
+   }
+  },
+  {
+   "id": "de-w15-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Zum ___ ist nichts passiert. (Por sorte, nada aconteceu.)",
+   "answers": [
+    "Glück"
+   ],
+   "explanation": "Zum Glück = por sorte.",
+   "example": {
+    "text": "Zum Glück ist nichts passiert.",
+    "translation": "Por sorte, nada aconteceu."
+   }
+  },
+  {
+   "id": "de-w15-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Sempre que chovia, nós líamos.",
+   "instruction": "Escreva em alemão. Use: wenn",
+   "answers": [
+    "Immer wenn es regnete, lasen wir."
+   ],
+   "explanation": "Repetido: wenn.",
+   "example": {
+    "text": "Immer wenn es regnete, lasen wir.",
+    "translation": "Sempre que chovia, nós líamos."
+   },
+   "more": {
+    "text": "Was machst du, wenn der Bus nicht kommt?",
+    "translation": "O que você faz se o ônibus não vier?"
+   }
+  },
+  {
+   "id": "de-w15-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Plötzlich ging das Licht aus.",
+   "answers": [
+    "Plötzlich ging das Licht aus."
+   ],
+   "explanation": "De repente a luz apagou.",
+   "lang": "de",
+   "example": {
+    "text": "Plötzlich ging das Licht aus.",
+    "translation": "De repente a luz apagou."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Der Nachtbus",
+   "sentences": [
+    {
+     "text": "Als ich letzte Woche mit dem Nachtbus nach Hause fuhr, hielt der Fahrer plötzlich an.",
+     "translation": "Quando eu voltava para casa no ônibus noturno na semana passada, o motorista parou de repente."
+    },
+    {
+     "text": "Ein Baum war auf die Straße gefallen.",
+     "translation": "Uma árvore tinha caído na estrada."
+    },
+    {
+     "text": "Wir waren schon fünf Stunden unterwegs und alle waren müde.",
+     "translation": "Já estávamos na estrada havia cinco horas e todos estavam cansados."
+    },
+    {
+     "text": "Einige Fahrgäste stiegen aus und versuchten, den Baum zu bewegen, aber er war zu schwer.",
+     "translation": "Alguns passageiros desceram e tentaram mover a árvore, mas era pesada demais."
+    },
+    {
+     "text": "Zum Glück kam ein Bauer, der in der Nähe wohnte, mit seinem Traktor.",
+     "translation": "Por sorte, um fazendeiro que morava perto veio com seu trator."
+    },
+    {
+     "text": "Sobald die Straße frei war, klatschten alle.",
+     "translation": "Assim que a estrada ficou livre, todos aplaudiram."
+    },
+    {
+     "text": "Niemand beschwerte sich über die Verspätung.",
+     "translation": "Ninguém reclamou do atraso."
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como o problema se resolveu?",
+   "options": [
+    "Os passageiros moveram a árvore",
+    "Um fazendeiro trouxe um trator",
+    "O motorista deu a volta"
+   ],
+   "answer": 1,
+   "explanation": "Um fazendeiro trouxe um trator.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Zum Glück kam ein Bauer, der in der Nähe wohnte, mit seinem Traktor.",
+    "translation": "Por sorte, um fazendeiro que morava perto veio com seu trator."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w15-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva uma história de 5 frases com uma surpresa.",
+  "model": "Als ich nach Hause ging, hörte ich etwas. Ich hatte Angst. Plötzlich sah ich einen Hund. Er lief weg. Zum Glück ist nichts passiert.",
+  "checklist": [
+   "Usei als",
+   "Usei plötzlich",
+   "Usei zum Glück",
+   "Escrevi 5 frases"
+  ]
+ },
+ "vocabulary": []
+}

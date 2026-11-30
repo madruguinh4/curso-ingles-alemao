@@ -1,6 +1,6 @@
 # Curso de Inglês e Alemão — PWA
 
-Curso de **um ano (52 semanas)** de inglês e alemão para falantes de português brasileiro, como **app web instalável (PWA)**: roda em Android e iPhone, funciona offline, sem conta e sem servidor. O aluno estuda **um idioma por vez**, no ritmo dele; o app registra os dias de estudo e, no fim, exporta um kit para continuar sozinho.
+Curso **de A1 a B1 (20 unidades por idioma)** de inglês e alemão para falantes de português brasileiro, como **app web instalável (PWA)**: roda em Android e iPhone, funciona offline, sem conta e sem servidor. O aluno estuda **um idioma por vez**, no ritmo dele; o app registra os dias de estudo e, no fim, exporta um kit para continuar sozinho.
 
 **No ar:** https://madruguinh4.github.io/curso-ingles-alemao/ — publicado automaticamente a cada push na `main` (GitHub Actions → Pages).
 
@@ -65,10 +65,10 @@ Segredos do repositório: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE
 | Área | Situação |
 |---|---|
 | Entrada sem cadastro: a primeira tela só pergunta o idioma; nome, voz e lembretes são opcionais em Configurações | **Implementado** |
-| Mapa curricular de 52 semanas × 2 idiomas (A1 semanas 1–13, A2 14–35, B1 36–52) | **Implementado** (`src/content/curriculum.ts`) |
-| Aulas em telas curtas (aprender → exercício, diálogo no fim, produção) | **Implementado**; conteúdo real: **semana 1 de cada idioma (3 aulas cada)** |
-| Semanas 2–52 | **Mapeadas, aulas em produção** — o app mostra isso |
-| 6 tipos de exercício; revisão espaçada (FSRS); verificação semanal | **Implementado** |
+| 20 unidades × 2 idiomas (A1 8, A2 6, B1 6) | **Implementado** (`src/content/units.json`) |
+| Aulas em telas curtas (aprender → exercício, diálogo no fim, produção) | **Implementado**; **240 aulas curtas** (120 por idioma: palavras e uso, alternadas) |
+| Recuperação de aulas anteriores, erro que volta no fim, cartões de escrever e completar | **Implementado** |
+| 6 tipos de exercício; revisão espaçada (FSRS); verificação por unidade | **Implementado** |
 | Dias de estudo (calendário, sequência, total) | **Implementado** |
 | Progresso por habilidade, objetivos demonstrados, recuperação sugerida | **Implementado** |
 | Biblioteca (vocabulário e regras) | **Implementado** |
@@ -77,7 +77,7 @@ Segredos do repositório: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE
 | Lembretes diários por push (3 avisos escalonados) | **Implementado** — Supabase + GitHub Actions |
 | Tutor de IA, reconhecimento de voz, login/sync, áudio para download | **Não implementado** — o app informa onde faria diferença |
 
-**O que exige produção pedagógica:** ~300 aulas (semanas 2–52 × 2 idiomas) no formato de `src/content/en/w01-l1.json`. Cada aula nova é validada automaticamente (Zod + testes de conteúdo): formato, ids únicos, artigo+plural em substantivos alemães, aula começando por um cartão "aprender", sem marcações de jargão.
+**Fonte das aulas:** tudo é escrito em `scripts/course/*.txt` e geradas com `node scripts/build-course.mjs` (não edite o JSON delas à mão). Conferência de vocabulário: CEFR-J Wordlist 1.5 e FrequencyWords (CC BY-SA 4.0). Frases dos ditados: Tatoeba (CC BY 2.0 FR). As aulas ainda não foram revisadas por falantes nativos.
 
 ## Adicionar uma aula
 
@@ -89,3 +89,7 @@ Segredos do repositório: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE
 
    Regras: começar com `learn`, ≥3 cartões com `rule`, ≥5 exercícios com ≥3 tipos e ≥2 habilidades, 1 ditado, produção `free` com 3 itens, ≥8 vocabulários (alemão: `noun`, `article`, `plural`).
 3. `npm test`. A aula entra automaticamente no início, na trilha e nos cartões.
+
+**Regra das palavras:** nenhuma palavra é usada antes de ser ensinada. As que não estão em linhas `w` ficam em `scripts/course/glossary-{en,de}.txt`; se faltar alguma, o gerador para e não grava nada, e `tests/words.test.ts` confere tela a tela.
+
+**Erros:** o aviso compara a resposta com o certo (`src/lib/why.ts`), diz o motivo e mostra exemplo. A correção é sempre no fim da lição: o erro volta até acertar (ou "Seguir assim mesmo").

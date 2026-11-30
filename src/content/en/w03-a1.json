@@ -1,0 +1,336 @@
+{
+ "id": "en-w03-a1",
+ "weekId": "en-w03",
+ "language": "en",
+ "title": "Palavras: Minha família",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w03-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Meu nome é Ana.”",
+   "tokens": [
+    "My",
+    "name",
+    "is",
+    "Ana"
+   ],
+   "answer": "My name is Ana",
+   "explanation": "My name is Ana. = Meu nome é Ana.",
+   "example": {
+    "text": "My name is Ana.",
+    "translation": "Meu nome é Ana."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "mother",
+     "translation": "mãe"
+    },
+    {
+     "term": "have",
+     "translation": "ter"
+    },
+    {
+     "term": "sister",
+     "translation": "irmã"
+    },
+    {
+     "term": "has",
+     "translation": "tem (ele, ela)"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "mother",
+     "translation": "mãe"
+    },
+    {
+     "term": "have",
+     "translation": "ter"
+    },
+    {
+     "term": "sister",
+     "translation": "irmã"
+    },
+    {
+     "term": "has",
+     "translation": "tem (ele, ela)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "This is my mother.",
+    "translation": "Esta é a minha mãe."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "son",
+     "translation": "filho"
+    },
+    {
+     "term": "his",
+     "translation": "dele"
+    },
+    {
+     "term": "her",
+     "translation": "dela"
+    },
+    {
+     "term": "name",
+     "translation": "nome"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "son",
+     "translation": "filho"
+    },
+    {
+     "term": "his",
+     "translation": "dele"
+    },
+    {
+     "term": "her",
+     "translation": "dela"
+    },
+    {
+     "term": "name",
+     "translation": "nome"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "She has a son.",
+    "translation": "Ela tem um filho."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "this",
+     "translation": "este, isto"
+    },
+    {
+     "term": "sisters",
+     "translation": "irmãs"
+    },
+    {
+     "term": "to",
+     "translation": "para, a"
+    },
+    {
+     "term": "meet",
+     "translation": "conhecer, encontrar"
+    },
+    {
+     "term": "yes",
+     "translation": "sim"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "this",
+     "translation": "este, isto"
+    },
+    {
+     "term": "sisters",
+     "translation": "irmãs"
+    },
+    {
+     "term": "to",
+     "translation": "para, a"
+    },
+    {
+     "term": "meet",
+     "translation": "conhecer, encontrar"
+    },
+    {
+     "term": "yes",
+     "translation": "sim"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "This is my mother.",
+    "translation": "Esta é a minha mãe."
+   }
+  },
+  {
+   "id": "en-w03-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “mãe”?",
+   "options": [
+    "have",
+    "mother",
+    "sister"
+   ],
+   "answer": 1,
+   "explanation": "mother = mãe",
+   "why": [
+    "“have” quer dizer “ter”.",
+    "",
+    "“sister” quer dizer “irmã”."
+   ],
+   "example": {
+    "text": "This is my mother.",
+    "translation": "Esta é a minha mãe."
+   }
+  },
+  {
+   "id": "en-w03-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “irmã”?",
+   "options": [
+    "has",
+    "sister",
+    "son"
+   ],
+   "answer": 1,
+   "explanation": "sister = irmã",
+   "why": [
+    "“has” quer dizer “tem (ele, ela)”.",
+    "",
+    "“son” quer dizer “filho”."
+   ],
+   "example": {
+    "text": "I have two sisters.",
+    "translation": "Eu tenho duas irmãs."
+   }
+  },
+  {
+   "id": "en-w03-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “filho”?",
+   "options": [
+    "his",
+    "son",
+    "her"
+   ],
+   "answer": 1,
+   "explanation": "son = filho",
+   "why": [
+    "“his” quer dizer “dele”.",
+    "",
+    "“her” quer dizer “dela”."
+   ],
+   "example": {
+    "text": "She has a son.",
+    "translation": "Ela tem um filho."
+   }
+  },
+  {
+   "id": "en-w03-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "have",
+   "answers": [
+    "have"
+   ],
+   "explanation": "ter",
+   "lang": "en",
+   "example": {
+    "text": "I have two sisters.",
+    "translation": "Eu tenho duas irmãs."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w03-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "mother\nhave\nsister\nhas\nson\nhis\nher\nname",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w03-a1-v1",
+   "term": "mother",
+   "translation": "mãe",
+   "example": "This is my mother.",
+   "exampleTranslation": "Esta é a minha mãe."
+  },
+  {
+   "id": "en-w03-a1-v2",
+   "term": "have",
+   "translation": "ter",
+   "example": "I have two sisters.",
+   "exampleTranslation": "Eu tenho duas irmãs."
+  },
+  {
+   "id": "en-w03-a1-v3",
+   "term": "sister",
+   "translation": "irmã",
+   "example": "I have two sisters.",
+   "exampleTranslation": "Eu tenho duas irmãs."
+  },
+  {
+   "id": "en-w03-a1-v4",
+   "term": "has",
+   "translation": "tem (ele, ela)",
+   "example": "She has a son.",
+   "exampleTranslation": "Ela tem um filho."
+  },
+  {
+   "id": "en-w03-a1-v5",
+   "term": "son",
+   "translation": "filho",
+   "example": "She has a son.",
+   "exampleTranslation": "Ela tem um filho."
+  },
+  {
+   "id": "en-w03-a1-v6",
+   "term": "his",
+   "translation": "dele",
+   "example": "His name is Leo.",
+   "exampleTranslation": "O nome dele é Leo."
+  },
+  {
+   "id": "en-w03-a1-v7",
+   "term": "her",
+   "translation": "dela",
+   "example": "Her name is Julia.",
+   "exampleTranslation": "O nome dela é Julia."
+  },
+  {
+   "id": "en-w03-a1-v8",
+   "term": "name",
+   "translation": "nome",
+   "example": "His name is Leo.",
+   "exampleTranslation": "O nome dele é Leo."
+  }
+ ]
+}

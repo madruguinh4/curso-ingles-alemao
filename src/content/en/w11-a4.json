@@ -1,0 +1,289 @@
+{
+ "id": "en-w11-a4",
+ "weekId": "en-w11",
+ "language": "en",
+ "title": "Já está marcado",
+ "objective": "Falar de compromissos combinados.",
+ "steps": [
+  {
+   "id": "en-w11-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Não vou contar a ninguém.”",
+   "tokens": [
+    "I",
+    "won't",
+    "tell",
+    "anyone"
+   ],
+   "answer": "I won't tell anyone",
+   "explanation": "I won't tell anyone. = Não vou contar a ninguém.",
+   "example": {
+    "text": "I won't tell anyone.",
+    "translation": "Não vou contar a ninguém."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm meeting Ana at six.",
+   "translation": "Vou encontrar a Ana às seis.",
+   "rule": "Já marcado: am, is ou are + -ing."
+  },
+  {
+   "id": "en-w11-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I'm meeting Ana at six.”?",
+   "options": [
+    "Vamos voar para Roma na segunda.",
+    "Você vai fazer alguma coisa hoje à noite?",
+    "Vou encontrar a Ana às seis."
+   ],
+   "answer": 2,
+   "explanation": "Já marcado: am, is ou are + -ing.",
+   "why": [
+    "“Vamos voar para Roma na segunda.” se diz “We're flying to Rome on Monday.”.",
+    "“Você vai fazer alguma coisa hoje à noite?” se diz “Are you doing anything tonight?”.",
+    ""
+   ],
+   "example": {
+    "text": "I'm meeting Ana at six.",
+    "translation": "Vou encontrar a Ana às seis."
+   },
+   "more": {
+    "text": "Yes, I'm meeting Julia.",
+    "translation": "Vou encontrar a Julia."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We're flying to Rome on Monday.",
+   "translation": "Vamos voar para Roma na segunda.",
+   "rule": "Vale para o futuro quando tem data.",
+   "avoid": {
+    "wrong": "We flying to Rome",
+    "right": "We're flying to Rome"
+   }
+  },
+  {
+   "id": "en-w11-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "We're flying to Rome",
+    "We flying to Rome"
+   ],
+   "answer": 0,
+   "explanation": "Vale para o futuro quando tem data.",
+   "example": {
+    "text": "We're flying to Rome on Monday.",
+    "translation": "Vamos voar para Roma na segunda."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Are you doing anything tonight?",
+   "translation": "Você vai fazer alguma coisa hoje à noite?",
+   "rule": "Em pergunta, anything."
+  },
+  {
+   "id": "en-w11-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Are you doing anything tonight?”?",
+   "options": [
+    "Ela não vem jantar.",
+    "Vamos nos encontrar em frente ao cinema.",
+    "Você vai fazer alguma coisa hoje à noite?"
+   ],
+   "answer": 2,
+   "explanation": "Em pergunta, anything.",
+   "why": [
+    "“Ela não vem jantar.” se diz “She isn't coming to dinner.”.",
+    "“Vamos nos encontrar em frente ao cinema.” se diz “Let's meet outside the cinema.”.",
+    ""
+   ],
+   "example": {
+    "text": "Are you doing anything tonight?",
+    "translation": "Você vai fazer alguma coisa hoje à noite?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She isn't coming to dinner.",
+   "translation": "Ela não vem jantar.",
+   "rule": "Negue com isn't."
+  },
+  {
+   "id": "en-w11-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela não vem jantar.”",
+   "tokens": [
+    "She",
+    "isn't",
+    "coming",
+    "to",
+    "dinner"
+   ],
+   "answer": "She isn't coming to dinner",
+   "explanation": "Negue com isn't.",
+   "example": {
+    "text": "She isn't coming to dinner.",
+    "translation": "Ela não vem jantar."
+   },
+   "more": {
+    "text": "It isn't as hard as I thought.",
+    "translation": "Não é tão difícil quanto eu pensava."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Let's meet outside the cinema.",
+   "translation": "Vamos nos encontrar em frente ao cinema.",
+   "rule": "Outside = do lado de fora."
+  },
+  {
+   "id": "en-w11-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Let's meet outside the cinema.”?",
+   "options": [
+    "Vou encontrar a Ana às seis.",
+    "Vamos voar para Roma na segunda.",
+    "Vamos nos encontrar em frente ao cinema."
+   ],
+   "answer": 2,
+   "explanation": "Outside = do lado de fora.",
+   "why": [
+    "“Vou encontrar a Ana às seis.” se diz “I'm meeting Ana at six.”.",
+    "“Vamos voar para Roma na segunda.” se diz “We're flying to Rome on Monday.”.",
+    ""
+   ],
+   "example": {
+    "text": "Let's meet outside the cinema.",
+    "translation": "Vamos nos encontrar em frente ao cinema."
+   }
+  },
+  {
+   "id": "en-w11-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She ___ coming to dinner. (Ela não vem jantar.)",
+   "answers": [
+    "isn't"
+   ],
+   "explanation": "Negue com isn't.",
+   "example": {
+    "text": "She isn't coming to dinner.",
+    "translation": "Ela não vem jantar."
+   },
+   "more": {
+    "text": "It isn't as hard as I thought.",
+    "translation": "Não é tão difícil quanto eu pensava."
+   }
+  },
+  {
+   "id": "en-w11-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm ___ Ana at six. (Vou encontrar a Ana às seis.)",
+   "answers": [
+    "meeting"
+   ],
+   "explanation": "Já marcado: am, is ou are + -ing.",
+   "example": {
+    "text": "I'm meeting Ana at six.",
+    "translation": "Vou encontrar a Ana às seis."
+   },
+   "more": {
+    "text": "Yes, I'm meeting Julia.",
+    "translation": "Vou encontrar a Julia."
+   }
+  },
+  {
+   "id": "en-w11-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Let's meet ___ the cinema. (Vamos nos encontrar em frente ao cinema.)",
+   "answers": [
+    "outside"
+   ],
+   "explanation": "Outside = do lado de fora.",
+   "example": {
+    "text": "Let's meet outside the cinema.",
+    "translation": "Vamos nos encontrar em frente ao cinema."
+   }
+  },
+  {
+   "id": "en-w11-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Vamos voar para Roma na segunda.",
+   "instruction": "Escreva em inglês. Use: flying",
+   "answers": [
+    "We're flying to Rome on Monday.",
+    "We are flying to Rome on Monday."
+   ],
+   "explanation": "Vale para o futuro quando tem data.",
+   "example": {
+    "text": "We're flying to Rome on Monday.",
+    "translation": "Vamos voar para Roma na segunda."
+   }
+  },
+  {
+   "id": "en-w11-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Are you doing anything tonight?",
+   "answers": [
+    "Are you doing anything tonight?"
+   ],
+   "explanation": "Você vai fazer alguma coisa hoje à noite?",
+   "lang": "en",
+   "example": {
+    "text": "Are you doing anything tonight?",
+    "translation": "Você vai fazer alguma coisa hoje à noite?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Are you doing anything tonight?",
+     "translation": "Vai fazer algo hoje à noite?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Yes, I'm meeting Julia.",
+     "translation": "Vou encontrar a Julia."
+    },
+    {
+     "speaker": "Tom",
+     "text": "And tomorrow?",
+     "translation": "E amanhã?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "I'm free. Let's have dinner!",
+     "translation": "Estou livre. Vamos jantar!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w11-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte 3 compromissos da sua semana.",
+  "model": "I'm meeting Leo on Monday. I'm working on Friday. I'm not doing anything on Sunday.",
+  "checklist": [
+   "Usei I'm + -ing",
+   "Usei on com o dia",
+   "Usei uma negativa"
+  ]
+ },
+ "vocabulary": []
+}

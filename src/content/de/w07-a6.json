@@ -1,0 +1,297 @@
+{
+ "id": "de-w07-a6",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Não estou bem",
+ "objective": "Dizer o que dói e pedir ajuda.",
+ "steps": [
+  {
+   "id": "de-w07-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Não posso ir hoje.”",
+   "tokens": [
+    "Ich",
+    "kann",
+    "heute",
+    "nicht",
+    "kommen"
+   ],
+   "answer": "Ich kann heute nicht kommen",
+   "explanation": "Ich kann heute nicht kommen. = Não posso ir hoje.",
+   "example": {
+    "text": "Ich kann heute nicht kommen.",
+    "translation": "Não posso ir hoje."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich habe Kopfschmerzen.",
+   "translation": "Estou com dor de cabeça.",
+   "rule": "Dor se tem: ich habe."
+  },
+  {
+   "id": "de-w07-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich habe Kopfschmerzen.”?",
+   "options": [
+    "Minhas costas doem.",
+    "Estou com dor de cabeça.",
+    "Você deveria ir ao médico."
+   ],
+   "answer": 1,
+   "explanation": "Dor se tem: ich habe.",
+   "why": [
+    "“Minhas costas doem.” se diz “Mein Rücken tut weh.”.",
+    "",
+    "“Você deveria ir ao médico.” se diz “Du solltest zum Arzt gehen.”."
+   ],
+   "example": {
+    "text": "Ich habe Kopfschmerzen.",
+    "translation": "Estou com dor de cabeça."
+   },
+   "more": {
+    "text": "Ich habe Kopfschmerzen und mir ist kalt.",
+    "translation": "Estou com dor de cabeça e com frio."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Mein Rücken tut weh.",
+   "translation": "Minhas costas doem.",
+   "rule": "Doer = tut … weh."
+  },
+  {
+   "id": "de-w07-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Minhas costas doem.”",
+   "tokens": [
+    "Mein",
+    "Rücken",
+    "tut",
+    "weh"
+   ],
+   "answer": "Mein Rücken tut weh",
+   "explanation": "Doer = tut … weh.",
+   "example": {
+    "text": "Mein Rücken tut weh.",
+    "translation": "Minhas costas doem."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Du solltest zum Arzt gehen.",
+   "translation": "Você deveria ir ao médico.",
+   "rule": "Conselho: solltest, com a ação no fim."
+  },
+  {
+   "id": "de-w07-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Du solltest zum Arzt gehen.”?",
+   "options": [
+    "Estou com frio.",
+    "Você deveria ir ao médico.",
+    "O senhor pode me ajudar?"
+   ],
+   "answer": 1,
+   "explanation": "Conselho: solltest, com a ação no fim.",
+   "why": [
+    "“Estou com frio.” se diz “Mir ist kalt.”.",
+    "",
+    "“O senhor pode me ajudar?” se diz “Können Sie mir helfen?”."
+   ],
+   "example": {
+    "text": "Du solltest zum Arzt gehen.",
+    "translation": "Você deveria ir ao médico."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Mir ist kalt.",
+   "translation": "Estou com frio.",
+   "rule": "Frio e calor: mir ist.",
+   "avoid": {
+    "wrong": "Ich bin kalt.",
+    "right": "Mir ist kalt."
+   }
+  },
+  {
+   "id": "de-w07-a6-g4",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Mir ist kalt.",
+    "Ich bin kalt."
+   ],
+   "answer": 0,
+   "explanation": "Frio e calor: mir ist.",
+   "example": {
+    "text": "Mir ist kalt.",
+    "translation": "Estou com frio."
+   },
+   "more": {
+    "text": "Ich habe Kopfschmerzen und mir ist kalt.",
+    "translation": "Estou com dor de cabeça e com frio."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Können Sie mir helfen?",
+   "translation": "O senhor pode me ajudar?",
+   "rule": "Ajudar usa mir: helfen + mir."
+  },
+  {
+   "id": "de-w07-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Können Sie mir helfen?”?",
+   "options": [
+    "Estou com dor de cabeça.",
+    "Minhas costas doem.",
+    "O senhor pode me ajudar?"
+   ],
+   "answer": 2,
+   "explanation": "Ajudar usa mir: helfen + mir.",
+   "why": [
+    "“Estou com dor de cabeça.” se diz “Ich habe Kopfschmerzen.”.",
+    "“Minhas costas doem.” se diz “Mein Rücken tut weh.”.",
+    ""
+   ],
+   "example": {
+    "text": "Können Sie mir helfen?",
+    "translation": "O senhor pode me ajudar?"
+   },
+   "more": {
+    "text": "Kannst du mir helfen?",
+    "translation": "Você pode me ajudar?"
+   }
+  },
+  {
+   "id": "de-w07-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mir ist ___. (Estou com frio.)",
+   "answers": [
+    "kalt"
+   ],
+   "explanation": "Frio e calor: mir ist.",
+   "example": {
+    "text": "Mir ist kalt.",
+    "translation": "Estou com frio."
+   },
+   "more": {
+    "text": "Ich habe Kopfschmerzen und mir ist kalt.",
+    "translation": "Estou com dor de cabeça e com frio."
+   }
+  },
+  {
+   "id": "de-w07-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe ___. (Estou com dor de cabeça.)",
+   "answers": [
+    "Kopfschmerzen"
+   ],
+   "explanation": "Dor se tem: ich habe.",
+   "example": {
+    "text": "Ich habe Kopfschmerzen.",
+    "translation": "Estou com dor de cabeça."
+   },
+   "more": {
+    "text": "Ich habe Kopfschmerzen und mir ist kalt.",
+    "translation": "Estou com dor de cabeça e com frio."
+   }
+  },
+  {
+   "id": "de-w07-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Können Sie mir ___? (O senhor pode me ajudar?)",
+   "answers": [
+    "helfen"
+   ],
+   "explanation": "Ajudar usa mir: helfen + mir.",
+   "example": {
+    "text": "Können Sie mir helfen?",
+    "translation": "O senhor pode me ajudar?"
+   },
+   "more": {
+    "text": "Kannst du mir helfen?",
+    "translation": "Você pode me ajudar?"
+   }
+  },
+  {
+   "id": "de-w07-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Minhas costas doem.",
+   "instruction": "Escreva em alemão. Use: weh",
+   "answers": [
+    "Mein Rücken tut weh."
+   ],
+   "explanation": "Doer = tut … weh.",
+   "example": {
+    "text": "Mein Rücken tut weh.",
+    "translation": "Minhas costas doem."
+   }
+  },
+  {
+   "id": "de-w07-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Hast du Kopfschmerzen?",
+   "answers": [
+    "Hast du Kopfschmerzen?"
+   ],
+   "explanation": "Você está com dor de cabeça?",
+   "lang": "de",
+   "example": {
+    "text": "Hast du Kopfschmerzen?",
+    "translation": "Você está com dor de cabeça?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Was ist los?",
+     "translation": "O que houve?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ich habe Kopfschmerzen und mir ist kalt.",
+     "translation": "Estou com dor de cabeça e com frio."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Du solltest zum Arzt gehen.",
+     "translation": "Você deveria ir ao médico."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Kannst du mir helfen?",
+     "translation": "Você pode me ajudar?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w07-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga dois sintomas e peça ajuda.",
+  "model": "Ich habe Kopfschmerzen. Mein Rücken tut weh. Können Sie mir helfen?",
+  "checklist": [
+   "Usei ich habe",
+   "Usei tut weh",
+   "Pedi ajuda com mir"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/367473"
+}

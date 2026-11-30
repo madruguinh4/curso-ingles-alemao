@@ -1,0 +1,335 @@
+{
+ "id": "de-w03-a1",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Palavras: Minha família",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w03-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu me chamo Lukas.”",
+   "tokens": [
+    "Ich",
+    "heiße",
+    "Lukas"
+   ],
+   "answer": "Ich heiße Lukas",
+   "explanation": "Ich heiße Lukas. = Eu me chamo Lukas.",
+   "example": {
+    "text": "Ich heiße Lukas.",
+    "translation": "Eu me chamo Lukas."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Mutter, die Mütter",
+     "translation": "mãe"
+    },
+    {
+     "term": "der Vater, die Väter",
+     "translation": "pai"
+    },
+    {
+     "term": "haben",
+     "translation": "ter"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Mutter",
+     "translation": "mãe"
+    },
+    {
+     "term": "der Vater",
+     "translation": "pai"
+    },
+    {
+     "term": "haben",
+     "translation": "ter"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Das ist meine Mutter.",
+    "translation": "Esta é a minha mãe."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Schwester, die Schwestern",
+     "translation": "irmã"
+    },
+    {
+     "term": "hat",
+     "translation": "tem (ele, ela)"
+    },
+    {
+     "term": "der Sohn, die Söhne",
+     "translation": "filho"
+    },
+    {
+     "term": "sein",
+     "translation": "dele"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Schwester",
+     "translation": "irmã"
+    },
+    {
+     "term": "hat",
+     "translation": "tem (ele, ela)"
+    },
+    {
+     "term": "der Sohn",
+     "translation": "filho"
+    },
+    {
+     "term": "sein",
+     "translation": "dele"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Sie hat einen Sohn.",
+    "translation": "Ela tem um filho."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Name, die Namen",
+     "translation": "nome"
+    },
+    {
+     "term": "habe",
+     "translation": "(eu) tenho"
+    },
+    {
+     "term": "einen",
+     "translation": "um (palavra der)"
+    },
+    {
+     "term": "ja",
+     "translation": "sim"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Name",
+     "translation": "nome"
+    },
+    {
+     "term": "habe",
+     "translation": "(eu) tenho"
+    },
+    {
+     "term": "einen",
+     "translation": "um (palavra der)"
+    },
+    {
+     "term": "ja",
+     "translation": "sim"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich habe zwei Schwestern.",
+    "translation": "Eu tenho duas irmãs."
+   }
+  },
+  {
+   "id": "de-w03-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “mãe”?",
+   "options": [
+    "der Vater",
+    "die Mutter",
+    "haben"
+   ],
+   "answer": 1,
+   "explanation": "die Mutter = mãe",
+   "why": [
+    "“der Vater” quer dizer “pai”.",
+    "",
+    "“haben” quer dizer “ter”."
+   ],
+   "example": {
+    "text": "Das ist meine Mutter.",
+    "translation": "Esta é a minha mãe."
+   }
+  },
+  {
+   "id": "de-w03-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “ter”?",
+   "options": [
+    "die Schwester",
+    "haben",
+    "hat"
+   ],
+   "answer": 1,
+   "explanation": "haben = ter",
+   "why": [
+    "“die Schwester” quer dizer “irmã”.",
+    "",
+    "“hat” quer dizer “tem (ele, ela)”."
+   ],
+   "example": {
+    "text": "Ich habe zwei Schwestern.",
+    "translation": "Eu tenho duas irmãs."
+   }
+  },
+  {
+   "id": "de-w03-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “tem (ele, ela)”?",
+   "options": [
+    "der Sohn",
+    "hat",
+    "sein"
+   ],
+   "answer": 1,
+   "explanation": "hat = tem (ele, ela)",
+   "why": [
+    "“der Sohn” quer dizer “filho”.",
+    "",
+    "“sein” quer dizer “dele”."
+   ],
+   "example": {
+    "text": "Sie hat einen Sohn.",
+    "translation": "Ela tem um filho."
+   }
+  },
+  {
+   "id": "de-w03-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "der Vater",
+   "answers": [
+    "der Vater",
+    "Vater"
+   ],
+   "explanation": "pai",
+   "lang": "de",
+   "example": {
+    "text": "Das ist mein Vater.",
+    "translation": "Este é o meu pai."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w03-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "die Mutter\nder Vater\nhaben\ndie Schwester\nhat\nder Sohn\nsein\nder Name",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w03-a1-v1",
+   "term": "Mutter",
+   "translation": "mãe",
+   "example": "Das ist meine Mutter.",
+   "exampleTranslation": "Esta é a minha mãe.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Mütter"
+  },
+  {
+   "id": "de-w03-a1-v2",
+   "term": "Vater",
+   "translation": "pai",
+   "example": "Das ist mein Vater.",
+   "exampleTranslation": "Este é o meu pai.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Väter"
+  },
+  {
+   "id": "de-w03-a1-v3",
+   "term": "haben",
+   "translation": "ter",
+   "example": "Ich habe zwei Schwestern.",
+   "exampleTranslation": "Eu tenho duas irmãs."
+  },
+  {
+   "id": "de-w03-a1-v4",
+   "term": "Schwester",
+   "translation": "irmã",
+   "example": "Ich habe zwei Schwestern.",
+   "exampleTranslation": "Eu tenho duas irmãs.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Schwestern"
+  },
+  {
+   "id": "de-w03-a1-v5",
+   "term": "hat",
+   "translation": "tem (ele, ela)",
+   "example": "Sie hat einen Sohn.",
+   "exampleTranslation": "Ela tem um filho."
+  },
+  {
+   "id": "de-w03-a1-v6",
+   "term": "Sohn",
+   "translation": "filho",
+   "example": "Sie hat einen Sohn.",
+   "exampleTranslation": "Ela tem um filho.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Söhne"
+  },
+  {
+   "id": "de-w03-a1-v7",
+   "term": "sein",
+   "translation": "dele",
+   "example": "Sein Name ist Leo.",
+   "exampleTranslation": "O nome dele é Leo."
+  },
+  {
+   "id": "de-w03-a1-v8",
+   "term": "Name",
+   "translation": "nome",
+   "example": "Sein Name ist Leo.",
+   "exampleTranslation": "O nome dele é Leo.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Namen"
+  }
+ ]
+}

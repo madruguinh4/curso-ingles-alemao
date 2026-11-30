@@ -1,0 +1,351 @@
+{
+ "id": "en-w03-a5",
+ "weekId": "en-w03",
+ "language": "en",
+ "title": "Palavras: Do que você gosta?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w03-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Como vai você?”",
+   "tokens": [
+    "How",
+    "are",
+    "you"
+   ],
+   "answer": "How are you",
+   "explanation": "How are you? = Como vai você?",
+   "example": {
+    "text": "How are you?",
+    "translation": "Como vai você?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "like",
+     "translation": "gostar de"
+    },
+    {
+     "term": "music",
+     "translation": "música"
+    },
+    {
+     "term": "coffee",
+     "translation": "café"
+    },
+    {
+     "term": "dog",
+     "translation": "cachorro"
+    },
+    {
+     "term": "book",
+     "translation": "livro"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "like",
+     "translation": "gostar de"
+    },
+    {
+     "term": "music",
+     "translation": "música"
+    },
+    {
+     "term": "coffee",
+     "translation": "café"
+    },
+    {
+     "term": "dog",
+     "translation": "cachorro"
+    },
+    {
+     "term": "book",
+     "translation": "livro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I like music.",
+    "translation": "Eu gosto de música."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "fish",
+     "translation": "peixe"
+    },
+    {
+     "term": "don't",
+     "translation": "não (eu, você, eles)"
+    },
+    {
+     "term": "doesn't",
+     "translation": "não (ele, ela)"
+    },
+    {
+     "term": "dogs",
+     "translation": "cachorros"
+    },
+    {
+     "term": "likes",
+     "translation": "gosta de"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "fish",
+     "translation": "peixe"
+    },
+    {
+     "term": "don't",
+     "translation": "não (eu, você, eles)"
+    },
+    {
+     "term": "doesn't",
+     "translation": "não (ele, ela)"
+    },
+    {
+     "term": "dogs",
+     "translation": "cachorros"
+    },
+    {
+     "term": "likes",
+     "translation": "gosta de"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I don't like coffee.",
+    "translation": "Eu não gosto de café."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "books",
+     "translation": "livros"
+    },
+    {
+     "term": "but",
+     "translation": "mas"
+    },
+    {
+     "term": "rock",
+     "translation": "rock"
+    },
+    {
+     "term": "does",
+     "translation": "(pergunta com ele, ela)"
+    },
+    {
+     "term": "jazz",
+     "translation": "jazz"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "books",
+     "translation": "livros"
+    },
+    {
+     "term": "but",
+     "translation": "mas"
+    },
+    {
+     "term": "rock",
+     "translation": "rock"
+    },
+    {
+     "term": "does",
+     "translation": "(pergunta com ele, ela)"
+    },
+    {
+     "term": "jazz",
+     "translation": "jazz"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "She likes books.",
+    "translation": "Ela gosta de livros."
+   }
+  },
+  {
+   "id": "en-w03-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “gostar de”?",
+   "options": [
+    "music",
+    "coffee",
+    "like"
+   ],
+   "answer": 2,
+   "explanation": "like = gostar de",
+   "why": [
+    "“music” quer dizer “música”.",
+    "“coffee” quer dizer “café”.",
+    ""
+   ],
+   "example": {
+    "text": "I like music.",
+    "translation": "Eu gosto de música."
+   }
+  },
+  {
+   "id": "en-w03-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “café”?",
+   "options": [
+    "coffee",
+    "dog",
+    "book"
+   ],
+   "answer": 0,
+   "explanation": "coffee = café",
+   "why": [
+    "",
+    "“dog” quer dizer “cachorro”.",
+    "“book” quer dizer “livro”."
+   ],
+   "example": {
+    "text": "I don't like coffee.",
+    "translation": "Eu não gosto de café."
+   }
+  },
+  {
+   "id": "en-w03-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “livro”?",
+   "options": [
+    "book",
+    "fish",
+    "don't"
+   ],
+   "answer": 0,
+   "explanation": "book = livro",
+   "why": [
+    "",
+    "“fish” quer dizer “peixe”.",
+    "“don't” quer dizer “não (eu, você, eles)”."
+   ],
+   "example": {
+    "text": "She likes books.",
+    "translation": "Ela gosta de livros."
+   }
+  },
+  {
+   "id": "en-w03-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "music",
+   "answers": [
+    "music"
+   ],
+   "explanation": "música",
+   "lang": "en",
+   "example": {
+    "text": "I like music.",
+    "translation": "Eu gosto de música."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w03-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "like\nmusic\ncoffee\ndog\nbook\nfish\ndon't\ndoesn't",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w03-a5-v1",
+   "term": "like",
+   "translation": "gostar de",
+   "example": "I like music.",
+   "exampleTranslation": "Eu gosto de música."
+  },
+  {
+   "id": "en-w03-a5-v2",
+   "term": "music",
+   "translation": "música",
+   "example": "I like music.",
+   "exampleTranslation": "Eu gosto de música."
+  },
+  {
+   "id": "en-w03-a5-v3",
+   "term": "coffee",
+   "translation": "café",
+   "example": "I don't like coffee.",
+   "exampleTranslation": "Eu não gosto de café."
+  },
+  {
+   "id": "en-w03-a5-v4",
+   "term": "dog",
+   "translation": "cachorro",
+   "example": "Do you like dogs?",
+   "exampleTranslation": "Você gosta de cachorros?"
+  },
+  {
+   "id": "en-w03-a5-v5",
+   "term": "book",
+   "translation": "livro",
+   "example": "She likes books.",
+   "exampleTranslation": "Ela gosta de livros."
+  },
+  {
+   "id": "en-w03-a5-v6",
+   "term": "fish",
+   "translation": "peixe",
+   "example": "He doesn't like fish.",
+   "exampleTranslation": "Ele não gosta de peixe."
+  },
+  {
+   "id": "en-w03-a5-v7",
+   "term": "don't",
+   "translation": "não (eu, você, eles)",
+   "example": "I don't like coffee.",
+   "exampleTranslation": "Eu não gosto de café."
+  },
+  {
+   "id": "en-w03-a5-v8",
+   "term": "doesn't",
+   "translation": "não (ele, ela)",
+   "example": "He doesn't like fish.",
+   "exampleTranslation": "Ele não gosta de peixe."
+  }
+ ]
+}

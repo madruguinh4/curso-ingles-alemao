@@ -1,0 +1,391 @@
+{
+ "id": "de-w02-a5",
+ "weekId": "de-w02",
+ "language": "de",
+ "title": "Palavras: Qual é o seu número?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w02-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu me chamo Lukas.”",
+   "tokens": [
+    "Ich",
+    "heiße",
+    "Lukas"
+   ],
+   "answer": "Ich heiße Lukas",
+   "explanation": "Ich heiße Lukas. = Eu me chamo Lukas.",
+   "example": {
+    "text": "Ich heiße Lukas.",
+    "translation": "Eu me chamo Lukas."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Nummer, die Nummern",
+     "translation": "número"
+    },
+    {
+     "term": "meine",
+     "translation": "minha (com die)"
+    },
+    {
+     "term": "deine",
+     "translation": "sua (com die)"
+    },
+    {
+     "term": "die Adresse, die Adressen",
+     "translation": "endereço"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Nummer",
+     "translation": "número"
+    },
+    {
+     "term": "meine",
+     "translation": "minha (com die)"
+    },
+    {
+     "term": "deine",
+     "translation": "sua (com die)"
+    },
+    {
+     "term": "die Adresse",
+     "translation": "endereço"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Wie ist deine Nummer?",
+    "translation": "Qual é o seu número?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "können",
+     "translation": "poder"
+    },
+    {
+     "term": "wiederholen",
+     "translation": "repetir"
+    },
+    {
+     "term": "bitte",
+     "translation": "por favor"
+    },
+    {
+     "term": "anrufen",
+     "translation": "ligar"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "können",
+     "translation": "poder"
+    },
+    {
+     "term": "wiederholen",
+     "translation": "repetir"
+    },
+    {
+     "term": "bitte",
+     "translation": "por favor"
+    },
+    {
+     "term": "anrufen",
+     "translation": "ligar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Kannst du das wiederholen?",
+    "translation": "Você pode repetir isso?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "fünf",
+     "translation": "cinco"
+    },
+    {
+     "term": "zwei",
+     "translation": "dois"
+    },
+    {
+     "term": "neun",
+     "translation": "nove"
+    },
+    {
+     "term": "kannst",
+     "translation": "(você) pode"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "fünf",
+     "translation": "cinco"
+    },
+    {
+     "term": "zwei",
+     "translation": "dois"
+    },
+    {
+     "term": "neun",
+     "translation": "nove"
+    },
+    {
+     "term": "kannst",
+     "translation": "(você) pode"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Meine Nummer ist fünf, zwei, neun.",
+    "translation": "Meu número é cinco, dois, nove."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "das",
+     "translation": "o, a, isso"
+    },
+    {
+     "term": "ruf",
+     "translation": "ligue, chame"
+    },
+    {
+     "term": "an",
+     "translation": "(parte de anrufen)"
+    },
+    {
+     "term": "vier",
+     "translation": "quatro"
+    },
+    {
+     "term": "klar",
+     "translation": "claro"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a5-m4",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das",
+     "translation": "o, a, isso"
+    },
+    {
+     "term": "ruf",
+     "translation": "ligue, chame"
+    },
+    {
+     "term": "an",
+     "translation": "(parte de anrufen)"
+    },
+    {
+     "term": "vier",
+     "translation": "quatro"
+    },
+    {
+     "term": "klar",
+     "translation": "claro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ruf mich bitte an.",
+    "translation": "Me ligue, por favor."
+   }
+  },
+  {
+   "id": "de-w02-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “número”?",
+   "options": [
+    "meine",
+    "die Nummer",
+    "deine"
+   ],
+   "answer": 1,
+   "explanation": "die Nummer = número",
+   "why": [
+    "“meine” quer dizer “minha (com die)”.",
+    "",
+    "“deine” quer dizer “sua (com die)”."
+   ],
+   "example": {
+    "text": "Wie ist deine Nummer?",
+    "translation": "Qual é o seu número?"
+   }
+  },
+  {
+   "id": "de-w02-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “sua (com die)”?",
+   "options": [
+    "die Adresse",
+    "deine",
+    "können"
+   ],
+   "answer": 1,
+   "explanation": "deine = sua (com die)",
+   "why": [
+    "“die Adresse” quer dizer “endereço”.",
+    "",
+    "“können” quer dizer “poder”."
+   ],
+   "example": {
+    "text": "Wie ist deine Adresse?",
+    "translation": "Qual é o seu endereço?"
+   }
+  },
+  {
+   "id": "de-w02-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “poder”?",
+   "options": [
+    "wiederholen",
+    "können",
+    "bitte"
+   ],
+   "answer": 1,
+   "explanation": "können = poder",
+   "why": [
+    "“wiederholen” quer dizer “repetir”.",
+    "",
+    "“bitte” quer dizer “por favor”."
+   ],
+   "example": {
+    "text": "Kannst du das wiederholen?",
+    "translation": "Você pode repetir isso?"
+   }
+  },
+  {
+   "id": "de-w02-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "meine",
+   "answers": [
+    "meine"
+   ],
+   "explanation": "minha (com die)",
+   "lang": "de",
+   "example": {
+    "text": "Meine Nummer ist fünf, zwei, neun.",
+    "translation": "Meu número é cinco, dois, nove."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w02-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "die Nummer\nmeine\ndeine\ndie Adresse\nkönnen\nwiederholen\nbitte\nanrufen",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w02-a5-v1",
+   "term": "Nummer",
+   "translation": "número",
+   "example": "Wie ist deine Nummer?",
+   "exampleTranslation": "Qual é o seu número?",
+   "noun": true,
+   "article": "die",
+   "plural": "die Nummern"
+  },
+  {
+   "id": "de-w02-a5-v2",
+   "term": "meine",
+   "translation": "minha (com die)",
+   "example": "Meine Nummer ist fünf, zwei, neun.",
+   "exampleTranslation": "Meu número é cinco, dois, nove."
+  },
+  {
+   "id": "de-w02-a5-v3",
+   "term": "deine",
+   "translation": "sua (com die)",
+   "example": "Wie ist deine Adresse?",
+   "exampleTranslation": "Qual é o seu endereço?"
+  },
+  {
+   "id": "de-w02-a5-v4",
+   "term": "Adresse",
+   "translation": "endereço",
+   "example": "Wie ist deine Adresse?",
+   "exampleTranslation": "Qual é o seu endereço?",
+   "noun": true,
+   "article": "die",
+   "plural": "die Adressen"
+  },
+  {
+   "id": "de-w02-a5-v5",
+   "term": "können",
+   "translation": "poder",
+   "example": "Kannst du das wiederholen?",
+   "exampleTranslation": "Você pode repetir isso?"
+  },
+  {
+   "id": "de-w02-a5-v6",
+   "term": "wiederholen",
+   "translation": "repetir",
+   "example": "Kannst du das wiederholen?",
+   "exampleTranslation": "Você pode repetir isso?"
+  },
+  {
+   "id": "de-w02-a5-v7",
+   "term": "bitte",
+   "translation": "por favor",
+   "example": "Ruf mich bitte an.",
+   "exampleTranslation": "Me ligue, por favor."
+  },
+  {
+   "id": "de-w02-a5-v8",
+   "term": "anrufen",
+   "translation": "ligar",
+   "example": "Ruf mich bitte an.",
+   "exampleTranslation": "Me ligue, por favor."
+  }
+ ]
+}

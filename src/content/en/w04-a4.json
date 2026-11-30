@@ -1,0 +1,292 @@
+{
+ "id": "en-w04-a4",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Minha rotina",
+ "objective": "Contar o que você faz todo dia.",
+ "steps": [
+  {
+   "id": "en-w04-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “São sete horas.”",
+   "tokens": [
+    "It's",
+    "seven",
+    "o'clock"
+   ],
+   "answer": "It's seven o'clock",
+   "explanation": "It's seven o'clock. = São sete horas.",
+   "example": {
+    "text": "It's seven o'clock.",
+    "translation": "São sete horas."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I wake up at six.",
+   "translation": "Eu acordo às seis.",
+   "rule": "Wake up = acordar."
+  },
+  {
+   "id": "en-w04-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I wake up at six.”?",
+   "options": [
+    "Eu tomo café da manhã às sete.",
+    "Eu acordo às seis.",
+    "Eu vou para o trabalho de ônibus."
+   ],
+   "answer": 1,
+   "explanation": "Wake up = acordar.",
+   "why": [
+    "“Eu tomo café da manhã às sete.” se diz “I have breakfast at seven.”.",
+    "",
+    "“Eu vou para o trabalho de ônibus.” se diz “I go to work by bus.”."
+   ],
+   "example": {
+    "text": "I wake up at six.",
+    "translation": "Eu acordo às seis."
+   },
+   "more": {
+    "text": "What time do you wake up?",
+    "translation": "A que horas você acorda?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I have breakfast at seven.",
+   "translation": "Eu tomo café da manhã às sete.",
+   "rule": "Tomar café da manhã = have breakfast."
+  },
+  {
+   "id": "en-w04-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tomo café da manhã às sete.”",
+   "tokens": [
+    "I",
+    "have",
+    "breakfast",
+    "at",
+    "seven"
+   ],
+   "answer": "I have breakfast at seven",
+   "explanation": "Tomar café da manhã = have breakfast.",
+   "example": {
+    "text": "I have breakfast at seven.",
+    "translation": "Eu tomo café da manhã às sete."
+   },
+   "more": {
+    "text": "I have two sisters.",
+    "translation": "Eu tenho duas irmãs."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I go to work by bus.",
+   "translation": "Eu vou para o trabalho de ônibus.",
+   "rule": "De ônibus = by bus."
+  },
+  {
+   "id": "en-w04-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I go to work by bus.”?",
+   "options": [
+    "Ela vai para casa às cinco.",
+    "Eu vou para o trabalho de ônibus.",
+    "Nós dormimos às onze."
+   ],
+   "answer": 1,
+   "explanation": "De ônibus = by bus.",
+   "why": [
+    "“Ela vai para casa às cinco.” se diz “She goes home at five.”.",
+    "",
+    "“Nós dormimos às onze.” se diz “We sleep at eleven.”."
+   ],
+   "example": {
+    "text": "I go to work by bus.",
+    "translation": "Eu vou para o trabalho de ônibus."
+   },
+   "more": {
+    "text": "At eight. I go to work at nine.",
+    "translation": "Às oito. Vou para o trabalho às nove."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She goes home at five.",
+   "translation": "Ela vai para casa às cinco.",
+   "rule": "Go home não leva to.",
+   "avoid": {
+    "wrong": "She goes to home.",
+    "right": "She goes home."
+   }
+  },
+  {
+   "id": "en-w04-a4-g4",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "She goes home.",
+    "She goes to home."
+   ],
+   "answer": 0,
+   "explanation": "Go home não leva to.",
+   "example": {
+    "text": "She goes home at five.",
+    "translation": "Ela vai para casa às cinco."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We sleep at eleven.",
+   "translation": "Nós dormimos às onze.",
+   "rule": "We = nós."
+  },
+  {
+   "id": "en-w04-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “We sleep at eleven.”?",
+   "options": [
+    "Eu acordo às seis.",
+    "Nós dormimos às onze.",
+    "Eu tomo café da manhã às sete."
+   ],
+   "answer": 1,
+   "explanation": "We = nós.",
+   "why": [
+    "“Eu acordo às seis.” se diz “I wake up at six.”.",
+    "",
+    "“Eu tomo café da manhã às sete.” se diz “I have breakfast at seven.”."
+   ],
+   "example": {
+    "text": "We sleep at eleven.",
+    "translation": "Nós dormimos às onze."
+   }
+  },
+  {
+   "id": "en-w04-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She ___ home at five. (Ela vai para casa às cinco.)",
+   "answers": [
+    "goes"
+   ],
+   "explanation": "Go home não leva to.",
+   "example": {
+    "text": "She goes home at five.",
+    "translation": "Ela vai para casa às cinco."
+   }
+  },
+  {
+   "id": "en-w04-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ up at six. (Eu acordo às seis.)",
+   "answers": [
+    "wake"
+   ],
+   "explanation": "Wake up = acordar.",
+   "example": {
+    "text": "I wake up at six.",
+    "translation": "Eu acordo às seis."
+   },
+   "more": {
+    "text": "What time do you wake up?",
+    "translation": "A que horas você acorda?"
+   }
+  },
+  {
+   "id": "en-w04-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We ___ at eleven. (Nós dormimos às onze.)",
+   "answers": [
+    "sleep"
+   ],
+   "explanation": "We = nós.",
+   "example": {
+    "text": "We sleep at eleven.",
+    "translation": "Nós dormimos às onze."
+   }
+  },
+  {
+   "id": "en-w04-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu tomo café da manhã às sete.",
+   "instruction": "Escreva em inglês. Use: have",
+   "answers": [
+    "I have breakfast at seven."
+   ],
+   "explanation": "Tomar café da manhã = have breakfast.",
+   "example": {
+    "text": "I have breakfast at seven.",
+    "translation": "Eu tomo café da manhã às sete."
+   },
+   "more": {
+    "text": "I have two sisters.",
+    "translation": "Eu tenho duas irmãs."
+   }
+  },
+  {
+   "id": "en-w04-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Is he at home?",
+   "answers": [
+    "Is he at home?"
+   ],
+   "explanation": "Ele está em casa?",
+   "lang": "en",
+   "example": {
+    "text": "Is he at home?",
+    "translation": "Ele está em casa?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "What time do you wake up?",
+     "translation": "A que horas você acorda?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "I wake up at six. And you?",
+     "translation": "Acordo às seis. E você?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "At eight. I go to work at nine.",
+     "translation": "Às oito. Vou para o trabalho às nove."
+    },
+    {
+     "speaker": "Ana",
+     "text": "You're lucky!",
+     "translation": "Que sorte!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w04-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte 3 coisas da sua manhã com a hora.",
+  "model": "I wake up at six. I have breakfast at seven. I go to work at eight.",
+  "checklist": [
+   "Usei at com a hora",
+   "Disse I wake up",
+   "Contei 3 coisas"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/294392"
+}

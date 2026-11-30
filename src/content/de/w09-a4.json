@@ -1,0 +1,276 @@
+{
+ "id": "de-w09-a4",
+ "weekId": "de-w09",
+ "language": "de",
+ "title": "Podia, queria, tinha que",
+ "objective": "Falar de ontem com können, wollen e müssen.",
+ "steps": [
+  {
+   "id": "de-w09-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Nós fizemos compras.”",
+   "tokens": [
+    "Wir",
+    "haben",
+    "eingekauft"
+   ],
+   "answer": "Wir haben eingekauft",
+   "explanation": "Wir haben eingekauft. = Nós fizemos compras.",
+   "example": {
+    "text": "Wir haben eingekauft.",
+    "translation": "Nós fizemos compras."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich konnte nicht schlafen.",
+   "translation": "Eu não conseguia dormir.",
+   "rule": "Kann no passado = konnte, sem trema."
+  },
+  {
+   "id": "de-w09-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich konnte nicht schlafen.”?",
+   "options": [
+    "Ela queria ser médica.",
+    "Tivemos que esperar muito.",
+    "Eu não conseguia dormir."
+   ],
+   "answer": 2,
+   "explanation": "Kann no passado = konnte, sem trema.",
+   "why": [
+    "“Ela queria ser médica.” se diz “Sie wollte Ärztin werden.”.",
+    "“Tivemos que esperar muito.” se diz “Wir mussten lange warten.”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich konnte nicht schlafen.",
+    "translation": "Eu não conseguia dormir."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie wollte Ärztin werden.",
+   "translation": "Ela queria ser médica.",
+   "rule": "Will no passado = wollte."
+  },
+  {
+   "id": "de-w09-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela queria ser médica.”",
+   "tokens": [
+    "Sie",
+    "wollte",
+    "Ärztin",
+    "werden"
+   ],
+   "answer": "Sie wollte Ärztin werden",
+   "explanation": "Will no passado = wollte.",
+   "example": {
+    "text": "Sie wollte Ärztin werden.",
+    "translation": "Ela queria ser médica."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir mussten lange warten.",
+   "translation": "Tivemos que esperar muito.",
+   "rule": "Müssen no passado perde o trema.",
+   "avoid": {
+    "wrong": "Wir mussten warten lange.",
+    "right": "Wir mussten lange warten."
+   }
+  },
+  {
+   "id": "de-w09-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Wir mussten warten lange.",
+    "Wir mussten lange warten."
+   ],
+   "answer": 1,
+   "explanation": "Müssen no passado perde o trema.",
+   "example": {
+    "text": "Wir mussten lange warten.",
+    "translation": "Tivemos que esperar muito."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Als Kind durfte ich nicht fernsehen.",
+   "translation": "Quando criança, eu não podia ver TV.",
+   "rule": "Darf no passado = durfte (permissão)."
+  },
+  {
+   "id": "de-w09-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quando criança, eu não podia ver TV.”",
+   "tokens": [
+    "Als",
+    "Kind",
+    "durfte",
+    "ich",
+    "nicht",
+    "fernsehen"
+   ],
+   "answer": "Als Kind durfte ich nicht fernsehen",
+   "explanation": "Darf no passado = durfte (permissão).",
+   "example": {
+    "text": "Als Kind durfte ich nicht fernsehen.",
+    "translation": "Quando criança, eu não podia ver TV."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es gab keinen Kaffee mehr.",
+   "translation": "Não havia mais café.",
+   "rule": "Es gibt no passado = es gab."
+  },
+  {
+   "id": "de-w09-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Es gab keinen Kaffee mehr.”?",
+   "options": [
+    "Não havia mais café.",
+    "Eu não conseguia dormir.",
+    "Ela queria ser médica."
+   ],
+   "answer": 0,
+   "explanation": "Es gibt no passado = es gab.",
+   "why": [
+    "",
+    "“Eu não conseguia dormir.” se diz “Ich konnte nicht schlafen.”.",
+    "“Ela queria ser médica.” se diz “Sie wollte Ärztin werden.”."
+   ],
+   "example": {
+    "text": "Es gab keinen Kaffee mehr.",
+    "translation": "Não havia mais café."
+   },
+   "more": {
+    "text": "Ja, leider. Und es gab keinen Kaffee!",
+    "translation": "Sim, infelizmente. E não havia café!"
+   }
+  },
+  {
+   "id": "de-w09-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Als Kind ___ ich nicht fernsehen. (Quando criança, eu não podia ver TV.)",
+   "answers": [
+    "durfte"
+   ],
+   "explanation": "Darf no passado = durfte (permissão).",
+   "example": {
+    "text": "Als Kind durfte ich nicht fernsehen.",
+    "translation": "Quando criança, eu não podia ver TV."
+   }
+  },
+  {
+   "id": "de-w09-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ nicht schlafen. (Eu não conseguia dormir.)",
+   "answers": [
+    "konnte"
+   ],
+   "explanation": "Kann no passado = konnte, sem trema.",
+   "example": {
+    "text": "Ich konnte nicht schlafen.",
+    "translation": "Eu não conseguia dormir."
+   }
+  },
+  {
+   "id": "de-w09-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es ___ keinen Kaffee mehr. (Não havia mais café.)",
+   "answers": [
+    "gab"
+   ],
+   "explanation": "Es gibt no passado = es gab.",
+   "example": {
+    "text": "Es gab keinen Kaffee mehr.",
+    "translation": "Não havia mais café."
+   },
+   "more": {
+    "text": "Ja, leider. Und es gab keinen Kaffee!",
+    "translation": "Sim, infelizmente. E não havia café!"
+   }
+  },
+  {
+   "id": "de-w09-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela queria ser médica.",
+   "instruction": "Escreva em alemão. Use: wollte",
+   "answers": [
+    "Sie wollte Ärztin werden."
+   ],
+   "explanation": "Will no passado = wollte.",
+   "example": {
+    "text": "Sie wollte Ärztin werden.",
+    "translation": "Ela queria ser médica."
+   }
+  },
+  {
+   "id": "de-w09-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wir mussten lange warten.",
+   "answers": [
+    "Wir mussten lange warten."
+   ],
+   "explanation": "Tivemos que esperar muito.",
+   "lang": "de",
+   "example": {
+    "text": "Wir mussten lange warten.",
+    "translation": "Tivemos que esperar muito."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Warum bist du so müde?",
+     "translation": "Por que você está tão cansada?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ich konnte nicht schlafen.",
+     "translation": "Não consegui dormir."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Musstest du heute arbeiten?",
+     "translation": "Teve que trabalhar hoje?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ja, leider. Und es gab keinen Kaffee!",
+     "translation": "Sim, infelizmente. E não havia café!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w09-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga o que podia, queria e tinha que fazer quando criança.",
+  "model": "Ich durfte nicht fernsehen. Ich wollte Arzt werden. Ich musste früh schlafen.",
+  "checklist": [
+   "Usei durfte",
+   "Usei wollte",
+   "Usei musste"
+  ]
+ },
+ "vocabulary": []
+}

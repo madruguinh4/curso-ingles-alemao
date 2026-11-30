@@ -1,0 +1,290 @@
+{
+ "id": "en-w04-a2",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Que horas são?",
+ "objective": "Perguntar e dizer as horas.",
+ "steps": [
+  {
+   "id": "en-w04-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu não gosto de café.”",
+   "tokens": [
+    "I",
+    "don't",
+    "like",
+    "coffee"
+   ],
+   "answer": "I don't like coffee",
+   "explanation": "I don't like coffee. = Eu não gosto de café.",
+   "example": {
+    "text": "I don't like coffee.",
+    "translation": "Eu não gosto de café."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "What time is it?",
+   "translation": "Que horas são?",
+   "rule": "Pergunta pronta: decore inteira."
+  },
+  {
+   "id": "en-w04-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “What time is it?”?",
+   "options": [
+    "São sete horas.",
+    "São oito e meia.",
+    "Que horas são?"
+   ],
+   "answer": 2,
+   "explanation": "Pergunta pronta: decore inteira.",
+   "why": [
+    "“São sete horas.” se diz “It's seven o'clock.”.",
+    "“São oito e meia.” se diz “It's half past eight.”.",
+    ""
+   ],
+   "example": {
+    "text": "What time is it?",
+    "translation": "Que horas são?"
+   },
+   "more": {
+    "text": "Excuse me, what time is it?",
+    "translation": "Com licença, que horas são?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It's seven o'clock.",
+   "translation": "São sete horas.",
+   "rule": "O'clock só na hora cheia.",
+   "avoid": {
+    "wrong": "It's seven hours.",
+    "right": "It's seven o'clock."
+   }
+  },
+  {
+   "id": "en-w04-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "It's seven o'clock.",
+    "It's seven hours."
+   ],
+   "answer": 0,
+   "explanation": "O'clock só na hora cheia.",
+   "example": {
+    "text": "It's seven o'clock.",
+    "translation": "São sete horas."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It's half past eight.",
+   "translation": "São oito e meia.",
+   "rule": "Half past = e meia."
+  },
+  {
+   "id": "en-w04-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “It's half past eight.”?",
+   "options": [
+    "A aula é às nove.",
+    "A loja abre às dez.",
+    "São oito e meia."
+   ],
+   "answer": 2,
+   "explanation": "Half past = e meia.",
+   "why": [
+    "“A aula é às nove.” se diz “The class is at nine.”.",
+    "“A loja abre às dez.” se diz “The shop opens at ten.”.",
+    ""
+   ],
+   "example": {
+    "text": "It's half past eight.",
+    "translation": "São oito e meia."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The class is at nine.",
+   "translation": "A aula é às nove.",
+   "rule": "Hora usa at."
+  },
+  {
+   "id": "en-w04-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A aula é às nove.”",
+   "tokens": [
+    "The",
+    "class",
+    "is",
+    "at",
+    "nine"
+   ],
+   "answer": "The class is at nine",
+   "explanation": "Hora usa at.",
+   "example": {
+    "text": "The class is at nine.",
+    "translation": "A aula é às nove."
+   },
+   "more": {
+    "text": "The shop opens at ten.",
+    "translation": "A loja abre às dez."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The shop opens at ten.",
+   "translation": "A loja abre às dez.",
+   "rule": "Com he, she ou it, entra um s: opens."
+  },
+  {
+   "id": "en-w04-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The shop opens at ten.”?",
+   "options": [
+    "Que horas são?",
+    "São sete horas.",
+    "A loja abre às dez."
+   ],
+   "answer": 2,
+   "explanation": "Com he, she ou it, entra um s: opens.",
+   "why": [
+    "“Que horas são?” se diz “What time is it?”.",
+    "“São sete horas.” se diz “It's seven o'clock.”.",
+    ""
+   ],
+   "example": {
+    "text": "The shop opens at ten.",
+    "translation": "A loja abre às dez."
+   }
+  },
+  {
+   "id": "en-w04-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The class is ___ nine. (A aula é às nove.)",
+   "answers": [
+    "at"
+   ],
+   "explanation": "Hora usa at.",
+   "example": {
+    "text": "The class is at nine.",
+    "translation": "A aula é às nove."
+   },
+   "more": {
+    "text": "The shop opens at ten.",
+    "translation": "A loja abre às dez."
+   }
+  },
+  {
+   "id": "en-w04-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What ___ is it? (Que horas são?)",
+   "answers": [
+    "time"
+   ],
+   "explanation": "Pergunta pronta: decore inteira.",
+   "example": {
+    "text": "What time is it?",
+    "translation": "Que horas são?"
+   },
+   "more": {
+    "text": "Excuse me, what time is it?",
+    "translation": "Com licença, que horas são?"
+   }
+  },
+  {
+   "id": "en-w04-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The shop ___ at ten. (A loja abre às dez.)",
+   "answers": [
+    "opens"
+   ],
+   "explanation": "Com he, she ou it, entra um s: opens.",
+   "example": {
+    "text": "The shop opens at ten.",
+    "translation": "A loja abre às dez."
+   }
+  },
+  {
+   "id": "en-w04-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "São sete horas.",
+   "instruction": "Escreva em inglês. Use: o'clock",
+   "answers": [
+    "It's seven o'clock.",
+    "It is seven o'clock."
+   ],
+   "explanation": "O'clock só na hora cheia.",
+   "example": {
+    "text": "It's seven o'clock.",
+    "translation": "São sete horas."
+   }
+  },
+  {
+   "id": "en-w04-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I have class tomorrow.",
+   "answers": [
+    "I have class tomorrow."
+   ],
+   "explanation": "Eu tenho aula amanhã.",
+   "lang": "en",
+   "example": {
+    "text": "I have class tomorrow.",
+    "translation": "Eu tenho aula amanhã."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Excuse me, what time is it?",
+     "translation": "Com licença, que horas são?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "It's half past eight.",
+     "translation": "São oito e meia."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Oh no! My class is at nine.",
+     "translation": "Ah, não! Minha aula é às nove."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Don't worry. You have time.",
+     "translation": "Não se preocupe. Você tem tempo."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w04-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga que horas são agora e a hora de um compromisso.",
+  "model": "It's seven o'clock. My class is at nine.",
+  "checklist": [
+   "Comecei com It's",
+   "Usei at no compromisso",
+   "Disse as horas em inglês"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/2075"
+}

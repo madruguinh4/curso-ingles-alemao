@@ -1,0 +1,294 @@
+{
+ "id": "en-w19-a4",
+ "weekId": "en-w19",
+ "language": "en",
+ "title": "Embora, porém",
+ "objective": "Ligar ideias opostas.",
+ "steps": [
+  {
+   "id": "en-w19-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Concordo com você.”",
+   "tokens": [
+    "I",
+    "agree",
+    "with",
+    "you"
+   ],
+   "answer": "I agree with you",
+   "explanation": "I agree with you. = Concordo com você.",
+   "example": {
+    "text": "I agree with you.",
+    "translation": "Concordo com você."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Although it was late, we went out.",
+   "translation": "Embora fosse tarde, saímos.",
+   "rule": "Although + frase completa."
+  },
+  {
+   "id": "en-w19-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Although it was late, we went out.”?",
+   "options": [
+    "Saímos apesar da chuva.",
+    "É barato. Porém, é longe.",
+    "Embora fosse tarde, saímos."
+   ],
+   "answer": 2,
+   "explanation": "Although + frase completa.",
+   "why": [
+    "“Saímos apesar da chuva.” se diz “We went out despite the rain.”.",
+    "“É barato. Porém, é longe.” se diz “It's cheap. However, it's far.”.",
+    ""
+   ],
+   "example": {
+    "text": "Although it was late, we went out.",
+    "translation": "Embora fosse tarde, saímos."
+   },
+   "more": {
+    "text": "Yes, although it's a bit small.",
+    "translation": "Sim, embora seja um pouco pequeno."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We went out despite the rain.",
+   "translation": "Saímos apesar da chuva.",
+   "rule": "Despite + coisa, sem of.",
+   "avoid": {
+    "wrong": "despite of the rain",
+    "right": "despite the rain"
+   }
+  },
+  {
+   "id": "en-w19-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "despite of the rain",
+    "despite the rain"
+   ],
+   "answer": 1,
+   "explanation": "Despite + coisa, sem of.",
+   "example": {
+    "text": "We went out despite the rain.",
+    "translation": "Saímos apesar da chuva."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It's cheap. However, it's far.",
+   "translation": "É barato. Porém, é longe.",
+   "rule": "However começa frase nova e leva vírgula."
+  },
+  {
+   "id": "en-w19-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “It's cheap. However, it's far.”?",
+   "options": [
+    "Gosto porque é tranquilo.",
+    "Estava cheio, então saímos.",
+    "É barato. Porém, é longe."
+   ],
+   "answer": 2,
+   "explanation": "However começa frase nova e leva vírgula.",
+   "why": [
+    "“Gosto porque é tranquilo.” se diz “I like it because it's quiet.”.",
+    "“Estava cheio, então saímos.” se diz “It was full, so we left.”.",
+    ""
+   ],
+   "example": {
+    "text": "It's cheap. However, it's far.",
+    "translation": "É barato. Porém, é longe."
+   },
+   "more": {
+    "text": "Yes, so I need a car. However, it's cheap.",
+    "translation": "É, então preciso de carro. Porém, é barato."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I like it because it's quiet.",
+   "translation": "Gosto porque é tranquilo.",
+   "rule": "Because + motivo."
+  },
+  {
+   "id": "en-w19-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Gosto porque é tranquilo.”",
+   "tokens": [
+    "I",
+    "like",
+    "it",
+    "because",
+    "it's",
+    "quiet"
+   ],
+   "answer": "I like it because it's quiet",
+   "explanation": "Because + motivo.",
+   "example": {
+    "text": "I like it because it's quiet.",
+    "translation": "Gosto porque é tranquilo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It was full, so we left.",
+   "translation": "Estava cheio, então saímos.",
+   "rule": "So + resultado."
+  },
+  {
+   "id": "en-w19-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “It was full, so we left.”?",
+   "options": [
+    "Embora fosse tarde, saímos.",
+    "Saímos apesar da chuva.",
+    "Estava cheio, então saímos."
+   ],
+   "answer": 2,
+   "explanation": "So + resultado.",
+   "why": [
+    "“Embora fosse tarde, saímos.” se diz “Although it was late, we went out.”.",
+    "“Saímos apesar da chuva.” se diz “We went out despite the rain.”.",
+    ""
+   ],
+   "example": {
+    "text": "It was full, so we left.",
+    "translation": "Estava cheio, então saímos."
+   },
+   "more": {
+    "text": "Yes, so I need a car. However, it's cheap.",
+    "translation": "É, então preciso de carro. Porém, é barato."
+   }
+  },
+  {
+   "id": "en-w19-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I like it ___ it's quiet. (Gosto porque é tranquilo.)",
+   "answers": [
+    "because"
+   ],
+   "explanation": "Because + motivo.",
+   "example": {
+    "text": "I like it because it's quiet.",
+    "translation": "Gosto porque é tranquilo."
+   }
+  },
+  {
+   "id": "en-w19-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ it was late, we went out. (Embora fosse tarde, saímos.)",
+   "answers": [
+    "Although"
+   ],
+   "explanation": "Although + frase completa.",
+   "example": {
+    "text": "Although it was late, we went out.",
+    "translation": "Embora fosse tarde, saímos."
+   },
+   "more": {
+    "text": "Yes, although it's a bit small.",
+    "translation": "Sim, embora seja um pouco pequeno."
+   }
+  },
+  {
+   "id": "en-w19-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It was full, ___ we left. (Estava cheio, então saímos.)",
+   "answers": [
+    "so"
+   ],
+   "explanation": "So + resultado.",
+   "example": {
+    "text": "It was full, so we left.",
+    "translation": "Estava cheio, então saímos."
+   },
+   "more": {
+    "text": "Yes, so I need a car. However, it's cheap.",
+    "translation": "É, então preciso de carro. Porém, é barato."
+   }
+  },
+  {
+   "id": "en-w19-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Saímos apesar da chuva.",
+   "instruction": "Escreva em inglês. Use: despite",
+   "answers": [
+    "We went out despite the rain."
+   ],
+   "explanation": "Despite + coisa, sem of.",
+   "example": {
+    "text": "We went out despite the rain.",
+    "translation": "Saímos apesar da chuva."
+   }
+  },
+  {
+   "id": "en-w19-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "It's cheap. However, it's far.",
+   "answers": [
+    "It's cheap. However, it's far.",
+    "It is cheap. However, it's far."
+   ],
+   "explanation": "É barato. Porém, é longe.",
+   "lang": "en",
+   "example": {
+    "text": "It's cheap. However, it's far.",
+    "translation": "É barato. Porém, é longe."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Did you like the flat?",
+     "translation": "Gostou do apartamento?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Yes, although it's a bit small.",
+     "translation": "Sim, embora seja um pouco pequeno."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Is it far?",
+     "translation": "É longe?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Yes, so I need a car. However, it's cheap.",
+     "translation": "É, então preciso de carro. Porém, é barato."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w19-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale de um lugar com pontos bons e ruins.",
+  "model": "I like my flat because it's quiet. Although it's small, it's cheap. However, it's far.",
+  "checklist": [
+   "Usei although",
+   "Usei because",
+   "Usei however"
+  ]
+ },
+ "vocabulary": []
+}

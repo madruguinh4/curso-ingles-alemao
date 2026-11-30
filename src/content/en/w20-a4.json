@@ -1,0 +1,284 @@
+{
+ "id": "en-w20-a4",
+ "weekId": "en-w20",
+ "language": "en",
+ "title": "A entrevista",
+ "objective": "Falar de si no trabalho.",
+ "steps": [
+  {
+   "id": "en-w20-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Segue meu currículo em anexo.”",
+   "tokens": [
+    "Please",
+    "find",
+    "my",
+    "CV",
+    "attached"
+   ],
+   "answer": "Please find my CV attached",
+   "explanation": "Please find my CV attached. = Segue meu currículo em anexo.",
+   "example": {
+    "text": "Please find my CV attached.",
+    "translation": "Segue meu currículo em anexo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I have five years of experience.",
+   "translation": "Tenho cinco anos de experiência.",
+   "rule": "Aqui, experience não tem plural."
+  },
+  {
+   "id": "en-w20-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I have five years of experience.”?",
+   "options": [
+    "Tenho cinco anos de experiência.",
+    "Sou responsável por uma equipe de seis.",
+    "Estou acostumado a trabalhar sob pressão."
+   ],
+   "answer": 0,
+   "explanation": "Aqui, experience não tem plural.",
+   "why": [
+    "",
+    "“Sou responsável por uma equipe de seis.” se diz “I'm responsible for a team of six.”.",
+    "“Estou acostumado a trabalhar sob pressão.” se diz “I'm used to working under pressure.”."
+   ],
+   "example": {
+    "text": "I have five years of experience.",
+    "translation": "Tenho cinco anos de experiência."
+   },
+   "more": {
+    "text": "Tell me about your experience.",
+    "translation": "Fale da sua experiência."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm responsible for a team of six.",
+   "translation": "Sou responsável por uma equipe de seis.",
+   "rule": "Responsável por = responsible for.",
+   "avoid": {
+    "wrong": "responsible of a team",
+    "right": "responsible for a team"
+   }
+  },
+  {
+   "id": "en-w20-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "responsible for a team",
+    "responsible of a team"
+   ],
+   "answer": 0,
+   "explanation": "Responsável por = responsible for.",
+   "example": {
+    "text": "I'm responsible for a team of six.",
+    "translation": "Sou responsável por uma equipe de seis."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm used to working under pressure.",
+   "translation": "Estou acostumado a trabalhar sob pressão.",
+   "rule": "Be used to + -ing = estar acostumado."
+  },
+  {
+   "id": "en-w20-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I'm used to working under pressure.”?",
+   "options": [
+    "Estou acostumado a trabalhar sob pressão.",
+    "Meu ponto forte principal é a organização.",
+    "Gostaria de melhorar meu inglês."
+   ],
+   "answer": 0,
+   "explanation": "Be used to + -ing = estar acostumado.",
+   "why": [
+    "",
+    "“Meu ponto forte principal é a organização.” se diz “My main strength is organisation.”.",
+    "“Gostaria de melhorar meu inglês.” se diz “I'd like to improve my English.”."
+   ],
+   "example": {
+    "text": "I'm used to working under pressure.",
+    "translation": "Estou acostumado a trabalhar sob pressão."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "My main strength is organisation.",
+   "translation": "Meu ponto forte principal é a organização.",
+   "rule": "Strength = ponto forte."
+  },
+  {
+   "id": "en-w20-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu ponto forte principal é a organização.”",
+   "tokens": [
+    "My",
+    "main",
+    "strength",
+    "is",
+    "organisation"
+   ],
+   "answer": "My main strength is organisation",
+   "explanation": "Strength = ponto forte.",
+   "example": {
+    "text": "My main strength is organisation.",
+    "translation": "Meu ponto forte principal é a organização."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'd like to improve my English.",
+   "translation": "Gostaria de melhorar meu inglês.",
+   "rule": "Responde bem a \"qual o seu ponto fraco?\"."
+  },
+  {
+   "id": "en-w20-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I'd like to improve my English.”?",
+   "options": [
+    "Gostaria de melhorar meu inglês.",
+    "Tenho cinco anos de experiência.",
+    "Sou responsável por uma equipe de seis."
+   ],
+   "answer": 0,
+   "explanation": "Responde bem a \"qual o seu ponto fraco?\".",
+   "why": [
+    "",
+    "“Tenho cinco anos de experiência.” se diz “I have five years of experience.”.",
+    "“Sou responsável por uma equipe de seis.” se diz “I'm responsible for a team of six.”."
+   ],
+   "example": {
+    "text": "I'd like to improve my English.",
+    "translation": "Gostaria de melhorar meu inglês."
+   }
+  },
+  {
+   "id": "en-w20-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My main ___ is organisation. (Meu ponto forte principal é a organização.)",
+   "answers": [
+    "strength"
+   ],
+   "explanation": "Strength = ponto forte.",
+   "example": {
+    "text": "My main strength is organisation.",
+    "translation": "Meu ponto forte principal é a organização."
+   }
+  },
+  {
+   "id": "en-w20-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have five years of ___. (Tenho cinco anos de experiência.)",
+   "answers": [
+    "experience"
+   ],
+   "explanation": "Aqui, experience não tem plural.",
+   "example": {
+    "text": "I have five years of experience.",
+    "translation": "Tenho cinco anos de experiência."
+   },
+   "more": {
+    "text": "Tell me about your experience.",
+    "translation": "Fale da sua experiência."
+   }
+  },
+  {
+   "id": "en-w20-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'd like to ___ my English. (Gostaria de melhorar meu inglês.)",
+   "answers": [
+    "improve"
+   ],
+   "explanation": "Responde bem a \"qual o seu ponto fraco?\".",
+   "example": {
+    "text": "I'd like to improve my English.",
+    "translation": "Gostaria de melhorar meu inglês."
+   }
+  },
+  {
+   "id": "en-w20-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Sou responsável por uma equipe de seis.",
+   "instruction": "Escreva em inglês. Use: responsible",
+   "answers": [
+    "I'm responsible for a team of six.",
+    "I am responsible for a team of six."
+   ],
+   "explanation": "Responsável por = responsible for.",
+   "example": {
+    "text": "I'm responsible for a team of six.",
+    "translation": "Sou responsável por uma equipe de seis."
+   }
+  },
+  {
+   "id": "en-w20-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I'm used to working under pressure.",
+   "answers": [
+    "I'm used to working under pressure.",
+    "I am used to working under pressure."
+   ],
+   "explanation": "Estou acostumado a trabalhar sob pressão.",
+   "lang": "en",
+   "example": {
+    "text": "I'm used to working under pressure.",
+    "translation": "Estou acostumado a trabalhar sob pressão."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Woman",
+     "text": "Tell me about your experience.",
+     "translation": "Fale da sua experiência."
+    },
+    {
+     "speaker": "Ana",
+     "text": "I've been managing a team for three years.",
+     "translation": "Gerencio uma equipe há três anos."
+    },
+    {
+     "speaker": "Woman",
+     "text": "Why did you apply for this job?",
+     "translation": "Por que se candidatou a esta vaga?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Because I'd like to learn new things.",
+     "translation": "Porque gostaria de aprender coisas novas."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w20-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Apresente-se em uma entrevista, em 1 minuto.",
+  "model": "I have five years of experience. I'm responsible for a team of six. I'm used to working under pressure. I'd like to improve my English.",
+  "checklist": [
+   "Falei da experiência",
+   "Usei responsible for",
+   "Usei used to + -ing",
+   "Falei um objetivo"
+  ]
+ },
+ "vocabulary": []
+}

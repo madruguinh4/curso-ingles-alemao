@@ -1,0 +1,288 @@
+{
+ "id": "en-w08-a3",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Palavras: O que você fez?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w08-a3-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Com licença, onde fica a estação?”",
+   "tokens": [
+    "Excuse",
+    "me",
+    "where",
+    "is",
+    "the",
+    "station"
+   ],
+   "answer": "Excuse me where is the station",
+   "explanation": "Excuse me, where is the station? = Com licença, onde fica a estação?",
+   "example": {
+    "text": "Excuse me, where is the station?",
+    "translation": "Com licença, onde fica a estação?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "watch",
+     "translation": "assistir"
+    },
+    {
+     "term": "last night",
+     "translation": "ontem à noite"
+    },
+    {
+     "term": "went",
+     "translation": "foi, fomos (passado de go)"
+    },
+    {
+     "term": "beach",
+     "translation": "praia"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a3-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "watch",
+     "translation": "assistir"
+    },
+    {
+     "term": "last night",
+     "translation": "ontem à noite"
+    },
+    {
+     "term": "went",
+     "translation": "foi, fomos (passado de go)"
+    },
+    {
+     "term": "beach",
+     "translation": "praia"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I watched a film last night.",
+    "translation": "Eu assisti a um filme ontem à noite."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ate",
+     "translation": "comeu (passado de eat)"
+    },
+    {
+     "term": "pizza",
+     "translation": "pizza"
+    },
+    {
+     "term": "didn't",
+     "translation": "não (passado)"
+    },
+    {
+     "term": "did",
+     "translation": "(marca pergunta no passado)"
+    },
+    {
+     "term": "watched",
+     "translation": "assistiu"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a3-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ate",
+     "translation": "comeu (passado de eat)"
+    },
+    {
+     "term": "pizza",
+     "translation": "pizza"
+    },
+    {
+     "term": "didn't",
+     "translation": "não (passado)"
+    },
+    {
+     "term": "did",
+     "translation": "(marca pergunta no passado)"
+    },
+    {
+     "term": "watched",
+     "translation": "assistiu"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I watched a film last night.",
+    "translation": "Eu assisti a um filme ontem à noite."
+   }
+  },
+  {
+   "id": "en-w08-a3-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “assistir”?",
+   "options": [
+    "last night",
+    "went",
+    "watch"
+   ],
+   "answer": 2,
+   "explanation": "watch = assistir",
+   "why": [
+    "“last night” quer dizer “ontem à noite”.",
+    "“went” quer dizer “foi, fomos (passado de go)”.",
+    ""
+   ],
+   "example": {
+    "text": "I watched a film last night.",
+    "translation": "Eu assisti a um filme ontem à noite."
+   }
+  },
+  {
+   "id": "en-w08-a3-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “foi, fomos (passado de go)”?",
+   "options": [
+    "beach",
+    "ate",
+    "went"
+   ],
+   "answer": 2,
+   "explanation": "went = foi, fomos (passado de go)",
+   "why": [
+    "“beach” quer dizer “praia”.",
+    "“ate” quer dizer “comeu (passado de eat)”.",
+    ""
+   ],
+   "example": {
+    "text": "We went to the beach.",
+    "translation": "Nós fomos à praia."
+   }
+  },
+  {
+   "id": "en-w08-a3-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “comeu (passado de eat)”?",
+   "options": [
+    "pizza",
+    "didn't",
+    "ate"
+   ],
+   "answer": 2,
+   "explanation": "ate = comeu (passado de eat)",
+   "why": [
+    "“pizza” quer dizer “pizza”.",
+    "“didn't” quer dizer “não (passado)”.",
+    ""
+   ],
+   "example": {
+    "text": "She ate a pizza.",
+    "translation": "Ela comeu uma pizza."
+   }
+  },
+  {
+   "id": "en-w08-a3-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "last night",
+   "answers": [
+    "last night"
+   ],
+   "explanation": "ontem à noite",
+   "lang": "en",
+   "example": {
+    "text": "I watched a film last night.",
+    "translation": "Eu assisti a um filme ontem à noite."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w08-a3-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "watch\nlast night\nwent\nbeach\nate\npizza\ndidn't\ndid",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w08-a3-v1",
+   "term": "watch",
+   "translation": "assistir",
+   "example": "I watched a film last night.",
+   "exampleTranslation": "Eu assisti a um filme ontem à noite."
+  },
+  {
+   "id": "en-w08-a3-v2",
+   "term": "last night",
+   "translation": "ontem à noite",
+   "example": "I watched a film last night.",
+   "exampleTranslation": "Eu assisti a um filme ontem à noite."
+  },
+  {
+   "id": "en-w08-a3-v3",
+   "term": "went",
+   "translation": "foi, fomos (passado de go)",
+   "example": "We went to the beach.",
+   "exampleTranslation": "Nós fomos à praia."
+  },
+  {
+   "id": "en-w08-a3-v4",
+   "term": "beach",
+   "translation": "praia",
+   "example": "We went to the beach.",
+   "exampleTranslation": "Nós fomos à praia."
+  },
+  {
+   "id": "en-w08-a3-v5",
+   "term": "ate",
+   "translation": "comeu (passado de eat)",
+   "example": "She ate a pizza.",
+   "exampleTranslation": "Ela comeu uma pizza."
+  },
+  {
+   "id": "en-w08-a3-v6",
+   "term": "pizza",
+   "translation": "pizza",
+   "example": "She ate a pizza.",
+   "exampleTranslation": "Ela comeu uma pizza."
+  },
+  {
+   "id": "en-w08-a3-v7",
+   "term": "didn't",
+   "translation": "não (passado)",
+   "example": "I didn't see Tom.",
+   "exampleTranslation": "Eu não vi o Tom."
+  },
+  {
+   "id": "en-w08-a3-v8",
+   "term": "did",
+   "translation": "(marca pergunta no passado)",
+   "example": "What did you do yesterday?",
+   "exampleTranslation": "O que você fez ontem?"
+  }
+ ]
+}

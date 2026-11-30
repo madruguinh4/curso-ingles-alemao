@@ -1,0 +1,280 @@
+{
+ "id": "de-w02-a4",
+ "weekId": "de-w02",
+ "language": "de",
+ "title": "O que você faz?",
+ "objective": "Falar de trabalho e estudo.",
+ "steps": [
+  {
+   "id": "de-w02-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu tenho vinte anos.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "zwanzig",
+    "Jahre",
+    "alt"
+   ],
+   "answer": "Ich bin zwanzig Jahre alt",
+   "explanation": "Ich bin zwanzig Jahre alt. = Eu tenho vinte anos.",
+   "example": {
+    "text": "Ich bin zwanzig Jahre alt.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Was machst du beruflich?",
+   "translation": "O que você faz profissionalmente?",
+   "rule": "Com du, o verbo termina em -st."
+  },
+  {
+   "id": "de-w02-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Was machst du beruflich?”?",
+   "options": [
+    "Eu sou professora.",
+    "O que você faz profissionalmente?",
+    "Ele trabalha no hospital."
+   ],
+   "answer": 1,
+   "explanation": "Com du, o verbo termina em -st.",
+   "why": [
+    "“Eu sou professora.” se diz “Ich bin Lehrerin.”.",
+    "",
+    "“Ele trabalha no hospital.” se diz “Er arbeitet im Krankenhaus.”."
+   ],
+   "example": {
+    "text": "Was machst du beruflich?",
+    "translation": "O que você faz profissionalmente?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich bin Lehrerin.",
+   "translation": "Eu sou professora.",
+   "rule": "Profissão vem sem artigo.",
+   "avoid": {
+    "wrong": "Ich bin eine Lehrerin.",
+    "right": "Ich bin Lehrerin."
+   }
+  },
+  {
+   "id": "de-w02-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich bin Lehrerin.",
+    "Ich bin eine Lehrerin."
+   ],
+   "answer": 0,
+   "explanation": "Profissão vem sem artigo.",
+   "example": {
+    "text": "Ich bin Lehrerin.",
+    "translation": "Eu sou professora."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er arbeitet im Krankenhaus.",
+   "translation": "Ele trabalha no hospital.",
+   "rule": "Arbeiten ganha um e: er arbeitet."
+  },
+  {
+   "id": "de-w02-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Er arbeitet im Krankenhaus.”?",
+   "options": [
+    "Eu aprendo alemão.",
+    "Nós somos estudantes.",
+    "Ele trabalha no hospital."
+   ],
+   "answer": 2,
+   "explanation": "Arbeiten ganha um e: er arbeitet.",
+   "why": [
+    "“Eu aprendo alemão.” se diz “Ich lerne Deutsch.”.",
+    "“Nós somos estudantes.” se diz “Wir sind Studenten.”.",
+    ""
+   ],
+   "example": {
+    "text": "Er arbeitet im Krankenhaus.",
+    "translation": "Ele trabalha no hospital."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich lerne Deutsch.",
+   "translation": "Eu aprendo alemão.",
+   "rule": "Com ich, o verbo termina em -e."
+  },
+  {
+   "id": "de-w02-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu aprendo alemão.”",
+   "tokens": [
+    "Ich",
+    "lerne",
+    "Deutsch"
+   ],
+   "answer": "Ich lerne Deutsch",
+   "explanation": "Com ich, o verbo termina em -e.",
+   "example": {
+    "text": "Ich lerne Deutsch.",
+    "translation": "Eu aprendo alemão."
+   },
+   "more": {
+    "text": "Toll! Ich lerne Portugiesisch.",
+    "translation": "Legal! Eu aprendo português."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir sind Studenten.",
+   "translation": "Nós somos estudantes.",
+   "rule": "Wir sind = nós somos."
+  },
+  {
+   "id": "de-w02-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wir sind Studenten.”?",
+   "options": [
+    "O que você faz profissionalmente?",
+    "Eu sou professora.",
+    "Nós somos estudantes."
+   ],
+   "answer": 2,
+   "explanation": "Wir sind = nós somos.",
+   "why": [
+    "“O que você faz profissionalmente?” se diz “Was machst du beruflich?”.",
+    "“Eu sou professora.” se diz “Ich bin Lehrerin.”.",
+    ""
+   ],
+   "example": {
+    "text": "Wir sind Studenten.",
+    "translation": "Nós somos estudantes."
+   }
+  },
+  {
+   "id": "de-w02-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ Deutsch. (Eu aprendo alemão.)",
+   "answers": [
+    "lerne"
+   ],
+   "explanation": "Com ich, o verbo termina em -e.",
+   "example": {
+    "text": "Ich lerne Deutsch.",
+    "translation": "Eu aprendo alemão."
+   },
+   "more": {
+    "text": "Toll! Ich lerne Portugiesisch.",
+    "translation": "Legal! Eu aprendo português."
+   }
+  },
+  {
+   "id": "de-w02-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Was ___ du beruflich? (O que você faz profissionalmente?)",
+   "answers": [
+    "machst"
+   ],
+   "explanation": "Com du, o verbo termina em -st.",
+   "example": {
+    "text": "Was machst du beruflich?",
+    "translation": "O que você faz profissionalmente?"
+   }
+  },
+  {
+   "id": "de-w02-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir ___ Studenten. (Nós somos estudantes.)",
+   "answers": [
+    "sind"
+   ],
+   "explanation": "Wir sind = nós somos.",
+   "example": {
+    "text": "Wir sind Studenten.",
+    "translation": "Nós somos estudantes."
+   }
+  },
+  {
+   "id": "de-w02-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu sou professora.",
+   "instruction": "Escreva em alemão. Use: Lehrerin",
+   "answers": [
+    "Ich bin Lehrerin."
+   ],
+   "explanation": "Profissão vem sem artigo.",
+   "example": {
+    "text": "Ich bin Lehrerin.",
+    "translation": "Eu sou professora."
+   }
+  },
+  {
+   "id": "de-w02-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sie ist Lehrerin.",
+   "answers": [
+    "Sie ist Lehrerin."
+   ],
+   "explanation": "Ela é professora.",
+   "lang": "de",
+   "example": {
+    "text": "Sie ist Lehrerin.",
+    "translation": "Ela é professora."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Was machst du beruflich?",
+     "translation": "O que você faz?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ich arbeite im Krankenhaus. Und du?",
+     "translation": "Trabalho no hospital. E você?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ich bin Lehrerin.",
+     "translation": "Sou professora."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Toll! Ich lerne Portugiesisch.",
+     "translation": "Legal! Eu aprendo português."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w02-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga o que você faz e o que aprende.",
+  "model": "Ich bin Lehrerin. Ich arbeite in São Paulo. Ich lerne Deutsch.",
+  "checklist": [
+   "Profissão sem artigo",
+   "Terminei em -e com ich",
+   "Falei 2 frases"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/452173"
+}

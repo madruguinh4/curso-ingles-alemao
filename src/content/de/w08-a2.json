@@ -1,0 +1,284 @@
+{
+ "id": "de-w08-a2",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Como foi ontem?",
+ "objective": "Dizer como as coisas eram.",
+ "steps": [
+  {
+   "id": "de-w08-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Minhas costas doem.”",
+   "tokens": [
+    "Mein",
+    "Rücken",
+    "tut",
+    "weh"
+   ],
+   "answer": "Mein Rücken tut weh",
+   "explanation": "Mein Rücken tut weh. = Minhas costas doem.",
+   "example": {
+    "text": "Mein Rücken tut weh.",
+    "translation": "Minhas costas doem."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich war gestern zu Hause.",
+   "translation": "Eu estava em casa ontem.",
+   "rule": "Bin e ist no passado = war.",
+   "avoid": {
+    "wrong": "Ich bin gestern zu Hause.",
+    "right": "Ich war gestern zu Hause."
+   }
+  },
+  {
+   "id": "de-w08-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich bin gestern zu Hause.",
+    "Ich war gestern zu Hause."
+   ],
+   "answer": 1,
+   "explanation": "Bin e ist no passado = war.",
+   "example": {
+    "text": "Ich war gestern zu Hause.",
+    "translation": "Eu estava em casa ontem."
+   },
+   "more": {
+    "text": "Der Film war nicht gut.",
+    "translation": "O filme não foi bom."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir waren müde.",
+   "translation": "Nós estávamos cansados.",
+   "rule": "Sind no passado = waren."
+  },
+  {
+   "id": "de-w08-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós estávamos cansados.”",
+   "tokens": [
+    "Wir",
+    "waren",
+    "müde"
+   ],
+   "answer": "Wir waren müde",
+   "explanation": "Sind no passado = waren.",
+   "example": {
+    "text": "Wir waren müde.",
+    "translation": "Nós estávamos cansados."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Warst du auf der Party?",
+   "translation": "Você estava na festa?",
+   "rule": "Du warst; na pergunta, o verbo vem primeiro."
+  },
+  {
+   "id": "de-w08-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Warst du auf der Party?”?",
+   "options": [
+    "O filme não foi bom.",
+    "Eu não tinha tempo.",
+    "Você estava na festa?"
+   ],
+   "answer": 2,
+   "explanation": "Du warst; na pergunta, o verbo vem primeiro.",
+   "why": [
+    "“O filme não foi bom.” se diz “Der Film war nicht gut.”.",
+    "“Eu não tinha tempo.” se diz “Ich hatte keine Zeit.”.",
+    ""
+   ],
+   "example": {
+    "text": "Warst du auf der Party?",
+    "translation": "Você estava na festa?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Der Film war nicht gut.",
+   "translation": "O filme não foi bom.",
+   "rule": "Nicht vem antes da característica."
+  },
+  {
+   "id": "de-w08-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O filme não foi bom.”",
+   "tokens": [
+    "Der",
+    "Film",
+    "war",
+    "nicht",
+    "gut"
+   ],
+   "answer": "Der Film war nicht gut",
+   "explanation": "Nicht vem antes da característica.",
+   "example": {
+    "text": "Der Film war nicht gut.",
+    "translation": "O filme não foi bom."
+   },
+   "more": {
+    "text": "Die Suppe schmeckt sehr gut.",
+    "translation": "A sopa está muito gostosa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich hatte keine Zeit.",
+   "translation": "Eu não tinha tempo.",
+   "rule": "Habe no passado = hatte."
+  },
+  {
+   "id": "de-w08-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich hatte keine Zeit.”?",
+   "options": [
+    "Eu estava em casa ontem.",
+    "Nós estávamos cansados.",
+    "Eu não tinha tempo."
+   ],
+   "answer": 2,
+   "explanation": "Habe no passado = hatte.",
+   "why": [
+    "“Eu estava em casa ontem.” se diz “Ich war gestern zu Hause.”.",
+    "“Nós estávamos cansados.” se diz “Wir waren müde.”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich hatte keine Zeit.",
+    "translation": "Eu não tinha tempo."
+   }
+  },
+  {
+   "id": "de-w08-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Film war nicht ___. (O filme não foi bom.)",
+   "answers": [
+    "gut"
+   ],
+   "explanation": "Nicht vem antes da característica.",
+   "example": {
+    "text": "Der Film war nicht gut.",
+    "translation": "O filme não foi bom."
+   },
+   "more": {
+    "text": "Die Suppe schmeckt sehr gut.",
+    "translation": "A sopa está muito gostosa."
+   }
+  },
+  {
+   "id": "de-w08-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ gestern zu Hause. (Eu estava em casa ontem.)",
+   "answers": [
+    "war"
+   ],
+   "explanation": "Bin e ist no passado = war.",
+   "example": {
+    "text": "Ich war gestern zu Hause.",
+    "translation": "Eu estava em casa ontem."
+   },
+   "more": {
+    "text": "Der Film war nicht gut.",
+    "translation": "O filme não foi bom."
+   }
+  },
+  {
+   "id": "de-w08-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ keine Zeit. (Eu não tinha tempo.)",
+   "answers": [
+    "hatte"
+   ],
+   "explanation": "Habe no passado = hatte.",
+   "example": {
+    "text": "Ich hatte keine Zeit.",
+    "translation": "Eu não tinha tempo."
+   }
+  },
+  {
+   "id": "de-w08-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Nós estávamos cansados.",
+   "instruction": "Escreva em alemão. Use: waren",
+   "answers": [
+    "Wir waren müde."
+   ],
+   "explanation": "Sind no passado = waren.",
+   "example": {
+    "text": "Wir waren müde.",
+    "translation": "Nós estávamos cansados."
+   }
+  },
+  {
+   "id": "de-w08-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich bin nicht müde.",
+   "answers": [
+    "Ich bin nicht müde."
+   ],
+   "explanation": "Não estou cansado.",
+   "lang": "de",
+   "example": {
+    "text": "Ich bin nicht müde.",
+    "translation": "Não estou cansado."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Warst du auf der Party?",
+     "translation": "Você estava na festa?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Nein, ich war zu Hause. Ich war müde.",
+     "translation": "Não, eu estava em casa. Estava cansada."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Die Party war toll!",
+     "translation": "A festa foi ótima!"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Und die Musik?",
+     "translation": "E a música?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w08-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga onde você estava ontem e como se sentia.",
+  "model": "Ich war gestern zu Hause. Ich war müde.",
+  "checklist": [
+   "Usei war",
+   "Disse gestern",
+   "Falei 2 frases"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/1314546"
+}

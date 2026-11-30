@@ -1,0 +1,294 @@
+{
+ "id": "en-w02-a1",
+ "weekId": "en-w02",
+ "language": "en",
+ "title": "Palavras: Quantos anos?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w02-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Meu nome é Ana.”",
+   "tokens": [
+    "My",
+    "name",
+    "is",
+    "Ana"
+   ],
+   "answer": "My name is Ana",
+   "explanation": "My name is Ana. = Meu nome é Ana.",
+   "example": {
+    "text": "My name is Ana.",
+    "translation": "Meu nome é Ana."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "old",
+     "translation": "velho; anos (idade)"
+    },
+    {
+     "term": "twenty",
+     "translation": "vinte"
+    },
+    {
+     "term": "year",
+     "translation": "ano"
+    },
+    {
+     "term": "thirty",
+     "translation": "trinta"
+    },
+    {
+     "term": "only",
+     "translation": "só, apenas"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "old",
+     "translation": "velho; anos (idade)"
+    },
+    {
+     "term": "twenty",
+     "translation": "vinte"
+    },
+    {
+     "term": "year",
+     "translation": "ano"
+    },
+    {
+     "term": "thirty",
+     "translation": "trinta"
+    },
+    {
+     "term": "only",
+     "translation": "só, apenas"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "How old are you?",
+    "translation": "Quantos anos você tem?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ten",
+     "translation": "dez"
+    },
+    {
+     "term": "brother",
+     "translation": "irmão"
+    },
+    {
+     "term": "eighteen",
+     "translation": "dezoito"
+    },
+    {
+     "term": "years",
+     "translation": "anos"
+    },
+    {
+     "term": "he",
+     "translation": "ele"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ten",
+     "translation": "dez"
+    },
+    {
+     "term": "brother",
+     "translation": "irmão"
+    },
+    {
+     "term": "eighteen",
+     "translation": "dezoito"
+    },
+    {
+     "term": "years",
+     "translation": "anos"
+    },
+    {
+     "term": "he",
+     "translation": "ele"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I am twenty years old.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "id": "en-w02-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “velho; anos (idade)”?",
+   "options": [
+    "old",
+    "twenty",
+    "year"
+   ],
+   "answer": 0,
+   "explanation": "old = velho; anos (idade)",
+   "why": [
+    "",
+    "“twenty” quer dizer “vinte”.",
+    "“year” quer dizer “ano”."
+   ],
+   "example": {
+    "text": "How old are you?",
+    "translation": "Quantos anos você tem?"
+   }
+  },
+  {
+   "id": "en-w02-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “ano”?",
+   "options": [
+    "year",
+    "thirty",
+    "only"
+   ],
+   "answer": 0,
+   "explanation": "year = ano",
+   "why": [
+    "",
+    "“thirty” quer dizer “trinta”.",
+    "“only” quer dizer “só, apenas”."
+   ],
+   "example": {
+    "text": "I am twenty years old.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "id": "en-w02-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “só, apenas”?",
+   "options": [
+    "only",
+    "ten",
+    "brother"
+   ],
+   "answer": 0,
+   "explanation": "only = só, apenas",
+   "why": [
+    "",
+    "“ten” quer dizer “dez”.",
+    "“brother” quer dizer “irmão”."
+   ],
+   "example": {
+    "text": "He is only ten.",
+    "translation": "Ele só tem dez anos."
+   }
+  },
+  {
+   "id": "en-w02-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "twenty",
+   "answers": [
+    "twenty"
+   ],
+   "explanation": "vinte",
+   "lang": "en",
+   "example": {
+    "text": "I am twenty years old.",
+    "translation": "Eu tenho vinte anos."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w02-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "old\ntwenty\nyear\nthirty\nonly\nten\nbrother\neighteen",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w02-a1-v1",
+   "term": "old",
+   "translation": "velho; anos (idade)",
+   "example": "How old are you?",
+   "exampleTranslation": "Quantos anos você tem?"
+  },
+  {
+   "id": "en-w02-a1-v2",
+   "term": "twenty",
+   "translation": "vinte",
+   "example": "I am twenty years old.",
+   "exampleTranslation": "Eu tenho vinte anos."
+  },
+  {
+   "id": "en-w02-a1-v3",
+   "term": "year",
+   "translation": "ano",
+   "example": "I am twenty years old.",
+   "exampleTranslation": "Eu tenho vinte anos."
+  },
+  {
+   "id": "en-w02-a1-v4",
+   "term": "thirty",
+   "translation": "trinta",
+   "example": "She is thirty.",
+   "exampleTranslation": "Ela tem trinta anos."
+  },
+  {
+   "id": "en-w02-a1-v5",
+   "term": "only",
+   "translation": "só, apenas",
+   "example": "He is only ten.",
+   "exampleTranslation": "Ele só tem dez anos."
+  },
+  {
+   "id": "en-w02-a1-v6",
+   "term": "ten",
+   "translation": "dez",
+   "example": "He is only ten.",
+   "exampleTranslation": "Ele só tem dez anos."
+  },
+  {
+   "id": "en-w02-a1-v7",
+   "term": "brother",
+   "translation": "irmão",
+   "example": "My brother is eighteen.",
+   "exampleTranslation": "Meu irmão tem dezoito anos."
+  },
+  {
+   "id": "en-w02-a1-v8",
+   "term": "eighteen",
+   "translation": "dezoito",
+   "example": "My brother is eighteen.",
+   "exampleTranslation": "Meu irmão tem dezoito anos."
+  }
+ ]
+}

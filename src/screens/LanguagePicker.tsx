@@ -2,7 +2,7 @@ import { Navigate, useNavigate } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ChevronRight, Plus } from 'lucide-react'
 import { db } from '../lib/db'
-import { lessonsFor } from '../lib/content'
+import { getLesson, lessonsFor } from '../lib/content'
 import { currentWeek } from '../lib/course'
 import { LANGUAGE_NAMES, type Language } from '../lib/types'
 import { useEnrollments, setActiveEnrollment, startLanguage } from '../state/useEnrollments'
@@ -14,7 +14,7 @@ import { Screen, Spinner } from '../components/ui'
 export function LanguagePicker() {
   const all = useEnrollments()
   const nav = useNavigate()
-  const completions = useLiveQuery(() => db.completions.toArray(), [])
+  const completions = useLiveQuery(() => db.completions.toArray().then((cs) => cs.filter((c) => getLesson(c.lessonId))), [])
   if (!all || !completions) return <Spinner />
   if (!all.length) return <Navigate to="/welcome" replace />
   const missing = (['en', 'de'] as Language[]).filter((l) => !all.some((e) => e.language === l))
@@ -32,7 +32,7 @@ export function LanguagePicker() {
               <span className="chip chip-accent font-mono text-base px-3 py-1">{e.language.toUpperCase()}</span>
               <span className="grow">
                 <span className="text-xl font-bold">{LANGUAGE_NAMES[e.language]}</span>
-                <span className="block text-sm muted">{w ? `Semana ${w.number} · ${done} aula(s) concluída(s) · ${lessonsFor(e.language).length} disponíveis` : 'Tudo concluído'}</span>
+                <span className="block text-sm muted">{w ? `Unidade ${w.number} · ${done} aula(s) concluída(s) · ${lessonsFor(e.language).length} disponíveis` : 'Tudo concluído'}</span>
               </span>
               <ChevronRight className="muted" />
             </button>

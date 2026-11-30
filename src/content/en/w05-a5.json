@@ -1,0 +1,351 @@
+{
+ "id": "en-w05-a5",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "Palavras: A conta, por favor",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w05-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu gosto de música.”",
+   "tokens": [
+    "I",
+    "like",
+    "music"
+   ],
+   "answer": "I like music",
+   "explanation": "I like music. = Eu gosto de música.",
+   "example": {
+    "text": "I like music.",
+    "translation": "Eu gosto de música."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "soup",
+     "translation": "sopa"
+    },
+    {
+     "term": "delicious",
+     "translation": "delicioso(a)"
+    },
+    {
+     "term": "too",
+     "translation": "demais"
+    },
+    {
+     "term": "salty",
+     "translation": "salgado(a)"
+    },
+    {
+     "term": "bill",
+     "translation": "conta"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "soup",
+     "translation": "sopa"
+    },
+    {
+     "term": "delicious",
+     "translation": "delicioso(a)"
+    },
+    {
+     "term": "too",
+     "translation": "demais"
+    },
+    {
+     "term": "salty",
+     "translation": "salgado(a)"
+    },
+    {
+     "term": "bill",
+     "translation": "conta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "The soup is delicious.",
+    "translation": "A sopa está deliciosa."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "pay",
+     "translation": "pagar"
+    },
+    {
+     "term": "card",
+     "translation": "cartão"
+    },
+    {
+     "term": "change",
+     "translation": "troco"
+    },
+    {
+     "term": "keep",
+     "translation": "manter, ficar com"
+    },
+    {
+     "term": "of",
+     "translation": "de"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "pay",
+     "translation": "pagar"
+    },
+    {
+     "term": "card",
+     "translation": "cartão"
+    },
+    {
+     "term": "change",
+     "translation": "troco"
+    },
+    {
+     "term": "keep",
+     "translation": "manter, ficar com"
+    },
+    {
+     "term": "of",
+     "translation": "de"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Can I pay by card?",
+    "translation": "Posso pagar com cartão?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "course",
+     "translation": "(of course) claro"
+    },
+    {
+     "term": "was",
+     "translation": "era, estava"
+    },
+    {
+     "term": "everything",
+     "translation": "tudo"
+    },
+    {
+     "term": "OK",
+     "translation": "bem, certo"
+    },
+    {
+     "term": "problem",
+     "translation": "problema"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "course",
+     "translation": "(of course) claro"
+    },
+    {
+     "term": "was",
+     "translation": "era, estava"
+    },
+    {
+     "term": "everything",
+     "translation": "tudo"
+    },
+    {
+     "term": "OK",
+     "translation": "bem, certo"
+    },
+    {
+     "term": "problem",
+     "translation": "problema"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Of course. Was everything OK?",
+    "translation": "Claro. Estava tudo bem?"
+   }
+  },
+  {
+   "id": "en-w05-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “sopa”?",
+   "options": [
+    "soup",
+    "delicious",
+    "too"
+   ],
+   "answer": 0,
+   "explanation": "soup = sopa",
+   "why": [
+    "",
+    "“delicious” quer dizer “delicioso(a)”.",
+    "“too” quer dizer “demais”."
+   ],
+   "example": {
+    "text": "The soup is delicious.",
+    "translation": "A sopa está deliciosa."
+   }
+  },
+  {
+   "id": "en-w05-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “demais”?",
+   "options": [
+    "too",
+    "salty",
+    "bill"
+   ],
+   "answer": 0,
+   "explanation": "too = demais",
+   "why": [
+    "",
+    "“salty” quer dizer “salgado(a)”.",
+    "“bill” quer dizer “conta”."
+   ],
+   "example": {
+    "text": "This is too salty.",
+    "translation": "Isto está salgado demais."
+   }
+  },
+  {
+   "id": "en-w05-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “conta”?",
+   "options": [
+    "bill",
+    "pay",
+    "card"
+   ],
+   "answer": 0,
+   "explanation": "bill = conta",
+   "why": [
+    "",
+    "“pay” quer dizer “pagar”.",
+    "“card” quer dizer “cartão”."
+   ],
+   "example": {
+    "text": "Can I have the bill, please?",
+    "translation": "Pode trazer a conta, por favor?"
+   }
+  },
+  {
+   "id": "en-w05-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "delicious",
+   "answers": [
+    "delicious"
+   ],
+   "explanation": "delicioso(a)",
+   "lang": "en",
+   "example": {
+    "text": "The soup is delicious.",
+    "translation": "A sopa está deliciosa."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w05-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "soup\ndelicious\ntoo\nsalty\nbill\npay\ncard\nchange",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w05-a5-v1",
+   "term": "soup",
+   "translation": "sopa",
+   "example": "The soup is delicious.",
+   "exampleTranslation": "A sopa está deliciosa."
+  },
+  {
+   "id": "en-w05-a5-v2",
+   "term": "delicious",
+   "translation": "delicioso(a)",
+   "example": "The soup is delicious.",
+   "exampleTranslation": "A sopa está deliciosa."
+  },
+  {
+   "id": "en-w05-a5-v3",
+   "term": "too",
+   "translation": "demais",
+   "example": "This is too salty.",
+   "exampleTranslation": "Isto está salgado demais."
+  },
+  {
+   "id": "en-w05-a5-v4",
+   "term": "salty",
+   "translation": "salgado(a)",
+   "example": "This is too salty.",
+   "exampleTranslation": "Isto está salgado demais."
+  },
+  {
+   "id": "en-w05-a5-v5",
+   "term": "bill",
+   "translation": "conta",
+   "example": "Can I have the bill, please?",
+   "exampleTranslation": "Pode trazer a conta, por favor?"
+  },
+  {
+   "id": "en-w05-a5-v6",
+   "term": "pay",
+   "translation": "pagar",
+   "example": "Can I pay by card?",
+   "exampleTranslation": "Posso pagar com cartão?"
+  },
+  {
+   "id": "en-w05-a5-v7",
+   "term": "card",
+   "translation": "cartão",
+   "example": "Can I pay by card?",
+   "exampleTranslation": "Posso pagar com cartão?"
+  },
+  {
+   "id": "en-w05-a5-v8",
+   "term": "change",
+   "translation": "troco",
+   "example": "Keep the change.",
+   "exampleTranslation": "Fique com o troco."
+  }
+ ]
+}

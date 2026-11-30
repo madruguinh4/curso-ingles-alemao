@@ -1,0 +1,300 @@
+{
+ "id": "de-w03-a4",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Como é essa pessoa?",
+ "objective": "Descrever pessoas.",
+ "steps": [
+  {
+   "id": "de-w03-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Este é o meu pai.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "mein",
+    "Vater"
+   ],
+   "answer": "Das ist mein Vater",
+   "explanation": "Das ist mein Vater. = Este é o meu pai.",
+   "example": {
+    "text": "Das ist mein Vater.",
+    "translation": "Este é o meu pai."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie ist groß.",
+   "translation": "Ela é alta.",
+   "rule": "Depois de ist, a característica não muda."
+  },
+  {
+   "id": "de-w03-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Sie ist groß.”?",
+   "options": [
+    "Ele tem cabelo curto.",
+    "Meu amigo é engraçado.",
+    "Ela é alta."
+   ],
+   "answer": 2,
+   "explanation": "Depois de ist, a característica não muda.",
+   "why": [
+    "“Ele tem cabelo curto.” se diz “Er hat kurze Haare.”.",
+    "“Meu amigo é engraçado.” se diz “Mein Freund ist lustig.”.",
+    ""
+   ],
+   "example": {
+    "text": "Sie ist groß.",
+    "translation": "Ela é alta."
+   },
+   "more": {
+    "text": "Ist dein Bruder groß?",
+    "translation": "Seu irmão é alto?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er hat kurze Haare.",
+   "translation": "Ele tem cabelo curto.",
+   "rule": "Cabelo em alemão vai no plural: Haare.",
+   "avoid": {
+    "wrong": "Er ist kurze Haare.",
+    "right": "Er hat kurze Haare."
+   }
+  },
+  {
+   "id": "de-w03-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Er ist kurze Haare.",
+    "Er hat kurze Haare."
+   ],
+   "answer": 1,
+   "explanation": "Cabelo em alemão vai no plural: Haare.",
+   "example": {
+    "text": "Er hat kurze Haare.",
+    "translation": "Ele tem cabelo curto."
+   },
+   "more": {
+    "text": "Ja, und er hat kurze Haare.",
+    "translation": "Sim, e ele tem cabelo curto."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Mein Freund ist lustig.",
+   "translation": "Meu amigo é engraçado.",
+   "rule": "Lustig = engraçado."
+  },
+  {
+   "id": "de-w03-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Mein Freund ist lustig.”?",
+   "options": [
+    "Meu amigo é engraçado.",
+    "Eles são muito legais.",
+    "Ele não é tímido."
+   ],
+   "answer": 0,
+   "explanation": "Lustig = engraçado.",
+   "why": [
+    "",
+    "“Eles são muito legais.” se diz “Sie sind sehr nett.”.",
+    "“Ele não é tímido.” se diz “Er ist nicht schüchtern.”."
+   ],
+   "example": {
+    "text": "Mein Freund ist lustig.",
+    "translation": "Meu amigo é engraçado."
+   },
+   "more": {
+    "text": "Nein, er ist sehr lustig!",
+    "translation": "Não, ele é muito engraçado!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie sind sehr nett.",
+   "translation": "Eles são muito legais.",
+   "rule": "Sie sind = eles são."
+  },
+  {
+   "id": "de-w03-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles são muito legais.”",
+   "tokens": [
+    "Sie",
+    "sind",
+    "sehr",
+    "nett"
+   ],
+   "answer": "Sie sind sehr nett",
+   "explanation": "Sie sind = eles são.",
+   "example": {
+    "text": "Sie sind sehr nett.",
+    "translation": "Eles são muito legais."
+   },
+   "more": {
+    "text": "Nein, er ist sehr lustig!",
+    "translation": "Não, ele é muito engraçado!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er ist nicht schüchtern.",
+   "translation": "Ele não é tímido.",
+   "rule": "Nicht nega a característica."
+  },
+  {
+   "id": "de-w03-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Er ist nicht schüchtern.”?",
+   "options": [
+    "Ele não é tímido.",
+    "Ela é alta.",
+    "Ele tem cabelo curto."
+   ],
+   "answer": 0,
+   "explanation": "Nicht nega a característica.",
+   "why": [
+    "",
+    "“Ela é alta.” se diz “Sie ist groß.”.",
+    "“Ele tem cabelo curto.” se diz “Er hat kurze Haare.”."
+   ],
+   "example": {
+    "text": "Er ist nicht schüchtern.",
+    "translation": "Ele não é tímido."
+   }
+  },
+  {
+   "id": "de-w03-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie sind ___ nett. (Eles são muito legais.)",
+   "answers": [
+    "sehr"
+   ],
+   "explanation": "Sie sind = eles são.",
+   "example": {
+    "text": "Sie sind sehr nett.",
+    "translation": "Eles são muito legais."
+   },
+   "more": {
+    "text": "Nein, er ist sehr lustig!",
+    "translation": "Não, ele é muito engraçado!"
+   }
+  },
+  {
+   "id": "de-w03-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie ist ___. (Ela é alta.)",
+   "answers": [
+    "groß"
+   ],
+   "explanation": "Depois de ist, a característica não muda.",
+   "example": {
+    "text": "Sie ist groß.",
+    "translation": "Ela é alta."
+   },
+   "more": {
+    "text": "Ist dein Bruder groß?",
+    "translation": "Seu irmão é alto?"
+   }
+  },
+  {
+   "id": "de-w03-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er ist ___ schüchtern. (Ele não é tímido.)",
+   "answers": [
+    "nicht"
+   ],
+   "explanation": "Nicht nega a característica.",
+   "example": {
+    "text": "Er ist nicht schüchtern.",
+    "translation": "Ele não é tímido."
+   }
+  },
+  {
+   "id": "de-w03-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ele tem cabelo curto.",
+   "instruction": "Escreva em alemão. Use: kurze",
+   "answers": [
+    "Er hat kurze Haare."
+   ],
+   "explanation": "Cabelo em alemão vai no plural: Haare.",
+   "example": {
+    "text": "Er hat kurze Haare.",
+    "translation": "Ele tem cabelo curto."
+   },
+   "more": {
+    "text": "Ja, und er hat kurze Haare.",
+    "translation": "Sim, e ele tem cabelo curto."
+   }
+  },
+  {
+   "id": "de-w03-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Mein Bruder ist sehr groß.",
+   "answers": [
+    "Mein Bruder ist sehr groß."
+   ],
+   "explanation": "Meu irmão é muito alto.",
+   "lang": "de",
+   "example": {
+    "text": "Mein Bruder ist sehr groß.",
+    "translation": "Meu irmão é muito alto."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Ist dein Bruder groß?",
+     "translation": "Seu irmão é alto?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ja, und er hat kurze Haare.",
+     "translation": "Sim, e ele tem cabelo curto."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ist er schüchtern?",
+     "translation": "Ele é tímido?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Nein, er ist sehr lustig!",
+     "translation": "Não, ele é muito engraçado!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w03-a4-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Descreva um amigo em 3 frases.",
+  "model": "Mein Freund ist groß. Er hat kurze Haare. Er ist sehr lustig.",
+  "checklist": [
+   "Usei ist",
+   "Usei hat",
+   "Usei sehr"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/2696014"
+}

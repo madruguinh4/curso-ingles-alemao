@@ -1,0 +1,296 @@
+{
+ "id": "en-w12-a4",
+ "weekId": "en-w12",
+ "language": "en",
+ "title": "Já, ainda não, acabei de",
+ "objective": "Falar do que está pronto.",
+ "steps": [
+  {
+   "id": "en-w12-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Nunca comi sushi.”",
+   "tokens": [
+    "I've",
+    "never",
+    "eaten",
+    "sushi"
+   ],
+   "answer": "I've never eaten sushi",
+   "explanation": "I've never eaten sushi. = Nunca comi sushi.",
+   "example": {
+    "text": "I've never eaten sushi.",
+    "translation": "Nunca comi sushi."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I've just finished.",
+   "translation": "Acabei de terminar.",
+   "rule": "Acabar de = have just."
+  },
+  {
+   "id": "en-w12-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I've just finished.”?",
+   "options": [
+    "Ela já pagou.",
+    "Acabei de terminar.",
+    "Ainda não comemos."
+   ],
+   "answer": 1,
+   "explanation": "Acabar de = have just.",
+   "why": [
+    "“Ela já pagou.” se diz “She has already paid.”.",
+    "",
+    "“Ainda não comemos.” se diz “We haven't eaten yet.”."
+   ],
+   "example": {
+    "text": "I've just finished.",
+    "translation": "Acabei de terminar."
+   },
+   "more": {
+    "text": "No, I've just arrived.",
+    "translation": "Não, acabei de chegar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She has already paid.",
+   "translation": "Ela já pagou.",
+   "rule": "Already = já."
+  },
+  {
+   "id": "en-w12-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela já pagou.”",
+   "tokens": [
+    "She",
+    "has",
+    "already",
+    "paid"
+   ],
+   "answer": "She has already paid",
+   "explanation": "Already = já.",
+   "example": {
+    "text": "She has already paid.",
+    "translation": "Ela já pagou."
+   },
+   "more": {
+    "text": "I've already cooked.",
+    "translation": "Eu já cozinhei."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We haven't eaten yet.",
+   "translation": "Ainda não comemos.",
+   "rule": "Ainda não: yet no fim.",
+   "avoid": {
+    "wrong": "We don't have eaten yet.",
+    "right": "We haven't eaten yet."
+   }
+  },
+  {
+   "id": "en-w12-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "We haven't eaten yet.",
+    "We don't have eaten yet."
+   ],
+   "answer": 0,
+   "explanation": "Ainda não: yet no fim.",
+   "example": {
+    "text": "We haven't eaten yet.",
+    "translation": "Ainda não comemos."
+   },
+   "more": {
+    "text": "Have you done it yet?",
+    "translation": "Você já fez isso?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Have you done it yet?",
+   "translation": "Você já fez isso?",
+   "rule": "Na pergunta, yet no fim = já."
+  },
+  {
+   "id": "en-w12-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você já fez isso?”",
+   "tokens": [
+    "Have",
+    "you",
+    "done",
+    "it",
+    "yet"
+   ],
+   "answer": "Have you done it yet",
+   "explanation": "Na pergunta, yet no fim = já.",
+   "example": {
+    "text": "Have you done it yet?",
+    "translation": "Você já fez isso?"
+   },
+   "more": {
+    "text": "We haven't eaten yet.",
+    "translation": "Ainda não comemos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "He still lives here.",
+   "translation": "Ele ainda mora aqui.",
+   "rule": "Ainda (continua) = still."
+  },
+  {
+   "id": "en-w12-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “He still lives here.”?",
+   "options": [
+    "Acabei de terminar.",
+    "Ele ainda mora aqui.",
+    "Ela já pagou."
+   ],
+   "answer": 1,
+   "explanation": "Ainda (continua) = still.",
+   "why": [
+    "“Acabei de terminar.” se diz “I've just finished.”.",
+    "",
+    "“Ela já pagou.” se diz “She has already paid.”."
+   ],
+   "example": {
+    "text": "He still lives here.",
+    "translation": "Ele ainda mora aqui."
+   }
+  },
+  {
+   "id": "en-w12-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Have you done it ___? (Você já fez isso?)",
+   "answers": [
+    "yet"
+   ],
+   "explanation": "Na pergunta, yet no fim = já.",
+   "example": {
+    "text": "Have you done it yet?",
+    "translation": "Você já fez isso?"
+   },
+   "more": {
+    "text": "We haven't eaten yet.",
+    "translation": "Ainda não comemos."
+   }
+  },
+  {
+   "id": "en-w12-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I've ___ finished. (Acabei de terminar.)",
+   "answers": [
+    "just"
+   ],
+   "explanation": "Acabar de = have just.",
+   "example": {
+    "text": "I've just finished.",
+    "translation": "Acabei de terminar."
+   },
+   "more": {
+    "text": "No, I've just arrived.",
+    "translation": "Não, acabei de chegar."
+   }
+  },
+  {
+   "id": "en-w12-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He ___ lives here. (Ele ainda mora aqui.)",
+   "answers": [
+    "still"
+   ],
+   "explanation": "Ainda (continua) = still.",
+   "example": {
+    "text": "He still lives here.",
+    "translation": "Ele ainda mora aqui."
+   }
+  },
+  {
+   "id": "en-w12-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela já pagou.",
+   "instruction": "Escreva em inglês. Use: already",
+   "answers": [
+    "She has already paid."
+   ],
+   "explanation": "Already = já.",
+   "example": {
+    "text": "She has already paid.",
+    "translation": "Ela já pagou."
+   },
+   "more": {
+    "text": "I've already cooked.",
+    "translation": "Eu já cozinhei."
+   }
+  },
+  {
+   "id": "en-w12-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "We haven't eaten yet.",
+   "answers": [
+    "We haven't eaten yet."
+   ],
+   "explanation": "Ainda não comemos.",
+   "lang": "en",
+   "example": {
+    "text": "We haven't eaten yet.",
+    "translation": "Ainda não comemos."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Have you eaten yet?",
+     "translation": "Você já comeu?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "No, I've just arrived.",
+     "translation": "Não, acabei de chegar."
+    },
+    {
+     "speaker": "Ana",
+     "text": "I've already cooked.",
+     "translation": "Eu já cozinhei."
+    },
+    {
+     "speaker": "Tom",
+     "text": "You're the best!",
+     "translation": "Você é demais!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w12-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga o que já fez hoje e o que ainda não fez.",
+  "model": "I've already eaten. I've just finished work. I haven't called my mother yet.",
+  "checklist": [
+   "Usei already",
+   "Usei just",
+   "Usei yet"
+  ]
+ },
+ "vocabulary": []
+}

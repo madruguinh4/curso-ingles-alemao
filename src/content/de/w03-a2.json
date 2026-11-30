@@ -1,0 +1,298 @@
+{
+ "id": "de-w03-a2",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Minha família",
+ "objective": "Apresentar a família.",
+ "steps": [
+  {
+   "id": "de-w03-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Meu número é cinco, dois, nove.”",
+   "tokens": [
+    "Meine",
+    "Nummer",
+    "ist",
+    "fünf",
+    "zwei",
+    "neun"
+   ],
+   "answer": "Meine Nummer ist fünf zwei neun",
+   "explanation": "Meine Nummer ist fünf, zwei, neun. = Meu número é cinco, dois, nove.",
+   "example": {
+    "text": "Meine Nummer ist fünf, zwei, neun.",
+    "translation": "Meu número é cinco, dois, nove."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist meine Mutter.",
+   "translation": "Esta é a minha mãe.",
+   "rule": "Das ist apresenta alguém."
+  },
+  {
+   "id": "de-w03-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Das ist meine Mutter.”?",
+   "options": [
+    "Esta é a minha mãe.",
+    "Este é o meu pai.",
+    "Eu tenho duas irmãs."
+   ],
+   "answer": 0,
+   "explanation": "Das ist apresenta alguém.",
+   "why": [
+    "",
+    "“Este é o meu pai.” se diz “Das ist mein Vater.”.",
+    "“Eu tenho duas irmãs.” se diz “Ich habe zwei Schwestern.”."
+   ],
+   "example": {
+    "text": "Das ist meine Mutter.",
+    "translation": "Esta é a minha mãe."
+   },
+   "more": {
+    "text": "Das ist mein Vater.",
+    "translation": "Este é o meu pai."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist mein Vater.",
+   "translation": "Este é o meu pai.",
+   "rule": "Com der e das: mein. Com die: meine.",
+   "avoid": {
+    "wrong": "meine Vater",
+    "right": "mein Vater"
+   }
+  },
+  {
+   "id": "de-w03-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "mein Vater",
+    "meine Vater"
+   ],
+   "answer": 0,
+   "explanation": "Com der e das: mein. Com die: meine.",
+   "example": {
+    "text": "Das ist mein Vater.",
+    "translation": "Este é o meu pai."
+   },
+   "more": {
+    "text": "Mein Bruder ist achtzehn.",
+    "translation": "Meu irmão tem dezoito anos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich habe zwei Schwestern.",
+   "translation": "Eu tenho duas irmãs.",
+   "rule": "Ich habe = eu tenho."
+  },
+  {
+   "id": "de-w03-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich habe zwei Schwestern.”?",
+   "options": [
+    "Eu tenho duas irmãs.",
+    "Ela tem um filho.",
+    "O nome dele é Leo."
+   ],
+   "answer": 0,
+   "explanation": "Ich habe = eu tenho.",
+   "why": [
+    "",
+    "“Ela tem um filho.” se diz “Sie hat einen Sohn.”.",
+    "“O nome dele é Leo.” se diz “Sein Name ist Leo.”."
+   ],
+   "example": {
+    "text": "Ich habe zwei Schwestern.",
+    "translation": "Eu tenho duas irmãs."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie hat einen Sohn.",
+   "translation": "Ela tem um filho.",
+   "rule": "Depois de ter, um com der vira einen."
+  },
+  {
+   "id": "de-w03-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela tem um filho.”",
+   "tokens": [
+    "Sie",
+    "hat",
+    "einen",
+    "Sohn"
+   ],
+   "answer": "Sie hat einen Sohn",
+   "explanation": "Depois de ter, um com der vira einen.",
+   "example": {
+    "text": "Sie hat einen Sohn.",
+    "translation": "Ela tem um filho."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sein Name ist Leo.",
+   "translation": "O nome dele é Leo.",
+   "rule": "Sein = dele. Ihr = dela."
+  },
+  {
+   "id": "de-w03-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Sein Name ist Leo.”?",
+   "options": [
+    "Esta é a minha mãe.",
+    "O nome dele é Leo.",
+    "Este é o meu pai."
+   ],
+   "answer": 1,
+   "explanation": "Sein = dele. Ihr = dela.",
+   "why": [
+    "“Esta é a minha mãe.” se diz “Das ist meine Mutter.”.",
+    "",
+    "“Este é o meu pai.” se diz “Das ist mein Vater.”."
+   ],
+   "example": {
+    "text": "Sein Name ist Leo.",
+    "translation": "O nome dele é Leo."
+   },
+   "more": {
+    "text": "Ja, sein Name ist Leo.",
+    "translation": "Sim, o nome dele é Leo."
+   }
+  },
+  {
+   "id": "de-w03-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie ___ einen Sohn. (Ela tem um filho.)",
+   "answers": [
+    "hat"
+   ],
+   "explanation": "Depois de ter, um com der vira einen.",
+   "example": {
+    "text": "Sie hat einen Sohn.",
+    "translation": "Ela tem um filho."
+   }
+  },
+  {
+   "id": "de-w03-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ meine Mutter. (Esta é a minha mãe.)",
+   "answers": [
+    "ist"
+   ],
+   "explanation": "Das ist apresenta alguém.",
+   "example": {
+    "text": "Das ist meine Mutter.",
+    "translation": "Esta é a minha mãe."
+   },
+   "more": {
+    "text": "Das ist mein Vater.",
+    "translation": "Este é o meu pai."
+   }
+  },
+  {
+   "id": "de-w03-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ Name ist Leo. (O nome dele é Leo.)",
+   "answers": [
+    "Sein"
+   ],
+   "explanation": "Sein = dele. Ihr = dela.",
+   "example": {
+    "text": "Sein Name ist Leo.",
+    "translation": "O nome dele é Leo."
+   },
+   "more": {
+    "text": "Ja, sein Name ist Leo.",
+    "translation": "Sim, o nome dele é Leo."
+   }
+  },
+  {
+   "id": "de-w03-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Este é o meu pai.",
+   "instruction": "Escreva em alemão. Use: mein",
+   "answers": [
+    "Das ist mein Vater."
+   ],
+   "explanation": "Com der e das: mein. Com die: meine.",
+   "example": {
+    "text": "Das ist mein Vater.",
+    "translation": "Este é o meu pai."
+   },
+   "more": {
+    "text": "Mein Bruder ist achtzehn.",
+    "translation": "Meu irmão tem dezoito anos."
+   }
+  },
+  {
+   "id": "de-w03-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Meine Mutter ist Lehrerin.",
+   "answers": [
+    "Meine Mutter ist Lehrerin."
+   ],
+   "explanation": "Minha mãe é professora.",
+   "lang": "de",
+   "example": {
+    "text": "Meine Mutter ist Lehrerin.",
+    "translation": "Minha mãe é professora."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Das ist meine Schwester Julia.",
+     "translation": "Esta é minha irmã Julia."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Hallo Julia!",
+     "translation": "Oi, Julia!"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Sie hat einen Sohn.",
+     "translation": "Ela tem um filho."
+    },
+    {
+     "speaker": "Julia",
+     "text": "Ja, sein Name ist Leo.",
+     "translation": "Sim, o nome dele é Leo."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w03-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Apresente duas pessoas da sua família.",
+  "model": "Das ist meine Mutter. Das ist mein Vater. Ich habe zwei Schwestern.",
+  "checklist": [
+   "Usei Das ist",
+   "Usei mein ou meine",
+   "Disse Ich habe"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/766535"
+}

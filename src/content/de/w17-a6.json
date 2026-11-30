@@ -1,0 +1,314 @@
+{
+ "id": "de-w17-a6",
+ "weekId": "de-w17",
+ "language": "de",
+ "title": "Tem que ser feito",
+ "objective": "Falar do que deve ser feito.",
+ "steps": [
+  {
+   "id": "de-w17-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Minha bicicleta foi roubada.”",
+   "tokens": [
+    "Mein",
+    "Fahrrad",
+    "wurde",
+    "gestohlen"
+   ],
+   "answer": "Mein Fahrrad wurde gestohlen",
+   "explanation": "Mein Fahrrad wurde gestohlen. = Minha bicicleta foi roubada.",
+   "example": {
+    "text": "Mein Fahrrad wurde gestohlen.",
+    "translation": "Minha bicicleta foi roubada."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das muss heute gemacht werden.",
+   "translation": "Isto tem que ser feito hoje.",
+   "rule": "Tem que ser feito = muss… werden, no fim.",
+   "avoid": {
+    "wrong": "muss heute werden gemacht",
+    "right": "muss heute gemacht werden"
+   }
+  },
+  {
+   "id": "de-w17-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "muss heute werden gemacht",
+    "muss heute gemacht werden"
+   ],
+   "answer": 1,
+   "explanation": "Tem que ser feito = muss… werden, no fim.",
+   "example": {
+    "text": "Das muss heute gemacht werden.",
+    "translation": "Isto tem que ser feito hoje."
+   },
+   "more": {
+    "text": "Die Karten können online gekauft werden.",
+    "translation": "Os ingressos podem ser comprados online."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Die Karten können online gekauft werden.",
+   "translation": "Os ingressos podem ser comprados online.",
+   "rule": "Podem ser = können… werden."
+  },
+  {
+   "id": "de-w17-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Os ingressos podem ser comprados online.”",
+   "tokens": [
+    "Die",
+    "Karten",
+    "können",
+    "online",
+    "gekauft",
+    "werden"
+   ],
+   "answer": "Die Karten können online gekauft werden",
+   "explanation": "Podem ser = können… werden.",
+   "example": {
+    "text": "Die Karten können online gekauft werden.",
+    "translation": "Os ingressos podem ser comprados online."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich lasse mein Auto reparieren.",
+   "translation": "Mando consertar meu carro.",
+   "rule": "Mandar fazer = lassen, com a ação no fim."
+  },
+  {
+   "id": "de-w17-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich lasse mein Auto reparieren.”?",
+   "options": [
+    "O lixo tem que ser separado.",
+    "Mando consertar meu carro.",
+    "Aqui não é permitido fumar."
+   ],
+   "answer": 1,
+   "explanation": "Mandar fazer = lassen, com a ação no fim.",
+   "why": [
+    "“O lixo tem que ser separado.” se diz “Der Müll muss getrennt werden.”.",
+    "",
+    "“Aqui não é permitido fumar.” se diz “Hier darf nicht geraucht werden.”."
+   ],
+   "example": {
+    "text": "Ich lasse mein Auto reparieren.",
+    "translation": "Mando consertar meu carro."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Der Müll muss getrennt werden.",
+   "translation": "O lixo tem que ser separado.",
+   "rule": "Trennen vira getrennt."
+  },
+  {
+   "id": "de-w17-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O lixo tem que ser separado.”",
+   "tokens": [
+    "Der",
+    "Müll",
+    "muss",
+    "getrennt",
+    "werden"
+   ],
+   "answer": "Der Müll muss getrennt werden",
+   "explanation": "Trennen vira getrennt.",
+   "example": {
+    "text": "Der Müll muss getrennt werden.",
+    "translation": "O lixo tem que ser separado."
+   },
+   "more": {
+    "text": "Das muss heute gemacht werden.",
+    "translation": "Isto tem que ser feito hoje."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Hier darf nicht geraucht werden.",
+   "translation": "Aqui não é permitido fumar.",
+   "rule": "Sem dizer quem: só a ação."
+  },
+  {
+   "id": "de-w17-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Hier darf nicht geraucht werden.”?",
+   "options": [
+    "Isto tem que ser feito hoje.",
+    "Aqui não é permitido fumar.",
+    "Os ingressos podem ser comprados online."
+   ],
+   "answer": 1,
+   "explanation": "Sem dizer quem: só a ação.",
+   "why": [
+    "“Isto tem que ser feito hoje.” se diz “Das muss heute gemacht werden.”.",
+    "",
+    "“Os ingressos podem ser comprados online.” se diz “Die Karten können online gekauft werden.”."
+   ],
+   "example": {
+    "text": "Hier darf nicht geraucht werden.",
+    "translation": "Aqui não é permitido fumar."
+   }
+  },
+  {
+   "id": "de-w17-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Müll ___ getrennt werden. (O lixo tem que ser separado.)",
+   "answers": [
+    "muss"
+   ],
+   "explanation": "Trennen vira getrennt.",
+   "example": {
+    "text": "Der Müll muss getrennt werden.",
+    "translation": "O lixo tem que ser separado."
+   },
+   "more": {
+    "text": "Das muss heute gemacht werden.",
+    "translation": "Isto tem que ser feito hoje."
+   }
+  },
+  {
+   "id": "de-w17-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das muss heute gemacht ___. (Isto tem que ser feito hoje.)",
+   "answers": [
+    "werden"
+   ],
+   "explanation": "Tem que ser feito = muss… werden, no fim.",
+   "example": {
+    "text": "Das muss heute gemacht werden.",
+    "translation": "Isto tem que ser feito hoje."
+   },
+   "more": {
+    "text": "Die Karten können online gekauft werden.",
+    "translation": "Os ingressos podem ser comprados online."
+   }
+  },
+  {
+   "id": "de-w17-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Hier darf nicht ___ werden. (Aqui não é permitido fumar.)",
+   "answers": [
+    "geraucht"
+   ],
+   "explanation": "Sem dizer quem: só a ação.",
+   "example": {
+    "text": "Hier darf nicht geraucht werden.",
+    "translation": "Aqui não é permitido fumar."
+   }
+  },
+  {
+   "id": "de-w17-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Os ingressos podem ser comprados online.",
+   "instruction": "Escreva em alemão. Use: gekauft",
+   "answers": [
+    "Die Karten können online gekauft werden."
+   ],
+   "explanation": "Podem ser = können… werden.",
+   "example": {
+    "text": "Die Karten können online gekauft werden.",
+    "translation": "Os ingressos podem ser comprados online."
+   }
+  },
+  {
+   "id": "de-w17-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich lasse mein Auto reparieren.",
+   "answers": [
+    "Ich lasse mein Auto reparieren."
+   ],
+   "explanation": "Mando consertar meu carro.",
+   "lang": "de",
+   "example": {
+    "text": "Ich lasse mein Auto reparieren.",
+    "translation": "Mando consertar meu carro."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Vom Müll zur Straße",
+   "sentences": [
+    {
+     "text": "Jedes Jahr werden Millionen Plastikflaschen weggeworfen.",
+     "translation": "Todo ano, milhões de garrafas plásticas são jogadas fora."
+    },
+    {
+     "text": "In einer Stadt in den Niederlanden werden einige davon neu benutzt: Aus ihnen werden Wege gebaut.",
+     "translation": "Em uma cidade da Holanda, algumas são reaproveitadas: com elas se constroem vias."
+    },
+    {
+     "text": "Zuerst wird das Plastik gesammelt und gewaschen.",
+     "translation": "Primeiro o plástico é coletado e lavado."
+    },
+    {
+     "text": "Dann wird es geschmolzen und zu großen Blöcken geformt.",
+     "translation": "Depois é derretido e moldado em grandes blocos."
+    },
+    {
+     "text": "Der erste Weg dieser Art wurde 2018 eröffnet und in wenigen Tagen gebaut.",
+     "translation": "A primeira via desse tipo foi inaugurada em 2018 e construída em poucos dias."
+    },
+    {
+     "text": "Wenn ein Block kaputt ist, muss nur dieses Teil ersetzt werden.",
+     "translation": "Se um bloco quebra, só aquela peça precisa ser trocada."
+    }
+   ]
+  },
+  {
+   "id": "de-w17-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a vantagem dos blocos?",
+   "options": [
+    "Dá para trocar só a peça quebrada",
+    "Não usam plástico",
+    "Duram para sempre"
+   ],
+   "answer": 0,
+   "explanation": "Dá para trocar só a peça quebrada.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Wenn ein Block kaputt ist, muss nur dieses Teil ersetzt werden.",
+    "translation": "Se um bloco quebra, só aquela peça precisa ser trocada."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w17-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Explique em 4 frases como algo é feito.",
+  "model": "Zuerst wird die Milch gekocht. Dann wird Salz benutzt. Danach wird der Käse geformt. Er kann sofort gegessen werden.",
+  "checklist": [
+   "Usei wird",
+   "Usei zuerst e dann",
+   "Usei kann… werden",
+   "Escrevi 4 frases"
+  ]
+ },
+ "vocabulary": []
+}

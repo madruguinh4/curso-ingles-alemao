@@ -1,0 +1,293 @@
+{
+ "id": "de-w08-a1",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Palavras: Como foi ontem?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w08-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu moro em um apartamento.”",
+   "tokens": [
+    "Ich",
+    "wohne",
+    "in",
+    "einer",
+    "Wohnung"
+   ],
+   "answer": "Ich wohne in einer Wohnung",
+   "explanation": "Ich wohne in einer Wohnung. = Eu moro em um apartamento.",
+   "example": {
+    "text": "Ich wohne in einer Wohnung.",
+    "translation": "Eu moro em um apartamento."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "war",
+     "translation": "era, estava"
+    },
+    {
+     "term": "gestern",
+     "translation": "ontem"
+    },
+    {
+     "term": "zu Hause",
+     "translation": "em casa"
+    },
+    {
+     "term": "waren",
+     "translation": "eram, estavam"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "war",
+     "translation": "era, estava"
+    },
+    {
+     "term": "gestern",
+     "translation": "ontem"
+    },
+    {
+     "term": "zu Hause",
+     "translation": "em casa"
+    },
+    {
+     "term": "waren",
+     "translation": "eram, estavam"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich war gestern zu Hause.",
+    "translation": "Eu estava em casa ontem."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "müde",
+     "translation": "cansado"
+    },
+    {
+     "term": "die Party, die Partys",
+     "translation": "festa"
+    },
+    {
+     "term": "der Film, die Filme",
+     "translation": "filme"
+    },
+    {
+     "term": "hatte",
+     "translation": "tinha"
+    },
+    {
+     "term": "warst",
+     "translation": "(você) estava"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "müde",
+     "translation": "cansado"
+    },
+    {
+     "term": "die Party",
+     "translation": "festa"
+    },
+    {
+     "term": "der Film",
+     "translation": "filme"
+    },
+    {
+     "term": "hatte",
+     "translation": "tinha"
+    },
+    {
+     "term": "warst",
+     "translation": "(você) estava"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Wir waren müde.",
+    "translation": "Nós estávamos cansados."
+   }
+  },
+  {
+   "id": "de-w08-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “era, estava”?",
+   "options": [
+    "gestern",
+    "zu Hause",
+    "war"
+   ],
+   "answer": 2,
+   "explanation": "war = era, estava",
+   "why": [
+    "“gestern” quer dizer “ontem”.",
+    "“zu Hause” quer dizer “em casa”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich war gestern zu Hause.",
+    "translation": "Eu estava em casa ontem."
+   }
+  },
+  {
+   "id": "de-w08-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “em casa”?",
+   "options": [
+    "waren",
+    "müde",
+    "zu Hause"
+   ],
+   "answer": 2,
+   "explanation": "zu Hause = em casa",
+   "why": [
+    "“waren” quer dizer “eram, estavam”.",
+    "“müde” quer dizer “cansado”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich war gestern zu Hause.",
+    "translation": "Eu estava em casa ontem."
+   }
+  },
+  {
+   "id": "de-w08-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “cansado”?",
+   "options": [
+    "müde",
+    "die Party",
+    "der Film"
+   ],
+   "answer": 0,
+   "explanation": "müde = cansado",
+   "why": [
+    "",
+    "“die Party” quer dizer “festa”.",
+    "“der Film” quer dizer “filme”."
+   ],
+   "example": {
+    "text": "Wir waren müde.",
+    "translation": "Nós estávamos cansados."
+   }
+  },
+  {
+   "id": "de-w08-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "gestern",
+   "answers": [
+    "gestern"
+   ],
+   "explanation": "ontem",
+   "lang": "de",
+   "example": {
+    "text": "Ich war gestern zu Hause.",
+    "translation": "Eu estava em casa ontem."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w08-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "war\ngestern\nzu Hause\nwaren\nmüde\ndie Party\nder Film\nhatte",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w08-a1-v1",
+   "term": "war",
+   "translation": "era, estava",
+   "example": "Ich war gestern zu Hause.",
+   "exampleTranslation": "Eu estava em casa ontem."
+  },
+  {
+   "id": "de-w08-a1-v2",
+   "term": "gestern",
+   "translation": "ontem",
+   "example": "Ich war gestern zu Hause.",
+   "exampleTranslation": "Eu estava em casa ontem."
+  },
+  {
+   "id": "de-w08-a1-v3",
+   "term": "zu Hause",
+   "translation": "em casa",
+   "example": "Ich war gestern zu Hause.",
+   "exampleTranslation": "Eu estava em casa ontem."
+  },
+  {
+   "id": "de-w08-a1-v4",
+   "term": "waren",
+   "translation": "eram, estavam",
+   "example": "Wir waren müde.",
+   "exampleTranslation": "Nós estávamos cansados."
+  },
+  {
+   "id": "de-w08-a1-v5",
+   "term": "müde",
+   "translation": "cansado",
+   "example": "Wir waren müde.",
+   "exampleTranslation": "Nós estávamos cansados."
+  },
+  {
+   "id": "de-w08-a1-v6",
+   "term": "Party",
+   "translation": "festa",
+   "example": "Warst du auf der Party?",
+   "exampleTranslation": "Você estava na festa?",
+   "noun": true,
+   "article": "die",
+   "plural": "die Partys"
+  },
+  {
+   "id": "de-w08-a1-v7",
+   "term": "Film",
+   "translation": "filme",
+   "example": "Der Film war nicht gut.",
+   "exampleTranslation": "O filme não foi bom.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Filme"
+  },
+  {
+   "id": "de-w08-a1-v8",
+   "term": "hatte",
+   "translation": "tinha",
+   "example": "Ich hatte keine Zeit.",
+   "exampleTranslation": "Eu não tinha tempo."
+  }
+ ]
+}

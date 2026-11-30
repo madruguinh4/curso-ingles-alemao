@@ -1,5 +1,5 @@
 import type { z } from 'zod'
-import type { LanguageSchema, SkillSchema, LevelSchema, VocabItemSchema, ExerciseSchema, LessonSchema, WeekSchema, LearnStepSchema, DialogueStepSchema, StepSchema } from './schema'
+import type { LanguageSchema, SkillSchema, LevelSchema, VocabItemSchema, ExerciseSchema, LessonSchema, WeekSchema, LearnStepSchema, DialogueStepSchema, ReadingStepSchema, WordsStepSchema, StepSchema } from './schema'
 
 export type Language = z.infer<typeof LanguageSchema>
 export type Skill = z.infer<typeof SkillSchema>
@@ -10,6 +10,8 @@ export type FreeExercise = Extract<Exercise, { type: 'free' }>
 export type Lesson = z.infer<typeof LessonSchema>
 export type LearnStep = z.infer<typeof LearnStepSchema>
 export type DialogueStep = z.infer<typeof DialogueStepSchema>
+export type WordsStep = z.infer<typeof WordsStepSchema>
+export type ReadingStep = z.infer<typeof ReadingStepSchema>
 export type Step = z.infer<typeof StepSchema>
 export type Week = z.infer<typeof WeekSchema>
 

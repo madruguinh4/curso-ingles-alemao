@@ -1,0 +1,342 @@
+{
+ "id": "de-w12-a3",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Palavras: Onde ou para onde?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w12-a3-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Esta montanha é a mais alta.”",
+   "tokens": [
+    "Dieser",
+    "Berg",
+    "ist",
+    "am",
+    "höchsten"
+   ],
+   "answer": "Dieser Berg ist am höchsten",
+   "explanation": "Dieser Berg ist am höchsten. = Esta montanha é a mais alta.",
+   "example": {
+    "text": "Dieser Berg ist am höchsten.",
+    "translation": "Esta montanha é a mais alta."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Schule, die Schulen",
+     "translation": "escola"
+    },
+    {
+     "term": "legen",
+     "translation": "pôr (deitado)"
+    },
+    {
+     "term": "liegen",
+     "translation": "estar (deitado)"
+    },
+    {
+     "term": "der Tisch, die Tische",
+     "translation": "mesa"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a3-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Schule",
+     "translation": "escola"
+    },
+    {
+     "term": "legen",
+     "translation": "pôr (deitado)"
+    },
+    {
+     "term": "liegen",
+     "translation": "estar (deitado)"
+    },
+    {
+     "term": "der Tisch",
+     "translation": "mesa"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich gehe in die Schule.",
+    "translation": "Eu vou à escola."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ans Meer",
+     "translation": "ao mar, à praia"
+    },
+    {
+     "term": "gehen",
+     "translation": "ir"
+    },
+    {
+     "term": "leg",
+     "translation": "ponha"
+    },
+    {
+     "term": "Handy",
+     "translation": "celular"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a3-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ans Meer",
+     "translation": "ao mar, à praia"
+    },
+    {
+     "term": "gehen",
+     "translation": "ir"
+    },
+    {
+     "term": "leg",
+     "translation": "ponha"
+    },
+    {
+     "term": "Handy",
+     "translation": "celular"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Leg das Buch auf den Tisch.",
+    "translation": "Ponha o livro na mesa."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "gelegt",
+     "translation": "posto"
+    },
+    {
+     "term": "Dorf",
+     "translation": "vilarejo"
+    },
+    {
+     "term": "jeden",
+     "translation": "cada, todo"
+    },
+    {
+     "term": "Fahrrad",
+     "translation": "bicicleta"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a3-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gelegt",
+     "translation": "posto"
+    },
+    {
+     "term": "Dorf",
+     "translation": "vilarejo"
+    },
+    {
+     "term": "jeden",
+     "translation": "cada, todo"
+    },
+    {
+     "term": "Fahrrad",
+     "translation": "bicicleta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Du hast es in die Tasche gelegt!",
+    "translation": "Você pôs na bolsa!"
+   }
+  },
+  {
+   "id": "de-w12-a3-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “escola”?",
+   "options": [
+    "legen",
+    "die Schule",
+    "liegen"
+   ],
+   "answer": 1,
+   "explanation": "die Schule = escola",
+   "why": [
+    "“legen” quer dizer “pôr (deitado)”.",
+    "",
+    "“liegen” quer dizer “estar (deitado)”."
+   ],
+   "example": {
+    "text": "Ich gehe in die Schule.",
+    "translation": "Eu vou à escola."
+   }
+  },
+  {
+   "id": "de-w12-a3-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “estar (deitado)”?",
+   "options": [
+    "der Tisch",
+    "liegen",
+    "ans Meer"
+   ],
+   "answer": 1,
+   "explanation": "liegen = estar (deitado)",
+   "why": [
+    "“der Tisch” quer dizer “mesa”.",
+    "",
+    "“ans Meer” quer dizer “ao mar, à praia”."
+   ],
+   "example": {
+    "text": "Das Buch liegt auf dem Tisch.",
+    "translation": "O livro está na mesa."
+   }
+  },
+  {
+   "id": "de-w12-a3-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “ao mar, à praia”?",
+   "options": [
+    "gehen",
+    "ans Meer",
+    "die Schule"
+   ],
+   "answer": 1,
+   "explanation": "ans Meer = ao mar, à praia",
+   "why": [
+    "“gehen” quer dizer “ir”.",
+    "",
+    "“die Schule” quer dizer “escola”."
+   ],
+   "example": {
+    "text": "Wir fahren ans Meer.",
+    "translation": "Nós vamos ao mar."
+   }
+  },
+  {
+   "id": "de-w12-a3-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "legen",
+   "answers": [
+    "legen"
+   ],
+   "explanation": "pôr (deitado)",
+   "lang": "de",
+   "example": {
+    "text": "Leg das Buch auf den Tisch.",
+    "translation": "Ponha o livro na mesa."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w12-a3-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "die Schule\nlegen\nliegen\nder Tisch\nans Meer\ngehen",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w12-a3-v1",
+   "term": "Schule",
+   "translation": "escola",
+   "example": "Ich gehe in die Schule.",
+   "exampleTranslation": "Eu vou à escola.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Schulen"
+  },
+  {
+   "id": "de-w12-a3-v2",
+   "term": "legen",
+   "translation": "pôr (deitado)",
+   "example": "Leg das Buch auf den Tisch.",
+   "exampleTranslation": "Ponha o livro na mesa."
+  },
+  {
+   "id": "de-w12-a3-v3",
+   "term": "liegen",
+   "translation": "estar (deitado)",
+   "example": "Das Buch liegt auf dem Tisch.",
+   "exampleTranslation": "O livro está na mesa."
+  },
+  {
+   "id": "de-w12-a3-v4",
+   "term": "Tisch",
+   "translation": "mesa",
+   "example": "Leg das Buch auf den Tisch.",
+   "exampleTranslation": "Ponha o livro na mesa.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Tische"
+  },
+  {
+   "id": "de-w12-a3-v5",
+   "term": "ans Meer",
+   "translation": "ao mar, à praia",
+   "example": "Wir fahren ans Meer.",
+   "exampleTranslation": "Nós vamos ao mar."
+  },
+  {
+   "id": "de-w12-a3-v6",
+   "term": "gehen",
+   "translation": "ir",
+   "example": "Ich gehe in die Schule.",
+   "exampleTranslation": "Eu vou à escola."
+  },
+  {
+   "id": "de-w12-a3-x1",
+   "term": "Dorf",
+   "translation": "vilarejo",
+   "example": "Ich wohne bei meinen Eltern in einem Dorf.",
+   "exampleTranslation": "Moro com meus pais em um vilarejo."
+  },
+  {
+   "id": "de-w12-a3-x2",
+   "term": "jeden",
+   "translation": "cada, todo",
+   "example": "Jeden Morgen fahre ich mit dem Fahrrad zum Bahnhof.",
+   "exampleTranslation": "Toda manhã vou de bicicleta até a estação."
+  },
+  {
+   "id": "de-w12-a3-x3",
+   "term": "Fahrrad",
+   "translation": "bicicleta",
+   "example": "Jeden Morgen fahre ich mit dem Fahrrad zum Bahnhof.",
+   "exampleTranslation": "Toda manhã vou de bicicleta até a estação."
+  }
+ ]
+}

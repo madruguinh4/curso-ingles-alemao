@@ -1,0 +1,286 @@
+{
+ "id": "en-w07-a4",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Você pode vir?",
+ "objective": "Convidar, aceitar e recusar.",
+ "steps": [
+  {
+   "id": "en-w07-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Quanto custam estes sapatos?”",
+   "tokens": [
+    "How",
+    "much",
+    "are",
+    "these",
+    "shoes"
+   ],
+   "answer": "How much are these shoes",
+   "explanation": "How much are these shoes? = Quanto custam estes sapatos?",
+   "example": {
+    "text": "How much are these shoes?",
+    "translation": "Quanto custam estes sapatos?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Can you swim?",
+   "translation": "Você sabe nadar?",
+   "rule": "Can = saber ou poder."
+  },
+  {
+   "id": "en-w07-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Can you swim?”?",
+   "options": [
+    "Não posso ir hoje à noite.",
+    "Vamos ao cinema.",
+    "Você sabe nadar?"
+   ],
+   "answer": 2,
+   "explanation": "Can = saber ou poder.",
+   "why": [
+    "“Não posso ir hoje à noite.” se diz “I can't come tonight.”.",
+    "“Vamos ao cinema.” se diz “Let's go to the cinema.”.",
+    ""
+   ],
+   "example": {
+    "text": "Can you swim?",
+    "translation": "Você sabe nadar?"
+   },
+   "more": {
+    "text": "Can you come on Sunday?",
+    "translation": "Você pode vir no domingo?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I can't come tonight.",
+   "translation": "Não posso ir hoje à noite.",
+   "rule": "Não posso = can't."
+  },
+  {
+   "id": "en-w07-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não posso ir hoje à noite.”",
+   "tokens": [
+    "I",
+    "can't",
+    "come",
+    "tonight"
+   ],
+   "answer": "I can't come tonight",
+   "explanation": "Não posso = can't.",
+   "example": {
+    "text": "I can't come tonight.",
+    "translation": "Não posso ir hoje à noite."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Let's go to the cinema.",
+   "translation": "Vamos ao cinema.",
+   "rule": "Let's faz um convite."
+  },
+  {
+   "id": "en-w07-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Let's go to the cinema.”?",
+   "options": [
+    "Você está livre na sexta?",
+    "Desculpe, estou ocupado.",
+    "Vamos ao cinema."
+   ],
+   "answer": 2,
+   "explanation": "Let's faz um convite.",
+   "why": [
+    "“Você está livre na sexta?” se diz “Are you free on Friday?”.",
+    "“Desculpe, estou ocupado.” se diz “Sorry, I'm busy.”.",
+    ""
+   ],
+   "example": {
+    "text": "Let's go to the cinema.",
+    "translation": "Vamos ao cinema."
+   },
+   "more": {
+    "text": "Yes, I can. Let's go to the cinema!",
+    "translation": "Posso. Vamos ao cinema!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Are you free on Friday?",
+   "translation": "Você está livre na sexta?",
+   "rule": "Dia da semana usa on.",
+   "avoid": {
+    "wrong": "free in Friday",
+    "right": "free on Friday"
+   }
+  },
+  {
+   "id": "en-w07-a4-g4",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "free in Friday",
+    "free on Friday"
+   ],
+   "answer": 1,
+   "explanation": "Dia da semana usa on.",
+   "example": {
+    "text": "Are you free on Friday?",
+    "translation": "Você está livre na sexta?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sorry, I'm busy.",
+   "translation": "Desculpe, estou ocupado.",
+   "rule": "Busy = ocupado."
+  },
+  {
+   "id": "en-w07-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Sorry, I'm busy.”?",
+   "options": [
+    "Desculpe, estou ocupado.",
+    "Você sabe nadar?",
+    "Não posso ir hoje à noite."
+   ],
+   "answer": 0,
+   "explanation": "Busy = ocupado.",
+   "why": [
+    "",
+    "“Você sabe nadar?” se diz “Can you swim?”.",
+    "“Não posso ir hoje à noite.” se diz “I can't come tonight.”."
+   ],
+   "example": {
+    "text": "Sorry, I'm busy.",
+    "translation": "Desculpe, estou ocupado."
+   }
+  },
+  {
+   "id": "en-w07-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Are you ___ on Friday? (Você está livre na sexta?)",
+   "answers": [
+    "free"
+   ],
+   "explanation": "Dia da semana usa on.",
+   "example": {
+    "text": "Are you free on Friday?",
+    "translation": "Você está livre na sexta?"
+   }
+  },
+  {
+   "id": "en-w07-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ you swim? (Você sabe nadar?)",
+   "answers": [
+    "Can"
+   ],
+   "explanation": "Can = saber ou poder.",
+   "example": {
+    "text": "Can you swim?",
+    "translation": "Você sabe nadar?"
+   },
+   "more": {
+    "text": "Can you come on Sunday?",
+    "translation": "Você pode vir no domingo?"
+   }
+  },
+  {
+   "id": "en-w07-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sorry, I'm ___. (Desculpe, estou ocupado.)",
+   "answers": [
+    "busy"
+   ],
+   "explanation": "Busy = ocupado.",
+   "example": {
+    "text": "Sorry, I'm busy.",
+    "translation": "Desculpe, estou ocupado."
+   }
+  },
+  {
+   "id": "en-w07-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Não posso ir hoje à noite.",
+   "instruction": "Escreva em inglês. Use: can't",
+   "answers": [
+    "I can't come tonight.",
+    "I cannot come tonight."
+   ],
+   "explanation": "Não posso = can't.",
+   "example": {
+    "text": "I can't come tonight.",
+    "translation": "Não posso ir hoje à noite."
+   }
+  },
+  {
+   "id": "en-w07-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Tomorrow is Friday.",
+   "answers": [
+    "Tomorrow is Friday."
+   ],
+   "explanation": "Amanhã é sexta-feira.",
+   "lang": "en",
+   "example": {
+    "text": "Tomorrow is Friday.",
+    "translation": "Amanhã é sexta-feira."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Are you free on Friday?",
+     "translation": "Você está livre na sexta?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Sorry, I'm busy.",
+     "translation": "Desculpe, estou ocupada."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Can you come on Sunday?",
+     "translation": "Você pode vir no domingo?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Yes, I can. Let's go to the cinema!",
+     "translation": "Posso. Vamos ao cinema!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w07-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Convide alguém para algo e dê uma desculpa educada.",
+  "model": "Let's go to the cinema. Are you free on Friday? Sorry, I'm busy.",
+  "checklist": [
+   "Convidei com Let's",
+   "Usei on com o dia",
+   "Recusei com Sorry"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/3133499"
+}

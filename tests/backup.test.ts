@@ -7,8 +7,8 @@ beforeEach(async () => { await db.delete(); await db.open() })
 async function seed() {
   await db.profile.put({ id: 'me', name: 'Ana', theme: 'dark', textScale: 1, micAllowed: true, createdAt: 'x' })
   const id = (await db.enrollments.add({ language: 'en', level: 'zero', goal: 'pessoal', startDate: '2026-10-01', createdAt: 'x' })) as number
-  await db.completions.add({ enrollmentId: id, lessonId: 'en-w01-l1', blocksDone: ['s0', 's1'], completedAt: null })
-  await db.attempts.add({ enrollmentId: id, lessonId: 'en-w01-l1', exerciseId: 'en-w01-l1-g1', skill: 'reading', correct: false, answer: 'I Ana.', at: 'x' })
+  await db.completions.add({ enrollmentId: id, lessonId: 'en-w01-a1', blocksDone: ['s0', 's1'], completedAt: null })
+  await db.attempts.add({ enrollmentId: id, lessonId: 'en-w01-a1', exerciseId: 'en-w01-a1-g1', skill: 'reading', correct: false, answer: 'I Ana.', at: 'x' })
   await db.studyDays.add({ enrollmentId: id, date: '2026-10-01' })
   return id
 }

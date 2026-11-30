@@ -1,0 +1,275 @@
+{
+ "id": "en-w06-a6",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "De ônibus ou de trem?",
+ "objective": "Comprar passagem e viajar.",
+ "steps": [
+  {
+   "id": "en-w06-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Siga em frente.”",
+   "tokens": [
+    "Go",
+    "straight",
+    "ahead"
+   ],
+   "answer": "Go straight ahead",
+   "explanation": "Go straight ahead. = Siga em frente.",
+   "example": {
+    "text": "Go straight ahead.",
+    "translation": "Siga em frente."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "A ticket to London, please.",
+   "translation": "Uma passagem para Londres, por favor.",
+   "rule": "Ticket to + lugar."
+  },
+  {
+   "id": "en-w06-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “A ticket to London, please.”?",
+   "options": [
+    "Uma passagem para Londres, por favor.",
+    "A que horas o trem sai?",
+    "Qual é a plataforma?"
+   ],
+   "answer": 0,
+   "explanation": "Ticket to + lugar.",
+   "why": [
+    "",
+    "“A que horas o trem sai?” se diz “What time does the train leave?”.",
+    "“Qual é a plataforma?” se diz “Which platform is it?”."
+   ],
+   "example": {
+    "text": "A ticket to London, please.",
+    "translation": "Uma passagem para Londres, por favor."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "What time does the train leave?",
+   "translation": "A que horas o trem sai?",
+   "rule": "Com does, leave fica sem s.",
+   "avoid": {
+    "wrong": "does the train leaves",
+    "right": "does the train leave"
+   }
+  },
+  {
+   "id": "en-w06-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "does the train leave",
+    "does the train leaves"
+   ],
+   "answer": 0,
+   "explanation": "Com does, leave fica sem s.",
+   "example": {
+    "text": "What time does the train leave?",
+    "translation": "A que horas o trem sai?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Which platform is it?",
+   "translation": "Qual é a plataforma?",
+   "rule": "Which = qual, entre opções."
+  },
+  {
+   "id": "en-w06-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Which platform is it?”?",
+   "options": [
+    "O ônibus está atrasado.",
+    "Qual é a plataforma?",
+    "Precisamos trocar de trem."
+   ],
+   "answer": 1,
+   "explanation": "Which = qual, entre opções.",
+   "why": [
+    "“O ônibus está atrasado.” se diz “The bus is late.”.",
+    "",
+    "“Precisamos trocar de trem.” se diz “We need to change trains.”."
+   ],
+   "example": {
+    "text": "Which platform is it?",
+    "translation": "Qual é a plataforma?"
+   },
+   "more": {
+    "text": "At ten o'clock, platform two.",
+    "translation": "Às dez horas, plataforma dois."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The bus is late.",
+   "translation": "O ônibus está atrasado.",
+   "rule": "Late = atrasado."
+  },
+  {
+   "id": "en-w06-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O ônibus está atrasado.”",
+   "tokens": [
+    "The",
+    "bus",
+    "is",
+    "late"
+   ],
+   "answer": "The bus is late",
+   "explanation": "Late = atrasado.",
+   "example": {
+    "text": "The bus is late.",
+    "translation": "O ônibus está atrasado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We need to change trains.",
+   "translation": "Precisamos trocar de trem.",
+   "rule": "Precisar fazer = need to."
+  },
+  {
+   "id": "en-w06-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “We need to change trains.”?",
+   "options": [
+    "Uma passagem para Londres, por favor.",
+    "Precisamos trocar de trem.",
+    "A que horas o trem sai?"
+   ],
+   "answer": 1,
+   "explanation": "Precisar fazer = need to.",
+   "why": [
+    "“Uma passagem para Londres, por favor.” se diz “A ticket to London, please.”.",
+    "",
+    "“A que horas o trem sai?” se diz “What time does the train leave?”."
+   ],
+   "example": {
+    "text": "We need to change trains.",
+    "translation": "Precisamos trocar de trem."
+   }
+  },
+  {
+   "id": "en-w06-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The bus is ___. (O ônibus está atrasado.)",
+   "answers": [
+    "late"
+   ],
+   "explanation": "Late = atrasado.",
+   "example": {
+    "text": "The bus is late.",
+    "translation": "O ônibus está atrasado."
+   }
+  },
+  {
+   "id": "en-w06-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "A ___ to London, please. (Uma passagem para Londres, por favor.)",
+   "answers": [
+    "ticket"
+   ],
+   "explanation": "Ticket to + lugar.",
+   "example": {
+    "text": "A ticket to London, please.",
+    "translation": "Uma passagem para Londres, por favor."
+   }
+  },
+  {
+   "id": "en-w06-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We ___ to change trains. (Precisamos trocar de trem.)",
+   "answers": [
+    "need"
+   ],
+   "explanation": "Precisar fazer = need to.",
+   "example": {
+    "text": "We need to change trains.",
+    "translation": "Precisamos trocar de trem."
+   }
+  },
+  {
+   "id": "en-w06-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "A que horas o trem sai?",
+   "instruction": "Escreva em inglês. Use: leave",
+   "answers": [
+    "What time does the train leave?"
+   ],
+   "explanation": "Com does, leave fica sem s.",
+   "example": {
+    "text": "What time does the train leave?",
+    "translation": "A que horas o trem sai?"
+   }
+  },
+  {
+   "id": "en-w06-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I want to go by train.",
+   "answers": [
+    "I want to go by train."
+   ],
+   "explanation": "Eu quero ir de trem.",
+   "lang": "en",
+   "example": {
+    "text": "I want to go by train.",
+    "translation": "Eu quero ir de trem."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "A ticket to London, please.",
+     "translation": "Uma passagem para Londres, por favor."
+    },
+    {
+     "speaker": "Man",
+     "text": "Here you are.",
+     "translation": "Aqui está."
+    },
+    {
+     "speaker": "Ana",
+     "text": "What time does the train leave?",
+     "translation": "A que horas o trem sai?"
+    },
+    {
+     "speaker": "Man",
+     "text": "At ten o'clock, platform two.",
+     "translation": "Às dez horas, plataforma dois."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w06-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Compre uma passagem e pergunte a hora e a plataforma.",
+  "model": "A ticket to London, please. What time does the train leave? Which platform is it?",
+  "checklist": [
+   "Pedi a ticket to…",
+   "Perguntei a hora",
+   "Perguntei a plataforma"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/6272583"
+}

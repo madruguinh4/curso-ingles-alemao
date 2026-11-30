@@ -1,0 +1,281 @@
+{
+ "id": "en-w07-a6",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Não estou bem",
+ "objective": "Dizer o que dói e pedir ajuda.",
+ "steps": [
+  {
+   "id": "en-w07-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Não posso ir hoje à noite.”",
+   "tokens": [
+    "I",
+    "can't",
+    "come",
+    "tonight"
+   ],
+   "answer": "I can't come tonight",
+   "explanation": "I can't come tonight. = Não posso ir hoje à noite.",
+   "example": {
+    "text": "I can't come tonight.",
+    "translation": "Não posso ir hoje à noite."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I have a headache.",
+   "translation": "Estou com dor de cabeça.",
+   "rule": "Dor usa have.",
+   "avoid": {
+    "wrong": "I am with headache.",
+    "right": "I have a headache."
+   }
+  },
+  {
+   "id": "en-w07-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I have a headache.",
+    "I am with headache."
+   ],
+   "answer": 0,
+   "explanation": "Dor usa have.",
+   "example": {
+    "text": "I have a headache.",
+    "translation": "Estou com dor de cabeça."
+   },
+   "more": {
+    "text": "No. I have a headache and I'm cold.",
+    "translation": "Não. Estou com dor de cabeça e com frio."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "My back hurts.",
+   "translation": "Minhas costas doem.",
+   "rule": "Back é um só: hurts com s."
+  },
+  {
+   "id": "en-w07-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Minhas costas doem.”",
+   "tokens": [
+    "My",
+    "back",
+    "hurts"
+   ],
+   "answer": "My back hurts",
+   "explanation": "Back é um só: hurts com s.",
+   "example": {
+    "text": "My back hurts.",
+    "translation": "Minhas costas doem."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "You should see a doctor.",
+   "translation": "Você deveria ir ao médico.",
+   "rule": "Should dá conselho."
+  },
+  {
+   "id": "en-w07-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “You should see a doctor.”?",
+   "options": [
+    "Estou com frio.",
+    "Você pode me ajudar, por favor?",
+    "Você deveria ir ao médico."
+   ],
+   "answer": 2,
+   "explanation": "Should dá conselho.",
+   "why": [
+    "“Estou com frio.” se diz “I'm cold.”.",
+    "“Você pode me ajudar, por favor?” se diz “Can you help me, please?”.",
+    ""
+   ],
+   "example": {
+    "text": "You should see a doctor.",
+    "translation": "Você deveria ir ao médico."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm cold.",
+   "translation": "Estou com frio.",
+   "rule": "Frio, calor, fome e sede usam am, não have."
+  },
+  {
+   "id": "en-w07-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou com frio.”",
+   "tokens": [
+    "I'm",
+    "cold"
+   ],
+   "answer": "I'm cold",
+   "explanation": "Frio, calor, fome e sede usam am, não have.",
+   "example": {
+    "text": "I'm cold.",
+    "translation": "Estou com frio."
+   },
+   "more": {
+    "text": "No. I have a headache and I'm cold.",
+    "translation": "Não. Estou com dor de cabeça e com frio."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Can you help me, please?",
+   "translation": "Você pode me ajudar, por favor?",
+   "rule": "Help me = me ajude."
+  },
+  {
+   "id": "en-w07-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Can you help me, please?”?",
+   "options": [
+    "Estou com dor de cabeça.",
+    "Minhas costas doem.",
+    "Você pode me ajudar, por favor?"
+   ],
+   "answer": 2,
+   "explanation": "Help me = me ajude.",
+   "why": [
+    "“Estou com dor de cabeça.” se diz “I have a headache.”.",
+    "“Minhas costas doem.” se diz “My back hurts.”.",
+    ""
+   ],
+   "example": {
+    "text": "Can you help me, please?",
+    "translation": "Você pode me ajudar, por favor?"
+   }
+  },
+  {
+   "id": "en-w07-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm ___. (Estou com frio.)",
+   "answers": [
+    "cold"
+   ],
+   "explanation": "Frio, calor, fome e sede usam am, não have.",
+   "example": {
+    "text": "I'm cold.",
+    "translation": "Estou com frio."
+   },
+   "more": {
+    "text": "No. I have a headache and I'm cold.",
+    "translation": "Não. Estou com dor de cabeça e com frio."
+   }
+  },
+  {
+   "id": "en-w07-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ a headache. (Estou com dor de cabeça.)",
+   "answers": [
+    "have"
+   ],
+   "explanation": "Dor usa have.",
+   "example": {
+    "text": "I have a headache.",
+    "translation": "Estou com dor de cabeça."
+   },
+   "more": {
+    "text": "No. I have a headache and I'm cold.",
+    "translation": "Não. Estou com dor de cabeça e com frio."
+   }
+  },
+  {
+   "id": "en-w07-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Can you ___ me, please? (Você pode me ajudar, por favor?)",
+   "answers": [
+    "help"
+   ],
+   "explanation": "Help me = me ajude.",
+   "example": {
+    "text": "Can you help me, please?",
+    "translation": "Você pode me ajudar, por favor?"
+   }
+  },
+  {
+   "id": "en-w07-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Minhas costas doem.",
+   "instruction": "Escreva em inglês. Use: hurts",
+   "answers": [
+    "My back hurts."
+   ],
+   "explanation": "Back é um só: hurts com s.",
+   "example": {
+    "text": "My back hurts.",
+    "translation": "Minhas costas doem."
+   }
+  },
+  {
+   "id": "en-w07-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "How can I help you?",
+   "answers": [
+    "How can I help you?"
+   ],
+   "explanation": "Como posso ajudá-lo?",
+   "lang": "en",
+   "example": {
+    "text": "How can I help you?",
+    "translation": "Como posso ajudá-lo?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Are you OK?",
+     "translation": "Você está bem?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "No. I have a headache and I'm cold.",
+     "translation": "Não. Estou com dor de cabeça e com frio."
+    },
+    {
+     "speaker": "Tom",
+     "text": "You should see a doctor.",
+     "translation": "Você deveria ir ao médico."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Can you help me, please?",
+     "translation": "Pode me ajudar, por favor?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w07-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga dois sintomas e peça ajuda.",
+  "model": "I have a headache. My back hurts. Can you help me, please?",
+  "checklist": [
+   "Usei I have",
+   "Usei hurts",
+   "Pedi ajuda com please"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/436103"
+}

@@ -1,0 +1,278 @@
+{
+ "id": "de-w15-a4",
+ "weekId": "de-w15",
+ "language": "de",
+ "title": "Depois que…",
+ "objective": "Dizer o que já tinha acontecido.",
+ "steps": [
+  {
+   "id": "de-w15-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela perguntou o caminho.”",
+   "tokens": [
+    "Sie",
+    "fragte",
+    "nach",
+    "dem",
+    "Weg"
+   ],
+   "answer": "Sie fragte nach dem Weg",
+   "explanation": "Sie fragte nach dem Weg. = Ela perguntou o caminho.",
+   "example": {
+    "text": "Sie fragte nach dem Weg.",
+    "translation": "Ela perguntou o caminho."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Der Zug war schon abgefahren.",
+   "translation": "O trem já tinha partido.",
+   "rule": "Tinha feito = hatte ou war + ação no fim."
+  },
+  {
+   "id": "de-w15-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Der Zug war schon abgefahren.”?",
+   "options": [
+    "Eu tinha esquecido meu passaporte.",
+    "Depois que tínhamos comido, saímos.",
+    "O trem já tinha partido."
+   ],
+   "answer": 2,
+   "explanation": "Tinha feito = hatte ou war + ação no fim.",
+   "why": [
+    "“Eu tinha esquecido meu passaporte.” se diz “Ich hatte meinen Pass vergessen.”.",
+    "“Depois que tínhamos comido, saímos.” se diz “Nachdem wir gegessen hatten, gingen wir.”.",
+    ""
+   ],
+   "example": {
+    "text": "Der Zug war schon abgefahren.",
+    "translation": "O trem já tinha partido."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich hatte meinen Pass vergessen.",
+   "translation": "Eu tinha esquecido meu passaporte.",
+   "rule": "Vergessen usa hatte."
+  },
+  {
+   "id": "de-w15-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tinha esquecido meu passaporte.”",
+   "tokens": [
+    "Ich",
+    "hatte",
+    "meinen",
+    "Pass",
+    "vergessen"
+   ],
+   "answer": "Ich hatte meinen Pass vergessen",
+   "explanation": "Vergessen usa hatte.",
+   "example": {
+    "text": "Ich hatte meinen Pass vergessen.",
+    "translation": "Eu tinha esquecido meu passaporte."
+   },
+   "more": {
+    "text": "Ich hatte keine Zeit.",
+    "translation": "Eu não tinha tempo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Nachdem wir gegessen hatten, gingen wir.",
+   "translation": "Depois que tínhamos comido, saímos.",
+   "rule": "Com nachdem, hatten vai para o fim.",
+   "avoid": {
+    "wrong": "Nachdem wir hatten gegessen",
+    "right": "Nachdem wir gegessen hatten"
+   }
+  },
+  {
+   "id": "de-w15-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Nachdem wir hatten gegessen",
+    "Nachdem wir gegessen hatten"
+   ],
+   "answer": 1,
+   "explanation": "Com nachdem, hatten vai para o fim.",
+   "example": {
+    "text": "Nachdem wir gegessen hatten, gingen wir.",
+    "translation": "Depois que tínhamos comido, saímos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Bevor ich schlafe, lese ich.",
+   "translation": "Antes de dormir, eu leio.",
+   "rule": "Bevor + verbo no fim."
+  },
+  {
+   "id": "de-w15-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Antes de dormir, eu leio.”",
+   "tokens": [
+    "Bevor",
+    "ich",
+    "schlafe",
+    "lese",
+    "ich"
+   ],
+   "answer": "Bevor ich schlafe lese ich",
+   "explanation": "Bevor + verbo no fim.",
+   "example": {
+    "text": "Bevor ich schlafe, lese ich.",
+    "translation": "Antes de dormir, eu leio."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Während er kochte, las sie Zeitung.",
+   "translation": "Enquanto ele cozinhava, ela lia jornal.",
+   "rule": "Während = enquanto."
+  },
+  {
+   "id": "de-w15-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Während er kochte, las sie Zeitung.”?",
+   "options": [
+    "O trem já tinha partido.",
+    "Eu tinha esquecido meu passaporte.",
+    "Enquanto ele cozinhava, ela lia jornal."
+   ],
+   "answer": 2,
+   "explanation": "Während = enquanto.",
+   "why": [
+    "“O trem já tinha partido.” se diz “Der Zug war schon abgefahren.”.",
+    "“Eu tinha esquecido meu passaporte.” se diz “Ich hatte meinen Pass vergessen.”.",
+    ""
+   ],
+   "example": {
+    "text": "Während er kochte, las sie Zeitung.",
+    "translation": "Enquanto ele cozinhava, ela lia jornal."
+   }
+  },
+  {
+   "id": "de-w15-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ ich schlafe, lese ich. (Antes de dormir, eu leio.)",
+   "answers": [
+    "Bevor"
+   ],
+   "explanation": "Bevor + verbo no fim.",
+   "example": {
+    "text": "Bevor ich schlafe, lese ich.",
+    "translation": "Antes de dormir, eu leio."
+   }
+  },
+  {
+   "id": "de-w15-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Zug war schon ___. (O trem já tinha partido.)",
+   "answers": [
+    "abgefahren"
+   ],
+   "explanation": "Tinha feito = hatte ou war + ação no fim.",
+   "example": {
+    "text": "Der Zug war schon abgefahren.",
+    "translation": "O trem já tinha partido."
+   }
+  },
+  {
+   "id": "de-w15-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ er kochte, las sie Zeitung. (Enquanto ele cozinhava, ela lia jornal.)",
+   "answers": [
+    "Während"
+   ],
+   "explanation": "Während = enquanto.",
+   "example": {
+    "text": "Während er kochte, las sie Zeitung.",
+    "translation": "Enquanto ele cozinhava, ela lia jornal."
+   }
+  },
+  {
+   "id": "de-w15-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu tinha esquecido meu passaporte.",
+   "instruction": "Escreva em alemão. Use: hatte",
+   "answers": [
+    "Ich hatte meinen Pass vergessen."
+   ],
+   "explanation": "Vergessen usa hatte.",
+   "example": {
+    "text": "Ich hatte meinen Pass vergessen.",
+    "translation": "Eu tinha esquecido meu passaporte."
+   },
+   "more": {
+    "text": "Ich hatte keine Zeit.",
+    "translation": "Eu não tinha tempo."
+   }
+  },
+  {
+   "id": "de-w15-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Nachdem wir gegessen hatten, gingen wir.",
+   "answers": [
+    "Nachdem wir gegessen hatten, gingen wir."
+   ],
+   "explanation": "Depois que tínhamos comido, saímos.",
+   "lang": "de",
+   "example": {
+    "text": "Nachdem wir gegessen hatten, gingen wir.",
+    "translation": "Depois que tínhamos comido, saímos."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Warum bist du zu spät?",
+     "translation": "Por que você se atrasou?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ich hatte meinen Pass vergessen.",
+     "translation": "Eu tinha esquecido o passaporte."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Und das Flugzeug?",
+     "translation": "E o avião?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Es war schon abgeflogen!",
+     "translation": "Já tinha decolado!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w15-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte um imprevisto e o que tinha acontecido antes.",
+  "model": "Ich kam zu spät. Der Zug war schon abgefahren. Ich hatte meine Fahrkarte vergessen.",
+  "checklist": [
+   "Usei war ou hatte",
+   "Pus a ação no fim",
+   "Contei em ordem"
+  ]
+ },
+ "vocabulary": []
+}

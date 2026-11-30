@@ -1,0 +1,284 @@
+{
+ "id": "en-w20-a2",
+ "weekId": "en-w20",
+ "language": "en",
+ "title": "O e-mail formal",
+ "objective": "Escrever para quem você não conhece.",
+ "steps": [
+  {
+   "id": "en-w20-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela decidiu ir embora.”",
+   "tokens": [
+    "She",
+    "decided",
+    "to",
+    "leave"
+   ],
+   "answer": "She decided to leave",
+   "explanation": "She decided to leave. = Ela decidiu ir embora.",
+   "example": {
+    "text": "She decided to leave.",
+    "translation": "Ela decidiu ir embora."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Dear Ms. Brown, I am writing about the job.",
+   "translation": "Prezada Sra. Brown, escrevo a respeito da vaga.",
+   "rule": "Formal: sem formas curtas como I'm."
+  },
+  {
+   "id": "en-w20-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Dear Ms. Brown, I am writing about the job.”?",
+   "options": [
+    "Prezada Sra. Brown, escrevo a respeito da vaga.",
+    "Ficaria grato por mais informações.",
+    "Segue meu currículo em anexo."
+   ],
+   "answer": 0,
+   "explanation": "Formal: sem formas curtas como I'm.",
+   "why": [
+    "",
+    "“Ficaria grato por mais informações.” se diz “I would be grateful for more information.”.",
+    "“Segue meu currículo em anexo.” se diz “Please find my CV attached.”."
+   ],
+   "example": {
+    "text": "Dear Ms. Brown, I am writing about the job.",
+    "translation": "Prezada Sra. Brown, escrevo a respeito da vaga."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I would be grateful for more information.",
+   "translation": "Ficaria grato por mais informações.",
+   "rule": "Pedido formal. Information não tem plural.",
+   "avoid": {
+    "wrong": "informations",
+    "right": "information"
+   }
+  },
+  {
+   "id": "en-w20-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "informations",
+    "information"
+   ],
+   "answer": 1,
+   "explanation": "Pedido formal. Information não tem plural.",
+   "example": {
+    "text": "I would be grateful for more information.",
+    "translation": "Ficaria grato por mais informações."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Please find my CV attached.",
+   "translation": "Segue meu currículo em anexo.",
+   "rule": "Attached = em anexo."
+  },
+  {
+   "id": "en-w20-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Please find my CV attached.”?",
+   "options": [
+    "Aguardo sua resposta.",
+    "Segue meu currículo em anexo.",
+    "Atenciosamente, Ana Lima"
+   ],
+   "answer": 1,
+   "explanation": "Attached = em anexo.",
+   "why": [
+    "“Aguardo sua resposta.” se diz “I look forward to hearing from you.”.",
+    "",
+    "“Atenciosamente, Ana Lima” se diz “Yours sincerely, Ana Lima”."
+   ],
+   "example": {
+    "text": "Please find my CV attached.",
+    "translation": "Segue meu currículo em anexo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I look forward to hearing from you.",
+   "translation": "Aguardo sua resposta.",
+   "rule": "Aqui, depois de to vem -ing."
+  },
+  {
+   "id": "en-w20-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Aguardo sua resposta.”",
+   "tokens": [
+    "I",
+    "look",
+    "forward",
+    "to",
+    "hearing",
+    "from",
+    "you"
+   ],
+   "answer": "I look forward to hearing from you",
+   "explanation": "Aqui, depois de to vem -ing.",
+   "example": {
+    "text": "I look forward to hearing from you.",
+    "translation": "Aguardo sua resposta."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Yours sincerely, Ana Lima",
+   "translation": "Atenciosamente, Ana Lima",
+   "rule": "Fecha o e-mail quando você sabe o nome."
+  },
+  {
+   "id": "en-w20-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Yours sincerely, Ana Lima”?",
+   "options": [
+    "Prezada Sra. Brown, escrevo a respeito da vaga.",
+    "Atenciosamente, Ana Lima",
+    "Ficaria grato por mais informações."
+   ],
+   "answer": 1,
+   "explanation": "Fecha o e-mail quando você sabe o nome.",
+   "why": [
+    "“Prezada Sra. Brown, escrevo a respeito da vaga.” se diz “Dear Ms. Brown, I am writing about the job.”.",
+    "",
+    "“Ficaria grato por mais informações.” se diz “I would be grateful for more information.”."
+   ],
+   "example": {
+    "text": "Yours sincerely, Ana Lima",
+    "translation": "Atenciosamente, Ana Lima"
+   },
+   "more": {
+    "text": "With \"Yours sincerely\".",
+    "translation": "Com \"Yours sincerely\"."
+   }
+  },
+  {
+   "id": "en-w20-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I look forward to ___ from you. (Aguardo sua resposta.)",
+   "answers": [
+    "hearing"
+   ],
+   "explanation": "Aqui, depois de to vem -ing.",
+   "example": {
+    "text": "I look forward to hearing from you.",
+    "translation": "Aguardo sua resposta."
+   }
+  },
+  {
+   "id": "en-w20-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Dear Ms. Brown, I am ___ about the job. (Prezada Sra. Brown, escrevo a respeito da vaga.)",
+   "answers": [
+    "writing"
+   ],
+   "explanation": "Formal: sem formas curtas como I'm.",
+   "example": {
+    "text": "Dear Ms. Brown, I am writing about the job.",
+    "translation": "Prezada Sra. Brown, escrevo a respeito da vaga."
+   }
+  },
+  {
+   "id": "en-w20-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Yours ___, Ana Lima (Atenciosamente, Ana Lima)",
+   "answers": [
+    "sincerely"
+   ],
+   "explanation": "Fecha o e-mail quando você sabe o nome.",
+   "example": {
+    "text": "Yours sincerely, Ana Lima",
+    "translation": "Atenciosamente, Ana Lima"
+   },
+   "more": {
+    "text": "With \"Yours sincerely\".",
+    "translation": "Com \"Yours sincerely\"."
+   }
+  },
+  {
+   "id": "en-w20-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ficaria grato por mais informações.",
+   "instruction": "Escreva em inglês. Use: grateful",
+   "answers": [
+    "I would be grateful for more information.",
+    "I'd be grateful for more information."
+   ],
+   "explanation": "Pedido formal. Information não tem plural.",
+   "example": {
+    "text": "I would be grateful for more information.",
+    "translation": "Ficaria grato por mais informações."
+   }
+  },
+  {
+   "id": "en-w20-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Please find my CV attached.",
+   "answers": [
+    "Please find my CV attached."
+   ],
+   "explanation": "Segue meu currículo em anexo.",
+   "lang": "en",
+   "example": {
+    "text": "Please find my CV attached.",
+    "translation": "Segue meu currículo em anexo."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "How do I start a formal email?",
+     "translation": "Como começo um e-mail formal?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "With \"Dear\" and the name.",
+     "translation": "Com \"Dear\" e o nome."
+    },
+    {
+     "speaker": "Ana",
+     "text": "And how do I finish?",
+     "translation": "E como termino?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "With \"Yours sincerely\".",
+     "translation": "Com \"Yours sincerely\"."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w20-a2-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva um e-mail formal de 4 frases pedindo informações sobre uma vaga.",
+  "model": "Dear Ms. Brown, I am writing about the job. I would be grateful for more information. Please find my CV attached. I look forward to hearing from you. Yours sincerely, Ana Lima",
+  "checklist": [
+   "Comecei com Dear",
+   "Não usei formas curtas",
+   "Usei I look forward to",
+   "Fechei com Yours sincerely"
+  ]
+ },
+ "vocabulary": []
+}

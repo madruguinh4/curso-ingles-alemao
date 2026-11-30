@@ -1,0 +1,317 @@
+{
+ "id": "en-w16-a6",
+ "weekId": "en-w16",
+ "language": "en",
+ "title": "Se eu tivesse sabido",
+ "objective": "Falar do que poderia ter sido.",
+ "steps": [
+  {
+   "id": "en-w16-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Queria que não estivesse tão frio.”",
+   "tokens": [
+    "I",
+    "wish",
+    "it",
+    "weren't",
+    "so",
+    "cold"
+   ],
+   "answer": "I wish it weren't so cold",
+   "explanation": "I wish it weren't so cold. = Queria que não estivesse tão frio.",
+   "example": {
+    "text": "I wish it weren't so cold.",
+    "translation": "Queria que não estivesse tão frio."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "If I had known, I'd have called.",
+   "translation": "Se eu tivesse sabido, teria ligado.",
+   "rule": "Passado irreal: had depois de if, would have na outra parte."
+  },
+  {
+   "id": "en-w16-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “If I had known, I'd have called.”?",
+   "options": [
+    "Você deveria ter me contado.",
+    "Eu não deveria ter comprado.",
+    "Se eu tivesse sabido, teria ligado."
+   ],
+   "answer": 2,
+   "explanation": "Passado irreal: had depois de if, would have na outra parte.",
+   "why": [
+    "“Você deveria ter me contado.” se diz “You should have told me.”.",
+    "“Eu não deveria ter comprado.” se diz “I shouldn't have bought it.”.",
+    ""
+   ],
+   "example": {
+    "text": "If I had known, I'd have called.",
+    "translation": "Se eu tivesse sabido, teria ligado."
+   },
+   "more": {
+    "text": "How long have you known him?",
+    "translation": "Há quanto tempo você o conhece?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "You should have told me.",
+   "translation": "Você deveria ter me contado.",
+   "rule": "Deveria ter = should have.",
+   "avoid": {
+    "wrong": "You should told me.",
+    "right": "You should have told me."
+   }
+  },
+  {
+   "id": "en-w16-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "You should told me.",
+    "You should have told me."
+   ],
+   "answer": 1,
+   "explanation": "Deveria ter = should have.",
+   "example": {
+    "text": "You should have told me.",
+    "translation": "Você deveria ter me contado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I shouldn't have bought it.",
+   "translation": "Eu não deveria ter comprado.",
+   "rule": "Não deveria ter = shouldn't have."
+  },
+  {
+   "id": "en-w16-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I shouldn't have bought it.”?",
+   "options": [
+    "Eu não deveria ter comprado.",
+    "Poderíamos ter morrido!",
+    "Eu me arrependo de ter largado a escola."
+   ],
+   "answer": 0,
+   "explanation": "Não deveria ter = shouldn't have.",
+   "why": [
+    "",
+    "“Poderíamos ter morrido!” se diz “We could have died!”.",
+    "“Eu me arrependo de ter largado a escola.” se diz “I regret leaving school.”."
+   ],
+   "example": {
+    "text": "I shouldn't have bought it.",
+    "translation": "Eu não deveria ter comprado."
+   },
+   "more": {
+    "text": "I bought it two days ago.",
+    "translation": "Eu comprei há dois dias."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We could have died!",
+   "translation": "Poderíamos ter morrido!",
+   "rule": "Poderia ter = could have."
+  },
+  {
+   "id": "en-w16-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Poderíamos ter morrido!”",
+   "tokens": [
+    "We",
+    "could",
+    "have",
+    "died"
+   ],
+   "answer": "We could have died",
+   "explanation": "Poderia ter = could have.",
+   "example": {
+    "text": "We could have died!",
+    "translation": "Poderíamos ter morrido!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I regret leaving school.",
+   "translation": "Eu me arrependo de ter largado a escola.",
+   "rule": "Depois de regret, -ing."
+  },
+  {
+   "id": "en-w16-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I regret leaving school.”?",
+   "options": [
+    "Eu me arrependo de ter largado a escola.",
+    "Se eu tivesse sabido, teria ligado.",
+    "Você deveria ter me contado."
+   ],
+   "answer": 0,
+   "explanation": "Depois de regret, -ing.",
+   "why": [
+    "",
+    "“Se eu tivesse sabido, teria ligado.” se diz “If I had known, I'd have called.”.",
+    "“Você deveria ter me contado.” se diz “You should have told me.”."
+   ],
+   "example": {
+    "text": "I regret leaving school.",
+    "translation": "Eu me arrependo de ter largado a escola."
+   }
+  },
+  {
+   "id": "en-w16-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We could have ___! (Poderíamos ter morrido!)",
+   "answers": [
+    "died"
+   ],
+   "explanation": "Poderia ter = could have.",
+   "example": {
+    "text": "We could have died!",
+    "translation": "Poderíamos ter morrido!"
+   }
+  },
+  {
+   "id": "en-w16-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "If I had ___, I'd have called. (Se eu tivesse sabido, teria ligado.)",
+   "answers": [
+    "known"
+   ],
+   "explanation": "Passado irreal: had depois de if, would have na outra parte.",
+   "example": {
+    "text": "If I had known, I'd have called.",
+    "translation": "Se eu tivesse sabido, teria ligado."
+   },
+   "more": {
+    "text": "How long have you known him?",
+    "translation": "Há quanto tempo você o conhece?"
+   }
+  },
+  {
+   "id": "en-w16-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ leaving school. (Eu me arrependo de ter largado a escola.)",
+   "answers": [
+    "regret"
+   ],
+   "explanation": "Depois de regret, -ing.",
+   "example": {
+    "text": "I regret leaving school.",
+    "translation": "Eu me arrependo de ter largado a escola."
+   }
+  },
+  {
+   "id": "en-w16-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Você deveria ter me contado.",
+   "instruction": "Escreva em inglês. Use: told",
+   "answers": [
+    "You should have told me."
+   ],
+   "explanation": "Deveria ter = should have.",
+   "example": {
+    "text": "You should have told me.",
+    "translation": "Você deveria ter me contado."
+   }
+  },
+  {
+   "id": "en-w16-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I shouldn't have bought it.",
+   "answers": [
+    "I shouldn't have bought it."
+   ],
+   "explanation": "Eu não deveria ter comprado.",
+   "lang": "en",
+   "example": {
+    "text": "I shouldn't have bought it.",
+    "translation": "Eu não deveria ter comprado."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The job I didn't take",
+   "sentences": [
+    {
+     "text": "Ten years ago, a small company offered me a job.",
+     "translation": "Há dez anos, uma pequena empresa me ofereceu um emprego."
+    },
+    {
+     "text": "The salary was low, so I said no.",
+     "translation": "O salário era baixo, então recusei."
+    },
+    {
+     "text": "If I had known the future, I would have accepted: today it is one of the biggest companies in the country.",
+     "translation": "Se eu soubesse o futuro, teria aceitado: hoje é uma das maiores empresas do país."
+    },
+    {
+     "text": "People often ask if I regret my decision.",
+     "translation": "As pessoas sempre perguntam se me arrependo da decisão."
+    },
+    {
+     "text": "Sometimes I do.",
+     "translation": "Às vezes, sim."
+    },
+    {
+     "text": "But if I had taken that job, I wouldn't have moved to Lisbon, and I wouldn't have met my wife.",
+     "translation": "Mas, se eu tivesse aceitado aquele emprego, não teria me mudado para Lisboa e não teria conhecido minha esposa."
+    },
+    {
+     "text": "So I can't complain.",
+     "translation": "Então não posso reclamar."
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que teria acontecido se ele aceitasse o emprego?",
+   "options": [
+    "Teria se mudado para Lisboa",
+    "Teria perdido dinheiro",
+    "Não teria conhecido a esposa"
+   ],
+   "answer": 2,
+   "explanation": "Não teria conhecido a esposa.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "But if I had taken that job, I wouldn't have moved to Lisbon, and I wouldn't have met my wife.",
+    "translation": "Mas, se eu tivesse aceitado aquele emprego, não teria me mudado para Lisboa e não teria conhecido minha esposa."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w16-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 4 frases sobre uma decisão que você mudaria.",
+  "model": "I shouldn't have left school. If I had studied, I'd have found a better job. I could have asked for help. I regret it.",
+  "checklist": [
+   "Usei should ou shouldn't have",
+   "Usei if… had",
+   "Usei regret",
+   "Escrevi 4 frases"
+  ]
+ },
+ "vocabulary": []
+}

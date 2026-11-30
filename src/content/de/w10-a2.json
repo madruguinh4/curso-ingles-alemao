@@ -1,0 +1,299 @@
+{
+ "id": "de-w10-a2",
+ "weekId": "de-w10",
+ "language": "de",
+ "title": "Maior que",
+ "objective": "Comparar duas coisas.",
+ "steps": [
+  {
+   "id": "de-w10-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ele não vem porque tem que trabalhar.”",
+   "tokens": [
+    "Er",
+    "kommt",
+    "nicht",
+    "weil",
+    "er",
+    "arbeiten",
+    "muss"
+   ],
+   "answer": "Er kommt nicht weil er arbeiten muss",
+   "explanation": "Er kommt nicht, weil er arbeiten muss. = Ele não vem porque tem que trabalhar.",
+   "example": {
+    "text": "Er kommt nicht, weil er arbeiten muss.",
+    "translation": "Ele não vem porque tem que trabalhar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Berlin ist größer als München.",
+   "translation": "Berlim é maior que Munique.",
+   "rule": "Compare com -er e als. Groß ganha trema.",
+   "avoid": {
+    "wrong": "größer wie München",
+    "right": "größer als München"
+   }
+  },
+  {
+   "id": "de-w10-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "größer als München",
+    "größer wie München"
+   ],
+   "answer": 0,
+   "explanation": "Compare com -er e als. Groß ganha trema.",
+   "example": {
+    "text": "Berlin ist größer als München.",
+    "translation": "Berlim é maior que Munique."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Der Zug ist schneller als der Bus.",
+   "translation": "O trem é mais rápido que o ônibus.",
+   "rule": "Nunca mais + palavra: sempre -er."
+  },
+  {
+   "id": "de-w10-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O trem é mais rápido que o ônibus.”",
+   "tokens": [
+    "Der",
+    "Zug",
+    "ist",
+    "schneller",
+    "als",
+    "der",
+    "Bus"
+   ],
+   "answer": "Der Zug ist schneller als der Bus",
+   "explanation": "Nunca mais + palavra: sempre -er.",
+   "example": {
+    "text": "Der Zug ist schneller als der Bus.",
+    "translation": "O trem é mais rápido que o ônibus."
+   },
+   "more": {
+    "text": "Der Zug ist schneller.",
+    "translation": "O trem é mais rápido."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Deine Idee ist besser.",
+   "translation": "Sua ideia é melhor.",
+   "rule": "Gut vira besser."
+  },
+  {
+   "id": "de-w10-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Deine Idee ist besser.”?",
+   "options": [
+    "Ele tem a mesma idade que eu.",
+    "Sua ideia é melhor.",
+    "Prefiro chá a café."
+   ],
+   "answer": 1,
+   "explanation": "Gut vira besser.",
+   "why": [
+    "“Ele tem a mesma idade que eu.” se diz “Er ist so alt wie ich.”.",
+    "",
+    "“Prefiro chá a café.” se diz “Ich trinke lieber Tee als Kaffee.”."
+   ],
+   "example": {
+    "text": "Deine Idee ist besser.",
+    "translation": "Sua ideia é melhor."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er ist so alt wie ich.",
+   "translation": "Ele tem a mesma idade que eu.",
+   "rule": "Igual: so… wie."
+  },
+  {
+   "id": "de-w10-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele tem a mesma idade que eu.”",
+   "tokens": [
+    "Er",
+    "ist",
+    "so",
+    "alt",
+    "wie",
+    "ich"
+   ],
+   "answer": "Er ist so alt wie ich",
+   "explanation": "Igual: so… wie.",
+   "example": {
+    "text": "Er ist so alt wie ich.",
+    "translation": "Ele tem a mesma idade que eu."
+   },
+   "more": {
+    "text": "Ich bin zwanzig Jahre alt.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich trinke lieber Tee als Kaffee.",
+   "translation": "Prefiro chá a café.",
+   "rule": "Gern vira lieber = preferir."
+  },
+  {
+   "id": "de-w10-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich trinke lieber Tee als Kaffee.”?",
+   "options": [
+    "Berlim é maior que Munique.",
+    "Prefiro chá a café.",
+    "O trem é mais rápido que o ônibus."
+   ],
+   "answer": 1,
+   "explanation": "Gern vira lieber = preferir.",
+   "why": [
+    "“Berlim é maior que Munique.” se diz “Berlin ist größer als München.”.",
+    "",
+    "“O trem é mais rápido que o ônibus.” se diz “Der Zug ist schneller als der Bus.”."
+   ],
+   "example": {
+    "text": "Ich trinke lieber Tee als Kaffee.",
+    "translation": "Prefiro chá a café."
+   },
+   "more": {
+    "text": "Ich fahre lieber mit dem Zug.",
+    "translation": "Prefiro ir de trem."
+   }
+  },
+  {
+   "id": "de-w10-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er ist so ___ wie ich. (Ele tem a mesma idade que eu.)",
+   "answers": [
+    "alt"
+   ],
+   "explanation": "Igual: so… wie.",
+   "example": {
+    "text": "Er ist so alt wie ich.",
+    "translation": "Ele tem a mesma idade que eu."
+   },
+   "more": {
+    "text": "Ich bin zwanzig Jahre alt.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "id": "de-w10-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Berlin ist ___ als München. (Berlim é maior que Munique.)",
+   "answers": [
+    "größer"
+   ],
+   "explanation": "Compare com -er e als. Groß ganha trema.",
+   "example": {
+    "text": "Berlin ist größer als München.",
+    "translation": "Berlim é maior que Munique."
+   }
+  },
+  {
+   "id": "de-w10-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich trinke ___ Tee als Kaffee. (Prefiro chá a café.)",
+   "answers": [
+    "lieber"
+   ],
+   "explanation": "Gern vira lieber = preferir.",
+   "example": {
+    "text": "Ich trinke lieber Tee als Kaffee.",
+    "translation": "Prefiro chá a café."
+   },
+   "more": {
+    "text": "Ich fahre lieber mit dem Zug.",
+    "translation": "Prefiro ir de trem."
+   }
+  },
+  {
+   "id": "de-w10-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "O trem é mais rápido que o ônibus.",
+   "instruction": "Escreva em alemão. Use: schneller",
+   "answers": [
+    "Der Zug ist schneller als der Bus."
+   ],
+   "explanation": "Nunca mais + palavra: sempre -er.",
+   "example": {
+    "text": "Der Zug ist schneller als der Bus.",
+    "translation": "O trem é mais rápido que o ônibus."
+   },
+   "more": {
+    "text": "Der Zug ist schneller.",
+    "translation": "O trem é mais rápido."
+   }
+  },
+  {
+   "id": "de-w10-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Deine Idee ist besser.",
+   "answers": [
+    "Deine Idee ist besser."
+   ],
+   "explanation": "Sua ideia é melhor.",
+   "lang": "de",
+   "example": {
+    "text": "Deine Idee ist besser.",
+    "translation": "Sua ideia é melhor."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Nehmen wir den Zug oder den Bus?",
+     "translation": "Pegamos o trem ou o ônibus?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Der Zug ist schneller.",
+     "translation": "O trem é mais rápido."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Aber der Bus ist billiger.",
+     "translation": "Mas o ônibus é mais barato."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ich fahre lieber mit dem Zug.",
+     "translation": "Prefiro ir de trem."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w10-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Compare duas cidades em 3 frases.",
+  "model": "São Paulo ist größer als Rio. Rio ist schöner. Ich wohne lieber in Rio.",
+  "checklist": [
+   "Usei -er als",
+   "Usei lieber",
+   "Falei 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

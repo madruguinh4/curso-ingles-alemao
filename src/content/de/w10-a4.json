@@ -1,0 +1,283 @@
+{
+ "id": "de-w10-a4",
+ "weekId": "de-w10",
+ "language": "de",
+ "title": "O mais de todos",
+ "objective": "Falar do máximo.",
+ "steps": [
+  {
+   "id": "de-w10-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “O trem é mais rápido que o ônibus.”",
+   "tokens": [
+    "Der",
+    "Zug",
+    "ist",
+    "schneller",
+    "als",
+    "der",
+    "Bus"
+   ],
+   "answer": "Der Zug ist schneller als der Bus",
+   "explanation": "Der Zug ist schneller als der Bus. = O trem é mais rápido que o ônibus.",
+   "example": {
+    "text": "Der Zug ist schneller als der Bus.",
+    "translation": "O trem é mais rápido que o ônibus."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Dieser Berg ist am höchsten.",
+   "translation": "Esta montanha é a mais alta.",
+   "rule": "Depois de ser: am + -sten.",
+   "avoid": {
+    "wrong": "am hochsten",
+    "right": "am höchsten"
+   }
+  },
+  {
+   "id": "de-w10-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "am höchsten",
+    "am hochsten"
+   ],
+   "answer": 0,
+   "explanation": "Depois de ser: am + -sten.",
+   "example": {
+    "text": "Dieser Berg ist am höchsten.",
+    "translation": "Esta montanha é a mais alta."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist der beste Film.",
+   "translation": "Este é o melhor filme.",
+   "rule": "Antes da coisa: der, die ou das + -ste."
+  },
+  {
+   "id": "de-w10-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este é o melhor filme.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "der",
+    "beste",
+    "Film"
+   ],
+   "answer": "Das ist der beste Film",
+   "explanation": "Antes da coisa: der, die ou das + -ste.",
+   "example": {
+    "text": "Das ist der beste Film.",
+    "translation": "Este é o melhor filme."
+   },
+   "more": {
+    "text": "Pizza! Die beste Pizza gibt es hier.",
+    "translation": "Pizza! A melhor é daqui."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich esse am liebsten Pizza.",
+   "translation": "O que mais gosto de comer é pizza.",
+   "rule": "Gern, lieber, am liebsten."
+  },
+  {
+   "id": "de-w10-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich esse am liebsten Pizza.”?",
+   "options": [
+    "O que mais gosto de comer é pizza.",
+    "Quem corre mais rápido?",
+    "É a cidade mais antiga do país."
+   ],
+   "answer": 0,
+   "explanation": "Gern, lieber, am liebsten.",
+   "why": [
+    "",
+    "“Quem corre mais rápido?” se diz “Wer läuft am schnellsten?”.",
+    "“É a cidade mais antiga do país.” se diz “Das ist die älteste Stadt im Land.”."
+   ],
+   "example": {
+    "text": "Ich esse am liebsten Pizza.",
+    "translation": "O que mais gosto de comer é pizza."
+   },
+   "more": {
+    "text": "Was isst du am liebsten?",
+    "translation": "O que você mais gosta de comer?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wer läuft am schnellsten?",
+   "translation": "Quem corre mais rápido?",
+   "rule": "Wer = quem."
+  },
+  {
+   "id": "de-w10-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quem corre mais rápido?”",
+   "tokens": [
+    "Wer",
+    "läuft",
+    "am",
+    "schnellsten"
+   ],
+   "answer": "Wer läuft am schnellsten",
+   "explanation": "Wer = quem.",
+   "example": {
+    "text": "Wer läuft am schnellsten?",
+    "translation": "Quem corre mais rápido?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist die älteste Stadt im Land.",
+   "translation": "É a cidade mais antiga do país.",
+   "rule": "Alt ganha trema: älteste."
+  },
+  {
+   "id": "de-w10-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Das ist die älteste Stadt im Land.”?",
+   "options": [
+    "Esta montanha é a mais alta.",
+    "É a cidade mais antiga do país.",
+    "Este é o melhor filme."
+   ],
+   "answer": 1,
+   "explanation": "Alt ganha trema: älteste.",
+   "why": [
+    "“Esta montanha é a mais alta.” se diz “Dieser Berg ist am höchsten.”.",
+    "",
+    "“Este é o melhor filme.” se diz “Das ist der beste Film.”."
+   ],
+   "example": {
+    "text": "Das ist die älteste Stadt im Land.",
+    "translation": "É a cidade mais antiga do país."
+   }
+  },
+  {
+   "id": "de-w10-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wer läuft am ___? (Quem corre mais rápido?)",
+   "answers": [
+    "schnellsten"
+   ],
+   "explanation": "Wer = quem.",
+   "example": {
+    "text": "Wer läuft am schnellsten?",
+    "translation": "Quem corre mais rápido?"
+   }
+  },
+  {
+   "id": "de-w10-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Dieser Berg ist am ___. (Esta montanha é a mais alta.)",
+   "answers": [
+    "höchsten"
+   ],
+   "explanation": "Depois de ser: am + -sten.",
+   "example": {
+    "text": "Dieser Berg ist am höchsten.",
+    "translation": "Esta montanha é a mais alta."
+   }
+  },
+  {
+   "id": "de-w10-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist die ___ Stadt im Land. (É a cidade mais antiga do país.)",
+   "answers": [
+    "älteste"
+   ],
+   "explanation": "Alt ganha trema: älteste.",
+   "example": {
+    "text": "Das ist die älteste Stadt im Land.",
+    "translation": "É a cidade mais antiga do país."
+   }
+  },
+  {
+   "id": "de-w10-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Este é o melhor filme.",
+   "instruction": "Escreva em alemão. Use: beste",
+   "answers": [
+    "Das ist der beste Film."
+   ],
+   "explanation": "Antes da coisa: der, die ou das + -ste.",
+   "example": {
+    "text": "Das ist der beste Film.",
+    "translation": "Este é o melhor filme."
+   },
+   "more": {
+    "text": "Pizza! Die beste Pizza gibt es hier.",
+    "translation": "Pizza! A melhor é daqui."
+   }
+  },
+  {
+   "id": "de-w10-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich esse am liebsten Pizza.",
+   "answers": [
+    "Ich esse am liebsten Pizza."
+   ],
+   "explanation": "O que mais gosto de comer é pizza.",
+   "lang": "de",
+   "example": {
+    "text": "Ich esse am liebsten Pizza.",
+    "translation": "O que mais gosto de comer é pizza."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Was isst du am liebsten?",
+     "translation": "O que você mais gosta de comer?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Pizza! Die beste Pizza gibt es hier.",
+     "translation": "Pizza! A melhor é daqui."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ist sie auch am billigsten?",
+     "translation": "É também a mais barata?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Nein, aber sie schmeckt am besten.",
+     "translation": "Não, mas é a mais gostosa."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w10-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale do melhor e do mais antigo da sua cidade.",
+  "model": "Das beste Restaurant ist neben dem Park. Die Kirche ist am ältesten. Ich gehe am liebsten ins Kino.",
+  "checklist": [
+   "Usei beste",
+   "Usei am + -sten",
+   "Usei am liebsten"
+  ]
+ },
+ "vocabulary": []
+}

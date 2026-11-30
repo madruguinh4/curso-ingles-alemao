@@ -1,0 +1,323 @@
+{
+ "id": "de-w12-a6",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Com, desde, para",
+ "objective": "Usar mit, seit, bei, zu, von.",
+ "steps": [
+  {
+   "id": "de-w12-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu estou na escola.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "in",
+    "der",
+    "Schule"
+   ],
+   "answer": "Ich bin in der Schule",
+   "explanation": "Ich bin in der Schule. = Eu estou na escola.",
+   "example": {
+    "text": "Ich bin in der Schule.",
+    "translation": "Eu estou na escola."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich fahre mit dem Zug.",
+   "translation": "Eu vou de trem.",
+   "rule": "Depois de mit: dem, der ou den."
+  },
+  {
+   "id": "de-w12-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich fahre mit dem Zug.”?",
+   "options": [
+    "Eu vou de trem.",
+    "Aprendo alemão há um ano.",
+    "Ela mora com os pais."
+   ],
+   "answer": 0,
+   "explanation": "Depois de mit: dem, der ou den.",
+   "why": [
+    "",
+    "“Aprendo alemão há um ano.” se diz “Ich lerne seit einem Jahr Deutsch.”.",
+    "“Ela mora com os pais.” se diz “Sie wohnt bei ihren Eltern.”."
+   ],
+   "example": {
+    "text": "Ich fahre mit dem Zug.",
+    "translation": "Eu vou de trem."
+   },
+   "more": {
+    "text": "Das Buch liegt auf dem Tisch.",
+    "translation": "O livro está na mesa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich lerne seit einem Jahr Deutsch.",
+   "translation": "Aprendo alemão há um ano.",
+   "rule": "Há, com algo que continua: seit + presente.",
+   "avoid": {
+    "wrong": "Ich lerne seit ein Jahr.",
+    "right": "Ich lerne seit einem Jahr."
+   }
+  },
+  {
+   "id": "de-w12-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich lerne seit ein Jahr.",
+    "Ich lerne seit einem Jahr."
+   ],
+   "answer": 1,
+   "explanation": "Há, com algo que continua: seit + presente.",
+   "example": {
+    "text": "Ich lerne seit einem Jahr Deutsch.",
+    "translation": "Aprendo alemão há um ano."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie wohnt bei ihren Eltern.",
+   "translation": "Ela mora com os pais.",
+   "rule": "Na casa de = bei."
+  },
+  {
+   "id": "de-w12-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Sie wohnt bei ihren Eltern.”?",
+   "options": [
+    "Ela mora com os pais.",
+    "Vou ao médico.",
+    "O pacote é da minha irmã."
+   ],
+   "answer": 0,
+   "explanation": "Na casa de = bei.",
+   "why": [
+    "",
+    "“Vou ao médico.” se diz “Ich gehe zum Arzt.”.",
+    "“O pacote é da minha irmã.” se diz “Das Paket ist von meiner Schwester.”."
+   ],
+   "example": {
+    "text": "Sie wohnt bei ihren Eltern.",
+    "translation": "Ela mora com os pais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich gehe zum Arzt.",
+   "translation": "Vou ao médico.",
+   "rule": "Zum = zu dem; zur = zu der."
+  },
+  {
+   "id": "de-w12-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vou ao médico.”",
+   "tokens": [
+    "Ich",
+    "gehe",
+    "zum",
+    "Arzt"
+   ],
+   "answer": "Ich gehe zum Arzt",
+   "explanation": "Zum = zu dem; zur = zu der.",
+   "example": {
+    "text": "Ich gehe zum Arzt.",
+    "translation": "Vou ao médico."
+   },
+   "more": {
+    "text": "Du solltest zum Arzt gehen.",
+    "translation": "Você deveria ir ao médico."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das Paket ist von meiner Schwester.",
+   "translation": "O pacote é da minha irmã.",
+   "rule": "De alguém = von."
+  },
+  {
+   "id": "de-w12-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Das Paket ist von meiner Schwester.”?",
+   "options": [
+    "O pacote é da minha irmã.",
+    "Eu vou de trem.",
+    "Aprendo alemão há um ano."
+   ],
+   "answer": 0,
+   "explanation": "De alguém = von.",
+   "why": [
+    "",
+    "“Eu vou de trem.” se diz “Ich fahre mit dem Zug.”.",
+    "“Aprendo alemão há um ano.” se diz “Ich lerne seit einem Jahr Deutsch.”."
+   ],
+   "example": {
+    "text": "Das Paket ist von meiner Schwester.",
+    "translation": "O pacote é da minha irmã."
+   },
+   "more": {
+    "text": "Meiner Meinung nach ist das falsch.",
+    "translation": "Na minha opinião, isso está errado."
+   }
+  },
+  {
+   "id": "de-w12-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich gehe ___ Arzt. (Vou ao médico.)",
+   "answers": [
+    "zum"
+   ],
+   "explanation": "Zum = zu dem; zur = zu der.",
+   "example": {
+    "text": "Ich gehe zum Arzt.",
+    "translation": "Vou ao médico."
+   },
+   "more": {
+    "text": "Du solltest zum Arzt gehen.",
+    "translation": "Você deveria ir ao médico."
+   }
+  },
+  {
+   "id": "de-w12-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich fahre mit ___ Zug. (Eu vou de trem.)",
+   "answers": [
+    "dem"
+   ],
+   "explanation": "Depois de mit: dem, der ou den.",
+   "example": {
+    "text": "Ich fahre mit dem Zug.",
+    "translation": "Eu vou de trem."
+   },
+   "more": {
+    "text": "Das Buch liegt auf dem Tisch.",
+    "translation": "O livro está na mesa."
+   }
+  },
+  {
+   "id": "de-w12-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Paket ist von ___ Schwester. (O pacote é da minha irmã.)",
+   "answers": [
+    "meiner"
+   ],
+   "explanation": "De alguém = von.",
+   "example": {
+    "text": "Das Paket ist von meiner Schwester.",
+    "translation": "O pacote é da minha irmã."
+   },
+   "more": {
+    "text": "Meiner Meinung nach ist das falsch.",
+    "translation": "Na minha opinião, isso está errado."
+   }
+  },
+  {
+   "id": "de-w12-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Aprendo alemão há um ano.",
+   "instruction": "Escreva em alemão. Use: Jahr",
+   "answers": [
+    "Ich lerne seit einem Jahr Deutsch."
+   ],
+   "explanation": "Há, com algo que continua: seit + presente.",
+   "example": {
+    "text": "Ich lerne seit einem Jahr Deutsch.",
+    "translation": "Aprendo alemão há um ano."
+   }
+  },
+  {
+   "id": "de-w12-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sie wohnt bei ihren Eltern.",
+   "answers": [
+    "Sie wohnt bei ihren Eltern."
+   ],
+   "explanation": "Ela mora com os pais.",
+   "lang": "de",
+   "example": {
+    "text": "Sie wohnt bei ihren Eltern.",
+    "translation": "Ela mora com os pais."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Mein Weg zur Arbeit",
+   "sentences": [
+    {
+     "text": "Seit drei Jahren arbeite ich bei einer kleinen Firma.",
+     "translation": "Há três anos trabalho em uma pequena empresa."
+    },
+    {
+     "text": "Ich wohne bei meinen Eltern in einem Dorf.",
+     "translation": "Moro com meus pais em um vilarejo."
+    },
+    {
+     "text": "Jeden Morgen fahre ich mit dem Fahrrad zum Bahnhof.",
+     "translation": "Toda manhã vou de bicicleta até a estação."
+    },
+    {
+     "text": "Dann nehme ich den Zug in die Stadt.",
+     "translation": "Depois pego o trem para a cidade."
+    },
+    {
+     "text": "Im Zug lese ich oder schlafe.",
+     "translation": "No trem, leio ou durmo."
+    },
+    {
+     "text": "Mein Büro gefällt mir sehr, denn es liegt neben einem Park.",
+     "translation": "Gosto muito do meu escritório, pois fica ao lado de um parque."
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como a pessoa chega à estação?",
+   "options": [
+    "De trem",
+    "De bicicleta",
+    "A pé"
+   ],
+   "answer": 1,
+   "explanation": "De bicicleta.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Jeden Morgen fahre ich mit dem Fahrrad zum Bahnhof.",
+    "translation": "Toda manhã vou de bicicleta até a estação."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w12-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Descreva em 3 frases como você vai ao trabalho ou à escola.",
+  "model": "Ich fahre mit dem Bus zur Arbeit. Ich arbeite seit einem Jahr dort. Ich wohne bei meinen Eltern.",
+  "checklist": [
+   "Usei mit",
+   "Usei seit",
+   "Usei zum ou zur"
+  ]
+ },
+ "vocabulary": []
+}

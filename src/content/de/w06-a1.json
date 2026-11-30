@@ -1,0 +1,366 @@
+{
+ "id": "de-w06-a1",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "Palavras: Minha casa",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w06-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Que horas são?”",
+   "tokens": [
+    "Wie",
+    "spät",
+    "ist",
+    "es"
+   ],
+   "answer": "Wie spät ist es",
+   "explanation": "Wie spät ist es? = Que horas são?",
+   "example": {
+    "text": "Wie spät ist es?",
+    "translation": "Que horas são?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wohnen",
+     "translation": "morar"
+    },
+    {
+     "term": "die Wohnung, die Wohnungen",
+     "translation": "apartamento"
+    },
+    {
+     "term": "das Zimmer, die Zimmer",
+     "translation": "cômodo, quarto"
+    },
+    {
+     "term": "der Schlüssel, die Schlüssel",
+     "translation": "chave"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wohnen",
+     "translation": "morar"
+    },
+    {
+     "term": "die Wohnung",
+     "translation": "apartamento"
+    },
+    {
+     "term": "das Zimmer",
+     "translation": "cômodo, quarto"
+    },
+    {
+     "term": "der Schlüssel",
+     "translation": "chave"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich wohne in einer Wohnung.",
+    "translation": "Eu moro em um apartamento."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Tisch, die Tische",
+     "translation": "mesa"
+    },
+    {
+     "term": "die Katze, die Katzen",
+     "translation": "gato"
+    },
+    {
+     "term": "das Bett, die Betten",
+     "translation": "cama"
+    },
+    {
+     "term": "die Küche, die Küchen",
+     "translation": "cozinha"
+    },
+    {
+     "term": "einer",
+     "translation": "uma (depois de in)"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Tisch",
+     "translation": "mesa"
+    },
+    {
+     "term": "die Katze",
+     "translation": "gato"
+    },
+    {
+     "term": "das Bett",
+     "translation": "cama"
+    },
+    {
+     "term": "die Küche",
+     "translation": "cozinha"
+    },
+    {
+     "term": "einer",
+     "translation": "uma (depois de in)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich wohne in einer Wohnung.",
+    "translation": "Eu moro em um apartamento."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "gibt",
+     "translation": "(es gibt) há, tem"
+    },
+    {
+     "term": "liegt",
+     "translation": "está (deitado)"
+    },
+    {
+     "term": "unter",
+     "translation": "embaixo de"
+    },
+    {
+     "term": "Tasche",
+     "translation": "bolsa"
+    },
+    {
+     "term": "da",
+     "translation": "ali"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gibt",
+     "translation": "(es gibt) há, tem"
+    },
+    {
+     "term": "liegt",
+     "translation": "está (deitado)"
+    },
+    {
+     "term": "unter",
+     "translation": "embaixo de"
+    },
+    {
+     "term": "Tasche",
+     "translation": "bolsa"
+    },
+    {
+     "term": "da",
+     "translation": "ali"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Es gibt zwei Zimmer.",
+    "translation": "Há dois cômodos."
+   }
+  },
+  {
+   "id": "de-w06-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “morar”?",
+   "options": [
+    "die Wohnung",
+    "das Zimmer",
+    "wohnen"
+   ],
+   "answer": 2,
+   "explanation": "wohnen = morar",
+   "why": [
+    "“die Wohnung” quer dizer “apartamento”.",
+    "“das Zimmer” quer dizer “cômodo, quarto”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich wohne in einer Wohnung.",
+    "translation": "Eu moro em um apartamento."
+   }
+  },
+  {
+   "id": "de-w06-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “cômodo, quarto”?",
+   "options": [
+    "der Schlüssel",
+    "der Tisch",
+    "das Zimmer"
+   ],
+   "answer": 2,
+   "explanation": "das Zimmer = cômodo, quarto",
+   "why": [
+    "“der Schlüssel” quer dizer “chave”.",
+    "“der Tisch” quer dizer “mesa”.",
+    ""
+   ],
+   "example": {
+    "text": "Es gibt zwei Zimmer.",
+    "translation": "Há dois cômodos."
+   }
+  },
+  {
+   "id": "de-w06-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “mesa”?",
+   "options": [
+    "die Katze",
+    "das Bett",
+    "der Tisch"
+   ],
+   "answer": 2,
+   "explanation": "der Tisch = mesa",
+   "why": [
+    "“die Katze” quer dizer “gato”.",
+    "“das Bett” quer dizer “cama”.",
+    ""
+   ],
+   "example": {
+    "text": "Der Schlüssel liegt auf dem Tisch.",
+    "translation": "A chave está em cima da mesa."
+   }
+  },
+  {
+   "id": "de-w06-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "die Wohnung",
+   "answers": [
+    "die Wohnung",
+    "Wohnung"
+   ],
+   "explanation": "apartamento",
+   "lang": "de",
+   "example": {
+    "text": "Ich wohne in einer Wohnung.",
+    "translation": "Eu moro em um apartamento."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w06-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "wohnen\ndie Wohnung\ndas Zimmer\nder Schlüssel\nder Tisch\ndie Katze\ndas Bett\ndie Küche",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w06-a1-v1",
+   "term": "wohnen",
+   "translation": "morar",
+   "example": "Ich wohne in einer Wohnung.",
+   "exampleTranslation": "Eu moro em um apartamento."
+  },
+  {
+   "id": "de-w06-a1-v2",
+   "term": "Wohnung",
+   "translation": "apartamento",
+   "example": "Ich wohne in einer Wohnung.",
+   "exampleTranslation": "Eu moro em um apartamento.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Wohnungen"
+  },
+  {
+   "id": "de-w06-a1-v3",
+   "term": "Zimmer",
+   "translation": "cômodo, quarto",
+   "example": "Es gibt zwei Zimmer.",
+   "exampleTranslation": "Há dois cômodos.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Zimmer"
+  },
+  {
+   "id": "de-w06-a1-v4",
+   "term": "Schlüssel",
+   "translation": "chave",
+   "example": "Der Schlüssel liegt auf dem Tisch.",
+   "exampleTranslation": "A chave está em cima da mesa.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Schlüssel"
+  },
+  {
+   "id": "de-w06-a1-v5",
+   "term": "Tisch",
+   "translation": "mesa",
+   "example": "Der Schlüssel liegt auf dem Tisch.",
+   "exampleTranslation": "A chave está em cima da mesa.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Tische"
+  },
+  {
+   "id": "de-w06-a1-v6",
+   "term": "Katze",
+   "translation": "gato",
+   "example": "Die Katze ist unter dem Bett.",
+   "exampleTranslation": "O gato está embaixo da cama.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Katzen"
+  },
+  {
+   "id": "de-w06-a1-v7",
+   "term": "Bett",
+   "translation": "cama",
+   "example": "Die Katze ist unter dem Bett.",
+   "exampleTranslation": "O gato está embaixo da cama.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Betten"
+  },
+  {
+   "id": "de-w06-a1-v8",
+   "term": "Küche",
+   "translation": "cozinha",
+   "example": "Meine Tasche ist in der Küche.",
+   "exampleTranslation": "Minha bolsa está na cozinha.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Küchen"
+  }
+ ]
+}

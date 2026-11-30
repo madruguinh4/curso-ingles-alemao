@@ -1,0 +1,306 @@
+{
+ "id": "en-w12-a2",
+ "weekId": "en-w12",
+ "language": "en",
+ "title": "Você já foi lá?",
+ "objective": "Perguntar sobre experiências.",
+ "steps": [
+  {
+   "id": "en-w12-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu te ligo se precisar de ajuda.”",
+   "tokens": [
+    "I'll",
+    "call",
+    "you",
+    "if",
+    "I",
+    "need",
+    "help"
+   ],
+   "answer": "I'll call you if I need help",
+   "explanation": "I'll call you if I need help. = Eu te ligo se precisar de ajuda.",
+   "example": {
+    "text": "I'll call you if I need help.",
+    "translation": "Eu te ligo se precisar de ajuda."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Have you ever been to Paris?",
+   "translation": "Você já esteve em Paris?",
+   "rule": "Já, na vida = have + ever."
+  },
+  {
+   "id": "en-w12-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Have you ever been to Paris?”?",
+   "options": [
+    "Nunca comi sushi.",
+    "Você já esteve em Paris?",
+    "Ela já viu esse filme."
+   ],
+   "answer": 1,
+   "explanation": "Já, na vida = have + ever.",
+   "why": [
+    "“Nunca comi sushi.” se diz “I've never eaten sushi.”.",
+    "",
+    "“Ela já viu esse filme.” se diz “She has seen that film.”."
+   ],
+   "example": {
+    "text": "Have you ever been to Paris?",
+    "translation": "Você já esteve em Paris?"
+   },
+   "more": {
+    "text": "Have you ever been to London?",
+    "translation": "Você já esteve em Londres?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I've never eaten sushi.",
+   "translation": "Nunca comi sushi.",
+   "rule": "Nunca, na vida = have + never.",
+   "avoid": {
+    "wrong": "I've never ate",
+    "right": "I've never eaten"
+   }
+  },
+  {
+   "id": "en-w12-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I've never eaten",
+    "I've never ate"
+   ],
+   "answer": 0,
+   "explanation": "Nunca, na vida = have + never.",
+   "example": {
+    "text": "I've never eaten sushi.",
+    "translation": "Nunca comi sushi."
+   },
+   "more": {
+    "text": "She never eats meat.",
+    "translation": "Ela nunca come carne."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She has seen that film.",
+   "translation": "Ela já viu esse filme.",
+   "rule": "Com she e he, has."
+  },
+  {
+   "id": "en-w12-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “She has seen that film.”?",
+   "options": [
+    "Estive lá duas vezes.",
+    "Fui lá no ano passado.",
+    "Ela já viu esse filme."
+   ],
+   "answer": 2,
+   "explanation": "Com she e he, has.",
+   "why": [
+    "“Estive lá duas vezes.” se diz “I've been there twice.”.",
+    "“Fui lá no ano passado.” se diz “I went there last year.”.",
+    ""
+   ],
+   "example": {
+    "text": "She has seen that film.",
+    "translation": "Ela já viu esse filme."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I've been there twice.",
+   "translation": "Estive lá duas vezes.",
+   "rule": "Twice = duas vezes."
+  },
+  {
+   "id": "en-w12-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estive lá duas vezes.”",
+   "tokens": [
+    "I've",
+    "been",
+    "there",
+    "twice"
+   ],
+   "answer": "I've been there twice",
+   "explanation": "Twice = duas vezes.",
+   "example": {
+    "text": "I've been there twice.",
+    "translation": "Estive lá duas vezes."
+   },
+   "more": {
+    "text": "I went there last year.",
+    "translation": "Fui lá no ano passado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I went there last year.",
+   "translation": "Fui lá no ano passado.",
+   "rule": "Com data, passado simples: went."
+  },
+  {
+   "id": "en-w12-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I went there last year.”?",
+   "options": [
+    "Você já esteve em Paris?",
+    "Nunca comi sushi.",
+    "Fui lá no ano passado."
+   ],
+   "answer": 2,
+   "explanation": "Com data, passado simples: went.",
+   "why": [
+    "“Você já esteve em Paris?” se diz “Have you ever been to Paris?”.",
+    "“Nunca comi sushi.” se diz “I've never eaten sushi.”.",
+    ""
+   ],
+   "example": {
+    "text": "I went there last year.",
+    "translation": "Fui lá no ano passado."
+   },
+   "more": {
+    "text": "I went last year.",
+    "translation": "Fui no ano passado."
+   }
+  },
+  {
+   "id": "en-w12-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I've been ___ twice. (Estive lá duas vezes.)",
+   "answers": [
+    "there"
+   ],
+   "explanation": "Twice = duas vezes.",
+   "example": {
+    "text": "I've been there twice.",
+    "translation": "Estive lá duas vezes."
+   },
+   "more": {
+    "text": "I went there last year.",
+    "translation": "Fui lá no ano passado."
+   }
+  },
+  {
+   "id": "en-w12-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Have you ___ been to Paris? (Você já esteve em Paris?)",
+   "answers": [
+    "ever"
+   ],
+   "explanation": "Já, na vida = have + ever.",
+   "example": {
+    "text": "Have you ever been to Paris?",
+    "translation": "Você já esteve em Paris?"
+   },
+   "more": {
+    "text": "Have you ever been to London?",
+    "translation": "Você já esteve em Londres?"
+   }
+  },
+  {
+   "id": "en-w12-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ there last year. (Fui lá no ano passado.)",
+   "answers": [
+    "went"
+   ],
+   "explanation": "Com data, passado simples: went.",
+   "example": {
+    "text": "I went there last year.",
+    "translation": "Fui lá no ano passado."
+   },
+   "more": {
+    "text": "I went last year.",
+    "translation": "Fui no ano passado."
+   }
+  },
+  {
+   "id": "en-w12-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Nunca comi sushi.",
+   "instruction": "Escreva em inglês. Use: never",
+   "answers": [
+    "I've never eaten sushi."
+   ],
+   "explanation": "Nunca, na vida = have + never.",
+   "example": {
+    "text": "I've never eaten sushi.",
+    "translation": "Nunca comi sushi."
+   },
+   "more": {
+    "text": "She never eats meat.",
+    "translation": "Ela nunca come carne."
+   }
+  },
+  {
+   "id": "en-w12-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She has seen that film.",
+   "answers": [
+    "She has seen that film."
+   ],
+   "explanation": "Ela já viu esse filme.",
+   "lang": "en",
+   "example": {
+    "text": "She has seen that film.",
+    "translation": "Ela já viu esse filme."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Have you ever been to London?",
+     "translation": "Você já esteve em Londres?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Yes, I've been there twice.",
+     "translation": "Sim, estive lá duas vezes."
+    },
+    {
+     "speaker": "Tom",
+     "text": "When did you go?",
+     "translation": "Quando você foi?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "I went last year.",
+     "translation": "Fui no ano passado."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w12-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte 2 coisas que já fez e 1 que nunca fez.",
+  "model": "I've been to Rio. I've seen that film. I've never eaten sushi.",
+  "checklist": [
+   "Usei I've",
+   "Usei never",
+   "Falei 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

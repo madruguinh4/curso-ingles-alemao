@@ -1,0 +1,313 @@
+{
+ "id": "en-w12-a6",
+ "weekId": "en-w12",
+ "language": "en",
+ "title": "Desde quando?",
+ "objective": "Dizer há quanto tempo algo dura.",
+ "steps": [
+  {
+   "id": "en-w12-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela já pagou.”",
+   "tokens": [
+    "She",
+    "has",
+    "already",
+    "paid"
+   ],
+   "answer": "She has already paid",
+   "explanation": "She has already paid. = Ela já pagou.",
+   "example": {
+    "text": "She has already paid.",
+    "translation": "Ela já pagou."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I've lived here for ten years.",
+   "translation": "Moro aqui há dez anos.",
+   "rule": "Duração: for. Em inglês, have lived.",
+   "avoid": {
+    "wrong": "I live here for ten years.",
+    "right": "I've lived here for ten years."
+   }
+  },
+  {
+   "id": "en-w12-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I've lived here for ten years.",
+    "I live here for ten years."
+   ],
+   "answer": 0,
+   "explanation": "Duração: for. Em inglês, have lived.",
+   "example": {
+    "text": "I've lived here for ten years.",
+    "translation": "Moro aqui há dez anos."
+   },
+   "more": {
+    "text": "I haven't seen her for weeks.",
+    "translation": "Não a vejo há semanas."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She has worked here since May.",
+   "translation": "Ela trabalha aqui desde maio.",
+   "rule": "Ponto de partida: since."
+  },
+  {
+   "id": "en-w12-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela trabalha aqui desde maio.”",
+   "tokens": [
+    "She",
+    "has",
+    "worked",
+    "here",
+    "since",
+    "May"
+   ],
+   "answer": "She has worked here since May",
+   "explanation": "Ponto de partida: since.",
+   "example": {
+    "text": "She has worked here since May.",
+    "translation": "Ela trabalha aqui desde maio."
+   },
+   "more": {
+    "text": "We've been married since 2015.",
+    "translation": "Somos casados desde 2015."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "How long have you known him?",
+   "translation": "Há quanto tempo você o conhece?",
+   "rule": "Há quanto tempo = how long."
+  },
+  {
+   "id": "en-w12-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “How long have you known him?”?",
+   "options": [
+    "Há quanto tempo você o conhece?",
+    "Somos casados desde 2015.",
+    "Não a vejo há semanas."
+   ],
+   "answer": 0,
+   "explanation": "Há quanto tempo = how long.",
+   "why": [
+    "",
+    "“Somos casados desde 2015.” se diz “We've been married since 2015.”.",
+    "“Não a vejo há semanas.” se diz “I haven't seen her for weeks.”."
+   ],
+   "example": {
+    "text": "How long have you known him?",
+    "translation": "Há quanto tempo você o conhece?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We've been married since 2015.",
+   "translation": "Somos casados desde 2015.",
+   "rule": "Estado que continua: have been."
+  },
+  {
+   "id": "en-w12-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Somos casados desde 2015.”",
+   "tokens": [
+    "We've",
+    "been",
+    "married",
+    "since",
+    "2015"
+   ],
+   "answer": "We've been married since 2015",
+   "explanation": "Estado que continua: have been.",
+   "example": {
+    "text": "We've been married since 2015.",
+    "translation": "Somos casados desde 2015."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I haven't seen her for weeks.",
+   "translation": "Não a vejo há semanas.",
+   "rule": "Também na negativa."
+  },
+  {
+   "id": "en-w12-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I haven't seen her for weeks.”?",
+   "options": [
+    "Não a vejo há semanas.",
+    "Moro aqui há dez anos.",
+    "Ela trabalha aqui desde maio."
+   ],
+   "answer": 0,
+   "explanation": "Também na negativa.",
+   "why": [
+    "",
+    "“Moro aqui há dez anos.” se diz “I've lived here for ten years.”.",
+    "“Ela trabalha aqui desde maio.” se diz “She has worked here since May.”."
+   ],
+   "example": {
+    "text": "I haven't seen her for weeks.",
+    "translation": "Não a vejo há semanas."
+   },
+   "more": {
+    "text": "I've lived here for ten years.",
+    "translation": "Moro aqui há dez anos."
+   }
+  },
+  {
+   "id": "en-w12-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We've been ___ since 2015. (Somos casados desde 2015.)",
+   "answers": [
+    "married"
+   ],
+   "explanation": "Estado que continua: have been.",
+   "example": {
+    "text": "We've been married since 2015.",
+    "translation": "Somos casados desde 2015."
+   }
+  },
+  {
+   "id": "en-w12-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I've lived here ___ ten years. (Moro aqui há dez anos.)",
+   "answers": [
+    "for"
+   ],
+   "explanation": "Duração: for. Em inglês, have lived.",
+   "example": {
+    "text": "I've lived here for ten years.",
+    "translation": "Moro aqui há dez anos."
+   },
+   "more": {
+    "text": "I haven't seen her for weeks.",
+    "translation": "Não a vejo há semanas."
+   }
+  },
+  {
+   "id": "en-w12-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I haven't seen her ___ weeks. (Não a vejo há semanas.)",
+   "answers": [
+    "for"
+   ],
+   "explanation": "Também na negativa.",
+   "example": {
+    "text": "I haven't seen her for weeks.",
+    "translation": "Não a vejo há semanas."
+   },
+   "more": {
+    "text": "I've lived here for ten years.",
+    "translation": "Moro aqui há dez anos."
+   }
+  },
+  {
+   "id": "en-w12-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela trabalha aqui desde maio.",
+   "instruction": "Escreva em inglês. Use: since",
+   "answers": [
+    "She has worked here since May."
+   ],
+   "explanation": "Ponto de partida: since.",
+   "example": {
+    "text": "She has worked here since May.",
+    "translation": "Ela trabalha aqui desde maio."
+   },
+   "more": {
+    "text": "We've been married since 2015.",
+    "translation": "Somos casados desde 2015."
+   }
+  },
+  {
+   "id": "en-w12-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "How long have you known him?",
+   "answers": [
+    "How long have you known him?"
+   ],
+   "explanation": "Há quanto tempo você o conhece?",
+   "lang": "en",
+   "example": {
+    "text": "How long have you known him?",
+    "translation": "Há quanto tempo você o conhece?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Meet Emma",
+   "sentences": [
+    {
+     "text": "Emma is a nurse.",
+     "translation": "Emma é enfermeira."
+    },
+    {
+     "text": "She has worked in the same hospital since 2012. She has lived in Bristol for fifteen years, but she has never liked the rain there.",
+     "translation": "Trabalha no mesmo hospital desde 2012. Mora em Bristol há quinze anos, mas nunca gostou da chuva de lá."
+    },
+    {
+     "text": "She has just bought a house in Spain.",
+     "translation": "Acabou de comprar uma casa na Espanha."
+    },
+    {
+     "text": "She hasn't moved yet, because she is still learning Spanish.",
+     "translation": "Ainda não se mudou, porque ainda está aprendendo espanhol."
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Por que Emma ainda não se mudou?",
+   "options": [
+    "Está aprendendo espanhol",
+    "Não comprou a casa",
+    "Não gosta da Espanha"
+   ],
+   "answer": 0,
+   "explanation": "Está aprendendo espanhol.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "She hasn't moved yet, because she is still learning Spanish.",
+    "translation": "Ainda não se mudou, porque ainda está aprendendo espanhol."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w12-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 3 frases sobre há quanto tempo você faz algo.",
+  "model": "I've lived here for ten years. I've worked there since May. I've known Leo since 2015.",
+  "checklist": [
+   "Usei for",
+   "Usei since",
+   "Usei I've"
+  ]
+ },
+ "vocabulary": []
+}

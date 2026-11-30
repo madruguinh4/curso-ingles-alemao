@@ -1,0 +1,279 @@
+{
+ "id": "de-w08-a4",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "O que você fez?",
+ "objective": "Contar ações do passado.",
+ "steps": [
+  {
+   "id": "de-w08-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Nós estávamos cansados.”",
+   "tokens": [
+    "Wir",
+    "waren",
+    "müde"
+   ],
+   "answer": "Wir waren müde",
+   "explanation": "Wir waren müde. = Nós estávamos cansados.",
+   "example": {
+    "text": "Wir waren müde.",
+    "translation": "Nós estávamos cansados."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich habe einen Film gesehen.",
+   "translation": "Eu vi um filme.",
+   "rule": "Passado: habe no meio, a ação no fim."
+  },
+  {
+   "id": "de-w08-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich habe einen Film gesehen.”?",
+   "options": [
+    "Nós fomos ao mar.",
+    "Eu vi um filme.",
+    "Ela comeu uma pizza."
+   ],
+   "answer": 1,
+   "explanation": "Passado: habe no meio, a ação no fim.",
+   "why": [
+    "“Nós fomos ao mar.” se diz “Wir sind ans Meer gefahren.”.",
+    "",
+    "“Ela comeu uma pizza.” se diz “Sie hat eine Pizza gegessen.”."
+   ],
+   "example": {
+    "text": "Ich habe einen Film gesehen.",
+    "translation": "Eu vi um filme."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir sind ans Meer gefahren.",
+   "translation": "Nós fomos ao mar.",
+   "rule": "Ir de um lugar a outro usa sind, não haben.",
+   "avoid": {
+    "wrong": "Wir haben ans Meer gefahren.",
+    "right": "Wir sind ans Meer gefahren."
+   }
+  },
+  {
+   "id": "de-w08-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Wir haben ans Meer gefahren.",
+    "Wir sind ans Meer gefahren."
+   ],
+   "answer": 1,
+   "explanation": "Ir de um lugar a outro usa sind, não haben.",
+   "example": {
+    "text": "Wir sind ans Meer gefahren.",
+    "translation": "Nós fomos ao mar."
+   },
+   "more": {
+    "text": "Sie sind sehr nett.",
+    "translation": "Eles são muito legais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie hat eine Pizza gegessen.",
+   "translation": "Ela comeu uma pizza.",
+   "rule": "Essen no passado = gegessen."
+  },
+  {
+   "id": "de-w08-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Sie hat eine Pizza gegessen.”?",
+   "options": [
+    "Eu não trabalhei.",
+    "Ela comeu uma pizza.",
+    "O que você fez ontem?"
+   ],
+   "answer": 1,
+   "explanation": "Essen no passado = gegessen.",
+   "why": [
+    "“Eu não trabalhei.” se diz “Ich habe nicht gearbeitet.”.",
+    "",
+    "“O que você fez ontem?” se diz “Was hast du gestern gemacht?”."
+   ],
+   "example": {
+    "text": "Sie hat eine Pizza gegessen.",
+    "translation": "Ela comeu uma pizza."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich habe nicht gearbeitet.",
+   "translation": "Eu não trabalhei.",
+   "rule": "Muitos verbos: ge- no começo, -t no fim."
+  },
+  {
+   "id": "de-w08-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não trabalhei.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "nicht",
+    "gearbeitet"
+   ],
+   "answer": "Ich habe nicht gearbeitet",
+   "explanation": "Muitos verbos: ge- no começo, -t no fim.",
+   "example": {
+    "text": "Ich habe nicht gearbeitet.",
+    "translation": "Eu não trabalhei."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Was hast du gestern gemacht?",
+   "translation": "O que você fez ontem?",
+   "rule": "Machen no passado = gemacht."
+  },
+  {
+   "id": "de-w08-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Was hast du gestern gemacht?”?",
+   "options": [
+    "Eu vi um filme.",
+    "Nós fomos ao mar.",
+    "O que você fez ontem?"
+   ],
+   "answer": 2,
+   "explanation": "Machen no passado = gemacht.",
+   "why": [
+    "“Eu vi um filme.” se diz “Ich habe einen Film gesehen.”.",
+    "“Nós fomos ao mar.” se diz “Wir sind ans Meer gefahren.”.",
+    ""
+   ],
+   "example": {
+    "text": "Was hast du gestern gemacht?",
+    "translation": "O que você fez ontem?"
+   }
+  },
+  {
+   "id": "de-w08-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe nicht ___. (Eu não trabalhei.)",
+   "answers": [
+    "gearbeitet"
+   ],
+   "explanation": "Muitos verbos: ge- no começo, -t no fim.",
+   "example": {
+    "text": "Ich habe nicht gearbeitet.",
+    "translation": "Eu não trabalhei."
+   }
+  },
+  {
+   "id": "de-w08-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe einen Film ___. (Eu vi um filme.)",
+   "answers": [
+    "gesehen"
+   ],
+   "explanation": "Passado: habe no meio, a ação no fim.",
+   "example": {
+    "text": "Ich habe einen Film gesehen.",
+    "translation": "Eu vi um filme."
+   }
+  },
+  {
+   "id": "de-w08-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Was hast du gestern ___? (O que você fez ontem?)",
+   "answers": [
+    "gemacht"
+   ],
+   "explanation": "Machen no passado = gemacht.",
+   "example": {
+    "text": "Was hast du gestern gemacht?",
+    "translation": "O que você fez ontem?"
+   }
+  },
+  {
+   "id": "de-w08-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Nós fomos ao mar.",
+   "instruction": "Escreva em alemão. Use: sind",
+   "answers": [
+    "Wir sind ans Meer gefahren."
+   ],
+   "explanation": "Ir de um lugar a outro usa sind, não haben.",
+   "example": {
+    "text": "Wir sind ans Meer gefahren.",
+    "translation": "Nós fomos ao mar."
+   },
+   "more": {
+    "text": "Sie sind sehr nett.",
+    "translation": "Eles são muito legais."
+   }
+  },
+  {
+   "id": "de-w08-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Was hast du gemacht?",
+   "answers": [
+    "Was hast du gemacht?"
+   ],
+   "explanation": "O que você fez?",
+   "lang": "de",
+   "example": {
+    "text": "Was hast du gemacht?",
+    "translation": "O que você fez?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Was hast du gestern gemacht?",
+     "translation": "O que você fez ontem?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ich bin ans Meer gefahren. Und du?",
+     "translation": "Fui ao mar. E você?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ich habe einen Film gesehen.",
+     "translation": "Vi um filme."
+    },
+    {
+     "speaker": "Ana",
+     "text": "War er gut?",
+     "translation": "Foi bom?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w08-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte 3 coisas que você fez ontem.",
+  "model": "Ich habe gearbeitet. Ich habe eine Pizza gegessen. Ich habe einen Film gesehen.",
+  "checklist": [
+   "Usei habe ou bin",
+   "Pus a ação no fim",
+   "Contei 3 coisas"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/425603"
+}

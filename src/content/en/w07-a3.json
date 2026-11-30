@@ -1,0 +1,294 @@
+{
+ "id": "en-w07-a3",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Palavras: Você pode vir?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w07-a3-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Tem um pouco de pão.”",
+   "tokens": [
+    "There",
+    "is",
+    "some",
+    "bread"
+   ],
+   "answer": "There is some bread",
+   "explanation": "There is some bread. = Tem um pouco de pão.",
+   "example": {
+    "text": "There is some bread.",
+    "translation": "Tem um pouco de pão."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "can",
+     "translation": "poder, saber"
+    },
+    {
+     "term": "swim",
+     "translation": "nadar"
+    },
+    {
+     "term": "tonight",
+     "translation": "hoje à noite"
+    },
+    {
+     "term": "let's",
+     "translation": "vamos (convite)"
+    },
+    {
+     "term": "cinema",
+     "translation": "cinema"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a3-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "can",
+     "translation": "poder, saber"
+    },
+    {
+     "term": "swim",
+     "translation": "nadar"
+    },
+    {
+     "term": "tonight",
+     "translation": "hoje à noite"
+    },
+    {
+     "term": "let's",
+     "translation": "vamos (convite)"
+    },
+    {
+     "term": "cinema",
+     "translation": "cinema"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Can you swim?",
+    "translation": "Você sabe nadar?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "free",
+     "translation": "livre"
+    },
+    {
+     "term": "Friday",
+     "translation": "sexta-feira"
+    },
+    {
+     "term": "busy",
+     "translation": "ocupado(a)"
+    },
+    {
+     "term": "can't",
+     "translation": "não posso"
+    },
+    {
+     "term": "sorry",
+     "translation": "desculpe"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a3-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "free",
+     "translation": "livre"
+    },
+    {
+     "term": "Friday",
+     "translation": "sexta-feira"
+    },
+    {
+     "term": "busy",
+     "translation": "ocupado(a)"
+    },
+    {
+     "term": "can't",
+     "translation": "não posso"
+    },
+    {
+     "term": "sorry",
+     "translation": "desculpe"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I can't come tonight.",
+    "translation": "Não posso ir hoje à noite."
+   }
+  },
+  {
+   "id": "en-w07-a3-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “poder, saber”?",
+   "options": [
+    "can",
+    "swim",
+    "tonight"
+   ],
+   "answer": 0,
+   "explanation": "can = poder, saber",
+   "why": [
+    "",
+    "“swim” quer dizer “nadar”.",
+    "“tonight” quer dizer “hoje à noite”."
+   ],
+   "example": {
+    "text": "Can you swim?",
+    "translation": "Você sabe nadar?"
+   }
+  },
+  {
+   "id": "en-w07-a3-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “hoje à noite”?",
+   "options": [
+    "tonight",
+    "let's",
+    "cinema"
+   ],
+   "answer": 0,
+   "explanation": "tonight = hoje à noite",
+   "why": [
+    "",
+    "“let's” quer dizer “vamos (convite)”.",
+    "“cinema” quer dizer “cinema”."
+   ],
+   "example": {
+    "text": "I can't come tonight.",
+    "translation": "Não posso ir hoje à noite."
+   }
+  },
+  {
+   "id": "en-w07-a3-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “cinema”?",
+   "options": [
+    "cinema",
+    "free",
+    "Friday"
+   ],
+   "answer": 0,
+   "explanation": "cinema = cinema",
+   "why": [
+    "",
+    "“free” quer dizer “livre”.",
+    "“Friday” quer dizer “sexta-feira”."
+   ],
+   "example": {
+    "text": "Let's go to the cinema.",
+    "translation": "Vamos ao cinema."
+   }
+  },
+  {
+   "id": "en-w07-a3-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "swim",
+   "answers": [
+    "swim"
+   ],
+   "explanation": "nadar",
+   "lang": "en",
+   "example": {
+    "text": "Can you swim?",
+    "translation": "Você sabe nadar?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w07-a3-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "can\nswim\ntonight\nlet's\ncinema\nfree\nFriday\nbusy",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w07-a3-v1",
+   "term": "can",
+   "translation": "poder, saber",
+   "example": "Can you swim?",
+   "exampleTranslation": "Você sabe nadar?"
+  },
+  {
+   "id": "en-w07-a3-v2",
+   "term": "swim",
+   "translation": "nadar",
+   "example": "Can you swim?",
+   "exampleTranslation": "Você sabe nadar?"
+  },
+  {
+   "id": "en-w07-a3-v3",
+   "term": "tonight",
+   "translation": "hoje à noite",
+   "example": "I can't come tonight.",
+   "exampleTranslation": "Não posso ir hoje à noite."
+  },
+  {
+   "id": "en-w07-a3-v4",
+   "term": "let's",
+   "translation": "vamos (convite)",
+   "example": "Let's go to the cinema.",
+   "exampleTranslation": "Vamos ao cinema."
+  },
+  {
+   "id": "en-w07-a3-v5",
+   "term": "cinema",
+   "translation": "cinema",
+   "example": "Let's go to the cinema.",
+   "exampleTranslation": "Vamos ao cinema."
+  },
+  {
+   "id": "en-w07-a3-v6",
+   "term": "free",
+   "translation": "livre",
+   "example": "Are you free on Friday?",
+   "exampleTranslation": "Você está livre na sexta?"
+  },
+  {
+   "id": "en-w07-a3-v7",
+   "term": "Friday",
+   "translation": "sexta-feira",
+   "example": "Are you free on Friday?",
+   "exampleTranslation": "Você está livre na sexta?"
+  },
+  {
+   "id": "en-w07-a3-v8",
+   "term": "busy",
+   "translation": "ocupado(a)",
+   "example": "Sorry, I'm busy.",
+   "exampleTranslation": "Desculpe, estou ocupado."
+  }
+ ]
+}

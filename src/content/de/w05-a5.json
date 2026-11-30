@@ -1,0 +1,302 @@
+{
+ "id": "de-w05-a5",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "Palavras: A conta, por favor",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w05-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu gosto de música.”",
+   "tokens": [
+    "Ich",
+    "mag",
+    "Musik"
+   ],
+   "answer": "Ich mag Musik",
+   "explanation": "Ich mag Musik. = Eu gosto de música.",
+   "example": {
+    "text": "Ich mag Musik.",
+    "translation": "Eu gosto de música."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Suppe, die Suppen",
+     "translation": "sopa"
+    },
+    {
+     "term": "schmecken",
+     "translation": "ter gosto, agradar"
+    },
+    {
+     "term": "zu",
+     "translation": "demais"
+    },
+    {
+     "term": "salzig",
+     "translation": "salgado"
+    },
+    {
+     "term": "die Rechnung, die Rechnungen",
+     "translation": "conta"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Suppe",
+     "translation": "sopa"
+    },
+    {
+     "term": "schmecken",
+     "translation": "ter gosto, agradar"
+    },
+    {
+     "term": "zu",
+     "translation": "demais"
+    },
+    {
+     "term": "salzig",
+     "translation": "salgado"
+    },
+    {
+     "term": "die Rechnung",
+     "translation": "conta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Die Suppe schmeckt sehr gut.",
+    "translation": "A sopa está muito gostosa."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Karte, die Karten",
+     "translation": "cartão"
+    },
+    {
+     "term": "zahlen",
+     "translation": "pagar"
+    },
+    {
+     "term": "stimmt so",
+     "translation": "fique com o troco"
+    },
+    {
+     "term": "schmeckt",
+     "translation": "tem gosto, está gostoso"
+    },
+    {
+     "term": "natürlich",
+     "translation": "claro"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Karte",
+     "translation": "cartão"
+    },
+    {
+     "term": "zahlen",
+     "translation": "pagar"
+    },
+    {
+     "term": "stimmt so",
+     "translation": "fique com o troco"
+    },
+    {
+     "term": "schmeckt",
+     "translation": "tem gosto, está gostoso"
+    },
+    {
+     "term": "natürlich",
+     "translation": "claro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Die Suppe schmeckt sehr gut.",
+    "translation": "A sopa está muito gostosa."
+   }
+  },
+  {
+   "id": "de-w05-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “sopa”?",
+   "options": [
+    "schmecken",
+    "zu",
+    "die Suppe"
+   ],
+   "answer": 2,
+   "explanation": "die Suppe = sopa",
+   "why": [
+    "“schmecken” quer dizer “ter gosto, agradar”.",
+    "“zu” quer dizer “demais”.",
+    ""
+   ],
+   "example": {
+    "text": "Die Suppe schmeckt sehr gut.",
+    "translation": "A sopa está muito gostosa."
+   }
+  },
+  {
+   "id": "de-w05-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “demais”?",
+   "options": [
+    "zu",
+    "salzig",
+    "die Rechnung"
+   ],
+   "answer": 0,
+   "explanation": "zu = demais",
+   "why": [
+    "",
+    "“salzig” quer dizer “salgado”.",
+    "“die Rechnung” quer dizer “conta”."
+   ],
+   "example": {
+    "text": "Das ist zu salzig.",
+    "translation": "Isto está salgado demais."
+   }
+  },
+  {
+   "id": "de-w05-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “conta”?",
+   "options": [
+    "die Rechnung",
+    "die Karte",
+    "zahlen"
+   ],
+   "answer": 0,
+   "explanation": "die Rechnung = conta",
+   "why": [
+    "",
+    "“die Karte” quer dizer “cartão”.",
+    "“zahlen” quer dizer “pagar”."
+   ],
+   "example": {
+    "text": "Die Rechnung, bitte.",
+    "translation": "A conta, por favor."
+   }
+  },
+  {
+   "id": "de-w05-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "schmecken",
+   "answers": [
+    "schmecken"
+   ],
+   "explanation": "ter gosto, agradar",
+   "lang": "de",
+   "example": {
+    "text": "Die Suppe schmeckt sehr gut.",
+    "translation": "A sopa está muito gostosa."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w05-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "die Suppe\nschmecken\nzu\nsalzig\ndie Rechnung\ndie Karte\nzahlen\nstimmt so",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w05-a5-v1",
+   "term": "Suppe",
+   "translation": "sopa",
+   "example": "Die Suppe schmeckt sehr gut.",
+   "exampleTranslation": "A sopa está muito gostosa.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Suppen"
+  },
+  {
+   "id": "de-w05-a5-v2",
+   "term": "schmecken",
+   "translation": "ter gosto, agradar",
+   "example": "Die Suppe schmeckt sehr gut.",
+   "exampleTranslation": "A sopa está muito gostosa."
+  },
+  {
+   "id": "de-w05-a5-v3",
+   "term": "zu",
+   "translation": "demais",
+   "example": "Das ist zu salzig.",
+   "exampleTranslation": "Isto está salgado demais."
+  },
+  {
+   "id": "de-w05-a5-v4",
+   "term": "salzig",
+   "translation": "salgado",
+   "example": "Das ist zu salzig.",
+   "exampleTranslation": "Isto está salgado demais."
+  },
+  {
+   "id": "de-w05-a5-v5",
+   "term": "Rechnung",
+   "translation": "conta",
+   "example": "Die Rechnung, bitte.",
+   "exampleTranslation": "A conta, por favor.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Rechnungen"
+  },
+  {
+   "id": "de-w05-a5-v6",
+   "term": "Karte",
+   "translation": "cartão",
+   "example": "Kann ich mit Karte zahlen?",
+   "exampleTranslation": "Posso pagar com cartão?",
+   "noun": true,
+   "article": "die",
+   "plural": "die Karten"
+  },
+  {
+   "id": "de-w05-a5-v7",
+   "term": "zahlen",
+   "translation": "pagar",
+   "example": "Kann ich mit Karte zahlen?",
+   "exampleTranslation": "Posso pagar com cartão?"
+  },
+  {
+   "id": "de-w05-a5-v8",
+   "term": "stimmt so",
+   "translation": "fique com o troco",
+   "example": "Stimmt so.",
+   "exampleTranslation": "Fique com o troco."
+  }
+ ]
+}

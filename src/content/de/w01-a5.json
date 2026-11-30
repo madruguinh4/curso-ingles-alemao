@@ -1,0 +1,274 @@
+{
+ "id": "de-w01-a5",
+ "weekId": "de-w01",
+ "language": "de",
+ "title": "Palavras: Como vai?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w01-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu me chamo Lukas.”",
+   "tokens": [
+    "Ich",
+    "heiße",
+    "Lukas"
+   ],
+   "answer": "Ich heiße Lukas",
+   "explanation": "Ich heiße Lukas. = Eu me chamo Lukas.",
+   "example": {
+    "text": "Ich heiße Lukas.",
+    "translation": "Eu me chamo Lukas."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Morgen, die Morgen",
+     "translation": "manhã"
+    },
+    {
+     "term": "wie geht es dir",
+     "translation": "como vai você"
+    },
+    {
+     "term": "Ihnen",
+     "translation": "ao senhor, à senhora"
+    },
+    {
+     "term": "gut",
+     "translation": "bom, bem"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Morgen",
+     "translation": "manhã"
+    },
+    {
+     "term": "wie geht es dir",
+     "translation": "como vai você"
+    },
+    {
+     "term": "Ihnen",
+     "translation": "ao senhor, à senhora"
+    },
+    {
+     "term": "gut",
+     "translation": "bom, bem"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Guten Morgen!",
+    "translation": "Bom dia!"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "danke",
+     "translation": "obrigado(a)"
+    },
+    {
+     "term": "auf Wiedersehen",
+     "translation": "até logo"
+    },
+    {
+     "term": "guten",
+     "translation": "bom"
+    },
+    {
+     "term": "mir",
+     "translation": "me, a mim"
+    },
+    {
+     "term": "auch",
+     "translation": "também"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "danke",
+     "translation": "obrigado(a)"
+    },
+    {
+     "term": "auf Wiedersehen",
+     "translation": "até logo"
+    },
+    {
+     "term": "guten",
+     "translation": "bom"
+    },
+    {
+     "term": "mir",
+     "translation": "me, a mim"
+    },
+    {
+     "term": "auch",
+     "translation": "também"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Guten Morgen!",
+    "translation": "Bom dia!"
+   }
+  },
+  {
+   "id": "de-w01-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “manhã”?",
+   "options": [
+    "der Morgen",
+    "wie geht es dir",
+    "Ihnen"
+   ],
+   "answer": 0,
+   "explanation": "der Morgen = manhã",
+   "why": [
+    "",
+    "“wie geht es dir” quer dizer “como vai você”.",
+    "“Ihnen” quer dizer “ao senhor, à senhora”."
+   ],
+   "example": {
+    "text": "Guten Morgen!",
+    "translation": "Bom dia!"
+   }
+  },
+  {
+   "id": "de-w01-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “ao senhor, à senhora”?",
+   "options": [
+    "Ihnen",
+    "gut",
+    "danke"
+   ],
+   "answer": 0,
+   "explanation": "Ihnen = ao senhor, à senhora",
+   "why": [
+    "",
+    "“gut” quer dizer “bom, bem”.",
+    "“danke” quer dizer “obrigado(a)”."
+   ],
+   "example": {
+    "text": "Wie geht es Ihnen?",
+    "translation": "Como vai o senhor?"
+   }
+  },
+  {
+   "id": "de-w01-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “obrigado(a)”?",
+   "options": [
+    "danke",
+    "auf Wiedersehen",
+    "der Morgen"
+   ],
+   "answer": 0,
+   "explanation": "danke = obrigado(a)",
+   "why": [
+    "",
+    "“auf Wiedersehen” quer dizer “até logo”.",
+    "“der Morgen” quer dizer “manhã”."
+   ],
+   "example": {
+    "text": "Es geht mir gut, danke.",
+    "translation": "Estou bem, obrigado."
+   }
+  },
+  {
+   "id": "de-w01-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "wie geht es dir",
+   "answers": [
+    "wie geht es dir"
+   ],
+   "explanation": "como vai você",
+   "lang": "de",
+   "example": {
+    "text": "Wie geht es dir?",
+    "translation": "Como vai você?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w01-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "der Morgen\nwie geht es dir\nIhnen\ngut\ndanke\nauf Wiedersehen",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w01-a5-v1",
+   "term": "Morgen",
+   "translation": "manhã",
+   "example": "Guten Morgen!",
+   "exampleTranslation": "Bom dia!",
+   "noun": true,
+   "article": "der",
+   "plural": "die Morgen"
+  },
+  {
+   "id": "de-w01-a5-v2",
+   "term": "wie geht es dir",
+   "translation": "como vai você",
+   "example": "Wie geht es dir?",
+   "exampleTranslation": "Como vai você?"
+  },
+  {
+   "id": "de-w01-a5-v3",
+   "term": "Ihnen",
+   "translation": "ao senhor, à senhora",
+   "example": "Wie geht es Ihnen?",
+   "exampleTranslation": "Como vai o senhor?"
+  },
+  {
+   "id": "de-w01-a5-v4",
+   "term": "gut",
+   "translation": "bom, bem",
+   "example": "Es geht mir gut, danke.",
+   "exampleTranslation": "Estou bem, obrigado."
+  },
+  {
+   "id": "de-w01-a5-v5",
+   "term": "danke",
+   "translation": "obrigado(a)",
+   "example": "Es geht mir gut, danke.",
+   "exampleTranslation": "Estou bem, obrigado."
+  },
+  {
+   "id": "de-w01-a5-v6",
+   "term": "auf Wiedersehen",
+   "translation": "até logo",
+   "example": "Auf Wiedersehen!",
+   "exampleTranslation": "Até logo!"
+  }
+ ]
+}

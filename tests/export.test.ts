@@ -20,7 +20,8 @@ describe('cardsCsv', () => {
     const lines = cardsCsv(ls, 'en').trim().split('\n')
     expect(lines[0]).toBe('front,back,example')
     expect(lines.length).toBe(1 + ls.reduce((n, l) => n + l.vocabulary.length, 0))
-    expect(lines.join('\n')).toContain('"Thanks, Tom!"')
+    // exemplo com vírgula vai entre aspas
+    expect(lines.some((l) => l.endsWith(',"That\'s all, thank you."'))).toBe(true)
   })
   it('German fronts carry article and plural for nouns', () => {
     const csv = cardsCsv(lessonsFor('de'), 'de')
@@ -43,7 +44,7 @@ describe('kitHtml', () => {
     expect(html.toLowerCase()).not.toContain('fluência garantida')
   })
   it('lists logged errors with their corrections and explanations', () => {
-    const err: ErrorLog = { enrollmentId: 1, lessonId: 'en-w01-l1', exerciseId: 'x', prompt: 'Hello! I ___ Tom.', given: 'is', expected: 'am', explanation: 'Com I o verbo é am.', at: '2026-09-14T12:00:00.000Z' }
+    const err: ErrorLog = { enrollmentId: 1, lessonId: 'en-w01-a1', exerciseId: 'x', prompt: 'Hello! I ___ Tom.', given: 'is', expected: 'am', explanation: 'Com I o verbo é am.', at: '2026-09-14T12:00:00.000Z' }
     const html = kitHtml({ ...base, errors: [err] })
     expect(html).toContain('Hello! I ___ Tom.')
     expect(html).toContain('Com I o verbo é am.')

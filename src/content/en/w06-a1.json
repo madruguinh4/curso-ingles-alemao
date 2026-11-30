@@ -1,0 +1,378 @@
+{
+ "id": "en-w06-a1",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "Palavras: Minha casa",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w06-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Que horas são?”",
+   "tokens": [
+    "What",
+    "time",
+    "is",
+    "it"
+   ],
+   "answer": "What time is it",
+   "explanation": "What time is it? = Que horas são?",
+   "example": {
+    "text": "What time is it?",
+    "translation": "Que horas são?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "live",
+     "translation": "morar"
+    },
+    {
+     "term": "small",
+     "translation": "pequeno(a)"
+    },
+    {
+     "term": "flat",
+     "translation": "apartamento"
+    },
+    {
+     "term": "bedroom",
+     "translation": "quarto"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "live",
+     "translation": "morar"
+    },
+    {
+     "term": "small",
+     "translation": "pequeno(a)"
+    },
+    {
+     "term": "flat",
+     "translation": "apartamento"
+    },
+    {
+     "term": "bedroom",
+     "translation": "quarto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I live in a small flat.",
+    "translation": "Eu moro em um apartamento pequeno."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "key",
+     "translation": "chave"
+    },
+    {
+     "term": "table",
+     "translation": "mesa"
+    },
+    {
+     "term": "under",
+     "translation": "embaixo de"
+    },
+    {
+     "term": "kitchen",
+     "translation": "cozinha"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "key",
+     "translation": "chave"
+    },
+    {
+     "term": "table",
+     "translation": "mesa"
+    },
+    {
+     "term": "under",
+     "translation": "embaixo de"
+    },
+    {
+     "term": "kitchen",
+     "translation": "cozinha"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "The keys are on the table.",
+    "translation": "As chaves estão na mesa."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "bedrooms",
+     "translation": "quartos"
+    },
+    {
+     "term": "keys",
+     "translation": "chaves"
+    },
+    {
+     "term": "cat",
+     "translation": "gato"
+    },
+    {
+     "term": "bed",
+     "translation": "cama"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bedrooms",
+     "translation": "quartos"
+    },
+    {
+     "term": "keys",
+     "translation": "chaves"
+    },
+    {
+     "term": "cat",
+     "translation": "gato"
+    },
+    {
+     "term": "bed",
+     "translation": "cama"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "There are two bedrooms.",
+    "translation": "Há dois quartos."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "bag",
+     "translation": "bolsa"
+    },
+    {
+     "term": "aren't",
+     "translation": "não são, não estão"
+    },
+    {
+     "term": "look",
+     "translation": "olhar"
+    },
+    {
+     "term": "they're",
+     "translation": "eles são, estão"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a1-m4",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bag",
+     "translation": "bolsa"
+    },
+    {
+     "term": "aren't",
+     "translation": "não são, não estão"
+    },
+    {
+     "term": "look",
+     "translation": "olhar"
+    },
+    {
+     "term": "they're",
+     "translation": "eles são, estão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "My bag is in the kitchen.",
+    "translation": "Minha bolsa está na cozinha."
+   }
+  },
+  {
+   "id": "en-w06-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “morar”?",
+   "options": [
+    "small",
+    "flat",
+    "live"
+   ],
+   "answer": 2,
+   "explanation": "live = morar",
+   "why": [
+    "“small” quer dizer “pequeno(a)”.",
+    "“flat” quer dizer “apartamento”.",
+    ""
+   ],
+   "example": {
+    "text": "I live in a small flat.",
+    "translation": "Eu moro em um apartamento pequeno."
+   }
+  },
+  {
+   "id": "en-w06-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “apartamento”?",
+   "options": [
+    "bedroom",
+    "key",
+    "flat"
+   ],
+   "answer": 2,
+   "explanation": "flat = apartamento",
+   "why": [
+    "“bedroom” quer dizer “quarto”.",
+    "“key” quer dizer “chave”.",
+    ""
+   ],
+   "example": {
+    "text": "I live in a small flat.",
+    "translation": "Eu moro em um apartamento pequeno."
+   }
+  },
+  {
+   "id": "en-w06-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “chave”?",
+   "options": [
+    "key",
+    "table",
+    "under"
+   ],
+   "answer": 0,
+   "explanation": "key = chave",
+   "why": [
+    "",
+    "“table” quer dizer “mesa”.",
+    "“under” quer dizer “embaixo de”."
+   ],
+   "example": {
+    "text": "The keys are on the table.",
+    "translation": "As chaves estão na mesa."
+   }
+  },
+  {
+   "id": "en-w06-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "small",
+   "answers": [
+    "small"
+   ],
+   "explanation": "pequeno(a)",
+   "lang": "en",
+   "example": {
+    "text": "I live in a small flat.",
+    "translation": "Eu moro em um apartamento pequeno."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w06-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "live\nsmall\nflat\nbedroom\nkey\ntable\nunder\nkitchen",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w06-a1-v1",
+   "term": "live",
+   "translation": "morar",
+   "example": "I live in a small flat.",
+   "exampleTranslation": "Eu moro em um apartamento pequeno."
+  },
+  {
+   "id": "en-w06-a1-v2",
+   "term": "small",
+   "translation": "pequeno(a)",
+   "example": "I live in a small flat.",
+   "exampleTranslation": "Eu moro em um apartamento pequeno."
+  },
+  {
+   "id": "en-w06-a1-v3",
+   "term": "flat",
+   "translation": "apartamento",
+   "example": "I live in a small flat.",
+   "exampleTranslation": "Eu moro em um apartamento pequeno."
+  },
+  {
+   "id": "en-w06-a1-v4",
+   "term": "bedroom",
+   "translation": "quarto",
+   "example": "There are two bedrooms.",
+   "exampleTranslation": "Há dois quartos."
+  },
+  {
+   "id": "en-w06-a1-v5",
+   "term": "key",
+   "translation": "chave",
+   "example": "The keys are on the table.",
+   "exampleTranslation": "As chaves estão na mesa."
+  },
+  {
+   "id": "en-w06-a1-v6",
+   "term": "table",
+   "translation": "mesa",
+   "example": "The keys are on the table.",
+   "exampleTranslation": "As chaves estão na mesa."
+  },
+  {
+   "id": "en-w06-a1-v7",
+   "term": "under",
+   "translation": "embaixo de",
+   "example": "The cat is under the bed.",
+   "exampleTranslation": "O gato está embaixo da cama."
+  },
+  {
+   "id": "en-w06-a1-v8",
+   "term": "kitchen",
+   "translation": "cozinha",
+   "example": "My bag is in the kitchen.",
+   "exampleTranslation": "Minha bolsa está na cozinha."
+  }
+ ]
+}

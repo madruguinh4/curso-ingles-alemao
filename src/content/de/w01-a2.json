@@ -1,0 +1,268 @@
+{
+ "id": "de-w01-a2",
+ "weekId": "de-w01",
+ "language": "de",
+ "title": "Olá! Eu sou…",
+ "objective": "Dizer oi, seu nome e tchau.",
+ "steps": [
+  {
+   "type": "learn",
+   "text": "Hallo! Ich bin Ana.",
+   "translation": "Olá! Eu sou a Ana.",
+   "rule": "Eu sou = ich bin."
+  },
+  {
+   "id": "de-w01-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Hallo! Ich bin Ana.”?",
+   "options": [
+    "Eu me chamo Lukas.",
+    "Olá! Eu sou a Ana.",
+    "Como você se chama?"
+   ],
+   "answer": 1,
+   "explanation": "Eu sou = ich bin.",
+   "why": [
+    "“Eu me chamo Lukas.” se diz “Ich heiße Lukas.”.",
+    "",
+    "“Como você se chama?” se diz “Wie heißt du?”."
+   ],
+   "example": {
+    "text": "Hallo! Ich bin Ana.",
+    "translation": "Olá! Eu sou a Ana."
+   },
+   "more": {
+    "text": "Hallo! Ich bin Lukas.",
+    "translation": "Olá! Eu sou o Lukas."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich heiße Lukas.",
+   "translation": "Eu me chamo Lukas.",
+   "rule": "O ß tem som de ss."
+  },
+  {
+   "id": "de-w01-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu me chamo Lukas.”",
+   "tokens": [
+    "Ich",
+    "heiße",
+    "Lukas"
+   ],
+   "answer": "Ich heiße Lukas",
+   "explanation": "O ß tem som de ss.",
+   "example": {
+    "text": "Ich heiße Lukas.",
+    "translation": "Eu me chamo Lukas."
+   },
+   "more": {
+    "text": "Hallo, Lukas. Ich heiße Ana.",
+    "translation": "Olá, Lukas. Eu me chamo Ana."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wie heißt du?",
+   "translation": "Como você se chama?",
+   "rule": "Com du (você), heißt."
+  },
+  {
+   "id": "de-w01-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wie heißt du?”?",
+   "options": [
+    "Você é o Leo.",
+    "Como você se chama?",
+    "Até mais!"
+   ],
+   "answer": 1,
+   "explanation": "Com du (você), heißt.",
+   "why": [
+    "“Você é o Leo.” se diz “Du bist Leo.”.",
+    "",
+    "“Até mais!” se diz “Bis später!”."
+   ],
+   "example": {
+    "text": "Wie heißt du?",
+    "translation": "Como você se chama?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Du bist Leo.",
+   "translation": "Você é o Leo.",
+   "rule": "Com du, use bist.",
+   "avoid": {
+    "wrong": "Du bin Leo.",
+    "right": "Du bist Leo."
+   }
+  },
+  {
+   "id": "de-w01-a2-g4",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Du bist Leo.",
+    "Du bin Leo."
+   ],
+   "answer": 0,
+   "explanation": "Com du, use bist.",
+   "example": {
+    "text": "Du bist Leo.",
+    "translation": "Você é o Leo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Bis später!",
+   "translation": "Até mais!",
+   "rule": "Para se despedir."
+  },
+  {
+   "id": "de-w01-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Bis später!”?",
+   "options": [
+    "Olá! Eu sou a Ana.",
+    "Até mais!",
+    "Eu me chamo Lukas."
+   ],
+   "answer": 1,
+   "explanation": "Para se despedir.",
+   "why": [
+    "“Olá! Eu sou a Ana.” se diz “Hallo! Ich bin Ana.”.",
+    "",
+    "“Eu me chamo Lukas.” se diz “Ich heiße Lukas.”."
+   ],
+   "example": {
+    "text": "Bis später!",
+    "translation": "Até mais!"
+   }
+  },
+  {
+   "id": "de-w01-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du ___ Leo. (Você é o Leo.)",
+   "answers": [
+    "bist"
+   ],
+   "explanation": "Com du, use bist.",
+   "example": {
+    "text": "Du bist Leo.",
+    "translation": "Você é o Leo."
+   }
+  },
+  {
+   "id": "de-w01-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Hallo! Ich ___ Ana. (Olá! Eu sou a Ana.)",
+   "answers": [
+    "bin"
+   ],
+   "explanation": "Eu sou = ich bin.",
+   "example": {
+    "text": "Hallo! Ich bin Ana.",
+    "translation": "Olá! Eu sou a Ana."
+   },
+   "more": {
+    "text": "Hallo! Ich bin Lukas.",
+    "translation": "Olá! Eu sou o Lukas."
+   }
+  },
+  {
+   "id": "de-w01-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Bis ___! (Até mais!)",
+   "answers": [
+    "später"
+   ],
+   "explanation": "Para se despedir.",
+   "example": {
+    "text": "Bis später!",
+    "translation": "Até mais!"
+   }
+  },
+  {
+   "id": "de-w01-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu me chamo Lukas.",
+   "instruction": "Escreva em alemão. Use: heiße",
+   "answers": [
+    "Ich heiße Lukas."
+   ],
+   "explanation": "O ß tem som de ss.",
+   "example": {
+    "text": "Ich heiße Lukas.",
+    "translation": "Eu me chamo Lukas."
+   },
+   "more": {
+    "text": "Hallo, Lukas. Ich heiße Ana.",
+    "translation": "Olá, Lukas. Eu me chamo Ana."
+   }
+  },
+  {
+   "id": "de-w01-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wie heißt du?",
+   "answers": [
+    "Wie heißt du?"
+   ],
+   "explanation": "Como você se chama?",
+   "lang": "de",
+   "example": {
+    "text": "Wie heißt du?",
+    "translation": "Como você se chama?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "text": "Hallo! Ich bin Lukas.",
+     "translation": "Olá! Eu sou o Lukas."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Hallo, Lukas. Ich heiße Ana.",
+     "translation": "Olá, Lukas. Eu me chamo Ana."
+    },
+    {
+     "speaker": "Lukas",
+     "text": "Freut mich!",
+     "translation": "Prazer!"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Bis später!",
+     "translation": "Até mais!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w01-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale em voz alta: oi, seu nome e tchau.",
+  "model": "Hallo! Ich heiße Ana. Bis später!",
+  "checklist": [
+   "Disse hallo",
+   "Disse ich heiße + nome",
+   "Me despedi"
+  ]
+ },
+ "vocabulary": []
+}

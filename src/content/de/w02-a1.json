@@ -1,0 +1,333 @@
+{
+ "id": "de-w02-a1",
+ "weekId": "de-w02",
+ "language": "de",
+ "title": "Palavras: Quantos anos?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w02-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu me chamo Lukas.”",
+   "tokens": [
+    "Ich",
+    "heiße",
+    "Lukas"
+   ],
+   "answer": "Ich heiße Lukas",
+   "explanation": "Ich heiße Lukas. = Eu me chamo Lukas.",
+   "example": {
+    "text": "Ich heiße Lukas.",
+    "translation": "Eu me chamo Lukas."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "alt",
+     "translation": "velho; de idade"
+    },
+    {
+     "term": "zwanzig",
+     "translation": "vinte"
+    },
+    {
+     "term": "das Jahr, die Jahre",
+     "translation": "ano"
+    },
+    {
+     "term": "dreißig",
+     "translation": "trinta"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "alt",
+     "translation": "velho; de idade"
+    },
+    {
+     "term": "zwanzig",
+     "translation": "vinte"
+    },
+    {
+     "term": "das Jahr",
+     "translation": "ano"
+    },
+    {
+     "term": "dreißig",
+     "translation": "trinta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Wie alt bist du?",
+    "translation": "Quantos anos você tem?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "erst",
+     "translation": "só, ainda"
+    },
+    {
+     "term": "zehn",
+     "translation": "dez"
+    },
+    {
+     "term": "der Bruder, die Brüder",
+     "translation": "irmão"
+    },
+    {
+     "term": "achtzehn",
+     "translation": "dezoito"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "erst",
+     "translation": "só, ainda"
+    },
+    {
+     "term": "zehn",
+     "translation": "dez"
+    },
+    {
+     "term": "der Bruder",
+     "translation": "irmão"
+    },
+    {
+     "term": "achtzehn",
+     "translation": "dezoito"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Er ist erst zehn.",
+    "translation": "Ele só tem dez anos."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "bin",
+     "translation": "sou, estou"
+    },
+    {
+     "term": "sie",
+     "translation": "ela, eles, o senhor"
+    },
+    {
+     "term": "ist",
+     "translation": "é, está"
+    },
+    {
+     "term": "mein",
+     "translation": "meu"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bin",
+     "translation": "sou, estou"
+    },
+    {
+     "term": "sie",
+     "translation": "ela, eles, o senhor"
+    },
+    {
+     "term": "ist",
+     "translation": "é, está"
+    },
+    {
+     "term": "mein",
+     "translation": "meu"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich bin zwanzig Jahre alt.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "id": "de-w02-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “velho; de idade”?",
+   "options": [
+    "zwanzig",
+    "das Jahr",
+    "alt"
+   ],
+   "answer": 2,
+   "explanation": "alt = velho; de idade",
+   "why": [
+    "“zwanzig” quer dizer “vinte”.",
+    "“das Jahr” quer dizer “ano”.",
+    ""
+   ],
+   "example": {
+    "text": "Wie alt bist du?",
+    "translation": "Quantos anos você tem?"
+   }
+  },
+  {
+   "id": "de-w02-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “ano”?",
+   "options": [
+    "das Jahr",
+    "dreißig",
+    "erst"
+   ],
+   "answer": 0,
+   "explanation": "das Jahr = ano",
+   "why": [
+    "",
+    "“dreißig” quer dizer “trinta”.",
+    "“erst” quer dizer “só, ainda”."
+   ],
+   "example": {
+    "text": "Ich bin zwanzig Jahre alt.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "id": "de-w02-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “só, ainda”?",
+   "options": [
+    "erst",
+    "zehn",
+    "der Bruder"
+   ],
+   "answer": 0,
+   "explanation": "erst = só, ainda",
+   "why": [
+    "",
+    "“zehn” quer dizer “dez”.",
+    "“der Bruder” quer dizer “irmão”."
+   ],
+   "example": {
+    "text": "Er ist erst zehn.",
+    "translation": "Ele só tem dez anos."
+   }
+  },
+  {
+   "id": "de-w02-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "zwanzig",
+   "answers": [
+    "zwanzig"
+   ],
+   "explanation": "vinte",
+   "lang": "de",
+   "example": {
+    "text": "Ich bin zwanzig Jahre alt.",
+    "translation": "Eu tenho vinte anos."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w02-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "alt\nzwanzig\ndas Jahr\ndreißig\nerst\nzehn\nder Bruder\nachtzehn",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w02-a1-v1",
+   "term": "alt",
+   "translation": "velho; de idade",
+   "example": "Wie alt bist du?",
+   "exampleTranslation": "Quantos anos você tem?"
+  },
+  {
+   "id": "de-w02-a1-v2",
+   "term": "zwanzig",
+   "translation": "vinte",
+   "example": "Ich bin zwanzig Jahre alt.",
+   "exampleTranslation": "Eu tenho vinte anos."
+  },
+  {
+   "id": "de-w02-a1-v3",
+   "term": "Jahr",
+   "translation": "ano",
+   "example": "Ich bin zwanzig Jahre alt.",
+   "exampleTranslation": "Eu tenho vinte anos.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Jahre"
+  },
+  {
+   "id": "de-w02-a1-v4",
+   "term": "dreißig",
+   "translation": "trinta",
+   "example": "Sie ist dreißig.",
+   "exampleTranslation": "Ela tem trinta anos."
+  },
+  {
+   "id": "de-w02-a1-v5",
+   "term": "erst",
+   "translation": "só, ainda",
+   "example": "Er ist erst zehn.",
+   "exampleTranslation": "Ele só tem dez anos."
+  },
+  {
+   "id": "de-w02-a1-v6",
+   "term": "zehn",
+   "translation": "dez",
+   "example": "Er ist erst zehn.",
+   "exampleTranslation": "Ele só tem dez anos."
+  },
+  {
+   "id": "de-w02-a1-v7",
+   "term": "Bruder",
+   "translation": "irmão",
+   "example": "Mein Bruder ist achtzehn.",
+   "exampleTranslation": "Meu irmão tem dezoito anos.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Brüder"
+  },
+  {
+   "id": "de-w02-a1-v8",
+   "term": "achtzehn",
+   "translation": "dezoito",
+   "example": "Mein Bruder ist achtzehn.",
+   "exampleTranslation": "Meu irmão tem dezoito anos."
+  }
+ ]
+}

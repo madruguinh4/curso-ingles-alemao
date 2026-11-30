@@ -1,0 +1,288 @@
+{
+ "id": "de-w05-a6",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "A conta, por favor",
+ "objective": "Comentar a comida e pagar.",
+ "steps": [
+  {
+   "id": "de-w05-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Precisamos de três ovos.”",
+   "tokens": [
+    "Wir",
+    "brauchen",
+    "drei",
+    "Eier"
+   ],
+   "answer": "Wir brauchen drei Eier",
+   "explanation": "Wir brauchen drei Eier. = Precisamos de três ovos.",
+   "example": {
+    "text": "Wir brauchen drei Eier.",
+    "translation": "Precisamos de três ovos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Die Suppe schmeckt sehr gut.",
+   "translation": "A sopa está muito gostosa.",
+   "rule": "Sabor usa schmecken."
+  },
+  {
+   "id": "de-w05-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Die Suppe schmeckt sehr gut.”?",
+   "options": [
+    "Isto está salgado demais.",
+    "A conta, por favor.",
+    "A sopa está muito gostosa."
+   ],
+   "answer": 2,
+   "explanation": "Sabor usa schmecken.",
+   "why": [
+    "“Isto está salgado demais.” se diz “Das ist zu salzig.”.",
+    "“A conta, por favor.” se diz “Die Rechnung, bitte.”.",
+    ""
+   ],
+   "example": {
+    "text": "Die Suppe schmeckt sehr gut.",
+    "translation": "A sopa está muito gostosa."
+   },
+   "more": {
+    "text": "Gern. Schmeckt es Ihnen?",
+    "translation": "Claro. A senhora está gostando?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist zu salzig.",
+   "translation": "Isto está salgado demais.",
+   "rule": "Zu antes = demais."
+  },
+  {
+   "id": "de-w05-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isto está salgado demais.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "zu",
+    "salzig"
+   ],
+   "answer": "Das ist zu salzig",
+   "explanation": "Zu antes = demais.",
+   "example": {
+    "text": "Das ist zu salzig.",
+    "translation": "Isto está salgado demais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Die Rechnung, bitte.",
+   "translation": "A conta, por favor.",
+   "rule": "Frase pronta no restaurante."
+  },
+  {
+   "id": "de-w05-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Die Rechnung, bitte.”?",
+   "options": [
+    "Posso pagar com cartão?",
+    "Fique com o troco.",
+    "A conta, por favor."
+   ],
+   "answer": 2,
+   "explanation": "Frase pronta no restaurante.",
+   "why": [
+    "“Posso pagar com cartão?” se diz “Kann ich mit Karte zahlen?”.",
+    "“Fique com o troco.” se diz “Stimmt so.”.",
+    ""
+   ],
+   "example": {
+    "text": "Die Rechnung, bitte.",
+    "translation": "A conta, por favor."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Kann ich mit Karte zahlen?",
+   "translation": "Posso pagar com cartão?",
+   "rule": "A ação vai para o fim.",
+   "avoid": {
+    "wrong": "Kann ich zahlen mit Karte?",
+    "right": "Kann ich mit Karte zahlen?"
+   }
+  },
+  {
+   "id": "de-w05-a6-g4",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Kann ich zahlen mit Karte?",
+    "Kann ich mit Karte zahlen?"
+   ],
+   "answer": 1,
+   "explanation": "A ação vai para o fim.",
+   "example": {
+    "text": "Kann ich mit Karte zahlen?",
+    "translation": "Posso pagar com cartão?"
+   },
+   "more": {
+    "text": "Ja, die Suppe schmeckt sehr gut. Kann ich mit Karte zahlen?",
+    "translation": "Sim, a sopa está muito gostosa. Posso pagar com cartão?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Stimmt so.",
+   "translation": "Fique com o troco.",
+   "rule": "Diz-se ao dar a gorjeta."
+  },
+  {
+   "id": "de-w05-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Stimmt so.”?",
+   "options": [
+    "A sopa está muito gostosa.",
+    "Isto está salgado demais.",
+    "Fique com o troco."
+   ],
+   "answer": 2,
+   "explanation": "Diz-se ao dar a gorjeta.",
+   "why": [
+    "“A sopa está muito gostosa.” se diz “Die Suppe schmeckt sehr gut.”.",
+    "“Isto está salgado demais.” se diz “Das ist zu salzig.”.",
+    ""
+   ],
+   "example": {
+    "text": "Stimmt so.",
+    "translation": "Fique com o troco."
+   }
+  },
+  {
+   "id": "de-w05-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Kann ich mit ___ zahlen? (Posso pagar com cartão?)",
+   "answers": [
+    "Karte"
+   ],
+   "explanation": "A ação vai para o fim.",
+   "example": {
+    "text": "Kann ich mit Karte zahlen?",
+    "translation": "Posso pagar com cartão?"
+   },
+   "more": {
+    "text": "Ja, die Suppe schmeckt sehr gut. Kann ich mit Karte zahlen?",
+    "translation": "Sim, a sopa está muito gostosa. Posso pagar com cartão?"
+   }
+  },
+  {
+   "id": "de-w05-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Suppe ___ sehr gut. (A sopa está muito gostosa.)",
+   "answers": [
+    "schmeckt"
+   ],
+   "explanation": "Sabor usa schmecken.",
+   "example": {
+    "text": "Die Suppe schmeckt sehr gut.",
+    "translation": "A sopa está muito gostosa."
+   },
+   "more": {
+    "text": "Gern. Schmeckt es Ihnen?",
+    "translation": "Claro. A senhora está gostando?"
+   }
+  },
+  {
+   "id": "de-w05-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ so. (Fique com o troco.)",
+   "answers": [
+    "Stimmt"
+   ],
+   "explanation": "Diz-se ao dar a gorjeta.",
+   "example": {
+    "text": "Stimmt so.",
+    "translation": "Fique com o troco."
+   }
+  },
+  {
+   "id": "de-w05-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Isto está salgado demais.",
+   "instruction": "Escreva em alemão. Use: zu",
+   "answers": [
+    "Das ist zu salzig."
+   ],
+   "explanation": "Zu antes = demais.",
+   "example": {
+    "text": "Das ist zu salzig.",
+    "translation": "Isto está salgado demais."
+   }
+  },
+  {
+   "id": "de-w05-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wir kommen zu spät.",
+   "answers": [
+    "Wir kommen zu spät."
+   ],
+   "explanation": "Chegamos tarde.",
+   "lang": "de",
+   "example": {
+    "text": "Wir kommen zu spät.",
+    "translation": "Chegamos tarde."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Die Rechnung, bitte.",
+     "translation": "A conta, por favor."
+    },
+    {
+     "speaker": "Kellner",
+     "text": "Gern. Schmeckt es Ihnen?",
+     "translation": "Claro. A senhora está gostando?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ja, die Suppe schmeckt sehr gut. Kann ich mit Karte zahlen?",
+     "translation": "Sim, a sopa está muito gostosa. Posso pagar com cartão?"
+    },
+    {
+     "speaker": "Kellner",
+     "text": "Ja, natürlich.",
+     "translation": "Sim, claro."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w05-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Elogie a comida, peça a conta e diga como vai pagar.",
+  "model": "Die Suppe schmeckt sehr gut. Die Rechnung, bitte. Kann ich mit Karte zahlen?",
+  "checklist": [
+   "Elogiei com schmeckt",
+   "Pedi die Rechnung",
+   "Pus zahlen no fim"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/1844096"
+}

@@ -5,9 +5,9 @@ import { db, type Enrollment } from '../lib/db'
 import { skipLesson } from '../lib/skip'
 import { dueCards } from '../lib/srs'
 import { todayISO } from '../lib/dates'
-import { lessonsFor, contentStats } from '../lib/content'
+import { getVocab, lessonsFor, contentStats } from '../lib/content'
 import { MONTH_TITLES, TOTAL_WEEKS } from '../content/curriculum'
-import { nextLesson, upcomingLessons, currentWeek, pendingAssessments, lessonStatus } from '../lib/course'
+import { currentCompletions, nextLesson, upcomingLessons, currentWeek, pendingAssessments, lessonStatus } from '../lib/course'
 import { studyStats } from '../lib/study'
 import { LANGUAGE_NAMES } from '../lib/types'
 import { useActiveEnrollment } from '../state/useEnrollments'
@@ -31,8 +31,8 @@ export function Home() {
 function Today({ e, name, canSwitch }: { e: Enrollment; name: string; canSwitch: boolean }) {
   const eid = e.id!
   const today = todayISO()
-  const completions = useLiveQuery(() => db.completions.where('enrollmentId').equals(eid).toArray(), [eid])
-  const due = useLiveQuery(() => dueCards(eid), [eid])
+  const completions = useLiveQuery(() => currentCompletions(eid), [eid])
+  const due = useLiveQuery(() => dueCards(eid).then((c) => c.filter((x) => getVocab(x.vocabId))), [eid])
   const days = useLiveQuery(() => db.studyDays.where('enrollmentId').equals(eid).toArray(), [eid])
   const assessed = useLiveQuery(() => db.assessments.where('enrollmentId').equals(eid).toArray(), [eid])
   if (!completions || !due || !days || !assessed) return <Spinner />
@@ -57,7 +57,7 @@ function Today({ e, name, canSwitch }: { e: Enrollment; name: string; canSwitch:
           <Button variant="ghost" size="sm" to="/language" icon={<Languages size={16} />}>{canSwitch ? 'Trocar' : 'Adicionar idioma'}</Button>
         </div>
         <h1 className="text-2xl font-bold mt-3">{greet}{name ? `, ${name}` : ''}</h1>
-        {week && <p className="muted text-sm mt-0.5">Semana {week.number} de {TOTAL_WEEKS} · {MONTH_TITLES[week.month]}</p>}
+        {week && <p className="muted text-sm mt-0.5">Unidade {week.number} de {TOTAL_WEEKS} · {MONTH_TITLES[week.month]}</p>}
         <div className="flex items-center gap-4 mt-4">
           <Ring value={stats.lessons ? doneCount / stats.lessons : 0} size={76} label={`${doneCount} de ${stats.lessons} aulas`}>
             <span className="font-bold text-lg leading-none">{doneCount}</span>
@@ -65,7 +65,7 @@ function Today({ e, name, canSwitch }: { e: Enrollment; name: string; canSwitch:
           </Ring>
           <div className="text-sm">
             <p className="font-semibold">{week ? week.canDo : 'Todas as aulas disponíveis concluídas.'}</p>
-            <p className="muted mt-1">{week ? 'Objetivo da semana' : 'Novas aulas chegam em atualizações.'}</p>
+            <p className="muted mt-1">{week ? 'Objetivo da unidade' : 'Continue com a revisão.'}</p>
           </div>
         </div>
       </section>
@@ -83,8 +83,8 @@ function Today({ e, name, canSwitch }: { e: Enrollment; name: string; canSwitch:
         </Card>
       ) : (
         <Card>
-          <h2 className="text-lg font-bold">Você concluiu tudo o que existe até agora 🎉</h2>
-          <p className="text-sm muted mt-1">{stats.lessons} aulas em {stats.weeksWithLessons} semana(s). Continue revisando os cartões e refazendo as produções orais; novas semanas entram em atualizações.</p>
+          <h2 className="text-lg font-bold">Você concluiu o curso 🎉</h2>
+          <p className="text-sm muted mt-1">Foram {stats.lessons} aulas. Continue revisando os cartões e refazendo as falas.</p>
         </Card>
       )}
 
@@ -99,7 +99,7 @@ function Today({ e, name, canSwitch }: { e: Enrollment; name: string; canSwitch:
       {checks.map((w) => (
         <Link key={w.id} to={`/assessment/${eid}/${w.number}`} className="card flex items-center gap-3">
           <span className="grid place-items-center rounded-2xl" style={{ width: 44, height: 44, background: 'var(--ok-soft)', color: 'var(--ok)' }}><ClipboardCheck size={22} /></span>
-          <span className="grow"><b>Verificação da semana {w.number}</b><span className="block text-sm muted">Você concluiu as aulas — veja o que ficou.</span></span>
+          <span className="grow"><b>Verificação da unidade {w.number}</b><span className="block text-sm muted">Você concluiu as aulas — veja o que ficou.</span></span>
           <ChevronRight className="muted" />
         </Link>
       ))}
@@ -116,15 +116,12 @@ function Today({ e, name, canSwitch }: { e: Enrollment; name: string; canSwitch:
             <li key={l.id}>
               <Link to={`/lesson/${eid}/${l.id}`} className="card-flat flex items-center gap-3">
                 <Icon size={20} style={{ color: s === 'todo' ? 'var(--muted)' : 'var(--accent)' }} aria-hidden="true" />
-                <span className="grow"><span className="font-semibold">{l.title}</span><span className="block text-xs muted">Semana {Number(l.weekId.slice(-2))} · {l.objective}</span></span>
+                <span className="grow"><span className="font-semibold">{l.title}</span><span className="block text-xs muted">Unidade {Number(l.weekId.slice(-2))} · {l.objective}</span></span>
                 <ChevronRight size={18} className="muted" />
               </Link>
             </li>
           )
         })}
-        {upcoming.length < 5 && (
-          <li className="card-flat text-sm muted">As próximas semanas já estão planejadas na trilha; as aulas estão em produção e chegam em atualizações.</li>
-        )}
       </ul>
     </div>
   )

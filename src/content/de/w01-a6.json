@@ -1,0 +1,299 @@
+{
+ "id": "de-w01-a6",
+ "weekId": "de-w01",
+ "language": "de",
+ "title": "Como vai?",
+ "objective": "Cumprimentar de modo informal e formal.",
+ "steps": [
+  {
+   "id": "de-w01-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu venho do Brasil.”",
+   "tokens": [
+    "Ich",
+    "komme",
+    "aus",
+    "Brasilien"
+   ],
+   "answer": "Ich komme aus Brasilien",
+   "explanation": "Ich komme aus Brasilien. = Eu venho do Brasil.",
+   "example": {
+    "text": "Ich komme aus Brasilien.",
+    "translation": "Eu venho do Brasil."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Guten Morgen!",
+   "translation": "Bom dia!",
+   "rule": "Até umas dez horas; depois, Guten Tag."
+  },
+  {
+   "id": "de-w01-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Guten Morgen!”?",
+   "options": [
+    "Como vai você?",
+    "Como vai o senhor?",
+    "Bom dia!"
+   ],
+   "answer": 2,
+   "explanation": "Até umas dez horas; depois, Guten Tag.",
+   "why": [
+    "“Como vai você?” se diz “Wie geht es dir?”.",
+    "“Como vai o senhor?” se diz “Wie geht es Ihnen?”.",
+    ""
+   ],
+   "example": {
+    "text": "Guten Morgen!",
+    "translation": "Bom dia!"
+   },
+   "more": {
+    "text": "Guten Morgen! Wie geht es Ihnen?",
+    "translation": "Bom dia! Como vai a senhora?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wie geht es dir?",
+   "translation": "Como vai você?",
+   "rule": "Para amigos."
+  },
+  {
+   "id": "de-w01-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Como vai você?”",
+   "tokens": [
+    "Wie",
+    "geht",
+    "es",
+    "dir"
+   ],
+   "answer": "Wie geht es dir",
+   "explanation": "Para amigos.",
+   "example": {
+    "text": "Wie geht es dir?",
+    "translation": "Como vai você?"
+   },
+   "more": {
+    "text": "Wie geht es Ihnen?",
+    "translation": "Como vai o senhor?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wie geht es Ihnen?",
+   "translation": "Como vai o senhor?",
+   "rule": "Para desconhecidos, com letra maiúscula."
+  },
+  {
+   "id": "de-w01-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wie geht es Ihnen?”?",
+   "options": [
+    "Como vai o senhor?",
+    "Estou bem, obrigado.",
+    "Até logo!"
+   ],
+   "answer": 0,
+   "explanation": "Para desconhecidos, com letra maiúscula.",
+   "why": [
+    "",
+    "“Estou bem, obrigado.” se diz “Es geht mir gut, danke.”.",
+    "“Até logo!” se diz “Auf Wiedersehen!”."
+   ],
+   "example": {
+    "text": "Wie geht es Ihnen?",
+    "translation": "Como vai o senhor?"
+   },
+   "more": {
+    "text": "Guten Morgen! Wie geht es Ihnen?",
+    "translation": "Bom dia! Como vai a senhora?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es geht mir gut, danke.",
+   "translation": "Estou bem, obrigado.",
+   "rule": "Não se diz \"eu sou bem\".",
+   "avoid": {
+    "wrong": "Ich bin gut, danke.",
+    "right": "Es geht mir gut, danke."
+   }
+  },
+  {
+   "id": "de-w01-a6-g4",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich bin gut, danke.",
+    "Es geht mir gut, danke."
+   ],
+   "answer": 1,
+   "explanation": "Não se diz \"eu sou bem\".",
+   "example": {
+    "text": "Es geht mir gut, danke.",
+    "translation": "Estou bem, obrigado."
+   },
+   "more": {
+    "text": "Es geht mir gut, danke. Und Ihnen?",
+    "translation": "Vou bem, obrigada. E a senhora?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Auf Wiedersehen!",
+   "translation": "Até logo!",
+   "rule": "Despedida formal; para amigos, Tschüss."
+  },
+  {
+   "id": "de-w01-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Auf Wiedersehen!”?",
+   "options": [
+    "Até logo!",
+    "Bom dia!",
+    "Como vai você?"
+   ],
+   "answer": 0,
+   "explanation": "Despedida formal; para amigos, Tschüss.",
+   "why": [
+    "",
+    "“Bom dia!” se diz “Guten Morgen!”.",
+    "“Como vai você?” se diz “Wie geht es dir?”."
+   ],
+   "example": {
+    "text": "Auf Wiedersehen!",
+    "translation": "Até logo!"
+   }
+  },
+  {
+   "id": "de-w01-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es geht mir ___, danke. (Estou bem, obrigado.)",
+   "answers": [
+    "gut"
+   ],
+   "explanation": "Não se diz \"eu sou bem\".",
+   "example": {
+    "text": "Es geht mir gut, danke.",
+    "translation": "Estou bem, obrigado."
+   },
+   "more": {
+    "text": "Es geht mir gut, danke. Und Ihnen?",
+    "translation": "Vou bem, obrigada. E a senhora?"
+   }
+  },
+  {
+   "id": "de-w01-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Guten ___! (Bom dia!)",
+   "answers": [
+    "Morgen"
+   ],
+   "explanation": "Até umas dez horas; depois, Guten Tag.",
+   "example": {
+    "text": "Guten Morgen!",
+    "translation": "Bom dia!"
+   },
+   "more": {
+    "text": "Guten Morgen! Wie geht es Ihnen?",
+    "translation": "Bom dia! Como vai a senhora?"
+   }
+  },
+  {
+   "id": "de-w01-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Auf ___! (Até logo!)",
+   "answers": [
+    "Wiedersehen"
+   ],
+   "explanation": "Despedida formal; para amigos, Tschüss.",
+   "example": {
+    "text": "Auf Wiedersehen!",
+    "translation": "Até logo!"
+   }
+  },
+  {
+   "id": "de-w01-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Como vai você?",
+   "instruction": "Escreva em alemão. Use: geht",
+   "answers": [
+    "Wie geht es dir?"
+   ],
+   "explanation": "Para amigos.",
+   "example": {
+    "text": "Wie geht es dir?",
+    "translation": "Como vai você?"
+   },
+   "more": {
+    "text": "Wie geht es Ihnen?",
+    "translation": "Como vai o senhor?"
+   }
+  },
+  {
+   "id": "de-w01-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wie geht es Ihnen?",
+   "answers": [
+    "Wie geht es Ihnen?"
+   ],
+   "explanation": "Como vai o senhor?",
+   "lang": "de",
+   "example": {
+    "text": "Wie geht es Ihnen?",
+    "translation": "Como vai o senhor?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Guten Morgen! Wie geht es Ihnen?",
+     "translation": "Bom dia! Como vai a senhora?"
+    },
+    {
+     "speaker": "Frau Weber",
+     "text": "Es geht mir gut, danke. Und Ihnen?",
+     "translation": "Vou bem, obrigada. E a senhora?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Auch gut, danke.",
+     "translation": "Bem também, obrigada."
+    },
+    {
+     "speaker": "Frau Weber",
+     "text": "Auf Wiedersehen!",
+     "translation": "Até logo!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w01-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Cumprimente um amigo e depois um desconhecido.",
+  "model": "Hallo! Wie geht es dir? Guten Morgen! Wie geht es Ihnen?",
+  "checklist": [
+   "Usei dir com o amigo",
+   "Usei Ihnen com o desconhecido",
+   "Disse Guten Morgen"
+  ]
+ },
+ "vocabulary": []
+}

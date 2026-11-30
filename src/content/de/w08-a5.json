@@ -1,0 +1,332 @@
+{
+ "id": "de-w08-a5",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Palavras: E amanhã?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w08-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Uma passagem para Berlim, por favor.”",
+   "tokens": [
+    "Eine",
+    "Fahrkarte",
+    "nach",
+    "Berlin",
+    "bitte"
+   ],
+   "answer": "Eine Fahrkarte nach Berlin bitte",
+   "explanation": "Eine Fahrkarte nach Berlin, bitte. = Uma passagem para Berlim, por favor.",
+   "example": {
+    "text": "Eine Fahrkarte nach Berlin, bitte.",
+    "translation": "Uma passagem para Berlim, por favor."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "morgen",
+     "translation": "amanhã"
+    },
+    {
+     "term": "wollen",
+     "translation": "querer"
+    },
+    {
+     "term": "das Auto, die Autos",
+     "translation": "carro"
+    },
+    {
+     "term": "kaufen",
+     "translation": "comprar"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "morgen",
+     "translation": "amanhã"
+    },
+    {
+     "term": "wollen",
+     "translation": "querer"
+    },
+    {
+     "term": "das Auto",
+     "translation": "carro"
+    },
+    {
+     "term": "kaufen",
+     "translation": "comprar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Morgen fahre ich nach Berlin.",
+    "translation": "Amanhã eu vou para Berlim."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "nicht",
+     "translation": "não"
+    },
+    {
+     "term": "hoffen",
+     "translation": "esperar (ter esperança)"
+    },
+    {
+     "term": "sehen",
+     "translation": "ver"
+    },
+    {
+     "term": "bald",
+     "translation": "em breve"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "nicht",
+     "translation": "não"
+    },
+    {
+     "term": "hoffen",
+     "translation": "esperar (ter esperança)"
+    },
+    {
+     "term": "sehen",
+     "translation": "ver"
+    },
+    {
+     "term": "bald",
+     "translation": "em breve"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Wir arbeiten morgen nicht.",
+    "translation": "Nós não trabalhamos amanhã."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "will",
+     "translation": "(eu, ele) quer"
+    },
+    {
+     "term": "willst",
+     "translation": "(você) quer"
+    },
+    {
+     "term": "hoffe",
+     "translation": "(eu) espero"
+    },
+    {
+     "term": "uns",
+     "translation": "nos"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "will",
+     "translation": "(eu, ele) quer"
+    },
+    {
+     "term": "willst",
+     "translation": "(você) quer"
+    },
+    {
+     "term": "hoffe",
+     "translation": "(eu) espero"
+    },
+    {
+     "term": "uns",
+     "translation": "nos"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Sie will ein Auto kaufen.",
+    "translation": "Ela quer comprar um carro."
+   }
+  },
+  {
+   "id": "de-w08-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “amanhã”?",
+   "options": [
+    "wollen",
+    "morgen",
+    "das Auto"
+   ],
+   "answer": 1,
+   "explanation": "morgen = amanhã",
+   "why": [
+    "“wollen” quer dizer “querer”.",
+    "",
+    "“das Auto” quer dizer “carro”."
+   ],
+   "example": {
+    "text": "Morgen fahre ich nach Berlin.",
+    "translation": "Amanhã eu vou para Berlim."
+   }
+  },
+  {
+   "id": "de-w08-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “carro”?",
+   "options": [
+    "kaufen",
+    "das Auto",
+    "nicht"
+   ],
+   "answer": 1,
+   "explanation": "das Auto = carro",
+   "why": [
+    "“kaufen” quer dizer “comprar”.",
+    "",
+    "“nicht” quer dizer “não”."
+   ],
+   "example": {
+    "text": "Sie will ein Auto kaufen.",
+    "translation": "Ela quer comprar um carro."
+   }
+  },
+  {
+   "id": "de-w08-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “não”?",
+   "options": [
+    "hoffen",
+    "nicht",
+    "sehen"
+   ],
+   "answer": 1,
+   "explanation": "nicht = não",
+   "why": [
+    "“hoffen” quer dizer “esperar (ter esperança)”.",
+    "",
+    "“sehen” quer dizer “ver”."
+   ],
+   "example": {
+    "text": "Wir arbeiten morgen nicht.",
+    "translation": "Nós não trabalhamos amanhã."
+   }
+  },
+  {
+   "id": "de-w08-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "wollen",
+   "answers": [
+    "wollen"
+   ],
+   "explanation": "querer",
+   "lang": "de",
+   "example": {
+    "text": "Sie will ein Auto kaufen.",
+    "translation": "Ela quer comprar um carro."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w08-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "morgen\nwollen\ndas Auto\nkaufen\nnicht\nhoffen\nsehen\nbald",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w08-a5-v1",
+   "term": "morgen",
+   "translation": "amanhã",
+   "example": "Morgen fahre ich nach Berlin.",
+   "exampleTranslation": "Amanhã eu vou para Berlim."
+  },
+  {
+   "id": "de-w08-a5-v2",
+   "term": "wollen",
+   "translation": "querer",
+   "example": "Sie will ein Auto kaufen.",
+   "exampleTranslation": "Ela quer comprar um carro."
+  },
+  {
+   "id": "de-w08-a5-v3",
+   "term": "Auto",
+   "translation": "carro",
+   "example": "Sie will ein Auto kaufen.",
+   "exampleTranslation": "Ela quer comprar um carro.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Autos"
+  },
+  {
+   "id": "de-w08-a5-v4",
+   "term": "kaufen",
+   "translation": "comprar",
+   "example": "Sie will ein Auto kaufen.",
+   "exampleTranslation": "Ela quer comprar um carro."
+  },
+  {
+   "id": "de-w08-a5-v5",
+   "term": "nicht",
+   "translation": "não",
+   "example": "Wir arbeiten morgen nicht.",
+   "exampleTranslation": "Nós não trabalhamos amanhã."
+  },
+  {
+   "id": "de-w08-a5-v6",
+   "term": "hoffen",
+   "translation": "esperar (ter esperança)",
+   "example": "Ich hoffe, wir sehen uns bald.",
+   "exampleTranslation": "Espero que a gente se veja em breve."
+  },
+  {
+   "id": "de-w08-a5-v7",
+   "term": "sehen",
+   "translation": "ver",
+   "example": "Ich hoffe, wir sehen uns bald.",
+   "exampleTranslation": "Espero que a gente se veja em breve."
+  },
+  {
+   "id": "de-w08-a5-v8",
+   "term": "bald",
+   "translation": "em breve",
+   "example": "Ich hoffe, wir sehen uns bald.",
+   "exampleTranslation": "Espero que a gente se veja em breve."
+  }
+ ]
+}

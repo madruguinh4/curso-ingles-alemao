@@ -1,0 +1,302 @@
+{
+ "id": "en-w13-a6",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "Talvez",
+ "objective": "Falar do que é possível.",
+ "steps": [
+  {
+   "id": "en-w13-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Você não deveria se preocupar.”",
+   "tokens": [
+    "You",
+    "shouldn't",
+    "worry"
+   ],
+   "answer": "You shouldn't worry",
+   "explanation": "You shouldn't worry. = Você não deveria se preocupar.",
+   "example": {
+    "text": "You shouldn't worry.",
+    "translation": "Você não deveria se preocupar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It might rain later.",
+   "translation": "Talvez chova mais tarde.",
+   "rule": "Talvez = might, sem to."
+  },
+  {
+   "id": "en-w13-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “It might rain later.”?",
+   "options": [
+    "Talvez ela esteja em casa.",
+    "Talvez chova mais tarde.",
+    "Talvez ele esteja cansado."
+   ],
+   "answer": 1,
+   "explanation": "Talvez = might, sem to.",
+   "why": [
+    "“Talvez ela esteja em casa.” se diz “She may be at home.”.",
+    "",
+    "“Talvez ele esteja cansado.” se diz “Maybe he's tired.”."
+   ],
+   "example": {
+    "text": "It might rain later.",
+    "translation": "Talvez chova mais tarde."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She may be at home.",
+   "translation": "Talvez ela esteja em casa.",
+   "rule": "May = might, um pouco mais formal."
+  },
+  {
+   "id": "en-w13-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Talvez ela esteja em casa.”",
+   "tokens": [
+    "She",
+    "may",
+    "be",
+    "at",
+    "home"
+   ],
+   "answer": "She may be at home",
+   "explanation": "May = might, um pouco mais formal.",
+   "example": {
+    "text": "She may be at home.",
+    "translation": "Talvez ela esteja em casa."
+   },
+   "more": {
+    "text": "She has worked here since May.",
+    "translation": "Ela trabalha aqui desde maio."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Maybe he's tired.",
+   "translation": "Talvez ele esteja cansado.",
+   "rule": "Maybe vem no começo.",
+   "avoid": {
+    "wrong": "He maybe is tired.",
+    "right": "Maybe he's tired."
+   }
+  },
+  {
+   "id": "en-w13-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Maybe he's tired.",
+    "He maybe is tired."
+   ],
+   "answer": 0,
+   "explanation": "Maybe vem no começo.",
+   "example": {
+    "text": "Maybe he's tired.",
+    "translation": "Talvez ele esteja cansado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "You could try again.",
+   "translation": "Você poderia tentar de novo.",
+   "rule": "Poderia = could."
+  },
+  {
+   "id": "en-w13-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você poderia tentar de novo.”",
+   "tokens": [
+    "You",
+    "could",
+    "try",
+    "again"
+   ],
+   "answer": "You could try again",
+   "explanation": "Poderia = could.",
+   "example": {
+    "text": "You could try again.",
+    "translation": "Você poderia tentar de novo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm sure it's a mistake.",
+   "translation": "Tenho certeza de que é um engano.",
+   "rule": "Certeza: I'm sure."
+  },
+  {
+   "id": "en-w13-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I'm sure it's a mistake.”?",
+   "options": [
+    "Talvez chova mais tarde.",
+    "Talvez ela esteja em casa.",
+    "Tenho certeza de que é um engano."
+   ],
+   "answer": 2,
+   "explanation": "Certeza: I'm sure.",
+   "why": [
+    "“Talvez chova mais tarde.” se diz “It might rain later.”.",
+    "“Talvez ela esteja em casa.” se diz “She may be at home.”.",
+    ""
+   ],
+   "example": {
+    "text": "I'm sure it's a mistake.",
+    "translation": "Tenho certeza de que é um engano."
+   }
+  },
+  {
+   "id": "en-w13-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You ___ try again. (Você poderia tentar de novo.)",
+   "answers": [
+    "could"
+   ],
+   "explanation": "Poderia = could.",
+   "example": {
+    "text": "You could try again.",
+    "translation": "Você poderia tentar de novo."
+   }
+  },
+  {
+   "id": "en-w13-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It ___ rain later. (Talvez chova mais tarde.)",
+   "answers": [
+    "might"
+   ],
+   "explanation": "Talvez = might, sem to.",
+   "example": {
+    "text": "It might rain later.",
+    "translation": "Talvez chova mais tarde."
+   }
+  },
+  {
+   "id": "en-w13-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm ___ it's a mistake. (Tenho certeza de que é um engano.)",
+   "answers": [
+    "sure"
+   ],
+   "explanation": "Certeza: I'm sure.",
+   "example": {
+    "text": "I'm sure it's a mistake.",
+    "translation": "Tenho certeza de que é um engano."
+   }
+  },
+  {
+   "id": "en-w13-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Talvez ela esteja em casa.",
+   "instruction": "Escreva em inglês. Use: may",
+   "answers": [
+    "She may be at home."
+   ],
+   "explanation": "May = might, um pouco mais formal.",
+   "example": {
+    "text": "She may be at home.",
+    "translation": "Talvez ela esteja em casa."
+   },
+   "more": {
+    "text": "She has worked here since May.",
+    "translation": "Ela trabalha aqui desde maio."
+   }
+  },
+  {
+   "id": "en-w13-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Maybe he's tired.",
+   "answers": [
+    "Maybe he's tired."
+   ],
+   "explanation": "Talvez ele esteja cansado.",
+   "lang": "en",
+   "example": {
+    "text": "Maybe he's tired.",
+    "translation": "Talvez ele esteja cansado."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Library rules",
+   "sentences": [
+    {
+     "text": "Welcome to the library.",
+     "translation": "Bem-vindo à biblioteca."
+    },
+    {
+     "text": "You have to show your card at the door.",
+     "translation": "Você tem que mostrar seu cartão na porta."
+    },
+    {
+     "text": "You mustn't eat here, but you can drink water.",
+     "translation": "É proibido comer aqui, mas pode beber água."
+    },
+    {
+     "text": "You don't have to be quiet on the ground floor.",
+     "translation": "Não é preciso fazer silêncio no térreo."
+    },
+    {
+     "text": "Books are free for three weeks.",
+     "translation": "Os livros são grátis por três semanas."
+    },
+    {
+     "text": "If you bring a book back late, you might have to pay.",
+     "translation": "Se devolver um livro com atraso, talvez tenha que pagar."
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que é proibido?",
+   "options": [
+    "Beber água",
+    "Comer",
+    "Falar no térreo"
+   ],
+   "answer": 1,
+   "explanation": "Comer.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "You mustn't eat here, but you can drink water.",
+    "translation": "É proibido comer aqui, mas pode beber água."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w13-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 3 regras da sua casa ou trabalho.",
+  "model": "You have to arrive early. You mustn't smoke. You don't have to wear a uniform.",
+  "checklist": [
+   "Usei have to",
+   "Usei mustn't",
+   "Usei don't have to"
+  ]
+ },
+ "vocabulary": []
+}

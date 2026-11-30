@@ -1,0 +1,301 @@
+{
+ "id": "en-w16-a2",
+ "weekId": "en-w16",
+ "language": "en",
+ "title": "Se eu tivesse tempo",
+ "objective": "Imaginar algo irreal agora.",
+ "steps": [
+  {
+   "id": "en-w16-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “De repente, as luzes se apagaram.”",
+   "tokens": [
+    "Suddenly",
+    "the",
+    "lights",
+    "went",
+    "out"
+   ],
+   "answer": "Suddenly the lights went out",
+   "explanation": "Suddenly, the lights went out. = De repente, as luzes se apagaram.",
+   "example": {
+    "text": "Suddenly, the lights went out.",
+    "translation": "De repente, as luzes se apagaram."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "If I had time, I'd travel more.",
+   "translation": "Se eu tivesse tempo, viajaria mais.",
+   "rule": "Irreal: passado depois de if, would na outra parte."
+  },
+  {
+   "id": "en-w16-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “If I had time, I'd travel more.”?",
+   "options": [
+    "Se eu fosse rico, compraria um barco.",
+    "Se eu tivesse tempo, viajaria mais.",
+    "O que você faria se ganhasse?"
+   ],
+   "answer": 1,
+   "explanation": "Irreal: passado depois de if, would na outra parte.",
+   "why": [
+    "“Se eu fosse rico, compraria um barco.” se diz “If I were rich, I'd buy a boat.”.",
+    "",
+    "“O que você faria se ganhasse?” se diz “What would you do if you won?”."
+   ],
+   "example": {
+    "text": "If I had time, I'd travel more.",
+    "translation": "Se eu tivesse tempo, viajaria mais."
+   },
+   "more": {
+    "text": "What time does the train leave?",
+    "translation": "A que horas o trem sai?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "If I were rich, I'd buy a boat.",
+   "translation": "Se eu fosse rico, compraria um barco.",
+   "rule": "Se eu fosse = if I were.",
+   "avoid": {
+    "wrong": "If I would be rich",
+    "right": "If I were rich"
+   }
+  },
+  {
+   "id": "en-w16-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "If I were rich",
+    "If I would be rich"
+   ],
+   "answer": 0,
+   "explanation": "Se eu fosse = if I were.",
+   "example": {
+    "text": "If I were rich, I'd buy a boat.",
+    "translation": "Se eu fosse rico, compraria um barco."
+   },
+   "more": {
+    "text": "If I were you, I'd wait.",
+    "translation": "Se eu fosse você, esperaria."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "What would you do if you won?",
+   "translation": "O que você faria se ganhasse?",
+   "rule": "Pergunta: what would you do if…"
+  },
+  {
+   "id": "en-w16-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “What would you do if you won?”?",
+   "options": [
+    "Eu não diria isso.",
+    "O que você faria se ganhasse?",
+    "Ela seria mais feliz se morasse aqui."
+   ],
+   "answer": 1,
+   "explanation": "Pergunta: what would you do if…",
+   "why": [
+    "“Eu não diria isso.” se diz “I wouldn't say that.”.",
+    "",
+    "“Ela seria mais feliz se morasse aqui.” se diz “She'd be happier if she lived here.”."
+   ],
+   "example": {
+    "text": "What would you do if you won?",
+    "translation": "O que você faria se ganhasse?"
+   },
+   "more": {
+    "text": "What would you do if you won a lot of money?",
+    "translation": "O que você faria se ganhasse muito dinheiro?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I wouldn't say that.",
+   "translation": "Eu não diria isso.",
+   "rule": "Não faria = wouldn't."
+  },
+  {
+   "id": "en-w16-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não diria isso.”",
+   "tokens": [
+    "I",
+    "wouldn't",
+    "say",
+    "that"
+   ],
+   "answer": "I wouldn't say that",
+   "explanation": "Não faria = wouldn't.",
+   "example": {
+    "text": "I wouldn't say that.",
+    "translation": "Eu não diria isso."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She'd be happier if she lived here.",
+   "translation": "Ela seria mais feliz se morasse aqui.",
+   "rule": "She'd = she would."
+  },
+  {
+   "id": "en-w16-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “She'd be happier if she lived here.”?",
+   "options": [
+    "Se eu tivesse tempo, viajaria mais.",
+    "Ela seria mais feliz se morasse aqui.",
+    "Se eu fosse rico, compraria um barco."
+   ],
+   "answer": 1,
+   "explanation": "She'd = she would.",
+   "why": [
+    "“Se eu tivesse tempo, viajaria mais.” se diz “If I had time, I'd travel more.”.",
+    "",
+    "“Se eu fosse rico, compraria um barco.” se diz “If I were rich, I'd buy a boat.”."
+   ],
+   "example": {
+    "text": "She'd be happier if she lived here.",
+    "translation": "Ela seria mais feliz se morasse aqui."
+   },
+   "more": {
+    "text": "I've lived here for ten years.",
+    "translation": "Moro aqui há dez anos."
+   }
+  },
+  {
+   "id": "en-w16-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I wouldn't ___ that. (Eu não diria isso.)",
+   "answers": [
+    "say"
+   ],
+   "explanation": "Não faria = wouldn't.",
+   "example": {
+    "text": "I wouldn't say that.",
+    "translation": "Eu não diria isso."
+   }
+  },
+  {
+   "id": "en-w16-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "If I had ___, I'd travel more. (Se eu tivesse tempo, viajaria mais.)",
+   "answers": [
+    "time"
+   ],
+   "explanation": "Irreal: passado depois de if, would na outra parte.",
+   "example": {
+    "text": "If I had time, I'd travel more.",
+    "translation": "Se eu tivesse tempo, viajaria mais."
+   },
+   "more": {
+    "text": "What time does the train leave?",
+    "translation": "A que horas o trem sai?"
+   }
+  },
+  {
+   "id": "en-w16-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She'd be happier if she ___ here. (Ela seria mais feliz se morasse aqui.)",
+   "answers": [
+    "lived"
+   ],
+   "explanation": "She'd = she would.",
+   "example": {
+    "text": "She'd be happier if she lived here.",
+    "translation": "Ela seria mais feliz se morasse aqui."
+   },
+   "more": {
+    "text": "I've lived here for ten years.",
+    "translation": "Moro aqui há dez anos."
+   }
+  },
+  {
+   "id": "en-w16-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Se eu fosse rico, compraria um barco.",
+   "instruction": "Escreva em inglês. Use: were",
+   "answers": [
+    "If I were rich, I'd buy a boat.",
+    "If I were rich, I would buy a boat."
+   ],
+   "explanation": "Se eu fosse = if I were.",
+   "example": {
+    "text": "If I were rich, I'd buy a boat.",
+    "translation": "Se eu fosse rico, compraria um barco."
+   },
+   "more": {
+    "text": "If I were you, I'd wait.",
+    "translation": "Se eu fosse você, esperaria."
+   }
+  },
+  {
+   "id": "en-w16-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "What would you do if you won?",
+   "answers": [
+    "What would you do if you won?"
+   ],
+   "explanation": "O que você faria se ganhasse?",
+   "lang": "en",
+   "example": {
+    "text": "What would you do if you won?",
+    "translation": "O que você faria se ganhasse?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "What would you do if you won a lot of money?",
+     "translation": "O que você faria se ganhasse muito dinheiro?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "I'd stop working.",
+     "translation": "Eu pararia de trabalhar."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Really? I'd keep my job.",
+     "translation": "Sério? Eu manteria meu emprego."
+    },
+    {
+     "speaker": "Tom",
+     "text": "If I loved my job, I'd keep it too!",
+     "translation": "Se eu amasse meu emprego, também manteria!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w16-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 3 coisas que faria se ganhasse muito dinheiro.",
+  "model": "If I won a lot of money, I'd travel more. I'd buy a boat. I wouldn't stop working.",
+  "checklist": [
+   "Usei if com passado",
+   "Usei I'd",
+   "Usei wouldn't"
+  ]
+ },
+ "vocabulary": []
+}

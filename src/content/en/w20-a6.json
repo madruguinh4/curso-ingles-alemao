@@ -1,0 +1,309 @@
+{
+ "id": "en-w20-a6",
+ "weekId": "en-w20",
+ "language": "en",
+ "title": "Quero reclamar",
+ "objective": "Resolver um problema com firmeza e educação.",
+ "steps": [
+  {
+   "id": "en-w20-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Sou responsável por uma equipe de seis.”",
+   "tokens": [
+    "I'm",
+    "responsible",
+    "for",
+    "a",
+    "team",
+    "of",
+    "six"
+   ],
+   "answer": "I'm responsible for a team of six",
+   "explanation": "I'm responsible for a team of six. = Sou responsável por uma equipe de seis.",
+   "example": {
+    "text": "I'm responsible for a team of six.",
+    "translation": "Sou responsável por uma equipe de seis."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'd like to make a complaint.",
+   "translation": "Gostaria de fazer uma reclamação.",
+   "rule": "Fazer reclamação = make a complaint.",
+   "avoid": {
+    "wrong": "do a complaint",
+    "right": "make a complaint"
+   }
+  },
+  {
+   "id": "en-w20-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "make a complaint",
+    "do a complaint"
+   ],
+   "answer": 0,
+   "explanation": "Fazer reclamação = make a complaint.",
+   "example": {
+    "text": "I'd like to make a complaint.",
+    "translation": "Gostaria de fazer uma reclamação."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The product I ordered is damaged.",
+   "translation": "O produto que pedi está danificado.",
+   "rule": "O \"que\" pode sumir: the product I ordered."
+  },
+  {
+   "id": "en-w20-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O produto que pedi está danificado.”",
+   "tokens": [
+    "The",
+    "product",
+    "I",
+    "ordered",
+    "is",
+    "damaged"
+   ],
+   "answer": "The product I ordered is damaged",
+   "explanation": "O \"que\" pode sumir: the product I ordered.",
+   "example": {
+    "text": "The product I ordered is damaged.",
+    "translation": "O produto que pedi está danificado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I was told it would arrive on Monday.",
+   "translation": "Me disseram que chegaria na segunda.",
+   "rule": "I was told = me disseram."
+  },
+  {
+   "id": "en-w20-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I was told it would arrive on Monday.”?",
+   "options": [
+    "Poderia receber o dinheiro de volta?",
+    "Se não for resolvido, falarei com o gerente.",
+    "Me disseram que chegaria na segunda."
+   ],
+   "answer": 2,
+   "explanation": "I was told = me disseram.",
+   "why": [
+    "“Poderia receber o dinheiro de volta?” se diz “Could I have a refund?”.",
+    "“Se não for resolvido, falarei com o gerente.” se diz “If it isn't solved, I'll speak to the manager.”.",
+    ""
+   ],
+   "example": {
+    "text": "I was told it would arrive on Monday.",
+    "translation": "Me disseram que chegaria na segunda."
+   },
+   "more": {
+    "text": "He told us not to worry.",
+    "translation": "Ele nos disse para não nos preocuparmos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Could I have a refund?",
+   "translation": "Poderia receber o dinheiro de volta?",
+   "rule": "Refund = reembolso."
+  },
+  {
+   "id": "en-w20-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Poderia receber o dinheiro de volta?”",
+   "tokens": [
+    "Could",
+    "I",
+    "have",
+    "a",
+    "refund"
+   ],
+   "answer": "Could I have a refund",
+   "explanation": "Refund = reembolso.",
+   "example": {
+    "text": "Could I have a refund?",
+    "translation": "Poderia receber o dinheiro de volta?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "If it isn't solved, I'll speak to the manager.",
+   "translation": "Se não for resolvido, falarei com o gerente.",
+   "rule": "Firme, mas educado."
+  },
+  {
+   "id": "en-w20-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “If it isn't solved, I'll speak to the manager.”?",
+   "options": [
+    "Gostaria de fazer uma reclamação.",
+    "O produto que pedi está danificado.",
+    "Se não for resolvido, falarei com o gerente."
+   ],
+   "answer": 2,
+   "explanation": "Firme, mas educado.",
+   "why": [
+    "“Gostaria de fazer uma reclamação.” se diz “I'd like to make a complaint.”.",
+    "“O produto que pedi está danificado.” se diz “The product I ordered is damaged.”.",
+    ""
+   ],
+   "example": {
+    "text": "If it isn't solved, I'll speak to the manager.",
+    "translation": "Se não for resolvido, falarei com o gerente."
+   }
+  },
+  {
+   "id": "en-w20-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Could I have a ___? (Poderia receber o dinheiro de volta?)",
+   "answers": [
+    "refund"
+   ],
+   "explanation": "Refund = reembolso.",
+   "example": {
+    "text": "Could I have a refund?",
+    "translation": "Poderia receber o dinheiro de volta?"
+   }
+  },
+  {
+   "id": "en-w20-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'd like to make a ___. (Gostaria de fazer uma reclamação.)",
+   "answers": [
+    "complaint"
+   ],
+   "explanation": "Fazer reclamação = make a complaint.",
+   "example": {
+    "text": "I'd like to make a complaint.",
+    "translation": "Gostaria de fazer uma reclamação."
+   }
+  },
+  {
+   "id": "en-w20-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "If it isn't solved, I'll ___ to the manager. (Se não for resolvido, falarei com o gerente.)",
+   "answers": [
+    "speak"
+   ],
+   "explanation": "Firme, mas educado.",
+   "example": {
+    "text": "If it isn't solved, I'll speak to the manager.",
+    "translation": "Se não for resolvido, falarei com o gerente."
+   }
+  },
+  {
+   "id": "en-w20-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "O produto que pedi está danificado.",
+   "instruction": "Escreva em inglês. Use: damaged",
+   "answers": [
+    "The product I ordered is damaged."
+   ],
+   "explanation": "O \"que\" pode sumir: the product I ordered.",
+   "example": {
+    "text": "The product I ordered is damaged.",
+    "translation": "O produto que pedi está danificado."
+   }
+  },
+  {
+   "id": "en-w20-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I was told it would arrive on Monday.",
+   "answers": [
+    "I was told it would arrive on Monday."
+   ],
+   "explanation": "Me disseram que chegaria na segunda.",
+   "lang": "en",
+   "example": {
+    "text": "I was told it would arrive on Monday.",
+    "translation": "Me disseram que chegaria na segunda."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "A letter that worked",
+   "sentences": [
+    {
+     "text": "Dear Sir or Madam, I am writing to complain about a lamp I ordered on 3 March.",
+     "translation": "Prezados, escrevo para reclamar de uma luminária que pedi em 3 de março."
+    },
+    {
+     "text": "I was told it would be delivered within a week.",
+     "translation": "Disseram que seria entregue em uma semana."
+    },
+    {
+     "text": "It arrived a month later and it was damaged.",
+     "translation": "Chegou um mês depois e estava danificada."
+    },
+    {
+     "text": "I called your office twice and was promised a refund, but I haven't received anything yet.",
+     "translation": "Liguei duas vezes e me prometeram reembolso, mas ainda não recebi nada."
+    },
+    {
+     "text": "Although I have been a customer for ten years, I will have to shop elsewhere if this problem isn't solved.",
+     "translation": "Embora eu seja cliente há dez anos, terei que comprar em outro lugar se o problema não for resolvido."
+    },
+    {
+     "text": "I look forward to hearing from you soon.",
+     "translation": "Aguardo resposta em breve."
+    },
+    {
+     "text": "Yours faithfully, Paul Reed",
+     "translation": "Atenciosamente, Paul Reed"
+    }
+   ]
+  },
+  {
+   "id": "en-w20-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Paul ainda espera receber?",
+   "options": [
+    "O dinheiro de volta",
+    "Uma luminária nova",
+    "Um telefonema do gerente"
+   ],
+   "answer": 0,
+   "explanation": "O dinheiro de volta.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "I called your office twice and was promised a refund, but I haven't received anything yet.",
+    "translation": "Liguei duas vezes e me prometeram reembolso, mas ainda não recebi nada."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w20-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva uma reclamação formal de 5 frases.",
+  "model": "Dear Sir or Madam, I would like to make a complaint. The phone I ordered is damaged. I was told it was new. Could I have a refund? I look forward to hearing from you. Yours faithfully, Ana Lima",
+  "checklist": [
+   "Expliquei o problema",
+   "Usei I was told",
+   "Pedi refund",
+   "Comecei e terminei de modo formal"
+  ]
+ },
+ "vocabulary": []
+}

@@ -1,0 +1,292 @@
+{
+ "id": "de-w04-a6",
+ "weekId": "de-w04",
+ "language": "de",
+ "title": "Sempre ou nunca?",
+ "objective": "Dizer com que frequência.",
+ "steps": [
+  {
+   "id": "de-w04-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu tomo café da manhã às sete.”",
+   "tokens": [
+    "Ich",
+    "frühstücke",
+    "um",
+    "sieben"
+   ],
+   "answer": "Ich frühstücke um sieben",
+   "explanation": "Ich frühstücke um sieben. = Eu tomo café da manhã às sete.",
+   "example": {
+    "text": "Ich frühstücke um sieben.",
+    "translation": "Eu tomo café da manhã às sete."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich trinke immer Wasser.",
+   "translation": "Eu sempre bebo água.",
+   "rule": "Immer vem depois do verbo.",
+   "avoid": {
+    "wrong": "Ich immer trinke Wasser.",
+    "right": "Ich trinke immer Wasser."
+   }
+  },
+  {
+   "id": "de-w04-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich immer trinke Wasser.",
+    "Ich trinke immer Wasser."
+   ],
+   "answer": 1,
+   "explanation": "Immer vem depois do verbo.",
+   "example": {
+    "text": "Ich trinke immer Wasser.",
+    "translation": "Eu sempre bebo água."
+   },
+   "more": {
+    "text": "Am Sonntag koche ich immer.",
+    "translation": "No domingo eu sempre cozinho."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie isst nie Fleisch.",
+   "translation": "Ela nunca come carne.",
+   "rule": "Essen muda: sie isst."
+  },
+  {
+   "id": "de-w04-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela nunca come carne.”",
+   "tokens": [
+    "Sie",
+    "isst",
+    "nie",
+    "Fleisch"
+   ],
+   "answer": "Sie isst nie Fleisch",
+   "explanation": "Essen muda: sie isst.",
+   "example": {
+    "text": "Sie isst nie Fleisch.",
+    "translation": "Ela nunca come carne."
+   },
+   "more": {
+    "text": "Nein, ich koche nie!",
+    "translation": "Não, eu nunca cozinho!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir kochen manchmal zusammen.",
+   "translation": "Às vezes cozinhamos juntos.",
+   "rule": "Manchmal = às vezes."
+  },
+  {
+   "id": "de-w04-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wir kochen manchmal zusammen.”?",
+   "options": [
+    "Às vezes cozinhamos juntos.",
+    "Eu trabalho todo dia.",
+    "No domingo eu jogo futebol."
+   ],
+   "answer": 0,
+   "explanation": "Manchmal = às vezes.",
+   "why": [
+    "",
+    "“Eu trabalho todo dia.” se diz “Ich arbeite jeden Tag.”.",
+    "“No domingo eu jogo futebol.” se diz “Am Sonntag spiele ich Fußball.”."
+   ],
+   "example": {
+    "text": "Wir kochen manchmal zusammen.",
+    "translation": "Às vezes cozinhamos juntos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich arbeite jeden Tag.",
+   "translation": "Eu trabalho todo dia.",
+   "rule": "Todo dia = jeden Tag."
+  },
+  {
+   "id": "de-w04-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu trabalho todo dia.”",
+   "tokens": [
+    "Ich",
+    "arbeite",
+    "jeden",
+    "Tag"
+   ],
+   "answer": "Ich arbeite jeden Tag",
+   "explanation": "Todo dia = jeden Tag.",
+   "example": {
+    "text": "Ich arbeite jeden Tag.",
+    "translation": "Eu trabalho todo dia."
+   },
+   "more": {
+    "text": "Kochst du jeden Tag?",
+    "translation": "Você cozinha todo dia?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Am Sonntag spiele ich Fußball.",
+   "translation": "No domingo eu jogo futebol.",
+   "rule": "O verbo fica sempre em segundo lugar."
+  },
+  {
+   "id": "de-w04-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Am Sonntag spiele ich Fußball.”?",
+   "options": [
+    "No domingo eu jogo futebol.",
+    "Eu sempre bebo água.",
+    "Ela nunca come carne."
+   ],
+   "answer": 0,
+   "explanation": "O verbo fica sempre em segundo lugar.",
+   "why": [
+    "",
+    "“Eu sempre bebo água.” se diz “Ich trinke immer Wasser.”.",
+    "“Ela nunca come carne.” se diz “Sie isst nie Fleisch.”."
+   ],
+   "example": {
+    "text": "Am Sonntag spiele ich Fußball.",
+    "translation": "No domingo eu jogo futebol."
+   }
+  },
+  {
+   "id": "de-w04-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich arbeite ___ Tag. (Eu trabalho todo dia.)",
+   "answers": [
+    "jeden"
+   ],
+   "explanation": "Todo dia = jeden Tag.",
+   "example": {
+    "text": "Ich arbeite jeden Tag.",
+    "translation": "Eu trabalho todo dia."
+   },
+   "more": {
+    "text": "Kochst du jeden Tag?",
+    "translation": "Você cozinha todo dia?"
+   }
+  },
+  {
+   "id": "de-w04-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich trinke ___ Wasser. (Eu sempre bebo água.)",
+   "answers": [
+    "immer"
+   ],
+   "explanation": "Immer vem depois do verbo.",
+   "example": {
+    "text": "Ich trinke immer Wasser.",
+    "translation": "Eu sempre bebo água."
+   },
+   "more": {
+    "text": "Am Sonntag koche ich immer.",
+    "translation": "No domingo eu sempre cozinho."
+   }
+  },
+  {
+   "id": "de-w04-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Am Sonntag ___ ich Fußball. (No domingo eu jogo futebol.)",
+   "answers": [
+    "spiele"
+   ],
+   "explanation": "O verbo fica sempre em segundo lugar.",
+   "example": {
+    "text": "Am Sonntag spiele ich Fußball.",
+    "translation": "No domingo eu jogo futebol."
+   }
+  },
+  {
+   "id": "de-w04-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela nunca come carne.",
+   "instruction": "Escreva em alemão. Use: nie",
+   "answers": [
+    "Sie isst nie Fleisch."
+   ],
+   "explanation": "Essen muda: sie isst.",
+   "example": {
+    "text": "Sie isst nie Fleisch.",
+    "translation": "Ela nunca come carne."
+   },
+   "more": {
+    "text": "Nein, ich koche nie!",
+    "translation": "Não, eu nunca cozinho!"
+   }
+  },
+  {
+   "id": "de-w04-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich spiele jeden Tag Fußball.",
+   "answers": [
+    "Ich spiele jeden Tag Fußball."
+   ],
+   "explanation": "Eu jogo futebol todo dia.",
+   "lang": "de",
+   "example": {
+    "text": "Ich spiele jeden Tag Fußball.",
+    "translation": "Eu jogo futebol todo dia."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Kochst du jeden Tag?",
+     "translation": "Você cozinha todo dia?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Nein, ich koche nie!",
+     "translation": "Não, eu nunca cozinho!"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Am Sonntag koche ich immer.",
+     "translation": "No domingo eu sempre cozinho."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Kann ich am Sonntag kommen?",
+     "translation": "Posso ir no domingo?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w04-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva algo que você sempre, às vezes e nunca faz.",
+  "model": "Ich trinke immer Wasser. Ich koche manchmal. Ich esse nie Fleisch.",
+  "checklist": [
+   "Usei immer",
+   "Usei manchmal",
+   "Usei nie"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/935652"
+}

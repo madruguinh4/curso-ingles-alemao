@@ -1,0 +1,298 @@
+{
+ "id": "de-w08-a6",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "E amanhã?",
+ "objective": "Falar de planos.",
+ "steps": [
+  {
+   "id": "de-w08-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Nós fomos ao mar.”",
+   "tokens": [
+    "Wir",
+    "sind",
+    "ans",
+    "Meer",
+    "gefahren"
+   ],
+   "answer": "Wir sind ans Meer gefahren",
+   "explanation": "Wir sind ans Meer gefahren. = Nós fomos ao mar.",
+   "example": {
+    "text": "Wir sind ans Meer gefahren.",
+    "translation": "Nós fomos ao mar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Morgen fahre ich nach Berlin.",
+   "translation": "Amanhã eu vou para Berlim.",
+   "rule": "Com morgen, o presente já fala do futuro.",
+   "avoid": {
+    "wrong": "Morgen ich fahre nach Berlin.",
+    "right": "Morgen fahre ich nach Berlin."
+   }
+  },
+  {
+   "id": "de-w08-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Morgen ich fahre nach Berlin.",
+    "Morgen fahre ich nach Berlin."
+   ],
+   "answer": 1,
+   "explanation": "Com morgen, o presente já fala do futuro.",
+   "example": {
+    "text": "Morgen fahre ich nach Berlin.",
+    "translation": "Amanhã eu vou para Berlim."
+   },
+   "more": {
+    "text": "Ich fahre nach Berlin.",
+    "translation": "Vou para Berlim."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie will ein Auto kaufen.",
+   "translation": "Ela quer comprar um carro.",
+   "rule": "Will = quer. A ação vai para o fim."
+  },
+  {
+   "id": "de-w08-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela quer comprar um carro.”",
+   "tokens": [
+    "Sie",
+    "will",
+    "ein",
+    "Auto",
+    "kaufen"
+   ],
+   "answer": "Sie will ein Auto kaufen",
+   "explanation": "Will = quer. A ação vai para o fim.",
+   "example": {
+    "text": "Sie will ein Auto kaufen.",
+    "translation": "Ela quer comprar um carro."
+   },
+   "more": {
+    "text": "Ich will Deutsch lernen.",
+    "translation": "Quero aprender alemão."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir arbeiten morgen nicht.",
+   "translation": "Nós não trabalhamos amanhã.",
+   "rule": "Nicht nega a frase e aqui fica no fim."
+  },
+  {
+   "id": "de-w08-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wir arbeiten morgen nicht.”?",
+   "options": [
+    "Você quer aprender alemão?",
+    "Nós não trabalhamos amanhã.",
+    "Espero que a gente se veja em breve."
+   ],
+   "answer": 1,
+   "explanation": "Nicht nega a frase e aqui fica no fim.",
+   "why": [
+    "“Você quer aprender alemão?” se diz “Willst du Deutsch lernen?”.",
+    "",
+    "“Espero que a gente se veja em breve.” se diz “Ich hoffe, wir sehen uns bald.”."
+   ],
+   "example": {
+    "text": "Wir arbeiten morgen nicht.",
+    "translation": "Nós não trabalhamos amanhã."
+   },
+   "more": {
+    "text": "Ich habe nicht gearbeitet.",
+    "translation": "Eu não trabalhei."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Willst du Deutsch lernen?",
+   "translation": "Você quer aprender alemão?",
+   "rule": "Na pergunta, o verbo vem primeiro."
+  },
+  {
+   "id": "de-w08-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você quer aprender alemão?”",
+   "tokens": [
+    "Willst",
+    "du",
+    "Deutsch",
+    "lernen"
+   ],
+   "answer": "Willst du Deutsch lernen",
+   "explanation": "Na pergunta, o verbo vem primeiro.",
+   "example": {
+    "text": "Willst du Deutsch lernen?",
+    "translation": "Você quer aprender alemão?"
+   },
+   "more": {
+    "text": "Toll! Was willst du da machen?",
+    "translation": "Legal! O que você quer fazer lá?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich hoffe, wir sehen uns bald.",
+   "translation": "Espero que a gente se veja em breve.",
+   "rule": "Bald = em breve."
+  },
+  {
+   "id": "de-w08-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich hoffe, wir sehen uns bald.”?",
+   "options": [
+    "Amanhã eu vou para Berlim.",
+    "Espero que a gente se veja em breve.",
+    "Ela quer comprar um carro."
+   ],
+   "answer": 1,
+   "explanation": "Bald = em breve.",
+   "why": [
+    "“Amanhã eu vou para Berlim.” se diz “Morgen fahre ich nach Berlin.”.",
+    "",
+    "“Ela quer comprar um carro.” se diz “Sie will ein Auto kaufen.”."
+   ],
+   "example": {
+    "text": "Ich hoffe, wir sehen uns bald.",
+    "translation": "Espero que a gente se veja em breve."
+   }
+  },
+  {
+   "id": "de-w08-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ du Deutsch lernen? (Você quer aprender alemão?)",
+   "answers": [
+    "Willst"
+   ],
+   "explanation": "Na pergunta, o verbo vem primeiro.",
+   "example": {
+    "text": "Willst du Deutsch lernen?",
+    "translation": "Você quer aprender alemão?"
+   },
+   "more": {
+    "text": "Toll! Was willst du da machen?",
+    "translation": "Legal! O que você quer fazer lá?"
+   }
+  },
+  {
+   "id": "de-w08-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Morgen ___ ich nach Berlin. (Amanhã eu vou para Berlim.)",
+   "answers": [
+    "fahre"
+   ],
+   "explanation": "Com morgen, o presente já fala do futuro.",
+   "example": {
+    "text": "Morgen fahre ich nach Berlin.",
+    "translation": "Amanhã eu vou para Berlim."
+   },
+   "more": {
+    "text": "Ich fahre nach Berlin.",
+    "translation": "Vou para Berlim."
+   }
+  },
+  {
+   "id": "de-w08-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich hoffe, wir sehen uns ___. (Espero que a gente se veja em breve.)",
+   "answers": [
+    "bald"
+   ],
+   "explanation": "Bald = em breve.",
+   "example": {
+    "text": "Ich hoffe, wir sehen uns bald.",
+    "translation": "Espero que a gente se veja em breve."
+   }
+  },
+  {
+   "id": "de-w08-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela quer comprar um carro.",
+   "instruction": "Escreva em alemão. Use: will",
+   "answers": [
+    "Sie will ein Auto kaufen."
+   ],
+   "explanation": "Will = quer. A ação vai para o fim.",
+   "example": {
+    "text": "Sie will ein Auto kaufen.",
+    "translation": "Ela quer comprar um carro."
+   },
+   "more": {
+    "text": "Ich will Deutsch lernen.",
+    "translation": "Quero aprender alemão."
+   }
+  },
+  {
+   "id": "de-w08-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Brauchst du ein Auto?",
+   "answers": [
+    "Brauchst du ein Auto?"
+   ],
+   "explanation": "Você precisa de carro?",
+   "lang": "de",
+   "example": {
+    "text": "Brauchst du ein Auto?",
+    "translation": "Você precisa de carro?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Was machst du morgen?",
+     "translation": "O que você vai fazer amanhã?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ich fahre nach Berlin.",
+     "translation": "Vou para Berlim."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Toll! Was willst du da machen?",
+     "translation": "Legal! O que você quer fazer lá?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ich will Deutsch lernen.",
+     "translation": "Quero aprender alemão."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w08-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 3 planos.",
+  "model": "Morgen arbeite ich nicht. Ich will ein Auto kaufen. Ich will Deutsch lernen.",
+  "checklist": [
+   "Usei morgen",
+   "Usei will",
+   "Pus a ação no fim"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/1674162"
+}

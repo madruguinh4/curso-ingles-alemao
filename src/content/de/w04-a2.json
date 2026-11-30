@@ -1,0 +1,289 @@
+{
+ "id": "de-w04-a2",
+ "weekId": "de-w04",
+ "language": "de",
+ "title": "Que horas são?",
+ "objective": "Perguntar e dizer as horas.",
+ "steps": [
+  {
+   "id": "de-w04-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu gosto de beber chá.”",
+   "tokens": [
+    "Ich",
+    "trinke",
+    "gern",
+    "Tee"
+   ],
+   "answer": "Ich trinke gern Tee",
+   "explanation": "Ich trinke gern Tee. = Eu gosto de beber chá.",
+   "example": {
+    "text": "Ich trinke gern Tee.",
+    "translation": "Eu gosto de beber chá."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wie spät ist es?",
+   "translation": "Que horas são?",
+   "rule": "Pergunta pronta: decore inteira."
+  },
+  {
+   "id": "de-w04-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wie spät ist es?”?",
+   "options": [
+    "São sete horas.",
+    "Que horas são?",
+    "São oito e meia."
+   ],
+   "answer": 1,
+   "explanation": "Pergunta pronta: decore inteira.",
+   "why": [
+    "“São sete horas.” se diz “Es ist sieben Uhr.”.",
+    "",
+    "“São oito e meia.” se diz “Es ist halb neun.”."
+   ],
+   "example": {
+    "text": "Wie spät ist es?",
+    "translation": "Que horas são?"
+   },
+   "more": {
+    "text": "Entschuldigung, wie spät ist es?",
+    "translation": "Com licença, que horas são?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es ist sieben Uhr.",
+   "translation": "São sete horas.",
+   "rule": "Hora cheia: número + Uhr.",
+   "avoid": {
+    "wrong": "Es ist sieben Stunden.",
+    "right": "Es ist sieben Uhr."
+   }
+  },
+  {
+   "id": "de-w04-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Es ist sieben Uhr.",
+    "Es ist sieben Stunden."
+   ],
+   "answer": 0,
+   "explanation": "Hora cheia: número + Uhr.",
+   "example": {
+    "text": "Es ist sieben Uhr.",
+    "translation": "São sete horas."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es ist halb neun.",
+   "translation": "São oito e meia.",
+   "rule": "Cuidado: halb neun é meia hora antes das nove."
+  },
+  {
+   "id": "de-w04-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Es ist halb neun.”?",
+   "options": [
+    "O curso começa às nove.",
+    "A loja abre às dez.",
+    "São oito e meia."
+   ],
+   "answer": 2,
+   "explanation": "Cuidado: halb neun é meia hora antes das nove.",
+   "why": [
+    "“O curso começa às nove.” se diz “Der Kurs beginnt um neun.”.",
+    "“A loja abre às dez.” se diz “Das Geschäft öffnet um zehn.”.",
+    ""
+   ],
+   "example": {
+    "text": "Es ist halb neun.",
+    "translation": "São oito e meia."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Der Kurs beginnt um neun.",
+   "translation": "O curso começa às nove.",
+   "rule": "Às = um."
+  },
+  {
+   "id": "de-w04-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O curso começa às nove.”",
+   "tokens": [
+    "Der",
+    "Kurs",
+    "beginnt",
+    "um",
+    "neun"
+   ],
+   "answer": "Der Kurs beginnt um neun",
+   "explanation": "Às = um.",
+   "example": {
+    "text": "Der Kurs beginnt um neun.",
+    "translation": "O curso começa às nove."
+   },
+   "more": {
+    "text": "Das Geschäft öffnet um zehn.",
+    "translation": "A loja abre às dez."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das Geschäft öffnet um zehn.",
+   "translation": "A loja abre às dez.",
+   "rule": "Com er, sie ou es, o verbo termina em -t."
+  },
+  {
+   "id": "de-w04-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Das Geschäft öffnet um zehn.”?",
+   "options": [
+    "Que horas são?",
+    "São sete horas.",
+    "A loja abre às dez."
+   ],
+   "answer": 2,
+   "explanation": "Com er, sie ou es, o verbo termina em -t.",
+   "why": [
+    "“Que horas são?” se diz “Wie spät ist es?”.",
+    "“São sete horas.” se diz “Es ist sieben Uhr.”.",
+    ""
+   ],
+   "example": {
+    "text": "Das Geschäft öffnet um zehn.",
+    "translation": "A loja abre às dez."
+   }
+  },
+  {
+   "id": "de-w04-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Kurs beginnt ___ neun. (O curso começa às nove.)",
+   "answers": [
+    "um"
+   ],
+   "explanation": "Às = um.",
+   "example": {
+    "text": "Der Kurs beginnt um neun.",
+    "translation": "O curso começa às nove."
+   },
+   "more": {
+    "text": "Das Geschäft öffnet um zehn.",
+    "translation": "A loja abre às dez."
+   }
+  },
+  {
+   "id": "de-w04-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wie ___ ist es? (Que horas são?)",
+   "answers": [
+    "spät"
+   ],
+   "explanation": "Pergunta pronta: decore inteira.",
+   "example": {
+    "text": "Wie spät ist es?",
+    "translation": "Que horas são?"
+   },
+   "more": {
+    "text": "Entschuldigung, wie spät ist es?",
+    "translation": "Com licença, que horas são?"
+   }
+  },
+  {
+   "id": "de-w04-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Geschäft ___ um zehn. (A loja abre às dez.)",
+   "answers": [
+    "öffnet"
+   ],
+   "explanation": "Com er, sie ou es, o verbo termina em -t.",
+   "example": {
+    "text": "Das Geschäft öffnet um zehn.",
+    "translation": "A loja abre às dez."
+   }
+  },
+  {
+   "id": "de-w04-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "São sete horas.",
+   "instruction": "Escreva em alemão. Use: Uhr",
+   "answers": [
+    "Es ist sieben Uhr."
+   ],
+   "explanation": "Hora cheia: número + Uhr.",
+   "example": {
+    "text": "Es ist sieben Uhr.",
+    "translation": "São sete horas."
+   }
+  },
+  {
+   "id": "de-w04-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Es ist fünf Uhr.",
+   "answers": [
+    "Es ist fünf Uhr."
+   ],
+   "explanation": "São cinco horas.",
+   "lang": "de",
+   "example": {
+    "text": "Es ist fünf Uhr.",
+    "translation": "São cinco horas."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Entschuldigung, wie spät ist es?",
+     "translation": "Com licença, que horas são?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Es ist halb neun.",
+     "translation": "São oito e meia."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Oh nein! Mein Kurs beginnt um neun.",
+     "translation": "Ah, não! Meu curso começa às nove."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Kein Problem, du hast Zeit.",
+     "translation": "Sem problema, você tem tempo."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w04-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga que horas são e a hora de um compromisso.",
+  "model": "Es ist sieben Uhr. Mein Kurs beginnt um neun.",
+  "checklist": [
+   "Comecei com Es ist",
+   "Usei um",
+   "Disse as horas em alemão"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/345529"
+}

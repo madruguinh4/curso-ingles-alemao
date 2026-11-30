@@ -22,15 +22,23 @@ export const VocabItemSchema = z
     }
   })
 
-const base = { id: z.string().min(1), skill: SkillSchema, explanation: z.string().min(1) }
+const SampleSchema = z.object({ text: z.string().min(1), translation: z.string().min(1) })
+const base = {
+  id: z.string().min(1), skill: SkillSchema, explanation: z.string().min(1),
+  /** frase certa inteira, mostrada no aviso de erro */
+  example: SampleSchema.optional(),
+  /** outra frase do curso com a mesma palavra */
+  more: SampleSchema.optional(),
+}
 
 export const ExerciseSchema = z.discriminatedUnion('type', [
   z
-    .object({ ...base, type: z.literal('choice'), prompt: z.string().min(1), options: z.array(z.string().min(1)).min(2), answer: z.number().int().nonnegative() })
+    .object({ ...base, type: z.literal('choice'), prompt: z.string().min(1), options: z.array(z.string().min(1)).min(2), why: z.array(z.string()).optional(), answer: z.number().int().nonnegative() })
     .refine((e) => e.answer < e.options.length, { path: ['answer'], message: 'answer fora do intervalo de options' }),
   z.object({ ...base, type: z.literal('gap'), prompt: z.string().includes('___'), answers: z.array(z.string().min(1)).min(1) }),
   z.object({ ...base, type: z.literal('order'), prompt: z.string().min(1), tokens: z.array(z.string().min(1)).min(2), answer: z.string().min(1) }),
   z.object({ ...base, type: z.literal('transform'), prompt: z.string().min(1), instruction: z.string().min(1), answers: z.array(z.string().min(1)).min(1) }),
+  z.object({ ...base, type: z.literal('match'), prompt: z.string().min(1), pairs: z.array(z.object({ term: z.string().min(1), translation: z.string().min(1) })).min(2).max(6) }),
   z.object({ ...base, type: z.literal('dictation'), text: z.string().min(1), answers: z.array(z.string().min(1)).min(1), lang: LanguageSchema }),
   z.object({
     id: z.string().min(1),
@@ -56,23 +64,36 @@ export const LearnStepSchema = z.object({
 
 export const DialogueStepSchema = z.object({ type: z.literal('dialogue'), lines: z.array(DialogueLineSchema).min(2) })
 
-export const StepSchema = z.union([LearnStepSchema, DialogueStepSchema, ExerciseSchema])
+// Leitura: texto frase a frase; tocar numa frase mostra a tradução dela.
+export const ReadingStepSchema = z.object({ type: z.literal('reading'), title: z.string().min(1), sentences: z.array(z.object({ text: z.string().min(1), translation: z.string().min(1) })).min(3) })
+
+// Palavras novas da aula, antes de qualquer frase que as use.
+export const WordsStepSchema = z.object({ type: z.literal('words'), items: z.array(z.object({ term: z.string().min(1), translation: z.string().min(1) })).min(1).max(6) })
+
+export const StepSchema = z.union([LearnStepSchema, WordsStepSchema, DialogueStepSchema, ReadingStepSchema, ExerciseSchema])
+
+/** Exercícios de recuperação (aulas anteriores), antes do primeiro cartão. */
+export const RECALL_ID = /-r\d$/
 
 export const LessonSchema = z
   .object({
-    id: z.string().regex(/^(en|de)-w\d{2}-l\d$/),
+    id: z.string().regex(/^(en|de)-w\d{2}-a\d$/),
     weekId: z.string().regex(/^(en|de)-w\d{2}$/),
     language: LanguageSchema,
     title: z.string().min(1),
     objective: z.string().min(1),
     steps: z.array(StepSchema).min(4),
     production: ExerciseSchema.refine((e) => e.type === 'free', { message: 'production deve ser type free' }),
-    vocabulary: z.array(VocabItemSchema).min(3),
+    // cartões de revisão: ficam na aula de palavras; a de uso não tem
+    vocabulary: z.array(VocabItemSchema),
+    /** origem da frase real usada no ditado */
+    source: z.string().url().optional(),
   })
   .superRefine((l, ctx) => {
     if (!l.id.startsWith(l.weekId + '-')) ctx.addIssue({ code: 'custom', path: ['weekId'], message: 'weekId não bate com id' })
     if (l.language !== l.id.slice(0, 2)) ctx.addIssue({ code: 'custom', path: ['language'], message: 'language não bate com id' })
-    if (l.steps[0]?.type !== 'learn') ctx.addIssue({ code: 'custom', path: ['steps', 0], message: 'a aula começa com um cartão learn' })
+    const first = l.steps.find((s) => !RECALL_ID.test('id' in s ? s.id : ''))
+    if (first?.type !== 'learn' && first?.type !== 'words') ctx.addIssue({ code: 'custom', path: ['steps', 0], message: 'a aula começa com palavras novas ou um cartão learn (depois da recuperação, se houver)' })
     l.steps.forEach((s, i) => {
       if (s.type === 'free') ctx.addIssue({ code: 'custom', path: ['steps', i], message: 'produção livre fica em production' })
     })
@@ -81,14 +102,11 @@ export const LessonSchema = z
 export const WeekSchema = z.object({
   id: z.string().regex(/^(en|de)-w\d{2}$/),
   language: LanguageSchema,
-  number: z.number().int().min(1).max(52),
-  month: z.number().int().min(1).max(12),
+  number: z.number().int().min(1).max(20),
+  month: z.number().int().min(1).max(3),
   level: LevelSchema,
   title: z.string().min(1),
   canDo: z.string().min(1),
-  grammar: z.array(z.string().min(1)).min(1),
-  vocabulary: z.array(z.string().min(1)).min(1),
-  skills: z.array(SkillSchema).min(1),
 })
 
 export function validateLesson(json: unknown, file: string) {

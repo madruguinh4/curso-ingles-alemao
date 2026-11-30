@@ -1,0 +1,349 @@
+{
+ "id": "en-w14-a1",
+ "weekId": "en-w14",
+ "language": "en",
+ "title": "Palavras: No hotel",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w14-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Você já esteve em Paris?”",
+   "tokens": [
+    "Have",
+    "you",
+    "ever",
+    "been",
+    "to",
+    "Paris"
+   ],
+   "answer": "Have you ever been to Paris",
+   "explanation": "Have you ever been to Paris? = Você já esteve em Paris?",
+   "example": {
+    "text": "Have you ever been to Paris?",
+    "translation": "Você já esteve em Paris?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "book",
+     "translation": "reservar"
+    },
+    {
+     "term": "room",
+     "translation": "quarto"
+    },
+    {
+     "term": "included",
+     "translation": "incluído"
+    },
+    {
+     "term": "shower",
+     "translation": "chuveiro"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "book",
+     "translation": "reservar"
+    },
+    {
+     "term": "room",
+     "translation": "quarto"
+    },
+    {
+     "term": "included",
+     "translation": "incluído"
+    },
+    {
+     "term": "shower",
+     "translation": "chuveiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I'd like to book a room.",
+    "translation": "Eu gostaria de reservar um quarto."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "towel",
+     "translation": "toalha"
+    },
+    {
+     "term": "morning",
+     "translation": "manhã"
+    },
+    {
+     "term": "towels",
+     "translation": "toalhas"
+    },
+    {
+     "term": "leaving",
+     "translation": "saindo"
+    },
+    {
+     "term": "our",
+     "translation": "nosso"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "towel",
+     "translation": "toalha"
+    },
+    {
+     "term": "morning",
+     "translation": "manhã"
+    },
+    {
+     "term": "towels",
+     "translation": "toalhas"
+    },
+    {
+     "term": "leaving",
+     "translation": "saindo"
+    },
+    {
+     "term": "our",
+     "translation": "nosso"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Could you change the towels?",
+    "translation": "Poderia trocar as toalhas?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "bad",
+     "translation": "ruim"
+    },
+    {
+     "term": "start",
+     "translation": "começo, começar"
+    },
+    {
+     "term": "summer",
+     "translation": "verão"
+    },
+    {
+     "term": "booked",
+     "translation": "reservou"
+    },
+    {
+     "term": "looked",
+     "translation": "parecia, olhou"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bad",
+     "translation": "ruim"
+    },
+    {
+     "term": "start",
+     "translation": "começo, começar"
+    },
+    {
+     "term": "summer",
+     "translation": "verão"
+    },
+    {
+     "term": "booked",
+     "translation": "reservou"
+    },
+    {
+     "term": "looked",
+     "translation": "parecia, olhou"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w14-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “reservar”?",
+   "options": [
+    "room",
+    "book",
+    "included"
+   ],
+   "answer": 1,
+   "explanation": "book = reservar",
+   "why": [
+    "“room” quer dizer “quarto”.",
+    "",
+    "“included” quer dizer “incluído”."
+   ],
+   "example": {
+    "text": "I'd like to book a room.",
+    "translation": "Eu gostaria de reservar um quarto."
+   }
+  },
+  {
+   "id": "en-w14-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “incluído”?",
+   "options": [
+    "shower",
+    "included",
+    "towel"
+   ],
+   "answer": 1,
+   "explanation": "included = incluído",
+   "why": [
+    "“shower” quer dizer “chuveiro”.",
+    "",
+    "“towel” quer dizer “toalha”."
+   ],
+   "example": {
+    "text": "Is breakfast included?",
+    "translation": "O café da manhã está incluído?"
+   }
+  },
+  {
+   "id": "en-w14-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “toalha”?",
+   "options": [
+    "morning",
+    "book",
+    "towel"
+   ],
+   "answer": 2,
+   "explanation": "towel = toalha",
+   "why": [
+    "“morning” quer dizer “manhã”.",
+    "“book” quer dizer “reservar”.",
+    ""
+   ],
+   "example": {
+    "text": "Could you change the towels?",
+    "translation": "Poderia trocar as toalhas?"
+   }
+  },
+  {
+   "id": "en-w14-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "room",
+   "answers": [
+    "room"
+   ],
+   "explanation": "quarto",
+   "lang": "en",
+   "example": {
+    "text": "I'd like to book a room.",
+    "translation": "Eu gostaria de reservar um quarto."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w14-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "book\nroom\nincluded\nshower\ntowel\nmorning",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w14-a1-v1",
+   "term": "book",
+   "translation": "reservar",
+   "example": "I'd like to book a room.",
+   "exampleTranslation": "Eu gostaria de reservar um quarto."
+  },
+  {
+   "id": "en-w14-a1-v2",
+   "term": "room",
+   "translation": "quarto",
+   "example": "I'd like to book a room.",
+   "exampleTranslation": "Eu gostaria de reservar um quarto."
+  },
+  {
+   "id": "en-w14-a1-v3",
+   "term": "included",
+   "translation": "incluído",
+   "example": "Is breakfast included?",
+   "exampleTranslation": "O café da manhã está incluído?"
+  },
+  {
+   "id": "en-w14-a1-v4",
+   "term": "shower",
+   "translation": "chuveiro",
+   "example": "The shower doesn't work.",
+   "exampleTranslation": "O chuveiro não funciona."
+  },
+  {
+   "id": "en-w14-a1-v5",
+   "term": "towel",
+   "translation": "toalha",
+   "example": "Could you change the towels?",
+   "exampleTranslation": "Poderia trocar as toalhas?"
+  },
+  {
+   "id": "en-w14-a1-v6",
+   "term": "morning",
+   "translation": "manhã",
+   "example": "We're leaving tomorrow morning.",
+   "exampleTranslation": "Vamos embora amanhã de manhã."
+  },
+  {
+   "id": "en-w14-a1-x3",
+   "term": "summer",
+   "translation": "verão",
+   "example": "Last summer I booked a room in a hotel that looked beautiful on the internet.",
+   "exampleTranslation": "No verão passado reservei um quarto em um hotel que parecia lindo na internet."
+  },
+  {
+   "id": "en-w14-a1-x4",
+   "term": "booked",
+   "translation": "reservou",
+   "example": "Last summer I booked a room in a hotel that looked beautiful on the internet.",
+   "exampleTranslation": "No verão passado reservei um quarto em um hotel que parecia lindo na internet."
+  },
+  {
+   "id": "en-w14-a1-x5",
+   "term": "looked",
+   "translation": "parecia, olhou",
+   "example": "Last summer I booked a room in a hotel that looked beautiful on the internet.",
+   "exampleTranslation": "No verão passado reservei um quarto em um hotel que parecia lindo na internet."
+  }
+ ]
+}

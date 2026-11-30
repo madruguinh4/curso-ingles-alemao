@@ -1,0 +1,274 @@
+{
+ "id": "de-w01-a4",
+ "weekId": "de-w01",
+ "language": "de",
+ "title": "De onde você é?",
+ "objective": "Dizer de onde você vem e onde mora.",
+ "steps": [
+  {
+   "id": "de-w01-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu me chamo Lukas.”",
+   "tokens": [
+    "Ich",
+    "heiße",
+    "Lukas"
+   ],
+   "answer": "Ich heiße Lukas",
+   "explanation": "Ich heiße Lukas. = Eu me chamo Lukas.",
+   "example": {
+    "text": "Ich heiße Lukas.",
+    "translation": "Eu me chamo Lukas."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Woher kommst du?",
+   "translation": "De onde você vem?",
+   "rule": "Com du, o verbo termina em -st."
+  },
+  {
+   "id": "de-w01-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Woher kommst du?”?",
+   "options": [
+    "De onde você vem?",
+    "Eu venho do Brasil.",
+    "Eu moro em São Paulo."
+   ],
+   "answer": 0,
+   "explanation": "Com du, o verbo termina em -st.",
+   "why": [
+    "",
+    "“Eu venho do Brasil.” se diz “Ich komme aus Brasilien.”.",
+    "“Eu moro em São Paulo.” se diz “Ich wohne in São Paulo.”."
+   ],
+   "example": {
+    "text": "Woher kommst du?",
+    "translation": "De onde você vem?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich komme aus Brasilien.",
+   "translation": "Eu venho do Brasil.",
+   "rule": "De (país) = aus."
+  },
+  {
+   "id": "de-w01-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu venho do Brasil.”",
+   "tokens": [
+    "Ich",
+    "komme",
+    "aus",
+    "Brasilien"
+   ],
+   "answer": "Ich komme aus Brasilien",
+   "explanation": "De (país) = aus.",
+   "example": {
+    "text": "Ich komme aus Brasilien.",
+    "translation": "Eu venho do Brasil."
+   },
+   "more": {
+    "text": "Er kommt aus Japan.",
+    "translation": "Ele vem do Japão."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich wohne in São Paulo.",
+   "translation": "Eu moro em São Paulo.",
+   "rule": "Com ich, o verbo termina em -e.",
+   "avoid": {
+    "wrong": "Ich wohnen in São Paulo.",
+    "right": "Ich wohne in São Paulo."
+   }
+  },
+  {
+   "id": "de-w01-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich wohne in São Paulo.",
+    "Ich wohnen in São Paulo."
+   ],
+   "answer": 0,
+   "explanation": "Com ich, o verbo termina em -e.",
+   "example": {
+    "text": "Ich wohne in São Paulo.",
+    "translation": "Eu moro em São Paulo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er kommt aus Japan.",
+   "translation": "Ele vem do Japão.",
+   "rule": "Com er (ele), termina em -t."
+  },
+  {
+   "id": "de-w01-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele vem do Japão.”",
+   "tokens": [
+    "Er",
+    "kommt",
+    "aus",
+    "Japan"
+   ],
+   "answer": "Er kommt aus Japan",
+   "explanation": "Com er (ele), termina em -t.",
+   "example": {
+    "text": "Er kommt aus Japan.",
+    "translation": "Ele vem do Japão."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wo wohnst du?",
+   "translation": "Onde você mora?",
+   "rule": "Wo = onde; woher = de onde."
+  },
+  {
+   "id": "de-w01-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wo wohnst du?”?",
+   "options": [
+    "De onde você vem?",
+    "Onde você mora?",
+    "Eu venho do Brasil."
+   ],
+   "answer": 1,
+   "explanation": "Wo = onde; woher = de onde.",
+   "why": [
+    "“De onde você vem?” se diz “Woher kommst du?”.",
+    "",
+    "“Eu venho do Brasil.” se diz “Ich komme aus Brasilien.”."
+   ],
+   "example": {
+    "text": "Wo wohnst du?",
+    "translation": "Onde você mora?"
+   }
+  },
+  {
+   "id": "de-w01-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er ___ aus Japan. (Ele vem do Japão.)",
+   "answers": [
+    "kommt"
+   ],
+   "explanation": "Com er (ele), termina em -t.",
+   "example": {
+    "text": "Er kommt aus Japan.",
+    "translation": "Ele vem do Japão."
+   }
+  },
+  {
+   "id": "de-w01-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Woher ___ du? (De onde você vem?)",
+   "answers": [
+    "kommst"
+   ],
+   "explanation": "Com du, o verbo termina em -st.",
+   "example": {
+    "text": "Woher kommst du?",
+    "translation": "De onde você vem?"
+   }
+  },
+  {
+   "id": "de-w01-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wo ___ du? (Onde você mora?)",
+   "answers": [
+    "wohnst"
+   ],
+   "explanation": "Wo = onde; woher = de onde.",
+   "example": {
+    "text": "Wo wohnst du?",
+    "translation": "Onde você mora?"
+   }
+  },
+  {
+   "id": "de-w01-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu venho do Brasil.",
+   "instruction": "Escreva em alemão. Use: aus",
+   "answers": [
+    "Ich komme aus Brasilien."
+   ],
+   "explanation": "De (país) = aus.",
+   "example": {
+    "text": "Ich komme aus Brasilien.",
+    "translation": "Eu venho do Brasil."
+   },
+   "more": {
+    "text": "Er kommt aus Japan.",
+    "translation": "Ele vem do Japão."
+   }
+  },
+  {
+   "id": "de-w01-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich wohne in São Paulo.",
+   "answers": [
+    "Ich wohne in São Paulo."
+   ],
+   "explanation": "Eu moro em São Paulo.",
+   "lang": "de",
+   "example": {
+    "text": "Ich wohne in São Paulo.",
+    "translation": "Eu moro em São Paulo."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "text": "Woher kommst du?",
+     "translation": "De onde você vem?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ich komme aus Brasilien. Und du?",
+     "translation": "Venho do Brasil. E você?"
+    },
+    {
+     "speaker": "Lukas",
+     "text": "Ich komme aus Deutschland.",
+     "translation": "Venho da Alemanha."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Wo wohnst du?",
+     "translation": "Onde você mora?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w01-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga de onde você vem e onde mora.",
+  "model": "Ich komme aus Brasilien. Ich wohne in São Paulo.",
+  "checklist": [
+   "Disse ich komme aus",
+   "Disse ich wohne in",
+   "Terminei o verbo em -e"
+  ]
+ },
+ "vocabulary": []
+}

@@ -1,0 +1,319 @@
+{
+ "id": "de-w20-a6",
+ "weekId": "de-w20",
+ "language": "de",
+ "title": "Quero reclamar",
+ "objective": "Resolver um problema com firmeza e educação.",
+ "steps": [
+  {
+   "id": "de-w20-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Sou responsável por uma equipe.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "für",
+    "ein",
+    "Team",
+    "verantwortlich"
+   ],
+   "answer": "Ich bin für ein Team verantwortlich",
+   "explanation": "Ich bin für ein Team verantwortlich. = Sou responsável por uma equipe.",
+   "example": {
+    "text": "Ich bin für ein Team verantwortlich.",
+    "translation": "Sou responsável por uma equipe."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich möchte eine Beschwerde einreichen.",
+   "translation": "Gostaria de apresentar uma reclamação.",
+   "rule": "Formal: eine Beschwerde einreichen."
+  },
+  {
+   "id": "de-w20-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich möchte eine Beschwerde einreichen.”?",
+   "options": [
+    "O produto que pedi está quebrado.",
+    "Me disseram que chegaria na segunda.",
+    "Gostaria de apresentar uma reclamação."
+   ],
+   "answer": 2,
+   "explanation": "Formal: eine Beschwerde einreichen.",
+   "why": [
+    "“O produto que pedi está quebrado.” se diz “Das Produkt, das ich bestellt habe, ist kaputt.”.",
+    "“Me disseram que chegaria na segunda.” se diz “Mir wurde gesagt, dass es am Montag kommt.”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich möchte eine Beschwerde einreichen.",
+    "translation": "Gostaria de apresentar uma reclamação."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das Produkt, das ich bestellt habe, ist kaputt.",
+   "translation": "O produto que pedi está quebrado.",
+   "rule": "Depois de \"das\", verbo no fim.",
+   "avoid": {
+    "wrong": "das ich habe bestellt",
+    "right": "das ich bestellt habe"
+   }
+  },
+  {
+   "id": "de-w20-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "das ich habe bestellt",
+    "das ich bestellt habe"
+   ],
+   "answer": 1,
+   "explanation": "Depois de \"das\", verbo no fim.",
+   "example": {
+    "text": "Das Produkt, das ich bestellt habe, ist kaputt.",
+    "translation": "O produto que pedi está quebrado."
+   },
+   "more": {
+    "text": "Ich habe fünf Jahre Erfahrung.",
+    "translation": "Tenho cinco anos de experiência."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Mir wurde gesagt, dass es am Montag kommt.",
+   "translation": "Me disseram que chegaria na segunda.",
+   "rule": "Mir wurde gesagt = me disseram."
+  },
+  {
+   "id": "de-w20-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Mir wurde gesagt, dass es am Montag kommt.”?",
+   "options": [
+    "Gostaria do meu dinheiro de volta.",
+    "Caso não haja solução, ligo para o chefe.",
+    "Me disseram que chegaria na segunda."
+   ],
+   "answer": 2,
+   "explanation": "Mir wurde gesagt = me disseram.",
+   "why": [
+    "“Gostaria do meu dinheiro de volta.” se diz “Ich hätte gern mein Geld zurück.”.",
+    "“Caso não haja solução, ligo para o chefe.” se diz “Falls es keine Lösung gibt, rufe ich den Chef an.”.",
+    ""
+   ],
+   "example": {
+    "text": "Mir wurde gesagt, dass es am Montag kommt.",
+    "translation": "Me disseram que chegaria na segunda."
+   },
+   "more": {
+    "text": "Der Arzt hat gesagt, ich soll mehr schlafen.",
+    "translation": "O médico disse para eu dormir mais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich hätte gern mein Geld zurück.",
+   "translation": "Gostaria do meu dinheiro de volta.",
+   "rule": "Zurück = de volta."
+  },
+  {
+   "id": "de-w20-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Gostaria do meu dinheiro de volta.”",
+   "tokens": [
+    "Ich",
+    "hätte",
+    "gern",
+    "mein",
+    "Geld",
+    "zurück"
+   ],
+   "answer": "Ich hätte gern mein Geld zurück",
+   "explanation": "Zurück = de volta.",
+   "example": {
+    "text": "Ich hätte gern mein Geld zurück.",
+    "translation": "Gostaria do meu dinheiro de volta."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Falls es keine Lösung gibt, rufe ich den Chef an.",
+   "translation": "Caso não haja solução, ligo para o chefe.",
+   "rule": "Falls = caso."
+  },
+  {
+   "id": "de-w20-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Falls es keine Lösung gibt, rufe ich den Chef an.”?",
+   "options": [
+    "Gostaria de apresentar uma reclamação.",
+    "O produto que pedi está quebrado.",
+    "Caso não haja solução, ligo para o chefe."
+   ],
+   "answer": 2,
+   "explanation": "Falls = caso.",
+   "why": [
+    "“Gostaria de apresentar uma reclamação.” se diz “Ich möchte eine Beschwerde einreichen.”.",
+    "“O produto que pedi está quebrado.” se diz “Das Produkt, das ich bestellt habe, ist kaputt.”.",
+    ""
+   ],
+   "example": {
+    "text": "Falls es keine Lösung gibt, rufe ich den Chef an.",
+    "translation": "Caso não haja solução, ligo para o chefe."
+   }
+  },
+  {
+   "id": "de-w20-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich hätte gern mein Geld ___. (Gostaria do meu dinheiro de volta.)",
+   "answers": [
+    "zurück"
+   ],
+   "explanation": "Zurück = de volta.",
+   "example": {
+    "text": "Ich hätte gern mein Geld zurück.",
+    "translation": "Gostaria do meu dinheiro de volta."
+   }
+  },
+  {
+   "id": "de-w20-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich möchte eine ___ einreichen. (Gostaria de apresentar uma reclamação.)",
+   "answers": [
+    "Beschwerde"
+   ],
+   "explanation": "Formal: eine Beschwerde einreichen.",
+   "example": {
+    "text": "Ich möchte eine Beschwerde einreichen.",
+    "translation": "Gostaria de apresentar uma reclamação."
+   }
+  },
+  {
+   "id": "de-w20-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Falls es keine ___ gibt, rufe ich den Chef an. (Caso não haja solução, ligo para o chefe.)",
+   "answers": [
+    "Lösung"
+   ],
+   "explanation": "Falls = caso.",
+   "example": {
+    "text": "Falls es keine Lösung gibt, rufe ich den Chef an.",
+    "translation": "Caso não haja solução, ligo para o chefe."
+   }
+  },
+  {
+   "id": "de-w20-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "O produto que pedi está quebrado.",
+   "instruction": "Escreva em alemão. Use: habe",
+   "answers": [
+    "Das Produkt, das ich bestellt habe, ist kaputt."
+   ],
+   "explanation": "Depois de \"das\", verbo no fim.",
+   "example": {
+    "text": "Das Produkt, das ich bestellt habe, ist kaputt.",
+    "translation": "O produto que pedi está quebrado."
+   },
+   "more": {
+    "text": "Ich habe fünf Jahre Erfahrung.",
+    "translation": "Tenho cinco anos de experiência."
+   }
+  },
+  {
+   "id": "de-w20-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Mir wurde gesagt, dass es am Montag kommt.",
+   "answers": [
+    "Mir wurde gesagt, dass es am Montag kommt."
+   ],
+   "explanation": "Me disseram que chegaria na segunda.",
+   "lang": "de",
+   "example": {
+    "text": "Mir wurde gesagt, dass es am Montag kommt.",
+    "translation": "Me disseram que chegaria na segunda."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Ein Brief, der geholfen hat",
+   "sentences": [
+    {
+     "text": "Sehr geehrte Damen und Herren, ich schreibe Ihnen wegen einer Lampe, die ich am 3. März bestellt habe.",
+     "translation": "Prezados, escrevo por causa de uma luminária que pedi em 3 de março."
+    },
+    {
+     "text": "Mir wurde gesagt, dass sie in einer Woche geliefert wird.",
+     "translation": "Disseram que seria entregue em uma semana."
+    },
+    {
+     "text": "Sie kam einen Monat später und war kaputt.",
+     "translation": "Chegou um mês depois e estava quebrada."
+    },
+    {
+     "text": "Ich habe zweimal angerufen, und man hat mir versprochen, dass ich mein Geld zurückbekomme.",
+     "translation": "Liguei duas vezes e me prometeram o dinheiro de volta."
+    },
+    {
+     "text": "Bis heute habe ich nichts erhalten.",
+     "translation": "Até hoje não recebi nada."
+    },
+    {
+     "text": "Obwohl ich seit zehn Jahren Kunde bin, werde ich woanders einkaufen, falls es keine Lösung gibt.",
+     "translation": "Embora eu seja cliente há dez anos, vou comprar em outro lugar caso não haja solução."
+    },
+    {
+     "text": "Mit freundlichen Grüßen Paul Reiter",
+     "translation": "Atenciosamente, Paul Reiter"
+    }
+   ]
+  },
+  {
+   "id": "de-w20-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Paul ainda espera receber?",
+   "options": [
+    "O dinheiro de volta",
+    "Uma luminária nova",
+    "Um telefonema do chefe"
+   ],
+   "answer": 0,
+   "explanation": "O dinheiro de volta.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Ich habe zweimal angerufen, und man hat mir versprochen, dass ich mein Geld zurückbekomme.",
+    "translation": "Liguei duas vezes e me prometeram o dinheiro de volta."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w20-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva uma reclamação formal de 5 frases.",
+  "model": "Sehr geehrte Damen und Herren, ich möchte eine Beschwerde einreichen. Das Handy, das ich bestellt habe, ist kaputt. Mir wurde gesagt, dass es neu ist. Ich hätte gern mein Geld zurück. Ich würde mich über eine Antwort freuen. Mit freundlichen Grüßen Ana Lima",
+  "checklist": [
+   "Expliquei o problema",
+   "Usei Mir wurde gesagt",
+   "Pedi o dinheiro",
+   "Comecei e terminei de modo formal"
+  ]
+ },
+ "vocabulary": []
+}

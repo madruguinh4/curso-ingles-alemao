@@ -1,0 +1,305 @@
+{
+ "id": "de-w16-a2",
+ "weekId": "de-w16",
+ "language": "de",
+ "title": "Eu faria",
+ "objective": "Imaginar algo irreal agora.",
+ "steps": [
+  {
+   "id": "de-w16-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Sempre que chovia, nós líamos.”",
+   "tokens": [
+    "Immer",
+    "wenn",
+    "es",
+    "regnete",
+    "lasen",
+    "wir"
+   ],
+   "answer": "Immer wenn es regnete lasen wir",
+   "explanation": "Immer wenn es regnete, lasen wir. = Sempre que chovia, nós líamos.",
+   "example": {
+    "text": "Immer wenn es regnete, lasen wir.",
+    "translation": "Sempre que chovia, nós líamos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich würde gern mehr reisen.",
+   "translation": "Eu gostaria de viajar mais.",
+   "rule": "Faria = würde + ação no fim."
+  },
+  {
+   "id": "de-w16-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich würde gern mehr reisen.”?",
+   "options": [
+    "Se eu tivesse tempo, viajaria.",
+    "Eu gostaria de viajar mais.",
+    "Se eu fosse rico, compraria um barco."
+   ],
+   "answer": 1,
+   "explanation": "Faria = würde + ação no fim.",
+   "why": [
+    "“Se eu tivesse tempo, viajaria.” se diz “Wenn ich Zeit hätte, würde ich reisen.”.",
+    "",
+    "“Se eu fosse rico, compraria um barco.” se diz “Wenn ich reich wäre, würde ich ein Boot kaufen.”."
+   ],
+   "example": {
+    "text": "Ich würde gern mehr reisen.",
+    "translation": "Eu gostaria de viajar mais."
+   },
+   "more": {
+    "text": "Wenn ich Zeit hätte, würde ich reisen.",
+    "translation": "Se eu tivesse tempo, viajaria."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wenn ich Zeit hätte, würde ich reisen.",
+   "translation": "Se eu tivesse tempo, viajaria.",
+   "rule": "Se eu tivesse = wenn ich… hätte.",
+   "avoid": {
+    "wrong": "Wenn ich Zeit würde haben",
+    "right": "Wenn ich Zeit hätte"
+   }
+  },
+  {
+   "id": "de-w16-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Wenn ich Zeit würde haben",
+    "Wenn ich Zeit hätte"
+   ],
+   "answer": 1,
+   "explanation": "Se eu tivesse = wenn ich… hätte.",
+   "example": {
+    "text": "Wenn ich Zeit hätte, würde ich reisen.",
+    "translation": "Se eu tivesse tempo, viajaria."
+   },
+   "more": {
+    "text": "Ich hätte gern ein anderes Zimmer.",
+    "translation": "Eu gostaria de outro quarto."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wenn ich reich wäre, würde ich ein Boot kaufen.",
+   "translation": "Se eu fosse rico, compraria um barco.",
+   "rule": "Se eu fosse = wenn ich… wäre."
+  },
+  {
+   "id": "de-w16-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wenn ich reich wäre, würde ich ein Boot kaufen.”?",
+   "options": [
+    "O que você faria?",
+    "Se eu fosse rico, compraria um barco.",
+    "No seu lugar, eu esperaria."
+   ],
+   "answer": 1,
+   "explanation": "Se eu fosse = wenn ich… wäre.",
+   "why": [
+    "“O que você faria?” se diz “Was würdest du tun?”.",
+    "",
+    "“No seu lugar, eu esperaria.” se diz “An deiner Stelle würde ich warten.”."
+   ],
+   "example": {
+    "text": "Wenn ich reich wäre, würde ich ein Boot kaufen.",
+    "translation": "Se eu fosse rico, compraria um barco."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Was würdest du tun?",
+   "translation": "O que você faria?",
+   "rule": "Würdest du = você faria."
+  },
+  {
+   "id": "de-w16-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que você faria?”",
+   "tokens": [
+    "Was",
+    "würdest",
+    "du",
+    "tun"
+   ],
+   "answer": "Was würdest du tun",
+   "explanation": "Würdest du = você faria.",
+   "example": {
+    "text": "Was würdest du tun?",
+    "translation": "O que você faria?"
+   },
+   "more": {
+    "text": "Was würdest du tun, wenn du reich wärst?",
+    "translation": "O que você faria se fosse rico?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "An deiner Stelle würde ich warten.",
+   "translation": "No seu lugar, eu esperaria.",
+   "rule": "Ótimo para aconselhar."
+  },
+  {
+   "id": "de-w16-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “An deiner Stelle würde ich warten.”?",
+   "options": [
+    "Eu gostaria de viajar mais.",
+    "No seu lugar, eu esperaria.",
+    "Se eu tivesse tempo, viajaria."
+   ],
+   "answer": 1,
+   "explanation": "Ótimo para aconselhar.",
+   "why": [
+    "“Eu gostaria de viajar mais.” se diz “Ich würde gern mehr reisen.”.",
+    "",
+    "“Se eu tivesse tempo, viajaria.” se diz “Wenn ich Zeit hätte, würde ich reisen.”."
+   ],
+   "example": {
+    "text": "An deiner Stelle würde ich warten.",
+    "translation": "No seu lugar, eu esperaria."
+   },
+   "more": {
+    "text": "An deiner Stelle würde ich reisen!",
+    "translation": "No seu lugar eu viajaria!"
+   }
+  },
+  {
+   "id": "de-w16-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Was ___ du tun? (O que você faria?)",
+   "answers": [
+    "würdest"
+   ],
+   "explanation": "Würdest du = você faria.",
+   "example": {
+    "text": "Was würdest du tun?",
+    "translation": "O que você faria?"
+   },
+   "more": {
+    "text": "Was würdest du tun, wenn du reich wärst?",
+    "translation": "O que você faria se fosse rico?"
+   }
+  },
+  {
+   "id": "de-w16-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich würde gern mehr ___. (Eu gostaria de viajar mais.)",
+   "answers": [
+    "reisen"
+   ],
+   "explanation": "Faria = würde + ação no fim.",
+   "example": {
+    "text": "Ich würde gern mehr reisen.",
+    "translation": "Eu gostaria de viajar mais."
+   },
+   "more": {
+    "text": "Wenn ich Zeit hätte, würde ich reisen.",
+    "translation": "Se eu tivesse tempo, viajaria."
+   }
+  },
+  {
+   "id": "de-w16-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "An deiner ___ würde ich warten. (No seu lugar, eu esperaria.)",
+   "answers": [
+    "Stelle"
+   ],
+   "explanation": "Ótimo para aconselhar.",
+   "example": {
+    "text": "An deiner Stelle würde ich warten.",
+    "translation": "No seu lugar, eu esperaria."
+   },
+   "more": {
+    "text": "An deiner Stelle würde ich reisen!",
+    "translation": "No seu lugar eu viajaria!"
+   }
+  },
+  {
+   "id": "de-w16-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Se eu tivesse tempo, viajaria.",
+   "instruction": "Escreva em alemão. Use: hätte",
+   "answers": [
+    "Wenn ich Zeit hätte, würde ich reisen."
+   ],
+   "explanation": "Se eu tivesse = wenn ich… hätte.",
+   "example": {
+    "text": "Wenn ich Zeit hätte, würde ich reisen.",
+    "translation": "Se eu tivesse tempo, viajaria."
+   },
+   "more": {
+    "text": "Ich hätte gern ein anderes Zimmer.",
+    "translation": "Eu gostaria de outro quarto."
+   }
+  },
+  {
+   "id": "de-w16-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wenn ich reich wäre, würde ich ein Boot kaufen.",
+   "answers": [
+    "Wenn ich reich wäre, würde ich ein Boot kaufen."
+   ],
+   "explanation": "Se eu fosse rico, compraria um barco.",
+   "lang": "de",
+   "example": {
+    "text": "Wenn ich reich wäre, würde ich ein Boot kaufen.",
+    "translation": "Se eu fosse rico, compraria um barco."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Was würdest du tun, wenn du reich wärst?",
+     "translation": "O que você faria se fosse rico?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ich würde nicht mehr arbeiten.",
+     "translation": "Não trabalharia mais."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Echt? Ich würde weiterarbeiten.",
+     "translation": "Sério? Eu continuaria trabalhando."
+    },
+    {
+     "speaker": "Tom",
+     "text": "An deiner Stelle würde ich reisen!",
+     "translation": "No seu lugar eu viajaria!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w16-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 3 coisas que faria se fosse rico.",
+  "model": "Wenn ich reich wäre, würde ich reisen. Ich würde ein Boot kaufen. Ich würde meiner Familie helfen.",
+  "checklist": [
+   "Usei wäre",
+   "Usei würde",
+   "Pus a ação no fim"
+  ]
+ },
+ "vocabulary": []
+}

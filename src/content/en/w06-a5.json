@@ -1,0 +1,278 @@
+{
+ "id": "en-w06-a5",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "Palavras: De ônibus ou de trem?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w06-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu sempre bebo água.”",
+   "tokens": [
+    "I",
+    "always",
+    "drink",
+    "water"
+   ],
+   "answer": "I always drink water",
+   "explanation": "I always drink water. = Eu sempre bebo água.",
+   "example": {
+    "text": "I always drink water.",
+    "translation": "Eu sempre bebo água."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ticket",
+     "translation": "passagem, bilhete"
+    },
+    {
+     "term": "train",
+     "translation": "trem"
+    },
+    {
+     "term": "leave",
+     "translation": "sair, partir"
+    },
+    {
+     "term": "which",
+     "translation": "qual"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ticket",
+     "translation": "passagem, bilhete"
+    },
+    {
+     "term": "train",
+     "translation": "trem"
+    },
+    {
+     "term": "leave",
+     "translation": "sair, partir"
+    },
+    {
+     "term": "which",
+     "translation": "qual"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "A ticket to London, please.",
+    "translation": "Uma passagem para Londres, por favor."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "platform",
+     "translation": "plataforma"
+    },
+    {
+     "term": "late",
+     "translation": "atrasado(a)"
+    },
+    {
+     "term": "need",
+     "translation": "precisar"
+    },
+    {
+     "term": "change trains",
+     "translation": "trocar de trem"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "platform",
+     "translation": "plataforma"
+    },
+    {
+     "term": "late",
+     "translation": "atrasado(a)"
+    },
+    {
+     "term": "need",
+     "translation": "precisar"
+    },
+    {
+     "term": "change trains",
+     "translation": "trocar de trem"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Which platform is it?",
+    "translation": "Qual é a plataforma?"
+   }
+  },
+  {
+   "id": "en-w06-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “passagem, bilhete”?",
+   "options": [
+    "train",
+    "ticket",
+    "leave"
+   ],
+   "answer": 1,
+   "explanation": "ticket = passagem, bilhete",
+   "why": [
+    "“train” quer dizer “trem”.",
+    "",
+    "“leave” quer dizer “sair, partir”."
+   ],
+   "example": {
+    "text": "A ticket to London, please.",
+    "translation": "Uma passagem para Londres, por favor."
+   }
+  },
+  {
+   "id": "en-w06-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “sair, partir”?",
+   "options": [
+    "which",
+    "leave",
+    "platform"
+   ],
+   "answer": 1,
+   "explanation": "leave = sair, partir",
+   "why": [
+    "“which” quer dizer “qual”.",
+    "",
+    "“platform” quer dizer “plataforma”."
+   ],
+   "example": {
+    "text": "What time does the train leave?",
+    "translation": "A que horas o trem sai?"
+   }
+  },
+  {
+   "id": "en-w06-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “plataforma”?",
+   "options": [
+    "late",
+    "platform",
+    "need"
+   ],
+   "answer": 1,
+   "explanation": "platform = plataforma",
+   "why": [
+    "“late” quer dizer “atrasado(a)”.",
+    "",
+    "“need” quer dizer “precisar”."
+   ],
+   "example": {
+    "text": "Which platform is it?",
+    "translation": "Qual é a plataforma?"
+   }
+  },
+  {
+   "id": "en-w06-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "train",
+   "answers": [
+    "train"
+   ],
+   "explanation": "trem",
+   "lang": "en",
+   "example": {
+    "text": "What time does the train leave?",
+    "translation": "A que horas o trem sai?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w06-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "ticket\ntrain\nleave\nwhich\nplatform\nlate\nneed\nchange trains",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w06-a5-v1",
+   "term": "ticket",
+   "translation": "passagem, bilhete",
+   "example": "A ticket to London, please.",
+   "exampleTranslation": "Uma passagem para Londres, por favor."
+  },
+  {
+   "id": "en-w06-a5-v2",
+   "term": "train",
+   "translation": "trem",
+   "example": "What time does the train leave?",
+   "exampleTranslation": "A que horas o trem sai?"
+  },
+  {
+   "id": "en-w06-a5-v3",
+   "term": "leave",
+   "translation": "sair, partir",
+   "example": "What time does the train leave?",
+   "exampleTranslation": "A que horas o trem sai?"
+  },
+  {
+   "id": "en-w06-a5-v4",
+   "term": "which",
+   "translation": "qual",
+   "example": "Which platform is it?",
+   "exampleTranslation": "Qual é a plataforma?"
+  },
+  {
+   "id": "en-w06-a5-v5",
+   "term": "platform",
+   "translation": "plataforma",
+   "example": "Which platform is it?",
+   "exampleTranslation": "Qual é a plataforma?"
+  },
+  {
+   "id": "en-w06-a5-v6",
+   "term": "late",
+   "translation": "atrasado(a)",
+   "example": "The bus is late.",
+   "exampleTranslation": "O ônibus está atrasado."
+  },
+  {
+   "id": "en-w06-a5-v7",
+   "term": "need",
+   "translation": "precisar",
+   "example": "We need to change trains.",
+   "exampleTranslation": "Precisamos trocar de trem."
+  },
+  {
+   "id": "en-w06-a5-v8",
+   "term": "change trains",
+   "translation": "trocar de trem",
+   "example": "We need to change trains.",
+   "exampleTranslation": "Precisamos trocar de trem."
+  }
+ ]
+}

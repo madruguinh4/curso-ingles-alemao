@@ -54,7 +54,7 @@ describe('validateLesson', () => {
     expect(() => validateLesson({ ...lesson, weekId: 'en-w02' }, 'f')).toThrow(/weekId/)
   })
   it('accepts a minimal valid lesson', () => {
-    expect(validateLesson(minimalLesson(), 'f').id).toBe('en-w01-l1')
+    expect(validateLesson(minimalLesson(), 'f').id).toBe('en-w01-a1')
   })
   it('rejects a lesson that starts with an exercise or has free production among the steps', () => {
     const lesson = minimalLesson()
@@ -66,7 +66,7 @@ describe('validateLesson', () => {
 function minimalLesson() {
   const ex = (id: string) => ({ id, type: 'choice', skill: 'reading', prompt: 'Q?', options: ['a', 'b'], answer: 0, explanation: 'a' })
   return {
-    id: 'en-w01-l1', weekId: 'en-w01', language: 'en', title: 'T', objective: 'O',
+    id: 'en-w01-a1', weekId: 'en-w01', language: 'en', title: 'T', objective: 'O',
     steps: [
       { type: 'learn', text: "I'm Ana.", translation: 'Eu sou a Ana.', rule: "Eu sou = I'm", avoid: { wrong: 'I Ana.', right: "I'm Ana." } },
       ex('e1'),

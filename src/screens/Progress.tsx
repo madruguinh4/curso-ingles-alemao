@@ -2,6 +2,7 @@ import { useParams, Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Award, Headphones, BookOpenText, PencilLine, Mic } from 'lucide-react'
 import { db } from '../lib/db'
+import { currentCompletions } from '../lib/course'
 import { skillScores, demonstratedObjectives, needsReview, completedCount, skippedCount } from '../lib/progress'
 import { lessonsFor, lessonsForWeek, contentStats } from '../lib/content'
 import { weeksFor, TOTAL_WEEKS } from '../content/curriculum'
@@ -19,7 +20,7 @@ export function Progress() {
   const { enrollment: e, loading } = useActiveEnrollment(enrollmentId)
   const eid = e?.id ?? -1
   const attempts = useLiveQuery(() => db.attempts.where('enrollmentId').equals(eid).toArray(), [eid])
-  const completions = useLiveQuery(() => db.completions.where('enrollmentId').equals(eid).toArray(), [eid])
+  const completions = useLiveQuery(() => currentCompletions(eid), [eid])
   const errors = useLiveQuery(() => db.errors.where('enrollmentId').equals(eid).toArray(), [eid])
   const days = useLiveQuery(() => db.studyDays.where('enrollmentId').equals(eid).toArray(), [eid])
   if (loading || !e || !attempts || !completions || !errors || !days) return <Spinner />
@@ -38,7 +39,7 @@ export function Progress() {
         <Card>
           <h2 className="font-bold mb-2">Conteúdo concluído</h2>
           <ProgressBar value={stats.lessons ? done / stats.lessons : 0} label={`${done} de ${stats.lessons} aulas existentes`} />
-          <p className="text-sm muted">{stats.weeksWithLessons} de {TOTAL_WEEKS} semanas têm aulas prontas.{skippedCount(completions) ? ` ${skippedCount(completions)} aula(s) marcada(s) como “já sei” — não contam como concluídas.` : ''}</p>
+          <p className="text-sm muted">{TOTAL_WEEKS} unidades.{skippedCount(completions) ? ` ${skippedCount(completions)} aula(s) marcada(s) como “já sei” — não contam como concluídas.` : ''}</p>
         </Card>
 
         <StudyCalendar stats={studyStats(days.map((d) => d.date), todayISO())} />
@@ -82,9 +83,9 @@ export function Progress() {
         <Card>
           <h2 className="font-bold mb-2 flex items-center gap-2"><Award size={18} /> Objetivos demonstrados</h2>
           {objectives.length ? (
-            <ul className="grid gap-1">{objectives.map((w) => <li key={w.id}>✔ <b>Semana {w.number}:</b> {w.canDo}</li>)}</ul>
+            <ul className="grid gap-1">{objectives.map((w) => <li key={w.id}>✔ <b>Unidade {w.number}:</b> {w.canDo}</li>)}</ul>
           ) : (
-            <p className="muted text-sm">Um objetivo conta como demonstrado quando todas as aulas da semana estão concluídas, com a produção feita e pelo menos 70% de acerto.</p>
+            <p className="muted text-sm">Um objetivo conta como demonstrado quando todas as aulas da unidade estão concluídas, com a produção feita e pelo menos 70% de acerto.</p>
           )}
         </Card>
 

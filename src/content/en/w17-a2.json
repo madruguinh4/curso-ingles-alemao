@@ -1,0 +1,290 @@
+{
+ "id": "en-w17-a2",
+ "weekId": "en-w17",
+ "language": "en",
+ "title": "Feito no Brasil",
+ "objective": "Falar do que é feito.",
+ "steps": [
+  {
+   "id": "en-w17-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Você deveria ter me contado.”",
+   "tokens": [
+    "You",
+    "should",
+    "have",
+    "told",
+    "me"
+   ],
+   "answer": "You should have told me",
+   "explanation": "You should have told me. = Você deveria ter me contado.",
+   "example": {
+    "text": "You should have told me.",
+    "translation": "Você deveria ter me contado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Coffee is grown in Brazil.",
+   "translation": "O café é cultivado no Brasil.",
+   "rule": "É feito = is + made, grown, sold…"
+  },
+  {
+   "id": "en-w17-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Coffee is grown in Brazil.”?",
+   "options": [
+    "Estes celulares são feitos na China.",
+    "Fala-se inglês aqui.",
+    "O café é cultivado no Brasil."
+   ],
+   "answer": 2,
+   "explanation": "É feito = is + made, grown, sold…",
+   "why": [
+    "“Estes celulares são feitos na China.” se diz “These phones are made in China.”.",
+    "“Fala-se inglês aqui.” se diz “English is spoken here.”.",
+    ""
+   ],
+   "example": {
+    "text": "Coffee is grown in Brazil.",
+    "translation": "O café é cultivado no Brasil."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "These phones are made in China.",
+   "translation": "Estes celulares são feitos na China.",
+   "rule": "Vários: are.",
+   "avoid": {
+    "wrong": "These phones is made",
+    "right": "These phones are made"
+   }
+  },
+  {
+   "id": "en-w17-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "These phones are made",
+    "These phones is made"
+   ],
+   "answer": 0,
+   "explanation": "Vários: are.",
+   "example": {
+    "text": "These phones are made in China.",
+    "translation": "Estes celulares são feitos na China."
+   },
+   "more": {
+    "text": "How is cheese made?",
+    "translation": "Como se faz queijo?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "English is spoken here.",
+   "translation": "Fala-se inglês aqui.",
+   "rule": "Ótimo quando não importa quem faz."
+  },
+  {
+   "id": "en-w17-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “English is spoken here.”?",
+   "options": [
+    "As lixeiras são esvaziadas todo dia.",
+    "Como se faz queijo?",
+    "Fala-se inglês aqui."
+   ],
+   "answer": 2,
+   "explanation": "Ótimo quando não importa quem faz.",
+   "why": [
+    "“As lixeiras são esvaziadas todo dia.” se diz “The bins are emptied every day.”.",
+    "“Como se faz queijo?” se diz “How is cheese made?”.",
+    ""
+   ],
+   "example": {
+    "text": "English is spoken here.",
+    "translation": "Fala-se inglês aqui."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The bins are emptied every day.",
+   "translation": "As lixeiras são esvaziadas todo dia.",
+   "rule": "Empty vira emptied."
+  },
+  {
+   "id": "en-w17-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “As lixeiras são esvaziadas todo dia.”",
+   "tokens": [
+    "The",
+    "bins",
+    "are",
+    "emptied",
+    "every",
+    "day"
+   ],
+   "answer": "The bins are emptied every day",
+   "explanation": "Empty vira emptied.",
+   "example": {
+    "text": "The bins are emptied every day.",
+    "translation": "As lixeiras são esvaziadas todo dia."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "How is cheese made?",
+   "translation": "Como se faz queijo?",
+   "rule": "Pergunta: how is… made?"
+  },
+  {
+   "id": "en-w17-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “How is cheese made?”?",
+   "options": [
+    "Como se faz queijo?",
+    "O café é cultivado no Brasil.",
+    "Estes celulares são feitos na China."
+   ],
+   "answer": 0,
+   "explanation": "Pergunta: how is… made?",
+   "why": [
+    "",
+    "“O café é cultivado no Brasil.” se diz “Coffee is grown in Brazil.”.",
+    "“Estes celulares são feitos na China.” se diz “These phones are made in China.”."
+   ],
+   "example": {
+    "text": "How is cheese made?",
+    "translation": "Como se faz queijo?"
+   },
+   "more": {
+    "text": "These phones are made in China.",
+    "translation": "Estes celulares são feitos na China."
+   }
+  },
+  {
+   "id": "en-w17-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The bins are ___ every day. (As lixeiras são esvaziadas todo dia.)",
+   "answers": [
+    "emptied"
+   ],
+   "explanation": "Empty vira emptied.",
+   "example": {
+    "text": "The bins are emptied every day.",
+    "translation": "As lixeiras são esvaziadas todo dia."
+   }
+  },
+  {
+   "id": "en-w17-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Coffee is ___ in Brazil. (O café é cultivado no Brasil.)",
+   "answers": [
+    "grown"
+   ],
+   "explanation": "É feito = is + made, grown, sold…",
+   "example": {
+    "text": "Coffee is grown in Brazil.",
+    "translation": "O café é cultivado no Brasil."
+   }
+  },
+  {
+   "id": "en-w17-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How is cheese ___? (Como se faz queijo?)",
+   "answers": [
+    "made"
+   ],
+   "explanation": "Pergunta: how is… made?",
+   "example": {
+    "text": "How is cheese made?",
+    "translation": "Como se faz queijo?"
+   },
+   "more": {
+    "text": "These phones are made in China.",
+    "translation": "Estes celulares são feitos na China."
+   }
+  },
+  {
+   "id": "en-w17-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Estes celulares são feitos na China.",
+   "instruction": "Escreva em inglês. Use: made",
+   "answers": [
+    "These phones are made in China."
+   ],
+   "explanation": "Vários: are.",
+   "example": {
+    "text": "These phones are made in China.",
+    "translation": "Estes celulares são feitos na China."
+   },
+   "more": {
+    "text": "How is cheese made?",
+    "translation": "Como se faz queijo?"
+   }
+  },
+  {
+   "id": "en-w17-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "English is spoken here.",
+   "answers": [
+    "English is spoken here."
+   ],
+   "explanation": "Fala-se inglês aqui.",
+   "lang": "en",
+   "example": {
+    "text": "English is spoken here.",
+    "translation": "Fala-se inglês aqui."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Where is this cheese made?",
+     "translation": "Onde este queijo é feito?"
+    },
+    {
+     "speaker": "Man",
+     "text": "It's made in Minas.",
+     "translation": "É feito em Minas."
+    },
+    {
+     "speaker": "Ana",
+     "text": "And is it sold abroad?",
+     "translation": "E é vendido no exterior?"
+    },
+    {
+     "speaker": "Man",
+     "text": "Not yet, but it will be soon.",
+     "translation": "Ainda não, mas logo será."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w17-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Explique 3 produtos da sua região.",
+  "model": "Coffee is grown here. Cheese is made in my town. Shoes are sold in the market.",
+  "checklist": [
+   "Usei is",
+   "Usei are",
+   "Usei 3 verbos"
+  ]
+ },
+ "vocabulary": []
+}

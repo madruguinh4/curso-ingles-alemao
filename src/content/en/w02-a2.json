@@ -1,0 +1,293 @@
+{
+ "id": "en-w02-a2",
+ "weekId": "en-w02",
+ "language": "en",
+ "title": "Quantos anos?",
+ "objective": "Perguntar e dizer a idade.",
+ "steps": [
+  {
+   "id": "en-w02-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Estou bem, obrigado.”",
+   "tokens": [
+    "I'm",
+    "fine",
+    "thanks"
+   ],
+   "answer": "I'm fine thanks",
+   "explanation": "I'm fine, thanks. = Estou bem, obrigado.",
+   "example": {
+    "text": "I'm fine, thanks.",
+    "translation": "Estou bem, obrigado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "How old are you?",
+   "translation": "Quantos anos você tem?",
+   "rule": "Em inglês, idade se pergunta com old."
+  },
+  {
+   "id": "en-w02-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “How old are you?”?",
+   "options": [
+    "Eu tenho vinte anos.",
+    "Ela tem trinta anos.",
+    "Quantos anos você tem?"
+   ],
+   "answer": 2,
+   "explanation": "Em inglês, idade se pergunta com old.",
+   "why": [
+    "“Eu tenho vinte anos.” se diz “I am twenty years old.”.",
+    "“Ela tem trinta anos.” se diz “She is thirty.”.",
+    ""
+   ],
+   "example": {
+    "text": "How old are you?",
+    "translation": "Quantos anos você tem?"
+   },
+   "more": {
+    "text": "I am twenty years old.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I am twenty years old.",
+   "translation": "Eu tenho vinte anos.",
+   "rule": "Idade usa am, não have.",
+   "avoid": {
+    "wrong": "I have twenty years.",
+    "right": "I am twenty years old."
+   }
+  },
+  {
+   "id": "en-w02-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I have twenty years.",
+    "I am twenty years old."
+   ],
+   "answer": 1,
+   "explanation": "Idade usa am, não have.",
+   "example": {
+    "text": "I am twenty years old.",
+    "translation": "Eu tenho vinte anos."
+   },
+   "more": {
+    "text": "I am Brazilian.",
+    "translation": "Eu sou brasileira."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She is thirty.",
+   "translation": "Ela tem trinta anos.",
+   "rule": "Com she, use is."
+  },
+  {
+   "id": "en-w02-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “She is thirty.”?",
+   "options": [
+    "Ela tem trinta anos.",
+    "Ele só tem dez anos.",
+    "Meu irmão tem dezoito anos."
+   ],
+   "answer": 0,
+   "explanation": "Com she, use is.",
+   "why": [
+    "",
+    "“Ele só tem dez anos.” se diz “He is only ten.”.",
+    "“Meu irmão tem dezoito anos.” se diz “My brother is eighteen.”."
+   ],
+   "example": {
+    "text": "She is thirty.",
+    "translation": "Ela tem trinta anos."
+   },
+   "more": {
+    "text": "He is only ten.",
+    "translation": "Ele só tem dez anos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "He is only ten.",
+   "translation": "Ele só tem dez anos.",
+   "rule": "Only = só."
+  },
+  {
+   "id": "en-w02-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele só tem dez anos.”",
+   "tokens": [
+    "He",
+    "is",
+    "only",
+    "ten"
+   ],
+   "answer": "He is only ten",
+   "explanation": "Only = só.",
+   "example": {
+    "text": "He is only ten.",
+    "translation": "Ele só tem dez anos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "My brother is eighteen.",
+   "translation": "Meu irmão tem dezoito anos.",
+   "rule": "De 13 a 19, o número termina em -teen."
+  },
+  {
+   "id": "en-w02-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “My brother is eighteen.”?",
+   "options": [
+    "Meu irmão tem dezoito anos.",
+    "Quantos anos você tem?",
+    "Eu tenho vinte anos."
+   ],
+   "answer": 0,
+   "explanation": "De 13 a 19, o número termina em -teen.",
+   "why": [
+    "",
+    "“Quantos anos você tem?” se diz “How old are you?”.",
+    "“Eu tenho vinte anos.” se diz “I am twenty years old.”."
+   ],
+   "example": {
+    "text": "My brother is eighteen.",
+    "translation": "Meu irmão tem dezoito anos."
+   }
+  },
+  {
+   "id": "en-w02-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He is ___ ten. (Ele só tem dez anos.)",
+   "answers": [
+    "only"
+   ],
+   "explanation": "Only = só.",
+   "example": {
+    "text": "He is only ten.",
+    "translation": "Ele só tem dez anos."
+   }
+  },
+  {
+   "id": "en-w02-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How ___ are you? (Quantos anos você tem?)",
+   "answers": [
+    "old"
+   ],
+   "explanation": "Em inglês, idade se pergunta com old.",
+   "example": {
+    "text": "How old are you?",
+    "translation": "Quantos anos você tem?"
+   },
+   "more": {
+    "text": "I am twenty years old.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "id": "en-w02-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My brother is ___. (Meu irmão tem dezoito anos.)",
+   "answers": [
+    "eighteen"
+   ],
+   "explanation": "De 13 a 19, o número termina em -teen.",
+   "example": {
+    "text": "My brother is eighteen.",
+    "translation": "Meu irmão tem dezoito anos."
+   }
+  },
+  {
+   "id": "en-w02-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu tenho vinte anos.",
+   "instruction": "Escreva em inglês. Use: am",
+   "answers": [
+    "I am twenty years old.",
+    "I'm twenty years old."
+   ],
+   "explanation": "Idade usa am, não have.",
+   "example": {
+    "text": "I am twenty years old.",
+    "translation": "Eu tenho vinte anos."
+   },
+   "more": {
+    "text": "I am Brazilian.",
+    "translation": "Eu sou brasileira."
+   }
+  },
+  {
+   "id": "en-w02-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She is twenty years old.",
+   "answers": [
+    "She is twenty years old.",
+    "She's twenty years old."
+   ],
+   "explanation": "Ela tem vinte anos.",
+   "lang": "en",
+   "example": {
+    "text": "She is twenty years old.",
+    "translation": "Ela tem vinte anos."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "How old are you, Ana?",
+     "translation": "Quantos anos você tem, Ana?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "I'm twenty years old. And you?",
+     "translation": "Tenho vinte anos. E você?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "I'm thirty.",
+     "translation": "Tenho trinta."
+    },
+    {
+     "speaker": "Ana",
+     "text": "My brother is thirty too!",
+     "translation": "Meu irmão também tem trinta!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w02-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga a sua idade e a de alguém da família.",
+  "model": "I'm thirty years old. My brother is eighteen.",
+  "checklist": [
+   "Usei I'm para a minha idade",
+   "Usei is para a outra pessoa",
+   "Disse os números em inglês"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/4479448"
+}

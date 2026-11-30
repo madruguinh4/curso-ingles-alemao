@@ -1,0 +1,297 @@
+{
+ "id": "en-w18-a2",
+ "weekId": "en-w18",
+ "language": "en",
+ "title": "Ela disse que…",
+ "objective": "Contar o que alguém disse.",
+ "steps": [
+  {
+   "id": "en-w18-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “As passagens podem ser compradas pela internet.”",
+   "tokens": [
+    "Tickets",
+    "can",
+    "be",
+    "bought",
+    "online"
+   ],
+   "answer": "Tickets can be bought online",
+   "explanation": "Tickets can be bought online. = As passagens podem ser compradas pela internet.",
+   "example": {
+    "text": "Tickets can be bought online.",
+    "translation": "As passagens podem ser compradas pela internet."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She said she was tired.",
+   "translation": "Ela disse que estava cansada.",
+   "rule": "Ao repassar, o tempo volta um passo: is vira was."
+  },
+  {
+   "id": "en-w18-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “She said she was tired.”?",
+   "options": [
+    "Ela disse que estava cansada.",
+    "Ele me disse que viria.",
+    "Disseram que tinham perdido a chave."
+   ],
+   "answer": 0,
+   "explanation": "Ao repassar, o tempo volta um passo: is vira was.",
+   "why": [
+    "",
+    "“Ele me disse que viria.” se diz “He told me he would come.”.",
+    "“Disseram que tinham perdido a chave.” se diz “They said they had lost the key.”."
+   ],
+   "example": {
+    "text": "She said she was tired.",
+    "translation": "Ela disse que estava cansada."
+   },
+   "more": {
+    "text": "He said he was tired.",
+    "translation": "Disse que estava cansado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "He told me he would come.",
+   "translation": "Ele me disse que viria.",
+   "rule": "Will vira would. Told sempre diz a quem.",
+   "avoid": {
+    "wrong": "He said me he would come.",
+    "right": "He told me he would come."
+   }
+  },
+  {
+   "id": "en-w18-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "He told me he would come.",
+    "He said me he would come."
+   ],
+   "answer": 0,
+   "explanation": "Will vira would. Told sempre diz a quem.",
+   "example": {
+    "text": "He told me he would come.",
+    "translation": "Ele me disse que viria."
+   },
+   "more": {
+    "text": "But he told me he would come!",
+    "translation": "Mas ele me disse que viria!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "They said they had lost the key.",
+   "translation": "Disseram que tinham perdido a chave.",
+   "rule": "Lost vira had lost."
+  },
+  {
+   "id": "en-w18-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “They said they had lost the key.”?",
+   "options": [
+    "Disseram que tinham perdido a chave.",
+    "Ele disse que não sabia nadar.",
+    "Ela prometeu ajudar."
+   ],
+   "answer": 0,
+   "explanation": "Lost vira had lost.",
+   "why": [
+    "",
+    "“Ele disse que não sabia nadar.” se diz “He said he couldn't swim.”.",
+    "“Ela prometeu ajudar.” se diz “She promised to help.”."
+   ],
+   "example": {
+    "text": "They said they had lost the key.",
+    "translation": "Disseram que tinham perdido a chave."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "He said he couldn't swim.",
+   "translation": "Ele disse que não sabia nadar.",
+   "rule": "Can't vira couldn't."
+  },
+  {
+   "id": "en-w18-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele disse que não sabia nadar.”",
+   "tokens": [
+    "He",
+    "said",
+    "he",
+    "couldn't",
+    "swim"
+   ],
+   "answer": "He said he couldn't swim",
+   "explanation": "Can't vira couldn't.",
+   "example": {
+    "text": "He said he couldn't swim.",
+    "translation": "Ele disse que não sabia nadar."
+   },
+   "more": {
+    "text": "He said he couldn't.",
+    "translation": "Disse que não podia."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She promised to help.",
+   "translation": "Ela prometeu ajudar.",
+   "rule": "Promised to = prometeu fazer."
+  },
+  {
+   "id": "en-w18-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “She promised to help.”?",
+   "options": [
+    "Ela disse que estava cansada.",
+    "Ela prometeu ajudar.",
+    "Ele me disse que viria."
+   ],
+   "answer": 1,
+   "explanation": "Promised to = prometeu fazer.",
+   "why": [
+    "“Ela disse que estava cansada.” se diz “She said she was tired.”.",
+    "",
+    "“Ele me disse que viria.” se diz “He told me he would come.”."
+   ],
+   "example": {
+    "text": "She promised to help.",
+    "translation": "Ela prometeu ajudar."
+   }
+  },
+  {
+   "id": "en-w18-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He said he ___ swim. (Ele disse que não sabia nadar.)",
+   "answers": [
+    "couldn't"
+   ],
+   "explanation": "Can't vira couldn't.",
+   "example": {
+    "text": "He said he couldn't swim.",
+    "translation": "Ele disse que não sabia nadar."
+   },
+   "more": {
+    "text": "He said he couldn't.",
+    "translation": "Disse que não podia."
+   }
+  },
+  {
+   "id": "en-w18-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She said she ___ tired. (Ela disse que estava cansada.)",
+   "answers": [
+    "was"
+   ],
+   "explanation": "Ao repassar, o tempo volta um passo: is vira was.",
+   "example": {
+    "text": "She said she was tired.",
+    "translation": "Ela disse que estava cansada."
+   },
+   "more": {
+    "text": "He said he was tired.",
+    "translation": "Disse que estava cansado."
+   }
+  },
+  {
+   "id": "en-w18-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She ___ to help. (Ela prometeu ajudar.)",
+   "answers": [
+    "promised"
+   ],
+   "explanation": "Promised to = prometeu fazer.",
+   "example": {
+    "text": "She promised to help.",
+    "translation": "Ela prometeu ajudar."
+   }
+  },
+  {
+   "id": "en-w18-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ele me disse que viria.",
+   "instruction": "Escreva em inglês. Use: would",
+   "answers": [
+    "He told me he would come."
+   ],
+   "explanation": "Will vira would. Told sempre diz a quem.",
+   "example": {
+    "text": "He told me he would come.",
+    "translation": "Ele me disse que viria."
+   },
+   "more": {
+    "text": "But he told me he would come!",
+    "translation": "Mas ele me disse que viria!"
+   }
+  },
+  {
+   "id": "en-w18-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "They said they had lost the key.",
+   "answers": [
+    "They said they had lost the key."
+   ],
+   "explanation": "Disseram que tinham perdido a chave.",
+   "lang": "en",
+   "example": {
+    "text": "They said they had lost the key.",
+    "translation": "Disseram que tinham perdido a chave."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "What did Tom say?",
+     "translation": "O que o Tom disse?"
+    },
+    {
+     "speaker": "Julia",
+     "text": "He said he was tired.",
+     "translation": "Disse que estava cansado."
+    },
+    {
+     "speaker": "Ana",
+     "text": "But he told me he would come!",
+     "translation": "Mas ele me disse que viria!"
+    },
+    {
+     "speaker": "Julia",
+     "text": "He said he couldn't.",
+     "translation": "Disse que não podia."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w18-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Repasse 3 coisas que alguém te disse.",
+  "model": "My mother said she was tired. Leo told me he would come. Ana said she had lost her key.",
+  "checklist": [
+   "Usei said",
+   "Usei told me",
+   "Voltei o tempo um passo"
+  ]
+ },
+ "vocabulary": []
+}

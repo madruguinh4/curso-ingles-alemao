@@ -1,0 +1,318 @@
+{
+ "id": "en-w14-a6",
+ "weekId": "en-w14",
+ "language": "en",
+ "title": "A pessoa que…",
+ "objective": "Explicar quem ou o quê.",
+ "steps": [
+  {
+   "id": "en-w14-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Estou procurando meus óculos.”",
+   "tokens": [
+    "I'm",
+    "looking",
+    "for",
+    "my",
+    "glasses"
+   ],
+   "answer": "I'm looking for my glasses",
+   "explanation": "I'm looking for my glasses. = Estou procurando meus óculos.",
+   "example": {
+    "text": "I'm looking for my glasses.",
+    "translation": "Estou procurando meus óculos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She's the woman who lives next door.",
+   "translation": "Ela é a mulher que mora ao lado.",
+   "rule": "Que, para pessoa = who."
+  },
+  {
+   "id": "en-w14-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “She's the woman who lives next door.”?",
+   "options": [
+    "Este é o ônibus que vai ao centro.",
+    "Essa é a escola onde estudei.",
+    "Ela é a mulher que mora ao lado."
+   ],
+   "answer": 2,
+   "explanation": "Que, para pessoa = who.",
+   "why": [
+    "“Este é o ônibus que vai ao centro.” se diz “This is the bus that goes to town.”.",
+    "“Essa é a escola onde estudei.” se diz “That's the school where I studied.”.",
+    ""
+   ],
+   "example": {
+    "text": "She's the woman who lives next door.",
+    "translation": "Ela é a mulher que mora ao lado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "This is the bus that goes to town.",
+   "translation": "Este é o ônibus que vai ao centro.",
+   "rule": "Que, para coisa = that ou which.",
+   "avoid": {
+    "wrong": "the bus who goes",
+    "right": "the bus that goes"
+   }
+  },
+  {
+   "id": "en-w14-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "the bus that goes",
+    "the bus who goes"
+   ],
+   "answer": 0,
+   "explanation": "Que, para coisa = that ou which.",
+   "example": {
+    "text": "This is the bus that goes to town.",
+    "translation": "Este é o ônibus que vai ao centro."
+   },
+   "more": {
+    "text": "She has seen that film.",
+    "translation": "Ela já viu esse filme."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "That's the school where I studied.",
+   "translation": "Essa é a escola onde estudei.",
+   "rule": "Onde = where."
+  },
+  {
+   "id": "en-w14-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “That's the school where I studied.”?",
+   "options": [
+    "O filme que vimos foi ótimo.",
+    "É uma coisa que se usa para abrir garrafas.",
+    "Essa é a escola onde estudei."
+   ],
+   "answer": 2,
+   "explanation": "Onde = where.",
+   "why": [
+    "“O filme que vimos foi ótimo.” se diz “The film we saw was great.”.",
+    "“É uma coisa que se usa para abrir garrafas.” se diz “It's a thing you use to open bottles.”.",
+    ""
+   ],
+   "example": {
+    "text": "That's the school where I studied.",
+    "translation": "Essa é a escola onde estudei."
+   },
+   "more": {
+    "text": "Excuse me, where is the station?",
+    "translation": "Com licença, onde fica a estação?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The film we saw was great.",
+   "translation": "O filme que vimos foi ótimo.",
+   "rule": "Este \"que\" pode sumir em inglês."
+  },
+  {
+   "id": "en-w14-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O filme que vimos foi ótimo.”",
+   "tokens": [
+    "The",
+    "film",
+    "we",
+    "saw",
+    "was",
+    "great"
+   ],
+   "answer": "The film we saw was great",
+   "explanation": "Este \"que\" pode sumir em inglês.",
+   "example": {
+    "text": "The film we saw was great.",
+    "translation": "O filme que vimos foi ótimo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It's a thing you use to open bottles.",
+   "translation": "É uma coisa que se usa para abrir garrafas.",
+   "rule": "Bom para explicar palavra que falta."
+  },
+  {
+   "id": "en-w14-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “It's a thing you use to open bottles.”?",
+   "options": [
+    "É uma coisa que se usa para abrir garrafas.",
+    "Ela é a mulher que mora ao lado.",
+    "Este é o ônibus que vai ao centro."
+   ],
+   "answer": 0,
+   "explanation": "Bom para explicar palavra que falta.",
+   "why": [
+    "",
+    "“Ela é a mulher que mora ao lado.” se diz “She's the woman who lives next door.”.",
+    "“Este é o ônibus que vai ao centro.” se diz “This is the bus that goes to town.”."
+   ],
+   "example": {
+    "text": "It's a thing you use to open bottles.",
+    "translation": "É uma coisa que se usa para abrir garrafas."
+   },
+   "more": {
+    "text": "Did you use to play here?",
+    "translation": "Você brincava aqui?"
+   }
+  },
+  {
+   "id": "en-w14-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The film we ___ was great. (O filme que vimos foi ótimo.)",
+   "answers": [
+    "saw"
+   ],
+   "explanation": "Este \"que\" pode sumir em inglês.",
+   "example": {
+    "text": "The film we saw was great.",
+    "translation": "O filme que vimos foi ótimo."
+   }
+  },
+  {
+   "id": "en-w14-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She's the woman ___ lives next door. (Ela é a mulher que mora ao lado.)",
+   "answers": [
+    "who"
+   ],
+   "explanation": "Que, para pessoa = who.",
+   "example": {
+    "text": "She's the woman who lives next door.",
+    "translation": "Ela é a mulher que mora ao lado."
+   }
+  },
+  {
+   "id": "en-w14-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's a thing you ___ to open bottles. (É uma coisa que se usa para abrir garrafas.)",
+   "answers": [
+    "use"
+   ],
+   "explanation": "Bom para explicar palavra que falta.",
+   "example": {
+    "text": "It's a thing you use to open bottles.",
+    "translation": "É uma coisa que se usa para abrir garrafas."
+   },
+   "more": {
+    "text": "Did you use to play here?",
+    "translation": "Você brincava aqui?"
+   }
+  },
+  {
+   "id": "en-w14-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Este é o ônibus que vai ao centro.",
+   "instruction": "Escreva em inglês. Use: that",
+   "answers": [
+    "This is the bus that goes to town."
+   ],
+   "explanation": "Que, para coisa = that ou which.",
+   "example": {
+    "text": "This is the bus that goes to town.",
+    "translation": "Este é o ônibus que vai ao centro."
+   },
+   "more": {
+    "text": "She has seen that film.",
+    "translation": "Ela já viu esse filme."
+   }
+  },
+  {
+   "id": "en-w14-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "That's the school where I studied.",
+   "answers": [
+    "That's the school where I studied.",
+    "That is the school where I studied."
+   ],
+   "explanation": "Essa é a escola onde estudei.",
+   "lang": "en",
+   "example": {
+    "text": "That's the school where I studied.",
+    "translation": "Essa é a escola onde estudei."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "A bad start",
+   "sentences": [
+    {
+     "text": "Last summer I booked a room in a hotel that looked beautiful on the internet.",
+     "translation": "No verão passado reservei um quarto em um hotel que parecia lindo na internet."
+    },
+    {
+     "text": "When we arrived, the man who worked there couldn't find our names.",
+     "translation": "Quando chegamos, o homem que trabalhava lá não achava nossos nomes."
+    },
+    {
+     "text": "The lift had broken down and our room was on the sixth floor.",
+     "translation": "O elevador tinha quebrado e nosso quarto era no sexto andar."
+    },
+    {
+     "text": "The shower was cold.",
+     "translation": "O chuveiro era frio."
+    },
+    {
+     "text": "But the woman who cooked breakfast was lovely, and we stayed a week.",
+     "translation": "Mas a mulher que fazia o café da manhã era um amor, e ficamos uma semana."
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Por que eles gostaram de ficar?",
+   "options": [
+    "O quarto era perto da entrada",
+    "O chuveiro era quente",
+    "A mulher do café era muito simpática"
+   ],
+   "answer": 2,
+   "explanation": "A mulher do café era muito simpática.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "But the woman who cooked breakfast was lovely, and we stayed a week.",
+    "translation": "Mas a mulher que fazia o café da manhã era um amor, e ficamos uma semana."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w14-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Explique 3 coisas ou pessoas com who, that ou where.",
+  "model": "Leo is the man who lives next door. This is the bus that goes to town. That's the school where I studied.",
+  "checklist": [
+   "Usei who",
+   "Usei that",
+   "Usei where"
+  ]
+ },
+ "vocabulary": []
+}

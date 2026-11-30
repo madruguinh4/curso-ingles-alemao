@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { RotateCcw, ArrowRight } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { Coach } from '../mascots/Coach'
 import { db, recordStudyDay } from '../../lib/db'
 import { todayISO } from '../../lib/dates'
@@ -12,51 +12,56 @@ import { GapEx } from './Gap'
 import { OrderEx } from './Order'
 import { TransformEx } from './Transform'
 import { DictationEx } from './Dictation'
+import { ErrorNotice, reasonsFor } from './ErrorNotice'
+import { MatchEx } from './Match'
 import { FreeEx } from './Free'
 
 // Um exercício por vez. A PRIMEIRA tentativa vira evidência (attempt) e, se
-// errada, entra no histórico de erros com a explicação. Tentar de novo
-// destrava sem contar como acerto.
+// errada, entra no histórico de erros com o motivo. A correção fica para o
+// fim da lição (mode 'fix'), depois de ver o motivo e um exemplo.
 
 export interface ExerciseResult { exerciseId: string; skill: Skill; correct: boolean }
-export interface SubmitInfo { given: string; correct: boolean; expected: string; skill?: Skill }
+export interface SubmitInfo { given: string; correct: boolean; expected: string; skill?: Skill; missed?: { term: string; translation: string; picked: string }[]; unchecked?: string[] }
 
 export function ExerciseStep({ ex, lang, enrollmentId, lessonId, mode, last, onDone }: {
   ex: Exercise
   lang: Language
   enrollmentId: number
   lessonId: string
-  mode: 'lesson' | 'assessment'
+  /** 'fix': segunda chance de um erro — não conta de novo como tentativa nem como erro */
+  mode: 'lesson' | 'assessment' | 'fix'
   /** muda o rótulo do botão final para "Concluir" */
   last?: boolean
   onDone: (result: ExerciseResult) => void
 }) {
-  const [attemptNo, setAttemptNo] = useState(0)
   const [feedback, setFeedback] = useState<SubmitInfo | null>(null)
   const [first, setFirst] = useState<ExerciseResult | null>(null)
+  const [logged, setLogged] = useState<{ attempt?: number; error?: number }>({})
 
   async function submit(info: SubmitInfo) {
     const skill = info.skill ?? ex.skill
-    if (attemptNo === 0) {
-      const at = new Date().toISOString()
-      await db.attempts.add({ enrollmentId, lessonId, exerciseId: ex.id, skill, correct: info.correct, answer: info.given, at })
-      if (!info.correct) {
-        const prompt = 'prompt' in ex ? ex.prompt : 'text' in ex ? 'Ditado' : ''
-        const explanation = 'explanation' in ex ? ex.explanation : ''
-        await db.errors.add({ enrollmentId, lessonId, exerciseId: ex.id, prompt, given: info.given, expected: info.expected, explanation, at })
-      }
-      await recordStudyDay(enrollmentId, todayISO())
-      setFirst({ exerciseId: ex.id, skill, correct: info.correct })
+    const at = new Date().toISOString()
+    const ids: typeof logged = {}
+    if (mode !== 'fix') ids.attempt = await db.attempts.add({ enrollmentId, lessonId, exerciseId: ex.id, skill, correct: info.correct, answer: info.given, at })
+    if (!info.correct && mode !== 'fix') {
+      const prompt = 'prompt' in ex ? ex.prompt : 'text' in ex ? 'Ditado' : ''
+      const explanation = [...reasonsFor(ex, info, lang), ...('explanation' in ex && ex.type !== 'match' ? [ex.explanation] : [])].join(' ')
+      ids.error = await db.errors.add({ enrollmentId, lessonId, exerciseId: ex.id, prompt, given: info.given, expected: info.expected, explanation, at })
     }
+    await recordStudyDay(enrollmentId, todayISO())
+    setLogged(ids)
+    setFirst({ exerciseId: ex.id, skill, correct: info.correct })
     setFeedback(info)
   }
 
-  function retry() {
-    setFeedback(null)
-    setAttemptNo((n) => n + 1)
+  // Uma frase inteira tem mais de um jeito certo: o aluno pode dizer que o dele também vale.
+  async function accept() {
+    if (logged.attempt) await db.attempts.update(logged.attempt, { correct: true })
+    if (logged.error) await db.errors.delete(logged.error)
+    onDone({ ...first!, correct: true })
   }
 
-  const key = `${ex.id}-${attemptNo}`
+  const key = ex.id
   const props = { lang, disabled: !!feedback, onSubmit: submit }
   return (
     <div className="grid gap-3">
@@ -65,28 +70,29 @@ export function ExerciseStep({ ex, lang, enrollmentId, lessonId, mode, last, onD
       {ex.type === 'order' && <OrderEx key={key} {...props} ex={ex} />}
       {ex.type === 'transform' && <TransformEx key={key} {...props} ex={ex} />}
       {ex.type === 'dictation' && <DictationEx key={key} {...props} ex={ex} />}
+      {ex.type === 'match' && <MatchEx key={key} {...props} ex={ex} />}
       {ex.type === 'free' && <FreeEx key={key} {...props} ex={ex} />}
 
       {feedback && (
         <div className="grid gap-3" role="status">
           {ex.type === 'free' ? (
             <Coach who="rafa" mood={feedback.correct ? 'cheer' : 'calm'} tone={feedback.correct ? 'ok' : undefined}>
-              <p className="font-bold">{feedback.correct ? 'Boa! Registrado.' : 'Registrado. Vale repetir amanhã, olhando o exemplo.'}</p>
+              <p className="font-bold">{feedback.correct ? 'Boa! Registrado.' : 'Registrado. Compare com o exemplo.'}</p>
+              {!!feedback.unchecked?.length && <div className="mt-1"><p className="text-sm font-semibold">O que faltou</p><ul className="list-disc pl-5">{feedback.unchecked.map((u) => <li key={u}>{u}</li>)}</ul></div>}
+              {!feedback.correct && <div className="mt-1"><p className="text-sm font-semibold">Exemplo</p><p className="whitespace-pre-line">{feedback.expected}</p></div>}
             </Coach>
           ) : feedback.correct ? (
             <Coach who="zeca" mood="cheer" tone="ok">
               <p className="font-bold">Certo!</p>
-              {'explanation' in ex && <Md block className="text-sm" text={ex.explanation} />}
+              {'explanation' in ex && ex.type !== 'match' && <Md block className="text-sm" text={ex.explanation} />}
             </Coach>
           ) : (
-            <Coach who="bia" mood="calm" tone="err">
-              <p className="font-bold">Quase. Certo: <span className="font-mono">{feedback.expected}</span></p>
-              {'explanation' in ex && <Md block className="text-sm" text={ex.explanation} />}
-            </Coach>
+            <ErrorNotice ex={ex} info={feedback} lang={lang} later={mode === 'lesson'} />
           )}
-          <div className="flex gap-2">
-            {!feedback.correct && mode === 'lesson' && ex.type !== 'free' && <Button variant="secondary" icon={<RotateCcw size={16} />} onClick={retry}>Tentar de novo</Button>}
-            <Button onClick={() => onDone(first!)} icon={<ArrowRight size={16} />}>{last ? 'Concluir' : 'Continuar'}</Button>
+          <div className="flex gap-2 flex-wrap">
+            <Button onClick={() => onDone(first!)} icon={<ArrowRight size={16} />}>{mode === 'fix' && !feedback.correct ? 'Corrigir depois' : last ? 'Concluir' : 'Continuar'}</Button>
+            {!feedback.correct && ex.type === 'transform' && mode !== 'assessment' && <Button variant="ghost" onClick={accept}>A minha também serve</Button>}
+            {!feedback.correct && mode === 'fix' && <Button variant="ghost" onClick={() => onDone({ ...first!, correct: true })}>Seguir assim mesmo</Button>}
           </div>
         </div>
       )}

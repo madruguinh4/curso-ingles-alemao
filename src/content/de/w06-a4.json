@@ -1,0 +1,286 @@
+{
+ "id": "de-w06-a4",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "Como chego lá?",
+ "objective": "Pedir e entender direções.",
+ "steps": [
+  {
+   "id": "de-w06-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Há dois cômodos.”",
+   "tokens": [
+    "Es",
+    "gibt",
+    "zwei",
+    "Zimmer"
+   ],
+   "answer": "Es gibt zwei Zimmer",
+   "explanation": "Es gibt zwei Zimmer. = Há dois cômodos.",
+   "example": {
+    "text": "Es gibt zwei Zimmer.",
+    "translation": "Há dois cômodos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Entschuldigung, wo ist der Bahnhof?",
+   "translation": "Com licença, onde fica a estação?",
+   "rule": "Entschuldigung serve para chamar e para se desculpar."
+  },
+  {
+   "id": "de-w06-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Entschuldigung, wo ist der Bahnhof?”?",
+   "options": [
+    "Siga em frente.",
+    "Com licença, onde fica a estação?",
+    "Vá para a esquerda."
+   ],
+   "answer": 1,
+   "explanation": "Entschuldigung serve para chamar e para se desculpar.",
+   "why": [
+    "“Siga em frente.” se diz “Gehen Sie geradeaus.”.",
+    "",
+    "“Vá para a esquerda.” se diz “Gehen Sie nach links.”."
+   ],
+   "example": {
+    "text": "Entschuldigung, wo ist der Bahnhof?",
+    "translation": "Com licença, onde fica a estação?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Gehen Sie geradeaus.",
+   "translation": "Siga em frente.",
+   "rule": "Orientar com respeito: verbo + Sie."
+  },
+  {
+   "id": "de-w06-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Siga em frente.”",
+   "tokens": [
+    "Gehen",
+    "Sie",
+    "geradeaus"
+   ],
+   "answer": "Gehen Sie geradeaus",
+   "explanation": "Orientar com respeito: verbo + Sie.",
+   "example": {
+    "text": "Gehen Sie geradeaus.",
+    "translation": "Siga em frente."
+   },
+   "more": {
+    "text": "Gehen Sie geradeaus und dann nach links.",
+    "translation": "Siga em frente e depois à esquerda."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Gehen Sie nach links.",
+   "translation": "Vá para a esquerda.",
+   "rule": "Movimento: nach links.",
+   "avoid": {
+    "wrong": "Gehen Sie links nach.",
+    "right": "Gehen Sie nach links."
+   }
+  },
+  {
+   "id": "de-w06-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Gehen Sie links nach.",
+    "Gehen Sie nach links."
+   ],
+   "answer": 1,
+   "explanation": "Movimento: nach links.",
+   "example": {
+    "text": "Gehen Sie nach links.",
+    "translation": "Vá para a esquerda."
+   },
+   "more": {
+    "text": "Gehen Sie geradeaus und dann nach links.",
+    "translation": "Siga em frente e depois à esquerda."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das Hotel ist rechts.",
+   "translation": "O hotel fica à direita.",
+   "rule": "Parado: só rechts, sem nach."
+  },
+  {
+   "id": "de-w06-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O hotel fica à direita.”",
+   "tokens": [
+    "Das",
+    "Hotel",
+    "ist",
+    "rechts"
+   ],
+   "answer": "Das Hotel ist rechts",
+   "explanation": "Parado: só rechts, sem nach.",
+   "example": {
+    "text": "Das Hotel ist rechts.",
+    "translation": "O hotel fica à direita."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Die Bank ist neben dem Park.",
+   "translation": "O banco fica ao lado do parque.",
+   "rule": "Neben = ao lado de."
+  },
+  {
+   "id": "de-w06-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Die Bank ist neben dem Park.”?",
+   "options": [
+    "Com licença, onde fica a estação?",
+    "O banco fica ao lado do parque.",
+    "Siga em frente."
+   ],
+   "answer": 1,
+   "explanation": "Neben = ao lado de.",
+   "why": [
+    "“Com licença, onde fica a estação?” se diz “Entschuldigung, wo ist der Bahnhof?”.",
+    "",
+    "“Siga em frente.” se diz “Gehen Sie geradeaus.”."
+   ],
+   "example": {
+    "text": "Die Bank ist neben dem Park.",
+    "translation": "O banco fica ao lado do parque."
+   },
+   "more": {
+    "text": "Nein, er ist neben dem Park.",
+    "translation": "Não, fica ao lado do parque."
+   }
+  },
+  {
+   "id": "de-w06-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Hotel ist ___. (O hotel fica à direita.)",
+   "answers": [
+    "rechts"
+   ],
+   "explanation": "Parado: só rechts, sem nach.",
+   "example": {
+    "text": "Das Hotel ist rechts.",
+    "translation": "O hotel fica à direita."
+   }
+  },
+  {
+   "id": "de-w06-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Entschuldigung, wo ist der ___? (Com licença, onde fica a estação?)",
+   "answers": [
+    "Bahnhof"
+   ],
+   "explanation": "Entschuldigung serve para chamar e para se desculpar.",
+   "example": {
+    "text": "Entschuldigung, wo ist der Bahnhof?",
+    "translation": "Com licença, onde fica a estação?"
+   }
+  },
+  {
+   "id": "de-w06-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Bank ist ___ dem Park. (O banco fica ao lado do parque.)",
+   "answers": [
+    "neben"
+   ],
+   "explanation": "Neben = ao lado de.",
+   "example": {
+    "text": "Die Bank ist neben dem Park.",
+    "translation": "O banco fica ao lado do parque."
+   },
+   "more": {
+    "text": "Nein, er ist neben dem Park.",
+    "translation": "Não, fica ao lado do parque."
+   }
+  },
+  {
+   "id": "de-w06-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Siga em frente.",
+   "instruction": "Escreva em alemão. Use: geradeaus",
+   "answers": [
+    "Gehen Sie geradeaus."
+   ],
+   "explanation": "Orientar com respeito: verbo + Sie.",
+   "example": {
+    "text": "Gehen Sie geradeaus.",
+    "translation": "Siga em frente."
+   },
+   "more": {
+    "text": "Gehen Sie geradeaus und dann nach links.",
+    "translation": "Siga em frente e depois à esquerda."
+   }
+  },
+  {
+   "id": "de-w06-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Gehen Sie nach links.",
+   "answers": [
+    "Gehen Sie nach links."
+   ],
+   "explanation": "Vá para a esquerda.",
+   "lang": "de",
+   "example": {
+    "text": "Gehen Sie nach links.",
+    "translation": "Vá para a esquerda."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Entschuldigung, wo ist der Bahnhof?",
+     "translation": "Com licença, onde fica a estação?"
+    },
+    {
+     "speaker": "Mann",
+     "text": "Gehen Sie geradeaus und dann nach links.",
+     "translation": "Siga em frente e depois à esquerda."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ist es weit?",
+     "translation": "É longe?"
+    },
+    {
+     "speaker": "Mann",
+     "text": "Nein, er ist neben dem Park.",
+     "translation": "Não, fica ao lado do parque."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w06-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Explique como chegar a um lugar.",
+  "model": "Gehen Sie geradeaus. Gehen Sie nach links. Das Hotel ist rechts.",
+  "checklist": [
+   "Usei Gehen Sie",
+   "Usei nach links ou nach rechts",
+   "Disse onde fica"
+  ]
+ },
+ "vocabulary": []
+}

@@ -1,0 +1,331 @@
+{
+ "id": "de-w11-a5",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Palavras: Vai ser assim",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w11-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Fico aqui porque estou cansado.”",
+   "tokens": [
+    "Ich",
+    "bleibe",
+    "hier",
+    "weil",
+    "ich",
+    "müde",
+    "bin"
+   ],
+   "answer": "Ich bleibe hier weil ich müde bin",
+   "explanation": "Ich bleibe hier, weil ich müde bin. = Fico aqui porque estou cansado.",
+   "example": {
+    "text": "Ich bleibe hier, weil ich müde bin.",
+    "translation": "Fico aqui porque estou cansado."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "warm",
+     "translation": "quente"
+    },
+    {
+     "term": "werde",
+     "translation": "vou (futuro)"
+    },
+    {
+     "term": "heiraten",
+     "translation": "casar-se"
+    },
+    {
+     "term": "anrufen",
+     "translation": "ligar, telefonar"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "warm",
+     "translation": "quente"
+    },
+    {
+     "term": "werde",
+     "translation": "vou (futuro)"
+    },
+    {
+     "term": "heiraten",
+     "translation": "casar-se"
+    },
+    {
+     "term": "anrufen",
+     "translation": "ligar, telefonar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Morgen wird es warm.",
+    "translation": "Amanhã vai esquentar."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "vorhaben",
+     "translation": "pretender"
+    },
+    {
+     "term": "bald",
+     "translation": "em breve"
+    },
+    {
+     "term": "wird",
+     "translation": "vai, torna-se"
+    },
+    {
+     "term": "dir",
+     "translation": "te, a você"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "vorhaben",
+     "translation": "pretender"
+    },
+    {
+     "term": "bald",
+     "translation": "em breve"
+    },
+    {
+     "term": "wird",
+     "translation": "vai, torna-se"
+    },
+    {
+     "term": "dir",
+     "translation": "te, a você"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Morgen wird es warm.",
+    "translation": "Amanhã vai esquentar."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wirst",
+     "translation": "(você) vai"
+    },
+    {
+     "term": "vor",
+     "translation": "antes, diante"
+    },
+    {
+     "term": "Geschenk",
+     "translation": "presente"
+    },
+    {
+     "term": "mitbringen",
+     "translation": "trazer"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wirst",
+     "translation": "(você) vai"
+    },
+    {
+     "term": "vor",
+     "translation": "antes, diante"
+    },
+    {
+     "term": "Geschenk",
+     "translation": "presente"
+    },
+    {
+     "term": "mitbringen",
+     "translation": "trazer"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Wirst du mich anrufen?",
+    "translation": "Você vai me ligar?"
+   }
+  },
+  {
+   "id": "de-w11-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “quente”?",
+   "options": [
+    "werde",
+    "warm",
+    "heiraten"
+   ],
+   "answer": 1,
+   "explanation": "warm = quente",
+   "why": [
+    "“werde” quer dizer “vou (futuro)”.",
+    "",
+    "“heiraten” quer dizer “casar-se”."
+   ],
+   "example": {
+    "text": "Morgen wird es warm.",
+    "translation": "Amanhã vai esquentar."
+   }
+  },
+  {
+   "id": "de-w11-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “casar-se”?",
+   "options": [
+    "anrufen",
+    "heiraten",
+    "vorhaben"
+   ],
+   "answer": 1,
+   "explanation": "heiraten = casar-se",
+   "why": [
+    "“anrufen” quer dizer “ligar, telefonar”.",
+    "",
+    "“vorhaben” quer dizer “pretender”."
+   ],
+   "example": {
+    "text": "Sie werden bald heiraten.",
+    "translation": "Eles vão se casar em breve."
+   }
+  },
+  {
+   "id": "de-w11-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “pretender”?",
+   "options": [
+    "bald",
+    "vorhaben",
+    "warm"
+   ],
+   "answer": 1,
+   "explanation": "vorhaben = pretender",
+   "why": [
+    "“bald” quer dizer “em breve”.",
+    "",
+    "“warm” quer dizer “quente”."
+   ],
+   "example": {
+    "text": "Ich habe vor, nach Wien zu fahren.",
+    "translation": "Pretendo ir a Viena."
+   }
+  },
+  {
+   "id": "de-w11-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "werde",
+   "answers": [
+    "werde"
+   ],
+   "explanation": "vou (futuro)",
+   "lang": "de",
+   "example": {
+    "text": "Ich werde dir helfen.",
+    "translation": "Vou te ajudar."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w11-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "warm\nwerde\nheiraten\nanrufen\nvorhaben\nbald",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w11-a5-v1",
+   "term": "warm",
+   "translation": "quente",
+   "example": "Morgen wird es warm.",
+   "exampleTranslation": "Amanhã vai esquentar."
+  },
+  {
+   "id": "de-w11-a5-v2",
+   "term": "werde",
+   "translation": "vou (futuro)",
+   "example": "Ich werde dir helfen.",
+   "exampleTranslation": "Vou te ajudar."
+  },
+  {
+   "id": "de-w11-a5-v3",
+   "term": "heiraten",
+   "translation": "casar-se",
+   "example": "Sie werden bald heiraten.",
+   "exampleTranslation": "Eles vão se casar em breve."
+  },
+  {
+   "id": "de-w11-a5-v4",
+   "term": "anrufen",
+   "translation": "ligar, telefonar",
+   "example": "Wirst du mich anrufen?",
+   "exampleTranslation": "Você vai me ligar?"
+  },
+  {
+   "id": "de-w11-a5-v5",
+   "term": "vorhaben",
+   "translation": "pretender",
+   "example": "Ich habe vor, nach Wien zu fahren.",
+   "exampleTranslation": "Pretendo ir a Viena."
+  },
+  {
+   "id": "de-w11-a5-v6",
+   "term": "bald",
+   "translation": "em breve",
+   "example": "Sie werden bald heiraten.",
+   "exampleTranslation": "Eles vão se casar em breve."
+  },
+  {
+   "id": "de-w11-a5-x1",
+   "term": "Geschenk",
+   "translation": "presente",
+   "example": "Ich werde dir ein Geschenk mitbringen.",
+   "exampleTranslation": "Vou te trazer um presente."
+  },
+  {
+   "id": "de-w11-a5-x2",
+   "term": "mitbringen",
+   "translation": "trazer",
+   "example": "Ich werde dir ein Geschenk mitbringen.",
+   "exampleTranslation": "Vou te trazer um presente."
+  }
+ ]
+}

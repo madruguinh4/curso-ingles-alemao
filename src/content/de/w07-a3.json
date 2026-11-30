@@ -1,0 +1,286 @@
+{
+ "id": "de-w07-a3",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Palavras: Você pode vir?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w07-a3-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Tem pão.”",
+   "tokens": [
+    "Es",
+    "gibt",
+    "Brot"
+   ],
+   "answer": "Es gibt Brot",
+   "explanation": "Es gibt Brot. = Tem pão.",
+   "example": {
+    "text": "Es gibt Brot.",
+    "translation": "Tem pão."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "schwimmen",
+     "translation": "nadar"
+    },
+    {
+     "term": "heute",
+     "translation": "hoje"
+    },
+    {
+     "term": "kommen",
+     "translation": "vir"
+    },
+    {
+     "term": "das Kino, die Kinos",
+     "translation": "cinema"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a3-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "schwimmen",
+     "translation": "nadar"
+    },
+    {
+     "term": "heute",
+     "translation": "hoje"
+    },
+    {
+     "term": "kommen",
+     "translation": "vir"
+    },
+    {
+     "term": "das Kino",
+     "translation": "cinema"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Kannst du schwimmen?",
+    "translation": "Você sabe nadar?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ins Kino gehen",
+     "translation": "ir ao cinema"
+    },
+    {
+     "term": "der Freitag, die Freitage",
+     "translation": "sexta-feira"
+    },
+    {
+     "term": "die Zeit, die Zeiten",
+     "translation": "tempo"
+    },
+    {
+     "term": "leider",
+     "translation": "infelizmente"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a3-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ins Kino gehen",
+     "translation": "ir ao cinema"
+    },
+    {
+     "term": "der Freitag",
+     "translation": "sexta-feira"
+    },
+    {
+     "term": "die Zeit",
+     "translation": "tempo"
+    },
+    {
+     "term": "leider",
+     "translation": "infelizmente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Gehen wir ins Kino!",
+    "translation": "Vamos ao cinema!"
+   }
+  },
+  {
+   "id": "de-w07-a3-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “nadar”?",
+   "options": [
+    "heute",
+    "kommen",
+    "schwimmen"
+   ],
+   "answer": 2,
+   "explanation": "schwimmen = nadar",
+   "why": [
+    "“heute” quer dizer “hoje”.",
+    "“kommen” quer dizer “vir”.",
+    ""
+   ],
+   "example": {
+    "text": "Kannst du schwimmen?",
+    "translation": "Você sabe nadar?"
+   }
+  },
+  {
+   "id": "de-w07-a3-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “vir”?",
+   "options": [
+    "kommen",
+    "das Kino",
+    "ins Kino gehen"
+   ],
+   "answer": 0,
+   "explanation": "kommen = vir",
+   "why": [
+    "",
+    "“das Kino” quer dizer “cinema”.",
+    "“ins Kino gehen” quer dizer “ir ao cinema”."
+   ],
+   "example": {
+    "text": "Ich kann heute nicht kommen.",
+    "translation": "Não posso ir hoje."
+   }
+  },
+  {
+   "id": "de-w07-a3-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “ir ao cinema”?",
+   "options": [
+    "ins Kino gehen",
+    "der Freitag",
+    "die Zeit"
+   ],
+   "answer": 0,
+   "explanation": "ins Kino gehen = ir ao cinema",
+   "why": [
+    "",
+    "“der Freitag” quer dizer “sexta-feira”.",
+    "“die Zeit” quer dizer “tempo”."
+   ],
+   "example": {
+    "text": "Gehen wir ins Kino!",
+    "translation": "Vamos ao cinema!"
+   }
+  },
+  {
+   "id": "de-w07-a3-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "heute",
+   "answers": [
+    "heute"
+   ],
+   "explanation": "hoje",
+   "lang": "de",
+   "example": {
+    "text": "Ich kann heute nicht kommen.",
+    "translation": "Não posso ir hoje."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w07-a3-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "schwimmen\nheute\nkommen\ndas Kino\nins Kino gehen\nder Freitag\ndie Zeit\nleider",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w07-a3-v1",
+   "term": "schwimmen",
+   "translation": "nadar",
+   "example": "Kannst du schwimmen?",
+   "exampleTranslation": "Você sabe nadar?"
+  },
+  {
+   "id": "de-w07-a3-v2",
+   "term": "heute",
+   "translation": "hoje",
+   "example": "Ich kann heute nicht kommen.",
+   "exampleTranslation": "Não posso ir hoje."
+  },
+  {
+   "id": "de-w07-a3-v3",
+   "term": "kommen",
+   "translation": "vir",
+   "example": "Ich kann heute nicht kommen.",
+   "exampleTranslation": "Não posso ir hoje."
+  },
+  {
+   "id": "de-w07-a3-v4",
+   "term": "Kino",
+   "translation": "cinema",
+   "example": "Gehen wir ins Kino!",
+   "exampleTranslation": "Vamos ao cinema!",
+   "noun": true,
+   "article": "das",
+   "plural": "die Kinos"
+  },
+  {
+   "id": "de-w07-a3-v5",
+   "term": "ins Kino gehen",
+   "translation": "ir ao cinema",
+   "example": "Gehen wir ins Kino!",
+   "exampleTranslation": "Vamos ao cinema!"
+  },
+  {
+   "id": "de-w07-a3-v6",
+   "term": "Freitag",
+   "translation": "sexta-feira",
+   "example": "Hast du am Freitag Zeit?",
+   "exampleTranslation": "Você tem tempo na sexta?",
+   "noun": true,
+   "article": "der",
+   "plural": "die Freitage"
+  },
+  {
+   "id": "de-w07-a3-v7",
+   "term": "Zeit",
+   "translation": "tempo",
+   "example": "Hast du am Freitag Zeit?",
+   "exampleTranslation": "Você tem tempo na sexta?",
+   "noun": true,
+   "article": "die",
+   "plural": "die Zeiten"
+  },
+  {
+   "id": "de-w07-a3-v8",
+   "term": "leider",
+   "translation": "infelizmente",
+   "example": "Leider habe ich keine Zeit.",
+   "exampleTranslation": "Infelizmente não tenho tempo."
+  }
+ ]
+}

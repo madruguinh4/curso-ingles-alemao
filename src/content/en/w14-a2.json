@@ -1,0 +1,284 @@
+{
+ "id": "en-w14-a2",
+ "weekId": "en-w14",
+ "language": "en",
+ "title": "No hotel",
+ "objective": "Reservar e reclamar com educação.",
+ "steps": [
+  {
+   "id": "en-w14-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Talvez ela esteja em casa.”",
+   "tokens": [
+    "She",
+    "may",
+    "be",
+    "at",
+    "home"
+   ],
+   "answer": "She may be at home",
+   "explanation": "She may be at home. = Talvez ela esteja em casa.",
+   "example": {
+    "text": "She may be at home.",
+    "translation": "Talvez ela esteja em casa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'd like to book a room.",
+   "translation": "Eu gostaria de reservar um quarto.",
+   "rule": "Gostaria de fazer = I'd like to."
+  },
+  {
+   "id": "en-w14-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I'd like to book a room.”?",
+   "options": [
+    "O café da manhã está incluído?",
+    "Eu gostaria de reservar um quarto.",
+    "O chuveiro não funciona."
+   ],
+   "answer": 1,
+   "explanation": "Gostaria de fazer = I'd like to.",
+   "why": [
+    "“O café da manhã está incluído?” se diz “Is breakfast included?”.",
+    "",
+    "“O chuveiro não funciona.” se diz “The shower doesn't work.”."
+   ],
+   "example": {
+    "text": "I'd like to book a room.",
+    "translation": "Eu gostaria de reservar um quarto."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Is breakfast included?",
+   "translation": "O café da manhã está incluído?",
+   "rule": "Na pergunta, is vem primeiro."
+  },
+  {
+   "id": "en-w14-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O café da manhã está incluído?”",
+   "tokens": [
+    "Is",
+    "breakfast",
+    "included"
+   ],
+   "answer": "Is breakfast included",
+   "explanation": "Na pergunta, is vem primeiro.",
+   "example": {
+    "text": "Is breakfast included?",
+    "translation": "O café da manhã está incluído?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The shower doesn't work.",
+   "translation": "O chuveiro não funciona.",
+   "rule": "Work também quer dizer funcionar."
+  },
+  {
+   "id": "en-w14-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The shower doesn't work.”?",
+   "options": [
+    "Poderia trocar as toalhas?",
+    "O chuveiro não funciona.",
+    "Vamos embora amanhã de manhã."
+   ],
+   "answer": 1,
+   "explanation": "Work também quer dizer funcionar.",
+   "why": [
+    "“Poderia trocar as toalhas?” se diz “Could you change the towels?”.",
+    "",
+    "“Vamos embora amanhã de manhã.” se diz “We're leaving tomorrow morning.”."
+   ],
+   "example": {
+    "text": "The shower doesn't work.",
+    "translation": "O chuveiro não funciona."
+   },
+   "more": {
+    "text": "We aren't going to work.",
+    "translation": "Nós não vamos trabalhar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Could you change the towels?",
+   "translation": "Poderia trocar as toalhas?",
+   "rule": "Could you é mais gentil que can you.",
+   "avoid": {
+    "wrong": "You could change?",
+    "right": "Could you change the towels?"
+   }
+  },
+  {
+   "id": "en-w14-a2-g4",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Could you change the towels?",
+    "You could change?"
+   ],
+   "answer": 0,
+   "explanation": "Could you é mais gentil que can you.",
+   "example": {
+    "text": "Could you change the towels?",
+    "translation": "Poderia trocar as toalhas?"
+   },
+   "more": {
+    "text": "Could you change our room?",
+    "translation": "Poderia trocar nosso quarto?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We're leaving tomorrow morning.",
+   "translation": "Vamos embora amanhã de manhã.",
+   "rule": "Já marcado: -ing."
+  },
+  {
+   "id": "en-w14-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “We're leaving tomorrow morning.”?",
+   "options": [
+    "Eu gostaria de reservar um quarto.",
+    "Vamos embora amanhã de manhã.",
+    "O café da manhã está incluído?"
+   ],
+   "answer": 1,
+   "explanation": "Já marcado: -ing.",
+   "why": [
+    "“Eu gostaria de reservar um quarto.” se diz “I'd like to book a room.”.",
+    "",
+    "“O café da manhã está incluído?” se diz “Is breakfast included?”."
+   ],
+   "example": {
+    "text": "We're leaving tomorrow morning.",
+    "translation": "Vamos embora amanhã de manhã."
+   }
+  },
+  {
+   "id": "en-w14-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Could you ___ the towels? (Poderia trocar as toalhas?)",
+   "answers": [
+    "change"
+   ],
+   "explanation": "Could you é mais gentil que can you.",
+   "example": {
+    "text": "Could you change the towels?",
+    "translation": "Poderia trocar as toalhas?"
+   },
+   "more": {
+    "text": "Could you change our room?",
+    "translation": "Poderia trocar nosso quarto?"
+   }
+  },
+  {
+   "id": "en-w14-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'd like to ___ a room. (Eu gostaria de reservar um quarto.)",
+   "answers": [
+    "book"
+   ],
+   "explanation": "Gostaria de fazer = I'd like to.",
+   "example": {
+    "text": "I'd like to book a room.",
+    "translation": "Eu gostaria de reservar um quarto."
+   }
+  },
+  {
+   "id": "en-w14-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We're ___ tomorrow morning. (Vamos embora amanhã de manhã.)",
+   "answers": [
+    "leaving"
+   ],
+   "explanation": "Já marcado: -ing.",
+   "example": {
+    "text": "We're leaving tomorrow morning.",
+    "translation": "Vamos embora amanhã de manhã."
+   }
+  },
+  {
+   "id": "en-w14-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "O café da manhã está incluído?",
+   "instruction": "Escreva em inglês. Use: included",
+   "answers": [
+    "Is breakfast included?"
+   ],
+   "explanation": "Na pergunta, is vem primeiro.",
+   "example": {
+    "text": "Is breakfast included?",
+    "translation": "O café da manhã está incluído?"
+   }
+  },
+  {
+   "id": "en-w14-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "The shower doesn't work.",
+   "answers": [
+    "The shower doesn't work.",
+    "The shower does not work."
+   ],
+   "explanation": "O chuveiro não funciona.",
+   "lang": "en",
+   "example": {
+    "text": "The shower doesn't work.",
+    "translation": "O chuveiro não funciona."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "The shower doesn't work.",
+     "translation": "O chuveiro não funciona."
+    },
+    {
+     "speaker": "Man",
+     "text": "I'm very sorry.",
+     "translation": "Sinto muito."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Could you change our room?",
+     "translation": "Poderia trocar nosso quarto?"
+    },
+    {
+     "speaker": "Man",
+     "text": "Of course. I'll do it now.",
+     "translation": "Claro. Farei isso agora."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w14-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Reserve um quarto e reclame de um problema.",
+  "model": "I'd like to book a room. Is breakfast included? The shower doesn't work.",
+  "checklist": [
+   "Usei I'd like to",
+   "Fiz uma pergunta",
+   "Disse o problema"
+  ]
+ },
+ "vocabulary": []
+}

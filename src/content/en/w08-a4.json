@@ -1,0 +1,296 @@
+{
+ "id": "en-w08-a4",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "O que você fez?",
+ "objective": "Contar ações do passado.",
+ "steps": [
+  {
+   "id": "en-w08-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Nós estávamos cansados.”",
+   "tokens": [
+    "We",
+    "were",
+    "tired"
+   ],
+   "answer": "We were tired",
+   "explanation": "We were tired. = Nós estávamos cansados.",
+   "example": {
+    "text": "We were tired.",
+    "translation": "Nós estávamos cansados."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I watched a film last night.",
+   "translation": "Eu assisti a um filme ontem à noite.",
+   "rule": "No passado, muitos verbos ganham -ed."
+  },
+  {
+   "id": "en-w08-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I watched a film last night.”?",
+   "options": [
+    "Nós fomos à praia.",
+    "Eu assisti a um filme ontem à noite.",
+    "Ela comeu uma pizza."
+   ],
+   "answer": 1,
+   "explanation": "No passado, muitos verbos ganham -ed.",
+   "why": [
+    "“Nós fomos à praia.” se diz “We went to the beach.”.",
+    "",
+    "“Ela comeu uma pizza.” se diz “She ate a pizza.”."
+   ],
+   "example": {
+    "text": "I watched a film last night.",
+    "translation": "Eu assisti a um filme ontem à noite."
+   },
+   "more": {
+    "text": "I watched a film at home.",
+    "translation": "Vi um filme em casa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We went to the beach.",
+   "translation": "Nós fomos à praia.",
+   "rule": "Go no passado = went.",
+   "avoid": {
+    "wrong": "We goed to the beach.",
+    "right": "We went to the beach."
+   }
+  },
+  {
+   "id": "en-w08-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "We went to the beach.",
+    "We goed to the beach."
+   ],
+   "answer": 0,
+   "explanation": "Go no passado = went.",
+   "example": {
+    "text": "We went to the beach.",
+    "translation": "Nós fomos à praia."
+   },
+   "more": {
+    "text": "I went to the beach. And you?",
+    "translation": "Fui à praia. E você?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She ate a pizza.",
+   "translation": "Ela comeu uma pizza.",
+   "rule": "Eat no passado = ate."
+  },
+  {
+   "id": "en-w08-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “She ate a pizza.”?",
+   "options": [
+    "Eu não vi o Tom.",
+    "O que você fez ontem?",
+    "Ela comeu uma pizza."
+   ],
+   "answer": 2,
+   "explanation": "Eat no passado = ate.",
+   "why": [
+    "“Eu não vi o Tom.” se diz “I didn't see Tom.”.",
+    "“O que você fez ontem?” se diz “What did you do yesterday?”.",
+    ""
+   ],
+   "example": {
+    "text": "She ate a pizza.",
+    "translation": "Ela comeu uma pizza."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I didn't see Tom.",
+   "translation": "Eu não vi o Tom.",
+   "rule": "Com didn't, a ação volta à forma normal: see."
+  },
+  {
+   "id": "en-w08-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não vi o Tom.”",
+   "tokens": [
+    "I",
+    "didn't",
+    "see",
+    "Tom"
+   ],
+   "answer": "I didn't see Tom",
+   "explanation": "Com didn't, a ação volta à forma normal: see.",
+   "example": {
+    "text": "I didn't see Tom.",
+    "translation": "Eu não vi o Tom."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "What did you do yesterday?",
+   "translation": "O que você fez ontem?",
+   "rule": "Pergunta no passado usa did."
+  },
+  {
+   "id": "en-w08-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “What did you do yesterday?”?",
+   "options": [
+    "Eu assisti a um filme ontem à noite.",
+    "Nós fomos à praia.",
+    "O que você fez ontem?"
+   ],
+   "answer": 2,
+   "explanation": "Pergunta no passado usa did.",
+   "why": [
+    "“Eu assisti a um filme ontem à noite.” se diz “I watched a film last night.”.",
+    "“Nós fomos à praia.” se diz “We went to the beach.”.",
+    ""
+   ],
+   "example": {
+    "text": "What did you do yesterday?",
+    "translation": "O que você fez ontem?"
+   },
+   "more": {
+    "text": "Did you like it?",
+    "translation": "Você gostou?"
+   }
+  },
+  {
+   "id": "en-w08-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ see Tom. (Eu não vi o Tom.)",
+   "answers": [
+    "didn't"
+   ],
+   "explanation": "Com didn't, a ação volta à forma normal: see.",
+   "example": {
+    "text": "I didn't see Tom.",
+    "translation": "Eu não vi o Tom."
+   }
+  },
+  {
+   "id": "en-w08-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ a film last night. (Eu assisti a um filme ontem à noite.)",
+   "answers": [
+    "watched"
+   ],
+   "explanation": "No passado, muitos verbos ganham -ed.",
+   "example": {
+    "text": "I watched a film last night.",
+    "translation": "Eu assisti a um filme ontem à noite."
+   },
+   "more": {
+    "text": "I watched a film at home.",
+    "translation": "Vi um filme em casa."
+   }
+  },
+  {
+   "id": "en-w08-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What ___ you do yesterday? (O que você fez ontem?)",
+   "answers": [
+    "did"
+   ],
+   "explanation": "Pergunta no passado usa did.",
+   "example": {
+    "text": "What did you do yesterday?",
+    "translation": "O que você fez ontem?"
+   },
+   "more": {
+    "text": "Did you like it?",
+    "translation": "Você gostou?"
+   }
+  },
+  {
+   "id": "en-w08-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Nós fomos à praia.",
+   "instruction": "Escreva em inglês. Use: went",
+   "answers": [
+    "We went to the beach."
+   ],
+   "explanation": "Go no passado = went.",
+   "example": {
+    "text": "We went to the beach.",
+    "translation": "Nós fomos à praia."
+   },
+   "more": {
+    "text": "I went to the beach. And you?",
+    "translation": "Fui à praia. E você?"
+   }
+  },
+  {
+   "id": "en-w08-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I didn't like it.",
+   "answers": [
+    "I didn't like it.",
+    "I did not like it."
+   ],
+   "explanation": "Eu não gostei.",
+   "lang": "en",
+   "example": {
+    "text": "I didn't like it.",
+    "translation": "Eu não gostei."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "What did you do yesterday?",
+     "translation": "O que você fez ontem?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "I went to the beach. And you?",
+     "translation": "Fui à praia. E você?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "I watched a film at home.",
+     "translation": "Vi um filme em casa."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Did you like it?",
+     "translation": "Você gostou?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w08-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte 3 coisas que você fez ontem.",
+  "model": "I went to work. I ate a pizza. I watched a film.",
+  "checklist": [
+   "Usei went ou ate",
+   "Usei um verbo com -ed",
+   "Contei 3 coisas"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/1386"
+}

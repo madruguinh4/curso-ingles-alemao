@@ -1,0 +1,331 @@
+{
+ "id": "en-w09-a5",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "Palavras: Antes era assim",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w09-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Estou com dor de cabeça.”",
+   "tokens": [
+    "I",
+    "have",
+    "a",
+    "headache"
+   ],
+   "answer": "I have a headache",
+   "explanation": "I have a headache. = Estou com dor de cabeça.",
+   "example": {
+    "text": "I have a headache.",
+    "translation": "Estou com dor de cabeça."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "village",
+     "translation": "vilarejo"
+    },
+    {
+     "term": "smoke",
+     "translation": "fumar"
+    },
+    {
+     "term": "used to",
+     "translation": "costumava"
+    },
+    {
+     "term": "play",
+     "translation": "brincar, jogar"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "village",
+     "translation": "vilarejo"
+    },
+    {
+     "term": "smoke",
+     "translation": "fumar"
+    },
+    {
+     "term": "used to",
+     "translation": "costumava"
+    },
+    {
+     "term": "play",
+     "translation": "brincar, jogar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I used to live in a village.",
+    "translation": "Eu morava em um vilarejo."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "life",
+     "translation": "vida"
+    },
+    {
+     "term": "different",
+     "translation": "diferente"
+    },
+    {
+     "term": "use",
+     "translation": "usar"
+    },
+    {
+     "term": "now",
+     "translation": "agora"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "life",
+     "translation": "vida"
+    },
+    {
+     "term": "different",
+     "translation": "diferente"
+    },
+    {
+     "term": "use",
+     "translation": "usar"
+    },
+    {
+     "term": "now",
+     "translation": "agora"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "We didn't use to have a car.",
+    "translation": "Nós não tínhamos carro."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "street",
+     "translation": "rua"
+    },
+    {
+     "term": "cars",
+     "translation": "carros"
+    },
+    {
+     "term": "children",
+     "translation": "crianças"
+    },
+    {
+     "term": "inside",
+     "translation": "dentro"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "street",
+     "translation": "rua"
+    },
+    {
+     "term": "cars",
+     "translation": "carros"
+    },
+    {
+     "term": "children",
+     "translation": "crianças"
+    },
+    {
+     "term": "inside",
+     "translation": "dentro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w09-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “vilarejo”?",
+   "options": [
+    "smoke",
+    "used to",
+    "village"
+   ],
+   "answer": 2,
+   "explanation": "village = vilarejo",
+   "why": [
+    "“smoke” quer dizer “fumar”.",
+    "“used to” quer dizer “costumava”.",
+    ""
+   ],
+   "example": {
+    "text": "I used to live in a village.",
+    "translation": "Eu morava em um vilarejo."
+   }
+  },
+  {
+   "id": "en-w09-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “costumava”?",
+   "options": [
+    "play",
+    "life",
+    "used to"
+   ],
+   "answer": 2,
+   "explanation": "used to = costumava",
+   "why": [
+    "“play” quer dizer “brincar, jogar”.",
+    "“life” quer dizer “vida”.",
+    ""
+   ],
+   "example": {
+    "text": "I used to live in a village.",
+    "translation": "Eu morava em um vilarejo."
+   }
+  },
+  {
+   "id": "en-w09-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “vida”?",
+   "options": [
+    "life",
+    "different",
+    "village"
+   ],
+   "answer": 0,
+   "explanation": "life = vida",
+   "why": [
+    "",
+    "“different” quer dizer “diferente”.",
+    "“village” quer dizer “vilarejo”."
+   ],
+   "example": {
+    "text": "Life is different now.",
+    "translation": "A vida é diferente agora."
+   }
+  },
+  {
+   "id": "en-w09-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "smoke",
+   "answers": [
+    "smoke"
+   ],
+   "explanation": "fumar",
+   "lang": "en",
+   "example": {
+    "text": "She used to smoke.",
+    "translation": "Ela fumava."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w09-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "village\nsmoke\nused to\nplay\nlife\ndifferent",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w09-a5-v1",
+   "term": "village",
+   "translation": "vilarejo",
+   "example": "I used to live in a village.",
+   "exampleTranslation": "Eu morava em um vilarejo."
+  },
+  {
+   "id": "en-w09-a5-v2",
+   "term": "smoke",
+   "translation": "fumar",
+   "example": "She used to smoke.",
+   "exampleTranslation": "Ela fumava."
+  },
+  {
+   "id": "en-w09-a5-v3",
+   "term": "used to",
+   "translation": "costumava",
+   "example": "I used to live in a village.",
+   "exampleTranslation": "Eu morava em um vilarejo."
+  },
+  {
+   "id": "en-w09-a5-v4",
+   "term": "play",
+   "translation": "brincar, jogar",
+   "example": "Did you use to play here?",
+   "exampleTranslation": "Você brincava aqui?"
+  },
+  {
+   "id": "en-w09-a5-v5",
+   "term": "life",
+   "translation": "vida",
+   "example": "Life is different now.",
+   "exampleTranslation": "A vida é diferente agora."
+  },
+  {
+   "id": "en-w09-a5-v6",
+   "term": "different",
+   "translation": "diferente",
+   "example": "Life is different now.",
+   "exampleTranslation": "A vida é diferente agora."
+  },
+  {
+   "id": "en-w09-a5-x1",
+   "term": "cars",
+   "translation": "carros",
+   "example": "There are many cars, and the children play inside.",
+   "exampleTranslation": "Há muitos carros, e as crianças brincam dentro de casa."
+  },
+  {
+   "id": "en-w09-a5-x2",
+   "term": "children",
+   "translation": "crianças",
+   "example": "There are many cars, and the children play inside.",
+   "exampleTranslation": "Há muitos carros, e as crianças brincam dentro de casa."
+  },
+  {
+   "id": "en-w09-a5-x3",
+   "term": "inside",
+   "translation": "dentro",
+   "example": "There are many cars, and the children play inside.",
+   "exampleTranslation": "Há muitos carros, e as crianças brincam dentro de casa."
+  }
+ ]
+}

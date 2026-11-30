@@ -1,0 +1,301 @@
+{
+ "id": "en-w09-a2",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "Quando foi isso?",
+ "objective": "Dizer há quanto tempo algo aconteceu.",
+ "steps": [
+  {
+   "id": "en-w09-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela vai comprar um carro.”",
+   "tokens": [
+    "She's",
+    "going",
+    "to",
+    "buy",
+    "a",
+    "car"
+   ],
+   "answer": "She's going to buy a car",
+   "explanation": "She's going to buy a car. = Ela vai comprar um carro.",
+   "example": {
+    "text": "She's going to buy a car.",
+    "translation": "Ela vai comprar um carro."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "When did you arrive?",
+   "translation": "Quando você chegou?",
+   "rule": "No passado, did faz a pergunta e a ação fica normal."
+  },
+  {
+   "id": "en-w09-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “When did you arrive?”?",
+   "options": [
+    "Quando você chegou?",
+    "Eu comprei há dois dias.",
+    "Ela saiu há uma hora."
+   ],
+   "answer": 0,
+   "explanation": "No passado, did faz a pergunta e a ação fica normal.",
+   "why": [
+    "",
+    "“Eu comprei há dois dias.” se diz “I bought it two days ago.”.",
+    "“Ela saiu há uma hora.” se diz “She left an hour ago.”."
+   ],
+   "example": {
+    "text": "When did you arrive?",
+    "translation": "Quando você chegou?"
+   },
+   "more": {
+    "text": "Did Julia come too?",
+    "translation": "A Julia veio também?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I bought it two days ago.",
+   "translation": "Eu comprei há dois dias.",
+   "rule": "Ago vem depois do tempo.",
+   "avoid": {
+    "wrong": "I bought it ago two days.",
+    "right": "I bought it two days ago."
+   }
+  },
+  {
+   "id": "en-w09-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I bought it two days ago.",
+    "I bought it ago two days."
+   ],
+   "answer": 0,
+   "explanation": "Ago vem depois do tempo.",
+   "example": {
+    "text": "I bought it two days ago.",
+    "translation": "Eu comprei há dois dias."
+   },
+   "more": {
+    "text": "She left an hour ago.",
+    "translation": "Ela saiu há uma hora."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She left an hour ago.",
+   "translation": "Ela saiu há uma hora.",
+   "rule": "Leave no passado = left."
+  },
+  {
+   "id": "en-w09-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “She left an hour ago.”?",
+   "options": [
+    "Ela saiu há uma hora.",
+    "Nós nos conhecemos em 2019.",
+    "Eles não vieram à festa."
+   ],
+   "answer": 0,
+   "explanation": "Leave no passado = left.",
+   "why": [
+    "",
+    "“Nós nos conhecemos em 2019.” se diz “We met in 2019.”.",
+    "“Eles não vieram à festa.” se diz “They didn't come to the party.”."
+   ],
+   "example": {
+    "text": "She left an hour ago.",
+    "translation": "Ela saiu há uma hora."
+   },
+   "more": {
+    "text": "No, she left last week.",
+    "translation": "Não, ela viajou na semana passada."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We met in 2019.",
+   "translation": "Nós nos conhecemos em 2019.",
+   "rule": "Ano usa in."
+  },
+  {
+   "id": "en-w09-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós nos conhecemos em 2019.”",
+   "tokens": [
+    "We",
+    "met",
+    "in",
+    "2019"
+   ],
+   "answer": "We met in 2019",
+   "explanation": "Ano usa in.",
+   "example": {
+    "text": "We met in 2019.",
+    "translation": "Nós nos conhecemos em 2019."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "They didn't come to the party.",
+   "translation": "Eles não vieram à festa.",
+   "rule": "Depois de didn't, a ação fica normal."
+  },
+  {
+   "id": "en-w09-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “They didn't come to the party.”?",
+   "options": [
+    "Quando você chegou?",
+    "Eles não vieram à festa.",
+    "Eu comprei há dois dias."
+   ],
+   "answer": 1,
+   "explanation": "Depois de didn't, a ação fica normal.",
+   "why": [
+    "“Quando você chegou?” se diz “When did you arrive?”.",
+    "",
+    "“Eu comprei há dois dias.” se diz “I bought it two days ago.”."
+   ],
+   "example": {
+    "text": "They didn't come to the party.",
+    "translation": "Eles não vieram à festa."
+   },
+   "more": {
+    "text": "Did Julia come too?",
+    "translation": "A Julia veio também?"
+   }
+  },
+  {
+   "id": "en-w09-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We ___ in 2019. (Nós nos conhecemos em 2019.)",
+   "answers": [
+    "met"
+   ],
+   "explanation": "Ano usa in.",
+   "example": {
+    "text": "We met in 2019.",
+    "translation": "Nós nos conhecemos em 2019."
+   }
+  },
+  {
+   "id": "en-w09-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "When ___ you arrive? (Quando você chegou?)",
+   "answers": [
+    "did"
+   ],
+   "explanation": "No passado, did faz a pergunta e a ação fica normal.",
+   "example": {
+    "text": "When did you arrive?",
+    "translation": "Quando você chegou?"
+   },
+   "more": {
+    "text": "Did Julia come too?",
+    "translation": "A Julia veio também?"
+   }
+  },
+  {
+   "id": "en-w09-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "They didn't ___ to the party. (Eles não vieram à festa.)",
+   "answers": [
+    "come"
+   ],
+   "explanation": "Depois de didn't, a ação fica normal.",
+   "example": {
+    "text": "They didn't come to the party.",
+    "translation": "Eles não vieram à festa."
+   },
+   "more": {
+    "text": "Did Julia come too?",
+    "translation": "A Julia veio também?"
+   }
+  },
+  {
+   "id": "en-w09-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu comprei há dois dias.",
+   "instruction": "Escreva em inglês. Use: ago",
+   "answers": [
+    "I bought it two days ago."
+   ],
+   "explanation": "Ago vem depois do tempo.",
+   "example": {
+    "text": "I bought it two days ago.",
+    "translation": "Eu comprei há dois dias."
+   },
+   "more": {
+    "text": "She left an hour ago.",
+    "translation": "Ela saiu há uma hora."
+   }
+  },
+  {
+   "id": "en-w09-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She left an hour ago.",
+   "answers": [
+    "She left an hour ago."
+   ],
+   "explanation": "Ela saiu há uma hora.",
+   "lang": "en",
+   "example": {
+    "text": "She left an hour ago.",
+    "translation": "Ela saiu há uma hora."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "When did you arrive?",
+     "translation": "Quando você chegou?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Three days ago.",
+     "translation": "Há três dias."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Did Julia come too?",
+     "translation": "A Julia veio também?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "No, she left last week.",
+     "translation": "Não, ela viajou na semana passada."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w09-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte quando você fez 3 coisas.",
+  "model": "I bought my phone a year ago. I met Leo in 2019. I left work an hour ago.",
+  "checklist": [
+   "Usei ago",
+   "Usei in com o ano",
+   "Usei verbos no passado"
+  ]
+ },
+ "vocabulary": []
+}

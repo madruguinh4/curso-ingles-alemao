@@ -1,0 +1,293 @@
+{
+ "id": "en-w13-a1",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "Palavras: Tenho que ir",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w13-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu te ajudo.”",
+   "tokens": [
+    "I'll",
+    "help",
+    "you"
+   ],
+   "answer": "I'll help you",
+   "explanation": "I'll help you. = Eu te ajudo.",
+   "example": {
+    "text": "I'll help you.",
+    "translation": "Eu te ajudo."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "get up",
+     "translation": "levantar-se"
+    },
+    {
+     "term": "early",
+     "translation": "cedo"
+    },
+    {
+     "term": "wear",
+     "translation": "vestir, usar"
+    },
+    {
+     "term": "uniform",
+     "translation": "uniforme"
+    },
+    {
+     "term": "park",
+     "translation": "estacionar"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "get up",
+     "translation": "levantar-se"
+    },
+    {
+     "term": "early",
+     "translation": "cedo"
+    },
+    {
+     "term": "wear",
+     "translation": "vestir, usar"
+    },
+    {
+     "term": "uniform",
+     "translation": "uniforme"
+    },
+    {
+     "term": "park",
+     "translation": "estacionar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I have to get up early.",
+    "translation": "Tenho que levantar cedo."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "sign",
+     "translation": "assinar"
+    },
+    {
+     "term": "mustn't",
+     "translation": "não pode (proibido)"
+    },
+    {
+     "term": "library",
+     "translation": "biblioteca"
+    },
+    {
+     "term": "rules",
+     "translation": "regras"
+    },
+    {
+     "term": "welcome",
+     "translation": "bem-vindo"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "sign",
+     "translation": "assinar"
+    },
+    {
+     "term": "mustn't",
+     "translation": "não pode (proibido)"
+    },
+    {
+     "term": "library",
+     "translation": "biblioteca"
+    },
+    {
+     "term": "rules",
+     "translation": "regras"
+    },
+    {
+     "term": "welcome",
+     "translation": "bem-vindo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "You mustn't park here.",
+    "translation": "É proibido estacionar aqui."
+   }
+  },
+  {
+   "id": "en-w13-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “levantar-se”?",
+   "options": [
+    "get up",
+    "early",
+    "wear"
+   ],
+   "answer": 0,
+   "explanation": "get up = levantar-se",
+   "why": [
+    "",
+    "“early” quer dizer “cedo”.",
+    "“wear” quer dizer “vestir, usar”."
+   ],
+   "example": {
+    "text": "I have to get up early.",
+    "translation": "Tenho que levantar cedo."
+   }
+  },
+  {
+   "id": "en-w13-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “vestir, usar”?",
+   "options": [
+    "wear",
+    "uniform",
+    "park"
+   ],
+   "answer": 0,
+   "explanation": "wear = vestir, usar",
+   "why": [
+    "",
+    "“uniform” quer dizer “uniforme”.",
+    "“park” quer dizer “estacionar”."
+   ],
+   "example": {
+    "text": "She has to wear a uniform.",
+    "translation": "Ela tem que usar uniforme."
+   }
+  },
+  {
+   "id": "en-w13-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “estacionar”?",
+   "options": [
+    "park",
+    "sign",
+    "get up"
+   ],
+   "answer": 0,
+   "explanation": "park = estacionar",
+   "why": [
+    "",
+    "“sign” quer dizer “assinar”.",
+    "“get up” quer dizer “levantar-se”."
+   ],
+   "example": {
+    "text": "You mustn't park here.",
+    "translation": "É proibido estacionar aqui."
+   }
+  },
+  {
+   "id": "en-w13-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "early",
+   "answers": [
+    "early"
+   ],
+   "explanation": "cedo",
+   "lang": "en",
+   "example": {
+    "text": "I have to get up early.",
+    "translation": "Tenho que levantar cedo."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w13-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "get up\nearly\nwear\nuniform\npark\nsign",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w13-a1-v1",
+   "term": "get up",
+   "translation": "levantar-se",
+   "example": "I have to get up early.",
+   "exampleTranslation": "Tenho que levantar cedo."
+  },
+  {
+   "id": "en-w13-a1-v2",
+   "term": "early",
+   "translation": "cedo",
+   "example": "I have to get up early.",
+   "exampleTranslation": "Tenho que levantar cedo."
+  },
+  {
+   "id": "en-w13-a1-v3",
+   "term": "wear",
+   "translation": "vestir, usar",
+   "example": "She has to wear a uniform.",
+   "exampleTranslation": "Ela tem que usar uniforme."
+  },
+  {
+   "id": "en-w13-a1-v4",
+   "term": "uniform",
+   "translation": "uniforme",
+   "example": "She has to wear a uniform.",
+   "exampleTranslation": "Ela tem que usar uniforme."
+  },
+  {
+   "id": "en-w13-a1-v5",
+   "term": "park",
+   "translation": "estacionar",
+   "example": "You mustn't park here.",
+   "exampleTranslation": "É proibido estacionar aqui."
+  },
+  {
+   "id": "en-w13-a1-v6",
+   "term": "sign",
+   "translation": "assinar",
+   "example": "Do I have to sign this?",
+   "exampleTranslation": "Tenho que assinar isto?"
+  },
+  {
+   "id": "en-w13-a1-x1",
+   "term": "library",
+   "translation": "biblioteca",
+   "example": "Welcome to the library.",
+   "exampleTranslation": "Bem-vindo à biblioteca."
+  },
+  {
+   "id": "en-w13-a1-x3",
+   "term": "welcome",
+   "translation": "bem-vindo",
+   "example": "Welcome to the library.",
+   "exampleTranslation": "Bem-vindo à biblioteca."
+  }
+ ]
+}

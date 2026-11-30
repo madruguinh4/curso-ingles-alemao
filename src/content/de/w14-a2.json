@@ -1,0 +1,307 @@
+{
+ "id": "de-w14-a2",
+ "weekId": "de-w14",
+ "language": "de",
+ "title": "Você sabe se…?",
+ "objective": "Perguntar de modo indireto.",
+ "steps": [
+  {
+   "id": "de-w14-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Tome dois comprimidos por dia.”",
+   "tokens": [
+    "Nimm",
+    "zwei",
+    "Tabletten",
+    "am",
+    "Tag"
+   ],
+   "answer": "Nimm zwei Tabletten am Tag",
+   "explanation": "Nimm zwei Tabletten am Tag. = Tome dois comprimidos por dia.",
+   "example": {
+    "text": "Nimm zwei Tabletten am Tag.",
+    "translation": "Tome dois comprimidos por dia."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wissen Sie, wo der Bahnhof ist?",
+   "translation": "O senhor sabe onde fica a estação?",
+   "rule": "Na pergunta indireta, o verbo vai para o fim.",
+   "avoid": {
+    "wrong": "Wissen Sie, wo ist der Bahnhof?",
+    "right": "Wissen Sie, wo der Bahnhof ist?"
+   }
+  },
+  {
+   "id": "de-w14-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Wissen Sie, wo der Bahnhof ist?",
+    "Wissen Sie, wo ist der Bahnhof?"
+   ],
+   "answer": 0,
+   "explanation": "Na pergunta indireta, o verbo vai para o fim.",
+   "example": {
+    "text": "Wissen Sie, wo der Bahnhof ist?",
+    "translation": "O senhor sabe onde fica a estação?"
+   },
+   "more": {
+    "text": "Ich frage mich, warum er so müde ist.",
+    "translation": "Eu me pergunto por que ele está tão cansado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich weiß nicht, ob er kommt.",
+   "translation": "Não sei se ele vem.",
+   "rule": "Se, de dúvida = ob. Se, de condição = wenn."
+  },
+  {
+   "id": "de-w14-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não sei se ele vem.”",
+   "tokens": [
+    "Ich",
+    "weiß",
+    "nicht",
+    "ob",
+    "er",
+    "kommt"
+   ],
+   "answer": "Ich weiß nicht ob er kommt",
+   "explanation": "Se, de dúvida = ob. Se, de condição = wenn.",
+   "example": {
+    "text": "Ich weiß nicht, ob er kommt.",
+    "translation": "Não sei se ele vem."
+   },
+   "more": {
+    "text": "Und wissen Sie, ob sie offen ist?",
+    "translation": "E sabe se está aberto?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Können Sie mir sagen, wann der Zug fährt?",
+   "translation": "Pode me dizer quando o trem sai?",
+   "rule": "Pergunta bem educada."
+  },
+  {
+   "id": "de-w14-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Können Sie mir sagen, wann der Zug fährt?”?",
+   "options": [
+    "Ela pergunta quanto custa isso.",
+    "Pode me dizer quando o trem sai?",
+    "Eu me pergunto por que ele está tão cansado."
+   ],
+   "answer": 1,
+   "explanation": "Pergunta bem educada.",
+   "why": [
+    "“Ela pergunta quanto custa isso.” se diz “Sie fragt, was das kostet.”.",
+    "",
+    "“Eu me pergunto por que ele está tão cansado.” se diz “Ich frage mich, warum er so müde ist.”."
+   ],
+   "example": {
+    "text": "Können Sie mir sagen, wann der Zug fährt?",
+    "translation": "Pode me dizer quando o trem sai?"
+   },
+   "more": {
+    "text": "Der Zug fährt von Gleis zwei.",
+    "translation": "O trem sai da plataforma dois."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie fragt, was das kostet.",
+   "translation": "Ela pergunta quanto custa isso.",
+   "rule": "Was… kostet: verbo no fim."
+  },
+  {
+   "id": "de-w14-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela pergunta quanto custa isso.”",
+   "tokens": [
+    "Sie",
+    "fragt",
+    "was",
+    "das",
+    "kostet"
+   ],
+   "answer": "Sie fragt was das kostet",
+   "explanation": "Was… kostet: verbo no fim.",
+   "example": {
+    "text": "Sie fragt, was das kostet.",
+    "translation": "Ela pergunta quanto custa isso."
+   },
+   "more": {
+    "text": "Was kostet das Hemd?",
+    "translation": "Quanto custa a camisa?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich frage mich, warum er so müde ist.",
+   "translation": "Eu me pergunto por que ele está tão cansado.",
+   "rule": "Sich fragen = perguntar-se."
+  },
+  {
+   "id": "de-w14-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich frage mich, warum er so müde ist.”?",
+   "options": [
+    "O senhor sabe onde fica a estação?",
+    "Eu me pergunto por que ele está tão cansado.",
+    "Não sei se ele vem."
+   ],
+   "answer": 1,
+   "explanation": "Sich fragen = perguntar-se.",
+   "why": [
+    "“O senhor sabe onde fica a estação?” se diz “Wissen Sie, wo der Bahnhof ist?”.",
+    "",
+    "“Não sei se ele vem.” se diz “Ich weiß nicht, ob er kommt.”."
+   ],
+   "example": {
+    "text": "Ich frage mich, warum er so müde ist.",
+    "translation": "Eu me pergunto por que ele está tão cansado."
+   },
+   "more": {
+    "text": "Warum lernst du Deutsch?",
+    "translation": "Por que você aprende alemão?"
+   }
+  },
+  {
+   "id": "de-w14-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie fragt, was das ___. (Ela pergunta quanto custa isso.)",
+   "answers": [
+    "kostet"
+   ],
+   "explanation": "Was… kostet: verbo no fim.",
+   "example": {
+    "text": "Sie fragt, was das kostet.",
+    "translation": "Ela pergunta quanto custa isso."
+   },
+   "more": {
+    "text": "Was kostet das Hemd?",
+    "translation": "Quanto custa a camisa?"
+   }
+  },
+  {
+   "id": "de-w14-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wissen Sie, wo der Bahnhof ___? (O senhor sabe onde fica a estação?)",
+   "answers": [
+    "ist"
+   ],
+   "explanation": "Na pergunta indireta, o verbo vai para o fim.",
+   "example": {
+    "text": "Wissen Sie, wo der Bahnhof ist?",
+    "translation": "O senhor sabe onde fica a estação?"
+   },
+   "more": {
+    "text": "Ich frage mich, warum er so müde ist.",
+    "translation": "Eu me pergunto por que ele está tão cansado."
+   }
+  },
+  {
+   "id": "de-w14-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich frage mich, ___ er so müde ist. (Eu me pergunto por que ele está tão cansado.)",
+   "answers": [
+    "warum"
+   ],
+   "explanation": "Sich fragen = perguntar-se.",
+   "example": {
+    "text": "Ich frage mich, warum er so müde ist.",
+    "translation": "Eu me pergunto por que ele está tão cansado."
+   },
+   "more": {
+    "text": "Warum lernst du Deutsch?",
+    "translation": "Por que você aprende alemão?"
+   }
+  },
+  {
+   "id": "de-w14-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Não sei se ele vem.",
+   "instruction": "Escreva em alemão. Use: ob",
+   "answers": [
+    "Ich weiß nicht, ob er kommt."
+   ],
+   "explanation": "Se, de dúvida = ob. Se, de condição = wenn.",
+   "example": {
+    "text": "Ich weiß nicht, ob er kommt.",
+    "translation": "Não sei se ele vem."
+   },
+   "more": {
+    "text": "Und wissen Sie, ob sie offen ist?",
+    "translation": "E sabe se está aberto?"
+   }
+  },
+  {
+   "id": "de-w14-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Können Sie mir sagen, wann der Zug fährt?",
+   "answers": [
+    "Können Sie mir sagen, wann der Zug fährt?"
+   ],
+   "explanation": "Pode me dizer quando o trem sai?",
+   "lang": "de",
+   "example": {
+    "text": "Können Sie mir sagen, wann der Zug fährt?",
+    "translation": "Pode me dizer quando o trem sai?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Entschuldigung, wissen Sie, wo die Post ist?",
+     "translation": "Com licença, sabe onde fica o correio?"
+    },
+    {
+     "speaker": "Mann",
+     "text": "Ja, neben der Bank.",
+     "translation": "Sim, ao lado do banco."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Und wissen Sie, ob sie offen ist?",
+     "translation": "E sabe se está aberto?"
+    },
+    {
+     "speaker": "Mann",
+     "text": "Nein, das weiß ich nicht.",
+     "translation": "Não, isso eu não sei."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w14-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Faça 3 perguntas indiretas e educadas.",
+  "model": "Wissen Sie, wo der Bahnhof ist? Können Sie mir sagen, wann der Zug fährt? Wissen Sie, ob das Museum offen ist?",
+  "checklist": [
+   "Usei Wissen Sie",
+   "Usei ob",
+   "Pus o verbo no fim"
+  ]
+ },
+ "vocabulary": []
+}

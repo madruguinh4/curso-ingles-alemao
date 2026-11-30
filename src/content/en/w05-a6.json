@@ -1,0 +1,287 @@
+{
+ "id": "en-w05-a6",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "A conta, por favor",
+ "objective": "Comentar a comida e pagar.",
+ "steps": [
+  {
+   "id": "en-w05-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Tem três ovos.”",
+   "tokens": [
+    "There",
+    "are",
+    "three",
+    "eggs"
+   ],
+   "answer": "There are three eggs",
+   "explanation": "There are three eggs. = Tem três ovos.",
+   "example": {
+    "text": "There are three eggs.",
+    "translation": "Tem três ovos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The soup is delicious.",
+   "translation": "A sopa está deliciosa.",
+   "rule": "Está e é têm a mesma forma: is."
+  },
+  {
+   "id": "en-w05-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The soup is delicious.”?",
+   "options": [
+    "Isto está salgado demais.",
+    "Pode trazer a conta, por favor?",
+    "A sopa está deliciosa."
+   ],
+   "answer": 2,
+   "explanation": "Está e é têm a mesma forma: is.",
+   "why": [
+    "“Isto está salgado demais.” se diz “This is too salty.”.",
+    "“Pode trazer a conta, por favor?” se diz “Can I have the bill, please?”.",
+    ""
+   ],
+   "example": {
+    "text": "The soup is delicious.",
+    "translation": "A sopa está deliciosa."
+   },
+   "more": {
+    "text": "Yes, the soup was delicious. Can I pay by card?",
+    "translation": "Sim, a sopa estava deliciosa. Posso pagar com cartão?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "This is too salty.",
+   "translation": "Isto está salgado demais.",
+   "rule": "Too antes = demais."
+  },
+  {
+   "id": "en-w05-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isto está salgado demais.”",
+   "tokens": [
+    "This",
+    "is",
+    "too",
+    "salty"
+   ],
+   "answer": "This is too salty",
+   "explanation": "Too antes = demais.",
+   "example": {
+    "text": "This is too salty.",
+    "translation": "Isto está salgado demais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Can I have the bill, please?",
+   "translation": "Pode trazer a conta, por favor?",
+   "rule": "Bill = conta. Nos EUA, check."
+  },
+  {
+   "id": "en-w05-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Can I have the bill, please?”?",
+   "options": [
+    "Posso pagar com cartão?",
+    "Fique com o troco.",
+    "Pode trazer a conta, por favor?"
+   ],
+   "answer": 2,
+   "explanation": "Bill = conta. Nos EUA, check.",
+   "why": [
+    "“Posso pagar com cartão?” se diz “Can I pay by card?”.",
+    "“Fique com o troco.” se diz “Keep the change.”.",
+    ""
+   ],
+   "example": {
+    "text": "Can I have the bill, please?",
+    "translation": "Pode trazer a conta, por favor?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Can I pay by card?",
+   "translation": "Posso pagar com cartão?",
+   "rule": "Com cartão = by card."
+  },
+  {
+   "id": "en-w05-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Posso pagar com cartão?”",
+   "tokens": [
+    "Can",
+    "I",
+    "pay",
+    "by",
+    "card"
+   ],
+   "answer": "Can I pay by card",
+   "explanation": "Com cartão = by card.",
+   "example": {
+    "text": "Can I pay by card?",
+    "translation": "Posso pagar com cartão?"
+   },
+   "more": {
+    "text": "Yes, the soup was delicious. Can I pay by card?",
+    "translation": "Sim, a sopa estava deliciosa. Posso pagar com cartão?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Keep the change.",
+   "translation": "Fique com o troco.",
+   "rule": "Change = troco."
+  },
+  {
+   "id": "en-w05-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Keep the change.”?",
+   "options": [
+    "Fique com o troco.",
+    "A sopa está deliciosa.",
+    "Isto está salgado demais."
+   ],
+   "answer": 0,
+   "explanation": "Change = troco.",
+   "why": [
+    "",
+    "“A sopa está deliciosa.” se diz “The soup is delicious.”.",
+    "“Isto está salgado demais.” se diz “This is too salty.”."
+   ],
+   "example": {
+    "text": "Keep the change.",
+    "translation": "Fique com o troco."
+   }
+  },
+  {
+   "id": "en-w05-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Can I ___ by card? (Posso pagar com cartão?)",
+   "answers": [
+    "pay"
+   ],
+   "explanation": "Com cartão = by card.",
+   "example": {
+    "text": "Can I pay by card?",
+    "translation": "Posso pagar com cartão?"
+   },
+   "more": {
+    "text": "Yes, the soup was delicious. Can I pay by card?",
+    "translation": "Sim, a sopa estava deliciosa. Posso pagar com cartão?"
+   }
+  },
+  {
+   "id": "en-w05-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The soup is ___. (A sopa está deliciosa.)",
+   "answers": [
+    "delicious"
+   ],
+   "explanation": "Está e é têm a mesma forma: is.",
+   "example": {
+    "text": "The soup is delicious.",
+    "translation": "A sopa está deliciosa."
+   },
+   "more": {
+    "text": "Yes, the soup was delicious. Can I pay by card?",
+    "translation": "Sim, a sopa estava deliciosa. Posso pagar com cartão?"
+   }
+  },
+  {
+   "id": "en-w05-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Keep the ___. (Fique com o troco.)",
+   "answers": [
+    "change"
+   ],
+   "explanation": "Change = troco.",
+   "example": {
+    "text": "Keep the change.",
+    "translation": "Fique com o troco."
+   }
+  },
+  {
+   "id": "en-w05-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Isto está salgado demais.",
+   "instruction": "Escreva em inglês. Use: too",
+   "answers": [
+    "This is too salty."
+   ],
+   "explanation": "Too antes = demais.",
+   "example": {
+    "text": "This is too salty.",
+    "translation": "Isto está salgado demais."
+   }
+  },
+  {
+   "id": "en-w05-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "The rice is delicious.",
+   "answers": [
+    "The rice is delicious."
+   ],
+   "explanation": "O arroz está gostoso.",
+   "lang": "en",
+   "example": {
+    "text": "The rice is delicious.",
+    "translation": "O arroz está gostoso."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Can I have the bill, please?",
+     "translation": "A conta, por favor?"
+    },
+    {
+     "speaker": "Waiter",
+     "text": "Of course. Was everything OK?",
+     "translation": "Claro. Estava tudo bem?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Yes, the soup was delicious. Can I pay by card?",
+     "translation": "Sim, a sopa estava deliciosa. Posso pagar com cartão?"
+    },
+    {
+     "speaker": "Waiter",
+     "text": "Yes, no problem.",
+     "translation": "Sim, sem problema."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w05-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Elogie a comida, peça a conta e diga como vai pagar.",
+  "model": "The soup is delicious. Can I have the bill, please? Can I pay by card?",
+  "checklist": [
+   "Elogiei com is",
+   "Pedi the bill",
+   "Perguntei by card"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/462902"
+}

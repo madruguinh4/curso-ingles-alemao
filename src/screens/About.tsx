@@ -1,6 +1,6 @@
 import { Card, Screen } from '../components/ui'
 import { Mascot, MASCOTS, MASCOT_ORDER } from '../components/mascots/Mascots'
-import { TOTAL_MONTHS, TOTAL_WEEKS } from '../content/curriculum'
+import { TOTAL_WEEKS } from '../content/curriculum'
 
 export function About() {
   return (
@@ -9,9 +9,12 @@ export function About() {
         <Card>
           <h2 className="font-bold mb-2">O que este curso é</h2>
           <ul className="list-disc pl-5 grid gap-1 text-sm">
-            <li>{TOTAL_WEEKS} semanas em {TOTAL_MONTHS} etapas, com um objetivo prático por semana (“pedir uma refeição”, “resolver um check-in”).</li>
+            <li>{TOTAL_WEEKS} unidades de 6 aulas curtas (uma de palavras, outra de uso), cada unidade com um objetivo prático (“pedir comida”, “comprar uma passagem”).</li>
             <li>Aulas curtas, uma ideia por tela: uma frase com áudio, a regra em uma linha e logo um exercício.</li>
             <li>Gramática sem jargão: padrões simples como “Eu sou = I'm”.</li>
+            <li>Nenhuma palavra é usada antes de ser ensinada: primeiro vem a aula de palavras, depois a de uso.</li>
+            <li>Toda aula lembra as anteriores; você primeiro reconhece cada frase e depois produz, e cada erro vem com o motivo e um exemplo. A correção fica para o fim da lição.</li>
+            <li>Na revisão você reconhece a palavra, depois escreve e completa a frase.</li>
             <li>Revisão espaçada do vocabulário e acompanhamento por habilidade: ouvir, ler, escrever, falar.</li>
             <li>Você estuda quando pode. O app registra os dias de estudo, sem cobrar.</li>
             <li>No fim, um kit exportável para continuar sozinho — o objetivo é você não precisar mais do app.</li>
@@ -32,16 +35,24 @@ export function About() {
           <h2 className="font-bold mb-2">O que este curso não é</h2>
           <ul className="list-disc pl-5 grid gap-1 text-sm">
             <li>Não promete fluência. As metas seguem o seu nível inicial e o tempo que você dedica.</li>
-            <li>Usa os níveis A1–B1 do Quadro Europeu só para organizar o conteúdo. As verificações internas não são certificações.</li>
+            <li>Percorre os temas e estruturas centrais de A1, A2 e B1. Chegar ao nível também pede ouvir, ler e conversar fora do app. As verificações internas não são certificações.</li>
             <li>Não tem vidas, castigos por faltar nem bloqueios.</li>
             <li>Nesta versão não há tutor de IA nem reconhecimento de voz — o app avisa onde isso faria diferença.</li>
           </ul>
         </Card>
         <Card>
           <h2 className="font-bold mb-2">Metas realistas</h2>
-          <p className="text-sm">Com as {TOTAL_WEEKS} semanas cumpridas, o esperado é uma base sólida de A1–A2 e transição para B1 nas habilidades que você mais praticar. Um nível oficial exige um exame reconhecido (Cambridge, IELTS, Goethe, telc).</p>
+          <p className="text-sm">Com as {TOTAL_WEEKS} unidades, você terá praticado do primeiro “oi” até contar histórias, dar opinião, escrever um e-mail formal e reclamar com educação. As aulas sozinhas não somam as horas de estudo de um B1: converse, leia e ouça também. Um nível oficial exige um exame reconhecido (Cambridge, IELTS, Goethe, telc).</p>
         </Card>
       </div>
+      <Card className="mt-4">
+        <h2 className="font-bold mb-2">Fontes</h2>
+        <ul className="list-disc pl-5 grid gap-1 text-sm">
+          <li>Frases reais dos ditados: <a className="underline" href="https://tatoeba.org">Tatoeba</a>, CC BY 2.0 FR, por seus colaboradores. Algumas traduções foram adaptadas. O link da frase aparece no fim da aula.</li>
+          <li>Vocabulário de inglês conferido com: The CEFR-J Wordlist Version 1.5, Yukio Tono, Tokyo University of Foreign Studies.</li>
+          <li>Vocabulário de alemão conferido com: <a className="underline" href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a>, Hermit Dave, CC BY-SA 4.0.</li>
+        </ul>
+      </Card>
     </Screen>
   )
 }

@@ -1,0 +1,329 @@
+{
+ "id": "en-w18-a6",
+ "weekId": "en-w18",
+ "language": "en",
+ "title": "Pediu que eu…",
+ "objective": "Repassar pedidos e ordens.",
+ "steps": [
+  {
+   "id": "en-w18-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela perguntou se eu era casado.”",
+   "tokens": [
+    "She",
+    "asked",
+    "if",
+    "I",
+    "was",
+    "married"
+   ],
+   "answer": "She asked if I was married",
+   "explanation": "She asked if I was married. = Ela perguntou se eu era casado.",
+   "example": {
+    "text": "She asked if I was married.",
+    "translation": "Ela perguntou se eu era casado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She asked me to wait.",
+   "translation": "Ela me pediu para esperar.",
+   "rule": "Pedir a alguém para fazer = ask + pessoa + to.",
+   "avoid": {
+    "wrong": "She asked me that I wait.",
+    "right": "She asked me to wait."
+   }
+  },
+  {
+   "id": "en-w18-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "She asked me that I wait.",
+    "She asked me to wait."
+   ],
+   "answer": 1,
+   "explanation": "Pedir a alguém para fazer = ask + pessoa + to.",
+   "example": {
+    "text": "She asked me to wait.",
+    "translation": "Ela me pediu para esperar."
+   },
+   "more": {
+    "text": "He told us not to worry.",
+    "translation": "Ele nos disse para não nos preocuparmos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "He told us not to worry.",
+   "translation": "Ele nos disse para não nos preocuparmos.",
+   "rule": "Na negativa: not to."
+  },
+  {
+   "id": "en-w18-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele nos disse para não nos preocuparmos.”",
+   "tokens": [
+    "He",
+    "told",
+    "us",
+    "not",
+    "to",
+    "worry"
+   ],
+   "answer": "He told us not to worry",
+   "explanation": "Na negativa: not to.",
+   "example": {
+    "text": "He told us not to worry.",
+    "translation": "Ele nos disse para não nos preocuparmos."
+   },
+   "more": {
+    "text": "You shouldn't worry.",
+    "translation": "Você não deveria se preocupar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The doctor advised me to rest.",
+   "translation": "O médico me aconselhou a descansar.",
+   "rule": "Advise = aconselhar."
+  },
+  {
+   "id": "en-w18-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The doctor advised me to rest.”?",
+   "options": [
+    "Avisaram a gente sobre a tempestade.",
+    "Quero que você escute.",
+    "O médico me aconselhou a descansar."
+   ],
+   "answer": 2,
+   "explanation": "Advise = aconselhar.",
+   "why": [
+    "“Avisaram a gente sobre a tempestade.” se diz “They warned us about the storm.”.",
+    "“Quero que você escute.” se diz “I want you to listen.”.",
+    ""
+   ],
+   "example": {
+    "text": "The doctor advised me to rest.",
+    "translation": "O médico me aconselhou a descansar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "They warned us about the storm.",
+   "translation": "Avisaram a gente sobre a tempestade.",
+   "rule": "Warn about = alertar sobre."
+  },
+  {
+   "id": "en-w18-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Avisaram a gente sobre a tempestade.”",
+   "tokens": [
+    "They",
+    "warned",
+    "us",
+    "about",
+    "the",
+    "storm"
+   ],
+   "answer": "They warned us about the storm",
+   "explanation": "Warn about = alertar sobre.",
+   "example": {
+    "text": "They warned us about the storm.",
+    "translation": "Avisaram a gente sobre a tempestade."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I want you to listen.",
+   "translation": "Quero que você escute.",
+   "rule": "Quero que você faça = I want you to."
+  },
+  {
+   "id": "en-w18-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I want you to listen.”?",
+   "options": [
+    "Ela me pediu para esperar.",
+    "Ele nos disse para não nos preocuparmos.",
+    "Quero que você escute."
+   ],
+   "answer": 2,
+   "explanation": "Quero que você faça = I want you to.",
+   "why": [
+    "“Ela me pediu para esperar.” se diz “She asked me to wait.”.",
+    "“Ele nos disse para não nos preocuparmos.” se diz “He told us not to worry.”.",
+    ""
+   ],
+   "example": {
+    "text": "I want you to listen.",
+    "translation": "Quero que você escute."
+   },
+   "more": {
+    "text": "How much sugar do you want?",
+    "translation": "Quanto açúcar você quer?"
+   }
+  },
+  {
+   "id": "en-w18-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "They ___ us about the storm. (Avisaram a gente sobre a tempestade.)",
+   "answers": [
+    "warned"
+   ],
+   "explanation": "Warn about = alertar sobre.",
+   "example": {
+    "text": "They warned us about the storm.",
+    "translation": "Avisaram a gente sobre a tempestade."
+   }
+  },
+  {
+   "id": "en-w18-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She asked me ___ wait. (Ela me pediu para esperar.)",
+   "answers": [
+    "to"
+   ],
+   "explanation": "Pedir a alguém para fazer = ask + pessoa + to.",
+   "example": {
+    "text": "She asked me to wait.",
+    "translation": "Ela me pediu para esperar."
+   },
+   "more": {
+    "text": "He told us not to worry.",
+    "translation": "Ele nos disse para não nos preocuparmos."
+   }
+  },
+  {
+   "id": "en-w18-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ you to listen. (Quero que você escute.)",
+   "answers": [
+    "want"
+   ],
+   "explanation": "Quero que você faça = I want you to.",
+   "example": {
+    "text": "I want you to listen.",
+    "translation": "Quero que você escute."
+   },
+   "more": {
+    "text": "How much sugar do you want?",
+    "translation": "Quanto açúcar você quer?"
+   }
+  },
+  {
+   "id": "en-w18-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ele nos disse para não nos preocuparmos.",
+   "instruction": "Escreva em inglês. Use: worry",
+   "answers": [
+    "He told us not to worry."
+   ],
+   "explanation": "Na negativa: not to.",
+   "example": {
+    "text": "He told us not to worry.",
+    "translation": "Ele nos disse para não nos preocuparmos."
+   },
+   "more": {
+    "text": "You shouldn't worry.",
+    "translation": "Você não deveria se preocupar."
+   }
+  },
+  {
+   "id": "en-w18-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "The doctor advised me to rest.",
+   "answers": [
+    "The doctor advised me to rest."
+   ],
+   "explanation": "O médico me aconselhou a descansar.",
+   "lang": "en",
+   "example": {
+    "text": "The doctor advised me to rest.",
+    "translation": "O médico me aconselhou a descansar."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Too much advice",
+   "sentences": [
+    {
+     "text": "When I told my family that I wanted to open a café, everyone had an opinion.",
+     "translation": "Quando contei à minha família que queria abrir um café, todos tinham uma opinião."
+    },
+    {
+     "text": "My father said it was a terrible idea and advised me to keep my job.",
+     "translation": "Meu pai disse que era uma péssima ideia e me aconselhou a manter o emprego."
+    },
+    {
+     "text": "My sister asked if I had enough money.",
+     "translation": "Minha irmã perguntou se eu tinha dinheiro suficiente."
+    },
+    {
+     "text": "My aunt told me not to listen to them and promised to come every day.",
+     "translation": "Minha tia me disse para não dar ouvidos a eles e prometeu ir todo dia."
+    },
+    {
+     "text": "Only my grandmother asked me what I really wanted.",
+     "translation": "Só minha avó me perguntou o que eu realmente queria."
+    },
+    {
+     "text": "I told her I wanted to be proud of my work.",
+     "translation": "Eu disse que queria ter orgulho do meu trabalho."
+    },
+    {
+     "text": "She said that was the only answer she needed.",
+     "translation": "Ela disse que era a única resposta de que precisava."
+    }
+   ]
+  },
+  {
+   "id": "en-w18-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que a avó fez de diferente?",
+   "options": [
+    "Ofereceu dinheiro",
+    "Perguntou o que a pessoa queria",
+    "Mandou manter o emprego"
+   ],
+   "answer": 1,
+   "explanation": "Perguntou o que a pessoa queria.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Only my grandmother asked me what I really wanted.",
+    "translation": "Só minha avó me perguntou o que eu realmente queria."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w18-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 4 frases contando conselhos que te deram.",
+  "model": "My father told me to study. My sister asked if I was sure. A friend advised me to wait. My mother said it was a good idea.",
+  "checklist": [
+   "Usei told me to",
+   "Usei asked if",
+   "Usei advised",
+   "Escrevi 4 frases"
+  ]
+ },
+ "vocabulary": []
+}

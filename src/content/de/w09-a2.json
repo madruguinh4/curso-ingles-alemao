@@ -1,0 +1,272 @@
+{
+ "id": "de-w09-a2",
+ "weekId": "de-w09",
+ "language": "de",
+ "title": "Fui ou fiz?",
+ "objective": "Escolher entre haben e sein no passado.",
+ "steps": [
+  {
+   "id": "de-w09-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela quer comprar um carro.”",
+   "tokens": [
+    "Sie",
+    "will",
+    "ein",
+    "Auto",
+    "kaufen"
+   ],
+   "answer": "Sie will ein Auto kaufen",
+   "explanation": "Sie will ein Auto kaufen. = Ela quer comprar um carro.",
+   "example": {
+    "text": "Sie will ein Auto kaufen.",
+    "translation": "Ela quer comprar um carro."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich bin gestern spät aufgestanden.",
+   "translation": "Ontem eu me levantei tarde.",
+   "rule": "Mudou de lugar ou de estado? Use sein.",
+   "avoid": {
+    "wrong": "Ich habe aufgestanden.",
+    "right": "Ich bin aufgestanden."
+   }
+  },
+  {
+   "id": "de-w09-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich habe aufgestanden.",
+    "Ich bin aufgestanden."
+   ],
+   "answer": 1,
+   "explanation": "Mudou de lugar ou de estado? Use sein.",
+   "example": {
+    "text": "Ich bin gestern spät aufgestanden.",
+    "translation": "Ontem eu me levantei tarde."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir haben eingekauft.",
+   "translation": "Nós fizemos compras.",
+   "rule": "Verbo que se separa: ge- fica no meio."
+  },
+  {
+   "id": "de-w09-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós fizemos compras.”",
+   "tokens": [
+    "Wir",
+    "haben",
+    "eingekauft"
+   ],
+   "answer": "Wir haben eingekauft",
+   "explanation": "Verbo que se separa: ge- fica no meio.",
+   "example": {
+    "text": "Wir haben eingekauft.",
+    "translation": "Nós fizemos compras."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie ist zu Hause geblieben.",
+   "translation": "Ela ficou em casa.",
+   "rule": "Bleiben também usa sein."
+  },
+  {
+   "id": "de-w09-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Sie ist zu Hause geblieben.”?",
+   "options": [
+    "Ela ficou em casa.",
+    "Ele não me contou nada.",
+    "Quando você chegou?"
+   ],
+   "answer": 0,
+   "explanation": "Bleiben também usa sein.",
+   "why": [
+    "",
+    "“Ele não me contou nada.” se diz “Er hat mir nichts erzählt.”.",
+    "“Quando você chegou?” se diz “Wann bist du angekommen?”."
+   ],
+   "example": {
+    "text": "Sie ist zu Hause geblieben.",
+    "translation": "Ela ficou em casa."
+   },
+   "more": {
+    "text": "Ich bin zu Hause geblieben.",
+    "translation": "Eu fiquei em casa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er hat mir nichts erzählt.",
+   "translation": "Ele não me contou nada.",
+   "rule": "Verbos com er-, be- e ver- não levam ge-."
+  },
+  {
+   "id": "de-w09-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele não me contou nada.”",
+   "tokens": [
+    "Er",
+    "hat",
+    "mir",
+    "nichts",
+    "erzählt"
+   ],
+   "answer": "Er hat mir nichts erzählt",
+   "explanation": "Verbos com er-, be- e ver- não levam ge-.",
+   "example": {
+    "text": "Er hat mir nichts erzählt.",
+    "translation": "Ele não me contou nada."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wann bist du angekommen?",
+   "translation": "Quando você chegou?",
+   "rule": "Ankommen: an-ge-kommen."
+  },
+  {
+   "id": "de-w09-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wann bist du angekommen?”?",
+   "options": [
+    "Quando você chegou?",
+    "Ontem eu me levantei tarde.",
+    "Nós fizemos compras."
+   ],
+   "answer": 0,
+   "explanation": "Ankommen: an-ge-kommen.",
+   "why": [
+    "",
+    "“Ontem eu me levantei tarde.” se diz “Ich bin gestern spät aufgestanden.”.",
+    "“Nós fizemos compras.” se diz “Wir haben eingekauft.”."
+   ],
+   "example": {
+    "text": "Wann bist du angekommen?",
+    "translation": "Quando você chegou?"
+   }
+  },
+  {
+   "id": "de-w09-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er hat mir nichts ___. (Ele não me contou nada.)",
+   "answers": [
+    "erzählt"
+   ],
+   "explanation": "Verbos com er-, be- e ver- não levam ge-.",
+   "example": {
+    "text": "Er hat mir nichts erzählt.",
+    "translation": "Ele não me contou nada."
+   }
+  },
+  {
+   "id": "de-w09-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich bin gestern spät ___. (Ontem eu me levantei tarde.)",
+   "answers": [
+    "aufgestanden"
+   ],
+   "explanation": "Mudou de lugar ou de estado? Use sein.",
+   "example": {
+    "text": "Ich bin gestern spät aufgestanden.",
+    "translation": "Ontem eu me levantei tarde."
+   }
+  },
+  {
+   "id": "de-w09-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wann bist du ___? (Quando você chegou?)",
+   "answers": [
+    "angekommen"
+   ],
+   "explanation": "Ankommen: an-ge-kommen.",
+   "example": {
+    "text": "Wann bist du angekommen?",
+    "translation": "Quando você chegou?"
+   }
+  },
+  {
+   "id": "de-w09-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Nós fizemos compras.",
+   "instruction": "Escreva em alemão. Use: eingekauft",
+   "answers": [
+    "Wir haben eingekauft."
+   ],
+   "explanation": "Verbo que se separa: ge- fica no meio.",
+   "example": {
+    "text": "Wir haben eingekauft.",
+    "translation": "Nós fizemos compras."
+   }
+  },
+  {
+   "id": "de-w09-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sie ist zu Hause geblieben.",
+   "answers": [
+    "Sie ist zu Hause geblieben."
+   ],
+   "explanation": "Ela ficou em casa.",
+   "lang": "de",
+   "example": {
+    "text": "Sie ist zu Hause geblieben.",
+    "translation": "Ela ficou em casa."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Wann bist du angekommen?",
+     "translation": "Quando você chegou?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Gestern Abend. Und du?",
+     "translation": "Ontem à noite. E você?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ich bin zu Hause geblieben.",
+     "translation": "Eu fiquei em casa."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Was hast du gemacht?",
+     "translation": "O que você fez?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w09-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte 3 coisas que fez no fim de semana.",
+  "model": "Ich bin spät aufgestanden. Ich habe eingekauft. Ich bin zu Hause geblieben.",
+  "checklist": [
+   "Usei bin com movimento",
+   "Usei habe",
+   "Pus a ação no fim"
+  ]
+ },
+ "vocabulary": []
+}

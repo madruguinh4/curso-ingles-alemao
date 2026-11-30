@@ -1,0 +1,330 @@
+{
+ "id": "en-w18-a5",
+ "weekId": "en-w18",
+ "language": "en",
+ "title": "Palavras: Pediu que eu…",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w18-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Se eu tivesse sabido, teria ligado.”",
+   "tokens": [
+    "If",
+    "I",
+    "had",
+    "known",
+    "I'd",
+    "have",
+    "called"
+   ],
+   "answer": "If I had known I'd have called",
+   "explanation": "If I had known, I'd have called. = Se eu tivesse sabido, teria ligado.",
+   "example": {
+    "text": "If I had known, I'd have called.",
+    "translation": "Se eu tivesse sabido, teria ligado."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "advise",
+     "translation": "aconselhar"
+    },
+    {
+     "term": "warn",
+     "translation": "alertar"
+    },
+    {
+     "term": "storm",
+     "translation": "tempestade"
+    }
+   ]
+  },
+  {
+   "id": "en-w18-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "advise",
+     "translation": "aconselhar"
+    },
+    {
+     "term": "warn",
+     "translation": "alertar"
+    },
+    {
+     "term": "storm",
+     "translation": "tempestade"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "They warned us about the storm.",
+    "translation": "Avisaram a gente sobre a tempestade."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "worry",
+     "translation": "preocupar-se"
+    },
+    {
+     "term": "want",
+     "translation": "querer"
+    },
+    {
+     "term": "us",
+     "translation": "nos, nós"
+    },
+    {
+     "term": "advised",
+     "translation": "aconselhou"
+    }
+   ]
+  },
+  {
+   "id": "en-w18-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "worry",
+     "translation": "preocupar-se"
+    },
+    {
+     "term": "want",
+     "translation": "querer"
+    },
+    {
+     "term": "us",
+     "translation": "nos, nós"
+    },
+    {
+     "term": "advised",
+     "translation": "aconselhou"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "He told us not to worry.",
+    "translation": "Ele nos disse para não nos preocuparmos."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "warned",
+     "translation": "alertou"
+    },
+    {
+     "term": "proud",
+     "translation": "orgulhoso"
+    },
+    {
+     "term": "answer",
+     "translation": "resposta"
+    },
+    {
+     "term": "needed",
+     "translation": "precisava"
+    }
+   ]
+  },
+  {
+   "id": "en-w18-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "warned",
+     "translation": "alertou"
+    },
+    {
+     "term": "proud",
+     "translation": "orgulhoso"
+    },
+    {
+     "term": "answer",
+     "translation": "resposta"
+    },
+    {
+     "term": "needed",
+     "translation": "precisava"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "They warned us about the storm.",
+    "translation": "Avisaram a gente sobre a tempestade."
+   }
+  },
+  {
+   "id": "en-w18-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “aconselhar”?",
+   "options": [
+    "warn",
+    "storm",
+    "advise"
+   ],
+   "answer": 2,
+   "explanation": "advise = aconselhar",
+   "why": [
+    "“warn” quer dizer “alertar”.",
+    "“storm” quer dizer “tempestade”.",
+    ""
+   ],
+   "example": {
+    "text": "The doctor advised me to rest.",
+    "translation": "O médico me aconselhou a descansar."
+   }
+  },
+  {
+   "id": "en-w18-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “tempestade”?",
+   "options": [
+    "worry",
+    "want",
+    "storm"
+   ],
+   "answer": 2,
+   "explanation": "storm = tempestade",
+   "why": [
+    "“worry” quer dizer “preocupar-se”.",
+    "“want” quer dizer “querer”.",
+    ""
+   ],
+   "example": {
+    "text": "They warned us about the storm.",
+    "translation": "Avisaram a gente sobre a tempestade."
+   }
+  },
+  {
+   "id": "en-w18-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “querer”?",
+   "options": [
+    "want",
+    "us",
+    "advise"
+   ],
+   "answer": 0,
+   "explanation": "want = querer",
+   "why": [
+    "",
+    "“us” quer dizer “nos, nós”.",
+    "“advise” quer dizer “aconselhar”."
+   ],
+   "example": {
+    "text": "I want you to listen.",
+    "translation": "Quero que você escute."
+   }
+  },
+  {
+   "id": "en-w18-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "warn",
+   "answers": [
+    "warn"
+   ],
+   "explanation": "alertar",
+   "lang": "en",
+   "example": {
+    "text": "They warned us about the storm.",
+    "translation": "Avisaram a gente sobre a tempestade."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w18-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "advise\nwarn\nstorm\nworry\nwant\nus",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w18-a5-v1",
+   "term": "advise",
+   "translation": "aconselhar",
+   "example": "The doctor advised me to rest.",
+   "exampleTranslation": "O médico me aconselhou a descansar."
+  },
+  {
+   "id": "en-w18-a5-v2",
+   "term": "warn",
+   "translation": "alertar",
+   "example": "They warned us about the storm.",
+   "exampleTranslation": "Avisaram a gente sobre a tempestade."
+  },
+  {
+   "id": "en-w18-a5-v3",
+   "term": "storm",
+   "translation": "tempestade",
+   "example": "They warned us about the storm.",
+   "exampleTranslation": "Avisaram a gente sobre a tempestade."
+  },
+  {
+   "id": "en-w18-a5-v4",
+   "term": "worry",
+   "translation": "preocupar-se",
+   "example": "He told us not to worry.",
+   "exampleTranslation": "Ele nos disse para não nos preocuparmos."
+  },
+  {
+   "id": "en-w18-a5-v5",
+   "term": "want",
+   "translation": "querer",
+   "example": "I want you to listen.",
+   "exampleTranslation": "Quero que você escute."
+  },
+  {
+   "id": "en-w18-a5-v6",
+   "term": "us",
+   "translation": "nos, nós",
+   "example": "They warned us about the storm.",
+   "exampleTranslation": "Avisaram a gente sobre a tempestade."
+  },
+  {
+   "id": "en-w18-a5-x1",
+   "term": "proud",
+   "translation": "orgulhoso",
+   "example": "I told her I wanted to be proud of my work.",
+   "exampleTranslation": "Eu disse que queria ter orgulho do meu trabalho."
+  },
+  {
+   "id": "en-w18-a5-x2",
+   "term": "answer",
+   "translation": "resposta",
+   "example": "She said that was the only answer she needed.",
+   "exampleTranslation": "Ela disse que era a única resposta de que precisava."
+  },
+  {
+   "id": "en-w18-a5-x3",
+   "term": "needed",
+   "translation": "precisava",
+   "example": "She said that was the only answer she needed.",
+   "exampleTranslation": "Ela disse que era a única resposta de que precisava."
+  }
+ ]
+}

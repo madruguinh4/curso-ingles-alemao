@@ -1,0 +1,480 @@
+# Formato: ver scripts/build-course.mjs
+== 1 | Primeiro contato | Cumprimentar, dizer nome e origem e despedir-se.
+## Olá! Eu sou… | Dizer oi, seu nome e tchau.
+- Hi! I'm {Tom}. = Oi! Eu sou o Tom. | Eu sou = I'm, a forma curta de I am.
+- My {name} is Ana. = Meu nome é Ana. | My = meu, minha.
+- {Nice} to meet you. = Prazer em conhecer você. | Só no primeiro encontro.
+- {You} are Leo. = Você é o Leo. | Em inglês o "você" nunca some. | Are Leo. > You are Leo.
+- See you {later}! = Até mais! | Para se despedir.
+w hi = oi @1
+w name = nome @2
+w my = meu, minha @2
+w nice to meet you = prazer em conhecer você @3
+w you = você @4
+w see you later = até mais @5
+d Tom: Hi! I'm Tom. = Oi! Eu sou o Tom.
+d Ana: Hello, Tom. My name is Ana. = Olá, Tom. Meu nome é Ana.
+d Tom: Nice to meet you, Ana. = Prazer, Ana.
+d Ana: Nice to meet you too. See you later! = Prazer também. Até mais!
+p speaking | Fale em voz alta: oi, seu nome e tchau. | Hi! My name is Ana. Nice to meet you. See you later! | Disse oi; Disse meu nome; Me despedi
+## De onde você é? | Dizer de onde você é.
+- Where are you {from}? = De onde você é? | Pergunta pronta: decore inteira.
+- I'm from {Brazil}. = Eu sou do Brasil. | Sou de… = I'm from…
+- I am {Brazilian}. = Eu sou brasileira. | Nacionalidade com letra maiúscula.
+- {She} is from Japan. = Ela é do Japão. | Ela = she; ele = he. Com eles, use is. | She are from Japan. > She is from Japan.
+- Are {they} from Canada? = Eles são do Canadá? | Na pergunta, are vem primeiro.
+w where = onde @1
+w from = de (origem) @1
+w Brazil = Brasil @2
+w Brazilian = brasileiro(a) @3
+w she = ela @4
+w they = eles, elas @5
+d Tom: Where are you from? = De onde você é?
+d Ana: I'm from Brazil. And you? = Sou do Brasil. E você?
+d Tom: I'm from Canada. = Sou do Canadá.
+d Ana: Cool! Is it cold there? = Legal! É frio lá?
+p speaking | Diga de onde você é e de onde é um amigo. | I'm from Brazil. I am Brazilian. She is from Japan. | Disse I'm from; Disse a nacionalidade; Usei is para outra pessoa
+## Como vai? | Cumprimentar em cada hora do dia.
+- Good {morning}! = Bom dia! | Até o meio-dia.
+- How {are} you? = Como vai você? | Pergunta pronta: decore inteira.
+- I'm {fine}, thanks. = Estou bem, obrigado. | Sou e estou são iguais: I'm.
+- Good {night}! = Boa noite, até amanhã! | Para chegar à noite, diga Good evening.
+- I'm {not} from here. = Eu não sou daqui. | Não vem depois de am. | I not am from here. > I'm not from here.
+w good morning = bom dia @1
+w how = como @2
+w fine = bem @3
+w thanks = obrigado(a) @3
+w good night = boa noite (despedida) @4
+w not = não @5
+d Ana: Good morning! How are you? = Bom dia! Como vai?
+d Tom: I'm fine, thanks. And you? = Bem, obrigado. E você?
+d Ana: I'm fine too. = Estou bem também.
+d Tom: Have a nice day! = Tenha um bom dia!
+p speaking | Cumprimente alguém de manhã e responda como você está. | Good morning! How are you? I'm fine, thanks. | Disse Good morning; Perguntei How are you; Respondi com I'm fine
+== 2 | Você e os outros | Dizer idade, trabalho e contato.
+## Quantos anos? | Perguntar e dizer a idade.
+- How {old} are you? = Quantos anos você tem? | Em inglês, idade se pergunta com old.
+- I {am} twenty years old. = Eu tenho vinte anos. | Idade usa am, não have. | I have twenty years. > I am twenty years old.
+- She {is} thirty. = Ela tem trinta anos. | Com she, use is.
+- He is {only} ten. = Ele só tem dez anos. | Only = só.
+- My brother is {eighteen}. = Meu irmão tem dezoito anos. | De 13 a 19, o número termina em -teen.
+w old = velho; anos (idade) @1
+w twenty = vinte @2
+w year = ano @2
+w thirty = trinta @3
+w only = só, apenas @4
+w ten = dez @4
+w brother = irmão @5
+w eighteen = dezoito @5
+d Tom: How old are you, Ana? = Quantos anos você tem, Ana?
+d Ana: I'm twenty years old. And you? = Tenho vinte anos. E você?
+d Tom: I'm thirty. = Tenho trinta.
+d Ana: My brother is thirty too! = Meu irmão também tem trinta!
+r She is twenty years old. = Ela tem vinte anos. #4479448
+p speaking | Diga a sua idade e a de alguém da família. | I'm thirty years old. My brother is eighteen. | Usei I'm para a minha idade; Usei is para a outra pessoa; Disse os números em inglês
+## O que você faz? | Falar de trabalho e estudo.
+- What do you {do}? = O que você faz? | É assim que se pergunta a profissão.
+- I'm {a} teacher. = Eu sou professora. | Profissão sempre leva a ou an. | I'm teacher. > I'm a teacher.
+- He is {an} actor. = Ele é ator. | Antes de som de vogal, use an.
+- I {work} in a hospital. = Eu trabalho em um hospital. | Eu trabalho = I work.
+- They {are} students. = Eles são estudantes. | Com they, use are.
+w do = fazer @1
+w teacher = professor(a) @2
+w actor = ator @3
+w work = trabalhar @4
+w hospital = hospital @4
+w they = eles, elas @5
+w student = estudante @5
+w in = em, dentro de @4
+d Ana: What do you do, Tom? = O que você faz, Tom?
+d Tom: I'm a nurse. I work in a hospital. = Sou enfermeiro. Trabalho em um hospital.
+d Ana: Great! I'm a teacher. = Que ótimo! Eu sou professora.
+d Tom: My brothers are students. = Meus irmãos são estudantes.
+r Is he a teacher? = Ele é professor? #300638
+p speaking | Diga o que você faz e onde. | I'm a teacher. I work in a school. | Usei a ou an; Disse I work in…; Falei sem ler
+## Qual é o seu número? | Trocar telefone e e-mail.
+- What's your phone {number}? = Qual é o número do seu telefone? | What's = qual é.
+- {My} number is five, two, nine. = Meu número é cinco, dois, nove. | My = meu, minha. | Mine number > My number
+- What's {your} email address? = Qual é o seu endereço de e-mail? | Your = seu, sua.
+- Can you {repeat} that, please? = Você pode repetir isso, por favor? | Can you…? pede um favor.
+- {Please} call me tomorrow. = Por favor, me ligue amanhã. | Please = por favor.
+w phone = telefone @1
+w number = número @1
+w my = meu, minha @2
+w your = seu, sua @3
+w address = endereço @3
+w repeat = repetir @4
+w please = por favor @5
+w call = ligar, chamar @5
+d Tom: What's your phone number? = Qual é o seu telefone?
+d Ana: It's five, two, nine, four. = É cinco, dois, nove, quatro.
+d Tom: Can you repeat that, please? = Pode repetir, por favor?
+d Ana: Sure! Five, two, nine, four. = Claro! Cinco, dois, nove, quatro.
+r Is he your teacher? = Ele é seu professor? #282885
+p speaking | Diga um número de telefone inventado e peça para repetirem outro. | My number is five, two, nine, four. Can you repeat that, please? | Disse My number is; Disse os números um a um; Usei please
+== 3 | Minha gente | Apresentar e descrever pessoas.
+## Minha família | Apresentar a família.
+- This {is} my mother. = Esta é a minha mãe. | This is apresenta alguém.
+- I {have} two sisters. = Eu tenho duas irmãs. | Com mais de um, quase sempre entra um s.
+- She {has} a son. = Ela tem um filho. | Com she e he, have vira has. | She have a son. > She has a son.
+- {His} name is Leo. = O nome dele é Leo. | His = dele.
+- {Her} name is Julia. = O nome dela é Julia. | Her = dela.
+w mother = mãe @1
+w have = ter @2
+w sister = irmã @2
+w has = tem (ele, ela) @3
+w son = filho @3
+w his = dele @4
+w her = dela @5
+w name = nome @4
+d Ana: This is my sister. Her name is Julia. = Esta é minha irmã. O nome dela é Julia.
+d Tom: Nice to meet you, Julia. = Prazer, Julia.
+d Ana: She has a son. = Ela tem um filho.
+d Julia: Yes, his name is Leo. = Sim, o nome dele é Leo.
+r I have a sister. = Tenho uma irmã. #1447094
+p speaking | Apresente duas pessoas da sua família. | This is my mother. Her name is Maria. I have a brother. His name is Leo. | Usei This is; Usei his ou her; Disse os nomes
+## Como é essa pessoa? | Descrever pessoas.
+- She is {tall}. = Ela é alta. | A característica não muda: he is tall, she is tall.
+- He has {short} hair. = Ele tem cabelo curto. | A característica vem antes: short hair. | hair short > short hair
+- My friend is {funny}. = Meu amigo é engraçado. | Funny = engraçado.
+- They are {very} nice. = Eles são muito legais. | Very = muito.
+- He {isn't} shy. = Ele não é tímido. | Não é = isn't.
+w tall = alto(a) @1
+w short = curto(a) @2
+w hair = cabelo @2
+w friend = amigo(a) @3
+w funny = engraçado(a) @3
+w very = muito @4
+w nice = legal @4
+w shy = tímido(a) @5
+d Tom: Is your brother tall? = Seu irmão é alto?
+d Ana: Yes, he's tall and he has short hair. = Sim, ele é alto e tem cabelo curto.
+d Tom: Is he shy? = Ele é tímido?
+d Ana: No, he isn't. He's very funny! = Não. Ele é muito engraçado!
+r Are you her friend? = Você é amigo dela? #1160344
+p writing | Descreva um amigo em 3 frases. | My friend is tall. He has short hair. He is very funny. | Usei is; Usei has; Pus a característica antes da palavra
+## Do que você gosta? | Falar de gostos.
+- I {like} music. = Eu gosto de música. | Sem "de": I like music. | I like of music. > I like music.
+- I {don't} like coffee. = Eu não gosto de café. | Eu não… = I don't…
+- {Do} you like dogs? = Você gosta de cachorros? | Pergunta com you começa com Do.
+- She {likes} books. = Ela gosta de livros. | Com she e he, entra um s: likes.
+- He {doesn't} like fish. = Ele não gosta de peixe. | Com he e she: doesn't, e like sem s.
+w like = gostar de @1
+w music = música @1
+w coffee = café @2
+w dog = cachorro @3
+w book = livro @4
+w fish = peixe @5
+w don't = não (eu, você, eles) @2
+w doesn't = não (ele, ela) @5
+d Ana: Do you like music? = Você gosta de música?
+d Tom: Yes, I do. But I don't like rock. = Gosto. Mas não gosto de rock.
+d Ana: My sister likes rock. = Minha irmã gosta de rock.
+d Tom: Does she like jazz? = Ela gosta de jazz?
+r Do you like your brother? = Você gosta do seu irmão? #1641931
+p speaking | Diga 2 coisas de que você gosta e 1 de que não gosta. | I like music. I like dogs. I don't like coffee. | Disse I like sem "of"; Disse I don't like; Falei 3 coisas
+== 4 | Meu dia | Contar sua rotina e dizer as horas.
+## Que horas são? | Perguntar e dizer as horas.
+- What {time} is it? = Que horas são? | Pergunta pronta: decore inteira.
+- It's seven {o'clock}. = São sete horas. | O'clock só na hora cheia. | It's seven hours. > It's seven o'clock.
+- It's {half} past eight. = São oito e meia. | Half past = e meia.
+- The class is {at} nine. = A aula é às nove. | Hora usa at.
+- The shop {opens} at ten. = A loja abre às dez. | Com he, she ou it, entra um s: opens.
+w time = hora, tempo @1
+w o'clock = em ponto (hora cheia) @2
+w half = metade, meia @3
+w past = depois de (horas) @3
+w class = aula @4
+w shop = loja @5
+w open = abrir @5
+w at = às (horas) @4
+d Ana: Excuse me, what time is it? = Com licença, que horas são?
+d Tom: It's half past eight. = São oito e meia.
+d Ana: Oh no! My class is at nine. = Ah, não! Minha aula é às nove.
+d Tom: Don't worry. You have time. = Não se preocupe. Você tem tempo.
+r I have class tomorrow. = Eu tenho aula amanhã. #2075
+p speaking | Diga que horas são agora e a hora de um compromisso. | It's seven o'clock. My class is at nine. | Comecei com It's; Usei at no compromisso; Disse as horas em inglês
+## Minha rotina | Contar o que você faz todo dia.
+- I {wake} up at six. = Eu acordo às seis. | Wake up = acordar.
+- I {have} breakfast at seven. = Eu tomo café da manhã às sete. | Tomar café da manhã = have breakfast.
+- I {go} to work by bus. = Eu vou para o trabalho de ônibus. | De ônibus = by bus.
+- She {goes} home at five. = Ela vai para casa às cinco. | Go home não leva to. | She goes to home. > She goes home.
+- We {sleep} at eleven. = Nós dormimos às onze. | We = nós.
+w wake up = acordar @1
+w breakfast = café da manhã @2
+w go = ir @3
+w bus = ônibus @3
+w home = casa, lar @4
+w five = cinco @4
+w sleep = dormir @5
+w eleven = onze @5
+d Tom: What time do you wake up? = A que horas você acorda?
+d Ana: I wake up at six. And you? = Acordo às seis. E você?
+d Tom: At eight. I go to work at nine. = Às oito. Vou para o trabalho às nove.
+d Ana: You're lucky! = Que sorte!
+r Is he at home? = Ele está em casa? #294392
+p speaking | Conte 3 coisas da sua manhã com a hora. | I wake up at six. I have breakfast at seven. I go to work at eight. | Usei at com a hora; Disse I wake up; Contei 3 coisas
+## Sempre ou nunca? | Dizer com que frequência.
+- I {always} drink water. = Eu sempre bebo água. | Always vem antes da ação. | I drink always water. > I always drink water.
+- She {never} eats meat. = Ela nunca come carne. | Never já diz não.
+- We {sometimes} cook together. = Às vezes cozinhamos juntos. | Sometimes = às vezes.
+- I work {every} day. = Eu trabalho todo dia. | Every day = todo dia.
+- I play football {on} Sundays. = Eu jogo futebol aos domingos. | Dia da semana usa on.
+w always = sempre @1
+w drink = beber @1
+w water = água @1
+w never = nunca @2
+w meat = carne @2
+w sometimes = às vezes @3
+w every day = todo dia @4
+w Sunday = domingo @5
+d Ana: Do you cook every day? = Você cozinha todo dia?
+d Tom: No, I never cook! = Não, eu nunca cozinho!
+d Ana: I always cook on Sundays. = Eu sempre cozinho aos domingos.
+d Tom: Can I come on Sunday? = Posso ir no domingo?
+r Do you drink coffee every day? = Você bebe café todos os dias? #4049109
+p writing | Escreva algo que você sempre, às vezes e nunca faz. | I always drink water. I sometimes cook. I never eat meat. | Usei always; Usei sometimes; Usei never
+== 5 | À mesa | Pedir comida e bebida.
+## Pedindo no café | Fazer um pedido educado.
+- I'd {like} a coffee, please. = Eu queria um café, por favor. | I'd like é mais educado que I want. | I want a coffee. > I'd like a coffee, please.
+- Can I {have} some water? = Pode me dar um pouco de água? | Can I have…? pede algo.
+- {Would} you like milk? = Você gostaria de leite? | Would you like…? oferece algo.
+- A sandwich {and} an orange juice, please. = Um sanduíche e um suco de laranja, por favor. | And = e.
+- That's {all}, thank you. = É só isso, obrigado. | That's all = é só isso.
+w I'd like = eu queria @1
+w some = um pouco de, alguns @2
+w would you like = você gostaria de @3
+w milk = leite @3
+w sandwich = sanduíche @4
+w juice = suco @4
+w orange = laranja @4
+w that's all = é só isso @5
+d Waiter: Hello! What would you like? = Olá! O que você gostaria?
+d Ana: I'd like a coffee, please. = Queria um café, por favor.
+d Waiter: Would you like milk? = Gostaria de leite?
+d Ana: No, thank you. That's all. = Não, obrigada. É só isso.
+r Tom doesn't like milk. = Tom não gosta de leite. #3734204
+p speaking | Peça uma bebida e uma comida. | I'd like a coffee and a sandwich, please. That's all, thank you. | Usei I'd like; Usei please; Terminei com thank you
+## No mercado | Falar de quantidade.
+- There {is} some bread. = Tem um pouco de pão. | Tem (um só) = there is. | Have some bread. > There is some bread.
+- There {are} three eggs. = Tem três ovos. | Tem (vários) = there are.
+- We don't have {any} rice. = Não temos arroz nenhum. | Em frase negativa, some vira any.
+- How {many} apples do you want? = Quantas maçãs você quer? | Dá para contar? How many.
+- How {much} sugar do you want? = Quanto açúcar você quer? | Não dá para contar? How much.
+w bread = pão @1
+w there are = tem, há (vários) @2
+w egg = ovo @2
+w any = nenhum, algum @3
+w rice = arroz @3
+w apple = maçã @4
+w sugar = açúcar @5
+w want = querer @4
+d Tom: Do we have any eggs? = Temos ovos?
+d Ana: Yes, there are three eggs. = Sim, tem três ovos.
+d Tom: And bread? = E pão?
+d Ana: No, we don't have any bread. = Não, não temos pão.
+r What do you want? = O que você quer? #1622
+p speaking | Diga 2 coisas que tem na sua cozinha e 1 que não tem. | There is some bread. There are three eggs. We don't have any milk. | Usei there is; Usei there are; Usei any na negativa
+## A conta, por favor | Comentar a comida e pagar.
+- The soup is {delicious}. = A sopa está deliciosa. | Está e é têm a mesma forma: is.
+- This is {too} salty. = Isto está salgado demais. | Too antes = demais.
+- Can I have the {bill}, please? = Pode trazer a conta, por favor? | Bill = conta. Nos EUA, check.
+- Can I {pay} by card? = Posso pagar com cartão? | Com cartão = by card.
+- Keep the {change}. = Fique com o troco. | Change = troco.
+w soup = sopa @1
+w delicious = delicioso(a) @1
+w too = demais @2
+w salty = salgado(a) @2
+w bill = conta @3
+w pay = pagar @4
+w card = cartão @4
+w change = troco @5
+d Ana: Can I have the bill, please? = A conta, por favor?
+d Waiter: Of course. Was everything OK? = Claro. Estava tudo bem?
+d Ana: Yes, the soup was delicious. Can I pay by card? = Sim, a sopa estava deliciosa. Posso pagar com cartão?
+d Waiter: Yes, no problem. = Sim, sem problema.
+r The rice is delicious. = O arroz está gostoso. #462902
+p speaking | Elogie a comida, peça a conta e diga como vai pagar. | The soup is delicious. Can I have the bill, please? Can I pay by card? | Elogiei com is; Pedi the bill; Perguntei by card
+== 6 | Por aí | Descrever lugares e se localizar.
+## Minha casa | Descrever onde você mora.
+- I {live} in a small flat. = Eu moro em um apartamento pequeno. | Flat no Reino Unido; apartment nos EUA.
+- There are two {bedrooms}. = Há dois quartos. | Bedroom = quarto de dormir.
+- The keys are {on} the table. = As chaves estão na mesa. | On = em cima, encostado.
+- The cat is {under} the bed. = O gato está embaixo da cama. | Under = embaixo de.
+- My bag is {in} the kitchen. = Minha bolsa está na cozinha. | In = dentro. | My bag is on the kitchen. > My bag is in the kitchen.
+w live = morar @1
+w small = pequeno(a) @1
+w flat = apartamento @1
+w bedroom = quarto @2
+w key = chave @3
+w table = mesa @3
+w under = embaixo de @4
+w kitchen = cozinha @5
+d Ana: Where are my keys? = Onde estão minhas chaves?
+d Tom: Are they on the table? = Estão na mesa?
+d Ana: No, they aren't. = Não.
+d Tom: Look! They're under the bed. = Olha! Estão embaixo da cama.
+r I live in Brazil. = Eu moro no Brasil. #6782507
+p speaking | Descreva sua casa e diga onde está um objeto. | I live in a small flat. There are two bedrooms. My bag is in the kitchen. | Disse I live in; Usei there is ou there are; Usei in, on ou under
+## Como chego lá? | Pedir e entender direções.
+- Excuse me, where is the {station}? = Com licença, onde fica a estação? | Excuse me chama a atenção; sorry pede desculpa.
+- Go {straight} ahead. = Siga em frente. | Para orientar, comece direto pela ação.
+- Turn {left} at the bank. = Vire à esquerda no banco. | Left = esquerda.
+- It's on the {right}. = Fica à direita. | À direita = on the right. | in the right > on the right
+- The hotel is {next} to the park. = O hotel fica ao lado do parque. | Next to = ao lado de.
+w excuse me = com licença @1
+w station = estação @1
+w straight ahead = em frente @2
+w turn = virar @3
+w left = esquerda @3
+w right = direita @4
+w next to = ao lado de @5
+w park = parque @5
+d Ana: Excuse me, where is the station? = Com licença, onde fica a estação?
+d Man: Go straight ahead and turn left. = Siga em frente e vire à esquerda.
+d Ana: Is it far? = É longe?
+d Man: No, it's next to the park. = Não, fica ao lado do parque.
+r You can go to the bus station. = Você pode ir à estação de ônibus. #1698674
+p speaking | Explique como chegar a um lugar perto de você. | Go straight ahead. Turn left at the bank. It's on the right. | Usei go straight; Usei turn left ou right; Disse onde fica
+## De ônibus ou de trem? | Comprar passagem e viajar.
+- A {ticket} to London, please. = Uma passagem para Londres, por favor. | Ticket to + lugar.
+- What time does the train {leave}? = A que horas o trem sai? | Com does, leave fica sem s. | does the train leaves > does the train leave
+- Which {platform} is it? = Qual é a plataforma? | Which = qual, entre opções.
+- The bus is {late}. = O ônibus está atrasado. | Late = atrasado.
+- We {need} to change trains. = Precisamos trocar de trem. | Precisar fazer = need to.
+w ticket = passagem, bilhete @1
+w train = trem @2
+w leave = sair, partir @2
+w which = qual @3
+w platform = plataforma @3
+w late = atrasado(a) @4
+w need = precisar @5
+w change trains = trocar de trem @5
+d Ana: A ticket to London, please. = Uma passagem para Londres, por favor.
+d Man: Here you are. = Aqui está.
+d Ana: What time does the train leave? = A que horas o trem sai?
+d Man: At ten o'clock, platform two. = Às dez horas, plataforma dois.
+r I want to go by train. = Eu quero ir de trem. #6272583
+p speaking | Compre uma passagem e pergunte a hora e a plataforma. | A ticket to London, please. What time does the train leave? Which platform is it? | Pedi a ticket to…; Perguntei a hora; Perguntei a plataforma
+== 7 | Fazendo coisas | Comprar, combinar e pedir ajuda.
+## Na loja | Comprar roupa.
+- How {much} is this shirt? = Quanto custa esta camisa? | Um só: How much is.
+- How much {are} these shoes? = Quanto custam estes sapatos? | Vários: How much are. | How much is these shoes? > How much are these shoes?
+- Can I {try} it on? = Posso experimentar? | Try on = experimentar roupa.
+- It's too {big} for me. = É grande demais para mim. | For me = para mim.
+- I'll {take} the blue one. = Vou levar o azul. | One evita repetir a palavra.
+w shirt = camisa @1
+w how much = quanto @1
+w shoe = sapato @2
+w these = estes, estas @2
+w try on = experimentar @3
+w big = grande @4
+w take = levar, pegar @5
+w blue = azul @5
+d Ana: How much is this shirt? = Quanto custa esta camisa?
+d Man: It's twenty pounds. = Custa vinte libras.
+d Ana: Can I try it on? = Posso experimentar?
+d Man: Of course, over there. = Claro, ali.
+r I'm going to change my shirt. = Vou trocar minha camisa. #321632
+p speaking | Pergunte o preço, peça para experimentar e decida. | How much is this shirt? Can I try it on? I'll take the blue one. | Perguntei How much; Usei try it on; Decidi com I'll take
+## Você pode vir? | Convidar, aceitar e recusar.
+- {Can} you swim? = Você sabe nadar? | Can = saber ou poder.
+- I {can't} come tonight. = Não posso ir hoje à noite. | Não posso = can't.
+- {Let's} go to the cinema. = Vamos ao cinema. | Let's faz um convite.
+- Are you {free} on Friday? = Você está livre na sexta? | Dia da semana usa on. | free in Friday > free on Friday
+- Sorry, I'm {busy}. = Desculpe, estou ocupado. | Busy = ocupado.
+w can = poder, saber @1
+w swim = nadar @1
+w tonight = hoje à noite @2
+w let's = vamos (convite) @3
+w cinema = cinema @3
+w free = livre @4
+w Friday = sexta-feira @4
+w busy = ocupado(a) @5
+d Tom: Are you free on Friday? = Você está livre na sexta?
+d Ana: Sorry, I'm busy. = Desculpe, estou ocupada.
+d Tom: Can you come on Sunday? = Você pode vir no domingo?
+d Ana: Yes, I can. Let's go to the cinema! = Posso. Vamos ao cinema!
+r Tomorrow is Friday. = Amanhã é sexta-feira. #3133499
+p speaking | Convide alguém para algo e dê uma desculpa educada. | Let's go to the cinema. Are you free on Friday? Sorry, I'm busy. | Convidei com Let's; Usei on com o dia; Recusei com Sorry
+## Não estou bem | Dizer o que dói e pedir ajuda.
+- I {have} a headache. = Estou com dor de cabeça. | Dor usa have. | I am with headache. > I have a headache.
+- My back {hurts}. = Minhas costas doem. | Back é um só: hurts com s.
+- You {should} see a doctor. = Você deveria ir ao médico. | Should dá conselho.
+- I'm {cold}. = Estou com frio. | Frio, calor, fome e sede usam am, não have.
+- Can you {help} me, please? = Você pode me ajudar, por favor? | Help me = me ajude.
+w headache = dor de cabeça @1
+w back = costas @2
+w hurt = doer @2
+w should = deveria @3
+w doctor = médico(a) @3
+w cold = com frio @4
+w help = ajudar @5
+w me = me, mim @5
+d Tom: Are you OK? = Você está bem?
+d Ana: No. I have a headache and I'm cold. = Não. Estou com dor de cabeça e com frio.
+d Tom: You should see a doctor. = Você deveria ir ao médico.
+d Ana: Can you help me, please? = Pode me ajudar, por favor?
+r How can I help you? = Como posso ajudá-lo? #436103
+p speaking | Diga dois sintomas e peça ajuda. | I have a headache. My back hurts. Can you help me, please? | Usei I have; Usei hurts; Pedi ajuda com please
+== 8 | Ontem e amanhã | Contar o que passou e o que vem.
+## Como foi ontem? | Dizer como as coisas eram.
+- I {was} at home yesterday. = Eu estava em casa ontem. | Am e is no passado = was.
+- We {were} tired. = Nós estávamos cansados. | Are no passado = were. | We was tired. > We were tired.
+- {Were} you at the party? = Você estava na festa? | Na pergunta, were vem primeiro.
+- The film {wasn't} good. = O filme não foi bom. | Não foi = wasn't.
+- It was {rainy} last week. = Estava chuvoso na semana passada. | Last week = semana passada.
+w was = era, estava @1
+w yesterday = ontem @1
+w were = eram, estavam @2
+w tired = cansado(a) @2
+w party = festa @3
+w film = filme @4
+w rainy = chuvoso(a) @5
+w last week = semana passada @5
+d Tom: Were you at the party? = Você estava na festa?
+d Ana: No, I was at home. I was tired. = Não, eu estava em casa. Estava cansada.
+d Tom: The party was great! = A festa foi ótima!
+d Ana: And the music? = E a música?
+r We were all tired. = Todos nós estávamos cansados. #248995
+p speaking | Diga onde você estava ontem e como se sentia. | I was at home yesterday. I was tired. | Usei was; Disse yesterday; Falei 2 frases
+## O que você fez? | Contar ações do passado.
+- I {watched} a film last night. = Eu assisti a um filme ontem à noite. | No passado, muitos verbos ganham -ed.
+- We {went} to the beach. = Nós fomos à praia. | Go no passado = went. | We goed to the beach. > We went to the beach.
+- She {ate} a pizza. = Ela comeu uma pizza. | Eat no passado = ate.
+- I {didn't} see Tom. = Eu não vi o Tom. | Com didn't, a ação volta à forma normal: see.
+- What {did} you do yesterday? = O que você fez ontem? | Pergunta no passado usa did.
+w watch = assistir @1
+w last night = ontem à noite @1
+w went = foi, fomos (passado de go) @2
+w beach = praia @2
+w ate = comeu (passado de eat) @3
+w pizza = pizza @3
+w didn't = não (passado) @4
+w did = (marca pergunta no passado) @5
+d Tom: What did you do yesterday? = O que você fez ontem?
+d Ana: I went to the beach. And you? = Fui à praia. E você?
+d Tom: I watched a film at home. = Vi um filme em casa.
+d Ana: Did you like it? = Você gostou?
+r I didn't like it. = Eu não gostei. #1386
+p speaking | Conte 3 coisas que você fez ontem. | I went to work. I ate a pizza. I watched a film. | Usei went ou ate; Usei um verbo com -ed; Contei 3 coisas
+## E amanhã? | Falar de planos.
+- I'm {going} to travel tomorrow. = Eu vou viajar amanhã. | Plano: am, is ou are + going to.
+- She's going {to} buy a car. = Ela vai comprar um carro. | Não esqueça o to. | She's going buy a car. > She's going to buy a car.
+- We {aren't} going to work. = Nós não vamos trabalhar. | Negue com aren't.
+- {Are} you going to study? = Você vai estudar? | Na pergunta, are vem primeiro.
+- I {hope} to see you soon. = Espero ver você em breve. | Soon = em breve.
+w travel = viajar @1
+w tomorrow = amanhã @1
+w buy = comprar @2
+w car = carro @2
+w study = estudar @4
+w hope = esperar (ter esperança) @5
+w see = ver @5
+w soon = em breve @5
+d Ana: What are you going to do tomorrow? = O que você vai fazer amanhã?
+d Tom: I'm going to travel. = Vou viajar.
+d Ana: Great! Where? = Que ótimo! Para onde?
+d Tom: To Brazil! I hope to see you soon. = Para o Brasil! Espero ver você em breve.
+r What do you want to buy? = O que você quer comprar? #703319
+p writing | Escreva 3 planos para amanhã ou para o ano que vem. | I'm going to study. I'm going to buy a car. I'm going to travel. | Usei going to; Usei I'm; Escrevi 3 planos

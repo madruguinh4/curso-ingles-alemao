@@ -1,0 +1,302 @@
+{
+ "id": "en-w13-a2",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "Tenho que ir",
+ "objective": "Falar de obrigações.",
+ "steps": [
+  {
+   "id": "en-w13-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela trabalha aqui desde maio.”",
+   "tokens": [
+    "She",
+    "has",
+    "worked",
+    "here",
+    "since",
+    "May"
+   ],
+   "answer": "She has worked here since May",
+   "explanation": "She has worked here since May. = Ela trabalha aqui desde maio.",
+   "example": {
+    "text": "She has worked here since May.",
+    "translation": "Ela trabalha aqui desde maio."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I have to get up early.",
+   "translation": "Tenho que levantar cedo.",
+   "rule": "Ter que = have to."
+  },
+  {
+   "id": "en-w13-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I have to get up early.”?",
+   "options": [
+    "Tenho que levantar cedo.",
+    "Ela tem que usar uniforme.",
+    "Você não precisa pagar."
+   ],
+   "answer": 0,
+   "explanation": "Ter que = have to.",
+   "why": [
+    "",
+    "“Ela tem que usar uniforme.” se diz “She has to wear a uniform.”.",
+    "“Você não precisa pagar.” se diz “You don't have to pay.”."
+   ],
+   "example": {
+    "text": "I have to get up early.",
+    "translation": "Tenho que levantar cedo."
+   },
+   "more": {
+    "text": "You don't have to pay.",
+    "translation": "Você não precisa pagar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She has to wear a uniform.",
+   "translation": "Ela tem que usar uniforme.",
+   "rule": "Com she e he: has to.",
+   "avoid": {
+    "wrong": "She have to wear",
+    "right": "She has to wear"
+   }
+  },
+  {
+   "id": "en-w13-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "She has to wear",
+    "She have to wear"
+   ],
+   "answer": 0,
+   "explanation": "Com she e he: has to.",
+   "example": {
+    "text": "She has to wear a uniform.",
+    "translation": "Ela tem que usar uniforme."
+   },
+   "more": {
+    "text": "She has worked here since May.",
+    "translation": "Ela trabalha aqui desde maio."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "You don't have to pay.",
+   "translation": "Você não precisa pagar.",
+   "rule": "Don't have to = não precisa."
+  },
+  {
+   "id": "en-w13-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “You don't have to pay.”?",
+   "options": [
+    "Você não precisa pagar.",
+    "É proibido estacionar aqui.",
+    "Tenho que assinar isto?"
+   ],
+   "answer": 0,
+   "explanation": "Don't have to = não precisa.",
+   "why": [
+    "",
+    "“É proibido estacionar aqui.” se diz “You mustn't park here.”.",
+    "“Tenho que assinar isto?” se diz “Do I have to sign this?”."
+   ],
+   "example": {
+    "text": "You don't have to pay.",
+    "translation": "Você não precisa pagar."
+   },
+   "more": {
+    "text": "No, you don't have to.",
+    "translation": "Não precisa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "You mustn't park here.",
+   "translation": "É proibido estacionar aqui.",
+   "rule": "Mustn't = não pode, é proibido."
+  },
+  {
+   "id": "en-w13-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É proibido estacionar aqui.”",
+   "tokens": [
+    "You",
+    "mustn't",
+    "park",
+    "here"
+   ],
+   "answer": "You mustn't park here",
+   "explanation": "Mustn't = não pode, é proibido.",
+   "example": {
+    "text": "You mustn't park here.",
+    "translation": "É proibido estacionar aqui."
+   },
+   "more": {
+    "text": "No, you mustn't park here.",
+    "translation": "Não, é proibido estacionar aqui."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Do I have to sign this?",
+   "translation": "Tenho que assinar isto?",
+   "rule": "Pergunta com do."
+  },
+  {
+   "id": "en-w13-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Do I have to sign this?”?",
+   "options": [
+    "Tenho que assinar isto?",
+    "Tenho que levantar cedo.",
+    "Ela tem que usar uniforme."
+   ],
+   "answer": 0,
+   "explanation": "Pergunta com do.",
+   "why": [
+    "",
+    "“Tenho que levantar cedo.” se diz “I have to get up early.”.",
+    "“Ela tem que usar uniforme.” se diz “She has to wear a uniform.”."
+   ],
+   "example": {
+    "text": "Do I have to sign this?",
+    "translation": "Tenho que assinar isto?"
+   }
+  },
+  {
+   "id": "en-w13-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You ___ park here. (É proibido estacionar aqui.)",
+   "answers": [
+    "mustn't"
+   ],
+   "explanation": "Mustn't = não pode, é proibido.",
+   "example": {
+    "text": "You mustn't park here.",
+    "translation": "É proibido estacionar aqui."
+   },
+   "more": {
+    "text": "No, you mustn't park here.",
+    "translation": "Não, é proibido estacionar aqui."
+   }
+  },
+  {
+   "id": "en-w13-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ to get up early. (Tenho que levantar cedo.)",
+   "answers": [
+    "have"
+   ],
+   "explanation": "Ter que = have to.",
+   "example": {
+    "text": "I have to get up early.",
+    "translation": "Tenho que levantar cedo."
+   },
+   "more": {
+    "text": "You don't have to pay.",
+    "translation": "Você não precisa pagar."
+   }
+  },
+  {
+   "id": "en-w13-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do I have to ___ this? (Tenho que assinar isto?)",
+   "answers": [
+    "sign"
+   ],
+   "explanation": "Pergunta com do.",
+   "example": {
+    "text": "Do I have to sign this?",
+    "translation": "Tenho que assinar isto?"
+   }
+  },
+  {
+   "id": "en-w13-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela tem que usar uniforme.",
+   "instruction": "Escreva em inglês. Use: has",
+   "answers": [
+    "She has to wear a uniform."
+   ],
+   "explanation": "Com she e he: has to.",
+   "example": {
+    "text": "She has to wear a uniform.",
+    "translation": "Ela tem que usar uniforme."
+   },
+   "more": {
+    "text": "She has worked here since May.",
+    "translation": "Ela trabalha aqui desde maio."
+   }
+  },
+  {
+   "id": "en-w13-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "You don't have to pay.",
+   "answers": [
+    "You don't have to pay.",
+    "You do not have to pay."
+   ],
+   "explanation": "Você não precisa pagar.",
+   "lang": "en",
+   "example": {
+    "text": "You don't have to pay.",
+    "translation": "Você não precisa pagar."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Do I have to pay now?",
+     "translation": "Tenho que pagar agora?"
+    },
+    {
+     "speaker": "Man",
+     "text": "No, you don't have to.",
+     "translation": "Não precisa."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Can I park here?",
+     "translation": "Posso estacionar aqui?"
+    },
+    {
+     "speaker": "Man",
+     "text": "No, you mustn't park here.",
+     "translation": "Não, é proibido estacionar aqui."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w13-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 2 obrigações do seu trabalho e 1 coisa que não precisa fazer.",
+  "model": "I have to get up early. I have to wear a uniform. I don't have to work on Sundays.",
+  "checklist": [
+   "Usei have to",
+   "Usei don't have to",
+   "Falei 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

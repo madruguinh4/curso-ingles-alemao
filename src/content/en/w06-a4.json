@@ -1,0 +1,291 @@
+{
+ "id": "en-w06-a4",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "Como chego lá?",
+ "objective": "Pedir e entender direções.",
+ "steps": [
+  {
+   "id": "en-w06-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Há dois quartos.”",
+   "tokens": [
+    "There",
+    "are",
+    "two",
+    "bedrooms"
+   ],
+   "answer": "There are two bedrooms",
+   "explanation": "There are two bedrooms. = Há dois quartos.",
+   "example": {
+    "text": "There are two bedrooms.",
+    "translation": "Há dois quartos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Excuse me, where is the station?",
+   "translation": "Com licença, onde fica a estação?",
+   "rule": "Excuse me chama a atenção; sorry pede desculpa."
+  },
+  {
+   "id": "en-w06-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Excuse me, where is the station?”?",
+   "options": [
+    "Siga em frente.",
+    "Com licença, onde fica a estação?",
+    "Vire à esquerda no banco."
+   ],
+   "answer": 1,
+   "explanation": "Excuse me chama a atenção; sorry pede desculpa.",
+   "why": [
+    "“Siga em frente.” se diz “Go straight ahead.”.",
+    "",
+    "“Vire à esquerda no banco.” se diz “Turn left at the bank.”."
+   ],
+   "example": {
+    "text": "Excuse me, where is the station?",
+    "translation": "Com licença, onde fica a estação?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Go straight ahead.",
+   "translation": "Siga em frente.",
+   "rule": "Para orientar, comece direto pela ação."
+  },
+  {
+   "id": "en-w06-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Siga em frente.”",
+   "tokens": [
+    "Go",
+    "straight",
+    "ahead"
+   ],
+   "answer": "Go straight ahead",
+   "explanation": "Para orientar, comece direto pela ação.",
+   "example": {
+    "text": "Go straight ahead.",
+    "translation": "Siga em frente."
+   },
+   "more": {
+    "text": "Go straight ahead and turn left.",
+    "translation": "Siga em frente e vire à esquerda."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Turn left at the bank.",
+   "translation": "Vire à esquerda no banco.",
+   "rule": "Left = esquerda."
+  },
+  {
+   "id": "en-w06-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Turn left at the bank.”?",
+   "options": [
+    "Fica à direita.",
+    "Vire à esquerda no banco.",
+    "O hotel fica ao lado do parque."
+   ],
+   "answer": 1,
+   "explanation": "Left = esquerda.",
+   "why": [
+    "“Fica à direita.” se diz “It's on the right.”.",
+    "",
+    "“O hotel fica ao lado do parque.” se diz “The hotel is next to the park.”."
+   ],
+   "example": {
+    "text": "Turn left at the bank.",
+    "translation": "Vire à esquerda no banco."
+   },
+   "more": {
+    "text": "Go straight ahead and turn left.",
+    "translation": "Siga em frente e vire à esquerda."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It's on the right.",
+   "translation": "Fica à direita.",
+   "rule": "À direita = on the right.",
+   "avoid": {
+    "wrong": "in the right",
+    "right": "on the right"
+   }
+  },
+  {
+   "id": "en-w06-a4-g4",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "on the right",
+    "in the right"
+   ],
+   "answer": 0,
+   "explanation": "À direita = on the right.",
+   "example": {
+    "text": "It's on the right.",
+    "translation": "Fica à direita."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The hotel is next to the park.",
+   "translation": "O hotel fica ao lado do parque.",
+   "rule": "Next to = ao lado de."
+  },
+  {
+   "id": "en-w06-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The hotel is next to the park.”?",
+   "options": [
+    "Com licença, onde fica a estação?",
+    "Siga em frente.",
+    "O hotel fica ao lado do parque."
+   ],
+   "answer": 2,
+   "explanation": "Next to = ao lado de.",
+   "why": [
+    "“Com licença, onde fica a estação?” se diz “Excuse me, where is the station?”.",
+    "“Siga em frente.” se diz “Go straight ahead.”.",
+    ""
+   ],
+   "example": {
+    "text": "The hotel is next to the park.",
+    "translation": "O hotel fica ao lado do parque."
+   },
+   "more": {
+    "text": "No, it's next to the park.",
+    "translation": "Não, fica ao lado do parque."
+   }
+  },
+  {
+   "id": "en-w06-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's on the ___. (Fica à direita.)",
+   "answers": [
+    "right"
+   ],
+   "explanation": "À direita = on the right.",
+   "example": {
+    "text": "It's on the right.",
+    "translation": "Fica à direita."
+   }
+  },
+  {
+   "id": "en-w06-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Excuse me, where is the ___? (Com licença, onde fica a estação?)",
+   "answers": [
+    "station"
+   ],
+   "explanation": "Excuse me chama a atenção; sorry pede desculpa.",
+   "example": {
+    "text": "Excuse me, where is the station?",
+    "translation": "Com licença, onde fica a estação?"
+   }
+  },
+  {
+   "id": "en-w06-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The hotel is ___ to the park. (O hotel fica ao lado do parque.)",
+   "answers": [
+    "next"
+   ],
+   "explanation": "Next to = ao lado de.",
+   "example": {
+    "text": "The hotel is next to the park.",
+    "translation": "O hotel fica ao lado do parque."
+   },
+   "more": {
+    "text": "No, it's next to the park.",
+    "translation": "Não, fica ao lado do parque."
+   }
+  },
+  {
+   "id": "en-w06-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Siga em frente.",
+   "instruction": "Escreva em inglês. Use: straight",
+   "answers": [
+    "Go straight ahead."
+   ],
+   "explanation": "Para orientar, comece direto pela ação.",
+   "example": {
+    "text": "Go straight ahead.",
+    "translation": "Siga em frente."
+   },
+   "more": {
+    "text": "Go straight ahead and turn left.",
+    "translation": "Siga em frente e vire à esquerda."
+   }
+  },
+  {
+   "id": "en-w06-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "You can go to the bus station.",
+   "answers": [
+    "You can go to the bus station."
+   ],
+   "explanation": "Você pode ir à estação de ônibus.",
+   "lang": "en",
+   "example": {
+    "text": "You can go to the bus station.",
+    "translation": "Você pode ir à estação de ônibus."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Excuse me, where is the station?",
+     "translation": "Com licença, onde fica a estação?"
+    },
+    {
+     "speaker": "Man",
+     "text": "Go straight ahead and turn left.",
+     "translation": "Siga em frente e vire à esquerda."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Is it far?",
+     "translation": "É longe?"
+    },
+    {
+     "speaker": "Man",
+     "text": "No, it's next to the park.",
+     "translation": "Não, fica ao lado do parque."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w06-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Explique como chegar a um lugar perto de você.",
+  "model": "Go straight ahead. Turn left at the bank. It's on the right.",
+  "checklist": [
+   "Usei go straight",
+   "Usei turn left ou right",
+   "Disse onde fica"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/1698674"
+}

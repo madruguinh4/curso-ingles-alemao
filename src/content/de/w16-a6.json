@@ -1,0 +1,311 @@
+{
+ "id": "de-w16-a6",
+ "weekId": "de-w16",
+ "language": "de",
+ "title": "Teria sido",
+ "objective": "Falar do que poderia ter sido.",
+ "steps": [
+  {
+   "id": "de-w16-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu queria poder voar.”",
+   "tokens": [
+    "Ich",
+    "wünschte",
+    "ich",
+    "könnte",
+    "fliegen"
+   ],
+   "answer": "Ich wünschte ich könnte fliegen",
+   "explanation": "Ich wünschte, ich könnte fliegen. = Eu queria poder voar.",
+   "example": {
+    "text": "Ich wünschte, ich könnte fliegen.",
+    "translation": "Eu queria poder voar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich hätte dich angerufen.",
+   "translation": "Eu teria te ligado.",
+   "rule": "Teria feito = hätte + ação no fim."
+  },
+  {
+   "id": "de-w16-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich hätte dich angerufen.”?",
+   "options": [
+    "Se eu soubesse disso!",
+    "Eu teria gostado de ir junto.",
+    "Eu teria te ligado."
+   ],
+   "answer": 2,
+   "explanation": "Teria feito = hätte + ação no fim.",
+   "why": [
+    "“Se eu soubesse disso!” se diz “Wenn ich das gewusst hätte!”.",
+    "“Eu teria gostado de ir junto.” se diz “Ich wäre gern mitgekommen.”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich hätte dich angerufen.",
+    "translation": "Eu teria te ligado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wenn ich das gewusst hätte!",
+   "translation": "Se eu soubesse disso!",
+   "rule": "Se eu tivesse sabido: gewusst hätte."
+  },
+  {
+   "id": "de-w16-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Se eu soubesse disso!”",
+   "tokens": [
+    "Wenn",
+    "ich",
+    "das",
+    "gewusst",
+    "hätte"
+   ],
+   "answer": "Wenn ich das gewusst hätte",
+   "explanation": "Se eu tivesse sabido: gewusst hätte.",
+   "example": {
+    "text": "Wenn ich das gewusst hätte!",
+    "translation": "Se eu soubesse disso!"
+   },
+   "more": {
+    "text": "Ich hätte dich angerufen.",
+    "translation": "Eu teria te ligado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich wäre gern mitgekommen.",
+   "translation": "Eu teria gostado de ir junto.",
+   "rule": "Com movimento: wäre.",
+   "avoid": {
+    "wrong": "Ich hätte gern mitgekommen.",
+    "right": "Ich wäre gern mitgekommen."
+   }
+  },
+  {
+   "id": "de-w16-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich hätte gern mitgekommen.",
+    "Ich wäre gern mitgekommen."
+   ],
+   "answer": 1,
+   "explanation": "Com movimento: wäre.",
+   "example": {
+    "text": "Ich wäre gern mitgekommen.",
+    "translation": "Eu teria gostado de ir junto."
+   },
+   "more": {
+    "text": "Es wäre schön, dich zu sehen.",
+    "translation": "Seria bom te ver."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Du hättest mir das sagen sollen.",
+   "translation": "Você deveria ter me dito isso.",
+   "rule": "Deveria ter = hättest… sollen."
+  },
+  {
+   "id": "de-w16-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você deveria ter me dito isso.”",
+   "tokens": [
+    "Du",
+    "hättest",
+    "mir",
+    "das",
+    "sagen",
+    "sollen"
+   ],
+   "answer": "Du hättest mir das sagen sollen",
+   "explanation": "Deveria ter = hättest… sollen.",
+   "example": {
+    "text": "Du hättest mir das sagen sollen.",
+    "translation": "Você deveria ter me dito isso."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich bereue meine Entscheidung nicht.",
+   "translation": "Não me arrependo da minha decisão.",
+   "rule": "Bereuen = arrepender-se de."
+  },
+  {
+   "id": "de-w16-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich bereue meine Entscheidung nicht.”?",
+   "options": [
+    "Não me arrependo da minha decisão.",
+    "Eu teria te ligado.",
+    "Se eu soubesse disso!"
+   ],
+   "answer": 0,
+   "explanation": "Bereuen = arrepender-se de.",
+   "why": [
+    "",
+    "“Eu teria te ligado.” se diz “Ich hätte dich angerufen.”.",
+    "“Se eu soubesse disso!” se diz “Wenn ich das gewusst hätte!”."
+   ],
+   "example": {
+    "text": "Ich bereue meine Entscheidung nicht.",
+    "translation": "Não me arrependo da minha decisão."
+   }
+  },
+  {
+   "id": "de-w16-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du hättest mir das sagen ___. (Você deveria ter me dito isso.)",
+   "answers": [
+    "sollen"
+   ],
+   "explanation": "Deveria ter = hättest… sollen.",
+   "example": {
+    "text": "Du hättest mir das sagen sollen.",
+    "translation": "Você deveria ter me dito isso."
+   }
+  },
+  {
+   "id": "de-w16-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich hätte dich ___. (Eu teria te ligado.)",
+   "answers": [
+    "angerufen"
+   ],
+   "explanation": "Teria feito = hätte + ação no fim.",
+   "example": {
+    "text": "Ich hätte dich angerufen.",
+    "translation": "Eu teria te ligado."
+   }
+  },
+  {
+   "id": "de-w16-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ meine Entscheidung nicht. (Não me arrependo da minha decisão.)",
+   "answers": [
+    "bereue"
+   ],
+   "explanation": "Bereuen = arrepender-se de.",
+   "example": {
+    "text": "Ich bereue meine Entscheidung nicht.",
+    "translation": "Não me arrependo da minha decisão."
+   }
+  },
+  {
+   "id": "de-w16-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Se eu soubesse disso!",
+   "instruction": "Escreva em alemão. Use: hätte",
+   "answers": [
+    "Wenn ich das gewusst hätte!"
+   ],
+   "explanation": "Se eu tivesse sabido: gewusst hätte.",
+   "example": {
+    "text": "Wenn ich das gewusst hätte!",
+    "translation": "Se eu soubesse disso!"
+   },
+   "more": {
+    "text": "Ich hätte dich angerufen.",
+    "translation": "Eu teria te ligado."
+   }
+  },
+  {
+   "id": "de-w16-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich wäre gern mitgekommen.",
+   "answers": [
+    "Ich wäre gern mitgekommen."
+   ],
+   "explanation": "Eu teria gostado de ir junto.",
+   "lang": "de",
+   "example": {
+    "text": "Ich wäre gern mitgekommen.",
+    "translation": "Eu teria gostado de ir junto."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Die Stelle, die ich nicht nahm",
+   "sentences": [
+    {
+     "text": "Vor zehn Jahren bot mir eine kleine Firma eine Stelle an.",
+     "translation": "Há dez anos uma pequena empresa me ofereceu um emprego."
+    },
+    {
+     "text": "Das Gehalt war niedrig, deshalb sagte ich nein.",
+     "translation": "O salário era baixo, por isso recusei."
+    },
+    {
+     "text": "Wenn ich die Zukunft gekannt hätte, hätte ich ja gesagt: Heute ist sie eine der größten Firmen im Land.",
+     "translation": "Se eu conhecesse o futuro, teria aceitado: hoje é uma das maiores empresas do país."
+    },
+    {
+     "text": "Viele fragen mich, ob ich meine Entscheidung bereue.",
+     "translation": "Muitos me perguntam se me arrependo."
+    },
+    {
+     "text": "Manchmal schon.",
+     "translation": "Às vezes, sim."
+    },
+    {
+     "text": "Aber wenn ich die Stelle genommen hätte, wäre ich nicht nach Lissabon gezogen und hätte meine Frau nicht kennengelernt.",
+     "translation": "Mas, se eu tivesse aceitado o emprego, não teria me mudado para Lisboa nem conhecido minha esposa."
+    }
+   ]
+  },
+  {
+   "id": "de-w16-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que teria acontecido se ele aceitasse o emprego?",
+   "options": [
+    "Teria se mudado para Lisboa",
+    "Teria perdido dinheiro",
+    "Não teria conhecido a esposa"
+   ],
+   "answer": 2,
+   "explanation": "Não teria conhecido a esposa.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Aber wenn ich die Stelle genommen hätte, wäre ich nicht nach Lissabon gezogen und hätte meine Frau nicht kennengelernt.",
+    "translation": "Mas, se eu tivesse aceitado o emprego, não teria me mudado para Lisboa nem conhecido minha esposa."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w16-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 4 frases sobre uma decisão que você mudaria.",
+  "model": "Ich hätte mehr lernen sollen. Wenn ich das gewusst hätte, wäre ich geblieben. Ich hätte Hilfe gebraucht. Ich bereue es.",
+  "checklist": [
+   "Usei hätte",
+   "Usei wäre",
+   "Usei hätte… sollen",
+   "Escrevi 4 frases"
+  ]
+ },
+ "vocabulary": []
+}

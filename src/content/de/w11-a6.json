@@ -1,0 +1,329 @@
+{
+ "id": "de-w11-a6",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Vai ser assim",
+ "objective": "Falar do futuro.",
+ "steps": [
+  {
+   "id": "de-w11-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Me ligue se precisar de ajuda.”",
+   "tokens": [
+    "Ruf",
+    "mich",
+    "an",
+    "wenn",
+    "du",
+    "Hilfe",
+    "brauchst"
+   ],
+   "answer": "Ruf mich an wenn du Hilfe brauchst",
+   "explanation": "Ruf mich an, wenn du Hilfe brauchst. = Me ligue se precisar de ajuda.",
+   "example": {
+    "text": "Ruf mich an, wenn du Hilfe brauchst.",
+    "translation": "Me ligue se precisar de ajuda."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Morgen wird es warm.",
+   "translation": "Amanhã vai esquentar.",
+   "rule": "Wird sozinho = fica, torna-se."
+  },
+  {
+   "id": "de-w11-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Morgen wird es warm.”?",
+   "options": [
+    "Vou te ajudar.",
+    "Amanhã vai esquentar.",
+    "Eles vão se casar em breve."
+   ],
+   "answer": 1,
+   "explanation": "Wird sozinho = fica, torna-se.",
+   "why": [
+    "“Vou te ajudar.” se diz “Ich werde dir helfen.”.",
+    "",
+    "“Eles vão se casar em breve.” se diz “Sie werden bald heiraten.”."
+   ],
+   "example": {
+    "text": "Morgen wird es warm.",
+    "translation": "Amanhã vai esquentar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich werde dir helfen.",
+   "translation": "Vou te ajudar.",
+   "rule": "Promessa: werde + ação no fim.",
+   "avoid": {
+    "wrong": "Ich werde helfen dir.",
+    "right": "Ich werde dir helfen."
+   }
+  },
+  {
+   "id": "de-w11-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich werde helfen dir.",
+    "Ich werde dir helfen."
+   ],
+   "answer": 1,
+   "explanation": "Promessa: werde + ação no fim.",
+   "example": {
+    "text": "Ich werde dir helfen.",
+    "translation": "Vou te ajudar."
+   },
+   "more": {
+    "text": "Können Sie mir helfen?",
+    "translation": "O senhor pode me ajudar?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie werden bald heiraten.",
+   "translation": "Eles vão se casar em breve.",
+   "rule": "Sie werden = eles vão."
+  },
+  {
+   "id": "de-w11-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Sie werden bald heiraten.”?",
+   "options": [
+    "Você vai me ligar?",
+    "Eles vão se casar em breve.",
+    "Pretendo ir a Viena."
+   ],
+   "answer": 1,
+   "explanation": "Sie werden = eles vão.",
+   "why": [
+    "“Você vai me ligar?” se diz “Wirst du mich anrufen?”.",
+    "",
+    "“Pretendo ir a Viena.” se diz “Ich habe vor, nach Wien zu fahren.”."
+   ],
+   "example": {
+    "text": "Sie werden bald heiraten.",
+    "translation": "Eles vão se casar em breve."
+   },
+   "more": {
+    "text": "Sie wollte Ärztin werden.",
+    "translation": "Ela queria ser médica."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wirst du mich anrufen?",
+   "translation": "Você vai me ligar?",
+   "rule": "Com werden, o verbo não se separa."
+  },
+  {
+   "id": "de-w11-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você vai me ligar?”",
+   "tokens": [
+    "Wirst",
+    "du",
+    "mich",
+    "anrufen"
+   ],
+   "answer": "Wirst du mich anrufen",
+   "explanation": "Com werden, o verbo não se separa.",
+   "example": {
+    "text": "Wirst du mich anrufen?",
+    "translation": "Você vai me ligar?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich habe vor, nach Wien zu fahren.",
+   "translation": "Pretendo ir a Viena.",
+   "rule": "Pretender = vorhaben, com zu antes da ação."
+  },
+  {
+   "id": "de-w11-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich habe vor, nach Wien zu fahren.”?",
+   "options": [
+    "Amanhã vai esquentar.",
+    "Pretendo ir a Viena.",
+    "Vou te ajudar."
+   ],
+   "answer": 1,
+   "explanation": "Pretender = vorhaben, com zu antes da ação.",
+   "why": [
+    "“Amanhã vai esquentar.” se diz “Morgen wird es warm.”.",
+    "",
+    "“Vou te ajudar.” se diz “Ich werde dir helfen.”."
+   ],
+   "example": {
+    "text": "Ich habe vor, nach Wien zu fahren.",
+    "translation": "Pretendo ir a Viena."
+   },
+   "more": {
+    "text": "Wenn ich Zeit habe, koche ich.",
+    "translation": "Quando tenho tempo, cozinho."
+   }
+  },
+  {
+   "id": "de-w11-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wirst du mich ___? (Você vai me ligar?)",
+   "answers": [
+    "anrufen"
+   ],
+   "explanation": "Com werden, o verbo não se separa.",
+   "example": {
+    "text": "Wirst du mich anrufen?",
+    "translation": "Você vai me ligar?"
+   }
+  },
+  {
+   "id": "de-w11-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Morgen ___ es warm. (Amanhã vai esquentar.)",
+   "answers": [
+    "wird"
+   ],
+   "explanation": "Wird sozinho = fica, torna-se.",
+   "example": {
+    "text": "Morgen wird es warm.",
+    "translation": "Amanhã vai esquentar."
+   }
+  },
+  {
+   "id": "de-w11-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ vor, nach Wien zu fahren. (Pretendo ir a Viena.)",
+   "answers": [
+    "habe"
+   ],
+   "explanation": "Pretender = vorhaben, com zu antes da ação.",
+   "example": {
+    "text": "Ich habe vor, nach Wien zu fahren.",
+    "translation": "Pretendo ir a Viena."
+   },
+   "more": {
+    "text": "Wenn ich Zeit habe, koche ich.",
+    "translation": "Quando tenho tempo, cozinho."
+   }
+  },
+  {
+   "id": "de-w11-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Vou te ajudar.",
+   "instruction": "Escreva em alemão. Use: helfen",
+   "answers": [
+    "Ich werde dir helfen."
+   ],
+   "explanation": "Promessa: werde + ação no fim.",
+   "example": {
+    "text": "Ich werde dir helfen.",
+    "translation": "Vou te ajudar."
+   },
+   "more": {
+    "text": "Können Sie mir helfen?",
+    "translation": "O senhor pode me ajudar?"
+   }
+  },
+  {
+   "id": "de-w11-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sie werden bald heiraten.",
+   "answers": [
+    "Sie werden bald heiraten."
+   ],
+   "explanation": "Eles vão se casar em breve.",
+   "lang": "de",
+   "example": {
+    "text": "Sie werden bald heiraten.",
+    "translation": "Eles vão se casar em breve."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Eine Nachricht",
+   "sentences": [
+    {
+     "text": "Liebe Sara, am Freitag fahren wir nach Wien.",
+     "translation": "Querida Sara, na sexta vamos a Viena."
+    },
+    {
+     "text": "Wenn das Wetter gut ist, gehen wir in den Park.",
+     "translation": "Se o tempo estiver bom, vamos ao parque."
+    },
+    {
+     "text": "Wenn es regnet, besuchen wir ein Museum.",
+     "translation": "Se chover, visitamos um museu."
+    },
+    {
+     "text": "Ich glaube, dass es warm wird.",
+     "translation": "Acho que vai esquentar."
+    },
+    {
+     "text": "Kannst du bitte meine Katze füttern?",
+     "translation": "Você pode dar comida ao meu gato?"
+    },
+    {
+     "text": "Der Schlüssel liegt unter der Pflanze.",
+     "translation": "A chave está embaixo da planta."
+    },
+    {
+     "text": "Ich werde dir ein Geschenk mitbringen.",
+     "translation": "Vou te trazer um presente."
+    },
+    {
+     "text": "Deine Lena",
+     "translation": "Lena"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Lena promete?",
+   "options": [
+    "Trazer um presente",
+    "Visitar Sara",
+    "Comprar uma planta"
+   ],
+   "answer": 0,
+   "explanation": "Trazer um presente.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Ich werde dir ein Geschenk mitbringen.",
+    "translation": "Vou te trazer um presente."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w11-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 3 planos ou promessas.",
+  "model": "Ich werde mehr lernen. Ich habe vor, nach Wien zu fahren. Wenn ich Zeit habe, werde ich dir helfen.",
+  "checklist": [
+   "Usei werde",
+   "Usei wenn",
+   "Escrevi 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

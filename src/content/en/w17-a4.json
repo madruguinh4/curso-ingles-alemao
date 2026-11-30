@@ -1,0 +1,285 @@
+{
+ "id": "en-w17-a4",
+ "weekId": "en-w17",
+ "language": "en",
+ "title": "Foi construído",
+ "objective": "Falar do que foi feito.",
+ "steps": [
+  {
+   "id": "en-w17-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Estes celulares são feitos na China.”",
+   "tokens": [
+    "These",
+    "phones",
+    "are",
+    "made",
+    "in",
+    "China"
+   ],
+   "answer": "These phones are made in China",
+   "explanation": "These phones are made in China. = Estes celulares são feitos na China.",
+   "example": {
+    "text": "These phones are made in China.",
+    "translation": "Estes celulares são feitos na China."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The bridge was built in 1890.",
+   "translation": "A ponte foi construída em 1890.",
+   "rule": "Foi feito = was + built, written…"
+  },
+  {
+   "id": "en-w17-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The bridge was built in 1890.”?",
+   "options": [
+    "Minha bicicleta foi roubada.",
+    "A ponte foi construída em 1890.",
+    "O livro foi escrito por um médico."
+   ],
+   "answer": 1,
+   "explanation": "Foi feito = was + built, written…",
+   "why": [
+    "“Minha bicicleta foi roubada.” se diz “My bike was stolen.”.",
+    "",
+    "“O livro foi escrito por um médico.” se diz “The book was written by a doctor.”."
+   ],
+   "example": {
+    "text": "The bridge was built in 1890.",
+    "translation": "A ponte foi construída em 1890."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "My bike was stolen.",
+   "translation": "Minha bicicleta foi roubada.",
+   "rule": "Steal vira stolen.",
+   "avoid": {
+    "wrong": "My bike was stole.",
+    "right": "My bike was stolen."
+   }
+  },
+  {
+   "id": "en-w17-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "My bike was stolen.",
+    "My bike was stole."
+   ],
+   "answer": 0,
+   "explanation": "Steal vira stolen.",
+   "example": {
+    "text": "My bike was stolen.",
+    "translation": "Minha bicicleta foi roubada."
+   },
+   "more": {
+    "text": "My bag was stolen!",
+    "translation": "Minha bolsa foi roubada!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The book was written by a doctor.",
+   "translation": "O livro foi escrito por um médico.",
+   "rule": "Por = by."
+  },
+  {
+   "id": "en-w17-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The book was written by a doctor.”?",
+   "options": [
+    "Duas pessoas ficaram feridas.",
+    "A estrada foi fechada.",
+    "O livro foi escrito por um médico."
+   ],
+   "answer": 2,
+   "explanation": "Por = by.",
+   "why": [
+    "“Duas pessoas ficaram feridas.” se diz “Two people were injured.”.",
+    "“A estrada foi fechada.” se diz “The road has been closed.”.",
+    ""
+   ],
+   "example": {
+    "text": "The book was written by a doctor.",
+    "translation": "O livro foi escrito por um médico."
+   },
+   "more": {
+    "text": "Can I pay by card?",
+    "translation": "Posso pagar com cartão?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Two people were injured.",
+   "translation": "Duas pessoas ficaram feridas.",
+   "rule": "Vários: were."
+  },
+  {
+   "id": "en-w17-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Duas pessoas ficaram feridas.”",
+   "tokens": [
+    "Two",
+    "people",
+    "were",
+    "injured"
+   ],
+   "answer": "Two people were injured",
+   "explanation": "Vários: were.",
+   "example": {
+    "text": "Two people were injured.",
+    "translation": "Duas pessoas ficaram feridas."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The road has been closed.",
+   "translation": "A estrada foi fechada.",
+   "rule": "Com efeito agora: has been."
+  },
+  {
+   "id": "en-w17-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The road has been closed.”?",
+   "options": [
+    "A ponte foi construída em 1890.",
+    "Minha bicicleta foi roubada.",
+    "A estrada foi fechada."
+   ],
+   "answer": 2,
+   "explanation": "Com efeito agora: has been.",
+   "why": [
+    "“A ponte foi construída em 1890.” se diz “The bridge was built in 1890.”.",
+    "“Minha bicicleta foi roubada.” se diz “My bike was stolen.”.",
+    ""
+   ],
+   "example": {
+    "text": "The road has been closed.",
+    "translation": "A estrada foi fechada."
+   }
+  },
+  {
+   "id": "en-w17-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Two people were ___. (Duas pessoas ficaram feridas.)",
+   "answers": [
+    "injured"
+   ],
+   "explanation": "Vários: were.",
+   "example": {
+    "text": "Two people were injured.",
+    "translation": "Duas pessoas ficaram feridas."
+   }
+  },
+  {
+   "id": "en-w17-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The bridge was ___ in 1890. (A ponte foi construída em 1890.)",
+   "answers": [
+    "built"
+   ],
+   "explanation": "Foi feito = was + built, written…",
+   "example": {
+    "text": "The bridge was built in 1890.",
+    "translation": "A ponte foi construída em 1890."
+   }
+  },
+  {
+   "id": "en-w17-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The road has been ___. (A estrada foi fechada.)",
+   "answers": [
+    "closed"
+   ],
+   "explanation": "Com efeito agora: has been.",
+   "example": {
+    "text": "The road has been closed.",
+    "translation": "A estrada foi fechada."
+   }
+  },
+  {
+   "id": "en-w17-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Minha bicicleta foi roubada.",
+   "instruction": "Escreva em inglês. Use: stolen",
+   "answers": [
+    "My bike was stolen."
+   ],
+   "explanation": "Steal vira stolen.",
+   "example": {
+    "text": "My bike was stolen.",
+    "translation": "Minha bicicleta foi roubada."
+   },
+   "more": {
+    "text": "My bag was stolen!",
+    "translation": "Minha bolsa foi roubada!"
+   }
+  },
+  {
+   "id": "en-w17-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "The book was written by a doctor.",
+   "answers": [
+    "The book was written by a doctor."
+   ],
+   "explanation": "O livro foi escrito por um médico.",
+   "lang": "en",
+   "example": {
+    "text": "The book was written by a doctor.",
+    "translation": "O livro foi escrito por um médico."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "My bag was stolen!",
+     "translation": "Minha bolsa foi roubada!"
+    },
+    {
+     "speaker": "Man",
+     "text": "Where did it happen?",
+     "translation": "Onde aconteceu?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "On the train. I was asleep.",
+     "translation": "No trem. Eu estava dormindo."
+    },
+    {
+     "speaker": "Man",
+     "text": "Has anything else been taken?",
+     "translation": "Levaram mais alguma coisa?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w17-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte uma notícia em 3 frases.",
+  "model": "A bike was stolen yesterday. Two people were injured. The road has been closed.",
+  "checklist": [
+   "Usei was",
+   "Usei were",
+   "Usei has been"
+  ]
+ },
+ "vocabulary": []
+}

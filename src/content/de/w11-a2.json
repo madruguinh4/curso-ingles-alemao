@@ -1,0 +1,288 @@
+{
+ "id": "de-w11-a2",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Acho que…",
+ "objective": "Dar opinião com dass.",
+ "steps": [
+  {
+   "id": "de-w11-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela tem um carro novo.”",
+   "tokens": [
+    "Sie",
+    "hat",
+    "ein",
+    "neues",
+    "Auto"
+   ],
+   "answer": "Sie hat ein neues Auto",
+   "explanation": "Sie hat ein neues Auto. = Ela tem um carro novo.",
+   "example": {
+    "text": "Sie hat ein neues Auto.",
+    "translation": "Ela tem um carro novo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich glaube, dass er krank ist.",
+   "translation": "Acho que ele está doente.",
+   "rule": "Depois de dass, o verbo vai para o fim.",
+   "avoid": {
+    "wrong": "dass er ist krank",
+    "right": "dass er krank ist"
+   }
+  },
+  {
+   "id": "de-w11-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "dass er krank ist",
+    "dass er ist krank"
+   ],
+   "answer": 0,
+   "explanation": "Depois de dass, o verbo vai para o fim.",
+   "example": {
+    "text": "Ich glaube, dass er krank ist.",
+    "translation": "Acho que ele está doente."
+   },
+   "more": {
+    "text": "Es ist gut, dass du da bist.",
+    "translation": "Que bom que você está aqui."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es ist gut, dass du da bist.",
+   "translation": "Que bom que você está aqui.",
+   "rule": "Es ist gut, dass… = é bom que…"
+  },
+  {
+   "id": "de-w11-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Que bom que você está aqui.”",
+   "tokens": [
+    "Es",
+    "ist",
+    "gut",
+    "dass",
+    "du",
+    "da",
+    "bist"
+   ],
+   "answer": "Es ist gut dass du da bist",
+   "explanation": "Es ist gut, dass… = é bom que…",
+   "example": {
+    "text": "Es ist gut, dass du da bist.",
+    "translation": "Que bom que você está aqui."
+   },
+   "more": {
+    "text": "Wann bist du angekommen?",
+    "translation": "Quando você chegou?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich weiß, dass er Deutsch spricht.",
+   "translation": "Sei que ele fala alemão.",
+   "rule": "Wissen: ich weiß."
+  },
+  {
+   "id": "de-w11-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich weiß, dass er Deutsch spricht.”?",
+   "options": [
+    "Acho o filme chato.",
+    "Na minha opinião, isso está errado.",
+    "Sei que ele fala alemão."
+   ],
+   "answer": 2,
+   "explanation": "Wissen: ich weiß.",
+   "why": [
+    "“Acho o filme chato.” se diz “Ich finde den Film langweilig.”.",
+    "“Na minha opinião, isso está errado.” se diz “Meiner Meinung nach ist das falsch.”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich weiß, dass er Deutsch spricht.",
+    "translation": "Sei que ele fala alemão."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich finde den Film langweilig.",
+   "translation": "Acho o filme chato.",
+   "rule": "Achar algo + característica = finden."
+  },
+  {
+   "id": "de-w11-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Acho o filme chato.”",
+   "tokens": [
+    "Ich",
+    "finde",
+    "den",
+    "Film",
+    "langweilig"
+   ],
+   "answer": "Ich finde den Film langweilig",
+   "explanation": "Achar algo + característica = finden.",
+   "example": {
+    "text": "Ich finde den Film langweilig.",
+    "translation": "Acho o filme chato."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Meiner Meinung nach ist das falsch.",
+   "translation": "Na minha opinião, isso está errado.",
+   "rule": "Depois, o verbo vem logo."
+  },
+  {
+   "id": "de-w11-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Meiner Meinung nach ist das falsch.”?",
+   "options": [
+    "Na minha opinião, isso está errado.",
+    "Acho que ele está doente.",
+    "Que bom que você está aqui."
+   ],
+   "answer": 0,
+   "explanation": "Depois, o verbo vem logo.",
+   "why": [
+    "",
+    "“Acho que ele está doente.” se diz “Ich glaube, dass er krank ist.”.",
+    "“Que bom que você está aqui.” se diz “Es ist gut, dass du da bist.”."
+   ],
+   "example": {
+    "text": "Meiner Meinung nach ist das falsch.",
+    "translation": "Na minha opinião, isso está errado."
+   }
+  },
+  {
+   "id": "de-w11-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ den Film langweilig. (Acho o filme chato.)",
+   "answers": [
+    "finde"
+   ],
+   "explanation": "Achar algo + característica = finden.",
+   "example": {
+    "text": "Ich finde den Film langweilig.",
+    "translation": "Acho o filme chato."
+   }
+  },
+  {
+   "id": "de-w11-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich glaube, dass er krank ___. (Acho que ele está doente.)",
+   "answers": [
+    "ist"
+   ],
+   "explanation": "Depois de dass, o verbo vai para o fim.",
+   "example": {
+    "text": "Ich glaube, dass er krank ist.",
+    "translation": "Acho que ele está doente."
+   },
+   "more": {
+    "text": "Es ist gut, dass du da bist.",
+    "translation": "Que bom que você está aqui."
+   }
+  },
+  {
+   "id": "de-w11-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Meiner ___ nach ist das falsch. (Na minha opinião, isso está errado.)",
+   "answers": [
+    "Meinung"
+   ],
+   "explanation": "Depois, o verbo vem logo.",
+   "example": {
+    "text": "Meiner Meinung nach ist das falsch.",
+    "translation": "Na minha opinião, isso está errado."
+   }
+  },
+  {
+   "id": "de-w11-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Que bom que você está aqui.",
+   "instruction": "Escreva em alemão. Use: bist",
+   "answers": [
+    "Es ist gut, dass du da bist."
+   ],
+   "explanation": "Es ist gut, dass… = é bom que…",
+   "example": {
+    "text": "Es ist gut, dass du da bist.",
+    "translation": "Que bom que você está aqui."
+   },
+   "more": {
+    "text": "Wann bist du angekommen?",
+    "translation": "Quando você chegou?"
+   }
+  },
+  {
+   "id": "de-w11-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich weiß, dass er Deutsch spricht.",
+   "answers": [
+    "Ich weiß, dass er Deutsch spricht."
+   ],
+   "explanation": "Sei que ele fala alemão.",
+   "lang": "de",
+   "example": {
+    "text": "Ich weiß, dass er Deutsch spricht.",
+    "translation": "Sei que ele fala alemão."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Wo ist Leo?",
+     "translation": "Onde está o Leo?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ich glaube, dass er krank ist.",
+     "translation": "Acho que ele está doente."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Weißt du, dass er heute Geburtstag hat?",
+     "translation": "Você sabe que hoje é aniversário dele?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Oh nein!",
+     "translation": "Ah, não!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w11-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Dê 3 opiniões.",
+  "model": "Ich glaube, dass Deutsch schön ist. Ich finde den Film langweilig. Es ist gut, dass wir Zeit haben.",
+  "checklist": [
+   "Usei dass",
+   "Pus o verbo no fim",
+   "Usei finden"
+  ]
+ },
+ "vocabulary": []
+}

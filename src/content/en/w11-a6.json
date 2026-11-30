@@ -1,0 +1,325 @@
+{
+ "id": "en-w11-a6",
+ "weekId": "en-w11",
+ "language": "en",
+ "title": "Se chover…",
+ "objective": "Falar de condições.",
+ "steps": [
+  {
+   "id": "en-w11-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Vamos voar para Roma na segunda.”",
+   "tokens": [
+    "We're",
+    "flying",
+    "to",
+    "Rome",
+    "on",
+    "Monday"
+   ],
+   "answer": "We're flying to Rome on Monday",
+   "explanation": "We're flying to Rome on Monday. = Vamos voar para Roma na segunda.",
+   "example": {
+    "text": "We're flying to Rome on Monday.",
+    "translation": "Vamos voar para Roma na segunda."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "If it rains, we'll stay home.",
+   "translation": "Se chover, ficaremos em casa.",
+   "rule": "Depois de if, presente; na outra parte, will.",
+   "avoid": {
+    "wrong": "If it will rain",
+    "right": "If it rains"
+   }
+  },
+  {
+   "id": "en-w11-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "If it rains",
+    "If it will rain"
+   ],
+   "answer": 0,
+   "explanation": "Depois de if, presente; na outra parte, will.",
+   "example": {
+    "text": "If it rains, we'll stay home.",
+    "translation": "Se chover, ficaremos em casa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'll call you if I need help.",
+   "translation": "Eu te ligo se precisar de ajuda.",
+   "rule": "A ordem pode inverter."
+  },
+  {
+   "id": "en-w11-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu te ligo se precisar de ajuda.”",
+   "tokens": [
+    "I'll",
+    "call",
+    "you",
+    "if",
+    "I",
+    "need",
+    "help"
+   ],
+   "answer": "I'll call you if I need help",
+   "explanation": "A ordem pode inverter.",
+   "example": {
+    "text": "I'll call you if I need help.",
+    "translation": "Eu te ligo se precisar de ajuda."
+   },
+   "more": {
+    "text": "We need to change trains.",
+    "translation": "Precisamos trocar de trem."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "If you don't hurry, you'll be late.",
+   "translation": "Se não se apressar, vai se atrasar.",
+   "rule": "Negue com don't depois de if."
+  },
+  {
+   "id": "en-w11-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “If you don't hurry, you'll be late.”?",
+   "options": [
+    "O que vai fazer se perder isso?",
+    "Se não se apressar, vai se atrasar.",
+    "Espere aqui até eu voltar."
+   ],
+   "answer": 1,
+   "explanation": "Negue com don't depois de if.",
+   "why": [
+    "“O que vai fazer se perder isso?” se diz “What will you do if you lose it?”.",
+    "",
+    "“Espere aqui até eu voltar.” se diz “Wait here until I come back.”."
+   ],
+   "example": {
+    "text": "If you don't hurry, you'll be late.",
+    "translation": "Se não se apressar, vai se atrasar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "What will you do if you lose it?",
+   "translation": "O que vai fazer se perder isso?",
+   "rule": "Pergunta: what will you do if…"
+  },
+  {
+   "id": "en-w11-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que vai fazer se perder isso?”",
+   "tokens": [
+    "What",
+    "will",
+    "you",
+    "do",
+    "if",
+    "you",
+    "lose",
+    "it"
+   ],
+   "answer": "What will you do if you lose it",
+   "explanation": "Pergunta: what will you do if…",
+   "example": {
+    "text": "What will you do if you lose it?",
+    "translation": "O que vai fazer se perder isso?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wait here until I come back.",
+   "translation": "Espere aqui até eu voltar.",
+   "rule": "Until = até; depois dele, presente."
+  },
+  {
+   "id": "en-w11-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wait here until I come back.”?",
+   "options": [
+    "Se chover, ficaremos em casa.",
+    "Espere aqui até eu voltar.",
+    "Eu te ligo se precisar de ajuda."
+   ],
+   "answer": 1,
+   "explanation": "Until = até; depois dele, presente.",
+   "why": [
+    "“Se chover, ficaremos em casa.” se diz “If it rains, we'll stay home.”.",
+    "",
+    "“Eu te ligo se precisar de ajuda.” se diz “I'll call you if I need help.”."
+   ],
+   "example": {
+    "text": "Wait here until I come back.",
+    "translation": "Espere aqui até eu voltar."
+   }
+  },
+  {
+   "id": "en-w11-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What will you do if you ___ it? (O que vai fazer se perder isso?)",
+   "answers": [
+    "lose"
+   ],
+   "explanation": "Pergunta: what will you do if…",
+   "example": {
+    "text": "What will you do if you lose it?",
+    "translation": "O que vai fazer se perder isso?"
+   }
+  },
+  {
+   "id": "en-w11-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "If it rains, we'll ___ home. (Se chover, ficaremos em casa.)",
+   "answers": [
+    "stay"
+   ],
+   "explanation": "Depois de if, presente; na outra parte, will.",
+   "example": {
+    "text": "If it rains, we'll stay home.",
+    "translation": "Se chover, ficaremos em casa."
+   }
+  },
+  {
+   "id": "en-w11-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wait here ___ I come back. (Espere aqui até eu voltar.)",
+   "answers": [
+    "until"
+   ],
+   "explanation": "Until = até; depois dele, presente.",
+   "example": {
+    "text": "Wait here until I come back.",
+    "translation": "Espere aqui até eu voltar."
+   }
+  },
+  {
+   "id": "en-w11-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu te ligo se precisar de ajuda.",
+   "instruction": "Escreva em inglês. Use: need",
+   "answers": [
+    "I'll call you if I need help.",
+    "I will call you if I need help."
+   ],
+   "explanation": "A ordem pode inverter.",
+   "example": {
+    "text": "I'll call you if I need help.",
+    "translation": "Eu te ligo se precisar de ajuda."
+   },
+   "more": {
+    "text": "We need to change trains.",
+    "translation": "Precisamos trocar de trem."
+   }
+  },
+  {
+   "id": "en-w11-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "If you don't hurry, you'll be late.",
+   "answers": [
+    "If you don't hurry, you'll be late.",
+    "If you do not hurry, you'll be late."
+   ],
+   "explanation": "Se não se apressar, vai se atrasar.",
+   "lang": "en",
+   "example": {
+    "text": "If you don't hurry, you'll be late.",
+    "translation": "Se não se apressar, vai se atrasar."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "A message",
+   "sentences": [
+    {
+     "text": "Hi Sam!",
+     "translation": "Oi, Sam!"
+    },
+    {
+     "text": "We're flying to Rome on Friday.",
+     "translation": "Vamos voar para Roma na sexta."
+    },
+    {
+     "text": "If the weather is good, we'll visit the old city.",
+     "translation": "Se o tempo estiver bom, vamos visitar a cidade antiga."
+    },
+    {
+     "text": "If it rains, we'll go to a museum.",
+     "translation": "Se chover, vamos a um museu."
+    },
+    {
+     "text": "I'll call you when we arrive.",
+     "translation": "Eu te ligo quando chegarmos."
+    },
+    {
+     "text": "Can you feed the cat?",
+     "translation": "Pode dar comida ao gato?"
+    },
+    {
+     "text": "The key is under the plant.",
+     "translation": "A chave está embaixo da planta."
+    },
+    {
+     "text": "Thanks!",
+     "translation": "Obrigada!"
+    },
+    {
+     "text": "Lucy",
+     "translation": "Lucy"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Lucy pede a Sam?",
+   "options": [
+    "Visitar um museu",
+    "Comprar uma planta",
+    "Cuidar do gato"
+   ],
+   "answer": 2,
+   "explanation": "Cuidar do gato.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Can you feed the cat?",
+    "translation": "Pode dar comida ao gato?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w11-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 3 frases com if sobre o seu fim de semana.",
+  "model": "If it rains, I'll stay home. If it's sunny, I'll go to the beach. I'll call you if I need help.",
+  "checklist": [
+   "Usei if com presente",
+   "Usei will",
+   "Escrevi 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

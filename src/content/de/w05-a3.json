@@ -1,0 +1,351 @@
+{
+ "id": "de-w05-a3",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "Palavras: No mercado",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w05-a3-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela é alta.”",
+   "tokens": [
+    "Sie",
+    "ist",
+    "groß"
+   ],
+   "answer": "Sie ist groß",
+   "explanation": "Sie ist groß. = Ela é alta.",
+   "example": {
+    "text": "Sie ist groß.",
+    "translation": "Ela é alta."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "es gibt",
+     "translation": "tem, há"
+    },
+    {
+     "term": "das Brot, die Brote",
+     "translation": "pão"
+    },
+    {
+     "term": "brauchen",
+     "translation": "precisar de"
+    },
+    {
+     "term": "das Ei, die Eier",
+     "translation": "ovo"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a3-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "es gibt",
+     "translation": "tem, há"
+    },
+    {
+     "term": "das Brot",
+     "translation": "pão"
+    },
+    {
+     "term": "brauchen",
+     "translation": "precisar de"
+    },
+    {
+     "term": "das Ei",
+     "translation": "ovo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Es gibt Brot.",
+    "translation": "Tem pão."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Reis",
+     "translation": "arroz"
+    },
+    {
+     "term": "der Apfel, die Äpfel",
+     "translation": "maçã"
+    },
+    {
+     "term": "der Zucker",
+     "translation": "açúcar"
+    },
+    {
+     "term": "wie viele",
+     "translation": "quantos"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a3-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Reis",
+     "translation": "arroz"
+    },
+    {
+     "term": "der Apfel",
+     "translation": "maçã"
+    },
+    {
+     "term": "der Zucker",
+     "translation": "açúcar"
+    },
+    {
+     "term": "wie viele",
+     "translation": "quantos"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Wir haben keinen Reis.",
+    "translation": "Não temos arroz."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "drei",
+     "translation": "três"
+    },
+    {
+     "term": "viel",
+     "translation": "muito"
+    },
+    {
+     "term": "brauchst",
+     "translation": "(você) precisa"
+    },
+    {
+     "term": "keine",
+     "translation": "nenhuma"
+    },
+    {
+     "term": "noch",
+     "translation": "ainda"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a3-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "drei",
+     "translation": "três"
+    },
+    {
+     "term": "viel",
+     "translation": "muito"
+    },
+    {
+     "term": "brauchst",
+     "translation": "(você) precisa"
+    },
+    {
+     "term": "keine",
+     "translation": "nenhuma"
+    },
+    {
+     "term": "noch",
+     "translation": "ainda"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Wir brauchen drei Eier.",
+    "translation": "Precisamos de três ovos."
+   }
+  },
+  {
+   "id": "de-w05-a3-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “tem, há”?",
+   "options": [
+    "es gibt",
+    "das Brot",
+    "brauchen"
+   ],
+   "answer": 0,
+   "explanation": "es gibt = tem, há",
+   "why": [
+    "",
+    "“das Brot” quer dizer “pão”.",
+    "“brauchen” quer dizer “precisar de”."
+   ],
+   "example": {
+    "text": "Es gibt Brot.",
+    "translation": "Tem pão."
+   }
+  },
+  {
+   "id": "de-w05-a3-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “precisar de”?",
+   "options": [
+    "brauchen",
+    "das Ei",
+    "der Reis"
+   ],
+   "answer": 0,
+   "explanation": "brauchen = precisar de",
+   "why": [
+    "",
+    "“das Ei” quer dizer “ovo”.",
+    "“der Reis” quer dizer “arroz”."
+   ],
+   "example": {
+    "text": "Wir brauchen drei Eier.",
+    "translation": "Precisamos de três ovos."
+   }
+  },
+  {
+   "id": "de-w05-a3-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “arroz”?",
+   "options": [
+    "der Apfel",
+    "der Reis",
+    "der Zucker"
+   ],
+   "answer": 1,
+   "explanation": "der Reis = arroz",
+   "why": [
+    "“der Apfel” quer dizer “maçã”.",
+    "",
+    "“der Zucker” quer dizer “açúcar”."
+   ],
+   "example": {
+    "text": "Wir haben keinen Reis.",
+    "translation": "Não temos arroz."
+   }
+  },
+  {
+   "id": "de-w05-a3-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "das Brot",
+   "answers": [
+    "das Brot",
+    "Brot"
+   ],
+   "explanation": "pão",
+   "lang": "de",
+   "example": {
+    "text": "Es gibt Brot.",
+    "translation": "Tem pão."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w05-a3-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "es gibt\ndas Brot\nbrauchen\ndas Ei\nder Reis\nder Apfel\nder Zucker\nwie viele",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w05-a3-v1",
+   "term": "es gibt",
+   "translation": "tem, há",
+   "example": "Es gibt Brot.",
+   "exampleTranslation": "Tem pão."
+  },
+  {
+   "id": "de-w05-a3-v2",
+   "term": "Brot",
+   "translation": "pão",
+   "example": "Es gibt Brot.",
+   "exampleTranslation": "Tem pão.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Brote"
+  },
+  {
+   "id": "de-w05-a3-v3",
+   "term": "brauchen",
+   "translation": "precisar de",
+   "example": "Wir brauchen drei Eier.",
+   "exampleTranslation": "Precisamos de três ovos."
+  },
+  {
+   "id": "de-w05-a3-v4",
+   "term": "Ei",
+   "translation": "ovo",
+   "example": "Wir brauchen drei Eier.",
+   "exampleTranslation": "Precisamos de três ovos.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Eier"
+  },
+  {
+   "id": "de-w05-a3-v5",
+   "term": "Reis",
+   "translation": "arroz",
+   "example": "Wir haben keinen Reis.",
+   "exampleTranslation": "Não temos arroz.",
+   "noun": true,
+   "article": "der",
+   "plural": "sem plural"
+  },
+  {
+   "id": "de-w05-a3-v6",
+   "term": "Apfel",
+   "translation": "maçã",
+   "example": "Wie viele Äpfel möchten Sie?",
+   "exampleTranslation": "Quantas maçãs o senhor quer?",
+   "noun": true,
+   "article": "der",
+   "plural": "die Äpfel"
+  },
+  {
+   "id": "de-w05-a3-v7",
+   "term": "Zucker",
+   "translation": "açúcar",
+   "example": "Wie viel Zucker brauchst du?",
+   "exampleTranslation": "De quanto açúcar você precisa?",
+   "noun": true,
+   "article": "der",
+   "plural": "sem plural"
+  },
+  {
+   "id": "de-w05-a3-v8",
+   "term": "wie viele",
+   "translation": "quantos",
+   "example": "Wie viele Äpfel möchten Sie?",
+   "exampleTranslation": "Quantas maçãs o senhor quer?"
+  }
+ ]
+}

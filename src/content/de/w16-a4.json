@@ -1,0 +1,303 @@
+{
+ "id": "de-w16-a4",
+ "weekId": "de-w16",
+ "language": "de",
+ "title": "Quem me dera",
+ "objective": "Expressar desejos.",
+ "steps": [
+  {
+   "id": "de-w16-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Se eu tivesse tempo, viajaria.”",
+   "tokens": [
+    "Wenn",
+    "ich",
+    "Zeit",
+    "hätte",
+    "würde",
+    "ich",
+    "reisen"
+   ],
+   "answer": "Wenn ich Zeit hätte würde ich reisen",
+   "explanation": "Wenn ich Zeit hätte, würde ich reisen. = Se eu tivesse tempo, viajaria.",
+   "example": {
+    "text": "Wenn ich Zeit hätte, würde ich reisen.",
+    "translation": "Se eu tivesse tempo, viajaria."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wenn ich nur mehr Zeit hätte!",
+   "translation": "Quem me dera ter mais tempo!",
+   "rule": "Desejo: wenn… nur + verbo no fim."
+  },
+  {
+   "id": "de-w16-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wenn ich nur mehr Zeit hätte!”?",
+   "options": [
+    "Quem me dera ter mais tempo!",
+    "Eu queria poder voar.",
+    "Seria bom te ver."
+   ],
+   "answer": 0,
+   "explanation": "Desejo: wenn… nur + verbo no fim.",
+   "why": [
+    "",
+    "“Eu queria poder voar.” se diz “Ich wünschte, ich könnte fliegen.”.",
+    "“Seria bom te ver.” se diz “Es wäre schön, dich zu sehen.”."
+   ],
+   "example": {
+    "text": "Wenn ich nur mehr Zeit hätte!",
+    "translation": "Quem me dera ter mais tempo!"
+   },
+   "more": {
+    "text": "Wenn ich Zeit hätte, würde ich reisen.",
+    "translation": "Se eu tivesse tempo, viajaria."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich wünschte, ich könnte fliegen.",
+   "translation": "Eu queria poder voar.",
+   "rule": "Ich wünschte = quem me dera."
+  },
+  {
+   "id": "de-w16-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu queria poder voar.”",
+   "tokens": [
+    "Ich",
+    "wünschte",
+    "ich",
+    "könnte",
+    "fliegen"
+   ],
+   "answer": "Ich wünschte ich könnte fliegen",
+   "explanation": "Ich wünschte = quem me dera.",
+   "example": {
+    "text": "Ich wünschte, ich könnte fliegen.",
+    "translation": "Eu queria poder voar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es wäre schön, dich zu sehen.",
+   "translation": "Seria bom te ver.",
+   "rule": "Seria = es wäre."
+  },
+  {
+   "id": "de-w16-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Es wäre schön, dich zu sehen.”?",
+   "options": [
+    "Seria bom te ver.",
+    "Eu poderia te ajudar.",
+    "Espero que você melhore logo."
+   ],
+   "answer": 0,
+   "explanation": "Seria = es wäre.",
+   "why": [
+    "",
+    "“Eu poderia te ajudar.” se diz “Ich könnte dir helfen.”.",
+    "“Espero que você melhore logo.” se diz “Ich hoffe, dass du bald gesund wirst.”."
+   ],
+   "example": {
+    "text": "Es wäre schön, dich zu sehen.",
+    "translation": "Seria bom te ver."
+   },
+   "more": {
+    "text": "Wenn ich reich wäre, würde ich ein Boot kaufen.",
+    "translation": "Se eu fosse rico, compraria um barco."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich könnte dir helfen.",
+   "translation": "Eu poderia te ajudar.",
+   "rule": "Poderia = könnte, com trema.",
+   "avoid": {
+    "wrong": "Ich könnte helfen dir.",
+    "right": "Ich könnte dir helfen."
+   }
+  },
+  {
+   "id": "de-w16-a4-g4",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich könnte helfen dir.",
+    "Ich könnte dir helfen."
+   ],
+   "answer": 1,
+   "explanation": "Poderia = könnte, com trema.",
+   "example": {
+    "text": "Ich könnte dir helfen.",
+    "translation": "Eu poderia te ajudar."
+   },
+   "more": {
+    "text": "Ich wünschte, ich könnte fliegen.",
+    "translation": "Eu queria poder voar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich hoffe, dass du bald gesund wirst.",
+   "translation": "Espero que você melhore logo.",
+   "rule": "O que é possível: hoffen."
+  },
+  {
+   "id": "de-w16-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich hoffe, dass du bald gesund wirst.”?",
+   "options": [
+    "Espero que você melhore logo.",
+    "Quem me dera ter mais tempo!",
+    "Eu queria poder voar."
+   ],
+   "answer": 0,
+   "explanation": "O que é possível: hoffen.",
+   "why": [
+    "",
+    "“Quem me dera ter mais tempo!” se diz “Wenn ich nur mehr Zeit hätte!”.",
+    "“Eu queria poder voar.” se diz “Ich wünschte, ich könnte fliegen.”."
+   ],
+   "example": {
+    "text": "Ich hoffe, dass du bald gesund wirst.",
+    "translation": "Espero que você melhore logo."
+   },
+   "more": {
+    "text": "Ich hoffe, wir sehen uns bald.",
+    "translation": "Espero que a gente se veja em breve."
+   }
+  },
+  {
+   "id": "de-w16-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ dir helfen. (Eu poderia te ajudar.)",
+   "answers": [
+    "könnte"
+   ],
+   "explanation": "Poderia = könnte, com trema.",
+   "example": {
+    "text": "Ich könnte dir helfen.",
+    "translation": "Eu poderia te ajudar."
+   },
+   "more": {
+    "text": "Ich wünschte, ich könnte fliegen.",
+    "translation": "Eu queria poder voar."
+   }
+  },
+  {
+   "id": "de-w16-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wenn ich nur mehr Zeit ___! (Quem me dera ter mais tempo!)",
+   "answers": [
+    "hätte"
+   ],
+   "explanation": "Desejo: wenn… nur + verbo no fim.",
+   "example": {
+    "text": "Wenn ich nur mehr Zeit hätte!",
+    "translation": "Quem me dera ter mais tempo!"
+   },
+   "more": {
+    "text": "Wenn ich Zeit hätte, würde ich reisen.",
+    "translation": "Se eu tivesse tempo, viajaria."
+   }
+  },
+  {
+   "id": "de-w16-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___, dass du bald gesund wirst. (Espero que você melhore logo.)",
+   "answers": [
+    "hoffe"
+   ],
+   "explanation": "O que é possível: hoffen.",
+   "example": {
+    "text": "Ich hoffe, dass du bald gesund wirst.",
+    "translation": "Espero que você melhore logo."
+   },
+   "more": {
+    "text": "Ich hoffe, wir sehen uns bald.",
+    "translation": "Espero que a gente se veja em breve."
+   }
+  },
+  {
+   "id": "de-w16-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu queria poder voar.",
+   "instruction": "Escreva em alemão. Use: wünschte",
+   "answers": [
+    "Ich wünschte, ich könnte fliegen."
+   ],
+   "explanation": "Ich wünschte = quem me dera.",
+   "example": {
+    "text": "Ich wünschte, ich könnte fliegen.",
+    "translation": "Eu queria poder voar."
+   }
+  },
+  {
+   "id": "de-w16-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Es wäre schön, dich zu sehen.",
+   "answers": [
+    "Es wäre schön, dich zu sehen."
+   ],
+   "explanation": "Seria bom te ver.",
+   "lang": "de",
+   "example": {
+    "text": "Es wäre schön, dich zu sehen.",
+    "translation": "Seria bom te ver."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Wenn ich nur mehr Zeit hätte!",
+     "translation": "Quem me dera ter mais tempo!"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Was würdest du machen?",
+     "translation": "O que você faria?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ich würde Klavier lernen.",
+     "translation": "Aprenderia piano."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ich könnte es dir zeigen!",
+     "translation": "Eu poderia te mostrar!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w16-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 3 desejos sobre a sua vida hoje.",
+  "model": "Wenn ich nur mehr Zeit hätte! Ich wünschte, ich könnte fliegen. Es wäre schön, in Wien zu wohnen.",
+  "checklist": [
+   "Usei wenn… nur",
+   "Usei ich wünschte",
+   "Usei es wäre schön"
+  ]
+ },
+ "vocabulary": []
+}

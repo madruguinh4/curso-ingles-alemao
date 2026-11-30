@@ -1,0 +1,342 @@
+{
+ "id": "de-w06-a3",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "Palavras: Como chego lá?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w06-a3-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu me levanto às seis.”",
+   "tokens": [
+    "Ich",
+    "stehe",
+    "um",
+    "sechs",
+    "auf"
+   ],
+   "answer": "Ich stehe um sechs auf",
+   "explanation": "Ich stehe um sechs auf. = Eu me levanto às seis.",
+   "example": {
+    "text": "Ich stehe um sechs auf.",
+    "translation": "Eu me levanto às seis."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Entschuldigung, die Entschuldigungen",
+     "translation": "desculpa, com licença"
+    },
+    {
+     "term": "der Bahnhof, die Bahnhöfe",
+     "translation": "estação de trem"
+    },
+    {
+     "term": "geradeaus",
+     "translation": "em frente"
+    },
+    {
+     "term": "links",
+     "translation": "esquerda"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a3-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Entschuldigung",
+     "translation": "desculpa, com licença"
+    },
+    {
+     "term": "der Bahnhof",
+     "translation": "estação de trem"
+    },
+    {
+     "term": "geradeaus",
+     "translation": "em frente"
+    },
+    {
+     "term": "links",
+     "translation": "esquerda"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Entschuldigung, wo ist der Bahnhof?",
+    "translation": "Com licença, onde fica a estação?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "rechts",
+     "translation": "direita"
+    },
+    {
+     "term": "das Hotel, die Hotels",
+     "translation": "hotel"
+    },
+    {
+     "term": "neben",
+     "translation": "ao lado de"
+    },
+    {
+     "term": "der Park, die Parks",
+     "translation": "parque"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a3-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "rechts",
+     "translation": "direita"
+    },
+    {
+     "term": "das Hotel",
+     "translation": "hotel"
+    },
+    {
+     "term": "neben",
+     "translation": "ao lado de"
+    },
+    {
+     "term": "der Park",
+     "translation": "parque"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Das Hotel ist rechts.",
+    "translation": "O hotel fica à direita."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "nach",
+     "translation": "para, depois"
+    },
+    {
+     "term": "Bank",
+     "translation": "banco"
+    },
+    {
+     "term": "dann",
+     "translation": "depois, então"
+    },
+    {
+     "term": "weit",
+     "translation": "longe"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a3-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "nach",
+     "translation": "para, depois"
+    },
+    {
+     "term": "Bank",
+     "translation": "banco"
+    },
+    {
+     "term": "dann",
+     "translation": "depois, então"
+    },
+    {
+     "term": "weit",
+     "translation": "longe"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Gehen Sie nach links.",
+    "translation": "Vá para a esquerda."
+   }
+  },
+  {
+   "id": "de-w06-a3-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “desculpa, com licença”?",
+   "options": [
+    "der Bahnhof",
+    "die Entschuldigung",
+    "geradeaus"
+   ],
+   "answer": 1,
+   "explanation": "die Entschuldigung = desculpa, com licença",
+   "why": [
+    "“der Bahnhof” quer dizer “estação de trem”.",
+    "",
+    "“geradeaus” quer dizer “em frente”."
+   ],
+   "example": {
+    "text": "Entschuldigung, wo ist der Bahnhof?",
+    "translation": "Com licença, onde fica a estação?"
+   }
+  },
+  {
+   "id": "de-w06-a3-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “em frente”?",
+   "options": [
+    "links",
+    "geradeaus",
+    "rechts"
+   ],
+   "answer": 1,
+   "explanation": "geradeaus = em frente",
+   "why": [
+    "“links” quer dizer “esquerda”.",
+    "",
+    "“rechts” quer dizer “direita”."
+   ],
+   "example": {
+    "text": "Gehen Sie geradeaus.",
+    "translation": "Siga em frente."
+   }
+  },
+  {
+   "id": "de-w06-a3-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “direita”?",
+   "options": [
+    "das Hotel",
+    "neben",
+    "rechts"
+   ],
+   "answer": 2,
+   "explanation": "rechts = direita",
+   "why": [
+    "“das Hotel” quer dizer “hotel”.",
+    "“neben” quer dizer “ao lado de”.",
+    ""
+   ],
+   "example": {
+    "text": "Das Hotel ist rechts.",
+    "translation": "O hotel fica à direita."
+   }
+  },
+  {
+   "id": "de-w06-a3-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "der Bahnhof",
+   "answers": [
+    "der Bahnhof",
+    "Bahnhof"
+   ],
+   "explanation": "estação de trem",
+   "lang": "de",
+   "example": {
+    "text": "Entschuldigung, wo ist der Bahnhof?",
+    "translation": "Com licença, onde fica a estação?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w06-a3-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "die Entschuldigung\nder Bahnhof\ngeradeaus\nlinks\nrechts\ndas Hotel\nneben\nder Park",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w06-a3-v1",
+   "term": "Entschuldigung",
+   "translation": "desculpa, com licença",
+   "example": "Entschuldigung, wo ist der Bahnhof?",
+   "exampleTranslation": "Com licença, onde fica a estação?",
+   "noun": true,
+   "article": "die",
+   "plural": "die Entschuldigungen"
+  },
+  {
+   "id": "de-w06-a3-v2",
+   "term": "Bahnhof",
+   "translation": "estação de trem",
+   "example": "Entschuldigung, wo ist der Bahnhof?",
+   "exampleTranslation": "Com licença, onde fica a estação?",
+   "noun": true,
+   "article": "der",
+   "plural": "die Bahnhöfe"
+  },
+  {
+   "id": "de-w06-a3-v3",
+   "term": "geradeaus",
+   "translation": "em frente",
+   "example": "Gehen Sie geradeaus.",
+   "exampleTranslation": "Siga em frente."
+  },
+  {
+   "id": "de-w06-a3-v4",
+   "term": "links",
+   "translation": "esquerda",
+   "example": "Gehen Sie nach links.",
+   "exampleTranslation": "Vá para a esquerda."
+  },
+  {
+   "id": "de-w06-a3-v5",
+   "term": "rechts",
+   "translation": "direita",
+   "example": "Das Hotel ist rechts.",
+   "exampleTranslation": "O hotel fica à direita."
+  },
+  {
+   "id": "de-w06-a3-v6",
+   "term": "Hotel",
+   "translation": "hotel",
+   "example": "Das Hotel ist rechts.",
+   "exampleTranslation": "O hotel fica à direita.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Hotels"
+  },
+  {
+   "id": "de-w06-a3-v7",
+   "term": "neben",
+   "translation": "ao lado de",
+   "example": "Die Bank ist neben dem Park.",
+   "exampleTranslation": "O banco fica ao lado do parque."
+  },
+  {
+   "id": "de-w06-a3-v8",
+   "term": "Park",
+   "translation": "parque",
+   "example": "Die Bank ist neben dem Park.",
+   "exampleTranslation": "O banco fica ao lado do parque.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Parks"
+  }
+ ]
+}

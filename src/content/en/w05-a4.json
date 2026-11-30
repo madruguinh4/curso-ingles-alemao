@@ -1,0 +1,291 @@
+{
+ "id": "en-w05-a4",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "No mercado",
+ "objective": "Falar de quantidade.",
+ "steps": [
+  {
+   "id": "en-w05-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Pode me dar um pouco de água?”",
+   "tokens": [
+    "Can",
+    "I",
+    "have",
+    "some",
+    "water"
+   ],
+   "answer": "Can I have some water",
+   "explanation": "Can I have some water? = Pode me dar um pouco de água?",
+   "example": {
+    "text": "Can I have some water?",
+    "translation": "Pode me dar um pouco de água?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "There is some bread.",
+   "translation": "Tem um pouco de pão.",
+   "rule": "Tem (um só) = there is.",
+   "avoid": {
+    "wrong": "Have some bread.",
+    "right": "There is some bread."
+   }
+  },
+  {
+   "id": "en-w05-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "There is some bread.",
+    "Have some bread."
+   ],
+   "answer": 0,
+   "explanation": "Tem (um só) = there is.",
+   "example": {
+    "text": "There is some bread.",
+    "translation": "Tem um pouco de pão."
+   },
+   "more": {
+    "text": "The class is at nine.",
+    "translation": "A aula é às nove."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "There are three eggs.",
+   "translation": "Tem três ovos.",
+   "rule": "Tem (vários) = there are."
+  },
+  {
+   "id": "en-w05-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tem três ovos.”",
+   "tokens": [
+    "There",
+    "are",
+    "three",
+    "eggs"
+   ],
+   "answer": "There are three eggs",
+   "explanation": "Tem (vários) = there are.",
+   "example": {
+    "text": "There are three eggs.",
+    "translation": "Tem três ovos."
+   },
+   "more": {
+    "text": "Yes, there are three eggs.",
+    "translation": "Sim, tem três ovos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We don't have any rice.",
+   "translation": "Não temos arroz nenhum.",
+   "rule": "Em frase negativa, some vira any."
+  },
+  {
+   "id": "en-w05-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “We don't have any rice.”?",
+   "options": [
+    "Não temos arroz nenhum.",
+    "Quantas maçãs você quer?",
+    "Quanto açúcar você quer?"
+   ],
+   "answer": 0,
+   "explanation": "Em frase negativa, some vira any.",
+   "why": [
+    "",
+    "“Quantas maçãs você quer?” se diz “How many apples do you want?”.",
+    "“Quanto açúcar você quer?” se diz “How much sugar do you want?”."
+   ],
+   "example": {
+    "text": "We don't have any rice.",
+    "translation": "Não temos arroz nenhum."
+   },
+   "more": {
+    "text": "Do we have any eggs?",
+    "translation": "Temos ovos?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "How many apples do you want?",
+   "translation": "Quantas maçãs você quer?",
+   "rule": "Dá para contar? How many."
+  },
+  {
+   "id": "en-w05-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quantas maçãs você quer?”",
+   "tokens": [
+    "How",
+    "many",
+    "apples",
+    "do",
+    "you",
+    "want"
+   ],
+   "answer": "How many apples do you want",
+   "explanation": "Dá para contar? How many.",
+   "example": {
+    "text": "How many apples do you want?",
+    "translation": "Quantas maçãs você quer?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "How much sugar do you want?",
+   "translation": "Quanto açúcar você quer?",
+   "rule": "Não dá para contar? How much."
+  },
+  {
+   "id": "en-w05-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “How much sugar do you want?”?",
+   "options": [
+    "Quanto açúcar você quer?",
+    "Tem um pouco de pão.",
+    "Tem três ovos."
+   ],
+   "answer": 0,
+   "explanation": "Não dá para contar? How much.",
+   "why": [
+    "",
+    "“Tem um pouco de pão.” se diz “There is some bread.”.",
+    "“Tem três ovos.” se diz “There are three eggs.”."
+   ],
+   "example": {
+    "text": "How much sugar do you want?",
+    "translation": "Quanto açúcar você quer?"
+   }
+  },
+  {
+   "id": "en-w05-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How ___ apples do you want? (Quantas maçãs você quer?)",
+   "answers": [
+    "many"
+   ],
+   "explanation": "Dá para contar? How many.",
+   "example": {
+    "text": "How many apples do you want?",
+    "translation": "Quantas maçãs você quer?"
+   }
+  },
+  {
+   "id": "en-w05-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "There ___ some bread. (Tem um pouco de pão.)",
+   "answers": [
+    "is"
+   ],
+   "explanation": "Tem (um só) = there is.",
+   "example": {
+    "text": "There is some bread.",
+    "translation": "Tem um pouco de pão."
+   },
+   "more": {
+    "text": "The class is at nine.",
+    "translation": "A aula é às nove."
+   }
+  },
+  {
+   "id": "en-w05-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How ___ sugar do you want? (Quanto açúcar você quer?)",
+   "answers": [
+    "much"
+   ],
+   "explanation": "Não dá para contar? How much.",
+   "example": {
+    "text": "How much sugar do you want?",
+    "translation": "Quanto açúcar você quer?"
+   }
+  },
+  {
+   "id": "en-w05-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Tem três ovos.",
+   "instruction": "Escreva em inglês. Use: are",
+   "answers": [
+    "There are three eggs."
+   ],
+   "explanation": "Tem (vários) = there are.",
+   "example": {
+    "text": "There are three eggs.",
+    "translation": "Tem três ovos."
+   },
+   "more": {
+    "text": "Yes, there are three eggs.",
+    "translation": "Sim, tem três ovos."
+   }
+  },
+  {
+   "id": "en-w05-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "What do you want?",
+   "answers": [
+    "What do you want?"
+   ],
+   "explanation": "O que você quer?",
+   "lang": "en",
+   "example": {
+    "text": "What do you want?",
+    "translation": "O que você quer?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Do we have any eggs?",
+     "translation": "Temos ovos?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Yes, there are three eggs.",
+     "translation": "Sim, tem três ovos."
+    },
+    {
+     "speaker": "Tom",
+     "text": "And bread?",
+     "translation": "E pão?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "No, we don't have any bread.",
+     "translation": "Não, não temos pão."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w05-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 2 coisas que tem na sua cozinha e 1 que não tem.",
+  "model": "There is some bread. There are three eggs. We don't have any milk.",
+  "checklist": [
+   "Usei there is",
+   "Usei there are",
+   "Usei any na negativa"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/1622"
+}

@@ -1,0 +1,290 @@
+{
+ "id": "de-w19-a4",
+ "weekId": "de-w19",
+ "language": "de",
+ "title": "Embora, mesmo assim",
+ "objective": "Ligar ideias opostas.",
+ "steps": [
+  {
+   "id": "de-w19-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Nisso concordo com você.”",
+   "tokens": [
+    "Da",
+    "stimme",
+    "ich",
+    "dir",
+    "zu"
+   ],
+   "answer": "Da stimme ich dir zu",
+   "explanation": "Da stimme ich dir zu. = Nisso concordo com você.",
+   "example": {
+    "text": "Da stimme ich dir zu.",
+    "translation": "Nisso concordo com você."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Obwohl es spät war, gingen wir aus.",
+   "translation": "Embora fosse tarde, saímos.",
+   "rule": "Obwohl + verbo no fim."
+  },
+  {
+   "id": "de-w19-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Obwohl es spät war, gingen wir aus.”?",
+   "options": [
+    "Está chovendo, mesmo assim vou passear.",
+    "Embora fosse tarde, saímos.",
+    "Por causa da chuva ficamos aqui."
+   ],
+   "answer": 1,
+   "explanation": "Obwohl + verbo no fim.",
+   "why": [
+    "“Está chovendo, mesmo assim vou passear.” se diz “Es regnet, trotzdem gehe ich spazieren.”.",
+    "",
+    "“Por causa da chuva ficamos aqui.” se diz “Wegen des Regens bleiben wir hier.”."
+   ],
+   "example": {
+    "text": "Obwohl es spät war, gingen wir aus.",
+    "translation": "Embora fosse tarde, saímos."
+   },
+   "more": {
+    "text": "Ja, obwohl sie klein ist.",
+    "translation": "Sim, embora seja pequeno."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es regnet, trotzdem gehe ich spazieren.",
+   "translation": "Está chovendo, mesmo assim vou passear.",
+   "rule": "Depois de trotzdem vem logo o verbo.",
+   "avoid": {
+    "wrong": "trotzdem ich gehe",
+    "right": "trotzdem gehe ich"
+   }
+  },
+  {
+   "id": "de-w19-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "trotzdem ich gehe",
+    "trotzdem gehe ich"
+   ],
+   "answer": 1,
+   "explanation": "Depois de trotzdem vem logo o verbo.",
+   "example": {
+    "text": "Es regnet, trotzdem gehe ich spazieren.",
+    "translation": "Está chovendo, mesmo assim vou passear."
+   },
+   "more": {
+    "text": "Ja, trotzdem nehme ich sie.",
+    "translation": "É, mesmo assim vou ficar com ele."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wegen des Regens bleiben wir hier.",
+   "translation": "Por causa da chuva ficamos aqui.",
+   "rule": "Wegen: der e das viram des, com -s no fim."
+  },
+  {
+   "id": "de-w19-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wegen des Regens bleiben wir hier.”?",
+   "options": [
+    "Apesar do frio, foi bom.",
+    "Por um lado é barato, por outro é longe.",
+    "Por causa da chuva ficamos aqui."
+   ],
+   "answer": 2,
+   "explanation": "Wegen: der e das viram des, com -s no fim.",
+   "why": [
+    "“Apesar do frio, foi bom.” se diz “Trotz der Kälte war es schön.”.",
+    "“Por um lado é barato, por outro é longe.” se diz “Einerseits ist es billig, andererseits ist es weit.”.",
+    ""
+   ],
+   "example": {
+    "text": "Wegen des Regens bleiben wir hier.",
+    "translation": "Por causa da chuva ficamos aqui."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Trotz der Kälte war es schön.",
+   "translation": "Apesar do frio, foi bom.",
+   "rule": "Trotz: die vira der."
+  },
+  {
+   "id": "de-w19-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Apesar do frio, foi bom.”",
+   "tokens": [
+    "Trotz",
+    "der",
+    "Kälte",
+    "war",
+    "es",
+    "schön"
+   ],
+   "answer": "Trotz der Kälte war es schön",
+   "explanation": "Trotz: die vira der.",
+   "example": {
+    "text": "Trotz der Kälte war es schön.",
+    "translation": "Apesar do frio, foi bom."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Einerseits ist es billig, andererseits ist es weit.",
+   "translation": "Por um lado é barato, por outro é longe.",
+   "rule": "Um par pronto para comparar."
+  },
+  {
+   "id": "de-w19-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Einerseits ist es billig, andererseits ist es weit.”?",
+   "options": [
+    "Embora fosse tarde, saímos.",
+    "Está chovendo, mesmo assim vou passear.",
+    "Por um lado é barato, por outro é longe."
+   ],
+   "answer": 2,
+   "explanation": "Um par pronto para comparar.",
+   "why": [
+    "“Embora fosse tarde, saímos.” se diz “Obwohl es spät war, gingen wir aus.”.",
+    "“Está chovendo, mesmo assim vou passear.” se diz “Es regnet, trotzdem gehe ich spazieren.”.",
+    ""
+   ],
+   "example": {
+    "text": "Einerseits ist es billig, andererseits ist es weit.",
+    "translation": "Por um lado é barato, por outro é longe."
+   }
+  },
+  {
+   "id": "de-w19-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ der Kälte war es schön. (Apesar do frio, foi bom.)",
+   "answers": [
+    "Trotz"
+   ],
+   "explanation": "Trotz: die vira der.",
+   "example": {
+    "text": "Trotz der Kälte war es schön.",
+    "translation": "Apesar do frio, foi bom."
+   }
+  },
+  {
+   "id": "de-w19-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ es spät war, gingen wir aus. (Embora fosse tarde, saímos.)",
+   "answers": [
+    "Obwohl"
+   ],
+   "explanation": "Obwohl + verbo no fim.",
+   "example": {
+    "text": "Obwohl es spät war, gingen wir aus.",
+    "translation": "Embora fosse tarde, saímos."
+   },
+   "more": {
+    "text": "Ja, obwohl sie klein ist.",
+    "translation": "Sim, embora seja pequeno."
+   }
+  },
+  {
+   "id": "de-w19-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Einerseits ist es billig, ___ ist es weit. (Por um lado é barato, por outro é longe.)",
+   "answers": [
+    "andererseits"
+   ],
+   "explanation": "Um par pronto para comparar.",
+   "example": {
+    "text": "Einerseits ist es billig, andererseits ist es weit.",
+    "translation": "Por um lado é barato, por outro é longe."
+   }
+  },
+  {
+   "id": "de-w19-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Está chovendo, mesmo assim vou passear.",
+   "instruction": "Escreva em alemão. Use: trotzdem",
+   "answers": [
+    "Es regnet, trotzdem gehe ich spazieren."
+   ],
+   "explanation": "Depois de trotzdem vem logo o verbo.",
+   "example": {
+    "text": "Es regnet, trotzdem gehe ich spazieren.",
+    "translation": "Está chovendo, mesmo assim vou passear."
+   },
+   "more": {
+    "text": "Ja, trotzdem nehme ich sie.",
+    "translation": "É, mesmo assim vou ficar com ele."
+   }
+  },
+  {
+   "id": "de-w19-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wegen des Regens bleiben wir hier.",
+   "answers": [
+    "Wegen des Regens bleiben wir hier."
+   ],
+   "explanation": "Por causa da chuva ficamos aqui.",
+   "lang": "de",
+   "example": {
+    "text": "Wegen des Regens bleiben wir hier.",
+    "translation": "Por causa da chuva ficamos aqui."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Gefällt dir die Wohnung?",
+     "translation": "Gosta do apartamento?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ja, obwohl sie klein ist.",
+     "translation": "Sim, embora seja pequeno."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ist sie weit?",
+     "translation": "É longe?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ja, trotzdem nehme ich sie.",
+     "translation": "É, mesmo assim vou ficar com ele."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w19-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale de um lugar com pontos bons e ruins.",
+  "model": "Obwohl die Wohnung klein ist, gefällt sie mir. Einerseits ist sie billig, andererseits ist sie weit. Trotzdem bleibe ich.",
+  "checklist": [
+   "Usei obwohl",
+   "Usei einerseits e andererseits",
+   "Usei trotzdem"
+  ]
+ },
+ "vocabulary": []
+}

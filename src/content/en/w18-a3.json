@@ -1,0 +1,302 @@
+{
+ "id": "en-w18-a3",
+ "weekId": "en-w18",
+ "language": "en",
+ "title": "Palavras: Ela perguntou se…",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w18-a3-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Quem me dera falar alemão.”",
+   "tokens": [
+    "I",
+    "wish",
+    "I",
+    "spoke",
+    "German"
+   ],
+   "answer": "I wish I spoke German",
+   "explanation": "I wish I spoke German. = Quem me dera falar alemão.",
+   "example": {
+    "text": "I wish I spoke German.",
+    "translation": "Quem me dera falar alemão."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "asked",
+     "translation": "perguntou"
+    },
+    {
+     "term": "if",
+     "translation": "se"
+    },
+    {
+     "term": "wanted",
+     "translation": "queria, quis"
+    },
+    {
+     "term": "bank",
+     "translation": "banco"
+    },
+    {
+     "term": "wonder",
+     "translation": "perguntar-se"
+    }
+   ]
+  },
+  {
+   "id": "en-w18-a3-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "asked",
+     "translation": "perguntou"
+    },
+    {
+     "term": "if",
+     "translation": "se"
+    },
+    {
+     "term": "wanted",
+     "translation": "queria, quis"
+    },
+    {
+     "term": "bank",
+     "translation": "banco"
+    },
+    {
+     "term": "wonder",
+     "translation": "perguntar-se"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "He asked me where I lived.",
+    "translation": "Ele me perguntou onde eu morava."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "why",
+     "translation": "por que"
+    },
+    {
+     "term": "interview",
+     "translation": "entrevista"
+    },
+    {
+     "term": "terrible",
+     "translation": "péssimo"
+    },
+    {
+     "term": "aunt",
+     "translation": "tia"
+    },
+    {
+     "term": "grandmother",
+     "translation": "avó"
+    }
+   ]
+  },
+  {
+   "id": "en-w18-a3-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "why",
+     "translation": "por que"
+    },
+    {
+     "term": "interview",
+     "translation": "entrevista"
+    },
+    {
+     "term": "terrible",
+     "translation": "péssimo"
+    },
+    {
+     "term": "aunt",
+     "translation": "tia"
+    },
+    {
+     "term": "grandmother",
+     "translation": "avó"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I wonder why she left.",
+    "translation": "Eu me pergunto por que ela foi embora."
+   }
+  },
+  {
+   "id": "en-w18-a3-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “perguntou”?",
+   "options": [
+    "asked",
+    "if",
+    "wanted"
+   ],
+   "answer": 0,
+   "explanation": "asked = perguntou",
+   "why": [
+    "",
+    "“if” quer dizer “se”.",
+    "“wanted” quer dizer “queria, quis”."
+   ],
+   "example": {
+    "text": "He asked me where I lived.",
+    "translation": "Ele me perguntou onde eu morava."
+   }
+  },
+  {
+   "id": "en-w18-a3-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “queria, quis”?",
+   "options": [
+    "wanted",
+    "bank",
+    "wonder"
+   ],
+   "answer": 0,
+   "explanation": "wanted = queria, quis",
+   "why": [
+    "",
+    "“bank” quer dizer “banco”.",
+    "“wonder” quer dizer “perguntar-se”."
+   ],
+   "example": {
+    "text": "They asked what I wanted.",
+    "translation": "Perguntaram o que eu queria."
+   }
+  },
+  {
+   "id": "en-w18-a3-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “perguntar-se”?",
+   "options": [
+    "wonder",
+    "why",
+    "asked"
+   ],
+   "answer": 0,
+   "explanation": "wonder = perguntar-se",
+   "why": [
+    "",
+    "“why” quer dizer “por que”.",
+    "“asked” quer dizer “perguntou”."
+   ],
+   "example": {
+    "text": "I wonder why she left.",
+    "translation": "Eu me pergunto por que ela foi embora."
+   }
+  },
+  {
+   "id": "en-w18-a3-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "if",
+   "answers": [
+    "if"
+   ],
+   "explanation": "se",
+   "lang": "en",
+   "example": {
+    "text": "She asked if I was married.",
+    "translation": "Ela perguntou se eu era casado."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w18-a3-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "asked\nif\nwanted\nbank\nwonder\nwhy",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w18-a3-v1",
+   "term": "asked",
+   "translation": "perguntou",
+   "example": "He asked me where I lived.",
+   "exampleTranslation": "Ele me perguntou onde eu morava."
+  },
+  {
+   "id": "en-w18-a3-v2",
+   "term": "if",
+   "translation": "se",
+   "example": "She asked if I was married.",
+   "exampleTranslation": "Ela perguntou se eu era casado."
+  },
+  {
+   "id": "en-w18-a3-v3",
+   "term": "wanted",
+   "translation": "queria, quis",
+   "example": "They asked what I wanted.",
+   "exampleTranslation": "Perguntaram o que eu queria."
+  },
+  {
+   "id": "en-w18-a3-v4",
+   "term": "bank",
+   "translation": "banco",
+   "example": "Could you tell me where the bank is?",
+   "exampleTranslation": "Poderia me dizer onde fica o banco?"
+  },
+  {
+   "id": "en-w18-a3-v5",
+   "term": "wonder",
+   "translation": "perguntar-se",
+   "example": "I wonder why she left.",
+   "exampleTranslation": "Eu me pergunto por que ela foi embora."
+  },
+  {
+   "id": "en-w18-a3-v6",
+   "term": "why",
+   "translation": "por que",
+   "example": "I wonder why she left.",
+   "exampleTranslation": "Eu me pergunto por que ela foi embora."
+  },
+  {
+   "id": "en-w18-a3-x1",
+   "term": "terrible",
+   "translation": "péssimo",
+   "example": "My father said it was a terrible idea and advised me to keep my job.",
+   "exampleTranslation": "Meu pai disse que era uma péssima ideia e me aconselhou a manter o emprego."
+  },
+  {
+   "id": "en-w18-a3-x2",
+   "term": "aunt",
+   "translation": "tia",
+   "example": "My aunt told me not to listen to them and promised to come every day.",
+   "exampleTranslation": "Minha tia me disse para não dar ouvidos a eles e prometeu ir todo dia."
+  },
+  {
+   "id": "en-w18-a3-x3",
+   "term": "grandmother",
+   "translation": "avó",
+   "example": "Only my grandmother asked me what I really wanted.",
+   "exampleTranslation": "Só minha avó me perguntou o que eu realmente queria."
+  }
+ ]
+}

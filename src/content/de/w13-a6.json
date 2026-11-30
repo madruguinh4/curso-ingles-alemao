@@ -1,0 +1,297 @@
+{
+ "id": "de-w13-a6",
+ "weekId": "de-w13",
+ "language": "de",
+ "title": "Faça assim",
+ "objective": "Dar instruções.",
+ "steps": [
+  {
+   "id": "de-w13-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “O médico disse para você beber mais.”",
+   "tokens": [
+    "Du",
+    "sollst",
+    "mehr",
+    "trinken",
+    "sagt",
+    "der",
+    "Arzt"
+   ],
+   "answer": "Du sollst mehr trinken sagt der Arzt",
+   "explanation": "Du sollst mehr trinken, sagt der Arzt. = O médico disse para você beber mais.",
+   "example": {
+    "text": "Du sollst mehr trinken, sagt der Arzt.",
+    "translation": "O médico disse para você beber mais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Mach bitte das Licht aus.",
+   "translation": "Apague a luz, por favor.",
+   "rule": "Para du: verbo sem -st e sem du.",
+   "avoid": {
+    "wrong": "Machst bitte das Licht aus.",
+    "right": "Mach bitte das Licht aus."
+   }
+  },
+  {
+   "id": "de-w13-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Machst bitte das Licht aus.",
+    "Mach bitte das Licht aus."
+   ],
+   "answer": 1,
+   "explanation": "Para du: verbo sem -st e sem du.",
+   "example": {
+    "text": "Mach bitte das Licht aus.",
+    "translation": "Apague a luz, por favor."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Nimm zwei Tabletten am Tag.",
+   "translation": "Tome dois comprimidos por dia.",
+   "rule": "Nehmen muda: nimm."
+  },
+  {
+   "id": "de-w13-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tome dois comprimidos por dia.”",
+   "tokens": [
+    "Nimm",
+    "zwei",
+    "Tabletten",
+    "am",
+    "Tag"
+   ],
+   "answer": "Nimm zwei Tabletten am Tag",
+   "explanation": "Nehmen muda: nimm.",
+   "example": {
+    "text": "Nimm zwei Tabletten am Tag.",
+    "translation": "Tome dois comprimidos por dia."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Seid bitte leise!",
+   "translation": "Façam silêncio, por favor!",
+   "rule": "Para vários (ihr): seid."
+  },
+  {
+   "id": "de-w13-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Seid bitte leise!”?",
+   "options": [
+    "Sente-se, por favor.",
+    "Façam silêncio, por favor!",
+    "Não esqueça a chave!"
+   ],
+   "answer": 1,
+   "explanation": "Para vários (ihr): seid.",
+   "why": [
+    "“Sente-se, por favor.” se diz “Nehmen Sie Platz.”.",
+    "",
+    "“Não esqueça a chave!” se diz “Vergiss den Schlüssel nicht!”."
+   ],
+   "example": {
+    "text": "Seid bitte leise!",
+    "translation": "Façam silêncio, por favor!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Nehmen Sie Platz.",
+   "translation": "Sente-se, por favor.",
+   "rule": "Formal: verbo + Sie."
+  },
+  {
+   "id": "de-w13-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sente-se, por favor.”",
+   "tokens": [
+    "Nehmen",
+    "Sie",
+    "Platz"
+   ],
+   "answer": "Nehmen Sie Platz",
+   "explanation": "Formal: verbo + Sie.",
+   "example": {
+    "text": "Nehmen Sie Platz.",
+    "translation": "Sente-se, por favor."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Vergiss den Schlüssel nicht!",
+   "translation": "Não esqueça a chave!",
+   "rule": "Nicht vai para o fim."
+  },
+  {
+   "id": "de-w13-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Vergiss den Schlüssel nicht!”?",
+   "options": [
+    "Apague a luz, por favor.",
+    "Não esqueça a chave!",
+    "Tome dois comprimidos por dia."
+   ],
+   "answer": 1,
+   "explanation": "Nicht vai para o fim.",
+   "why": [
+    "“Apague a luz, por favor.” se diz “Mach bitte das Licht aus.”.",
+    "",
+    "“Tome dois comprimidos por dia.” se diz “Nimm zwei Tabletten am Tag.”."
+   ],
+   "example": {
+    "text": "Vergiss den Schlüssel nicht!",
+    "translation": "Não esqueça a chave!"
+   }
+  },
+  {
+   "id": "de-w13-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ Sie Platz. (Sente-se, por favor.)",
+   "answers": [
+    "Nehmen"
+   ],
+   "explanation": "Formal: verbo + Sie.",
+   "example": {
+    "text": "Nehmen Sie Platz.",
+    "translation": "Sente-se, por favor."
+   }
+  },
+  {
+   "id": "de-w13-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ bitte das Licht aus. (Apague a luz, por favor.)",
+   "answers": [
+    "Mach"
+   ],
+   "explanation": "Para du: verbo sem -st e sem du.",
+   "example": {
+    "text": "Mach bitte das Licht aus.",
+    "translation": "Apague a luz, por favor."
+   }
+  },
+  {
+   "id": "de-w13-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ den Schlüssel nicht! (Não esqueça a chave!)",
+   "answers": [
+    "Vergiss"
+   ],
+   "explanation": "Nicht vai para o fim.",
+   "example": {
+    "text": "Vergiss den Schlüssel nicht!",
+    "translation": "Não esqueça a chave!"
+   }
+  },
+  {
+   "id": "de-w13-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Tome dois comprimidos por dia.",
+   "instruction": "Escreva em alemão. Use: Nimm",
+   "answers": [
+    "Nimm zwei Tabletten am Tag."
+   ],
+   "explanation": "Nehmen muda: nimm.",
+   "example": {
+    "text": "Nimm zwei Tabletten am Tag.",
+    "translation": "Tome dois comprimidos por dia."
+   }
+  },
+  {
+   "id": "de-w13-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Seid bitte leise!",
+   "answers": [
+    "Seid bitte leise!"
+   ],
+   "explanation": "Façam silêncio, por favor!",
+   "lang": "de",
+   "example": {
+    "text": "Seid bitte leise!",
+    "translation": "Façam silêncio, por favor!"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Regeln im Haus",
+   "sentences": [
+    {
+     "text": "Liebe Gäste, herzlich willkommen!",
+     "translation": "Queridos hóspedes, sejam bem-vindos!"
+    },
+    {
+     "text": "Bitte seid nach 22 Uhr leise.",
+     "translation": "Por favor, façam silêncio depois das 22h."
+    },
+    {
+     "text": "Im Haus darf man nicht rauchen, aber im Garten ist es erlaubt.",
+     "translation": "Dentro da casa não se pode fumar, mas no jardim é permitido."
+    },
+    {
+     "text": "Ihr müsst das Frühstück nicht bezahlen.",
+     "translation": "Vocês não precisam pagar o café da manhã."
+    },
+    {
+     "text": "Macht bitte das Licht aus, wenn ihr geht.",
+     "translation": "Apaguem a luz quando saírem."
+    },
+    {
+     "text": "Und vergesst den Schlüssel nicht: Ein neuer kostet dreißig Euro!",
+     "translation": "E não esqueçam a chave: uma nova custa trinta euros!"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que é grátis?",
+   "options": [
+    "A chave nova",
+    "O jardim",
+    "O café da manhã"
+   ],
+   "answer": 2,
+   "explanation": "O café da manhã.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Ihr müsst das Frühstück nicht bezahlen.",
+    "translation": "Vocês não precisam pagar o café da manhã."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w13-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 3 instruções para quem vai ficar na sua casa.",
+  "model": "Mach bitte das Licht aus. Vergiss den Schlüssel nicht. Nimm bitte Platz.",
+  "checklist": [
+   "Usei a forma para du",
+   "Usei bitte",
+   "Escrevi 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

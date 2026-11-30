@@ -1,0 +1,304 @@
+{
+ "id": "de-w09-a6",
+ "weekId": "de-w09",
+ "language": "de",
+ "title": "Porque…",
+ "objective": "Dar motivos.",
+ "steps": [
+  {
+   "id": "de-w09-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela queria ser médica.”",
+   "tokens": [
+    "Sie",
+    "wollte",
+    "Ärztin",
+    "werden"
+   ],
+   "answer": "Sie wollte Ärztin werden",
+   "explanation": "Sie wollte Ärztin werden. = Ela queria ser médica.",
+   "example": {
+    "text": "Sie wollte Ärztin werden.",
+    "translation": "Ela queria ser médica."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich bleibe hier, weil ich müde bin.",
+   "translation": "Fico aqui porque estou cansado.",
+   "rule": "Depois de weil, o verbo vai para o fim.",
+   "avoid": {
+    "wrong": "weil ich bin müde",
+    "right": "weil ich müde bin"
+   }
+  },
+  {
+   "id": "de-w09-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "weil ich bin müde",
+    "weil ich müde bin"
+   ],
+   "answer": 1,
+   "explanation": "Depois de weil, o verbo vai para o fim.",
+   "example": {
+    "text": "Ich bleibe hier, weil ich müde bin.",
+    "translation": "Fico aqui porque estou cansado."
+   },
+   "more": {
+    "text": "Ich bin gestern spät aufgestanden.",
+    "translation": "Ontem eu me levantei tarde."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er kommt nicht, weil er arbeiten muss.",
+   "translation": "Ele não vem porque tem que trabalhar.",
+   "rule": "Com dois verbos, muss fica por último."
+  },
+  {
+   "id": "de-w09-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele não vem porque tem que trabalhar.”",
+   "tokens": [
+    "Er",
+    "kommt",
+    "nicht",
+    "weil",
+    "er",
+    "arbeiten",
+    "muss"
+   ],
+   "answer": "Er kommt nicht weil er arbeiten muss",
+   "explanation": "Com dois verbos, muss fica por último.",
+   "example": {
+    "text": "Er kommt nicht, weil er arbeiten muss.",
+    "translation": "Ele não vem porque tem que trabalhar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich habe Hunger, denn ich habe nichts gegessen.",
+   "translation": "Estou com fome, pois não comi nada.",
+   "rule": "Com denn, a ordem não muda."
+  },
+  {
+   "id": "de-w09-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich habe Hunger, denn ich habe nichts gegessen.”?",
+   "options": [
+    "Está chovendo, por isso pego o ônibus.",
+    "Por que você aprende alemão?",
+    "Estou com fome, pois não comi nada."
+   ],
+   "answer": 2,
+   "explanation": "Com denn, a ordem não muda.",
+   "why": [
+    "“Está chovendo, por isso pego o ônibus.” se diz “Es regnet, deshalb nehme ich den Bus.”.",
+    "“Por que você aprende alemão?” se diz “Warum lernst du Deutsch?”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich habe Hunger, denn ich habe nichts gegessen.",
+    "translation": "Estou com fome, pois não comi nada."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es regnet, deshalb nehme ich den Bus.",
+   "translation": "Está chovendo, por isso pego o ônibus.",
+   "rule": "Depois de deshalb vem logo o verbo."
+  },
+  {
+   "id": "de-w09-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Está chovendo, por isso pego o ônibus.”",
+   "tokens": [
+    "Es",
+    "regnet",
+    "deshalb",
+    "nehme",
+    "ich",
+    "den",
+    "Bus"
+   ],
+   "answer": "Es regnet deshalb nehme ich den Bus",
+   "explanation": "Depois de deshalb vem logo o verbo.",
+   "example": {
+    "text": "Es regnet, deshalb nehme ich den Bus.",
+    "translation": "Está chovendo, por isso pego o ônibus."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Warum lernst du Deutsch?",
+   "translation": "Por que você aprende alemão?",
+   "rule": "Warum = por quê."
+  },
+  {
+   "id": "de-w09-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Warum lernst du Deutsch?”?",
+   "options": [
+    "Fico aqui porque estou cansado.",
+    "Ele não vem porque tem que trabalhar.",
+    "Por que você aprende alemão?"
+   ],
+   "answer": 2,
+   "explanation": "Warum = por quê.",
+   "why": [
+    "“Fico aqui porque estou cansado.” se diz “Ich bleibe hier, weil ich müde bin.”.",
+    "“Ele não vem porque tem que trabalhar.” se diz “Er kommt nicht, weil er arbeiten muss.”.",
+    ""
+   ],
+   "example": {
+    "text": "Warum lernst du Deutsch?",
+    "translation": "Por que você aprende alemão?"
+   }
+  },
+  {
+   "id": "de-w09-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es regnet, ___ nehme ich den Bus. (Está chovendo, por isso pego o ônibus.)",
+   "answers": [
+    "deshalb"
+   ],
+   "explanation": "Depois de deshalb vem logo o verbo.",
+   "example": {
+    "text": "Es regnet, deshalb nehme ich den Bus.",
+    "translation": "Está chovendo, por isso pego o ônibus."
+   }
+  },
+  {
+   "id": "de-w09-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich bleibe hier, weil ich müde ___. (Fico aqui porque estou cansado.)",
+   "answers": [
+    "bin"
+   ],
+   "explanation": "Depois de weil, o verbo vai para o fim.",
+   "example": {
+    "text": "Ich bleibe hier, weil ich müde bin.",
+    "translation": "Fico aqui porque estou cansado."
+   },
+   "more": {
+    "text": "Ich bin gestern spät aufgestanden.",
+    "translation": "Ontem eu me levantei tarde."
+   }
+  },
+  {
+   "id": "de-w09-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ lernst du Deutsch? (Por que você aprende alemão?)",
+   "answers": [
+    "Warum"
+   ],
+   "explanation": "Warum = por quê.",
+   "example": {
+    "text": "Warum lernst du Deutsch?",
+    "translation": "Por que você aprende alemão?"
+   }
+  },
+  {
+   "id": "de-w09-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ele não vem porque tem que trabalhar.",
+   "instruction": "Escreva em alemão. Use: muss",
+   "answers": [
+    "Er kommt nicht, weil er arbeiten muss."
+   ],
+   "explanation": "Com dois verbos, muss fica por último.",
+   "example": {
+    "text": "Er kommt nicht, weil er arbeiten muss.",
+    "translation": "Ele não vem porque tem que trabalhar."
+   }
+  },
+  {
+   "id": "de-w09-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich habe Hunger, denn ich habe nichts gegessen.",
+   "answers": [
+    "Ich habe Hunger, denn ich habe nichts gegessen."
+   ],
+   "explanation": "Estou com fome, pois não comi nada.",
+   "lang": "de",
+   "example": {
+    "text": "Ich habe Hunger, denn ich habe nichts gegessen.",
+    "translation": "Estou com fome, pois não comi nada."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Ein langer Tag",
+   "sentences": [
+    {
+     "text": "Gestern bin ich zu spät zur Arbeit gekommen, weil der Zug Verspätung hatte.",
+     "translation": "Ontem cheguei atrasado ao trabalho porque o trem estava atrasado."
+    },
+    {
+     "text": "Ich musste eine Stunde warten.",
+     "translation": "Tive que esperar uma hora."
+    },
+    {
+     "text": "Es war kalt und es gab keinen Kaffee.",
+     "translation": "Estava frio e não havia café."
+    },
+    {
+     "text": "Am Abend wollte ich ins Kino gehen, aber ich war zu müde.",
+     "translation": "À noite eu queria ir ao cinema, mas estava cansado demais."
+    },
+    {
+     "text": "Deshalb bin ich zu Hause geblieben und habe ein Buch gelesen.",
+     "translation": "Por isso fiquei em casa e li um livro."
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Por que a pessoa chegou atrasada?",
+   "options": [
+    "Estava cansada",
+    "O trem atrasou",
+    "Foi tomar café"
+   ],
+   "answer": 1,
+   "explanation": "O trem atrasou.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Gestern bin ich zu spät zur Arbeit gekommen, weil der Zug Verspätung hatte.",
+    "translation": "Ontem cheguei atrasado ao trabalho porque o trem estava atrasado."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w09-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 3 frases com weil sobre a sua vida.",
+  "model": "Ich lerne Deutsch, weil ich in Berlin arbeiten will. Ich bin müde, weil ich viel gearbeitet habe. Ich bleibe hier, weil es regnet.",
+  "checklist": [
+   "Usei weil",
+   "Pus o verbo no fim",
+   "Escrevi 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

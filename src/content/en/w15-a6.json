@@ -1,0 +1,309 @@
+{
+ "id": "en-w15-a6",
+ "weekId": "en-w15",
+ "language": "en",
+ "title": "De repente",
+ "objective": "Ligar as partes de uma história.",
+ "steps": [
+  {
+   "id": "en-w15-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Está chovendo o dia todo.”",
+   "tokens": [
+    "It's",
+    "been",
+    "raining",
+    "all",
+    "day"
+   ],
+   "answer": "It's been raining all day",
+   "explanation": "It's been raining all day. = Está chovendo o dia todo.",
+   "example": {
+    "text": "It's been raining all day.",
+    "translation": "Está chovendo o dia todo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "While I was walking, I heard a noise.",
+   "translation": "Enquanto eu andava, ouvi um barulho.",
+   "rule": "While + cena com -ing."
+  },
+  {
+   "id": "en-w15-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “While I was walking, I heard a noise.”?",
+   "options": [
+    "De repente, as luzes se apagaram.",
+    "Enquanto eu andava, ouvi um barulho.",
+    "Assim que me viu, ele correu."
+   ],
+   "answer": 1,
+   "explanation": "While + cena com -ing.",
+   "why": [
+    "“De repente, as luzes se apagaram.” se diz “Suddenly, the lights went out.”.",
+    "",
+    "“Assim que me viu, ele correu.” se diz “As soon as he saw me, he ran.”."
+   ],
+   "example": {
+    "text": "While I was walking, I heard a noise.",
+    "translation": "Enquanto eu andava, ouvi um barulho."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Suddenly, the lights went out.",
+   "translation": "De repente, as luzes se apagaram.",
+   "rule": "Suddenly abre a surpresa."
+  },
+  {
+   "id": "en-w15-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “De repente, as luzes se apagaram.”",
+   "tokens": [
+    "Suddenly",
+    "the",
+    "lights",
+    "went",
+    "out"
+   ],
+   "answer": "Suddenly the lights went out",
+   "explanation": "Suddenly abre a surpresa.",
+   "example": {
+    "text": "Suddenly, the lights went out.",
+    "translation": "De repente, as luzes se apagaram."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "As soon as he saw me, he ran.",
+   "translation": "Assim que me viu, ele correu.",
+   "rule": "Assim que = as soon as."
+  },
+  {
+   "id": "en-w15-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “As soon as he saw me, he ran.”?",
+   "options": [
+    "No fim, era só um gato.",
+    "Por sorte, ninguém se feriu.",
+    "Assim que me viu, ele correu."
+   ],
+   "answer": 2,
+   "explanation": "Assim que = as soon as.",
+   "why": [
+    "“No fim, era só um gato.” se diz “In the end, it was only a cat.”.",
+    "“Por sorte, ninguém se feriu.” se diz “Luckily, nobody was hurt.”.",
+    ""
+   ],
+   "example": {
+    "text": "As soon as he saw me, he ran.",
+    "translation": "Assim que me viu, ele correu."
+   },
+   "more": {
+    "text": "I hope to see you soon.",
+    "translation": "Espero ver você em breve."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "In the end, it was only a cat.",
+   "translation": "No fim, era só um gato.",
+   "rule": "No fim da história = in the end.",
+   "avoid": {
+    "wrong": "At the end, it was only a cat.",
+    "right": "In the end, it was only a cat."
+   }
+  },
+  {
+   "id": "en-w15-a6-g4",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "At the end, it was only a cat.",
+    "In the end, it was only a cat."
+   ],
+   "answer": 1,
+   "explanation": "No fim da história = in the end.",
+   "example": {
+    "text": "In the end, it was only a cat.",
+    "translation": "No fim, era só um gato."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Luckily, nobody was hurt.",
+   "translation": "Por sorte, ninguém se feriu.",
+   "rule": "Luckily = por sorte."
+  },
+  {
+   "id": "en-w15-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Luckily, nobody was hurt.”?",
+   "options": [
+    "Enquanto eu andava, ouvi um barulho.",
+    "De repente, as luzes se apagaram.",
+    "Por sorte, ninguém se feriu."
+   ],
+   "answer": 2,
+   "explanation": "Luckily = por sorte.",
+   "why": [
+    "“Enquanto eu andava, ouvi um barulho.” se diz “While I was walking, I heard a noise.”.",
+    "“De repente, as luzes se apagaram.” se diz “Suddenly, the lights went out.”.",
+    ""
+   ],
+   "example": {
+    "text": "Luckily, nobody was hurt.",
+    "translation": "Por sorte, ninguém se feriu."
+   }
+  },
+  {
+   "id": "en-w15-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "In the ___, it was only a cat. (No fim, era só um gato.)",
+   "answers": [
+    "end"
+   ],
+   "explanation": "No fim da história = in the end.",
+   "example": {
+    "text": "In the end, it was only a cat.",
+    "translation": "No fim, era só um gato."
+   }
+  },
+  {
+   "id": "en-w15-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "While I was ___, I heard a noise. (Enquanto eu andava, ouvi um barulho.)",
+   "answers": [
+    "walking"
+   ],
+   "explanation": "While + cena com -ing.",
+   "example": {
+    "text": "While I was walking, I heard a noise.",
+    "translation": "Enquanto eu andava, ouvi um barulho."
+   }
+  },
+  {
+   "id": "en-w15-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___, nobody was hurt. (Por sorte, ninguém se feriu.)",
+   "answers": [
+    "Luckily"
+   ],
+   "explanation": "Luckily = por sorte.",
+   "example": {
+    "text": "Luckily, nobody was hurt.",
+    "translation": "Por sorte, ninguém se feriu."
+   }
+  },
+  {
+   "id": "en-w15-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "De repente, as luzes se apagaram.",
+   "instruction": "Escreva em inglês. Use: Suddenly",
+   "answers": [
+    "Suddenly, the lights went out."
+   ],
+   "explanation": "Suddenly abre a surpresa.",
+   "example": {
+    "text": "Suddenly, the lights went out.",
+    "translation": "De repente, as luzes se apagaram."
+   }
+  },
+  {
+   "id": "en-w15-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "As soon as he saw me, he ran.",
+   "answers": [
+    "As soon as he saw me, he ran."
+   ],
+   "explanation": "Assim que me viu, ele correu.",
+   "lang": "en",
+   "example": {
+    "text": "As soon as he saw me, he ran.",
+    "translation": "Assim que me viu, ele correu."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The night bus",
+   "sentences": [
+    {
+     "text": "While I was travelling home on the night bus, the driver suddenly stopped.",
+     "translation": "Enquanto eu voltava para casa no ônibus noturno, o motorista parou de repente."
+    },
+    {
+     "text": "A tree had fallen across the road.",
+     "translation": "Uma árvore tinha caído na estrada."
+    },
+    {
+     "text": "We had been driving for five hours and everyone was tired.",
+     "translation": "Estávamos viajando havia cinco horas e todos estavam cansados."
+    },
+    {
+     "text": "Some passengers got off and tried to move the tree, but it was too heavy.",
+     "translation": "Alguns passageiros desceram e tentaram mover a árvore, mas era pesada demais."
+    },
+    {
+     "text": "In the end, a farmer who lived nearby came with his tractor.",
+     "translation": "No fim, um fazendeiro que morava perto veio com seu trator."
+    },
+    {
+     "text": "As soon as the road was clear, we all clapped.",
+     "translation": "Assim que a estrada ficou livre, todos aplaudimos."
+    },
+    {
+     "text": "Nobody complained about the delay.",
+     "translation": "Ninguém reclamou do atraso."
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como o problema se resolveu?",
+   "options": [
+    "Um fazendeiro trouxe um trator",
+    "Os passageiros moveram a árvore",
+    "O motorista deu a volta"
+   ],
+   "answer": 0,
+   "explanation": "Um fazendeiro trouxe um trator.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "In the end, a farmer who lived nearby came with his tractor.",
+    "translation": "No fim, um fazendeiro que morava perto veio com seu trator."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w15-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva uma história de 5 frases com uma surpresa.",
+  "model": "While I was walking home, I heard a noise. I had never heard it before. Suddenly, a dog ran out. I was scared. In the end, it was my neighbour's dog.",
+  "checklist": [
+   "Usei while",
+   "Usei suddenly",
+   "Usei had",
+   "Terminei com in the end"
+  ]
+ },
+ "vocabulary": []
+}

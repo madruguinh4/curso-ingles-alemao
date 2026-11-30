@@ -1,0 +1,296 @@
+{
+ "id": "en-w03-a6",
+ "weekId": "en-w03",
+ "language": "en",
+ "title": "Do que você gosta?",
+ "objective": "Falar de gostos.",
+ "steps": [
+  {
+   "id": "en-w03-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ele tem cabelo curto.”",
+   "tokens": [
+    "He",
+    "has",
+    "short",
+    "hair"
+   ],
+   "answer": "He has short hair",
+   "explanation": "He has short hair. = Ele tem cabelo curto.",
+   "example": {
+    "text": "He has short hair.",
+    "translation": "Ele tem cabelo curto."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I like music.",
+   "translation": "Eu gosto de música.",
+   "rule": "Sem \"de\": I like music.",
+   "avoid": {
+    "wrong": "I like of music.",
+    "right": "I like music."
+   }
+  },
+  {
+   "id": "en-w03-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I like music.",
+    "I like of music."
+   ],
+   "answer": 0,
+   "explanation": "Sem \"de\": I like music.",
+   "example": {
+    "text": "I like music.",
+    "translation": "Eu gosto de música."
+   },
+   "more": {
+    "text": "I don't like coffee.",
+    "translation": "Eu não gosto de café."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I don't like coffee.",
+   "translation": "Eu não gosto de café.",
+   "rule": "Eu não… = I don't…"
+  },
+  {
+   "id": "en-w03-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não gosto de café.”",
+   "tokens": [
+    "I",
+    "don't",
+    "like",
+    "coffee"
+   ],
+   "answer": "I don't like coffee",
+   "explanation": "Eu não… = I don't…",
+   "example": {
+    "text": "I don't like coffee.",
+    "translation": "Eu não gosto de café."
+   },
+   "more": {
+    "text": "Yes, I do. But I don't like rock.",
+    "translation": "Gosto. Mas não gosto de rock."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Do you like dogs?",
+   "translation": "Você gosta de cachorros?",
+   "rule": "Pergunta com you começa com Do."
+  },
+  {
+   "id": "en-w03-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Do you like dogs?”?",
+   "options": [
+    "Ela gosta de livros.",
+    "Ele não gosta de peixe.",
+    "Você gosta de cachorros?"
+   ],
+   "answer": 2,
+   "explanation": "Pergunta com you começa com Do.",
+   "why": [
+    "“Ela gosta de livros.” se diz “She likes books.”.",
+    "“Ele não gosta de peixe.” se diz “He doesn't like fish.”.",
+    ""
+   ],
+   "example": {
+    "text": "Do you like dogs?",
+    "translation": "Você gosta de cachorros?"
+   },
+   "more": {
+    "text": "Do you like music?",
+    "translation": "Você gosta de música?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She likes books.",
+   "translation": "Ela gosta de livros.",
+   "rule": "Com she e he, entra um s: likes."
+  },
+  {
+   "id": "en-w03-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela gosta de livros.”",
+   "tokens": [
+    "She",
+    "likes",
+    "books"
+   ],
+   "answer": "She likes books",
+   "explanation": "Com she e he, entra um s: likes.",
+   "example": {
+    "text": "She likes books.",
+    "translation": "Ela gosta de livros."
+   },
+   "more": {
+    "text": "My sister likes rock.",
+    "translation": "Minha irmã gosta de rock."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "He doesn't like fish.",
+   "translation": "Ele não gosta de peixe.",
+   "rule": "Com he e she: doesn't, e like sem s."
+  },
+  {
+   "id": "en-w03-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “He doesn't like fish.”?",
+   "options": [
+    "Eu gosto de música.",
+    "Eu não gosto de café.",
+    "Ele não gosta de peixe."
+   ],
+   "answer": 2,
+   "explanation": "Com he e she: doesn't, e like sem s.",
+   "why": [
+    "“Eu gosto de música.” se diz “I like music.”.",
+    "“Eu não gosto de café.” se diz “I don't like coffee.”.",
+    ""
+   ],
+   "example": {
+    "text": "He doesn't like fish.",
+    "translation": "Ele não gosta de peixe."
+   }
+  },
+  {
+   "id": "en-w03-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She ___ books. (Ela gosta de livros.)",
+   "answers": [
+    "likes"
+   ],
+   "explanation": "Com she e he, entra um s: likes.",
+   "example": {
+    "text": "She likes books.",
+    "translation": "Ela gosta de livros."
+   },
+   "more": {
+    "text": "My sister likes rock.",
+    "translation": "Minha irmã gosta de rock."
+   }
+  },
+  {
+   "id": "en-w03-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ music. (Eu gosto de música.)",
+   "answers": [
+    "like"
+   ],
+   "explanation": "Sem \"de\": I like music.",
+   "example": {
+    "text": "I like music.",
+    "translation": "Eu gosto de música."
+   },
+   "more": {
+    "text": "I don't like coffee.",
+    "translation": "Eu não gosto de café."
+   }
+  },
+  {
+   "id": "en-w03-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He ___ like fish. (Ele não gosta de peixe.)",
+   "answers": [
+    "doesn't"
+   ],
+   "explanation": "Com he e she: doesn't, e like sem s.",
+   "example": {
+    "text": "He doesn't like fish.",
+    "translation": "Ele não gosta de peixe."
+   }
+  },
+  {
+   "id": "en-w03-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu não gosto de café.",
+   "instruction": "Escreva em inglês. Use: don't",
+   "answers": [
+    "I don't like coffee.",
+    "I do not like coffee."
+   ],
+   "explanation": "Eu não… = I don't…",
+   "example": {
+    "text": "I don't like coffee.",
+    "translation": "Eu não gosto de café."
+   },
+   "more": {
+    "text": "Yes, I do. But I don't like rock.",
+    "translation": "Gosto. Mas não gosto de rock."
+   }
+  },
+  {
+   "id": "en-w03-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Do you like your brother?",
+   "answers": [
+    "Do you like your brother?"
+   ],
+   "explanation": "Você gosta do seu irmão?",
+   "lang": "en",
+   "example": {
+    "text": "Do you like your brother?",
+    "translation": "Você gosta do seu irmão?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Do you like music?",
+     "translation": "Você gosta de música?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Yes, I do. But I don't like rock.",
+     "translation": "Gosto. Mas não gosto de rock."
+    },
+    {
+     "speaker": "Ana",
+     "text": "My sister likes rock.",
+     "translation": "Minha irmã gosta de rock."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Does she like jazz?",
+     "translation": "Ela gosta de jazz?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w03-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 2 coisas de que você gosta e 1 de que não gosta.",
+  "model": "I like music. I like dogs. I don't like coffee.",
+  "checklist": [
+   "Disse I like sem \"of\"",
+   "Disse I don't like",
+   "Falei 3 coisas"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/1641931"
+}

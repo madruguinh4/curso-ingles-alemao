@@ -1,0 +1,304 @@
+{
+ "id": "de-w19-a2",
+ "weekId": "de-w19",
+ "language": "de",
+ "title": "Concordo, mas…",
+ "objective": "Concordar e discordar.",
+ "steps": [
+  {
+   "id": "de-w19-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ele perguntou se eu tinha tempo.”",
+   "tokens": [
+    "Er",
+    "hat",
+    "gefragt",
+    "ob",
+    "ich",
+    "Zeit",
+    "habe"
+   ],
+   "answer": "Er hat gefragt ob ich Zeit habe",
+   "explanation": "Er hat gefragt, ob ich Zeit habe. = Ele perguntou se eu tinha tempo.",
+   "example": {
+    "text": "Er hat gefragt, ob ich Zeit habe.",
+    "translation": "Ele perguntou se eu tinha tempo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich bin der Meinung, dass das stimmt.",
+   "translation": "Sou da opinião de que isso está certo.",
+   "rule": "Abre a opinião; o verbo vai para o fim."
+  },
+  {
+   "id": "de-w19-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich bin der Meinung, dass das stimmt.”?",
+   "options": [
+    "Nisso concordo com você.",
+    "Vejo isso de outro jeito.",
+    "Sou da opinião de que isso está certo."
+   ],
+   "answer": 2,
+   "explanation": "Abre a opinião; o verbo vai para o fim.",
+   "why": [
+    "“Nisso concordo com você.” se diz “Da stimme ich dir zu.”.",
+    "“Vejo isso de outro jeito.” se diz “Das sehe ich anders.”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich bin der Meinung, dass das stimmt.",
+    "translation": "Sou da opinião de que isso está certo."
+   },
+   "more": {
+    "text": "Der Arzt hat gesagt, ich soll mehr schlafen.",
+    "translation": "O médico disse para eu dormir mais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Da stimme ich dir zu.",
+   "translation": "Nisso concordo com você.",
+   "rule": "Concordar = zustimmen, com dir.",
+   "avoid": {
+    "wrong": "Da stimme ich dich zu.",
+    "right": "Da stimme ich dir zu."
+   }
+  },
+  {
+   "id": "de-w19-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Da stimme ich dich zu.",
+    "Da stimme ich dir zu."
+   ],
+   "answer": 1,
+   "explanation": "Concordar = zustimmen, com dir.",
+   "example": {
+    "text": "Da stimme ich dir zu.",
+    "translation": "Nisso concordo com você."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das sehe ich anders.",
+   "translation": "Vejo isso de outro jeito.",
+   "rule": "Discorda com educação."
+  },
+  {
+   "id": "de-w19-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Das sehe ich anders.”?",
+   "options": [
+    "Depende do preço.",
+    "Você tem razão.",
+    "Vejo isso de outro jeito."
+   ],
+   "answer": 2,
+   "explanation": "Discorda com educação.",
+   "why": [
+    "“Depende do preço.” se diz “Es kommt auf den Preis an.”.",
+    "“Você tem razão.” se diz “Du hast recht.”.",
+    ""
+   ],
+   "example": {
+    "text": "Das sehe ich anders.",
+    "translation": "Vejo isso de outro jeito."
+   },
+   "more": {
+    "text": "Das sehe ich anders. Ich mag das Büro.",
+    "translation": "Vejo diferente. Gosto do escritório."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es kommt auf den Preis an.",
+   "translation": "Depende do preço.",
+   "rule": "Depender = ankommen auf."
+  },
+  {
+   "id": "de-w19-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Depende do preço.”",
+   "tokens": [
+    "Es",
+    "kommt",
+    "auf",
+    "den",
+    "Preis",
+    "an"
+   ],
+   "answer": "Es kommt auf den Preis an",
+   "explanation": "Depender = ankommen auf.",
+   "example": {
+    "text": "Es kommt auf den Preis an.",
+    "translation": "Depende do preço."
+   },
+   "more": {
+    "text": "Da hast du recht. Es kommt auf die Arbeit an.",
+    "translation": "Nisso você tem razão. Depende do trabalho."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Du hast recht.",
+   "translation": "Você tem razão.",
+   "rule": "Ter razão = recht haben."
+  },
+  {
+   "id": "de-w19-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Du hast recht.”?",
+   "options": [
+    "Você tem razão.",
+    "Sou da opinião de que isso está certo.",
+    "Nisso concordo com você."
+   ],
+   "answer": 0,
+   "explanation": "Ter razão = recht haben.",
+   "why": [
+    "",
+    "“Sou da opinião de que isso está certo.” se diz “Ich bin der Meinung, dass das stimmt.”.",
+    "“Nisso concordo com você.” se diz “Da stimme ich dir zu.”."
+   ],
+   "example": {
+    "text": "Du hast recht.",
+    "translation": "Você tem razão."
+   },
+   "more": {
+    "text": "Da hast du recht. Es kommt auf die Arbeit an.",
+    "translation": "Nisso você tem razão. Depende do trabalho."
+   }
+  },
+  {
+   "id": "de-w19-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es ___ auf den Preis an. (Depende do preço.)",
+   "answers": [
+    "kommt"
+   ],
+   "explanation": "Depender = ankommen auf.",
+   "example": {
+    "text": "Es kommt auf den Preis an.",
+    "translation": "Depende do preço."
+   },
+   "more": {
+    "text": "Da hast du recht. Es kommt auf die Arbeit an.",
+    "translation": "Nisso você tem razão. Depende do trabalho."
+   }
+  },
+  {
+   "id": "de-w19-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich bin ___ Meinung, dass das stimmt. (Sou da opinião de que isso está certo.)",
+   "answers": [
+    "der"
+   ],
+   "explanation": "Abre a opinião; o verbo vai para o fim.",
+   "example": {
+    "text": "Ich bin der Meinung, dass das stimmt.",
+    "translation": "Sou da opinião de que isso está certo."
+   },
+   "more": {
+    "text": "Der Arzt hat gesagt, ich soll mehr schlafen.",
+    "translation": "O médico disse para eu dormir mais."
+   }
+  },
+  {
+   "id": "de-w19-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du hast ___. (Você tem razão.)",
+   "answers": [
+    "recht"
+   ],
+   "explanation": "Ter razão = recht haben.",
+   "example": {
+    "text": "Du hast recht.",
+    "translation": "Você tem razão."
+   },
+   "more": {
+    "text": "Da hast du recht. Es kommt auf die Arbeit an.",
+    "translation": "Nisso você tem razão. Depende do trabalho."
+   }
+  },
+  {
+   "id": "de-w19-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Nisso concordo com você.",
+   "instruction": "Escreva em alemão. Use: stimme",
+   "answers": [
+    "Da stimme ich dir zu."
+   ],
+   "explanation": "Concordar = zustimmen, com dir.",
+   "example": {
+    "text": "Da stimme ich dir zu.",
+    "translation": "Nisso concordo com você."
+   }
+  },
+  {
+   "id": "de-w19-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Das sehe ich anders.",
+   "answers": [
+    "Das sehe ich anders."
+   ],
+   "explanation": "Vejo isso de outro jeito.",
+   "lang": "de",
+   "example": {
+    "text": "Das sehe ich anders.",
+    "translation": "Vejo isso de outro jeito."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Ich finde, wir sollten von zu Hause arbeiten.",
+     "translation": "Acho que deveríamos trabalhar de casa."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Das sehe ich anders. Ich mag das Büro.",
+     "translation": "Vejo diferente. Gosto do escritório."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Aber wir verlieren viel Zeit.",
+     "translation": "Mas perdemos muito tempo."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Da hast du recht. Es kommt auf die Arbeit an.",
+     "translation": "Nisso você tem razão. Depende do trabalho."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w19-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Dê sua opinião sobre trabalhar de casa.",
+  "model": "Ich bin der Meinung, dass es gut ist. Man spart Zeit. Es kommt auf die Arbeit an.",
+  "checklist": [
+   "Usei Ich bin der Meinung",
+   "Pus o verbo no fim",
+   "Usei Es kommt auf… an"
+  ]
+ },
+ "vocabulary": []
+}

@@ -1,0 +1,294 @@
+{
+ "id": "en-w03-a2",
+ "weekId": "en-w03",
+ "language": "en",
+ "title": "Minha família",
+ "objective": "Apresentar a família.",
+ "steps": [
+  {
+   "id": "en-w03-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Meu número é cinco, dois, nove.”",
+   "tokens": [
+    "My",
+    "number",
+    "is",
+    "five",
+    "two",
+    "nine"
+   ],
+   "answer": "My number is five two nine",
+   "explanation": "My number is five, two, nine. = Meu número é cinco, dois, nove.",
+   "example": {
+    "text": "My number is five, two, nine.",
+    "translation": "Meu número é cinco, dois, nove."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "This is my mother.",
+   "translation": "Esta é a minha mãe.",
+   "rule": "This is apresenta alguém."
+  },
+  {
+   "id": "en-w03-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “This is my mother.”?",
+   "options": [
+    "Esta é a minha mãe.",
+    "Eu tenho duas irmãs.",
+    "Ela tem um filho."
+   ],
+   "answer": 0,
+   "explanation": "This is apresenta alguém.",
+   "why": [
+    "",
+    "“Eu tenho duas irmãs.” se diz “I have two sisters.”.",
+    "“Ela tem um filho.” se diz “She has a son.”."
+   ],
+   "example": {
+    "text": "This is my mother.",
+    "translation": "Esta é a minha mãe."
+   },
+   "more": {
+    "text": "His name is Leo.",
+    "translation": "O nome dele é Leo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I have two sisters.",
+   "translation": "Eu tenho duas irmãs.",
+   "rule": "Com mais de um, quase sempre entra um s."
+  },
+  {
+   "id": "en-w03-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tenho duas irmãs.”",
+   "tokens": [
+    "I",
+    "have",
+    "two",
+    "sisters"
+   ],
+   "answer": "I have two sisters",
+   "explanation": "Com mais de um, quase sempre entra um s.",
+   "example": {
+    "text": "I have two sisters.",
+    "translation": "Eu tenho duas irmãs."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She has a son.",
+   "translation": "Ela tem um filho.",
+   "rule": "Com she e he, have vira has.",
+   "avoid": {
+    "wrong": "She have a son.",
+    "right": "She has a son."
+   }
+  },
+  {
+   "id": "en-w03-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "She has a son.",
+    "She have a son."
+   ],
+   "answer": 0,
+   "explanation": "Com she e he, have vira has.",
+   "example": {
+    "text": "She has a son.",
+    "translation": "Ela tem um filho."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "His name is Leo.",
+   "translation": "O nome dele é Leo.",
+   "rule": "His = dele."
+  },
+  {
+   "id": "en-w03-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O nome dele é Leo.”",
+   "tokens": [
+    "His",
+    "name",
+    "is",
+    "Leo"
+   ],
+   "answer": "His name is Leo",
+   "explanation": "His = dele.",
+   "example": {
+    "text": "His name is Leo.",
+    "translation": "O nome dele é Leo."
+   },
+   "more": {
+    "text": "Yes, his name is Leo.",
+    "translation": "Sim, o nome dele é Leo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Her name is Julia.",
+   "translation": "O nome dela é Julia.",
+   "rule": "Her = dela."
+  },
+  {
+   "id": "en-w03-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Her name is Julia.”?",
+   "options": [
+    "Esta é a minha mãe.",
+    "O nome dela é Julia.",
+    "Eu tenho duas irmãs."
+   ],
+   "answer": 1,
+   "explanation": "Her = dela.",
+   "why": [
+    "“Esta é a minha mãe.” se diz “This is my mother.”.",
+    "",
+    "“Eu tenho duas irmãs.” se diz “I have two sisters.”."
+   ],
+   "example": {
+    "text": "Her name is Julia.",
+    "translation": "O nome dela é Julia."
+   },
+   "more": {
+    "text": "This is my sister. Her name is Julia.",
+    "translation": "Esta é minha irmã. O nome dela é Julia."
+   }
+  },
+  {
+   "id": "en-w03-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ name is Leo. (O nome dele é Leo.)",
+   "answers": [
+    "His"
+   ],
+   "explanation": "His = dele.",
+   "example": {
+    "text": "His name is Leo.",
+    "translation": "O nome dele é Leo."
+   },
+   "more": {
+    "text": "Yes, his name is Leo.",
+    "translation": "Sim, o nome dele é Leo."
+   }
+  },
+  {
+   "id": "en-w03-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This ___ my mother. (Esta é a minha mãe.)",
+   "answers": [
+    "is"
+   ],
+   "explanation": "This is apresenta alguém.",
+   "example": {
+    "text": "This is my mother.",
+    "translation": "Esta é a minha mãe."
+   },
+   "more": {
+    "text": "His name is Leo.",
+    "translation": "O nome dele é Leo."
+   }
+  },
+  {
+   "id": "en-w03-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ name is Julia. (O nome dela é Julia.)",
+   "answers": [
+    "Her"
+   ],
+   "explanation": "Her = dela.",
+   "example": {
+    "text": "Her name is Julia.",
+    "translation": "O nome dela é Julia."
+   },
+   "more": {
+    "text": "This is my sister. Her name is Julia.",
+    "translation": "Esta é minha irmã. O nome dela é Julia."
+   }
+  },
+  {
+   "id": "en-w03-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu tenho duas irmãs.",
+   "instruction": "Escreva em inglês. Use: have",
+   "answers": [
+    "I have two sisters."
+   ],
+   "explanation": "Com mais de um, quase sempre entra um s.",
+   "example": {
+    "text": "I have two sisters.",
+    "translation": "Eu tenho duas irmãs."
+   }
+  },
+  {
+   "id": "en-w03-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I have a sister.",
+   "answers": [
+    "I have a sister."
+   ],
+   "explanation": "Tenho uma irmã.",
+   "lang": "en",
+   "example": {
+    "text": "I have a sister.",
+    "translation": "Tenho uma irmã."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "This is my sister. Her name is Julia.",
+     "translation": "Esta é minha irmã. O nome dela é Julia."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Nice to meet you, Julia.",
+     "translation": "Prazer, Julia."
+    },
+    {
+     "speaker": "Ana",
+     "text": "She has a son.",
+     "translation": "Ela tem um filho."
+    },
+    {
+     "speaker": "Julia",
+     "text": "Yes, his name is Leo.",
+     "translation": "Sim, o nome dele é Leo."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w03-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Apresente duas pessoas da sua família.",
+  "model": "This is my mother. Her name is Maria. I have a brother. His name is Leo.",
+  "checklist": [
+   "Usei This is",
+   "Usei his ou her",
+   "Disse os nomes"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/1447094"
+}

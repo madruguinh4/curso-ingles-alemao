@@ -1,0 +1,284 @@
+{
+ "id": "de-w04-a4",
+ "weekId": "de-w04",
+ "language": "de",
+ "title": "Minha rotina",
+ "objective": "Contar o que você faz todo dia.",
+ "steps": [
+  {
+   "id": "de-w04-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “São sete horas.”",
+   "tokens": [
+    "Es",
+    "ist",
+    "sieben",
+    "Uhr"
+   ],
+   "answer": "Es ist sieben Uhr",
+   "explanation": "Es ist sieben Uhr. = São sete horas.",
+   "example": {
+    "text": "Es ist sieben Uhr.",
+    "translation": "São sete horas."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich stehe um sechs auf.",
+   "translation": "Eu me levanto às seis.",
+   "rule": "Aufstehen se separa: auf vai para o fim.",
+   "avoid": {
+    "wrong": "Ich aufstehe um sechs.",
+    "right": "Ich stehe um sechs auf."
+   }
+  },
+  {
+   "id": "de-w04-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich aufstehe um sechs.",
+    "Ich stehe um sechs auf."
+   ],
+   "answer": 1,
+   "explanation": "Aufstehen se separa: auf vai para o fim.",
+   "example": {
+    "text": "Ich stehe um sechs auf.",
+    "translation": "Eu me levanto às seis."
+   },
+   "more": {
+    "text": "Ich stehe um sechs auf. Und du?",
+    "translation": "Me levanto às seis. E você?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich frühstücke um sieben.",
+   "translation": "Eu tomo café da manhã às sete.",
+   "rule": "Tomar café da manhã é um verbo só."
+  },
+  {
+   "id": "de-w04-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tomo café da manhã às sete.”",
+   "tokens": [
+    "Ich",
+    "frühstücke",
+    "um",
+    "sieben"
+   ],
+   "answer": "Ich frühstücke um sieben",
+   "explanation": "Tomar café da manhã é um verbo só.",
+   "example": {
+    "text": "Ich frühstücke um sieben.",
+    "translation": "Eu tomo café da manhã às sete."
+   },
+   "more": {
+    "text": "Um acht. Ich frühstücke um neun.",
+    "translation": "Às oito. Tomo café às nove."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich fahre mit dem Bus.",
+   "translation": "Eu vou de ônibus.",
+   "rule": "De ônibus = mit dem Bus."
+  },
+  {
+   "id": "de-w04-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich fahre mit dem Bus.”?",
+   "options": [
+    "Ela vai para casa.",
+    "Eu vou de ônibus.",
+    "Nós dormimos às onze."
+   ],
+   "answer": 1,
+   "explanation": "De ônibus = mit dem Bus.",
+   "why": [
+    "“Ela vai para casa.” se diz “Sie geht nach Hause.”.",
+    "",
+    "“Nós dormimos às onze.” se diz “Wir schlafen um elf.”."
+   ],
+   "example": {
+    "text": "Ich fahre mit dem Bus.",
+    "translation": "Eu vou de ônibus."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie geht nach Hause.",
+   "translation": "Ela vai para casa.",
+   "rule": "Ir para casa = nach Hause."
+  },
+  {
+   "id": "de-w04-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela vai para casa.”",
+   "tokens": [
+    "Sie",
+    "geht",
+    "nach",
+    "Hause"
+   ],
+   "answer": "Sie geht nach Hause",
+   "explanation": "Ir para casa = nach Hause.",
+   "example": {
+    "text": "Sie geht nach Hause.",
+    "translation": "Ela vai para casa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir schlafen um elf.",
+   "translation": "Nós dormimos às onze.",
+   "rule": "Com wir, o verbo termina em -en."
+  },
+  {
+   "id": "de-w04-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wir schlafen um elf.”?",
+   "options": [
+    "Eu me levanto às seis.",
+    "Nós dormimos às onze.",
+    "Eu tomo café da manhã às sete."
+   ],
+   "answer": 1,
+   "explanation": "Com wir, o verbo termina em -en.",
+   "why": [
+    "“Eu me levanto às seis.” se diz “Ich stehe um sechs auf.”.",
+    "",
+    "“Eu tomo café da manhã às sete.” se diz “Ich frühstücke um sieben.”."
+   ],
+   "example": {
+    "text": "Wir schlafen um elf.",
+    "translation": "Nós dormimos às onze."
+   }
+  },
+  {
+   "id": "de-w04-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie geht ___ Hause. (Ela vai para casa.)",
+   "answers": [
+    "nach"
+   ],
+   "explanation": "Ir para casa = nach Hause.",
+   "example": {
+    "text": "Sie geht nach Hause.",
+    "translation": "Ela vai para casa."
+   }
+  },
+  {
+   "id": "de-w04-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ um sechs auf. (Eu me levanto às seis.)",
+   "answers": [
+    "stehe"
+   ],
+   "explanation": "Aufstehen se separa: auf vai para o fim.",
+   "example": {
+    "text": "Ich stehe um sechs auf.",
+    "translation": "Eu me levanto às seis."
+   },
+   "more": {
+    "text": "Ich stehe um sechs auf. Und du?",
+    "translation": "Me levanto às seis. E você?"
+   }
+  },
+  {
+   "id": "de-w04-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir ___ um elf. (Nós dormimos às onze.)",
+   "answers": [
+    "schlafen"
+   ],
+   "explanation": "Com wir, o verbo termina em -en.",
+   "example": {
+    "text": "Wir schlafen um elf.",
+    "translation": "Nós dormimos às onze."
+   }
+  },
+  {
+   "id": "de-w04-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu tomo café da manhã às sete.",
+   "instruction": "Escreva em alemão. Use: frühstücke",
+   "answers": [
+    "Ich frühstücke um sieben."
+   ],
+   "explanation": "Tomar café da manhã é um verbo só.",
+   "example": {
+    "text": "Ich frühstücke um sieben.",
+    "translation": "Eu tomo café da manhã às sete."
+   },
+   "more": {
+    "text": "Um acht. Ich frühstücke um neun.",
+    "translation": "Às oito. Tomo café às nove."
+   }
+  },
+  {
+   "id": "de-w04-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wir schlafen nicht.",
+   "answers": [
+    "Wir schlafen nicht."
+   ],
+   "explanation": "Nós não dormimos.",
+   "lang": "de",
+   "example": {
+    "text": "Wir schlafen nicht.",
+    "translation": "Nós não dormimos."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Wann stehst du auf?",
+     "translation": "Quando você se levanta?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ich stehe um sechs auf. Und du?",
+     "translation": "Me levanto às seis. E você?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Um acht. Ich frühstücke um neun.",
+     "translation": "Às oito. Tomo café às nove."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Du hast Glück!",
+     "translation": "Que sorte!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w04-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte 3 coisas da sua manhã.",
+  "model": "Ich stehe um sechs auf. Ich frühstücke um sieben. Ich fahre mit dem Bus.",
+  "checklist": [
+   "Pus auf no fim",
+   "Usei um com a hora",
+   "Contei 3 coisas"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/12292901"
+}

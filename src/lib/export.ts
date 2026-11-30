@@ -62,6 +62,7 @@ function exerciseAnswer(e: Exercise): string {
     case 'gap': return e.answers.join(' / ')
     case 'order': return e.answer
     case 'transform': return e.answers.join(' / ')
+    case 'match': return e.pairs.map((p) => `${p.term} = ${p.translation}`).join(' · ')
     case 'dictation': return e.text
     case 'free': return e.model
   }
@@ -86,8 +87,8 @@ export function kitHtml(k: KitInput): string {
 
   const summary = `
     <p>Aluno(a): <b>${esc(k.name)}</b> · Idioma: <b>${langName}</b></p>
-    <p>Aulas concluídas: <b>${k.completedLessons} de ${total}</b> aulas existentes, em ${weeksWithLessons.length} semana(s) com conteúdo.</p>
-    <ul>${weeksWithLessons.map((w) => `<li><b>Semana ${w.number}</b> (${MONTH_TITLES[w.month]}, ${w.level}) — ${esc(w.title)}: <i>${esc(w.canDo)}</i>${objectiveIds.has(w.id) ? ' ✔ objetivo demonstrado' : ''}</li>`).join('')}</ul>
+    <p>Aulas concluídas: <b>${k.completedLessons} de ${total}</b> aulas.</p>
+    <ul>${weeksWithLessons.map((w) => `<li><b>Unidade ${w.number}</b> (${MONTH_TITLES[w.month]}, ${w.level}) — ${esc(w.title)}: <i>${esc(w.canDo)}</i>${objectiveIds.has(w.id) ? ' ✔ objetivo demonstrado' : ''}</li>`).join('')}</ul>
     <p class="note">Este resumo é uma verificação interna do curso. Não é um nível oficial nem substitui um exame reconhecido.</p>`
 
   const learnOf = (l: Lesson) => l.steps.filter((s): s is LearnStep => s.type === 'learn')

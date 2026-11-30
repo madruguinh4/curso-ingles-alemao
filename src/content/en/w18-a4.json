@@ -1,0 +1,303 @@
+{
+ "id": "en-w18-a4",
+ "weekId": "en-w18",
+ "language": "en",
+ "title": "Ela perguntou se…",
+ "objective": "Contar o que alguém perguntou.",
+ "steps": [
+  {
+   "id": "en-w18-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ele me disse que viria.”",
+   "tokens": [
+    "He",
+    "told",
+    "me",
+    "he",
+    "would",
+    "come"
+   ],
+   "answer": "He told me he would come",
+   "explanation": "He told me he would come. = Ele me disse que viria.",
+   "example": {
+    "text": "He told me he would come.",
+    "translation": "Ele me disse que viria."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "He asked me where I lived.",
+   "translation": "Ele me perguntou onde eu morava.",
+   "rule": "A pergunta vira frase comum: sem do ou did.",
+   "avoid": {
+    "wrong": "He asked me where did I live.",
+    "right": "He asked me where I lived."
+   }
+  },
+  {
+   "id": "en-w18-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "He asked me where I lived.",
+    "He asked me where did I live."
+   ],
+   "answer": 0,
+   "explanation": "A pergunta vira frase comum: sem do ou did.",
+   "example": {
+    "text": "He asked me where I lived.",
+    "translation": "Ele me perguntou onde eu morava."
+   },
+   "more": {
+    "text": "Could you tell me where the bank is?",
+    "translation": "Poderia me dizer onde fica o banco?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She asked if I was married.",
+   "translation": "Ela perguntou se eu era casado.",
+   "rule": "Sem palavra de pergunta, use if."
+  },
+  {
+   "id": "en-w18-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela perguntou se eu era casado.”",
+   "tokens": [
+    "She",
+    "asked",
+    "if",
+    "I",
+    "was",
+    "married"
+   ],
+   "answer": "She asked if I was married",
+   "explanation": "Sem palavra de pergunta, use if.",
+   "example": {
+    "text": "She asked if I was married.",
+    "translation": "Ela perguntou se eu era casado."
+   },
+   "more": {
+    "text": "They asked if I could start on Monday.",
+    "translation": "Perguntaram se eu podia começar na segunda."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "They asked what I wanted.",
+   "translation": "Perguntaram o que eu queria.",
+   "rule": "Want vira wanted."
+  },
+  {
+   "id": "en-w18-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “They asked what I wanted.”?",
+   "options": [
+    "Perguntaram o que eu queria.",
+    "Poderia me dizer onde fica o banco?",
+    "Eu me pergunto por que ela foi embora."
+   ],
+   "answer": 0,
+   "explanation": "Want vira wanted.",
+   "why": [
+    "",
+    "“Poderia me dizer onde fica o banco?” se diz “Could you tell me where the bank is?”.",
+    "“Eu me pergunto por que ela foi embora.” se diz “I wonder why she left.”."
+   ],
+   "example": {
+    "text": "They asked what I wanted.",
+    "translation": "Perguntaram o que eu queria."
+   },
+   "more": {
+    "text": "They asked me why I wanted the job.",
+    "translation": "Perguntaram por que eu queria a vaga."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Could you tell me where the bank is?",
+   "translation": "Poderia me dizer onde fica o banco?",
+   "rule": "Aqui também: o is vai para o fim."
+  },
+  {
+   "id": "en-w18-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Poderia me dizer onde fica o banco?”",
+   "tokens": [
+    "Could",
+    "you",
+    "tell",
+    "me",
+    "where",
+    "the",
+    "bank",
+    "is"
+   ],
+   "answer": "Could you tell me where the bank is",
+   "explanation": "Aqui também: o is vai para o fim.",
+   "example": {
+    "text": "Could you tell me where the bank is?",
+    "translation": "Poderia me dizer onde fica o banco?"
+   },
+   "more": {
+    "text": "Turn left at the bank.",
+    "translation": "Vire à esquerda no banco."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I wonder why she left.",
+   "translation": "Eu me pergunto por que ela foi embora.",
+   "rule": "I wonder = me pergunto."
+  },
+  {
+   "id": "en-w18-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I wonder why she left.”?",
+   "options": [
+    "Eu me pergunto por que ela foi embora.",
+    "Ele me perguntou onde eu morava.",
+    "Ela perguntou se eu era casado."
+   ],
+   "answer": 0,
+   "explanation": "I wonder = me pergunto.",
+   "why": [
+    "",
+    "“Ele me perguntou onde eu morava.” se diz “He asked me where I lived.”.",
+    "“Ela perguntou se eu era casado.” se diz “She asked if I was married.”."
+   ],
+   "example": {
+    "text": "I wonder why she left.",
+    "translation": "Eu me pergunto por que ela foi embora."
+   }
+  },
+  {
+   "id": "en-w18-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Could you tell me where the ___ is? (Poderia me dizer onde fica o banco?)",
+   "answers": [
+    "bank"
+   ],
+   "explanation": "Aqui também: o is vai para o fim.",
+   "example": {
+    "text": "Could you tell me where the bank is?",
+    "translation": "Poderia me dizer onde fica o banco?"
+   },
+   "more": {
+    "text": "Turn left at the bank.",
+    "translation": "Vire à esquerda no banco."
+   }
+  },
+  {
+   "id": "en-w18-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He asked me ___ I lived. (Ele me perguntou onde eu morava.)",
+   "answers": [
+    "where"
+   ],
+   "explanation": "A pergunta vira frase comum: sem do ou did.",
+   "example": {
+    "text": "He asked me where I lived.",
+    "translation": "Ele me perguntou onde eu morava."
+   },
+   "more": {
+    "text": "Could you tell me where the bank is?",
+    "translation": "Poderia me dizer onde fica o banco?"
+   }
+  },
+  {
+   "id": "en-w18-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ why she left. (Eu me pergunto por que ela foi embora.)",
+   "answers": [
+    "wonder"
+   ],
+   "explanation": "I wonder = me pergunto.",
+   "example": {
+    "text": "I wonder why she left.",
+    "translation": "Eu me pergunto por que ela foi embora."
+   }
+  },
+  {
+   "id": "en-w18-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela perguntou se eu era casado.",
+   "instruction": "Escreva em inglês. Use: if",
+   "answers": [
+    "She asked if I was married."
+   ],
+   "explanation": "Sem palavra de pergunta, use if.",
+   "example": {
+    "text": "She asked if I was married.",
+    "translation": "Ela perguntou se eu era casado."
+   },
+   "more": {
+    "text": "They asked if I could start on Monday.",
+    "translation": "Perguntaram se eu podia começar na segunda."
+   }
+  },
+  {
+   "id": "en-w18-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "They asked what I wanted.",
+   "answers": [
+    "They asked what I wanted."
+   ],
+   "explanation": "Perguntaram o que eu queria.",
+   "lang": "en",
+   "example": {
+    "text": "They asked what I wanted.",
+    "translation": "Perguntaram o que eu queria."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "How was the interview?",
+     "translation": "Como foi a entrevista?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "They asked me why I wanted the job.",
+     "translation": "Perguntaram por que eu queria a vaga."
+    },
+    {
+     "speaker": "Tom",
+     "text": "And what else?",
+     "translation": "E o que mais?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "They asked if I could start on Monday.",
+     "translation": "Perguntaram se eu podia começar na segunda."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w18-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte 3 perguntas que já te fizeram em uma entrevista.",
+  "model": "They asked me where I lived. They asked if I spoke English. They asked why I wanted the job.",
+  "checklist": [
+   "Usei asked me",
+   "Usei if",
+   "Não usei do nem did"
+  ]
+ },
+ "vocabulary": []
+}

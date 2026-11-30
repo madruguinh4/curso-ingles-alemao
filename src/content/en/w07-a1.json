@@ -1,0 +1,353 @@
+{
+ "id": "en-w07-a1",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Palavras: Na loja",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w07-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu queria um café, por favor.”",
+   "tokens": [
+    "I'd",
+    "like",
+    "a",
+    "coffee",
+    "please"
+   ],
+   "answer": "I'd like a coffee please",
+   "explanation": "I'd like a coffee, please. = Eu queria um café, por favor.",
+   "example": {
+    "text": "I'd like a coffee, please.",
+    "translation": "Eu queria um café, por favor."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "shirt",
+     "translation": "camisa"
+    },
+    {
+     "term": "how much",
+     "translation": "quanto"
+    },
+    {
+     "term": "shoe",
+     "translation": "sapato"
+    },
+    {
+     "term": "these",
+     "translation": "estes, estas"
+    },
+    {
+     "term": "try on",
+     "translation": "experimentar"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "shirt",
+     "translation": "camisa"
+    },
+    {
+     "term": "how much",
+     "translation": "quanto"
+    },
+    {
+     "term": "shoe",
+     "translation": "sapato"
+    },
+    {
+     "term": "these",
+     "translation": "estes, estas"
+    },
+    {
+     "term": "try on",
+     "translation": "experimentar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "How much is this shirt?",
+    "translation": "Quanto custa esta camisa?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "big",
+     "translation": "grande"
+    },
+    {
+     "term": "take",
+     "translation": "levar, pegar"
+    },
+    {
+     "term": "blue",
+     "translation": "azul"
+    },
+    {
+     "term": "shoes",
+     "translation": "sapatos"
+    },
+    {
+     "term": "for",
+     "translation": "para, por"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "big",
+     "translation": "grande"
+    },
+    {
+     "term": "take",
+     "translation": "levar, pegar"
+    },
+    {
+     "term": "blue",
+     "translation": "azul"
+    },
+    {
+     "term": "shoes",
+     "translation": "sapatos"
+    },
+    {
+     "term": "for",
+     "translation": "para, por"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "How much are these shoes?",
+    "translation": "Quanto custam estes sapatos?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "I'll",
+     "translation": "eu vou (decisão)"
+    },
+    {
+     "term": "one",
+     "translation": "um"
+    },
+    {
+     "term": "pounds",
+     "translation": "libras"
+    },
+    {
+     "term": "over",
+     "translation": "sobre, acima"
+    },
+    {
+     "term": "going",
+     "translation": "indo"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "I'll",
+     "translation": "eu vou (decisão)"
+    },
+    {
+     "term": "one",
+     "translation": "um"
+    },
+    {
+     "term": "pounds",
+     "translation": "libras"
+    },
+    {
+     "term": "over",
+     "translation": "sobre, acima"
+    },
+    {
+     "term": "going",
+     "translation": "indo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I'll take the blue one.",
+    "translation": "Vou levar o azul."
+   }
+  },
+  {
+   "id": "en-w07-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “camisa”?",
+   "options": [
+    "shirt",
+    "how much",
+    "shoe"
+   ],
+   "answer": 0,
+   "explanation": "shirt = camisa",
+   "why": [
+    "",
+    "“how much” quer dizer “quanto”.",
+    "“shoe” quer dizer “sapato”."
+   ],
+   "example": {
+    "text": "How much is this shirt?",
+    "translation": "Quanto custa esta camisa?"
+   }
+  },
+  {
+   "id": "en-w07-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “sapato”?",
+   "options": [
+    "these",
+    "shoe",
+    "try on"
+   ],
+   "answer": 1,
+   "explanation": "shoe = sapato",
+   "why": [
+    "“these” quer dizer “estes, estas”.",
+    "",
+    "“try on” quer dizer “experimentar”."
+   ],
+   "example": {
+    "text": "How much are these shoes?",
+    "translation": "Quanto custam estes sapatos?"
+   }
+  },
+  {
+   "id": "en-w07-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “experimentar”?",
+   "options": [
+    "big",
+    "try on",
+    "take"
+   ],
+   "answer": 1,
+   "explanation": "try on = experimentar",
+   "why": [
+    "“big” quer dizer “grande”.",
+    "",
+    "“take” quer dizer “levar, pegar”."
+   ],
+   "example": {
+    "text": "Can I try it on?",
+    "translation": "Posso experimentar?"
+   }
+  },
+  {
+   "id": "en-w07-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "how much",
+   "answers": [
+    "how much"
+   ],
+   "explanation": "quanto",
+   "lang": "en",
+   "example": {
+    "text": "How much is this shirt?",
+    "translation": "Quanto custa esta camisa?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w07-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "shirt\nhow much\nshoe\nthese\ntry on\nbig\ntake\nblue",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w07-a1-v1",
+   "term": "shirt",
+   "translation": "camisa",
+   "example": "How much is this shirt?",
+   "exampleTranslation": "Quanto custa esta camisa?"
+  },
+  {
+   "id": "en-w07-a1-v2",
+   "term": "how much",
+   "translation": "quanto",
+   "example": "How much is this shirt?",
+   "exampleTranslation": "Quanto custa esta camisa?"
+  },
+  {
+   "id": "en-w07-a1-v3",
+   "term": "shoe",
+   "translation": "sapato",
+   "example": "How much are these shoes?",
+   "exampleTranslation": "Quanto custam estes sapatos?"
+  },
+  {
+   "id": "en-w07-a1-v4",
+   "term": "these",
+   "translation": "estes, estas",
+   "example": "How much are these shoes?",
+   "exampleTranslation": "Quanto custam estes sapatos?"
+  },
+  {
+   "id": "en-w07-a1-v5",
+   "term": "try on",
+   "translation": "experimentar",
+   "example": "Can I try it on?",
+   "exampleTranslation": "Posso experimentar?"
+  },
+  {
+   "id": "en-w07-a1-v6",
+   "term": "big",
+   "translation": "grande",
+   "example": "It's too big for me.",
+   "exampleTranslation": "É grande demais para mim."
+  },
+  {
+   "id": "en-w07-a1-v7",
+   "term": "take",
+   "translation": "levar, pegar",
+   "example": "I'll take the blue one.",
+   "exampleTranslation": "Vou levar o azul."
+  },
+  {
+   "id": "en-w07-a1-v8",
+   "term": "blue",
+   "translation": "azul",
+   "example": "I'll take the blue one.",
+   "exampleTranslation": "Vou levar o azul."
+  }
+ ]
+}

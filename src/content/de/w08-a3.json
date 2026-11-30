@@ -1,0 +1,293 @@
+{
+ "id": "de-w08-a3",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Palavras: O que você fez?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w08-a3-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Com licença, onde fica a estação?”",
+   "tokens": [
+    "Entschuldigung",
+    "wo",
+    "ist",
+    "der",
+    "Bahnhof"
+   ],
+   "answer": "Entschuldigung wo ist der Bahnhof",
+   "explanation": "Entschuldigung, wo ist der Bahnhof? = Com licença, onde fica a estação?",
+   "example": {
+    "text": "Entschuldigung, wo ist der Bahnhof?",
+    "translation": "Com licença, onde fica a estação?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "gesehen",
+     "translation": "visto"
+    },
+    {
+     "term": "einen Film sehen",
+     "translation": "ver um filme"
+    },
+    {
+     "term": "gefahren",
+     "translation": "ido (de veículo)"
+    },
+    {
+     "term": "das Meer, die Meere",
+     "translation": "mar"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a3-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gesehen",
+     "translation": "visto"
+    },
+    {
+     "term": "einen Film sehen",
+     "translation": "ver um filme"
+    },
+    {
+     "term": "gefahren",
+     "translation": "ido (de veículo)"
+    },
+    {
+     "term": "das Meer",
+     "translation": "mar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich habe einen Film gesehen.",
+    "translation": "Eu vi um filme."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "gegessen",
+     "translation": "comido"
+    },
+    {
+     "term": "die Pizza, die Pizzas",
+     "translation": "pizza"
+    },
+    {
+     "term": "gearbeitet",
+     "translation": "trabalhado"
+    },
+    {
+     "term": "gemacht",
+     "translation": "feito"
+    },
+    {
+     "term": "ans",
+     "translation": "ao"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a3-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gegessen",
+     "translation": "comido"
+    },
+    {
+     "term": "die Pizza",
+     "translation": "pizza"
+    },
+    {
+     "term": "gearbeitet",
+     "translation": "trabalhado"
+    },
+    {
+     "term": "gemacht",
+     "translation": "feito"
+    },
+    {
+     "term": "ans",
+     "translation": "ao"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Wir sind ans Meer gefahren.",
+    "translation": "Nós fomos ao mar."
+   }
+  },
+  {
+   "id": "de-w08-a3-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “visto”?",
+   "options": [
+    "einen Film sehen",
+    "gesehen",
+    "gefahren"
+   ],
+   "answer": 1,
+   "explanation": "gesehen = visto",
+   "why": [
+    "“einen Film sehen” quer dizer “ver um filme”.",
+    "",
+    "“gefahren” quer dizer “ido (de veículo)”."
+   ],
+   "example": {
+    "text": "Ich habe einen Film gesehen.",
+    "translation": "Eu vi um filme."
+   }
+  },
+  {
+   "id": "de-w08-a3-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “ido (de veículo)”?",
+   "options": [
+    "das Meer",
+    "gegessen",
+    "gefahren"
+   ],
+   "answer": 2,
+   "explanation": "gefahren = ido (de veículo)",
+   "why": [
+    "“das Meer” quer dizer “mar”.",
+    "“gegessen” quer dizer “comido”.",
+    ""
+   ],
+   "example": {
+    "text": "Wir sind ans Meer gefahren.",
+    "translation": "Nós fomos ao mar."
+   }
+  },
+  {
+   "id": "de-w08-a3-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “comido”?",
+   "options": [
+    "die Pizza",
+    "gearbeitet",
+    "gegessen"
+   ],
+   "answer": 2,
+   "explanation": "gegessen = comido",
+   "why": [
+    "“die Pizza” quer dizer “pizza”.",
+    "“gearbeitet” quer dizer “trabalhado”.",
+    ""
+   ],
+   "example": {
+    "text": "Sie hat eine Pizza gegessen.",
+    "translation": "Ela comeu uma pizza."
+   }
+  },
+  {
+   "id": "de-w08-a3-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "einen Film sehen",
+   "answers": [
+    "einen Film sehen"
+   ],
+   "explanation": "ver um filme",
+   "lang": "de",
+   "example": {
+    "text": "Ich habe einen Film gesehen.",
+    "translation": "Eu vi um filme."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w08-a3-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "gesehen\neinen Film sehen\ngefahren\ndas Meer\ngegessen\ndie Pizza\ngearbeitet\ngemacht",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w08-a3-v1",
+   "term": "gesehen",
+   "translation": "visto",
+   "example": "Ich habe einen Film gesehen.",
+   "exampleTranslation": "Eu vi um filme."
+  },
+  {
+   "id": "de-w08-a3-v2",
+   "term": "einen Film sehen",
+   "translation": "ver um filme",
+   "example": "Ich habe einen Film gesehen.",
+   "exampleTranslation": "Eu vi um filme."
+  },
+  {
+   "id": "de-w08-a3-v3",
+   "term": "gefahren",
+   "translation": "ido (de veículo)",
+   "example": "Wir sind ans Meer gefahren.",
+   "exampleTranslation": "Nós fomos ao mar."
+  },
+  {
+   "id": "de-w08-a3-v4",
+   "term": "Meer",
+   "translation": "mar",
+   "example": "Wir sind ans Meer gefahren.",
+   "exampleTranslation": "Nós fomos ao mar.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Meere"
+  },
+  {
+   "id": "de-w08-a3-v5",
+   "term": "gegessen",
+   "translation": "comido",
+   "example": "Sie hat eine Pizza gegessen.",
+   "exampleTranslation": "Ela comeu uma pizza."
+  },
+  {
+   "id": "de-w08-a3-v6",
+   "term": "Pizza",
+   "translation": "pizza",
+   "example": "Sie hat eine Pizza gegessen.",
+   "exampleTranslation": "Ela comeu uma pizza.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Pizzas"
+  },
+  {
+   "id": "de-w08-a3-v7",
+   "term": "gearbeitet",
+   "translation": "trabalhado",
+   "example": "Ich habe nicht gearbeitet.",
+   "exampleTranslation": "Eu não trabalhei."
+  },
+  {
+   "id": "de-w08-a3-v8",
+   "term": "gemacht",
+   "translation": "feito",
+   "example": "Was hast du gestern gemacht?",
+   "exampleTranslation": "O que você fez ontem?"
+  }
+ ]
+}

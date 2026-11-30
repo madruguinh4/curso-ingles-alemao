@@ -1,0 +1,295 @@
+{
+ "id": "de-w02-a6",
+ "weekId": "de-w02",
+ "language": "de",
+ "title": "Qual é o seu número?",
+ "objective": "Trocar telefone e e-mail.",
+ "steps": [
+  {
+   "id": "de-w02-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu sou professora.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "Lehrerin"
+   ],
+   "answer": "Ich bin Lehrerin",
+   "explanation": "Ich bin Lehrerin. = Eu sou professora.",
+   "example": {
+    "text": "Ich bin Lehrerin.",
+    "translation": "Eu sou professora."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wie ist deine Nummer?",
+   "translation": "Qual é o seu número?",
+   "rule": "Aqui se pergunta com wie (como)."
+  },
+  {
+   "id": "de-w02-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wie ist deine Nummer?”?",
+   "options": [
+    "Meu número é cinco, dois, nove.",
+    "Qual é o seu número?",
+    "Qual é o seu endereço?"
+   ],
+   "answer": 1,
+   "explanation": "Aqui se pergunta com wie (como).",
+   "why": [
+    "“Meu número é cinco, dois, nove.” se diz “Meine Nummer ist fünf, zwei, neun.”.",
+    "",
+    "“Qual é o seu endereço?” se diz “Wie ist deine Adresse?”."
+   ],
+   "example": {
+    "text": "Wie ist deine Nummer?",
+    "translation": "Qual é o seu número?"
+   },
+   "more": {
+    "text": "Meine Nummer ist fünf, zwei, neun.",
+    "translation": "Meu número é cinco, dois, nove."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Meine Nummer ist fünf, zwei, neun.",
+   "translation": "Meu número é cinco, dois, nove.",
+   "rule": "Palavra com die: meine.",
+   "avoid": {
+    "wrong": "Mein Nummer",
+    "right": "Meine Nummer"
+   }
+  },
+  {
+   "id": "de-w02-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Mein Nummer",
+    "Meine Nummer"
+   ],
+   "answer": 1,
+   "explanation": "Palavra com die: meine.",
+   "example": {
+    "text": "Meine Nummer ist fünf, zwei, neun.",
+    "translation": "Meu número é cinco, dois, nove."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wie ist deine Adresse?",
+   "translation": "Qual é o seu endereço?",
+   "rule": "Deine = seu, sua, com palavras die."
+  },
+  {
+   "id": "de-w02-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wie ist deine Adresse?”?",
+   "options": [
+    "Você pode repetir isso?",
+    "Qual é o seu endereço?",
+    "Me ligue, por favor."
+   ],
+   "answer": 1,
+   "explanation": "Deine = seu, sua, com palavras die.",
+   "why": [
+    "“Você pode repetir isso?” se diz “Kannst du das wiederholen?”.",
+    "",
+    "“Me ligue, por favor.” se diz “Ruf mich bitte an.”."
+   ],
+   "example": {
+    "text": "Wie ist deine Adresse?",
+    "translation": "Qual é o seu endereço?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Kannst du das wiederholen?",
+   "translation": "Você pode repetir isso?",
+   "rule": "A ação vai para o fim da frase."
+  },
+  {
+   "id": "de-w02-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode repetir isso?”",
+   "tokens": [
+    "Kannst",
+    "du",
+    "das",
+    "wiederholen"
+   ],
+   "answer": "Kannst du das wiederholen",
+   "explanation": "A ação vai para o fim da frase.",
+   "example": {
+    "text": "Kannst du das wiederholen?",
+    "translation": "Você pode repetir isso?"
+   },
+   "more": {
+    "text": "Kannst du das bitte wiederholen?",
+    "translation": "Pode repetir, por favor?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ruf mich bitte an.",
+   "translation": "Me ligue, por favor.",
+   "rule": "Anrufen se separa: ruf … an."
+  },
+  {
+   "id": "de-w02-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ruf mich bitte an.”?",
+   "options": [
+    "Qual é o seu número?",
+    "Me ligue, por favor.",
+    "Meu número é cinco, dois, nove."
+   ],
+   "answer": 1,
+   "explanation": "Anrufen se separa: ruf … an.",
+   "why": [
+    "“Qual é o seu número?” se diz “Wie ist deine Nummer?”.",
+    "",
+    "“Meu número é cinco, dois, nove.” se diz “Meine Nummer ist fünf, zwei, neun.”."
+   ],
+   "example": {
+    "text": "Ruf mich bitte an.",
+    "translation": "Me ligue, por favor."
+   },
+   "more": {
+    "text": "Kannst du das bitte wiederholen?",
+    "translation": "Pode repetir, por favor?"
+   }
+  },
+  {
+   "id": "de-w02-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ du das wiederholen? (Você pode repetir isso?)",
+   "answers": [
+    "Kannst"
+   ],
+   "explanation": "A ação vai para o fim da frase.",
+   "example": {
+    "text": "Kannst du das wiederholen?",
+    "translation": "Você pode repetir isso?"
+   },
+   "more": {
+    "text": "Kannst du das bitte wiederholen?",
+    "translation": "Pode repetir, por favor?"
+   }
+  },
+  {
+   "id": "de-w02-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wie ist deine ___? (Qual é o seu número?)",
+   "answers": [
+    "Nummer"
+   ],
+   "explanation": "Aqui se pergunta com wie (como).",
+   "example": {
+    "text": "Wie ist deine Nummer?",
+    "translation": "Qual é o seu número?"
+   },
+   "more": {
+    "text": "Meine Nummer ist fünf, zwei, neun.",
+    "translation": "Meu número é cinco, dois, nove."
+   }
+  },
+  {
+   "id": "de-w02-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ruf mich ___ an. (Me ligue, por favor.)",
+   "answers": [
+    "bitte"
+   ],
+   "explanation": "Anrufen se separa: ruf … an.",
+   "example": {
+    "text": "Ruf mich bitte an.",
+    "translation": "Me ligue, por favor."
+   },
+   "more": {
+    "text": "Kannst du das bitte wiederholen?",
+    "translation": "Pode repetir, por favor?"
+   }
+  },
+  {
+   "id": "de-w02-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Meu número é cinco, dois, nove.",
+   "instruction": "Escreva em alemão. Use: Meine",
+   "answers": [
+    "Meine Nummer ist fünf, zwei, neun."
+   ],
+   "explanation": "Palavra com die: meine.",
+   "example": {
+    "text": "Meine Nummer ist fünf, zwei, neun.",
+    "translation": "Meu número é cinco, dois, nove."
+   }
+  },
+  {
+   "id": "de-w02-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Kannst du das bitte wiederholen?",
+   "answers": [
+    "Kannst du das bitte wiederholen?"
+   ],
+   "explanation": "Você poderia repetir, por favor?",
+   "lang": "de",
+   "example": {
+    "text": "Kannst du das bitte wiederholen?",
+    "translation": "Você poderia repetir, por favor?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Wie ist deine Nummer?",
+     "translation": "Qual é o seu número?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Fünf, zwei, neun, vier.",
+     "translation": "Cinco, dois, nove, quatro."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Kannst du das bitte wiederholen?",
+     "translation": "Pode repetir, por favor?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Klar! Fünf, zwei, neun, vier.",
+     "translation": "Claro! Cinco, dois, nove, quatro."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w02-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga um telefone inventado e peça para repetirem outro.",
+  "model": "Meine Nummer ist fünf, zwei, neun, vier. Kannst du das bitte wiederholen?",
+  "checklist": [
+   "Disse Meine Nummer",
+   "Disse os números",
+   "Pus wiederholen no fim"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/824864"
+}

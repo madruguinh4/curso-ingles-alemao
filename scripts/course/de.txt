@@ -1,0 +1,479 @@
+# Formato: ver scripts/build-course.mjs
+== 1 | Primeiro contato | Cumprimentar, dizer nome e origem e despedir-se.
+## Olá! Eu sou… | Dizer oi, seu nome e tchau.
+- Hallo! Ich {bin} Ana. = Olá! Eu sou a Ana. | Eu sou = ich bin.
+- Ich {heiße} Lukas. = Eu me chamo Lukas. | O ß tem som de ss.
+- Wie {heißt} du? = Como você se chama? | Com du (você), heißt.
+- Du {bist} Leo. = Você é o Leo. | Com du, use bist. | Du bin Leo. > Du bist Leo.
+- Bis {später}! = Até mais! | Para se despedir.
+w hallo = olá @1
+w ich bin = eu sou @1
+w heißen = chamar-se @2
+w wie = como @3
+w du = você @4
+w bis später = até mais @5
+d Lukas: Hallo! Ich bin Lukas. = Olá! Eu sou o Lukas.
+d Ana: Hallo, Lukas. Ich heiße Ana. = Olá, Lukas. Eu me chamo Ana.
+d Lukas: Freut mich! = Prazer!
+d Ana: Bis später! = Até mais!
+p speaking | Fale em voz alta: oi, seu nome e tchau. | Hallo! Ich heiße Ana. Bis später! | Disse hallo; Disse ich heiße + nome; Me despedi
+## De onde você é? | Dizer de onde você vem e onde mora.
+- Woher {kommst} du? = De onde você vem? | Com du, o verbo termina em -st.
+- Ich komme {aus} Brasilien. = Eu venho do Brasil. | De (país) = aus.
+- Ich {wohne} in São Paulo. = Eu moro em São Paulo. | Com ich, o verbo termina em -e. | Ich wohnen in São Paulo. > Ich wohne in São Paulo.
+- Er {kommt} aus Japan. = Ele vem do Japão. | Com er (ele), termina em -t.
+- Wo {wohnst} du? = Onde você mora? | Wo = onde; woher = de onde.
+w woher = de onde @1
+w kommen = vir @1
+w aus = de (origem) @2
+w wohnen = morar @3
+w er = ele @4
+w wo = onde @5
+d Lukas: Woher kommst du? = De onde você vem?
+d Ana: Ich komme aus Brasilien. Und du? = Venho do Brasil. E você?
+d Lukas: Ich komme aus Deutschland. = Venho da Alemanha.
+d Ana: Wo wohnst du? = Onde você mora?
+p speaking | Diga de onde você vem e onde mora. | Ich komme aus Brasilien. Ich wohne in São Paulo. | Disse ich komme aus; Disse ich wohne in; Terminei o verbo em -e
+## Como vai? | Cumprimentar de modo informal e formal.
+- Guten {Morgen}! = Bom dia! | Até umas dez horas; depois, Guten Tag.
+- Wie {geht} es dir? = Como vai você? | Para amigos.
+- Wie geht es {Ihnen}? = Como vai o senhor? | Para desconhecidos, com letra maiúscula.
+- Es geht mir {gut}, danke. = Estou bem, obrigado. | Não se diz "eu sou bem". | Ich bin gut, danke. > Es geht mir gut, danke.
+- Auf {Wiedersehen}! = Até logo! | Despedida formal; para amigos, Tschüss.
+w der Morgen, die Morgen = manhã @1
+w wie geht es dir = como vai você @2
+w Ihnen = ao senhor, à senhora @3
+w gut = bom, bem @4
+w danke = obrigado(a) @4
+w auf Wiedersehen = até logo @5
+d Ana: Guten Morgen! Wie geht es Ihnen? = Bom dia! Como vai a senhora?
+d Frau Weber: Es geht mir gut, danke. Und Ihnen? = Vou bem, obrigada. E a senhora?
+d Ana: Auch gut, danke. = Bem também, obrigada.
+d Frau Weber: Auf Wiedersehen! = Até logo!
+p speaking | Cumprimente um amigo e depois um desconhecido. | Hallo! Wie geht es dir? Guten Morgen! Wie geht es Ihnen? | Usei dir com o amigo; Usei Ihnen com o desconhecido; Disse Guten Morgen
+== 2 | Você e os outros | Dizer idade, trabalho e contato.
+## Quantos anos? | Perguntar e dizer a idade.
+- Wie {alt} bist du? = Quantos anos você tem? | Idade se pergunta com alt (velho).
+- Ich {bin} zwanzig Jahre alt. = Eu tenho vinte anos. | Idade usa bin, não habe. | Ich habe zwanzig Jahre. > Ich bin zwanzig Jahre alt.
+- Sie {ist} dreißig. = Ela tem trinta anos. | Com er e sie (ela), use ist.
+- Er ist {erst} zehn. = Ele só tem dez anos. | Erst = só, ainda.
+- Mein Bruder ist {achtzehn}. = Meu irmão tem dezoito anos. | De 13 a 19, o número termina em -zehn.
+w alt = velho; de idade @1
+w zwanzig = vinte @2
+w das Jahr, die Jahre = ano @2
+w dreißig = trinta @3
+w erst = só, ainda @4
+w zehn = dez @4
+w der Bruder, die Brüder = irmão @5
+w achtzehn = dezoito @5
+d Tom: Wie alt bist du, Ana? = Quantos anos você tem, Ana?
+d Ana: Ich bin zwanzig. Und du? = Tenho vinte. E você?
+d Tom: Ich bin dreißig. = Tenho trinta.
+d Ana: Mein Bruder ist auch dreißig! = Meu irmão também tem trinta!
+r Er ist mein Bruder. = Ele é meu irmão. #341507
+p speaking | Diga a sua idade e a de alguém da família. | Ich bin dreißig Jahre alt. Mein Bruder ist achtzehn. | Usei bin para a minha idade; Usei ist para a outra pessoa; Disse os números em alemão
+## O que você faz? | Falar de trabalho e estudo.
+- Was {machst} du beruflich? = O que você faz profissionalmente? | Com du, o verbo termina em -st.
+- Ich bin {Lehrerin}. = Eu sou professora. | Profissão vem sem artigo. | Ich bin eine Lehrerin. > Ich bin Lehrerin.
+- Er {arbeitet} im Krankenhaus. = Ele trabalha no hospital. | Arbeiten ganha um e: er arbeitet.
+- Ich {lerne} Deutsch. = Eu aprendo alemão. | Com ich, o verbo termina em -e.
+- Wir {sind} Studenten. = Nós somos estudantes. | Wir sind = nós somos.
+w machen = fazer @1
+w die Lehrerin, die Lehrerinnen = professora @2
+w arbeiten = trabalhar @3
+w das Krankenhaus, die Krankenhäuser = hospital @3
+w lernen = aprender, estudar @4
+w Deutsch = alemão (língua) @4
+w wir = nós @5
+w der Student, die Studenten = estudante @5
+d Ana: Was machst du beruflich? = O que você faz?
+d Tom: Ich arbeite im Krankenhaus. Und du? = Trabalho no hospital. E você?
+d Ana: Ich bin Lehrerin. = Sou professora.
+d Tom: Toll! Ich lerne Portugiesisch. = Legal! Eu aprendo português.
+r Sie ist Lehrerin. = Ela é professora. #452173
+p speaking | Diga o que você faz e o que aprende. | Ich bin Lehrerin. Ich arbeite in São Paulo. Ich lerne Deutsch. | Profissão sem artigo; Terminei em -e com ich; Falei 2 frases
+## Qual é o seu número? | Trocar telefone e e-mail.
+- Wie ist deine {Nummer}? = Qual é o seu número? | Aqui se pergunta com wie (como).
+- {Meine} Nummer ist fünf, zwei, neun. = Meu número é cinco, dois, nove. | Palavra com die: meine. | Mein Nummer > Meine Nummer
+- Wie ist deine {Adresse}? = Qual é o seu endereço? | Deine = seu, sua, com palavras die.
+- {Kannst} du das wiederholen? = Você pode repetir isso? | A ação vai para o fim da frase.
+- Ruf mich {bitte} an. = Me ligue, por favor. | Anrufen se separa: ruf … an.
+w die Nummer, die Nummern = número @1
+w meine = minha (com die) @2
+w deine = sua (com die) @3
+w die Adresse, die Adressen = endereço @3
+w können = poder @4
+w wiederholen = repetir @4
+w bitte = por favor @5
+w anrufen = ligar @5
+d Tom: Wie ist deine Nummer? = Qual é o seu número?
+d Ana: Fünf, zwei, neun, vier. = Cinco, dois, nove, quatro.
+d Tom: Kannst du das bitte wiederholen? = Pode repetir, por favor?
+d Ana: Klar! Fünf, zwei, neun, vier. = Claro! Cinco, dois, nove, quatro.
+r Kannst du das bitte wiederholen? = Você poderia repetir, por favor? #824864
+p speaking | Diga um telefone inventado e peça para repetirem outro. | Meine Nummer ist fünf, zwei, neun, vier. Kannst du das bitte wiederholen? | Disse Meine Nummer; Disse os números; Pus wiederholen no fim
+== 3 | Minha gente | Apresentar e descrever pessoas.
+## Minha família | Apresentar a família.
+- Das {ist} meine Mutter. = Esta é a minha mãe. | Das ist apresenta alguém.
+- Das ist {mein} Vater. = Este é o meu pai. | Com der e das: mein. Com die: meine. | meine Vater > mein Vater
+- Ich {habe} zwei Schwestern. = Eu tenho duas irmãs. | Ich habe = eu tenho.
+- Sie {hat} einen Sohn. = Ela tem um filho. | Depois de ter, um com der vira einen.
+- {Sein} Name ist Leo. = O nome dele é Leo. | Sein = dele. Ihr = dela.
+w die Mutter, die Mütter = mãe @1
+w der Vater, die Väter = pai @2
+w haben = ter @3
+w die Schwester, die Schwestern = irmã @3
+w hat = tem (ele, ela) @4
+w der Sohn, die Söhne = filho @4
+w sein = dele @5
+w der Name, die Namen = nome @5
+d Ana: Das ist meine Schwester Julia. = Esta é minha irmã Julia.
+d Tom: Hallo Julia! = Oi, Julia!
+d Ana: Sie hat einen Sohn. = Ela tem um filho.
+d Julia: Ja, sein Name ist Leo. = Sim, o nome dele é Leo.
+r Meine Mutter ist Lehrerin. = Minha mãe é professora. #766535
+p speaking | Apresente duas pessoas da sua família. | Das ist meine Mutter. Das ist mein Vater. Ich habe zwei Schwestern. | Usei Das ist; Usei mein ou meine; Disse Ich habe
+## Como é essa pessoa? | Descrever pessoas.
+- Sie ist {groß}. = Ela é alta. | Depois de ist, a característica não muda.
+- Er hat {kurze} Haare. = Ele tem cabelo curto. | Cabelo em alemão vai no plural: Haare. | Er ist kurze Haare. > Er hat kurze Haare.
+- Mein Freund ist {lustig}. = Meu amigo é engraçado. | Lustig = engraçado.
+- Sie sind {sehr} nett. = Eles são muito legais. | Sie sind = eles são.
+- Er ist {nicht} schüchtern. = Ele não é tímido. | Nicht nega a característica.
+w groß = alto, grande @1
+w kurz = curto @2
+w das Haar, die Haare = cabelo @2
+w der Freund, die Freunde = amigo @3
+w lustig = engraçado @3
+w sehr = muito @4
+w nett = legal, simpático @4
+w schüchtern = tímido @5
+d Tom: Ist dein Bruder groß? = Seu irmão é alto?
+d Ana: Ja, und er hat kurze Haare. = Sim, e ele tem cabelo curto.
+d Tom: Ist er schüchtern? = Ele é tímido?
+d Ana: Nein, er ist sehr lustig! = Não, ele é muito engraçado!
+r Mein Bruder ist sehr groß. = Meu irmão é muito alto. #2696014
+p writing | Descreva um amigo em 3 frases. | Mein Freund ist groß. Er hat kurze Haare. Er ist sehr lustig. | Usei ist; Usei hat; Usei sehr
+## Do que você gosta? | Falar de gostos.
+- Ich {mag} Musik. = Eu gosto de música. | Coisa de que gosto: ich mag.
+- Ich trinke {gern} Tee. = Eu gosto de beber chá. | Ação de que gosto: verbo + gern. | Ich mag trinken Tee. > Ich trinke gern Tee.
+- Magst du {Hunde}? = Você gosta de cachorros? | Hund no plural = Hunde.
+- Ich mag {keinen} Kaffee. = Eu não gosto de café. | Negar coisa: kein. Com der, depois de mag: keinen.
+- Sie {liest} gern Bücher. = Ela gosta de ler livros. | Lesen muda: sie liest.
+w mögen = gostar de @1
+w die Musik = música @1
+w gern = com prazer (gostar de fazer) @2
+w der Tee, die Tees = chá @2
+w der Hund, die Hunde = cachorro @3
+w der Kaffee, die Kaffees = café @4
+w lesen = ler @5
+w das Buch, die Bücher = livro @5
+d Ana: Magst du Musik? = Você gosta de música?
+d Tom: Ja, und ich lese gern. = Sim, e gosto de ler.
+d Ana: Trinkst du gern Kaffee? = Você gosta de tomar café?
+d Tom: Nein, ich trinke gern Tee. = Não, gosto de tomar chá.
+r Ich mag Tee. = Eu gosto de chá. #341686
+p speaking | Diga 2 coisas de que você gosta e 1 de que não gosta. | Ich mag Musik. Ich lese gern. Ich mag keinen Kaffee. | Usei ich mag; Usei gern; Neguei com kein
+== 4 | Meu dia | Contar sua rotina e dizer as horas.
+## Que horas são? | Perguntar e dizer as horas.
+- Wie {spät} ist es? = Que horas são? | Pergunta pronta: decore inteira.
+- Es ist sieben {Uhr}. = São sete horas. | Hora cheia: número + Uhr. | Es ist sieben Stunden. > Es ist sieben Uhr.
+- Es ist {halb} neun. = São oito e meia. | Cuidado: halb neun é meia hora antes das nove.
+- Der Kurs beginnt {um} neun. = O curso começa às nove. | Às = um.
+- Das Geschäft {öffnet} um zehn. = A loja abre às dez. | Com er, sie ou es, o verbo termina em -t.
+w spät = tarde @1
+w die Uhr, die Uhren = hora; relógio @2
+w sieben = sete @2
+w halb = meia (hora antes) @3
+w der Kurs, die Kurse = curso @4
+w beginnen = começar @4
+w das Geschäft, die Geschäfte = loja @5
+w öffnen = abrir @5
+d Ana: Entschuldigung, wie spät ist es? = Com licença, que horas são?
+d Tom: Es ist halb neun. = São oito e meia.
+d Ana: Oh nein! Mein Kurs beginnt um neun. = Ah, não! Meu curso começa às nove.
+d Tom: Kein Problem, du hast Zeit. = Sem problema, você tem tempo.
+r Es ist fünf Uhr. = São cinco horas. #345529
+p speaking | Diga que horas são e a hora de um compromisso. | Es ist sieben Uhr. Mein Kurs beginnt um neun. | Comecei com Es ist; Usei um; Disse as horas em alemão
+## Minha rotina | Contar o que você faz todo dia.
+- Ich {stehe} um sechs auf. = Eu me levanto às seis. | Aufstehen se separa: auf vai para o fim. | Ich aufstehe um sechs. > Ich stehe um sechs auf.
+- Ich {frühstücke} um sieben. = Eu tomo café da manhã às sete. | Tomar café da manhã é um verbo só.
+- Ich fahre mit dem {Bus}. = Eu vou de ônibus. | De ônibus = mit dem Bus.
+- Sie geht {nach} Hause. = Ela vai para casa. | Ir para casa = nach Hause.
+- Wir {schlafen} um elf. = Nós dormimos às onze. | Com wir, o verbo termina em -en.
+w aufstehen = levantar-se @1
+w sechs = seis @1
+w frühstücken = tomar café da manhã @2
+w fahren = ir (de veículo) @3
+w der Bus, die Busse = ônibus @3
+w gehen = ir (a pé) @4
+w nach Hause = para casa @4
+w schlafen = dormir @5
+d Tom: Wann stehst du auf? = Quando você se levanta?
+d Ana: Ich stehe um sechs auf. Und du? = Me levanto às seis. E você?
+d Tom: Um acht. Ich frühstücke um neun. = Às oito. Tomo café às nove.
+d Ana: Du hast Glück! = Que sorte!
+r Wir schlafen nicht. = Nós não dormimos. #12292901
+p speaking | Conte 3 coisas da sua manhã. | Ich stehe um sechs auf. Ich frühstücke um sieben. Ich fahre mit dem Bus. | Pus auf no fim; Usei um com a hora; Contei 3 coisas
+## Sempre ou nunca? | Dizer com que frequência.
+- Ich trinke {immer} Wasser. = Eu sempre bebo água. | Immer vem depois do verbo. | Ich immer trinke Wasser. > Ich trinke immer Wasser.
+- Sie isst {nie} Fleisch. = Ela nunca come carne. | Essen muda: sie isst.
+- Wir kochen {manchmal} zusammen. = Às vezes cozinhamos juntos. | Manchmal = às vezes.
+- Ich arbeite {jeden} Tag. = Eu trabalho todo dia. | Todo dia = jeden Tag.
+- Am Sonntag {spiele} ich Fußball. = No domingo eu jogo futebol. | O verbo fica sempre em segundo lugar.
+w immer = sempre @1
+w das Wasser = água @1
+w nie = nunca @2
+w das Fleisch = carne @2
+w manchmal = às vezes @3
+w kochen = cozinhar @3
+w jeden Tag = todo dia @4
+w der Sonntag, die Sonntage = domingo @5
+d Ana: Kochst du jeden Tag? = Você cozinha todo dia?
+d Tom: Nein, ich koche nie! = Não, eu nunca cozinho!
+d Ana: Am Sonntag koche ich immer. = No domingo eu sempre cozinho.
+d Tom: Kann ich am Sonntag kommen? = Posso ir no domingo?
+r Ich spiele jeden Tag Fußball. = Eu jogo futebol todo dia. #935652
+p writing | Escreva algo que você sempre, às vezes e nunca faz. | Ich trinke immer Wasser. Ich koche manchmal. Ich esse nie Fleisch. | Usei immer; Usei manchmal; Usei nie
+== 5 | À mesa | Pedir comida e bebida.
+## Pedindo no café | Fazer um pedido educado.
+- Ich {möchte} einen Kaffee, bitte. = Eu queria um café, por favor. | Möchte é educado. | Ich will einen Kaffee. > Ich möchte einen Kaffee, bitte.
+- Ich {hätte} gern ein Wasser. = Eu gostaria de uma água. | Hätte gern também pede com educação.
+- {Möchten} Sie Milch? = O senhor gostaria de leite? | Com Sie (formal), o verbo termina em -en.
+- Einen Apfelsaft {und} ein Brötchen, bitte. = Um suco de maçã e um pãozinho, por favor. | Und = e.
+- Das ist {alles}, danke. = É só isso, obrigado. | Alles = tudo.
+w ich möchte = eu queria @1
+w ich hätte gern = eu gostaria de @2
+w die Milch = leite @3
+w der Apfelsaft, die Apfelsäfte = suco de maçã @4
+w das Brötchen, die Brötchen = pãozinho @4
+w und = e @4
+w alles = tudo @5
+w danke = obrigado(a) @5
+d Kellner: Guten Tag! Was möchten Sie? = Bom dia! O que a senhora gostaria?
+d Ana: Ich möchte einen Kaffee, bitte. = Queria um café, por favor.
+d Kellner: Möchten Sie Milch? = Gostaria de leite?
+d Ana: Nein, danke. Das ist alles. = Não, obrigada. É só isso.
+r Trinkst du Milch? = Você toma leite? #2234763
+p speaking | Peça uma bebida e uma comida. | Ich möchte einen Kaffee und ein Brötchen, bitte. Das ist alles, danke. | Usei möchte; Usei bitte; Terminei com danke
+## No mercado | Falar do que tem e do que falta.
+- Es {gibt} Brot. = Tem pão. | Tem = es gibt, para um ou vários. | Es hat Brot. > Es gibt Brot.
+- Wir {brauchen} drei Eier. = Precisamos de três ovos. | Brauchen = precisar de.
+- Wir haben {keinen} Reis. = Não temos arroz. | Nenhum com der, depois de ter: keinen.
+- Wie {viele} Äpfel möchten Sie? = Quantas maçãs o senhor quer? | Dá para contar? Wie viele.
+- Wie {viel} Zucker brauchst du? = De quanto açúcar você precisa? | Não dá para contar? Wie viel.
+w es gibt = tem, há @1
+w das Brot, die Brote = pão @1
+w brauchen = precisar de @2
+w das Ei, die Eier = ovo @2
+w der Reis = arroz @3
+w der Apfel, die Äpfel = maçã @4
+w der Zucker = açúcar @5
+w wie viele = quantos @4
+d Tom: Brauchen wir Eier? = Precisamos de ovos?
+d Ana: Ja, wir haben keine Eier. = Sim, não temos ovos.
+d Tom: Und Brot? = E pão?
+d Ana: Es gibt noch Brot. = Ainda tem pão.
+r Wie viele Bücher hat er? = Quantos livros ele tem? #429061
+p speaking | Diga o que tem e o que falta na sua cozinha. | Es gibt Brot. Wir haben keinen Reis. Wir brauchen drei Eier. | Usei es gibt; Usei kein; Usei brauchen
+## A conta, por favor | Comentar a comida e pagar.
+- Die Suppe {schmeckt} sehr gut. = A sopa está muito gostosa. | Sabor usa schmecken.
+- Das ist {zu} salzig. = Isto está salgado demais. | Zu antes = demais.
+- Die {Rechnung}, bitte. = A conta, por favor. | Frase pronta no restaurante.
+- Kann ich mit {Karte} zahlen? = Posso pagar com cartão? | A ação vai para o fim. | Kann ich zahlen mit Karte? > Kann ich mit Karte zahlen?
+- {Stimmt} so. = Fique com o troco. | Diz-se ao dar a gorjeta.
+w die Suppe, die Suppen = sopa @1
+w schmecken = ter gosto, agradar @1
+w zu = demais @2
+w salzig = salgado @2
+w die Rechnung, die Rechnungen = conta @3
+w die Karte, die Karten = cartão @4
+w zahlen = pagar @4
+w stimmt so = fique com o troco @5
+d Ana: Die Rechnung, bitte. = A conta, por favor.
+d Kellner: Gern. Schmeckt es Ihnen? = Claro. A senhora está gostando?
+d Ana: Ja, die Suppe schmeckt sehr gut. Kann ich mit Karte zahlen? = Sim, a sopa está muito gostosa. Posso pagar com cartão?
+d Kellner: Ja, natürlich. = Sim, claro.
+r Wir kommen zu spät. = Chegamos tarde. #1844096
+p speaking | Elogie a comida, peça a conta e diga como vai pagar. | Die Suppe schmeckt sehr gut. Die Rechnung, bitte. Kann ich mit Karte zahlen? | Elogiei com schmeckt; Pedi die Rechnung; Pus zahlen no fim
+== 6 | Por aí | Descrever lugares e se localizar.
+## Minha casa | Descrever onde você mora.
+- Ich {wohne} in einer Wohnung. = Eu moro em um apartamento. | Morar = wohnen.
+- Es gibt zwei {Zimmer}. = Há dois cômodos. | Zimmer é igual no singular e no plural.
+- Der Schlüssel liegt {auf} dem Tisch. = A chave está em cima da mesa. | Lugar parado: der vira dem. | auf der Tisch > auf dem Tisch
+- Die Katze ist {unter} dem Bett. = O gato está embaixo da cama. | Das também vira dem.
+- Meine Tasche ist {in} der Küche. = Minha bolsa está na cozinha. | Lugar parado: die vira der.
+w wohnen = morar @1
+w die Wohnung, die Wohnungen = apartamento @1
+w das Zimmer, die Zimmer = cômodo, quarto @2
+w der Schlüssel, die Schlüssel = chave @3
+w der Tisch, die Tische = mesa @3
+w die Katze, die Katzen = gato @4
+w das Bett, die Betten = cama @4
+w die Küche, die Küchen = cozinha @5
+d Ana: Wo ist mein Schlüssel? = Onde está minha chave?
+d Tom: Liegt er auf dem Tisch? = Está em cima da mesa?
+d Ana: Nein. = Não.
+d Tom: Da! Er liegt unter dem Bett. = Ali! Está embaixo da cama.
+r Wo ist die Katze? = Onde está o gato? #1687842
+p speaking | Descreva sua casa e diga onde está um objeto. | Ich wohne in einer Wohnung. Es gibt zwei Zimmer. Meine Tasche ist in der Küche. | Disse Ich wohne; Usei es gibt; Usei auf, unter ou in
+## Como chego lá? | Pedir e entender direções.
+- Entschuldigung, wo ist der {Bahnhof}? = Com licença, onde fica a estação? | Entschuldigung serve para chamar e para se desculpar.
+- Gehen Sie {geradeaus}. = Siga em frente. | Orientar com respeito: verbo + Sie.
+- Gehen Sie nach {links}. = Vá para a esquerda. | Movimento: nach links. | Gehen Sie links nach. > Gehen Sie nach links.
+- Das Hotel ist {rechts}. = O hotel fica à direita. | Parado: só rechts, sem nach.
+- Die Bank ist {neben} dem Park. = O banco fica ao lado do parque. | Neben = ao lado de.
+w die Entschuldigung, die Entschuldigungen = desculpa, com licença @1
+w der Bahnhof, die Bahnhöfe = estação de trem @1
+w geradeaus = em frente @2
+w links = esquerda @3
+w rechts = direita @4
+w das Hotel, die Hotels = hotel @4
+w neben = ao lado de @5
+w der Park, die Parks = parque @5
+d Ana: Entschuldigung, wo ist der Bahnhof? = Com licença, onde fica a estação?
+d Mann: Gehen Sie geradeaus und dann nach links. = Siga em frente e depois à esquerda.
+d Ana: Ist es weit? = É longe?
+d Mann: Nein, er ist neben dem Park. = Não, fica ao lado do parque.
+p speaking | Explique como chegar a um lugar. | Gehen Sie geradeaus. Gehen Sie nach links. Das Hotel ist rechts. | Usei Gehen Sie; Usei nach links ou nach rechts; Disse onde fica
+## De ônibus ou de trem? | Comprar passagem e viajar.
+- Eine {Fahrkarte} nach Berlin, bitte. = Uma passagem para Berlim, por favor. | Para cidade = nach.
+- Wann fährt der Zug {ab}? = Quando o trem parte? | Abfahren se separa: ab vai para o fim. | Wann abfährt der Zug? > Wann fährt der Zug ab?
+- Der Zug fährt von {Gleis} zwei. = O trem sai da plataforma dois. | Gleis = plataforma, trilho.
+- Der Bus hat {Verspätung}. = O ônibus está atrasado. | Atraso se tem: hat Verspätung.
+- Wir {müssen} umsteigen. = Temos que fazer baldeação. | Müssen = ter que. A ação vai para o fim.
+w die Fahrkarte, die Fahrkarten = passagem @1
+w nach = para (cidade) @1
+w abfahren = partir @2
+w der Zug, die Züge = trem @2
+w das Gleis, die Gleise = plataforma @3
+w die Verspätung, die Verspätungen = atraso @4
+w müssen = ter que @5
+w umsteigen = fazer baldeação @5
+d Ana: Eine Fahrkarte nach Berlin, bitte. = Uma passagem para Berlim, por favor.
+d Mann: Hier, bitte. = Aqui está.
+d Ana: Wann fährt der Zug ab? = Quando o trem parte?
+d Mann: Um zehn Uhr, Gleis zwei. = Às dez horas, plataforma dois.
+r Hier ist meine Fahrkarte. = Aqui está minha passagem. #1194736
+p speaking | Compre uma passagem e pergunte a hora. | Eine Fahrkarte nach Berlin, bitte. Wann fährt der Zug ab? | Pedi Fahrkarte nach…; Pus ab no fim; Usei bitte
+== 7 | Fazendo coisas | Comprar, combinar e pedir ajuda.
+## Na loja | Comprar roupa.
+- Was {kostet} das Hemd? = Quanto custa a camisa? | Um só: kostet.
+- Was {kosten} die Schuhe? = Quanto custam os sapatos? | Vários: kosten. | Was kostet die Schuhe? > Was kosten die Schuhe?
+- Kann ich das {anprobieren}? = Posso experimentar? | A ação vai inteira para o fim.
+- Das ist zu {groß} für mich. = É grande demais para mim. | Für mich = para mim.
+- Ich {nehme} die blaue Jacke. = Vou levar a jaqueta azul. | Decidir na loja: ich nehme.
+w kosten = custar @1
+w das Hemd, die Hemden = camisa @1
+w der Schuh, die Schuhe = sapato @2
+w anprobieren = experimentar @3
+w für mich = para mim @4
+w nehmen = levar, pegar @5
+w blau = azul @5
+w die Jacke, die Jacken = jaqueta @5
+d Ana: Was kostet das Hemd? = Quanto custa a camisa?
+d Mann: Zwanzig Euro. = Vinte euros.
+d Ana: Kann ich das anprobieren? = Posso experimentar?
+d Mann: Natürlich, dort bitte. = Claro, ali, por favor.
+r Das ist nicht für mich. = Isso não é para mim. #6626297
+p speaking | Pergunte o preço, peça para experimentar e decida. | Was kostet das Hemd? Kann ich das anprobieren? Ich nehme das Hemd. | Perguntei Was kostet; Pus anprobieren no fim; Decidi com Ich nehme
+## Você pode vir? | Convidar, aceitar e recusar.
+- Kannst du {schwimmen}? = Você sabe nadar? | Können = saber ou poder.
+- Ich kann heute {nicht} kommen. = Não posso ir hoje. | Nicht vem antes da ação final. | Ich kann heute kommen nicht. > Ich kann heute nicht kommen.
+- {Gehen} wir ins Kino! = Vamos ao cinema! | Convite: verbo antes de wir.
+- Hast du am {Freitag} Zeit? = Você tem tempo na sexta? | Dia da semana usa am.
+- {Leider} habe ich keine Zeit. = Infelizmente não tenho tempo. | Leider suaviza o não.
+w schwimmen = nadar @1
+w heute = hoje @2
+w kommen = vir @2
+w das Kino, die Kinos = cinema @3
+w ins Kino gehen = ir ao cinema @3
+w der Freitag, die Freitage = sexta-feira @4
+w die Zeit, die Zeiten = tempo @4
+w leider = infelizmente @5
+d Tom: Hast du am Freitag Zeit? = Você tem tempo na sexta?
+d Ana: Leider nicht. = Infelizmente não.
+d Tom: Kannst du am Sonntag kommen? = Você pode vir no domingo?
+d Ana: Ja, gern! Gehen wir ins Kino! = Sim, com prazer! Vamos ao cinema!
+r Ich kann nicht schwimmen. = Eu não sei nadar. #785332
+p speaking | Convide alguém e dê uma desculpa educada. | Gehen wir ins Kino! Hast du am Freitag Zeit? Leider habe ich keine Zeit. | Convidei com Gehen wir; Usei am com o dia; Recusei com leider
+## Não estou bem | Dizer o que dói e pedir ajuda.
+- Ich habe {Kopfschmerzen}. = Estou com dor de cabeça. | Dor se tem: ich habe.
+- Mein Rücken tut {weh}. = Minhas costas doem. | Doer = tut … weh.
+- Du {solltest} zum Arzt gehen. = Você deveria ir ao médico. | Conselho: solltest, com a ação no fim.
+- Mir ist {kalt}. = Estou com frio. | Frio e calor: mir ist. | Ich bin kalt. > Mir ist kalt.
+- Können Sie mir {helfen}? = O senhor pode me ajudar? | Ajudar usa mir: helfen + mir.
+w die Kopfschmerzen, die Kopfschmerzen = dor de cabeça @1
+w der Rücken, die Rücken = costas @2
+w wehtun = doer @2
+w der Arzt, die Ärzte = médico @3
+w du solltest = você deveria @3
+w mir = me, para mim @4
+w kalt = frio @4
+w helfen = ajudar @5
+d Tom: Was ist los? = O que houve?
+d Ana: Ich habe Kopfschmerzen und mir ist kalt. = Estou com dor de cabeça e com frio.
+d Tom: Du solltest zum Arzt gehen. = Você deveria ir ao médico.
+d Ana: Kannst du mir helfen? = Você pode me ajudar?
+r Hast du Kopfschmerzen? = Você está com dor de cabeça? #367473
+p speaking | Diga dois sintomas e peça ajuda. | Ich habe Kopfschmerzen. Mein Rücken tut weh. Können Sie mir helfen? | Usei ich habe; Usei tut weh; Pedi ajuda com mir
+== 8 | Ontem e amanhã | Contar o que passou e o que vem.
+## Como foi ontem? | Dizer como as coisas eram.
+- Ich {war} gestern zu Hause. = Eu estava em casa ontem. | Bin e ist no passado = war. | Ich bin gestern zu Hause. > Ich war gestern zu Hause.
+- Wir {waren} müde. = Nós estávamos cansados. | Sind no passado = waren.
+- {Warst} du auf der Party? = Você estava na festa? | Du warst; na pergunta, o verbo vem primeiro.
+- Der Film war nicht {gut}. = O filme não foi bom. | Nicht vem antes da característica.
+- Ich {hatte} keine Zeit. = Eu não tinha tempo. | Habe no passado = hatte.
+w war = era, estava @1
+w gestern = ontem @1
+w zu Hause = em casa @1
+w waren = eram, estavam @2
+w müde = cansado @2
+w die Party, die Partys = festa @3
+w der Film, die Filme = filme @4
+w hatte = tinha @5
+d Tom: Warst du auf der Party? = Você estava na festa?
+d Ana: Nein, ich war zu Hause. Ich war müde. = Não, eu estava em casa. Estava cansada.
+d Tom: Die Party war toll! = A festa foi ótima!
+d Ana: Und die Musik? = E a música?
+r Ich bin nicht müde. = Não estou cansado. #1314546
+p speaking | Diga onde você estava ontem e como se sentia. | Ich war gestern zu Hause. Ich war müde. | Usei war; Disse gestern; Falei 2 frases
+## O que você fez? | Contar ações do passado.
+- Ich habe einen Film {gesehen}. = Eu vi um filme. | Passado: habe no meio, a ação no fim.
+- Wir {sind} ans Meer gefahren. = Nós fomos ao mar. | Ir de um lugar a outro usa sind, não haben. | Wir haben ans Meer gefahren. > Wir sind ans Meer gefahren.
+- Sie hat eine Pizza {gegessen}. = Ela comeu uma pizza. | Essen no passado = gegessen.
+- Ich habe nicht {gearbeitet}. = Eu não trabalhei. | Muitos verbos: ge- no começo, -t no fim.
+- Was hast du gestern {gemacht}? = O que você fez ontem? | Machen no passado = gemacht.
+w gesehen = visto @1
+w einen Film sehen = ver um filme @1
+w gefahren = ido (de veículo) @2
+w das Meer, die Meere = mar @2
+w gegessen = comido @3
+w die Pizza, die Pizzas = pizza @3
+w gearbeitet = trabalhado @4
+w gemacht = feito @5
+d Tom: Was hast du gestern gemacht? = O que você fez ontem?
+d Ana: Ich bin ans Meer gefahren. Und du? = Fui ao mar. E você?
+d Tom: Ich habe einen Film gesehen. = Vi um filme.
+d Ana: War er gut? = Foi bom?
+r Was hast du gemacht? = O que você fez? #425603
+p speaking | Conte 3 coisas que você fez ontem. | Ich habe gearbeitet. Ich habe eine Pizza gegessen. Ich habe einen Film gesehen. | Usei habe ou bin; Pus a ação no fim; Contei 3 coisas
+## E amanhã? | Falar de planos.
+- Morgen {fahre} ich nach Berlin. = Amanhã eu vou para Berlim. | Com morgen, o presente já fala do futuro. | Morgen ich fahre nach Berlin. > Morgen fahre ich nach Berlin.
+- Sie {will} ein Auto kaufen. = Ela quer comprar um carro. | Will = quer. A ação vai para o fim.
+- Wir arbeiten morgen {nicht}. = Nós não trabalhamos amanhã. | Nicht nega a frase e aqui fica no fim.
+- {Willst} du Deutsch lernen? = Você quer aprender alemão? | Na pergunta, o verbo vem primeiro.
+- Ich hoffe, wir sehen uns {bald}. = Espero que a gente se veja em breve. | Bald = em breve.
+w morgen = amanhã @1
+w wollen = querer @2
+w das Auto, die Autos = carro @2
+w kaufen = comprar @2
+w nicht = não @3
+w hoffen = esperar (ter esperança) @5
+w sehen = ver @5
+w bald = em breve @5
+d Ana: Was machst du morgen? = O que você vai fazer amanhã?
+d Tom: Ich fahre nach Berlin. = Vou para Berlim.
+d Ana: Toll! Was willst du da machen? = Legal! O que você quer fazer lá?
+d Tom: Ich will Deutsch lernen. = Quero aprender alemão.
+r Brauchst du ein Auto? = Você precisa de carro? #1674162
+p writing | Escreva 3 planos. | Morgen arbeite ich nicht. Ich will ein Auto kaufen. Ich will Deutsch lernen. | Usei morgen; Usei will; Pus a ação no fim

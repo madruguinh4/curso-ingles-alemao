@@ -1,6 +1,7 @@
 import { useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../lib/db'
+import { currentCompletions } from '../lib/course'
 import { lessonsFor, lessonsForWeek, contentStats } from '../lib/content'
 import { TOTAL_WEEKS, weeksFor } from '../content/curriculum'
 import { CONTINUITY } from '../content/continuity'
@@ -18,7 +19,7 @@ export function Finish() {
   const p = useProfile()
   const eid = e?.id ?? -1
   const attempts = useLiveQuery(() => db.attempts.where('enrollmentId').equals(eid).toArray(), [eid])
-  const completions = useLiveQuery(() => db.completions.where('enrollmentId').equals(eid).toArray(), [eid])
+  const completions = useLiveQuery(() => currentCompletions(eid), [eid])
   const errors = useLiveQuery(() => db.errors.where('enrollmentId').equals(eid).toArray(), [eid])
   if (loading || !e || !attempts || !completions || !errors) return <Spinner />
 
@@ -38,8 +39,8 @@ export function Finish() {
     <Screen title={`Conclusão — ${LANGUAGE_NAMES[lang]}`}>
       <div className="grid gap-4">
         <Card>
-          <p>Você concluiu <b>{done} de {stats.lessons}</b> aulas existentes e demonstrou <b>{objectives.length}</b> objetivo(s) comunicativo(s).</p>
-          <p className="text-sm muted mt-1">O curso completo prevê {TOTAL_WEEKS} semanas; hoje existem aulas em {stats.weeksWithLessons}. Esta tela nunca fica bloqueada: o kit é seu a qualquer momento.</p>
+          <p>Você concluiu <b>{done} de {stats.lessons}</b> aulas e demonstrou <b>{objectives.length}</b> objetivo(s) comunicativo(s).</p>
+          <p className="text-sm muted mt-1">São {TOTAL_WEEKS} unidades. Esta tela nunca fica bloqueada: o kit é seu a qualquer momento.</p>
         </Card>
 
         <Card>

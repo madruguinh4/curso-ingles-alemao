@@ -1,0 +1,373 @@
+{
+ "id": "de-w18-a1",
+ "weekId": "de-w18",
+ "language": "de",
+ "title": "Palavras: O homem que mora ali",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w18-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu gostaria de viajar mais.”",
+   "tokens": [
+    "Ich",
+    "würde",
+    "gern",
+    "mehr",
+    "reisen"
+   ],
+   "answer": "Ich würde gern mehr reisen",
+   "explanation": "Ich würde gern mehr reisen. = Eu gostaria de viajar mais.",
+   "example": {
+    "text": "Ich würde gern mehr reisen.",
+    "translation": "Eu gostaria de viajar mais."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Mann, die Männer",
+     "translation": "homem"
+    },
+    {
+     "term": "die Frau, die Frauen",
+     "translation": "mulher"
+    },
+    {
+     "term": "der Film, die Filme",
+     "translation": "filme"
+    },
+    {
+     "term": "stehen",
+     "translation": "estar (em pé), ficar"
+    },
+    {
+     "term": "kennen",
+     "translation": "conhecer"
+    }
+   ]
+  },
+  {
+   "id": "de-w18-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Mann",
+     "translation": "homem"
+    },
+    {
+     "term": "die Frau",
+     "translation": "mulher"
+    },
+    {
+     "term": "der Film",
+     "translation": "filme"
+    },
+    {
+     "term": "stehen",
+     "translation": "estar (em pé), ficar"
+    },
+    {
+     "term": "kennen",
+     "translation": "conhecer"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Das ist der Mann, der hier wohnt.",
+    "translation": "Este é o homem que mora aqui."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "jemand",
+     "translation": "alguém"
+    },
+    {
+     "term": "geholfen",
+     "translation": "ajudado"
+    },
+    {
+     "term": "steht",
+     "translation": "está (em pé), fica"
+    },
+    {
+     "term": "kennst",
+     "translation": "(você) conhece"
+    },
+    {
+     "term": "jemanden",
+     "translation": "alguém (depois do verbo)"
+    }
+   ]
+  },
+  {
+   "id": "de-w18-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "jemand",
+     "translation": "alguém"
+    },
+    {
+     "term": "geholfen",
+     "translation": "ajudado"
+    },
+    {
+     "term": "steht",
+     "translation": "está (em pé), fica"
+    },
+    {
+     "term": "kennst",
+     "translation": "(você) conhece"
+    },
+    {
+     "term": "jemanden",
+     "translation": "alguém (depois do verbo)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Das ist die Frau, die mir geholfen hat.",
+    "translation": "Esta é a mulher que me ajudou."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ratschläge",
+     "translation": "conselhos"
+    },
+    {
+     "term": "erzählte",
+     "translation": "contou"
+    },
+    {
+     "term": "Café",
+     "translation": "café (lugar)"
+    },
+    {
+     "term": "eröffnen",
+     "translation": "abrir (negócio)"
+    },
+    {
+     "term": "schlechte",
+     "translation": "ruim"
+    }
+   ]
+  },
+  {
+   "id": "de-w18-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ratschläge",
+     "translation": "conselhos"
+    },
+    {
+     "term": "erzählte",
+     "translation": "contou"
+    },
+    {
+     "term": "Café",
+     "translation": "café (lugar)"
+    },
+    {
+     "term": "eröffnen",
+     "translation": "abrir (negócio)"
+    },
+    {
+     "term": "schlechte",
+     "translation": "ruim"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w18-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “homem”?",
+   "options": [
+    "die Frau",
+    "der Mann",
+    "der Film"
+   ],
+   "answer": 1,
+   "explanation": "der Mann = homem",
+   "why": [
+    "“die Frau” quer dizer “mulher”.",
+    "",
+    "“der Film” quer dizer “filme”."
+   ],
+   "example": {
+    "text": "Das ist der Mann, der hier wohnt.",
+    "translation": "Este é o homem que mora aqui."
+   }
+  },
+  {
+   "id": "de-w18-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “filme”?",
+   "options": [
+    "stehen",
+    "kennen",
+    "der Film"
+   ],
+   "answer": 2,
+   "explanation": "der Film = filme",
+   "why": [
+    "“stehen” quer dizer “estar (em pé), ficar”.",
+    "“kennen” quer dizer “conhecer”.",
+    ""
+   ],
+   "example": {
+    "text": "Der Film, den wir gesehen haben, war gut.",
+    "translation": "O filme que vimos foi bom."
+   }
+  },
+  {
+   "id": "de-w18-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “conhecer”?",
+   "options": [
+    "jemand",
+    "der Mann",
+    "kennen"
+   ],
+   "answer": 2,
+   "explanation": "kennen = conhecer",
+   "why": [
+    "“jemand” quer dizer “alguém”.",
+    "“der Mann” quer dizer “homem”.",
+    ""
+   ],
+   "example": {
+    "text": "Kennst du jemanden, der Deutsch spricht?",
+    "translation": "Você conhece alguém que fala alemão?"
+   }
+  },
+  {
+   "id": "de-w18-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "die Frau",
+   "answers": [
+    "die Frau",
+    "Frau"
+   ],
+   "explanation": "mulher",
+   "lang": "de",
+   "example": {
+    "text": "Das ist die Frau, die mir geholfen hat.",
+    "translation": "Esta é a mulher que me ajudou."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w18-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "der Mann\ndie Frau\nder Film\nstehen\nkennen\njemand",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w18-a1-v1",
+   "term": "Mann",
+   "translation": "homem",
+   "example": "Das ist der Mann, der hier wohnt.",
+   "exampleTranslation": "Este é o homem que mora aqui.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Männer"
+  },
+  {
+   "id": "de-w18-a1-v2",
+   "term": "Frau",
+   "translation": "mulher",
+   "example": "Das ist die Frau, die mir geholfen hat.",
+   "exampleTranslation": "Esta é a mulher que me ajudou.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Frauen"
+  },
+  {
+   "id": "de-w18-a1-v3",
+   "term": "Film",
+   "translation": "filme",
+   "example": "Der Film, den wir gesehen haben, war gut.",
+   "exampleTranslation": "O filme que vimos foi bom.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Filme"
+  },
+  {
+   "id": "de-w18-a1-v4",
+   "term": "stehen",
+   "translation": "estar (em pé), ficar",
+   "example": "Das Auto, das dort steht, ist neu.",
+   "exampleTranslation": "O carro que está ali é novo."
+  },
+  {
+   "id": "de-w18-a1-v5",
+   "term": "kennen",
+   "translation": "conhecer",
+   "example": "Kennst du jemanden, der Deutsch spricht?",
+   "exampleTranslation": "Você conhece alguém que fala alemão?"
+  },
+  {
+   "id": "de-w18-a1-v6",
+   "term": "jemand",
+   "translation": "alguém",
+   "example": "Kennst du jemanden, der Deutsch spricht?",
+   "exampleTranslation": "Você conhece alguém que fala alemão?"
+  },
+  {
+   "id": "de-w18-a1-x2",
+   "term": "erzählte",
+   "translation": "contou",
+   "example": "Als ich meiner Familie erzählte, dass ich ein Café eröffnen wollte, hatten alle eine Meinung.",
+   "exampleTranslation": "Quando contei à minha família que queria abrir um café, todos tinham uma opinião."
+  },
+  {
+   "id": "de-w18-a1-x3",
+   "term": "Café",
+   "translation": "café (lugar)",
+   "example": "Als ich meiner Familie erzählte, dass ich ein Café eröffnen wollte, hatten alle eine Meinung.",
+   "exampleTranslation": "Quando contei à minha família que queria abrir um café, todos tinham uma opinião."
+  },
+  {
+   "id": "de-w18-a1-x4",
+   "term": "eröffnen",
+   "translation": "abrir (negócio)",
+   "example": "Als ich meiner Familie erzählte, dass ich ein Café eröffnen wollte, hatten alle eine Meinung.",
+   "exampleTranslation": "Quando contei à minha família que queria abrir um café, todos tinham uma opinião."
+  },
+  {
+   "id": "de-w18-a1-x5",
+   "term": "schlechte",
+   "translation": "ruim",
+   "example": "Mein Vater sagte, dass es eine schlechte Idee ist und dass ich meine Stelle behalten soll.",
+   "exampleTranslation": "Meu pai disse que era uma má ideia e que eu deveria manter meu emprego."
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "id": "en-w01-a2",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Olá! Eu sou…",
+ "objective": "Dizer oi, seu nome e tchau.",
+ "steps": [
+  {
+   "type": "learn",
+   "text": "Hi! I'm Tom.",
+   "translation": "Oi! Eu sou o Tom.",
+   "rule": "Eu sou = I'm, a forma curta de I am."
+  },
+  {
+   "id": "en-w01-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Hi! I'm Tom.”?",
+   "options": [
+    "Oi! Eu sou o Tom.",
+    "Meu nome é Ana.",
+    "Prazer em conhecer você."
+   ],
+   "answer": 0,
+   "explanation": "Eu sou = I'm, a forma curta de I am.",
+   "why": [
+    "",
+    "“Meu nome é Ana.” se diz “My name is Ana.”.",
+    "“Prazer em conhecer você.” se diz “Nice to meet you.”."
+   ],
+   "example": {
+    "text": "Hi! I'm Tom.",
+    "translation": "Oi! Eu sou o Tom."
+   },
+   "more": {
+    "text": "Hello, Tom. My name is Ana.",
+    "translation": "Olá, Tom. Meu nome é Ana."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "My name is Ana.",
+   "translation": "Meu nome é Ana.",
+   "rule": "My = meu, minha."
+  },
+  {
+   "id": "en-w01-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu nome é Ana.”",
+   "tokens": [
+    "My",
+    "name",
+    "is",
+    "Ana"
+   ],
+   "answer": "My name is Ana",
+   "explanation": "My = meu, minha.",
+   "example": {
+    "text": "My name is Ana.",
+    "translation": "Meu nome é Ana."
+   },
+   "more": {
+    "text": "Hello, Tom. My name is Ana.",
+    "translation": "Olá, Tom. Meu nome é Ana."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Nice to meet you.",
+   "translation": "Prazer em conhecer você.",
+   "rule": "Só no primeiro encontro."
+  },
+  {
+   "id": "en-w01-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Nice to meet you.”?",
+   "options": [
+    "Prazer em conhecer você.",
+    "Você é o Leo.",
+    "Até mais!"
+   ],
+   "answer": 0,
+   "explanation": "Só no primeiro encontro.",
+   "why": [
+    "",
+    "“Você é o Leo.” se diz “You are Leo.”.",
+    "“Até mais!” se diz “See you later!”."
+   ],
+   "example": {
+    "text": "Nice to meet you.",
+    "translation": "Prazer em conhecer você."
+   },
+   "more": {
+    "text": "Nice to meet you, Ana.",
+    "translation": "Prazer, Ana."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "You are Leo.",
+   "translation": "Você é o Leo.",
+   "rule": "Em inglês o \"você\" nunca some.",
+   "avoid": {
+    "wrong": "Are Leo.",
+    "right": "You are Leo."
+   }
+  },
+  {
+   "id": "en-w01-a2-g4",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "You are Leo.",
+    "Are Leo."
+   ],
+   "answer": 0,
+   "explanation": "Em inglês o \"você\" nunca some.",
+   "example": {
+    "text": "You are Leo.",
+    "translation": "Você é o Leo."
+   },
+   "more": {
+    "text": "Nice to meet you.",
+    "translation": "Prazer em conhecer você."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "See you later!",
+   "translation": "Até mais!",
+   "rule": "Para se despedir."
+  },
+  {
+   "id": "en-w01-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “See you later!”?",
+   "options": [
+    "Oi! Eu sou o Tom.",
+    "Até mais!",
+    "Meu nome é Ana."
+   ],
+   "answer": 1,
+   "explanation": "Para se despedir.",
+   "why": [
+    "“Oi! Eu sou o Tom.” se diz “Hi! I'm Tom.”.",
+    "",
+    "“Meu nome é Ana.” se diz “My name is Ana.”."
+   ],
+   "example": {
+    "text": "See you later!",
+    "translation": "Até mais!"
+   },
+   "more": {
+    "text": "Nice to meet you too. See you later!",
+    "translation": "Prazer também. Até mais!"
+   }
+  },
+  {
+   "id": "en-w01-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ are Leo. (Você é o Leo.)",
+   "answers": [
+    "You"
+   ],
+   "explanation": "Em inglês o \"você\" nunca some.",
+   "example": {
+    "text": "You are Leo.",
+    "translation": "Você é o Leo."
+   },
+   "more": {
+    "text": "Nice to meet you.",
+    "translation": "Prazer em conhecer você."
+   }
+  },
+  {
+   "id": "en-w01-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Hi! I'm ___. (Oi! Eu sou o Tom.)",
+   "answers": [
+    "Tom"
+   ],
+   "explanation": "Eu sou = I'm, a forma curta de I am.",
+   "example": {
+    "text": "Hi! I'm Tom.",
+    "translation": "Oi! Eu sou o Tom."
+   },
+   "more": {
+    "text": "Hello, Tom. My name is Ana.",
+    "translation": "Olá, Tom. Meu nome é Ana."
+   }
+  },
+  {
+   "id": "en-w01-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "See you ___! (Até mais!)",
+   "answers": [
+    "later"
+   ],
+   "explanation": "Para se despedir.",
+   "example": {
+    "text": "See you later!",
+    "translation": "Até mais!"
+   },
+   "more": {
+    "text": "Nice to meet you too. See you later!",
+    "translation": "Prazer também. Até mais!"
+   }
+  },
+  {
+   "id": "en-w01-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Meu nome é Ana.",
+   "instruction": "Escreva em inglês. Use: name",
+   "answers": [
+    "My name is Ana."
+   ],
+   "explanation": "My = meu, minha.",
+   "example": {
+    "text": "My name is Ana.",
+    "translation": "Meu nome é Ana."
+   },
+   "more": {
+    "text": "Hello, Tom. My name is Ana.",
+    "translation": "Olá, Tom. Meu nome é Ana."
+   }
+  },
+  {
+   "id": "en-w01-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Nice to meet you.",
+   "answers": [
+    "Nice to meet you."
+   ],
+   "explanation": "Prazer em conhecer você.",
+   "lang": "en",
+   "example": {
+    "text": "Nice to meet you.",
+    "translation": "Prazer em conhecer você."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Hi! I'm Tom.",
+     "translation": "Oi! Eu sou o Tom."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Hello, Tom. My name is Ana.",
+     "translation": "Olá, Tom. Meu nome é Ana."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Nice to meet you, Ana.",
+     "translation": "Prazer, Ana."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Nice to meet you too. See you later!",
+     "translation": "Prazer também. Até mais!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w01-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale em voz alta: oi, seu nome e tchau.",
+  "model": "Hi! My name is Ana. Nice to meet you. See you later!",
+  "checklist": [
+   "Disse oi",
+   "Disse meu nome",
+   "Me despedi"
+  ]
+ },
+ "vocabulary": []
+}

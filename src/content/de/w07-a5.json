@@ -1,0 +1,339 @@
+{
+ "id": "de-w07-a5",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Palavras: Não estou bem",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w07-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “A sopa está muito gostosa.”",
+   "tokens": [
+    "Die",
+    "Suppe",
+    "schmeckt",
+    "sehr",
+    "gut"
+   ],
+   "answer": "Die Suppe schmeckt sehr gut",
+   "explanation": "Die Suppe schmeckt sehr gut. = A sopa está muito gostosa.",
+   "example": {
+    "text": "Die Suppe schmeckt sehr gut.",
+    "translation": "A sopa está muito gostosa."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Kopfschmerzen, die Kopfschmerzen",
+     "translation": "dor de cabeça"
+    },
+    {
+     "term": "der Rücken, die Rücken",
+     "translation": "costas"
+    },
+    {
+     "term": "wehtun",
+     "translation": "doer"
+    },
+    {
+     "term": "der Arzt, die Ärzte",
+     "translation": "médico"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Kopfschmerzen",
+     "translation": "dor de cabeça"
+    },
+    {
+     "term": "der Rücken",
+     "translation": "costas"
+    },
+    {
+     "term": "wehtun",
+     "translation": "doer"
+    },
+    {
+     "term": "der Arzt",
+     "translation": "médico"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich habe Kopfschmerzen.",
+    "translation": "Estou com dor de cabeça."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "du solltest",
+     "translation": "você deveria"
+    },
+    {
+     "term": "mir",
+     "translation": "me, para mim"
+    },
+    {
+     "term": "kalt",
+     "translation": "frio"
+    },
+    {
+     "term": "helfen",
+     "translation": "ajudar"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "du solltest",
+     "translation": "você deveria"
+    },
+    {
+     "term": "mir",
+     "translation": "me, para mim"
+    },
+    {
+     "term": "kalt",
+     "translation": "frio"
+    },
+    {
+     "term": "helfen",
+     "translation": "ajudar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Du solltest zum Arzt gehen.",
+    "translation": "Você deveria ir ao médico."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "tut",
+     "translation": "faz"
+    },
+    {
+     "term": "weh",
+     "translation": "(tut weh) dói"
+    },
+    {
+     "term": "zum",
+     "translation": "ao, para o"
+    },
+    {
+     "term": "los",
+     "translation": "(was ist los) o que houve"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "tut",
+     "translation": "faz"
+    },
+    {
+     "term": "weh",
+     "translation": "(tut weh) dói"
+    },
+    {
+     "term": "zum",
+     "translation": "ao, para o"
+    },
+    {
+     "term": "los",
+     "translation": "(was ist los) o que houve"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Mein Rücken tut weh.",
+    "translation": "Minhas costas doem."
+   }
+  },
+  {
+   "id": "de-w07-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “dor de cabeça”?",
+   "options": [
+    "der Rücken",
+    "wehtun",
+    "die Kopfschmerzen"
+   ],
+   "answer": 2,
+   "explanation": "die Kopfschmerzen = dor de cabeça",
+   "why": [
+    "“der Rücken” quer dizer “costas”.",
+    "“wehtun” quer dizer “doer”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich habe Kopfschmerzen.",
+    "translation": "Estou com dor de cabeça."
+   }
+  },
+  {
+   "id": "de-w07-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “doer”?",
+   "options": [
+    "der Arzt",
+    "du solltest",
+    "wehtun"
+   ],
+   "answer": 2,
+   "explanation": "wehtun = doer",
+   "why": [
+    "“der Arzt” quer dizer “médico”.",
+    "“du solltest” quer dizer “você deveria”.",
+    ""
+   ],
+   "example": {
+    "text": "Mein Rücken tut weh.",
+    "translation": "Minhas costas doem."
+   }
+  },
+  {
+   "id": "de-w07-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “você deveria”?",
+   "options": [
+    "mir",
+    "kalt",
+    "du solltest"
+   ],
+   "answer": 2,
+   "explanation": "du solltest = você deveria",
+   "why": [
+    "“mir” quer dizer “me, para mim”.",
+    "“kalt” quer dizer “frio”.",
+    ""
+   ],
+   "example": {
+    "text": "Du solltest zum Arzt gehen.",
+    "translation": "Você deveria ir ao médico."
+   }
+  },
+  {
+   "id": "de-w07-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "der Rücken",
+   "answers": [
+    "der Rücken",
+    "Rücken"
+   ],
+   "explanation": "costas",
+   "lang": "de",
+   "example": {
+    "text": "Mein Rücken tut weh.",
+    "translation": "Minhas costas doem."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w07-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "die Kopfschmerzen\nder Rücken\nwehtun\nder Arzt\ndu solltest\nmir\nkalt\nhelfen",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w07-a5-v1",
+   "term": "Kopfschmerzen",
+   "translation": "dor de cabeça",
+   "example": "Ich habe Kopfschmerzen.",
+   "exampleTranslation": "Estou com dor de cabeça.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Kopfschmerzen"
+  },
+  {
+   "id": "de-w07-a5-v2",
+   "term": "Rücken",
+   "translation": "costas",
+   "example": "Mein Rücken tut weh.",
+   "exampleTranslation": "Minhas costas doem.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Rücken"
+  },
+  {
+   "id": "de-w07-a5-v3",
+   "term": "wehtun",
+   "translation": "doer",
+   "example": "Mein Rücken tut weh.",
+   "exampleTranslation": "Minhas costas doem."
+  },
+  {
+   "id": "de-w07-a5-v4",
+   "term": "Arzt",
+   "translation": "médico",
+   "example": "Du solltest zum Arzt gehen.",
+   "exampleTranslation": "Você deveria ir ao médico.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Ärzte"
+  },
+  {
+   "id": "de-w07-a5-v5",
+   "term": "du solltest",
+   "translation": "você deveria",
+   "example": "Du solltest zum Arzt gehen.",
+   "exampleTranslation": "Você deveria ir ao médico."
+  },
+  {
+   "id": "de-w07-a5-v6",
+   "term": "mir",
+   "translation": "me, para mim",
+   "example": "Mir ist kalt.",
+   "exampleTranslation": "Estou com frio."
+  },
+  {
+   "id": "de-w07-a5-v7",
+   "term": "kalt",
+   "translation": "frio",
+   "example": "Mir ist kalt.",
+   "exampleTranslation": "Estou com frio."
+  },
+  {
+   "id": "de-w07-a5-v8",
+   "term": "helfen",
+   "translation": "ajudar",
+   "example": "Können Sie mir helfen?",
+   "exampleTranslation": "O senhor pode me ajudar?"
+  }
+ ]
+}

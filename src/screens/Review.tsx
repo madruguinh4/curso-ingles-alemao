@@ -6,7 +6,7 @@ import { Coach } from '../components/mascots/Coach'
 import { Mascot } from '../components/mascots/Mascots'
 import { db, recordStudyDay, type CardRow } from '../lib/db'
 import { dueCards, gradeCard, nextDue, GRADE_LABELS, type Grade } from '../lib/srs'
-import { getVocab } from '../lib/content'
+import { getVocab, glossOf } from '../lib/content'
 import { vocabFront } from '../lib/export'
 import { todayISO, formatBR } from '../lib/dates'
 import { LANGUAGE_NAMES } from '../lib/types'
@@ -14,6 +14,9 @@ import { useActiveEnrollment } from '../state/useEnrollments'
 import { Button, Card, Notice, ProgressBar, Screen, Spinner } from '../components/ui'
 import { Say, NoVoiceNotice } from '../components/Say'
 import { Md } from '../components/Md'
+import { matches } from '../lib/answers'
+import { explainError } from '../lib/why'
+import { askFor, cardAnswers, cloze } from '../lib/recall'
 
 // Revisão espaçada: fila fixa carregada na entrada.
 
@@ -24,12 +27,13 @@ export function Review() {
   const [queue, setQueue] = useState<CardRow[] | null>(null)
   const [pos, setPos] = useState(0)
   const [flipped, setFlipped] = useState(false)
+  const [typed, setTyped] = useState('')
   const [next, setNext] = useState<Date | null>(null)
   const errors = useLiveQuery(() => db.errors.where('enrollmentId').equals(eid).toArray(), [eid])
 
   useEffect(() => {
     if (eid < 0) return
-    dueCards(eid).then((c) => { setQueue(c); if (!c.length) nextDue(eid).then(setNext) })
+    dueCards(eid).then((due) => { const c = due.filter((x) => getVocab(x.vocabId)); setQueue(c); if (!c.length) nextDue(eid).then(setNext) })
   }, [eid])
 
   if (loading || !e || !queue || !errors) return <Spinner />
@@ -62,12 +66,16 @@ export function Review() {
 
   const card = queue[pos]
   const v = getVocab(card.vocabId)
+  const ask = v ? askFor(v, card.reps) : 'recognize'
+  const failed = !!v && ask !== 'recognize' && !matches(typed, cardAnswers(v))
+  const right = !!v && ask !== 'recognize' && matches(typed, cardAnswers(v))
   const related = v ? errors.filter((x) => x.expected.toLowerCase().includes(v.term.toLowerCase()) || x.prompt.toLowerCase().includes(v.term.toLowerCase())).slice(-1)[0] : undefined
 
   async function grade(g: Grade) {
     await gradeCard(card, g)
     await recordStudyDay(eid, todayISO())
     setFlipped(false)
+    setTyped('')
     setPos(pos + 1)
   }
 
@@ -78,12 +86,15 @@ export function Review() {
       {!v ? (
         <Notice kind="warn">Cartão de um vocabulário que não existe mais ({card.vocabId}). <Button variant="ghost" size="sm" onClick={() => grade('good')}>Pular</Button></Notice>
       ) : (<>
-        <div className="mt-3"><Coach who="nina" mood={flipped ? 'happy' : 'think'}>{flipped ? 'Seja sincero na nota: é ela que decide quando o cartão volta.' : 'Você lembra o que significa?'}</Coach></div>
+        <div className="mt-3"><Coach who="nina" mood={flipped ? 'happy' : 'think'}>{flipped ? (ask === 'recognize' ? 'Como foi? Sua nota decide quando o cartão volta.' : right ? 'Isso mesmo! Foi fácil ou difícil?' : 'Essa escapou. Marque “Errei” para ela voltar logo.') : ask === 'recognize' ? 'Você lembra o que significa?' : ask === 'cloze' ? 'Qual palavra completa?' : `Como se diz em ${LANGUAGE_NAMES[lang].toLowerCase()}?`}</Coach></div>
         <Card className="mt-3 text-center">
-          <p className="text-3xl font-bold my-4">{vocabFront(v, lang)} <Say text={v.term} lang={lang} /></p>
+          {flipped || ask === 'recognize'
+            ? <p className="text-3xl font-bold my-4">{vocabFront(v, lang)} <Say text={v.term} lang={lang} /></p>
+            : <p className="text-2xl font-bold my-4">{ask === 'cloze' ? cloze(v) : v.translation}{ask === 'cloze' && <span className="block text-base font-normal muted mt-1">{v.exampleTranslation}</span>}</p>}
           {flipped ? (
             <div className="grid gap-2 text-left fade-in">
               <p className="text-xl text-center">{v.translation}</p>
+              {failed && typed.trim() && <div className="text-sm rounded-2xl p-3" style={{ background: 'var(--warn-soft)' }}><b>Por quê:</b> {explainError(typed, v.term, (f) => glossOf(lang, f)).join(' ')}</div>}
               <p className="card-flat"><i>{v.example}</i> <Say text={v.example} lang={lang} /><br /><span className="text-sm muted">{v.exampleTranslation}</span></p>
               {related && (
                 <div className="text-sm rounded-2xl p-3" style={{ background: 'var(--warn-soft)' }}>
@@ -91,15 +102,19 @@ export function Review() {
                   <Md block className="muted mt-1" text={related.explanation} />
                 </div>
               )}
-              <div className="grid grid-cols-4 gap-2 mt-2">
-                {(['again', 'hard', 'good', 'easy'] as Grade[]).map((g) => (
-                  <Button key={g} size="sm" variant={g === 'good' ? 'primary' : 'secondary'} onClick={() => grade(g)}>{GRADE_LABELS[g]}</Button>
+              {/* Regra do FSRS: quem esqueceu marca "Errei", nunca "Difícil". Só erro de digitação escapa. */}
+              <div className={`grid gap-2 mt-2 ${failed ? 'grid-cols-2' : 'grid-cols-4'}`}>
+                {((failed ? ['again', 'good'] : ['again', 'hard', 'good', 'easy']) as Grade[]).map((g) => (
+                  <Button key={g} size="sm" variant={g === (failed ? 'again' : 'good') ? 'primary' : 'secondary'} onClick={() => grade(g)}>{failed && g === 'good' ? 'Só digitei errado' : GRADE_LABELS[g]}</Button>
                 ))}
               </div>
-              <p className="text-xs muted text-center">Errei = volta logo · Difícil = intervalo curto · Bom = normal · Fácil = longo</p>
+              {!failed && <p className="text-xs muted text-center">Errei = volta logo · Difícil = intervalo curto · Bom = normal · Fácil = longo</p>}
             </div>
           ) : (
-            <Button block onClick={() => setFlipped(true)}>Mostrar resposta</Button>
+            <form className="grid gap-2" onSubmit={(ev) => { ev.preventDefault(); setFlipped(true) }}>
+              {ask !== 'recognize' && <input className="input text-center" value={typed} onChange={(ev) => setTyped(ev.target.value)} aria-label="Sua resposta" autoCapitalize="none" autoCorrect="off" autoComplete="off" autoFocus />}
+              <Button block type="submit">{ask !== 'recognize' && typed.trim() ? 'Conferir' : 'Mostrar resposta'}</Button>
+            </form>
           )}
         </Card></>
       )}

@@ -1,0 +1,329 @@
+{
+ "id": "en-w13-a5",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "Palavras: Talvez",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w13-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Se chover, ficaremos em casa.”",
+   "tokens": [
+    "If",
+    "it",
+    "rains",
+    "we'll",
+    "stay",
+    "home"
+   ],
+   "answer": "If it rains we'll stay home",
+   "explanation": "If it rains, we'll stay home. = Se chover, ficaremos em casa.",
+   "example": {
+    "text": "If it rains, we'll stay home.",
+    "translation": "Se chover, ficaremos em casa."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "later",
+     "translation": "mais tarde"
+    },
+    {
+     "term": "maybe",
+     "translation": "talvez"
+    },
+    {
+     "term": "could",
+     "translation": "poderia"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "later",
+     "translation": "mais tarde"
+    },
+    {
+     "term": "maybe",
+     "translation": "talvez"
+    },
+    {
+     "term": "could",
+     "translation": "poderia"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "It might rain later.",
+    "translation": "Talvez chova mais tarde."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "again",
+     "translation": "de novo"
+    },
+    {
+     "term": "sure",
+     "translation": "certo, com certeza"
+    },
+    {
+     "term": "mistake",
+     "translation": "erro, engano"
+    },
+    {
+     "term": "might",
+     "translation": "talvez (pode ser que)"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "again",
+     "translation": "de novo"
+    },
+    {
+     "term": "sure",
+     "translation": "certo, com certeza"
+    },
+    {
+     "term": "mistake",
+     "translation": "erro, engano"
+    },
+    {
+     "term": "might",
+     "translation": "talvez (pode ser que)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "It might rain later.",
+    "translation": "Talvez chova mais tarde."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "try",
+     "translation": "tentar"
+    },
+    {
+     "term": "ground",
+     "translation": "chão, térreo"
+    },
+    {
+     "term": "floor",
+     "translation": "andar, piso"
+    },
+    {
+     "term": "bring",
+     "translation": "trazer"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "try",
+     "translation": "tentar"
+    },
+    {
+     "term": "ground",
+     "translation": "chão, térreo"
+    },
+    {
+     "term": "floor",
+     "translation": "andar, piso"
+    },
+    {
+     "term": "bring",
+     "translation": "trazer"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "You could try again.",
+    "translation": "Você poderia tentar de novo."
+   }
+  },
+  {
+   "id": "en-w13-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “mais tarde”?",
+   "options": [
+    "maybe",
+    "later",
+    "could"
+   ],
+   "answer": 1,
+   "explanation": "later = mais tarde",
+   "why": [
+    "“maybe” quer dizer “talvez”.",
+    "",
+    "“could” quer dizer “poderia”."
+   ],
+   "example": {
+    "text": "It might rain later.",
+    "translation": "Talvez chova mais tarde."
+   }
+  },
+  {
+   "id": "en-w13-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “poderia”?",
+   "options": [
+    "again",
+    "sure",
+    "could"
+   ],
+   "answer": 2,
+   "explanation": "could = poderia",
+   "why": [
+    "“again” quer dizer “de novo”.",
+    "“sure” quer dizer “certo, com certeza”.",
+    ""
+   ],
+   "example": {
+    "text": "You could try again.",
+    "translation": "Você poderia tentar de novo."
+   }
+  },
+  {
+   "id": "en-w13-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “certo, com certeza”?",
+   "options": [
+    "mistake",
+    "later",
+    "sure"
+   ],
+   "answer": 2,
+   "explanation": "sure = certo, com certeza",
+   "why": [
+    "“mistake” quer dizer “erro, engano”.",
+    "“later” quer dizer “mais tarde”.",
+    ""
+   ],
+   "example": {
+    "text": "I'm sure it's a mistake.",
+    "translation": "Tenho certeza de que é um engano."
+   }
+  },
+  {
+   "id": "en-w13-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "maybe",
+   "answers": [
+    "maybe"
+   ],
+   "explanation": "talvez",
+   "lang": "en",
+   "example": {
+    "text": "Maybe he's tired.",
+    "translation": "Talvez ele esteja cansado."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w13-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "later\nmaybe\ncould\nagain\nsure\nmistake",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w13-a5-v1",
+   "term": "later",
+   "translation": "mais tarde",
+   "example": "It might rain later.",
+   "exampleTranslation": "Talvez chova mais tarde."
+  },
+  {
+   "id": "en-w13-a5-v2",
+   "term": "maybe",
+   "translation": "talvez",
+   "example": "Maybe he's tired.",
+   "exampleTranslation": "Talvez ele esteja cansado."
+  },
+  {
+   "id": "en-w13-a5-v3",
+   "term": "could",
+   "translation": "poderia",
+   "example": "You could try again.",
+   "exampleTranslation": "Você poderia tentar de novo."
+  },
+  {
+   "id": "en-w13-a5-v4",
+   "term": "again",
+   "translation": "de novo",
+   "example": "You could try again.",
+   "exampleTranslation": "Você poderia tentar de novo."
+  },
+  {
+   "id": "en-w13-a5-v5",
+   "term": "sure",
+   "translation": "certo, com certeza",
+   "example": "I'm sure it's a mistake.",
+   "exampleTranslation": "Tenho certeza de que é um engano."
+  },
+  {
+   "id": "en-w13-a5-v6",
+   "term": "mistake",
+   "translation": "erro, engano",
+   "example": "I'm sure it's a mistake.",
+   "exampleTranslation": "Tenho certeza de que é um engano."
+  },
+  {
+   "id": "en-w13-a5-x1",
+   "term": "ground",
+   "translation": "chão, térreo",
+   "example": "You don't have to be quiet on the ground floor.",
+   "exampleTranslation": "Não é preciso fazer silêncio no térreo."
+  },
+  {
+   "id": "en-w13-a5-x2",
+   "term": "floor",
+   "translation": "andar, piso",
+   "example": "You don't have to be quiet on the ground floor.",
+   "exampleTranslation": "Não é preciso fazer silêncio no térreo."
+  },
+  {
+   "id": "en-w13-a5-x3",
+   "term": "bring",
+   "translation": "trazer",
+   "example": "If you bring a book back late, you might have to pay.",
+   "exampleTranslation": "Se devolver um livro com atraso, talvez tenha que pagar."
+  }
+ ]
+}

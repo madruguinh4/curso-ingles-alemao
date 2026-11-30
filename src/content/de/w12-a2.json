@@ -1,0 +1,292 @@
+{
+ "id": "de-w12-a2",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Para mim, para você",
+ "objective": "Dizer a quem algo acontece.",
+ "steps": [
+  {
+   "id": "de-w12-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Vou te ajudar.”",
+   "tokens": [
+    "Ich",
+    "werde",
+    "dir",
+    "helfen"
+   ],
+   "answer": "Ich werde dir helfen",
+   "explanation": "Ich werde dir helfen. = Vou te ajudar.",
+   "example": {
+    "text": "Ich werde dir helfen.",
+    "translation": "Vou te ajudar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das Buch gefällt mir.",
+   "translation": "Eu gosto do livro.",
+   "rule": "Gefallen: a coisa agrada a mim.",
+   "avoid": {
+    "wrong": "Ich gefalle das Buch.",
+    "right": "Das Buch gefällt mir."
+   }
+  },
+  {
+   "id": "de-w12-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Das Buch gefällt mir.",
+    "Ich gefalle das Buch."
+   ],
+   "answer": 0,
+   "explanation": "Gefallen: a coisa agrada a mim.",
+   "example": {
+    "text": "Das Buch gefällt mir.",
+    "translation": "Eu gosto do livro."
+   },
+   "more": {
+    "text": "Gefällt dir die Jacke?",
+    "translation": "Você gosta da jaqueta?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich gebe dir meine Nummer.",
+   "translation": "Eu te dou meu número.",
+   "rule": "A quem? mir, dir, ihm, ihr."
+  },
+  {
+   "id": "de-w12-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu te dou meu número.”",
+   "tokens": [
+    "Ich",
+    "gebe",
+    "dir",
+    "meine",
+    "Nummer"
+   ],
+   "answer": "Ich gebe dir meine Nummer",
+   "explanation": "A quem? mir, dir, ihm, ihr.",
+   "example": {
+    "text": "Ich gebe dir meine Nummer.",
+    "translation": "Eu te dou meu número."
+   },
+   "more": {
+    "text": "Gefällt dir die Jacke?",
+    "translation": "Você gosta da jaqueta?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Kannst du ihm helfen?",
+   "translation": "Você pode ajudá-lo?",
+   "rule": "Helfen pede ihm (a ele), não ihn."
+  },
+  {
+   "id": "de-w12-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Kannst du ihm helfen?”?",
+   "options": [
+    "Como ela está?",
+    "Você pode ajudá-lo?",
+    "Os sapatos não me servem."
+   ],
+   "answer": 1,
+   "explanation": "Helfen pede ihm (a ele), não ihn.",
+   "why": [
+    "“Como ela está?” se diz “Wie geht es ihr?”.",
+    "",
+    "“Os sapatos não me servem.” se diz “Die Schuhe passen mir nicht.”."
+   ],
+   "example": {
+    "text": "Kannst du ihm helfen?",
+    "translation": "Você pode ajudá-lo?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wie geht es ihr?",
+   "translation": "Como ela está?",
+   "rule": "A ela = ihr."
+  },
+  {
+   "id": "de-w12-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Como ela está?”",
+   "tokens": [
+    "Wie",
+    "geht",
+    "es",
+    "ihr"
+   ],
+   "answer": "Wie geht es ihr",
+   "explanation": "A ela = ihr.",
+   "example": {
+    "text": "Wie geht es ihr?",
+    "translation": "Como ela está?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Die Schuhe passen mir nicht.",
+   "translation": "Os sapatos não me servem.",
+   "rule": "Passen = servir."
+  },
+  {
+   "id": "de-w12-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Die Schuhe passen mir nicht.”?",
+   "options": [
+    "Eu gosto do livro.",
+    "Eu te dou meu número.",
+    "Os sapatos não me servem."
+   ],
+   "answer": 2,
+   "explanation": "Passen = servir.",
+   "why": [
+    "“Eu gosto do livro.” se diz “Das Buch gefällt mir.”.",
+    "“Eu te dou meu número.” se diz “Ich gebe dir meine Nummer.”.",
+    ""
+   ],
+   "example": {
+    "text": "Die Schuhe passen mir nicht.",
+    "translation": "Os sapatos não me servem."
+   },
+   "more": {
+    "text": "Das Buch gefällt mir.",
+    "translation": "Eu gosto do livro."
+   }
+  },
+  {
+   "id": "de-w12-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wie geht es ___? (Como ela está?)",
+   "answers": [
+    "ihr"
+   ],
+   "explanation": "A ela = ihr.",
+   "example": {
+    "text": "Wie geht es ihr?",
+    "translation": "Como ela está?"
+   }
+  },
+  {
+   "id": "de-w12-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Buch ___ mir. (Eu gosto do livro.)",
+   "answers": [
+    "gefällt"
+   ],
+   "explanation": "Gefallen: a coisa agrada a mim.",
+   "example": {
+    "text": "Das Buch gefällt mir.",
+    "translation": "Eu gosto do livro."
+   },
+   "more": {
+    "text": "Gefällt dir die Jacke?",
+    "translation": "Você gosta da jaqueta?"
+   }
+  },
+  {
+   "id": "de-w12-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Schuhe passen ___ nicht. (Os sapatos não me servem.)",
+   "answers": [
+    "mir"
+   ],
+   "explanation": "Passen = servir.",
+   "example": {
+    "text": "Die Schuhe passen mir nicht.",
+    "translation": "Os sapatos não me servem."
+   },
+   "more": {
+    "text": "Das Buch gefällt mir.",
+    "translation": "Eu gosto do livro."
+   }
+  },
+  {
+   "id": "de-w12-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu te dou meu número.",
+   "instruction": "Escreva em alemão. Use: dir",
+   "answers": [
+    "Ich gebe dir meine Nummer."
+   ],
+   "explanation": "A quem? mir, dir, ihm, ihr.",
+   "example": {
+    "text": "Ich gebe dir meine Nummer.",
+    "translation": "Eu te dou meu número."
+   },
+   "more": {
+    "text": "Gefällt dir die Jacke?",
+    "translation": "Você gosta da jaqueta?"
+   }
+  },
+  {
+   "id": "de-w12-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Kannst du ihm helfen?",
+   "answers": [
+    "Kannst du ihm helfen?"
+   ],
+   "explanation": "Você pode ajudá-lo?",
+   "lang": "de",
+   "example": {
+    "text": "Kannst du ihm helfen?",
+    "translation": "Você pode ajudá-lo?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Gefällt dir die Jacke?",
+     "translation": "Você gosta da jaqueta?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ja, aber sie passt mir nicht.",
+     "translation": "Sim, mas não me serve."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Kann ich dir helfen?",
+     "translation": "Posso te ajudar?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Gern. Gib mir bitte Größe M.",
+     "translation": "Por favor. Me dê o tamanho M."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w12-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 3 coisas usando mir, dir, ihm ou ihr.",
+  "model": "Das Buch gefällt mir. Ich gebe dir meine Nummer. Ich helfe ihm.",
+  "checklist": [
+   "Usei mir",
+   "Usei dir",
+   "Usei ihm ou ihr"
+  ]
+ },
+ "vocabulary": []
+}

@@ -1,0 +1,283 @@
+{
+ "id": "de-w07-a2",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Na loja",
+ "objective": "Comprar roupa.",
+ "steps": [
+  {
+   "id": "de-w07-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Quando o trem parte?”",
+   "tokens": [
+    "Wann",
+    "fährt",
+    "der",
+    "Zug",
+    "ab"
+   ],
+   "answer": "Wann fährt der Zug ab",
+   "explanation": "Wann fährt der Zug ab? = Quando o trem parte?",
+   "example": {
+    "text": "Wann fährt der Zug ab?",
+    "translation": "Quando o trem parte?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Was kostet das Hemd?",
+   "translation": "Quanto custa a camisa?",
+   "rule": "Um só: kostet."
+  },
+  {
+   "id": "de-w07-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Was kostet das Hemd?”?",
+   "options": [
+    "Quanto custa a camisa?",
+    "Quanto custam os sapatos?",
+    "Posso experimentar?"
+   ],
+   "answer": 0,
+   "explanation": "Um só: kostet.",
+   "why": [
+    "",
+    "“Quanto custam os sapatos?” se diz “Was kosten die Schuhe?”.",
+    "“Posso experimentar?” se diz “Kann ich das anprobieren?”."
+   ],
+   "example": {
+    "text": "Was kostet das Hemd?",
+    "translation": "Quanto custa a camisa?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Was kosten die Schuhe?",
+   "translation": "Quanto custam os sapatos?",
+   "rule": "Vários: kosten.",
+   "avoid": {
+    "wrong": "Was kostet die Schuhe?",
+    "right": "Was kosten die Schuhe?"
+   }
+  },
+  {
+   "id": "de-w07-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Was kostet die Schuhe?",
+    "Was kosten die Schuhe?"
+   ],
+   "answer": 1,
+   "explanation": "Vários: kosten.",
+   "example": {
+    "text": "Was kosten die Schuhe?",
+    "translation": "Quanto custam os sapatos?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Kann ich das anprobieren?",
+   "translation": "Posso experimentar?",
+   "rule": "A ação vai inteira para o fim."
+  },
+  {
+   "id": "de-w07-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Kann ich das anprobieren?”?",
+   "options": [
+    "Posso experimentar?",
+    "É grande demais para mim.",
+    "Vou levar a jaqueta azul."
+   ],
+   "answer": 0,
+   "explanation": "A ação vai inteira para o fim.",
+   "why": [
+    "",
+    "“É grande demais para mim.” se diz “Das ist zu groß für mich.”.",
+    "“Vou levar a jaqueta azul.” se diz “Ich nehme die blaue Jacke.”."
+   ],
+   "example": {
+    "text": "Kann ich das anprobieren?",
+    "translation": "Posso experimentar?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist zu groß für mich.",
+   "translation": "É grande demais para mim.",
+   "rule": "Für mich = para mim."
+  },
+  {
+   "id": "de-w07-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É grande demais para mim.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "zu",
+    "groß",
+    "für",
+    "mich"
+   ],
+   "answer": "Das ist zu groß für mich",
+   "explanation": "Für mich = para mim.",
+   "example": {
+    "text": "Das ist zu groß für mich.",
+    "translation": "É grande demais para mim."
+   },
+   "more": {
+    "text": "Sie ist groß.",
+    "translation": "Ela é alta."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich nehme die blaue Jacke.",
+   "translation": "Vou levar a jaqueta azul.",
+   "rule": "Decidir na loja: ich nehme."
+  },
+  {
+   "id": "de-w07-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich nehme die blaue Jacke.”?",
+   "options": [
+    "Vou levar a jaqueta azul.",
+    "Quanto custa a camisa?",
+    "Quanto custam os sapatos?"
+   ],
+   "answer": 0,
+   "explanation": "Decidir na loja: ich nehme.",
+   "why": [
+    "",
+    "“Quanto custa a camisa?” se diz “Was kostet das Hemd?”.",
+    "“Quanto custam os sapatos?” se diz “Was kosten die Schuhe?”."
+   ],
+   "example": {
+    "text": "Ich nehme die blaue Jacke.",
+    "translation": "Vou levar a jaqueta azul."
+   }
+  },
+  {
+   "id": "de-w07-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist zu ___ für mich. (É grande demais para mim.)",
+   "answers": [
+    "groß"
+   ],
+   "explanation": "Für mich = para mim.",
+   "example": {
+    "text": "Das ist zu groß für mich.",
+    "translation": "É grande demais para mim."
+   },
+   "more": {
+    "text": "Sie ist groß.",
+    "translation": "Ela é alta."
+   }
+  },
+  {
+   "id": "de-w07-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Was ___ das Hemd? (Quanto custa a camisa?)",
+   "answers": [
+    "kostet"
+   ],
+   "explanation": "Um só: kostet.",
+   "example": {
+    "text": "Was kostet das Hemd?",
+    "translation": "Quanto custa a camisa?"
+   }
+  },
+  {
+   "id": "de-w07-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ die blaue Jacke. (Vou levar a jaqueta azul.)",
+   "answers": [
+    "nehme"
+   ],
+   "explanation": "Decidir na loja: ich nehme.",
+   "example": {
+    "text": "Ich nehme die blaue Jacke.",
+    "translation": "Vou levar a jaqueta azul."
+   }
+  },
+  {
+   "id": "de-w07-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Quanto custam os sapatos?",
+   "instruction": "Escreva em alemão. Use: kosten",
+   "answers": [
+    "Was kosten die Schuhe?"
+   ],
+   "explanation": "Vários: kosten.",
+   "example": {
+    "text": "Was kosten die Schuhe?",
+    "translation": "Quanto custam os sapatos?"
+   }
+  },
+  {
+   "id": "de-w07-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Das ist nicht für mich.",
+   "answers": [
+    "Das ist nicht für mich."
+   ],
+   "explanation": "Isso não é para mim.",
+   "lang": "de",
+   "example": {
+    "text": "Das ist nicht für mich.",
+    "translation": "Isso não é para mim."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Was kostet das Hemd?",
+     "translation": "Quanto custa a camisa?"
+    },
+    {
+     "speaker": "Mann",
+     "text": "Zwanzig Euro.",
+     "translation": "Vinte euros."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Kann ich das anprobieren?",
+     "translation": "Posso experimentar?"
+    },
+    {
+     "speaker": "Mann",
+     "text": "Natürlich, dort bitte.",
+     "translation": "Claro, ali, por favor."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w07-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Pergunte o preço, peça para experimentar e decida.",
+  "model": "Was kostet das Hemd? Kann ich das anprobieren? Ich nehme das Hemd.",
+  "checklist": [
+   "Perguntei Was kostet",
+   "Pus anprobieren no fim",
+   "Decidi com Ich nehme"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/6626297"
+}

@@ -1,0 +1,306 @@
+{
+ "id": "de-w18-a4",
+ "weekId": "de-w18",
+ "language": "de",
+ "title": "Com quem, de que",
+ "objective": "Dar detalhes mais longos.",
+ "steps": [
+  {
+   "id": "de-w18-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Esta é a mulher que me ajudou.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "die",
+    "Frau",
+    "die",
+    "mir",
+    "geholfen",
+    "hat"
+   ],
+   "answer": "Das ist die Frau die mir geholfen hat",
+   "explanation": "Das ist die Frau, die mir geholfen hat. = Esta é a mulher que me ajudou.",
+   "example": {
+    "text": "Das ist die Frau, die mir geholfen hat.",
+    "translation": "Esta é a mulher que me ajudou."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Der Freund, mit dem ich reise, heißt Leo.",
+   "translation": "O amigo com quem viajo se chama Leo.",
+   "rule": "Depois de mit: dem ou der.",
+   "avoid": {
+    "wrong": "mit den ich reise",
+    "right": "mit dem ich reise"
+   }
+  },
+  {
+   "id": "de-w18-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "mit den ich reise",
+    "mit dem ich reise"
+   ],
+   "answer": 1,
+   "explanation": "Depois de mit: dem ou der.",
+   "example": {
+    "text": "Der Freund, mit dem ich reise, heißt Leo.",
+    "translation": "O amigo com quem viajo se chama Leo."
+   },
+   "more": {
+    "text": "Und der Freund, mit dem du reist?",
+    "translation": "E o amigo com quem você viaja?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Die Stadt, in der ich wohne, ist klein.",
+   "translation": "A cidade em que moro é pequena.",
+   "rule": "In der = em que, com palavra die."
+  },
+  {
+   "id": "de-w18-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A cidade em que moro é pequena.”",
+   "tokens": [
+    "Die",
+    "Stadt",
+    "in",
+    "der",
+    "ich",
+    "wohne",
+    "ist",
+    "klein"
+   ],
+   "answer": "Die Stadt in der ich wohne ist klein",
+   "explanation": "In der = em que, com palavra die.",
+   "example": {
+    "text": "Die Stadt, in der ich wohne, ist klein.",
+    "translation": "A cidade em que moro é pequena."
+   },
+   "more": {
+    "text": "Der Freund, mit dem ich reise, heißt Leo.",
+    "translation": "O amigo com quem viajo se chama Leo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist alles, was ich weiß.",
+   "translation": "Isso é tudo o que sei.",
+   "rule": "Depois de alles e nichts: was."
+  },
+  {
+   "id": "de-w18-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Das ist alles, was ich weiß.”?",
+   "options": [
+    "Isso é tudo o que sei.",
+    "O vilarejo onde ele mora é bonito.",
+    "As pessoas que ajudo são legais."
+   ],
+   "answer": 0,
+   "explanation": "Depois de alles e nichts: was.",
+   "why": [
+    "",
+    "“O vilarejo onde ele mora é bonito.” se diz “Das Dorf, wo er wohnt, ist schön.”.",
+    "“As pessoas que ajudo são legais.” se diz “Die Leute, denen ich helfe, sind nett.”."
+   ],
+   "example": {
+    "text": "Das ist alles, was ich weiß.",
+    "translation": "Isso é tudo o que sei."
+   },
+   "more": {
+    "text": "Was würdest du tun?",
+    "translation": "O que você faria?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das Dorf, wo er wohnt, ist schön.",
+   "translation": "O vilarejo onde ele mora é bonito.",
+   "rule": "Lugar também aceita wo."
+  },
+  {
+   "id": "de-w18-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O vilarejo onde ele mora é bonito.”",
+   "tokens": [
+    "Das",
+    "Dorf",
+    "wo",
+    "er",
+    "wohnt",
+    "ist",
+    "schön"
+   ],
+   "answer": "Das Dorf wo er wohnt ist schön",
+   "explanation": "Lugar também aceita wo.",
+   "example": {
+    "text": "Das Dorf, wo er wohnt, ist schön.",
+    "translation": "O vilarejo onde ele mora é bonito."
+   },
+   "more": {
+    "text": "Wissen Sie, wo der Bahnhof ist?",
+    "translation": "O senhor sabe onde fica a estação?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Die Leute, denen ich helfe, sind nett.",
+   "translation": "As pessoas que ajudo são legais.",
+   "rule": "Helfen pede dem; no plural, denen."
+  },
+  {
+   "id": "de-w18-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Die Leute, denen ich helfe, sind nett.”?",
+   "options": [
+    "O amigo com quem viajo se chama Leo.",
+    "As pessoas que ajudo são legais.",
+    "A cidade em que moro é pequena."
+   ],
+   "answer": 1,
+   "explanation": "Helfen pede dem; no plural, denen.",
+   "why": [
+    "“O amigo com quem viajo se chama Leo.” se diz “Der Freund, mit dem ich reise, heißt Leo.”.",
+    "",
+    "“A cidade em que moro é pequena.” se diz “Die Stadt, in der ich wohne, ist klein.”."
+   ],
+   "example": {
+    "text": "Die Leute, denen ich helfe, sind nett.",
+    "translation": "As pessoas que ajudo são legais."
+   }
+  },
+  {
+   "id": "de-w18-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Dorf, ___ er wohnt, ist schön. (O vilarejo onde ele mora é bonito.)",
+   "answers": [
+    "wo"
+   ],
+   "explanation": "Lugar também aceita wo.",
+   "example": {
+    "text": "Das Dorf, wo er wohnt, ist schön.",
+    "translation": "O vilarejo onde ele mora é bonito."
+   },
+   "more": {
+    "text": "Wissen Sie, wo der Bahnhof ist?",
+    "translation": "O senhor sabe onde fica a estação?"
+   }
+  },
+  {
+   "id": "de-w18-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Freund, mit ___ ich reise, heißt Leo. (O amigo com quem viajo se chama Leo.)",
+   "answers": [
+    "dem"
+   ],
+   "explanation": "Depois de mit: dem ou der.",
+   "example": {
+    "text": "Der Freund, mit dem ich reise, heißt Leo.",
+    "translation": "O amigo com quem viajo se chama Leo."
+   },
+   "more": {
+    "text": "Und der Freund, mit dem du reist?",
+    "translation": "E o amigo com quem você viaja?"
+   }
+  },
+  {
+   "id": "de-w18-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Leute, ___ ich helfe, sind nett. (As pessoas que ajudo são legais.)",
+   "answers": [
+    "denen"
+   ],
+   "explanation": "Helfen pede dem; no plural, denen.",
+   "example": {
+    "text": "Die Leute, denen ich helfe, sind nett.",
+    "translation": "As pessoas que ajudo são legais."
+   }
+  },
+  {
+   "id": "de-w18-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "A cidade em que moro é pequena.",
+   "instruction": "Escreva em alemão. Use: der",
+   "answers": [
+    "Die Stadt, in der ich wohne, ist klein."
+   ],
+   "explanation": "In der = em que, com palavra die.",
+   "example": {
+    "text": "Die Stadt, in der ich wohne, ist klein.",
+    "translation": "A cidade em que moro é pequena."
+   },
+   "more": {
+    "text": "Der Freund, mit dem ich reise, heißt Leo.",
+    "translation": "O amigo com quem viajo se chama Leo."
+   }
+  },
+  {
+   "id": "de-w18-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Das ist alles, was ich weiß.",
+   "answers": [
+    "Das ist alles, was ich weiß."
+   ],
+   "explanation": "Isso é tudo o que sei.",
+   "lang": "de",
+   "example": {
+    "text": "Das ist alles, was ich weiß.",
+    "translation": "Isso é tudo o que sei."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Wie heißt die Stadt, in der du wohnst?",
+     "translation": "Como se chama a cidade em que você mora?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Sie heißt Olinda.",
+     "translation": "Chama-se Olinda."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Und der Freund, mit dem du reist?",
+     "translation": "E o amigo com quem você viaja?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Das ist Leo, der auch dort wohnt.",
+     "translation": "É o Leo, que também mora lá."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w18-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Dê 3 detalhes com mit dem, in der ou was.",
+  "model": "Die Stadt, in der ich wohne, ist klein. Der Freund, mit dem ich reise, heißt Leo. Das ist alles, was ich weiß.",
+  "checklist": [
+   "Usei in der",
+   "Usei mit dem",
+   "Usei was"
+  ]
+ },
+ "vocabulary": []
+}

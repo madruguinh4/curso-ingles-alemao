@@ -1,0 +1,294 @@
+{
+ "id": "en-w07-a5",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Palavras: Não estou bem",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w07-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “A sopa está deliciosa.”",
+   "tokens": [
+    "The",
+    "soup",
+    "is",
+    "delicious"
+   ],
+   "answer": "The soup is delicious",
+   "explanation": "The soup is delicious. = A sopa está deliciosa.",
+   "example": {
+    "text": "The soup is delicious.",
+    "translation": "A sopa está deliciosa."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "headache",
+     "translation": "dor de cabeça"
+    },
+    {
+     "term": "back",
+     "translation": "costas"
+    },
+    {
+     "term": "hurt",
+     "translation": "doer"
+    },
+    {
+     "term": "should",
+     "translation": "deveria"
+    },
+    {
+     "term": "doctor",
+     "translation": "médico(a)"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "headache",
+     "translation": "dor de cabeça"
+    },
+    {
+     "term": "back",
+     "translation": "costas"
+    },
+    {
+     "term": "hurt",
+     "translation": "doer"
+    },
+    {
+     "term": "should",
+     "translation": "deveria"
+    },
+    {
+     "term": "doctor",
+     "translation": "médico(a)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I have a headache.",
+    "translation": "Estou com dor de cabeça."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "cold",
+     "translation": "com frio"
+    },
+    {
+     "term": "help",
+     "translation": "ajudar"
+    },
+    {
+     "term": "me",
+     "translation": "me, mim"
+    },
+    {
+     "term": "hurts",
+     "translation": "dói"
+    },
+    {
+     "term": "see",
+     "translation": "ver"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "cold",
+     "translation": "com frio"
+    },
+    {
+     "term": "help",
+     "translation": "ajudar"
+    },
+    {
+     "term": "me",
+     "translation": "me, mim"
+    },
+    {
+     "term": "hurts",
+     "translation": "dói"
+    },
+    {
+     "term": "see",
+     "translation": "ver"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "My back hurts.",
+    "translation": "Minhas costas doem."
+   }
+  },
+  {
+   "id": "en-w07-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “dor de cabeça”?",
+   "options": [
+    "back",
+    "hurt",
+    "headache"
+   ],
+   "answer": 2,
+   "explanation": "headache = dor de cabeça",
+   "why": [
+    "“back” quer dizer “costas”.",
+    "“hurt” quer dizer “doer”.",
+    ""
+   ],
+   "example": {
+    "text": "I have a headache.",
+    "translation": "Estou com dor de cabeça."
+   }
+  },
+  {
+   "id": "en-w07-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “doer”?",
+   "options": [
+    "should",
+    "doctor",
+    "hurt"
+   ],
+   "answer": 2,
+   "explanation": "hurt = doer",
+   "why": [
+    "“should” quer dizer “deveria”.",
+    "“doctor” quer dizer “médico(a)”.",
+    ""
+   ],
+   "example": {
+    "text": "My back hurts.",
+    "translation": "Minhas costas doem."
+   }
+  },
+  {
+   "id": "en-w07-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “médico(a)”?",
+   "options": [
+    "cold",
+    "help",
+    "doctor"
+   ],
+   "answer": 2,
+   "explanation": "doctor = médico(a)",
+   "why": [
+    "“cold” quer dizer “com frio”.",
+    "“help” quer dizer “ajudar”.",
+    ""
+   ],
+   "example": {
+    "text": "You should see a doctor.",
+    "translation": "Você deveria ir ao médico."
+   }
+  },
+  {
+   "id": "en-w07-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "back",
+   "answers": [
+    "back"
+   ],
+   "explanation": "costas",
+   "lang": "en",
+   "example": {
+    "text": "My back hurts.",
+    "translation": "Minhas costas doem."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w07-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "headache\nback\nhurt\nshould\ndoctor\ncold\nhelp\nme",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w07-a5-v1",
+   "term": "headache",
+   "translation": "dor de cabeça",
+   "example": "I have a headache.",
+   "exampleTranslation": "Estou com dor de cabeça."
+  },
+  {
+   "id": "en-w07-a5-v2",
+   "term": "back",
+   "translation": "costas",
+   "example": "My back hurts.",
+   "exampleTranslation": "Minhas costas doem."
+  },
+  {
+   "id": "en-w07-a5-v3",
+   "term": "hurt",
+   "translation": "doer",
+   "example": "My back hurts.",
+   "exampleTranslation": "Minhas costas doem."
+  },
+  {
+   "id": "en-w07-a5-v4",
+   "term": "should",
+   "translation": "deveria",
+   "example": "You should see a doctor.",
+   "exampleTranslation": "Você deveria ir ao médico."
+  },
+  {
+   "id": "en-w07-a5-v5",
+   "term": "doctor",
+   "translation": "médico(a)",
+   "example": "You should see a doctor.",
+   "exampleTranslation": "Você deveria ir ao médico."
+  },
+  {
+   "id": "en-w07-a5-v6",
+   "term": "cold",
+   "translation": "com frio",
+   "example": "I'm cold.",
+   "exampleTranslation": "Estou com frio."
+  },
+  {
+   "id": "en-w07-a5-v7",
+   "term": "help",
+   "translation": "ajudar",
+   "example": "Can you help me, please?",
+   "exampleTranslation": "Você pode me ajudar, por favor?"
+  },
+  {
+   "id": "en-w07-a5-v8",
+   "term": "me",
+   "translation": "me, mim",
+   "example": "Can you help me, please?",
+   "exampleTranslation": "Você pode me ajudar, por favor?"
+  }
+ ]
+}

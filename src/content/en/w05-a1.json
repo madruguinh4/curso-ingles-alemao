@@ -1,0 +1,286 @@
+{
+ "id": "en-w05-a1",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "Palavras: Pedindo no café",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w05-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Esta é a minha mãe.”",
+   "tokens": [
+    "This",
+    "is",
+    "my",
+    "mother"
+   ],
+   "answer": "This is my mother",
+   "explanation": "This is my mother. = Esta é a minha mãe.",
+   "example": {
+    "text": "This is my mother.",
+    "translation": "Esta é a minha mãe."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "I'd like",
+     "translation": "eu queria"
+    },
+    {
+     "term": "some",
+     "translation": "um pouco de, alguns"
+    },
+    {
+     "term": "would you like",
+     "translation": "você gostaria de"
+    },
+    {
+     "term": "milk",
+     "translation": "leite"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "I'd like",
+     "translation": "eu queria"
+    },
+    {
+     "term": "some",
+     "translation": "um pouco de, alguns"
+    },
+    {
+     "term": "would you like",
+     "translation": "você gostaria de"
+    },
+    {
+     "term": "milk",
+     "translation": "leite"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I'd like a coffee, please.",
+    "translation": "Eu queria um café, por favor."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "sandwich",
+     "translation": "sanduíche"
+    },
+    {
+     "term": "juice",
+     "translation": "suco"
+    },
+    {
+     "term": "orange",
+     "translation": "laranja"
+    },
+    {
+     "term": "that's all",
+     "translation": "é só isso"
+    },
+    {
+     "term": "thank",
+     "translation": "agradecer"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "sandwich",
+     "translation": "sanduíche"
+    },
+    {
+     "term": "juice",
+     "translation": "suco"
+    },
+    {
+     "term": "orange",
+     "translation": "laranja"
+    },
+    {
+     "term": "that's all",
+     "translation": "é só isso"
+    },
+    {
+     "term": "thank",
+     "translation": "agradecer"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "A sandwich and an orange juice, please.",
+    "translation": "Um sanduíche e um suco de laranja, por favor."
+   }
+  },
+  {
+   "id": "en-w05-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “eu queria”?",
+   "options": [
+    "some",
+    "I'd like",
+    "would you like"
+   ],
+   "answer": 1,
+   "explanation": "I'd like = eu queria",
+   "why": [
+    "“some” quer dizer “um pouco de, alguns”.",
+    "",
+    "“would you like” quer dizer “você gostaria de”."
+   ],
+   "example": {
+    "text": "I'd like a coffee, please.",
+    "translation": "Eu queria um café, por favor."
+   }
+  },
+  {
+   "id": "en-w05-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “você gostaria de”?",
+   "options": [
+    "milk",
+    "would you like",
+    "sandwich"
+   ],
+   "answer": 1,
+   "explanation": "would you like = você gostaria de",
+   "why": [
+    "“milk” quer dizer “leite”.",
+    "",
+    "“sandwich” quer dizer “sanduíche”."
+   ],
+   "example": {
+    "text": "Would you like milk?",
+    "translation": "Você gostaria de leite?"
+   }
+  },
+  {
+   "id": "en-w05-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “sanduíche”?",
+   "options": [
+    "juice",
+    "orange",
+    "sandwich"
+   ],
+   "answer": 2,
+   "explanation": "sandwich = sanduíche",
+   "why": [
+    "“juice” quer dizer “suco”.",
+    "“orange” quer dizer “laranja”.",
+    ""
+   ],
+   "example": {
+    "text": "A sandwich and an orange juice, please.",
+    "translation": "Um sanduíche e um suco de laranja, por favor."
+   }
+  },
+  {
+   "id": "en-w05-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "some",
+   "answers": [
+    "some"
+   ],
+   "explanation": "um pouco de, alguns",
+   "lang": "en",
+   "example": {
+    "text": "Can I have some water?",
+    "translation": "Pode me dar um pouco de água?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w05-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "I'd like\nsome\nwould you like\nmilk\nsandwich\njuice\norange\nthat's all",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w05-a1-v1",
+   "term": "I'd like",
+   "translation": "eu queria",
+   "example": "I'd like a coffee, please.",
+   "exampleTranslation": "Eu queria um café, por favor."
+  },
+  {
+   "id": "en-w05-a1-v2",
+   "term": "some",
+   "translation": "um pouco de, alguns",
+   "example": "Can I have some water?",
+   "exampleTranslation": "Pode me dar um pouco de água?"
+  },
+  {
+   "id": "en-w05-a1-v3",
+   "term": "would you like",
+   "translation": "você gostaria de",
+   "example": "Would you like milk?",
+   "exampleTranslation": "Você gostaria de leite?"
+  },
+  {
+   "id": "en-w05-a1-v4",
+   "term": "milk",
+   "translation": "leite",
+   "example": "Would you like milk?",
+   "exampleTranslation": "Você gostaria de leite?"
+  },
+  {
+   "id": "en-w05-a1-v5",
+   "term": "sandwich",
+   "translation": "sanduíche",
+   "example": "A sandwich and an orange juice, please.",
+   "exampleTranslation": "Um sanduíche e um suco de laranja, por favor."
+  },
+  {
+   "id": "en-w05-a1-v6",
+   "term": "juice",
+   "translation": "suco",
+   "example": "A sandwich and an orange juice, please.",
+   "exampleTranslation": "Um sanduíche e um suco de laranja, por favor."
+  },
+  {
+   "id": "en-w05-a1-v7",
+   "term": "orange",
+   "translation": "laranja",
+   "example": "A sandwich and an orange juice, please.",
+   "exampleTranslation": "Um sanduíche e um suco de laranja, por favor."
+  },
+  {
+   "id": "en-w05-a1-v8",
+   "term": "that's all",
+   "translation": "é só isso",
+   "example": "That's all, thank you.",
+   "exampleTranslation": "É só isso, obrigado."
+  }
+ ]
+}

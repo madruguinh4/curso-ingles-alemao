@@ -1,0 +1,300 @@
+{
+ "id": "de-w14-a4",
+ "weekId": "de-w14",
+ "language": "de",
+ "title": "Para quê?",
+ "objective": "Falar de objetivos.",
+ "steps": [
+  {
+   "id": "de-w14-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Não sei se ele vem.”",
+   "tokens": [
+    "Ich",
+    "weiß",
+    "nicht",
+    "ob",
+    "er",
+    "kommt"
+   ],
+   "answer": "Ich weiß nicht ob er kommt",
+   "explanation": "Ich weiß nicht, ob er kommt. = Não sei se ele vem.",
+   "example": {
+    "text": "Ich weiß nicht, ob er kommt.",
+    "translation": "Não sei se ele vem."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich lerne Deutsch, um in Wien zu arbeiten.",
+   "translation": "Aprendo alemão para trabalhar em Viena.",
+   "rule": "Para fazer = um… zu.",
+   "avoid": {
+    "wrong": "für arbeiten in Wien",
+    "right": "um in Wien zu arbeiten"
+   }
+  },
+  {
+   "id": "de-w14-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "für arbeiten in Wien",
+    "um in Wien zu arbeiten"
+   ],
+   "answer": 1,
+   "explanation": "Para fazer = um… zu.",
+   "example": {
+    "text": "Ich lerne Deutsch, um in Wien zu arbeiten.",
+    "translation": "Aprendo alemão para trabalhar em Viena."
+   },
+   "more": {
+    "text": "Er kommt nicht, weil er arbeiten muss.",
+    "translation": "Ele não vem porque tem que trabalhar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie spart, um ein Auto zu kaufen.",
+   "translation": "Ela economiza para comprar um carro.",
+   "rule": "Zu vem colado antes da ação, no fim."
+  },
+  {
+   "id": "de-w14-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela economiza para comprar um carro.”",
+   "tokens": [
+    "Sie",
+    "spart",
+    "um",
+    "ein",
+    "Auto",
+    "zu",
+    "kaufen"
+   ],
+   "answer": "Sie spart um ein Auto zu kaufen",
+   "explanation": "Zu vem colado antes da ação, no fim.",
+   "example": {
+    "text": "Sie spart, um ein Auto zu kaufen.",
+    "translation": "Ela economiza para comprar um carro."
+   },
+   "more": {
+    "text": "Ich gebe dir Geld, damit du kaufen kannst.",
+    "translation": "Te dou dinheiro para que você possa comprar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich rufe an, um einen Tisch zu reservieren.",
+   "translation": "Estou ligando para reservar uma mesa.",
+   "rule": "Verbo que se separa: anrufen."
+  },
+  {
+   "id": "de-w14-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich rufe an, um einen Tisch zu reservieren.”?",
+   "options": [
+    "Estou ligando para reservar uma mesa.",
+    "Te dou dinheiro para que você possa comprar.",
+    "Para que você precisa disso?"
+   ],
+   "answer": 0,
+   "explanation": "Verbo que se separa: anrufen.",
+   "why": [
+    "",
+    "“Te dou dinheiro para que você possa comprar.” se diz “Ich gebe dir Geld, damit du kaufen kannst.”.",
+    "“Para que você precisa disso?” se diz “Wozu brauchst du das?”."
+   ],
+   "example": {
+    "text": "Ich rufe an, um einen Tisch zu reservieren.",
+    "translation": "Estou ligando para reservar uma mesa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich gebe dir Geld, damit du kaufen kannst.",
+   "translation": "Te dou dinheiro para que você possa comprar.",
+   "rule": "Pessoas diferentes: damit."
+  },
+  {
+   "id": "de-w14-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Te dou dinheiro para que você possa comprar.”",
+   "tokens": [
+    "Ich",
+    "gebe",
+    "dir",
+    "Geld",
+    "damit",
+    "du",
+    "kaufen",
+    "kannst"
+   ],
+   "answer": "Ich gebe dir Geld damit du kaufen kannst",
+   "explanation": "Pessoas diferentes: damit.",
+   "example": {
+    "text": "Ich gebe dir Geld, damit du kaufen kannst.",
+    "translation": "Te dou dinheiro para que você possa comprar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wozu brauchst du das?",
+   "translation": "Para que você precisa disso?",
+   "rule": "Wozu = para quê."
+  },
+  {
+   "id": "de-w14-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wozu brauchst du das?”?",
+   "options": [
+    "Para que você precisa disso?",
+    "Aprendo alemão para trabalhar em Viena.",
+    "Ela economiza para comprar um carro."
+   ],
+   "answer": 0,
+   "explanation": "Wozu = para quê.",
+   "why": [
+    "",
+    "“Aprendo alemão para trabalhar em Viena.” se diz “Ich lerne Deutsch, um in Wien zu arbeiten.”.",
+    "“Ela economiza para comprar um carro.” se diz “Sie spart, um ein Auto zu kaufen.”."
+   ],
+   "example": {
+    "text": "Wozu brauchst du das?",
+    "translation": "Para que você precisa disso?"
+   },
+   "more": {
+    "text": "Wozu lernst du Deutsch?",
+    "translation": "Para que você aprende alemão?"
+   }
+  },
+  {
+   "id": "de-w14-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich gebe dir Geld, ___ du kaufen kannst. (Te dou dinheiro para que você possa comprar.)",
+   "answers": [
+    "damit"
+   ],
+   "explanation": "Pessoas diferentes: damit.",
+   "example": {
+    "text": "Ich gebe dir Geld, damit du kaufen kannst.",
+    "translation": "Te dou dinheiro para que você possa comprar."
+   }
+  },
+  {
+   "id": "de-w14-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich lerne Deutsch, um in Wien zu ___. (Aprendo alemão para trabalhar em Viena.)",
+   "answers": [
+    "arbeiten"
+   ],
+   "explanation": "Para fazer = um… zu.",
+   "example": {
+    "text": "Ich lerne Deutsch, um in Wien zu arbeiten.",
+    "translation": "Aprendo alemão para trabalhar em Viena."
+   },
+   "more": {
+    "text": "Er kommt nicht, weil er arbeiten muss.",
+    "translation": "Ele não vem porque tem que trabalhar."
+   }
+  },
+  {
+   "id": "de-w14-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ brauchst du das? (Para que você precisa disso?)",
+   "answers": [
+    "Wozu"
+   ],
+   "explanation": "Wozu = para quê.",
+   "example": {
+    "text": "Wozu brauchst du das?",
+    "translation": "Para que você precisa disso?"
+   },
+   "more": {
+    "text": "Wozu lernst du Deutsch?",
+    "translation": "Para que você aprende alemão?"
+   }
+  },
+  {
+   "id": "de-w14-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela economiza para comprar um carro.",
+   "instruction": "Escreva em alemão. Use: kaufen",
+   "answers": [
+    "Sie spart, um ein Auto zu kaufen."
+   ],
+   "explanation": "Zu vem colado antes da ação, no fim.",
+   "example": {
+    "text": "Sie spart, um ein Auto zu kaufen.",
+    "translation": "Ela economiza para comprar um carro."
+   },
+   "more": {
+    "text": "Ich gebe dir Geld, damit du kaufen kannst.",
+    "translation": "Te dou dinheiro para que você possa comprar."
+   }
+  },
+  {
+   "id": "de-w14-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich rufe an, um einen Tisch zu reservieren.",
+   "answers": [
+    "Ich rufe an, um einen Tisch zu reservieren."
+   ],
+   "explanation": "Estou ligando para reservar uma mesa.",
+   "lang": "de",
+   "example": {
+    "text": "Ich rufe an, um einen Tisch zu reservieren.",
+    "translation": "Estou ligando para reservar uma mesa."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Wozu lernst du Deutsch?",
+     "translation": "Para que você aprende alemão?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Um in Berlin zu studieren.",
+     "translation": "Para estudar em Berlim."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Und wozu sparst du?",
+     "translation": "E para que economiza?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Um die Wohnung zu bezahlen!",
+     "translation": "Para pagar o apartamento!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w14-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 3 objetivos seus com um… zu.",
+  "model": "Ich lerne Deutsch, um in Wien zu arbeiten. Ich spare, um ein Auto zu kaufen. Ich rufe an, um einen Tisch zu reservieren.",
+  "checklist": [
+   "Usei um… zu",
+   "Pus a ação no fim",
+   "Falei 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

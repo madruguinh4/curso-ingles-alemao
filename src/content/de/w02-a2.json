@@ -1,0 +1,292 @@
+{
+ "id": "de-w02-a2",
+ "weekId": "de-w02",
+ "language": "de",
+ "title": "Quantos anos?",
+ "objective": "Perguntar e dizer a idade.",
+ "steps": [
+  {
+   "id": "de-w02-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Como vai o senhor?”",
+   "tokens": [
+    "Wie",
+    "geht",
+    "es",
+    "Ihnen"
+   ],
+   "answer": "Wie geht es Ihnen",
+   "explanation": "Wie geht es Ihnen? = Como vai o senhor?",
+   "example": {
+    "text": "Wie geht es Ihnen?",
+    "translation": "Como vai o senhor?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wie alt bist du?",
+   "translation": "Quantos anos você tem?",
+   "rule": "Idade se pergunta com alt (velho)."
+  },
+  {
+   "id": "de-w02-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wie alt bist du?”?",
+   "options": [
+    "Eu tenho vinte anos.",
+    "Ela tem trinta anos.",
+    "Quantos anos você tem?"
+   ],
+   "answer": 2,
+   "explanation": "Idade se pergunta com alt (velho).",
+   "why": [
+    "“Eu tenho vinte anos.” se diz “Ich bin zwanzig Jahre alt.”.",
+    "“Ela tem trinta anos.” se diz “Sie ist dreißig.”.",
+    ""
+   ],
+   "example": {
+    "text": "Wie alt bist du?",
+    "translation": "Quantos anos você tem?"
+   },
+   "more": {
+    "text": "Ich bin zwanzig Jahre alt.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich bin zwanzig Jahre alt.",
+   "translation": "Eu tenho vinte anos.",
+   "rule": "Idade usa bin, não habe.",
+   "avoid": {
+    "wrong": "Ich habe zwanzig Jahre.",
+    "right": "Ich bin zwanzig Jahre alt."
+   }
+  },
+  {
+   "id": "de-w02-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich bin zwanzig Jahre alt.",
+    "Ich habe zwanzig Jahre."
+   ],
+   "answer": 0,
+   "explanation": "Idade usa bin, não habe.",
+   "example": {
+    "text": "Ich bin zwanzig Jahre alt.",
+    "translation": "Eu tenho vinte anos."
+   },
+   "more": {
+    "text": "Ich bin zwanzig. Und du?",
+    "translation": "Tenho vinte. E você?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie ist dreißig.",
+   "translation": "Ela tem trinta anos.",
+   "rule": "Com er e sie (ela), use ist."
+  },
+  {
+   "id": "de-w02-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Sie ist dreißig.”?",
+   "options": [
+    "Ele só tem dez anos.",
+    "Meu irmão tem dezoito anos.",
+    "Ela tem trinta anos."
+   ],
+   "answer": 2,
+   "explanation": "Com er e sie (ela), use ist.",
+   "why": [
+    "“Ele só tem dez anos.” se diz “Er ist erst zehn.”.",
+    "“Meu irmão tem dezoito anos.” se diz “Mein Bruder ist achtzehn.”.",
+    ""
+   ],
+   "example": {
+    "text": "Sie ist dreißig.",
+    "translation": "Ela tem trinta anos."
+   },
+   "more": {
+    "text": "Er ist erst zehn.",
+    "translation": "Ele só tem dez anos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er ist erst zehn.",
+   "translation": "Ele só tem dez anos.",
+   "rule": "Erst = só, ainda."
+  },
+  {
+   "id": "de-w02-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele só tem dez anos.”",
+   "tokens": [
+    "Er",
+    "ist",
+    "erst",
+    "zehn"
+   ],
+   "answer": "Er ist erst zehn",
+   "explanation": "Erst = só, ainda.",
+   "example": {
+    "text": "Er ist erst zehn.",
+    "translation": "Ele só tem dez anos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Mein Bruder ist achtzehn.",
+   "translation": "Meu irmão tem dezoito anos.",
+   "rule": "De 13 a 19, o número termina em -zehn."
+  },
+  {
+   "id": "de-w02-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Mein Bruder ist achtzehn.”?",
+   "options": [
+    "Meu irmão tem dezoito anos.",
+    "Quantos anos você tem?",
+    "Eu tenho vinte anos."
+   ],
+   "answer": 0,
+   "explanation": "De 13 a 19, o número termina em -zehn.",
+   "why": [
+    "",
+    "“Quantos anos você tem?” se diz “Wie alt bist du?”.",
+    "“Eu tenho vinte anos.” se diz “Ich bin zwanzig Jahre alt.”."
+   ],
+   "example": {
+    "text": "Mein Bruder ist achtzehn.",
+    "translation": "Meu irmão tem dezoito anos."
+   }
+  },
+  {
+   "id": "de-w02-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er ist ___ zehn. (Ele só tem dez anos.)",
+   "answers": [
+    "erst"
+   ],
+   "explanation": "Erst = só, ainda.",
+   "example": {
+    "text": "Er ist erst zehn.",
+    "translation": "Ele só tem dez anos."
+   }
+  },
+  {
+   "id": "de-w02-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wie ___ bist du? (Quantos anos você tem?)",
+   "answers": [
+    "alt"
+   ],
+   "explanation": "Idade se pergunta com alt (velho).",
+   "example": {
+    "text": "Wie alt bist du?",
+    "translation": "Quantos anos você tem?"
+   },
+   "more": {
+    "text": "Ich bin zwanzig Jahre alt.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "id": "de-w02-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein Bruder ist ___. (Meu irmão tem dezoito anos.)",
+   "answers": [
+    "achtzehn"
+   ],
+   "explanation": "De 13 a 19, o número termina em -zehn.",
+   "example": {
+    "text": "Mein Bruder ist achtzehn.",
+    "translation": "Meu irmão tem dezoito anos."
+   }
+  },
+  {
+   "id": "de-w02-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu tenho vinte anos.",
+   "instruction": "Escreva em alemão. Use: bin",
+   "answers": [
+    "Ich bin zwanzig Jahre alt."
+   ],
+   "explanation": "Idade usa bin, não habe.",
+   "example": {
+    "text": "Ich bin zwanzig Jahre alt.",
+    "translation": "Eu tenho vinte anos."
+   },
+   "more": {
+    "text": "Ich bin zwanzig. Und du?",
+    "translation": "Tenho vinte. E você?"
+   }
+  },
+  {
+   "id": "de-w02-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Er ist mein Bruder.",
+   "answers": [
+    "Er ist mein Bruder."
+   ],
+   "explanation": "Ele é meu irmão.",
+   "lang": "de",
+   "example": {
+    "text": "Er ist mein Bruder.",
+    "translation": "Ele é meu irmão."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Wie alt bist du, Ana?",
+     "translation": "Quantos anos você tem, Ana?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ich bin zwanzig. Und du?",
+     "translation": "Tenho vinte. E você?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ich bin dreißig.",
+     "translation": "Tenho trinta."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Mein Bruder ist auch dreißig!",
+     "translation": "Meu irmão também tem trinta!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w02-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga a sua idade e a de alguém da família.",
+  "model": "Ich bin dreißig Jahre alt. Mein Bruder ist achtzehn.",
+  "checklist": [
+   "Usei bin para a minha idade",
+   "Usei ist para a outra pessoa",
+   "Disse os números em alemão"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/341507"
+}

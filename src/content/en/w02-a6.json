@@ -1,0 +1,300 @@
+{
+ "id": "en-w02-a6",
+ "weekId": "en-w02",
+ "language": "en",
+ "title": "Qual é o seu número?",
+ "objective": "Trocar telefone e e-mail.",
+ "steps": [
+  {
+   "id": "en-w02-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu sou professora.”",
+   "tokens": [
+    "I'm",
+    "a",
+    "teacher"
+   ],
+   "answer": "I'm a teacher",
+   "explanation": "I'm a teacher. = Eu sou professora.",
+   "example": {
+    "text": "I'm a teacher.",
+    "translation": "Eu sou professora."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "What's your phone number?",
+   "translation": "Qual é o número do seu telefone?",
+   "rule": "What's = qual é."
+  },
+  {
+   "id": "en-w02-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “What's your phone number?”?",
+   "options": [
+    "Meu número é cinco, dois, nove.",
+    "Qual é o número do seu telefone?",
+    "Qual é o seu endereço de e-mail?"
+   ],
+   "answer": 1,
+   "explanation": "What's = qual é.",
+   "why": [
+    "“Meu número é cinco, dois, nove.” se diz “My number is five, two, nine.”.",
+    "",
+    "“Qual é o seu endereço de e-mail?” se diz “What's your email address?”."
+   ],
+   "example": {
+    "text": "What's your phone number?",
+    "translation": "Qual é o número do seu telefone?"
+   },
+   "more": {
+    "text": "My number is five, two, nine.",
+    "translation": "Meu número é cinco, dois, nove."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "My number is five, two, nine.",
+   "translation": "Meu número é cinco, dois, nove.",
+   "rule": "My = meu, minha.",
+   "avoid": {
+    "wrong": "Mine number",
+    "right": "My number"
+   }
+  },
+  {
+   "id": "en-w02-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "My number",
+    "Mine number"
+   ],
+   "answer": 0,
+   "explanation": "My = meu, minha.",
+   "example": {
+    "text": "My number is five, two, nine.",
+    "translation": "Meu número é cinco, dois, nove."
+   },
+   "more": {
+    "text": "My brother is eighteen.",
+    "translation": "Meu irmão tem dezoito anos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "What's your email address?",
+   "translation": "Qual é o seu endereço de e-mail?",
+   "rule": "Your = seu, sua."
+  },
+  {
+   "id": "en-w02-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “What's your email address?”?",
+   "options": [
+    "Você pode repetir isso, por favor?",
+    "Qual é o seu endereço de e-mail?",
+    "Por favor, me ligue amanhã."
+   ],
+   "answer": 1,
+   "explanation": "Your = seu, sua.",
+   "why": [
+    "“Você pode repetir isso, por favor?” se diz “Can you repeat that, please?”.",
+    "",
+    "“Por favor, me ligue amanhã.” se diz “Please call me tomorrow.”."
+   ],
+   "example": {
+    "text": "What's your email address?",
+    "translation": "Qual é o seu endereço de e-mail?"
+   },
+   "more": {
+    "text": "What's your phone number?",
+    "translation": "Qual é o número do seu telefone?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Can you repeat that, please?",
+   "translation": "Você pode repetir isso, por favor?",
+   "rule": "Can you…? pede um favor."
+  },
+  {
+   "id": "en-w02-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode repetir isso, por favor?”",
+   "tokens": [
+    "Can",
+    "you",
+    "repeat",
+    "that",
+    "please"
+   ],
+   "answer": "Can you repeat that please",
+   "explanation": "Can you…? pede um favor.",
+   "example": {
+    "text": "Can you repeat that, please?",
+    "translation": "Você pode repetir isso, por favor?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Please call me tomorrow.",
+   "translation": "Por favor, me ligue amanhã.",
+   "rule": "Please = por favor."
+  },
+  {
+   "id": "en-w02-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Please call me tomorrow.”?",
+   "options": [
+    "Qual é o número do seu telefone?",
+    "Por favor, me ligue amanhã.",
+    "Meu número é cinco, dois, nove."
+   ],
+   "answer": 1,
+   "explanation": "Please = por favor.",
+   "why": [
+    "“Qual é o número do seu telefone?” se diz “What's your phone number?”.",
+    "",
+    "“Meu número é cinco, dois, nove.” se diz “My number is five, two, nine.”."
+   ],
+   "example": {
+    "text": "Please call me tomorrow.",
+    "translation": "Por favor, me ligue amanhã."
+   },
+   "more": {
+    "text": "Can you repeat that, please?",
+    "translation": "Você pode repetir isso, por favor?"
+   }
+  },
+  {
+   "id": "en-w02-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Can you ___ that, please? (Você pode repetir isso, por favor?)",
+   "answers": [
+    "repeat"
+   ],
+   "explanation": "Can you…? pede um favor.",
+   "example": {
+    "text": "Can you repeat that, please?",
+    "translation": "Você pode repetir isso, por favor?"
+   }
+  },
+  {
+   "id": "en-w02-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What's your phone ___? (Qual é o número do seu telefone?)",
+   "answers": [
+    "number"
+   ],
+   "explanation": "What's = qual é.",
+   "example": {
+    "text": "What's your phone number?",
+    "translation": "Qual é o número do seu telefone?"
+   },
+   "more": {
+    "text": "My number is five, two, nine.",
+    "translation": "Meu número é cinco, dois, nove."
+   }
+  },
+  {
+   "id": "en-w02-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ call me tomorrow. (Por favor, me ligue amanhã.)",
+   "answers": [
+    "Please"
+   ],
+   "explanation": "Please = por favor.",
+   "example": {
+    "text": "Please call me tomorrow.",
+    "translation": "Por favor, me ligue amanhã."
+   },
+   "more": {
+    "text": "Can you repeat that, please?",
+    "translation": "Você pode repetir isso, por favor?"
+   }
+  },
+  {
+   "id": "en-w02-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Meu número é cinco, dois, nove.",
+   "instruction": "Escreva em inglês. Use: My",
+   "answers": [
+    "My number is five, two, nine."
+   ],
+   "explanation": "My = meu, minha.",
+   "example": {
+    "text": "My number is five, two, nine.",
+    "translation": "Meu número é cinco, dois, nove."
+   },
+   "more": {
+    "text": "My brother is eighteen.",
+    "translation": "Meu irmão tem dezoito anos."
+   }
+  },
+  {
+   "id": "en-w02-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Is he your teacher?",
+   "answers": [
+    "Is he your teacher?"
+   ],
+   "explanation": "Ele é seu professor?",
+   "lang": "en",
+   "example": {
+    "text": "Is he your teacher?",
+    "translation": "Ele é seu professor?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "What's your phone number?",
+     "translation": "Qual é o seu telefone?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "It's five, two, nine, four.",
+     "translation": "É cinco, dois, nove, quatro."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Can you repeat that, please?",
+     "translation": "Pode repetir, por favor?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Sure! Five, two, nine, four.",
+     "translation": "Claro! Cinco, dois, nove, quatro."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w02-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga um número de telefone inventado e peça para repetirem outro.",
+  "model": "My number is five, two, nine, four. Can you repeat that, please?",
+  "checklist": [
+   "Disse My number is",
+   "Disse os números um a um",
+   "Usei please"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/282885"
+}

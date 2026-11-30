@@ -1,0 +1,301 @@
+{
+ "id": "de-w17-a2",
+ "weekId": "de-w17",
+ "language": "de",
+ "title": "É feito",
+ "objective": "Falar do que é feito.",
+ "steps": [
+  {
+   "id": "de-w17-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Se eu soubesse disso!”",
+   "tokens": [
+    "Wenn",
+    "ich",
+    "das",
+    "gewusst",
+    "hätte"
+   ],
+   "answer": "Wenn ich das gewusst hätte",
+   "explanation": "Wenn ich das gewusst hätte! = Se eu soubesse disso!",
+   "example": {
+    "text": "Wenn ich das gewusst hätte!",
+    "translation": "Se eu soubesse disso!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Hier wird Deutsch gesprochen.",
+   "translation": "Aqui se fala alemão.",
+   "rule": "É feito = wird + ação no fim."
+  },
+  {
+   "id": "de-w17-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Hier wird Deutsch gesprochen.”?",
+   "options": [
+    "Os carros são feitos em Wolfsburg.",
+    "Queijo é feito de leite.",
+    "Aqui se fala alemão."
+   ],
+   "answer": 2,
+   "explanation": "É feito = wird + ação no fim.",
+   "why": [
+    "“Os carros são feitos em Wolfsburg.” se diz “Die Autos werden in Wolfsburg gebaut.”.",
+    "“Queijo é feito de leite.” se diz “Käse wird aus Milch gemacht.”.",
+    ""
+   ],
+   "example": {
+    "text": "Hier wird Deutsch gesprochen.",
+    "translation": "Aqui se fala alemão."
+   },
+   "more": {
+    "text": "Käse wird aus Milch gemacht.",
+    "translation": "Queijo é feito de leite."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Die Autos werden in Wolfsburg gebaut.",
+   "translation": "Os carros são feitos em Wolfsburg.",
+   "rule": "Vários: werden.",
+   "avoid": {
+    "wrong": "Die Autos wird gebaut.",
+    "right": "Die Autos werden gebaut."
+   }
+  },
+  {
+   "id": "de-w17-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Die Autos wird gebaut.",
+    "Die Autos werden gebaut."
+   ],
+   "answer": 1,
+   "explanation": "Vários: werden.",
+   "example": {
+    "text": "Die Autos werden in Wolfsburg gebaut.",
+    "translation": "Os carros são feitos em Wolfsburg."
+   },
+   "more": {
+    "text": "Sie werden bald heiraten.",
+    "translation": "Eles vão se casar em breve."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Käse wird aus Milch gemacht.",
+   "translation": "Queijo é feito de leite.",
+   "rule": "Feito de = aus."
+  },
+  {
+   "id": "de-w17-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Käse wird aus Milch gemacht.”?",
+   "options": [
+    "O pacote será entregue amanhã.",
+    "Como se escreve isso?",
+    "Queijo é feito de leite."
+   ],
+   "answer": 2,
+   "explanation": "Feito de = aus.",
+   "why": [
+    "“O pacote será entregue amanhã.” se diz “Das Paket wird morgen geliefert.”.",
+    "“Como se escreve isso?” se diz “Wie wird das geschrieben?”.",
+    ""
+   ],
+   "example": {
+    "text": "Käse wird aus Milch gemacht.",
+    "translation": "Queijo é feito de leite."
+   },
+   "more": {
+    "text": "Wo wird dieser Käse gemacht?",
+    "translation": "Onde este queijo é feito?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das Paket wird morgen geliefert.",
+   "translation": "O pacote será entregue amanhã.",
+   "rule": "Com morgen, vale para o futuro."
+  },
+  {
+   "id": "de-w17-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O pacote será entregue amanhã.”",
+   "tokens": [
+    "Das",
+    "Paket",
+    "wird",
+    "morgen",
+    "geliefert"
+   ],
+   "answer": "Das Paket wird morgen geliefert",
+   "explanation": "Com morgen, vale para o futuro.",
+   "example": {
+    "text": "Das Paket wird morgen geliefert.",
+    "translation": "O pacote será entregue amanhã."
+   },
+   "more": {
+    "text": "Und wird er auch nach Brasilien geliefert?",
+    "translation": "E é entregue no Brasil também?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wie wird das geschrieben?",
+   "translation": "Como se escreve isso?",
+   "rule": "Pergunta com wie wird…"
+  },
+  {
+   "id": "de-w17-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wie wird das geschrieben?”?",
+   "options": [
+    "Aqui se fala alemão.",
+    "Os carros são feitos em Wolfsburg.",
+    "Como se escreve isso?"
+   ],
+   "answer": 2,
+   "explanation": "Pergunta com wie wird…",
+   "why": [
+    "“Aqui se fala alemão.” se diz “Hier wird Deutsch gesprochen.”.",
+    "“Os carros são feitos em Wolfsburg.” se diz “Die Autos werden in Wolfsburg gebaut.”.",
+    ""
+   ],
+   "example": {
+    "text": "Wie wird das geschrieben?",
+    "translation": "Como se escreve isso?"
+   }
+  },
+  {
+   "id": "de-w17-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Paket wird morgen ___. (O pacote será entregue amanhã.)",
+   "answers": [
+    "geliefert"
+   ],
+   "explanation": "Com morgen, vale para o futuro.",
+   "example": {
+    "text": "Das Paket wird morgen geliefert.",
+    "translation": "O pacote será entregue amanhã."
+   },
+   "more": {
+    "text": "Und wird er auch nach Brasilien geliefert?",
+    "translation": "E é entregue no Brasil também?"
+   }
+  },
+  {
+   "id": "de-w17-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Hier ___ Deutsch gesprochen. (Aqui se fala alemão.)",
+   "answers": [
+    "wird"
+   ],
+   "explanation": "É feito = wird + ação no fim.",
+   "example": {
+    "text": "Hier wird Deutsch gesprochen.",
+    "translation": "Aqui se fala alemão."
+   },
+   "more": {
+    "text": "Käse wird aus Milch gemacht.",
+    "translation": "Queijo é feito de leite."
+   }
+  },
+  {
+   "id": "de-w17-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wie wird das ___? (Como se escreve isso?)",
+   "answers": [
+    "geschrieben"
+   ],
+   "explanation": "Pergunta com wie wird…",
+   "example": {
+    "text": "Wie wird das geschrieben?",
+    "translation": "Como se escreve isso?"
+   }
+  },
+  {
+   "id": "de-w17-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Os carros são feitos em Wolfsburg.",
+   "instruction": "Escreva em alemão. Use: werden",
+   "answers": [
+    "Die Autos werden in Wolfsburg gebaut."
+   ],
+   "explanation": "Vários: werden.",
+   "example": {
+    "text": "Die Autos werden in Wolfsburg gebaut.",
+    "translation": "Os carros são feitos em Wolfsburg."
+   },
+   "more": {
+    "text": "Sie werden bald heiraten.",
+    "translation": "Eles vão se casar em breve."
+   }
+  },
+  {
+   "id": "de-w17-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Käse wird aus Milch gemacht.",
+   "answers": [
+    "Käse wird aus Milch gemacht."
+   ],
+   "explanation": "Queijo é feito de leite.",
+   "lang": "de",
+   "example": {
+    "text": "Käse wird aus Milch gemacht.",
+    "translation": "Queijo é feito de leite."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Wo wird dieser Käse gemacht?",
+     "translation": "Onde este queijo é feito?"
+    },
+    {
+     "speaker": "Mann",
+     "text": "In der Schweiz.",
+     "translation": "Na Suíça."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Und wird er auch nach Brasilien geliefert?",
+     "translation": "E é entregue no Brasil também?"
+    },
+    {
+     "speaker": "Mann",
+     "text": "Leider noch nicht.",
+     "translation": "Infelizmente ainda não."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w17-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Explique 3 produtos da sua região.",
+  "model": "Hier wird Kaffee gemacht. Die Schuhe werden hier verkauft. Käse wird aus Milch gemacht.",
+  "checklist": [
+   "Usei wird",
+   "Usei werden",
+   "Pus a ação no fim"
+  ]
+ },
+ "vocabulary": []
+}

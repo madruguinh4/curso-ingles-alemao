@@ -1,0 +1,319 @@
+{
+ "id": "en-w09-a6",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "Antes era assim",
+ "objective": "Falar de hábitos antigos.",
+ "steps": [
+  {
+   "id": "en-w09-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eles estavam esperando o ônibus.”",
+   "tokens": [
+    "They",
+    "were",
+    "waiting",
+    "for",
+    "the",
+    "bus"
+   ],
+   "answer": "They were waiting for the bus",
+   "explanation": "They were waiting for the bus. = Eles estavam esperando o ônibus.",
+   "example": {
+    "text": "They were waiting for the bus.",
+    "translation": "Eles estavam esperando o ônibus."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I used to live in a village.",
+   "translation": "Eu morava em um vilarejo.",
+   "rule": "Hábito que acabou: used to."
+  },
+  {
+   "id": "en-w09-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I used to live in a village.”?",
+   "options": [
+    "Ela fumava.",
+    "Nós não tínhamos carro.",
+    "Eu morava em um vilarejo."
+   ],
+   "answer": 2,
+   "explanation": "Hábito que acabou: used to.",
+   "why": [
+    "“Ela fumava.” se diz “She used to smoke.”.",
+    "“Nós não tínhamos carro.” se diz “We didn't use to have a car.”.",
+    ""
+   ],
+   "example": {
+    "text": "I used to live in a village.",
+    "translation": "Eu morava em um vilarejo."
+   },
+   "more": {
+    "text": "She used to smoke.",
+    "translation": "Ela fumava."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She used to smoke.",
+   "translation": "Ela fumava.",
+   "rule": "Depois de used to, a ação fica normal.",
+   "avoid": {
+    "wrong": "She used to smoking.",
+    "right": "She used to smoke."
+   }
+  },
+  {
+   "id": "en-w09-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "She used to smoking.",
+    "She used to smoke."
+   ],
+   "answer": 1,
+   "explanation": "Depois de used to, a ação fica normal.",
+   "example": {
+    "text": "She used to smoke.",
+    "translation": "Ela fumava."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We didn't use to have a car.",
+   "translation": "Nós não tínhamos carro.",
+   "rule": "Com didn't, use perde o d."
+  },
+  {
+   "id": "en-w09-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “We didn't use to have a car.”?",
+   "options": [
+    "Você brincava aqui?",
+    "A vida é diferente agora.",
+    "Nós não tínhamos carro."
+   ],
+   "answer": 2,
+   "explanation": "Com didn't, use perde o d.",
+   "why": [
+    "“Você brincava aqui?” se diz “Did you use to play here?”.",
+    "“A vida é diferente agora.” se diz “Life is different now.”.",
+    ""
+   ],
+   "example": {
+    "text": "We didn't use to have a car.",
+    "translation": "Nós não tínhamos carro."
+   },
+   "more": {
+    "text": "Did you use to play here?",
+    "translation": "Você brincava aqui?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Did you use to play here?",
+   "translation": "Você brincava aqui?",
+   "rule": "Pergunta com did."
+  },
+  {
+   "id": "en-w09-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você brincava aqui?”",
+   "tokens": [
+    "Did",
+    "you",
+    "use",
+    "to",
+    "play",
+    "here"
+   ],
+   "answer": "Did you use to play here",
+   "explanation": "Pergunta com did.",
+   "example": {
+    "text": "Did you use to play here?",
+    "translation": "Você brincava aqui?"
+   },
+   "more": {
+    "text": "When did you arrive?",
+    "translation": "Quando você chegou?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Life is different now.",
+   "translation": "A vida é diferente agora.",
+   "rule": "Now = agora."
+  },
+  {
+   "id": "en-w09-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Life is different now.”?",
+   "options": [
+    "Eu morava em um vilarejo.",
+    "Ela fumava.",
+    "A vida é diferente agora."
+   ],
+   "answer": 2,
+   "explanation": "Now = agora.",
+   "why": [
+    "“Eu morava em um vilarejo.” se diz “I used to live in a village.”.",
+    "“Ela fumava.” se diz “She used to smoke.”.",
+    ""
+   ],
+   "example": {
+    "text": "Life is different now.",
+    "translation": "A vida é diferente agora."
+   }
+  },
+  {
+   "id": "en-w09-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ you use to play here? (Você brincava aqui?)",
+   "answers": [
+    "Did"
+   ],
+   "explanation": "Pergunta com did.",
+   "example": {
+    "text": "Did you use to play here?",
+    "translation": "Você brincava aqui?"
+   },
+   "more": {
+    "text": "When did you arrive?",
+    "translation": "Quando você chegou?"
+   }
+  },
+  {
+   "id": "en-w09-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ to live in a village. (Eu morava em um vilarejo.)",
+   "answers": [
+    "used"
+   ],
+   "explanation": "Hábito que acabou: used to.",
+   "example": {
+    "text": "I used to live in a village.",
+    "translation": "Eu morava em um vilarejo."
+   },
+   "more": {
+    "text": "She used to smoke.",
+    "translation": "Ela fumava."
+   }
+  },
+  {
+   "id": "en-w09-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Life is ___ now. (A vida é diferente agora.)",
+   "answers": [
+    "different"
+   ],
+   "explanation": "Now = agora.",
+   "example": {
+    "text": "Life is different now.",
+    "translation": "A vida é diferente agora."
+   }
+  },
+  {
+   "id": "en-w09-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela fumava.",
+   "instruction": "Escreva em inglês. Use: smoke",
+   "answers": [
+    "She used to smoke."
+   ],
+   "explanation": "Depois de used to, a ação fica normal.",
+   "example": {
+    "text": "She used to smoke.",
+    "translation": "Ela fumava."
+   }
+  },
+  {
+   "id": "en-w09-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "We didn't use to have a car.",
+   "answers": [
+    "We didn't use to have a car.",
+    "We did not use to have a car."
+   ],
+   "explanation": "Nós não tínhamos carro.",
+   "lang": "en",
+   "example": {
+    "text": "We didn't use to have a car.",
+    "translation": "Nós não tínhamos carro."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "My old street",
+   "sentences": [
+    {
+     "text": "When I was a child, I lived in a small village.",
+     "translation": "Quando eu era criança, morava em um vilarejo pequeno."
+    },
+    {
+     "text": "We used to play in the street every afternoon.",
+     "translation": "Brincávamos na rua toda tarde."
+    },
+    {
+     "text": "Nobody had a computer.",
+     "translation": "Ninguém tinha computador."
+    },
+    {
+     "text": "Now my village is different.",
+     "translation": "Agora meu vilarejo é diferente."
+    },
+    {
+     "text": "There are many cars, and the children play inside.",
+     "translation": "Há muitos carros, e as crianças brincam dentro de casa."
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde as crianças brincam hoje?",
+   "options": [
+    "Na rua",
+    "Dentro de casa",
+    "Na escola"
+   ],
+   "answer": 1,
+   "explanation": "Dentro de casa.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "There are many cars, and the children play inside.",
+    "translation": "Há muitos carros, e as crianças brincam dentro de casa."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w09-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 3 coisas que você fazia quando era criança.",
+  "model": "I used to play in the street. I used to live in a village. I didn't use to have a phone.",
+  "checklist": [
+   "Usei used to",
+   "Usei didn't use to",
+   "Escrevi 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

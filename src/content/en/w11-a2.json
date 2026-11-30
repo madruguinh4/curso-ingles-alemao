@@ -1,0 +1,298 @@
+{
+ "id": "en-w11-a2",
+ "weekId": "en-w11",
+ "language": "en",
+ "title": "Eu te ajudo",
+ "objective": "Prometer e decidir na hora.",
+ "steps": [
+  {
+   "id": "en-w11-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Não é tão difícil quanto eu pensava.”",
+   "tokens": [
+    "It",
+    "isn't",
+    "as",
+    "hard",
+    "as",
+    "I",
+    "thought"
+   ],
+   "answer": "It isn't as hard as I thought",
+   "explanation": "It isn't as hard as I thought. = Não é tão difícil quanto eu pensava.",
+   "example": {
+    "text": "It isn't as hard as I thought.",
+    "translation": "Não é tão difícil quanto eu pensava."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'll help you.",
+   "translation": "Eu te ajudo.",
+   "rule": "Decisão na hora: I'll.",
+   "avoid": {
+    "wrong": "I'll to help you.",
+    "right": "I'll help you."
+   }
+  },
+  {
+   "id": "en-w11-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I'll to help you.",
+    "I'll help you."
+   ],
+   "answer": 1,
+   "explanation": "Decisão na hora: I'll.",
+   "example": {
+    "text": "I'll help you.",
+    "translation": "Eu te ajudo."
+   },
+   "more": {
+    "text": "Can you help me, please?",
+    "translation": "Você pode me ajudar, por favor?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I won't tell anyone.",
+   "translation": "Não vou contar a ninguém.",
+   "rule": "Will not = won't."
+  },
+  {
+   "id": "en-w11-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não vou contar a ninguém.”",
+   "tokens": [
+    "I",
+    "won't",
+    "tell",
+    "anyone"
+   ],
+   "answer": "I won't tell anyone",
+   "explanation": "Will not = won't.",
+   "example": {
+    "text": "I won't tell anyone.",
+    "translation": "Não vou contar a ninguém."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It will be sunny tomorrow.",
+   "translation": "Vai fazer sol amanhã.",
+   "rule": "Previsão usa will."
+  },
+  {
+   "id": "en-w11-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “It will be sunny tomorrow.”?",
+   "options": [
+    "Vai fazer sol amanhã.",
+    "Acho que ela vai ganhar.",
+    "Você quer casar comigo?"
+   ],
+   "answer": 0,
+   "explanation": "Previsão usa will.",
+   "why": [
+    "",
+    "“Acho que ela vai ganhar.” se diz “I think she'll win.”.",
+    "“Você quer casar comigo?” se diz “Will you marry me?”."
+   ],
+   "example": {
+    "text": "It will be sunny tomorrow.",
+    "translation": "Vai fazer sol amanhã."
+   },
+   "more": {
+    "text": "Will you marry me?",
+    "translation": "Você quer casar comigo?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I think she'll win.",
+   "translation": "Acho que ela vai ganhar.",
+   "rule": "Opinião: I think antes."
+  },
+  {
+   "id": "en-w11-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Acho que ela vai ganhar.”",
+   "tokens": [
+    "I",
+    "think",
+    "she'll",
+    "win"
+   ],
+   "answer": "I think she'll win",
+   "explanation": "Opinião: I think antes.",
+   "example": {
+    "text": "I think she'll win.",
+    "translation": "Acho que ela vai ganhar."
+   },
+   "more": {
+    "text": "I don't think so.",
+    "translation": "Acho que não."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Will you marry me?",
+   "translation": "Você quer casar comigo?",
+   "rule": "Na pergunta, will vem primeiro."
+  },
+  {
+   "id": "en-w11-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Will you marry me?”?",
+   "options": [
+    "Você quer casar comigo?",
+    "Eu te ajudo.",
+    "Não vou contar a ninguém."
+   ],
+   "answer": 0,
+   "explanation": "Na pergunta, will vem primeiro.",
+   "why": [
+    "",
+    "“Eu te ajudo.” se diz “I'll help you.”.",
+    "“Não vou contar a ninguém.” se diz “I won't tell anyone.”."
+   ],
+   "example": {
+    "text": "Will you marry me?",
+    "translation": "Você quer casar comigo?"
+   },
+   "more": {
+    "text": "It will be sunny tomorrow.",
+    "translation": "Vai fazer sol amanhã."
+   }
+  },
+  {
+   "id": "en-w11-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ she'll win. (Acho que ela vai ganhar.)",
+   "answers": [
+    "think"
+   ],
+   "explanation": "Opinião: I think antes.",
+   "example": {
+    "text": "I think she'll win.",
+    "translation": "Acho que ela vai ganhar."
+   },
+   "more": {
+    "text": "I don't think so.",
+    "translation": "Acho que não."
+   }
+  },
+  {
+   "id": "en-w11-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'll ___ you. (Eu te ajudo.)",
+   "answers": [
+    "help"
+   ],
+   "explanation": "Decisão na hora: I'll.",
+   "example": {
+    "text": "I'll help you.",
+    "translation": "Eu te ajudo."
+   },
+   "more": {
+    "text": "Can you help me, please?",
+    "translation": "Você pode me ajudar, por favor?"
+   }
+  },
+  {
+   "id": "en-w11-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ you marry me? (Você quer casar comigo?)",
+   "answers": [
+    "Will"
+   ],
+   "explanation": "Na pergunta, will vem primeiro.",
+   "example": {
+    "text": "Will you marry me?",
+    "translation": "Você quer casar comigo?"
+   },
+   "more": {
+    "text": "It will be sunny tomorrow.",
+    "translation": "Vai fazer sol amanhã."
+   }
+  },
+  {
+   "id": "en-w11-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Não vou contar a ninguém.",
+   "instruction": "Escreva em inglês. Use: won't",
+   "answers": [
+    "I won't tell anyone."
+   ],
+   "explanation": "Will not = won't.",
+   "example": {
+    "text": "I won't tell anyone.",
+    "translation": "Não vou contar a ninguém."
+   }
+  },
+  {
+   "id": "en-w11-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "It will be sunny tomorrow.",
+   "answers": [
+    "It will be sunny tomorrow."
+   ],
+   "explanation": "Vai fazer sol amanhã.",
+   "lang": "en",
+   "example": {
+    "text": "It will be sunny tomorrow.",
+    "translation": "Vai fazer sol amanhã."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "This bag is heavy!",
+     "translation": "Esta mala está pesada!"
+    },
+    {
+     "speaker": "Tom",
+     "text": "I'll help you.",
+     "translation": "Eu te ajudo."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Thanks! Will it rain today?",
+     "translation": "Obrigada! Vai chover hoje?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "I don't think so.",
+     "translation": "Acho que não."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w11-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Faça uma promessa e duas previsões.",
+  "model": "I'll call you tomorrow. It will be sunny. I think Brazil will win.",
+  "checklist": [
+   "Usei I'll",
+   "Usei will",
+   "Usei I think"
+  ]
+ },
+ "vocabulary": []
+}

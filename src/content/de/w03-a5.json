@@ -1,0 +1,368 @@
+{
+ "id": "de-w03-a5",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Palavras: Do que você gosta?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w03-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Como vai você?”",
+   "tokens": [
+    "Wie",
+    "geht",
+    "es",
+    "dir"
+   ],
+   "answer": "Wie geht es dir",
+   "explanation": "Wie geht es dir? = Como vai você?",
+   "example": {
+    "text": "Wie geht es dir?",
+    "translation": "Como vai você?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "mögen",
+     "translation": "gostar de"
+    },
+    {
+     "term": "die Musik",
+     "translation": "música"
+    },
+    {
+     "term": "gern",
+     "translation": "com prazer (gostar de fazer)"
+    },
+    {
+     "term": "der Tee, die Tees",
+     "translation": "chá"
+    },
+    {
+     "term": "der Hund, die Hunde",
+     "translation": "cachorro"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "mögen",
+     "translation": "gostar de"
+    },
+    {
+     "term": "die Musik",
+     "translation": "música"
+    },
+    {
+     "term": "gern",
+     "translation": "com prazer (gostar de fazer)"
+    },
+    {
+     "term": "der Tee",
+     "translation": "chá"
+    },
+    {
+     "term": "der Hund",
+     "translation": "cachorro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich mag Musik.",
+    "translation": "Eu gosto de música."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Kaffee, die Kaffees",
+     "translation": "café"
+    },
+    {
+     "term": "lesen",
+     "translation": "ler"
+    },
+    {
+     "term": "das Buch, die Bücher",
+     "translation": "livro"
+    },
+    {
+     "term": "mag",
+     "translation": "(eu, ele) gosta de"
+    },
+    {
+     "term": "trinke",
+     "translation": "(eu) bebo"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Kaffee",
+     "translation": "café"
+    },
+    {
+     "term": "lesen",
+     "translation": "ler"
+    },
+    {
+     "term": "das Buch",
+     "translation": "livro"
+    },
+    {
+     "term": "mag",
+     "translation": "(eu, ele) gosta de"
+    },
+    {
+     "term": "trinke",
+     "translation": "(eu) bebo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich mag Musik.",
+    "translation": "Eu gosto de música."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "magst",
+     "translation": "(você) gosta de"
+    },
+    {
+     "term": "keinen",
+     "translation": "nenhum (palavra der)"
+    },
+    {
+     "term": "liest",
+     "translation": "(ele) lê"
+    },
+    {
+     "term": "lese",
+     "translation": "(eu) leio"
+    },
+    {
+     "term": "trinkst",
+     "translation": "(você) bebe"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "magst",
+     "translation": "(você) gosta de"
+    },
+    {
+     "term": "keinen",
+     "translation": "nenhum (palavra der)"
+    },
+    {
+     "term": "liest",
+     "translation": "(ele) lê"
+    },
+    {
+     "term": "lese",
+     "translation": "(eu) leio"
+    },
+    {
+     "term": "trinkst",
+     "translation": "(você) bebe"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Magst du Hunde?",
+    "translation": "Você gosta de cachorros?"
+   }
+  },
+  {
+   "id": "de-w03-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “gostar de”?",
+   "options": [
+    "die Musik",
+    "gern",
+    "mögen"
+   ],
+   "answer": 2,
+   "explanation": "mögen = gostar de",
+   "why": [
+    "“die Musik” quer dizer “música”.",
+    "“gern” quer dizer “com prazer (gostar de fazer)”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich mag Musik.",
+    "translation": "Eu gosto de música."
+   }
+  },
+  {
+   "id": "de-w03-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “com prazer (gostar de fazer)”?",
+   "options": [
+    "der Tee",
+    "der Hund",
+    "gern"
+   ],
+   "answer": 2,
+   "explanation": "gern = com prazer (gostar de fazer)",
+   "why": [
+    "“der Tee” quer dizer “chá”.",
+    "“der Hund” quer dizer “cachorro”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich trinke gern Tee.",
+    "translation": "Eu gosto de beber chá."
+   }
+  },
+  {
+   "id": "de-w03-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “cachorro”?",
+   "options": [
+    "der Hund",
+    "der Kaffee",
+    "lesen"
+   ],
+   "answer": 0,
+   "explanation": "der Hund = cachorro",
+   "why": [
+    "",
+    "“der Kaffee” quer dizer “café”.",
+    "“lesen” quer dizer “ler”."
+   ],
+   "example": {
+    "text": "Magst du Hunde?",
+    "translation": "Você gosta de cachorros?"
+   }
+  },
+  {
+   "id": "de-w03-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "die Musik",
+   "answers": [
+    "die Musik",
+    "Musik"
+   ],
+   "explanation": "música",
+   "lang": "de",
+   "example": {
+    "text": "Ich mag Musik.",
+    "translation": "Eu gosto de música."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w03-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "mögen\ndie Musik\ngern\nder Tee\nder Hund\nder Kaffee\nlesen\ndas Buch",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w03-a5-v1",
+   "term": "mögen",
+   "translation": "gostar de",
+   "example": "Ich mag Musik.",
+   "exampleTranslation": "Eu gosto de música."
+  },
+  {
+   "id": "de-w03-a5-v2",
+   "term": "Musik",
+   "translation": "música",
+   "example": "Ich mag Musik.",
+   "exampleTranslation": "Eu gosto de música.",
+   "noun": true,
+   "article": "die",
+   "plural": "sem plural"
+  },
+  {
+   "id": "de-w03-a5-v3",
+   "term": "gern",
+   "translation": "com prazer (gostar de fazer)",
+   "example": "Ich trinke gern Tee.",
+   "exampleTranslation": "Eu gosto de beber chá."
+  },
+  {
+   "id": "de-w03-a5-v4",
+   "term": "Tee",
+   "translation": "chá",
+   "example": "Ich trinke gern Tee.",
+   "exampleTranslation": "Eu gosto de beber chá.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Tees"
+  },
+  {
+   "id": "de-w03-a5-v5",
+   "term": "Hund",
+   "translation": "cachorro",
+   "example": "Magst du Hunde?",
+   "exampleTranslation": "Você gosta de cachorros?",
+   "noun": true,
+   "article": "der",
+   "plural": "die Hunde"
+  },
+  {
+   "id": "de-w03-a5-v6",
+   "term": "Kaffee",
+   "translation": "café",
+   "example": "Ich mag keinen Kaffee.",
+   "exampleTranslation": "Eu não gosto de café.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Kaffees"
+  },
+  {
+   "id": "de-w03-a5-v7",
+   "term": "lesen",
+   "translation": "ler",
+   "example": "Sie liest gern Bücher.",
+   "exampleTranslation": "Ela gosta de ler livros."
+  },
+  {
+   "id": "de-w03-a5-v8",
+   "term": "Buch",
+   "translation": "livro",
+   "example": "Sie liest gern Bücher.",
+   "exampleTranslation": "Ela gosta de ler livros.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Bücher"
+  }
+ ]
+}

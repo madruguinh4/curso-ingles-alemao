@@ -1,0 +1,322 @@
+{
+ "id": "en-w08-a1",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Palavras: Como foi ontem?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w08-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu moro em um apartamento pequeno.”",
+   "tokens": [
+    "I",
+    "live",
+    "in",
+    "a",
+    "small",
+    "flat"
+   ],
+   "answer": "I live in a small flat",
+   "explanation": "I live in a small flat. = Eu moro em um apartamento pequeno.",
+   "example": {
+    "text": "I live in a small flat.",
+    "translation": "Eu moro em um apartamento pequeno."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "was",
+     "translation": "era, estava"
+    },
+    {
+     "term": "yesterday",
+     "translation": "ontem"
+    },
+    {
+     "term": "were",
+     "translation": "eram, estavam"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "was",
+     "translation": "era, estava"
+    },
+    {
+     "term": "yesterday",
+     "translation": "ontem"
+    },
+    {
+     "term": "were",
+     "translation": "eram, estavam"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I was at home yesterday.",
+    "translation": "Eu estava em casa ontem."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "tired",
+     "translation": "cansado(a)"
+    },
+    {
+     "term": "party",
+     "translation": "festa"
+    },
+    {
+     "term": "film",
+     "translation": "filme"
+    },
+    {
+     "term": "rainy",
+     "translation": "chuvoso(a)"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "tired",
+     "translation": "cansado(a)"
+    },
+    {
+     "term": "party",
+     "translation": "festa"
+    },
+    {
+     "term": "film",
+     "translation": "filme"
+    },
+    {
+     "term": "rainy",
+     "translation": "chuvoso(a)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "We were tired.",
+    "translation": "Nós estávamos cansados."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "last week",
+     "translation": "semana passada"
+    },
+    {
+     "term": "wasn't",
+     "translation": "não era, não estava"
+    },
+    {
+     "term": "good",
+     "translation": "bom"
+    },
+    {
+     "term": "all",
+     "translation": "todo, tudo"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "last week",
+     "translation": "semana passada"
+    },
+    {
+     "term": "wasn't",
+     "translation": "não era, não estava"
+    },
+    {
+     "term": "good",
+     "translation": "bom"
+    },
+    {
+     "term": "all",
+     "translation": "todo, tudo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "The film wasn't good.",
+    "translation": "O filme não foi bom."
+   }
+  },
+  {
+   "id": "en-w08-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “era, estava”?",
+   "options": [
+    "yesterday",
+    "were",
+    "was"
+   ],
+   "answer": 2,
+   "explanation": "was = era, estava",
+   "why": [
+    "“yesterday” quer dizer “ontem”.",
+    "“were” quer dizer “eram, estavam”.",
+    ""
+   ],
+   "example": {
+    "text": "I was at home yesterday.",
+    "translation": "Eu estava em casa ontem."
+   }
+  },
+  {
+   "id": "en-w08-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “eram, estavam”?",
+   "options": [
+    "were",
+    "tired",
+    "party"
+   ],
+   "answer": 0,
+   "explanation": "were = eram, estavam",
+   "why": [
+    "",
+    "“tired” quer dizer “cansado(a)”.",
+    "“party” quer dizer “festa”."
+   ],
+   "example": {
+    "text": "We were tired.",
+    "translation": "Nós estávamos cansados."
+   }
+  },
+  {
+   "id": "en-w08-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “festa”?",
+   "options": [
+    "party",
+    "film",
+    "rainy"
+   ],
+   "answer": 0,
+   "explanation": "party = festa",
+   "why": [
+    "",
+    "“film” quer dizer “filme”.",
+    "“rainy” quer dizer “chuvoso(a)”."
+   ],
+   "example": {
+    "text": "Were you at the party?",
+    "translation": "Você estava na festa?"
+   }
+  },
+  {
+   "id": "en-w08-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "yesterday",
+   "answers": [
+    "yesterday"
+   ],
+   "explanation": "ontem",
+   "lang": "en",
+   "example": {
+    "text": "I was at home yesterday.",
+    "translation": "Eu estava em casa ontem."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w08-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "was\nyesterday\nwere\ntired\nparty\nfilm\nrainy\nlast week",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w08-a1-v1",
+   "term": "was",
+   "translation": "era, estava",
+   "example": "I was at home yesterday.",
+   "exampleTranslation": "Eu estava em casa ontem."
+  },
+  {
+   "id": "en-w08-a1-v2",
+   "term": "yesterday",
+   "translation": "ontem",
+   "example": "I was at home yesterday.",
+   "exampleTranslation": "Eu estava em casa ontem."
+  },
+  {
+   "id": "en-w08-a1-v3",
+   "term": "were",
+   "translation": "eram, estavam",
+   "example": "We were tired.",
+   "exampleTranslation": "Nós estávamos cansados."
+  },
+  {
+   "id": "en-w08-a1-v4",
+   "term": "tired",
+   "translation": "cansado(a)",
+   "example": "We were tired.",
+   "exampleTranslation": "Nós estávamos cansados."
+  },
+  {
+   "id": "en-w08-a1-v5",
+   "term": "party",
+   "translation": "festa",
+   "example": "Were you at the party?",
+   "exampleTranslation": "Você estava na festa?"
+  },
+  {
+   "id": "en-w08-a1-v6",
+   "term": "film",
+   "translation": "filme",
+   "example": "The film wasn't good.",
+   "exampleTranslation": "O filme não foi bom."
+  },
+  {
+   "id": "en-w08-a1-v7",
+   "term": "rainy",
+   "translation": "chuvoso(a)",
+   "example": "It was rainy last week.",
+   "exampleTranslation": "Estava chuvoso na semana passada."
+  },
+  {
+   "id": "en-w08-a1-v8",
+   "term": "last week",
+   "translation": "semana passada",
+   "example": "It was rainy last week.",
+   "exampleTranslation": "Estava chuvoso na semana passada."
+  }
+ ]
+}

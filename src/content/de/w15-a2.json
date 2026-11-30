@@ -1,0 +1,287 @@
+{
+ "id": "de-w15-a2",
+ "weekId": "de-w15",
+ "language": "de",
+ "title": "Era uma vez",
+ "objective": "Ler e contar histórias no passado escrito.",
+ "steps": [
+  {
+   "id": "de-w15-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu gostaria de outro quarto.”",
+   "tokens": [
+    "Ich",
+    "hätte",
+    "gern",
+    "ein",
+    "anderes",
+    "Zimmer"
+   ],
+   "answer": "Ich hätte gern ein anderes Zimmer",
+   "explanation": "Ich hätte gern ein anderes Zimmer. = Eu gostaria de outro quarto.",
+   "example": {
+    "text": "Ich hätte gern ein anderes Zimmer.",
+    "translation": "Eu gostaria de outro quarto."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er ging langsam nach Hause.",
+   "translation": "Ele foi devagar para casa.",
+   "rule": "Em histórias escritas, gehen vira ging."
+  },
+  {
+   "id": "de-w15-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Er ging langsam nach Hause.”?",
+   "options": [
+    "Ele foi devagar para casa.",
+    "Ela perguntou o caminho.",
+    "Nós vimos uma casa antiga."
+   ],
+   "answer": 0,
+   "explanation": "Em histórias escritas, gehen vira ging.",
+   "why": [
+    "",
+    "“Ela perguntou o caminho.” se diz “Sie fragte nach dem Weg.”.",
+    "“Nós vimos uma casa antiga.” se diz “Wir sahen ein altes Haus.”."
+   ],
+   "example": {
+    "text": "Er ging langsam nach Hause.",
+    "translation": "Ele foi devagar para casa."
+   },
+   "more": {
+    "text": "Eine Geschichte. Ein Mann ging durch den Wald.",
+    "translation": "Uma história. Um homem andava pela floresta."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie fragte nach dem Weg.",
+   "translation": "Ela perguntou o caminho.",
+   "rule": "Verbo regular: -te."
+  },
+  {
+   "id": "de-w15-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela perguntou o caminho.”",
+   "tokens": [
+    "Sie",
+    "fragte",
+    "nach",
+    "dem",
+    "Weg"
+   ],
+   "answer": "Sie fragte nach dem Weg",
+   "explanation": "Verbo regular: -te.",
+   "example": {
+    "text": "Sie fragte nach dem Weg.",
+    "translation": "Ela perguntou o caminho."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir sahen ein altes Haus.",
+   "translation": "Nós vimos uma casa antiga.",
+   "rule": "Sehen vira sah; com wir, sahen.",
+   "avoid": {
+    "wrong": "Wir sehten ein Haus.",
+    "right": "Wir sahen ein Haus."
+   }
+  },
+  {
+   "id": "de-w15-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Wir sehten ein Haus.",
+    "Wir sahen ein Haus."
+   ],
+   "answer": 1,
+   "explanation": "Sehen vira sah; com wir, sahen.",
+   "example": {
+    "text": "Wir sahen ein altes Haus.",
+    "translation": "Nós vimos uma casa antiga."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es war einmal ein König.",
+   "translation": "Era uma vez um rei.",
+   "rule": "Abre todo conto de fadas."
+  },
+  {
+   "id": "de-w15-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Era uma vez um rei.”",
+   "tokens": [
+    "Es",
+    "war",
+    "einmal",
+    "ein",
+    "König"
+   ],
+   "answer": "Es war einmal ein König",
+   "explanation": "Abre todo conto de fadas.",
+   "example": {
+    "text": "Es war einmal ein König.",
+    "translation": "Era uma vez um rei."
+   },
+   "more": {
+    "text": "Der Film war nicht gut.",
+    "translation": "O filme não foi bom."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Niemand wusste die Antwort.",
+   "translation": "Ninguém sabia a resposta.",
+   "rule": "Wissen vira wusste."
+  },
+  {
+   "id": "de-w15-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Niemand wusste die Antwort.”?",
+   "options": [
+    "Ninguém sabia a resposta.",
+    "Ele foi devagar para casa.",
+    "Ela perguntou o caminho."
+   ],
+   "answer": 0,
+   "explanation": "Wissen vira wusste.",
+   "why": [
+    "",
+    "“Ele foi devagar para casa.” se diz “Er ging langsam nach Hause.”.",
+    "“Ela perguntou o caminho.” se diz “Sie fragte nach dem Weg.”."
+   ],
+   "example": {
+    "text": "Niemand wusste die Antwort.",
+    "translation": "Ninguém sabia a resposta."
+   }
+  },
+  {
+   "id": "de-w15-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es ___ einmal ein König. (Era uma vez um rei.)",
+   "answers": [
+    "war"
+   ],
+   "explanation": "Abre todo conto de fadas.",
+   "example": {
+    "text": "Es war einmal ein König.",
+    "translation": "Era uma vez um rei."
+   },
+   "more": {
+    "text": "Der Film war nicht gut.",
+    "translation": "O filme não foi bom."
+   }
+  },
+  {
+   "id": "de-w15-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er ___ langsam nach Hause. (Ele foi devagar para casa.)",
+   "answers": [
+    "ging"
+   ],
+   "explanation": "Em histórias escritas, gehen vira ging.",
+   "example": {
+    "text": "Er ging langsam nach Hause.",
+    "translation": "Ele foi devagar para casa."
+   },
+   "more": {
+    "text": "Eine Geschichte. Ein Mann ging durch den Wald.",
+    "translation": "Uma história. Um homem andava pela floresta."
+   }
+  },
+  {
+   "id": "de-w15-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Niemand ___ die Antwort. (Ninguém sabia a resposta.)",
+   "answers": [
+    "wusste"
+   ],
+   "explanation": "Wissen vira wusste.",
+   "example": {
+    "text": "Niemand wusste die Antwort.",
+    "translation": "Ninguém sabia a resposta."
+   }
+  },
+  {
+   "id": "de-w15-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela perguntou o caminho.",
+   "instruction": "Escreva em alemão. Use: fragte",
+   "answers": [
+    "Sie fragte nach dem Weg."
+   ],
+   "explanation": "Verbo regular: -te.",
+   "example": {
+    "text": "Sie fragte nach dem Weg.",
+    "translation": "Ela perguntou o caminho."
+   }
+  },
+  {
+   "id": "de-w15-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wir sahen ein altes Haus.",
+   "answers": [
+    "Wir sahen ein altes Haus."
+   ],
+   "explanation": "Nós vimos uma casa antiga.",
+   "lang": "de",
+   "example": {
+    "text": "Wir sahen ein altes Haus.",
+    "translation": "Nós vimos uma casa antiga."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Was liest du?",
+     "translation": "O que você está lendo?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Eine Geschichte. Ein Mann ging durch den Wald.",
+     "translation": "Uma história. Um homem andava pela floresta."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Und dann?",
+     "translation": "E então?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Er sah ein Licht und hatte Angst.",
+     "translation": "Ele viu uma luz e teve medo."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w15-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte uma história curta com war, ging e sah.",
+  "model": "Es war einmal ein König. Er ging durch den Wald. Er sah ein altes Haus.",
+  "checklist": [
+   "Usei war",
+   "Usei ging",
+   "Usei sah"
+  ]
+ },
+ "vocabulary": []
+}

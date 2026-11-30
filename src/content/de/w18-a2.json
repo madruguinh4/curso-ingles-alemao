@@ -1,0 +1,312 @@
+{
+ "id": "de-w18-a2",
+ "weekId": "de-w18",
+ "language": "de",
+ "title": "O homem que mora ali",
+ "objective": "Explicar quem ou o quê.",
+ "steps": [
+  {
+   "id": "de-w18-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Os ingressos podem ser comprados online.”",
+   "tokens": [
+    "Die",
+    "Karten",
+    "können",
+    "online",
+    "gekauft",
+    "werden"
+   ],
+   "answer": "Die Karten können online gekauft werden",
+   "explanation": "Die Karten können online gekauft werden. = Os ingressos podem ser comprados online.",
+   "example": {
+    "text": "Die Karten können online gekauft werden.",
+    "translation": "Os ingressos podem ser comprados online."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist der Mann, der hier wohnt.",
+   "translation": "Este é o homem que mora aqui.",
+   "rule": "O \"que\" copia o artigo: der, die, das."
+  },
+  {
+   "id": "de-w18-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Das ist der Mann, der hier wohnt.”?",
+   "options": [
+    "Esta é a mulher que me ajudou.",
+    "Este é o homem que mora aqui.",
+    "O filme que vimos foi bom."
+   ],
+   "answer": 1,
+   "explanation": "O \"que\" copia o artigo: der, die, das.",
+   "why": [
+    "“Esta é a mulher que me ajudou.” se diz “Das ist die Frau, die mir geholfen hat.”.",
+    "",
+    "“O filme que vimos foi bom.” se diz “Der Film, den wir gesehen haben, war gut.”."
+   ],
+   "example": {
+    "text": "Das ist der Mann, der hier wohnt.",
+    "translation": "Este é o homem que mora aqui."
+   },
+   "more": {
+    "text": "Der Film, den wir gesehen haben, war gut.",
+    "translation": "O filme que vimos foi bom."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist die Frau, die mir geholfen hat.",
+   "translation": "Esta é a mulher que me ajudou.",
+   "rule": "O verbo vai para o fim.",
+   "avoid": {
+    "wrong": "die hat mir geholfen",
+    "right": "die mir geholfen hat"
+   }
+  },
+  {
+   "id": "de-w18-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "die hat mir geholfen",
+    "die mir geholfen hat"
+   ],
+   "answer": 1,
+   "explanation": "O verbo vai para o fim.",
+   "example": {
+    "text": "Das ist die Frau, die mir geholfen hat.",
+    "translation": "Esta é a mulher que me ajudou."
+   },
+   "more": {
+    "text": "Das ist der Arzt, der mir geholfen hat.",
+    "translation": "É o médico que me ajudou."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Der Film, den wir gesehen haben, war gut.",
+   "translation": "O filme que vimos foi bom.",
+   "rule": "Se não é quem faz a ação, der vira den."
+  },
+  {
+   "id": "de-w18-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Der Film, den wir gesehen haben, war gut.”?",
+   "options": [
+    "O carro que está ali é novo.",
+    "O filme que vimos foi bom.",
+    "Você conhece alguém que fala alemão?"
+   ],
+   "answer": 1,
+   "explanation": "Se não é quem faz a ação, der vira den.",
+   "why": [
+    "“O carro que está ali é novo.” se diz “Das Auto, das dort steht, ist neu.”.",
+    "",
+    "“Você conhece alguém que fala alemão?” se diz “Kennst du jemanden, der Deutsch spricht?”."
+   ],
+   "example": {
+    "text": "Der Film, den wir gesehen haben, war gut.",
+    "translation": "O filme que vimos foi bom."
+   },
+   "more": {
+    "text": "Vergiss den Schlüssel nicht!",
+    "translation": "Não esqueça a chave!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das Auto, das dort steht, ist neu.",
+   "translation": "O carro que está ali é novo.",
+   "rule": "Das continua das."
+  },
+  {
+   "id": "de-w18-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O carro que está ali é novo.”",
+   "tokens": [
+    "Das",
+    "Auto",
+    "das",
+    "dort",
+    "steht",
+    "ist",
+    "neu"
+   ],
+   "answer": "Das Auto das dort steht ist neu",
+   "explanation": "Das continua das.",
+   "example": {
+    "text": "Das Auto, das dort steht, ist neu.",
+    "translation": "O carro que está ali é novo."
+   },
+   "more": {
+    "text": "Das ist der Mann, der hier wohnt.",
+    "translation": "Este é o homem que mora aqui."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Kennst du jemanden, der Deutsch spricht?",
+   "translation": "Você conhece alguém que fala alemão?",
+   "rule": "Jemand = alguém."
+  },
+  {
+   "id": "de-w18-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Kennst du jemanden, der Deutsch spricht?”?",
+   "options": [
+    "Este é o homem que mora aqui.",
+    "Você conhece alguém que fala alemão?",
+    "Esta é a mulher que me ajudou."
+   ],
+   "answer": 1,
+   "explanation": "Jemand = alguém.",
+   "why": [
+    "“Este é o homem que mora aqui.” se diz “Das ist der Mann, der hier wohnt.”.",
+    "",
+    "“Esta é a mulher que me ajudou.” se diz “Das ist die Frau, die mir geholfen hat.”."
+   ],
+   "example": {
+    "text": "Kennst du jemanden, der Deutsch spricht?",
+    "translation": "Você conhece alguém que fala alemão?"
+   },
+   "more": {
+    "text": "Ich weiß, dass er Deutsch spricht.",
+    "translation": "Sei que ele fala alemão."
+   }
+  },
+  {
+   "id": "de-w18-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Auto, ___ dort steht, ist neu. (O carro que está ali é novo.)",
+   "answers": [
+    "das"
+   ],
+   "explanation": "Das continua das.",
+   "example": {
+    "text": "Das Auto, das dort steht, ist neu.",
+    "translation": "O carro que está ali é novo."
+   },
+   "more": {
+    "text": "Das ist der Mann, der hier wohnt.",
+    "translation": "Este é o homem que mora aqui."
+   }
+  },
+  {
+   "id": "de-w18-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist der Mann, ___ hier wohnt. (Este é o homem que mora aqui.)",
+   "answers": [
+    "der"
+   ],
+   "explanation": "O \"que\" copia o artigo: der, die, das.",
+   "example": {
+    "text": "Das ist der Mann, der hier wohnt.",
+    "translation": "Este é o homem que mora aqui."
+   },
+   "more": {
+    "text": "Der Film, den wir gesehen haben, war gut.",
+    "translation": "O filme que vimos foi bom."
+   }
+  },
+  {
+   "id": "de-w18-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Kennst du jemanden, der Deutsch ___? (Você conhece alguém que fala alemão?)",
+   "answers": [
+    "spricht"
+   ],
+   "explanation": "Jemand = alguém.",
+   "example": {
+    "text": "Kennst du jemanden, der Deutsch spricht?",
+    "translation": "Você conhece alguém que fala alemão?"
+   },
+   "more": {
+    "text": "Ich weiß, dass er Deutsch spricht.",
+    "translation": "Sei que ele fala alemão."
+   }
+  },
+  {
+   "id": "de-w18-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Esta é a mulher que me ajudou.",
+   "instruction": "Escreva em alemão. Use: hat",
+   "answers": [
+    "Das ist die Frau, die mir geholfen hat."
+   ],
+   "explanation": "O verbo vai para o fim.",
+   "example": {
+    "text": "Das ist die Frau, die mir geholfen hat.",
+    "translation": "Esta é a mulher que me ajudou."
+   },
+   "more": {
+    "text": "Das ist der Arzt, der mir geholfen hat.",
+    "translation": "É o médico que me ajudou."
+   }
+  },
+  {
+   "id": "de-w18-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Der Film, den wir gesehen haben, war gut.",
+   "answers": [
+    "Der Film, den wir gesehen haben, war gut."
+   ],
+   "explanation": "O filme que vimos foi bom.",
+   "lang": "de",
+   "example": {
+    "text": "Der Film, den wir gesehen haben, war gut.",
+    "translation": "O filme que vimos foi bom."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Wer ist der Mann, der dort steht?",
+     "translation": "Quem é o homem que está ali?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Das ist der Arzt, der mir geholfen hat.",
+     "translation": "É o médico que me ajudou."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Und die Frau?",
+     "translation": "E a mulher?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Das ist die Lehrerin, die ich mag.",
+     "translation": "É a professora de quem gosto."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w18-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Descreva 3 pessoas com der ou die.",
+  "model": "Leo ist der Freund, der in Wien wohnt. Das ist die Frau, die mir geholfen hat. Das ist der Film, den ich mag.",
+  "checklist": [
+   "Usei der",
+   "Usei die",
+   "Pus o verbo no fim"
+  ]
+ },
+ "vocabulary": []
+}

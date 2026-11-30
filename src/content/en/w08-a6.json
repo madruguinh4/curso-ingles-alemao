@@ -1,0 +1,307 @@
+{
+ "id": "en-w08-a6",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "E amanhã?",
+ "objective": "Falar de planos.",
+ "steps": [
+  {
+   "id": "en-w08-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Nós fomos à praia.”",
+   "tokens": [
+    "We",
+    "went",
+    "to",
+    "the",
+    "beach"
+   ],
+   "answer": "We went to the beach",
+   "explanation": "We went to the beach. = Nós fomos à praia.",
+   "example": {
+    "text": "We went to the beach.",
+    "translation": "Nós fomos à praia."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm going to travel tomorrow.",
+   "translation": "Eu vou viajar amanhã.",
+   "rule": "Plano: am, is ou are + going to."
+  },
+  {
+   "id": "en-w08-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I'm going to travel tomorrow.”?",
+   "options": [
+    "Ela vai comprar um carro.",
+    "Eu vou viajar amanhã.",
+    "Nós não vamos trabalhar."
+   ],
+   "answer": 1,
+   "explanation": "Plano: am, is ou are + going to.",
+   "why": [
+    "“Ela vai comprar um carro.” se diz “She's going to buy a car.”.",
+    "",
+    "“Nós não vamos trabalhar.” se diz “We aren't going to work.”."
+   ],
+   "example": {
+    "text": "I'm going to travel tomorrow.",
+    "translation": "Eu vou viajar amanhã."
+   },
+   "more": {
+    "text": "She's going to buy a car.",
+    "translation": "Ela vai comprar um carro."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She's going to buy a car.",
+   "translation": "Ela vai comprar um carro.",
+   "rule": "Não esqueça o to.",
+   "avoid": {
+    "wrong": "She's going buy a car.",
+    "right": "She's going to buy a car."
+   }
+  },
+  {
+   "id": "en-w08-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "She's going buy a car.",
+    "She's going to buy a car."
+   ],
+   "answer": 1,
+   "explanation": "Não esqueça o to.",
+   "example": {
+    "text": "She's going to buy a car.",
+    "translation": "Ela vai comprar um carro."
+   },
+   "more": {
+    "text": "I'm going to travel tomorrow.",
+    "translation": "Eu vou viajar amanhã."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We aren't going to work.",
+   "translation": "Nós não vamos trabalhar.",
+   "rule": "Negue com aren't."
+  },
+  {
+   "id": "en-w08-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “We aren't going to work.”?",
+   "options": [
+    "Você vai estudar?",
+    "Nós não vamos trabalhar.",
+    "Espero ver você em breve."
+   ],
+   "answer": 1,
+   "explanation": "Negue com aren't.",
+   "why": [
+    "“Você vai estudar?” se diz “Are you going to study?”.",
+    "",
+    "“Espero ver você em breve.” se diz “I hope to see you soon.”."
+   ],
+   "example": {
+    "text": "We aren't going to work.",
+    "translation": "Nós não vamos trabalhar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Are you going to study?",
+   "translation": "Você vai estudar?",
+   "rule": "Na pergunta, are vem primeiro."
+  },
+  {
+   "id": "en-w08-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você vai estudar?”",
+   "tokens": [
+    "Are",
+    "you",
+    "going",
+    "to",
+    "study"
+   ],
+   "answer": "Are you going to study",
+   "explanation": "Na pergunta, are vem primeiro.",
+   "example": {
+    "text": "Are you going to study?",
+    "translation": "Você vai estudar?"
+   },
+   "more": {
+    "text": "What are you going to do tomorrow?",
+    "translation": "O que você vai fazer amanhã?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I hope to see you soon.",
+   "translation": "Espero ver você em breve.",
+   "rule": "Soon = em breve."
+  },
+  {
+   "id": "en-w08-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I hope to see you soon.”?",
+   "options": [
+    "Eu vou viajar amanhã.",
+    "Espero ver você em breve.",
+    "Ela vai comprar um carro."
+   ],
+   "answer": 1,
+   "explanation": "Soon = em breve.",
+   "why": [
+    "“Eu vou viajar amanhã.” se diz “I'm going to travel tomorrow.”.",
+    "",
+    "“Ela vai comprar um carro.” se diz “She's going to buy a car.”."
+   ],
+   "example": {
+    "text": "I hope to see you soon.",
+    "translation": "Espero ver você em breve."
+   },
+   "more": {
+    "text": "To Brazil! I hope to see you soon.",
+    "translation": "Para o Brasil! Espero ver você em breve."
+   }
+  },
+  {
+   "id": "en-w08-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ you going to study? (Você vai estudar?)",
+   "answers": [
+    "Are"
+   ],
+   "explanation": "Na pergunta, are vem primeiro.",
+   "example": {
+    "text": "Are you going to study?",
+    "translation": "Você vai estudar?"
+   },
+   "more": {
+    "text": "What are you going to do tomorrow?",
+    "translation": "O que você vai fazer amanhã?"
+   }
+  },
+  {
+   "id": "en-w08-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm ___ to travel tomorrow. (Eu vou viajar amanhã.)",
+   "answers": [
+    "going"
+   ],
+   "explanation": "Plano: am, is ou are + going to.",
+   "example": {
+    "text": "I'm going to travel tomorrow.",
+    "translation": "Eu vou viajar amanhã."
+   },
+   "more": {
+    "text": "She's going to buy a car.",
+    "translation": "Ela vai comprar um carro."
+   }
+  },
+  {
+   "id": "en-w08-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ to see you soon. (Espero ver você em breve.)",
+   "answers": [
+    "hope"
+   ],
+   "explanation": "Soon = em breve.",
+   "example": {
+    "text": "I hope to see you soon.",
+    "translation": "Espero ver você em breve."
+   },
+   "more": {
+    "text": "To Brazil! I hope to see you soon.",
+    "translation": "Para o Brasil! Espero ver você em breve."
+   }
+  },
+  {
+   "id": "en-w08-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela vai comprar um carro.",
+   "instruction": "Escreva em inglês. Use: to",
+   "answers": [
+    "She's going to buy a car.",
+    "She is going to buy a car."
+   ],
+   "explanation": "Não esqueça o to.",
+   "example": {
+    "text": "She's going to buy a car.",
+    "translation": "Ela vai comprar um carro."
+   },
+   "more": {
+    "text": "I'm going to travel tomorrow.",
+    "translation": "Eu vou viajar amanhã."
+   }
+  },
+  {
+   "id": "en-w08-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "What do you want to buy?",
+   "answers": [
+    "What do you want to buy?"
+   ],
+   "explanation": "O que você quer comprar?",
+   "lang": "en",
+   "example": {
+    "text": "What do you want to buy?",
+    "translation": "O que você quer comprar?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "What are you going to do tomorrow?",
+     "translation": "O que você vai fazer amanhã?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "I'm going to travel.",
+     "translation": "Vou viajar."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Great! Where?",
+     "translation": "Que ótimo! Para onde?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "To Brazil! I hope to see you soon.",
+     "translation": "Para o Brasil! Espero ver você em breve."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w08-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 3 planos para amanhã ou para o ano que vem.",
+  "model": "I'm going to study. I'm going to buy a car. I'm going to travel.",
+  "checklist": [
+   "Usei going to",
+   "Usei I'm",
+   "Escrevi 3 planos"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/703319"
+}

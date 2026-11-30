@@ -5,10 +5,10 @@ import { weeksFor } from '../src/content/curriculum'
 import type { Attempt, Completion, ErrorLog } from '../src/lib/db'
 
 const iso = (d: string) => new Date(d + 'T12:00:00').toISOString()
-const attempt = (o: Partial<Attempt> = {}): Attempt => ({ enrollmentId: 1, lessonId: 'en-w01-l1', exerciseId: 'x', skill: 'reading', correct: true, answer: '', at: iso('2026-09-14'), ...o })
+const attempt = (o: Partial<Attempt> = {}): Attempt => ({ enrollmentId: 1, lessonId: 'en-w01-a1', exerciseId: 'x', skill: 'reading', correct: true, answer: '', at: iso('2026-09-14'), ...o })
 const ALL_BLOCKS = ['warmup', 'dialogue', 'explanation', 'guided', 'production', 'feedback', 'task']
 const done = (lessonId: string, blocks = ALL_BLOCKS): Completion => ({ enrollmentId: 1, lessonId, blocksDone: blocks, completedAt: iso('2026-09-18') })
-const err = (o: Partial<ErrorLog> = {}): ErrorLog => ({ enrollmentId: 1, lessonId: 'en-w01-l1', exerciseId: 'x', prompt: 'p', given: 'g', expected: 'e', explanation: 'x', at: iso('2026-09-14'), ...o })
+const err = (o: Partial<ErrorLog> = {}): ErrorLog => ({ enrollmentId: 1, lessonId: 'en-w01-a1', exerciseId: 'x', prompt: 'p', given: 'g', expected: 'e', explanation: 'x', at: iso('2026-09-14'), ...o })
 
 describe('skillScores', () => {
   it('returns the 4 skills with null accuracy when there is no evidence', () => {
@@ -54,17 +54,17 @@ describe('demonstratedObjectives', () => {
 })
 
 describe('needsReview', () => {
-  const l1 = getLesson('en-w01-l1')!
-  const l2 = getLesson('en-w01-l2')!
+  const l1 = getLesson('en-w01-a1')!
+  const l2 = getLesson('en-w01-a2')!
   it('flags lessons with recent errors', () => {
     const r = needsReview([l1, l2], [], [err({ at: iso('2026-09-12') }), err({ at: iso('2026-09-13') })], '2026-09-15')
-    expect(r.map((x) => x.lesson.id)).toEqual(['en-w01-l1'])
+    expect(r.map((x) => x.lesson.id)).toEqual(['en-w01-a1'])
     expect(r[0].reason).toMatch(/2 erros recentes/)
   })
   it('flags lessons with low accuracy (>= 3 attempts)', () => {
-    const atts = [attempt({ lessonId: 'en-w01-l2' }), attempt({ lessonId: 'en-w01-l2', correct: false }), attempt({ lessonId: 'en-w01-l2', correct: false }), attempt({ lessonId: 'en-w01-l2', correct: false })]
+    const atts = [attempt({ lessonId: 'en-w01-a2' }), attempt({ lessonId: 'en-w01-a2', correct: false }), attempt({ lessonId: 'en-w01-a2', correct: false }), attempt({ lessonId: 'en-w01-a2', correct: false })]
     const r = needsReview([l1, l2], atts, [], '2026-10-30')
-    expect(r.map((x) => x.lesson.id)).toEqual(['en-w01-l2'])
+    expect(r.map((x) => x.lesson.id)).toEqual(['en-w01-a2'])
     expect(r[0].reason).toMatch(/25%/)
   })
   it('ignores old errors, few attempts and healthy lessons', () => {

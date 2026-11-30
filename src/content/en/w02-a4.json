@@ -1,0 +1,308 @@
+{
+ "id": "en-w02-a4",
+ "weekId": "en-w02",
+ "language": "en",
+ "title": "O que você faz?",
+ "objective": "Falar de trabalho e estudo.",
+ "steps": [
+  {
+   "id": "en-w02-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu tenho vinte anos.”",
+   "tokens": [
+    "I",
+    "am",
+    "twenty",
+    "years",
+    "old"
+   ],
+   "answer": "I am twenty years old",
+   "explanation": "I am twenty years old. = Eu tenho vinte anos.",
+   "example": {
+    "text": "I am twenty years old.",
+    "translation": "Eu tenho vinte anos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "What do you do?",
+   "translation": "O que você faz?",
+   "rule": "É assim que se pergunta a profissão."
+  },
+  {
+   "id": "en-w02-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “What do you do?”?",
+   "options": [
+    "Eu sou professora.",
+    "Ele é ator.",
+    "O que você faz?"
+   ],
+   "answer": 2,
+   "explanation": "É assim que se pergunta a profissão.",
+   "why": [
+    "“Eu sou professora.” se diz “I'm a teacher.”.",
+    "“Ele é ator.” se diz “He is an actor.”.",
+    ""
+   ],
+   "example": {
+    "text": "What do you do?",
+    "translation": "O que você faz?"
+   },
+   "more": {
+    "text": "What do you do, Tom?",
+    "translation": "O que você faz, Tom?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm a teacher.",
+   "translation": "Eu sou professora.",
+   "rule": "Profissão sempre leva a ou an.",
+   "avoid": {
+    "wrong": "I'm teacher.",
+    "right": "I'm a teacher."
+   }
+  },
+  {
+   "id": "en-w02-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I'm a teacher.",
+    "I'm teacher."
+   ],
+   "answer": 0,
+   "explanation": "Profissão sempre leva a ou an.",
+   "example": {
+    "text": "I'm a teacher.",
+    "translation": "Eu sou professora."
+   },
+   "more": {
+    "text": "I work in a hospital.",
+    "translation": "Eu trabalho em um hospital."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "He is an actor.",
+   "translation": "Ele é ator.",
+   "rule": "Antes de som de vogal, use an."
+  },
+  {
+   "id": "en-w02-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “He is an actor.”?",
+   "options": [
+    "Eu trabalho em um hospital.",
+    "Eles são estudantes.",
+    "Ele é ator."
+   ],
+   "answer": 2,
+   "explanation": "Antes de som de vogal, use an.",
+   "why": [
+    "“Eu trabalho em um hospital.” se diz “I work in a hospital.”.",
+    "“Eles são estudantes.” se diz “They are students.”.",
+    ""
+   ],
+   "example": {
+    "text": "He is an actor.",
+    "translation": "Ele é ator."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I work in a hospital.",
+   "translation": "Eu trabalho em um hospital.",
+   "rule": "Eu trabalho = I work."
+  },
+  {
+   "id": "en-w02-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu trabalho em um hospital.”",
+   "tokens": [
+    "I",
+    "work",
+    "in",
+    "a",
+    "hospital"
+   ],
+   "answer": "I work in a hospital",
+   "explanation": "Eu trabalho = I work.",
+   "example": {
+    "text": "I work in a hospital.",
+    "translation": "Eu trabalho em um hospital."
+   },
+   "more": {
+    "text": "I'm a nurse. I work in a hospital.",
+    "translation": "Sou enfermeiro. Trabalho em um hospital."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "They are students.",
+   "translation": "Eles são estudantes.",
+   "rule": "Com they, use are."
+  },
+  {
+   "id": "en-w02-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “They are students.”?",
+   "options": [
+    "O que você faz?",
+    "Eu sou professora.",
+    "Eles são estudantes."
+   ],
+   "answer": 2,
+   "explanation": "Com they, use are.",
+   "why": [
+    "“O que você faz?” se diz “What do you do?”.",
+    "“Eu sou professora.” se diz “I'm a teacher.”.",
+    ""
+   ],
+   "example": {
+    "text": "They are students.",
+    "translation": "Eles são estudantes."
+   },
+   "more": {
+    "text": "My brothers are students.",
+    "translation": "Meus irmãos são estudantes."
+   }
+  },
+  {
+   "id": "en-w02-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ in a hospital. (Eu trabalho em um hospital.)",
+   "answers": [
+    "work"
+   ],
+   "explanation": "Eu trabalho = I work.",
+   "example": {
+    "text": "I work in a hospital.",
+    "translation": "Eu trabalho em um hospital."
+   },
+   "more": {
+    "text": "I'm a nurse. I work in a hospital.",
+    "translation": "Sou enfermeiro. Trabalho em um hospital."
+   }
+  },
+  {
+   "id": "en-w02-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What do you ___? (O que você faz?)",
+   "answers": [
+    "do"
+   ],
+   "explanation": "É assim que se pergunta a profissão.",
+   "example": {
+    "text": "What do you do?",
+    "translation": "O que você faz?"
+   },
+   "more": {
+    "text": "What do you do, Tom?",
+    "translation": "O que você faz, Tom?"
+   }
+  },
+  {
+   "id": "en-w02-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "They ___ students. (Eles são estudantes.)",
+   "answers": [
+    "are",
+    "'re"
+   ],
+   "explanation": "Com they, use are.",
+   "example": {
+    "text": "They are students.",
+    "translation": "Eles são estudantes."
+   },
+   "more": {
+    "text": "My brothers are students.",
+    "translation": "Meus irmãos são estudantes."
+   }
+  },
+  {
+   "id": "en-w02-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu sou professora.",
+   "instruction": "Escreva em inglês. Use: a",
+   "answers": [
+    "I'm a teacher.",
+    "I am a teacher."
+   ],
+   "explanation": "Profissão sempre leva a ou an.",
+   "example": {
+    "text": "I'm a teacher.",
+    "translation": "Eu sou professora."
+   },
+   "more": {
+    "text": "I work in a hospital.",
+    "translation": "Eu trabalho em um hospital."
+   }
+  },
+  {
+   "id": "en-w02-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Is he a teacher?",
+   "answers": [
+    "Is he a teacher?"
+   ],
+   "explanation": "Ele é professor?",
+   "lang": "en",
+   "example": {
+    "text": "Is he a teacher?",
+    "translation": "Ele é professor?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "What do you do, Tom?",
+     "translation": "O que você faz, Tom?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "I'm a nurse. I work in a hospital.",
+     "translation": "Sou enfermeiro. Trabalho em um hospital."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Great! I'm a teacher.",
+     "translation": "Que ótimo! Eu sou professora."
+    },
+    {
+     "speaker": "Tom",
+     "text": "My brothers are students.",
+     "translation": "Meus irmãos são estudantes."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w02-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga o que você faz e onde.",
+  "model": "I'm a teacher. I work in a school.",
+  "checklist": [
+   "Usei a ou an",
+   "Disse I work in…",
+   "Falei sem ler"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/300638"
+}

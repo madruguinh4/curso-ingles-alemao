@@ -11,7 +11,7 @@ export function More() {
   const lang = LANGUAGE_NAMES[enrollment.language]
   const missing = (['en', 'de'] as Language[]).filter((l) => !all?.some((e) => e.language === l))
   const links = [
-    { to: `/plan/${id}`, label: `Plano de um ano — ${lang}`, desc: 'As 52 semanas e o que cada uma ensina', Icon: CalendarRange },
+    { to: `/plan/${id}`, label: `O curso de ${lang}`, desc: 'As 20 unidades e o que cada uma ensina', Icon: CalendarRange },
     { to: `/library/${id}`, label: `Biblioteca — ${lang}`, desc: 'Vocabulário e regras', Icon: Library },
     { to: `/talk/${id}`, label: `Conversação — ${lang}`, desc: 'Prática oral e o que não está nesta versão', Icon: MessageCircle },
     { to: `/finish/${id}`, label: `Kit de continuidade — ${lang}`, desc: 'Baixar o kit (HTML) e os cartões (CSV)', Icon: Download },

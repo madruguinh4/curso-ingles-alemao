@@ -1,0 +1,310 @@
+{
+ "id": "en-w19-a2",
+ "weekId": "en-w19",
+ "language": "en",
+ "title": "Concordo, mas…",
+ "objective": "Concordar e discordar.",
+ "steps": [
+  {
+   "id": "en-w19-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ele nos disse para não nos preocuparmos.”",
+   "tokens": [
+    "He",
+    "told",
+    "us",
+    "not",
+    "to",
+    "worry"
+   ],
+   "answer": "He told us not to worry",
+   "explanation": "He told us not to worry. = Ele nos disse para não nos preocuparmos.",
+   "example": {
+    "text": "He told us not to worry.",
+    "translation": "Ele nos disse para não nos preocuparmos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "In my opinion, it's too expensive.",
+   "translation": "Na minha opinião, é caro demais.",
+   "rule": "Abre a opinião com clareza."
+  },
+  {
+   "id": "en-w19-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “In my opinion, it's too expensive.”?",
+   "options": [
+    "Concordo com você.",
+    "Entendo seu ponto, mas é arriscado.",
+    "Na minha opinião, é caro demais."
+   ],
+   "answer": 2,
+   "explanation": "Abre a opinião com clareza.",
+   "why": [
+    "“Concordo com você.” se diz “I agree with you.”.",
+    "“Entendo seu ponto, mas é arriscado.” se diz “I see your point, but it's risky.”.",
+    ""
+   ],
+   "example": {
+    "text": "In my opinion, it's too expensive.",
+    "translation": "Na minha opinião, é caro demais."
+   },
+   "more": {
+    "text": "In my opinion, we lose too much time.",
+    "translation": "Na minha opinião, perdemos tempo demais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I agree with you.",
+   "translation": "Concordo com você.",
+   "rule": "Concordo = I agree, sem am.",
+   "avoid": {
+    "wrong": "I am agree with you.",
+    "right": "I agree with you."
+   }
+  },
+  {
+   "id": "en-w19-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I agree with you.",
+    "I am agree with you."
+   ],
+   "answer": 0,
+   "explanation": "Concordo = I agree, sem am.",
+   "example": {
+    "text": "I agree with you.",
+    "translation": "Concordo com você."
+   },
+   "more": {
+    "text": "I agree, but it depends on the job.",
+    "translation": "Concordo, mas depende do trabalho."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I see your point, but it's risky.",
+   "translation": "Entendo seu ponto, mas é arriscado.",
+   "rule": "Discordar com educação."
+  },
+  {
+   "id": "en-w19-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I see your point, but it's risky.”?",
+   "options": [
+    "Entendo seu ponto, mas é arriscado.",
+    "Depende do preço.",
+    "Não tenho certeza disso."
+   ],
+   "answer": 0,
+   "explanation": "Discordar com educação.",
+   "why": [
+    "",
+    "“Depende do preço.” se diz “It depends on the price.”.",
+    "“Não tenho certeza disso.” se diz “I'm not sure about that.”."
+   ],
+   "example": {
+    "text": "I see your point, but it's risky.",
+    "translation": "Entendo seu ponto, mas é arriscado."
+   },
+   "more": {
+    "text": "I see your point, but I like the office.",
+    "translation": "Entendo, mas gosto do escritório."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It depends on the price.",
+   "translation": "Depende do preço.",
+   "rule": "Depende de = depends on."
+  },
+  {
+   "id": "en-w19-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Depende do preço.”",
+   "tokens": [
+    "It",
+    "depends",
+    "on",
+    "the",
+    "price"
+   ],
+   "answer": "It depends on the price",
+   "explanation": "Depende de = depends on.",
+   "example": {
+    "text": "It depends on the price.",
+    "translation": "Depende do preço."
+   },
+   "more": {
+    "text": "I agree, but it depends on the job.",
+    "translation": "Concordo, mas depende do trabalho."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm not sure about that.",
+   "translation": "Não tenho certeza disso.",
+   "rule": "Discorda de leve."
+  },
+  {
+   "id": "en-w19-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I'm not sure about that.”?",
+   "options": [
+    "Não tenho certeza disso.",
+    "Na minha opinião, é caro demais.",
+    "Concordo com você."
+   ],
+   "answer": 0,
+   "explanation": "Discorda de leve.",
+   "why": [
+    "",
+    "“Na minha opinião, é caro demais.” se diz “In my opinion, it's too expensive.”.",
+    "“Concordo com você.” se diz “I agree with you.”."
+   ],
+   "example": {
+    "text": "I'm not sure about that.",
+    "translation": "Não tenho certeza disso."
+   },
+   "more": {
+    "text": "I'm sure it's a mistake.",
+    "translation": "Tenho certeza de que é um engano."
+   }
+  },
+  {
+   "id": "en-w19-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It ___ on the price. (Depende do preço.)",
+   "answers": [
+    "depends"
+   ],
+   "explanation": "Depende de = depends on.",
+   "example": {
+    "text": "It depends on the price.",
+    "translation": "Depende do preço."
+   },
+   "more": {
+    "text": "I agree, but it depends on the job.",
+    "translation": "Concordo, mas depende do trabalho."
+   }
+  },
+  {
+   "id": "en-w19-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "In my ___, it's too expensive. (Na minha opinião, é caro demais.)",
+   "answers": [
+    "opinion"
+   ],
+   "explanation": "Abre a opinião com clareza.",
+   "example": {
+    "text": "In my opinion, it's too expensive.",
+    "translation": "Na minha opinião, é caro demais."
+   },
+   "more": {
+    "text": "In my opinion, we lose too much time.",
+    "translation": "Na minha opinião, perdemos tempo demais."
+   }
+  },
+  {
+   "id": "en-w19-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm not ___ about that. (Não tenho certeza disso.)",
+   "answers": [
+    "sure"
+   ],
+   "explanation": "Discorda de leve.",
+   "example": {
+    "text": "I'm not sure about that.",
+    "translation": "Não tenho certeza disso."
+   },
+   "more": {
+    "text": "I'm sure it's a mistake.",
+    "translation": "Tenho certeza de que é um engano."
+   }
+  },
+  {
+   "id": "en-w19-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Concordo com você.",
+   "instruction": "Escreva em inglês. Use: agree",
+   "answers": [
+    "I agree with you."
+   ],
+   "explanation": "Concordo = I agree, sem am.",
+   "example": {
+    "text": "I agree with you.",
+    "translation": "Concordo com você."
+   },
+   "more": {
+    "text": "I agree, but it depends on the job.",
+    "translation": "Concordo, mas depende do trabalho."
+   }
+  },
+  {
+   "id": "en-w19-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I see your point, but it's risky.",
+   "answers": [
+    "I see your point, but it's risky."
+   ],
+   "explanation": "Entendo seu ponto, mas é arriscado.",
+   "lang": "en",
+   "example": {
+    "text": "I see your point, but it's risky.",
+    "translation": "Entendo seu ponto, mas é arriscado."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "I think we should work from home.",
+     "translation": "Acho que deveríamos trabalhar de casa."
+    },
+    {
+     "speaker": "Tom",
+     "text": "I see your point, but I like the office.",
+     "translation": "Entendo, mas gosto do escritório."
+    },
+    {
+     "speaker": "Ana",
+     "text": "In my opinion, we lose too much time.",
+     "translation": "Na minha opinião, perdemos tempo demais."
+    },
+    {
+     "speaker": "Tom",
+     "text": "I agree, but it depends on the job.",
+     "translation": "Concordo, mas depende do trabalho."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w19-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Dê sua opinião sobre trabalhar de casa.",
+  "model": "In my opinion, it's good. I agree that we save time. It depends on the job.",
+  "checklist": [
+   "Usei In my opinion",
+   "Usei I agree",
+   "Usei It depends on"
+  ]
+ },
+ "vocabulary": []
+}

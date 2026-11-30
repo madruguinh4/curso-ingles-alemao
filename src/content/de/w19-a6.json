@@ -1,0 +1,307 @@
+{
+ "id": "de-w19-a6",
+ "weekId": "de-w19",
+ "language": "de",
+ "title": "Quanto mais, melhor",
+ "objective": "Dar força ao argumento.",
+ "steps": [
+  {
+   "id": "de-w19-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Está chovendo, mesmo assim vou passear.”",
+   "tokens": [
+    "Es",
+    "regnet",
+    "trotzdem",
+    "gehe",
+    "ich",
+    "spazieren"
+   ],
+   "answer": "Es regnet trotzdem gehe ich spazieren",
+   "explanation": "Es regnet, trotzdem gehe ich spazieren. = Está chovendo, mesmo assim vou passear.",
+   "example": {
+    "text": "Es regnet, trotzdem gehe ich spazieren.",
+    "translation": "Está chovendo, mesmo assim vou passear."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Je mehr ich lese, desto besser verstehe ich.",
+   "translation": "Quanto mais leio, melhor entendo.",
+   "rule": "Je… desto = quanto mais… mais."
+  },
+  {
+   "id": "de-w19-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Je mehr ich lese, desto besser verstehe ich.”?",
+   "options": [
+    "Ela fala tanto alemão como inglês.",
+    "Quanto mais leio, melhor entendo.",
+    "Ele não come carne nem peixe."
+   ],
+   "answer": 1,
+   "explanation": "Je… desto = quanto mais… mais.",
+   "why": [
+    "“Ela fala tanto alemão como inglês.” se diz “Sie spricht sowohl Deutsch als auch Englisch.”.",
+    "",
+    "“Ele não come carne nem peixe.” se diz “Er isst weder Fleisch noch Fisch.”."
+   ],
+   "example": {
+    "text": "Je mehr ich lese, desto besser verstehe ich.",
+    "translation": "Quanto mais leio, melhor entendo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie spricht sowohl Deutsch als auch Englisch.",
+   "translation": "Ela fala tanto alemão como inglês.",
+   "rule": "Sowohl… als auch = tanto… como.",
+   "avoid": {
+    "wrong": "sowohl Deutsch und auch Englisch",
+    "right": "sowohl Deutsch als auch Englisch"
+   }
+  },
+  {
+   "id": "de-w19-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "sowohl Deutsch als auch Englisch",
+    "sowohl Deutsch und auch Englisch"
+   ],
+   "answer": 0,
+   "explanation": "Sowohl… als auch = tanto… como.",
+   "example": {
+    "text": "Sie spricht sowohl Deutsch als auch Englisch.",
+    "translation": "Ela fala tanto alemão como inglês."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er isst weder Fleisch noch Fisch.",
+   "translation": "Ele não come carne nem peixe.",
+   "rule": "Weder… noch já nega."
+  },
+  {
+   "id": "de-w19-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Er isst weder Fleisch noch Fisch.”?",
+   "options": [
+    "Vamos hoje ou amanhã.",
+    "Ele não come carne nem peixe.",
+    "Isso não é só barato, mas também bom."
+   ],
+   "answer": 1,
+   "explanation": "Weder… noch já nega.",
+   "why": [
+    "“Vamos hoje ou amanhã.” se diz “Wir fahren entweder heute oder morgen.”.",
+    "",
+    "“Isso não é só barato, mas também bom.” se diz “Das ist nicht nur billig, sondern auch gut.”."
+   ],
+   "example": {
+    "text": "Er isst weder Fleisch noch Fisch.",
+    "translation": "Ele não come carne nem peixe."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir fahren entweder heute oder morgen.",
+   "translation": "Vamos hoje ou amanhã.",
+   "rule": "Entweder… oder = ou… ou."
+  },
+  {
+   "id": "de-w19-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vamos hoje ou amanhã.”",
+   "tokens": [
+    "Wir",
+    "fahren",
+    "entweder",
+    "heute",
+    "oder",
+    "morgen"
+   ],
+   "answer": "Wir fahren entweder heute oder morgen",
+   "explanation": "Entweder… oder = ou… ou.",
+   "example": {
+    "text": "Wir fahren entweder heute oder morgen.",
+    "translation": "Vamos hoje ou amanhã."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist nicht nur billig, sondern auch gut.",
+   "translation": "Isso não é só barato, mas também bom.",
+   "rule": "Nicht nur… sondern auch."
+  },
+  {
+   "id": "de-w19-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Das ist nicht nur billig, sondern auch gut.”?",
+   "options": [
+    "Quanto mais leio, melhor entendo.",
+    "Isso não é só barato, mas também bom.",
+    "Ela fala tanto alemão como inglês."
+   ],
+   "answer": 1,
+   "explanation": "Nicht nur… sondern auch.",
+   "why": [
+    "“Quanto mais leio, melhor entendo.” se diz “Je mehr ich lese, desto besser verstehe ich.”.",
+    "",
+    "“Ela fala tanto alemão como inglês.” se diz “Sie spricht sowohl Deutsch als auch Englisch.”."
+   ],
+   "example": {
+    "text": "Das ist nicht nur billig, sondern auch gut.",
+    "translation": "Isso não é só barato, mas também bom."
+   }
+  },
+  {
+   "id": "de-w19-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir fahren ___ heute oder morgen. (Vamos hoje ou amanhã.)",
+   "answers": [
+    "entweder"
+   ],
+   "explanation": "Entweder… oder = ou… ou.",
+   "example": {
+    "text": "Wir fahren entweder heute oder morgen.",
+    "translation": "Vamos hoje ou amanhã."
+   }
+  },
+  {
+   "id": "de-w19-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Je mehr ich lese, ___ besser verstehe ich. (Quanto mais leio, melhor entendo.)",
+   "answers": [
+    "desto"
+   ],
+   "explanation": "Je… desto = quanto mais… mais.",
+   "example": {
+    "text": "Je mehr ich lese, desto besser verstehe ich.",
+    "translation": "Quanto mais leio, melhor entendo."
+   }
+  },
+  {
+   "id": "de-w19-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist nicht nur billig, ___ auch gut. (Isso não é só barato, mas também bom.)",
+   "answers": [
+    "sondern"
+   ],
+   "explanation": "Nicht nur… sondern auch.",
+   "example": {
+    "text": "Das ist nicht nur billig, sondern auch gut.",
+    "translation": "Isso não é só barato, mas também bom."
+   }
+  },
+  {
+   "id": "de-w19-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela fala tanto alemão como inglês.",
+   "instruction": "Escreva em alemão. Use: sowohl",
+   "answers": [
+    "Sie spricht sowohl Deutsch als auch Englisch."
+   ],
+   "explanation": "Sowohl… als auch = tanto… como.",
+   "example": {
+    "text": "Sie spricht sowohl Deutsch als auch Englisch.",
+    "translation": "Ela fala tanto alemão como inglês."
+   }
+  },
+  {
+   "id": "de-w19-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Er isst weder Fleisch noch Fisch.",
+   "answers": [
+    "Er isst weder Fleisch noch Fisch."
+   ],
+   "explanation": "Ele não come carne nem peixe.",
+   "lang": "de",
+   "example": {
+    "text": "Er isst weder Fleisch noch Fisch.",
+    "translation": "Ele não come carne nem peixe."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Handys in der Schule?",
+   "sentences": [
+    {
+     "text": "Viele Schulen haben Handys verboten, und ich bin der Meinung, dass das richtig ist.",
+     "translation": "Muitas escolas proibiram celulares, e sou da opinião de que isso está certo."
+    },
+    {
+     "text": "Obwohl Handys beim Lernen helfen können, benutzen die meisten Schüler sie zum Spielen.",
+     "translation": "Embora celulares possam ajudar a aprender, a maioria dos alunos os usa para jogar."
+    },
+    {
+     "text": "Lehrer sagen: Je seltener das Handy da ist, desto mehr sprechen die Kinder miteinander.",
+     "translation": "Os professores dizem: quanto menos o celular está presente, mais as crianças conversam."
+    },
+    {
+     "text": "Einige Eltern sehen das anders, weil sie ihre Kinder erreichen wollen.",
+     "translation": "Alguns pais veem de outro jeito, porque querem falar com os filhos."
+    },
+    {
+     "text": "Das verstehe ich.",
+     "translation": "Entendo."
+    },
+    {
+     "text": "Trotzdem gibt es in jeder Schule ein Büro mit Telefon.",
+     "translation": "Mesmo assim, toda escola tem uma secretaria com telefone."
+    },
+    {
+     "text": "Sechs Stunden ohne Bildschirm sind keine Strafe, sondern ein Geschenk.",
+     "translation": "Seis horas sem tela não são um castigo, e sim um presente."
+    }
+   ]
+  },
+  {
+   "id": "de-w19-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a opinião de quem escreveu?",
+   "options": [
+    "A favor de proibir celulares na escola",
+    "Contra proibir",
+    "Só os pais deveriam decidir"
+   ],
+   "answer": 0,
+   "explanation": "A favor de proibir celulares na escola.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Viele Schulen haben Handys verboten, und ich bin der Meinung, dass das richtig ist.",
+    "translation": "Muitas escolas proibiram celulares, e sou da opinião de que isso está certo."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w19-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 5 frases defendendo uma opinião.",
+  "model": "Ich bin der Meinung, dass Handys verboten sein sollten. Je weniger man spielt, desto mehr lernt man. Obwohl Handys helfen, sind sie ein Problem. Einige sehen das anders. Trotzdem finde ich die Idee gut.",
+  "checklist": [
+   "Usei Ich bin der Meinung",
+   "Usei je… desto",
+   "Usei obwohl",
+   "Escrevi 5 frases"
+  ]
+ },
+ "vocabulary": []
+}

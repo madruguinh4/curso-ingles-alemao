@@ -1,0 +1,301 @@
+{
+ "id": "en-w10-a2",
+ "weekId": "en-w10",
+ "language": "en",
+ "title": "Maior, mais barato",
+ "objective": "Comparar duas coisas.",
+ "steps": [
+  {
+   "id": "en-w10-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela fumava.”",
+   "tokens": [
+    "She",
+    "used",
+    "to",
+    "smoke"
+   ],
+   "answer": "She used to smoke",
+   "explanation": "She used to smoke. = Ela fumava.",
+   "example": {
+    "text": "She used to smoke.",
+    "translation": "Ela fumava."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "My flat is smaller than yours.",
+   "translation": "Meu apartamento é menor que o seu.",
+   "rule": "Palavra curta + er, e depois than."
+  },
+  {
+   "id": "en-w10-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “My flat is smaller than yours.”?",
+   "options": [
+    "Trens são mais caros que ônibus.",
+    "Meu apartamento é menor que o seu.",
+    "Este é mais barato."
+   ],
+   "answer": 1,
+   "explanation": "Palavra curta + er, e depois than.",
+   "why": [
+    "“Trens são mais caros que ônibus.” se diz “Trains are more expensive than buses.”.",
+    "",
+    "“Este é mais barato.” se diz “This one is cheaper.”."
+   ],
+   "example": {
+    "text": "My flat is smaller than yours.",
+    "translation": "Meu apartamento é menor que o seu."
+   },
+   "more": {
+    "text": "This one, but it's smaller.",
+    "translation": "Este, mas é menor."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Trains are more expensive than buses.",
+   "translation": "Trens são mais caros que ônibus.",
+   "rule": "Palavra longa: more antes.",
+   "avoid": {
+    "wrong": "expensiver",
+    "right": "more expensive"
+   }
+  },
+  {
+   "id": "en-w10-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "expensiver",
+    "more expensive"
+   ],
+   "answer": 1,
+   "explanation": "Palavra longa: more antes.",
+   "example": {
+    "text": "Trains are more expensive than buses.",
+    "translation": "Trens são mais caros que ônibus."
+   },
+   "more": {
+    "text": "Yes, but it's more expensive.",
+    "translation": "Sim, mas é mais caro."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "This one is cheaper.",
+   "translation": "Este é mais barato.",
+   "rule": "Cheap + er."
+  },
+  {
+   "id": "en-w10-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “This one is cheaper.”?",
+   "options": [
+    "Sua ideia é melhor que a minha.",
+    "Este é mais barato.",
+    "O tempo está pior hoje."
+   ],
+   "answer": 1,
+   "explanation": "Cheap + er.",
+   "why": [
+    "“Sua ideia é melhor que a minha.” se diz “Your idea is better than mine.”.",
+    "",
+    "“O tempo está pior hoje.” se diz “The weather is worse today.”."
+   ],
+   "example": {
+    "text": "This one is cheaper.",
+    "translation": "Este é mais barato."
+   },
+   "more": {
+    "text": "Which hotel is cheaper?",
+    "translation": "Qual hotel é mais barato?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Your idea is better than mine.",
+   "translation": "Sua ideia é melhor que a minha.",
+   "rule": "Good vira better."
+  },
+  {
+   "id": "en-w10-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sua ideia é melhor que a minha.”",
+   "tokens": [
+    "Your",
+    "idea",
+    "is",
+    "better",
+    "than",
+    "mine"
+   ],
+   "answer": "Your idea is better than mine",
+   "explanation": "Good vira better.",
+   "example": {
+    "text": "Your idea is better than mine.",
+    "translation": "Sua ideia é melhor que a minha."
+   },
+   "more": {
+    "text": "Is the other one better?",
+    "translation": "O outro é melhor?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The weather is worse today.",
+   "translation": "O tempo está pior hoje.",
+   "rule": "Bad vira worse."
+  },
+  {
+   "id": "en-w10-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The weather is worse today.”?",
+   "options": [
+    "Meu apartamento é menor que o seu.",
+    "Trens são mais caros que ônibus.",
+    "O tempo está pior hoje."
+   ],
+   "answer": 2,
+   "explanation": "Bad vira worse.",
+   "why": [
+    "“Meu apartamento é menor que o seu.” se diz “My flat is smaller than yours.”.",
+    "“Trens são mais caros que ônibus.” se diz “Trains are more expensive than buses.”.",
+    ""
+   ],
+   "example": {
+    "text": "The weather is worse today.",
+    "translation": "O tempo está pior hoje."
+   }
+  },
+  {
+   "id": "en-w10-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Your idea is ___ than mine. (Sua ideia é melhor que a minha.)",
+   "answers": [
+    "better"
+   ],
+   "explanation": "Good vira better.",
+   "example": {
+    "text": "Your idea is better than mine.",
+    "translation": "Sua ideia é melhor que a minha."
+   },
+   "more": {
+    "text": "Is the other one better?",
+    "translation": "O outro é melhor?"
+   }
+  },
+  {
+   "id": "en-w10-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My flat is ___ than yours. (Meu apartamento é menor que o seu.)",
+   "answers": [
+    "smaller"
+   ],
+   "explanation": "Palavra curta + er, e depois than.",
+   "example": {
+    "text": "My flat is smaller than yours.",
+    "translation": "Meu apartamento é menor que o seu."
+   },
+   "more": {
+    "text": "This one, but it's smaller.",
+    "translation": "Este, mas é menor."
+   }
+  },
+  {
+   "id": "en-w10-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The weather is ___ today. (O tempo está pior hoje.)",
+   "answers": [
+    "worse"
+   ],
+   "explanation": "Bad vira worse.",
+   "example": {
+    "text": "The weather is worse today.",
+    "translation": "O tempo está pior hoje."
+   }
+  },
+  {
+   "id": "en-w10-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Trens são mais caros que ônibus.",
+   "instruction": "Escreva em inglês. Use: more",
+   "answers": [
+    "Trains are more expensive than buses."
+   ],
+   "explanation": "Palavra longa: more antes.",
+   "example": {
+    "text": "Trains are more expensive than buses.",
+    "translation": "Trens são mais caros que ônibus."
+   },
+   "more": {
+    "text": "Yes, but it's more expensive.",
+    "translation": "Sim, mas é mais caro."
+   }
+  },
+  {
+   "id": "en-w10-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This one is cheaper.",
+   "answers": [
+    "This one is cheaper."
+   ],
+   "explanation": "Este é mais barato.",
+   "lang": "en",
+   "example": {
+    "text": "This one is cheaper.",
+    "translation": "Este é mais barato."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Which hotel is cheaper?",
+     "translation": "Qual hotel é mais barato?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "This one, but it's smaller.",
+     "translation": "Este, mas é menor."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Is the other one better?",
+     "translation": "O outro é melhor?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Yes, but it's more expensive.",
+     "translation": "Sim, mas é mais caro."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w10-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Compare duas cidades em 3 frases.",
+  "model": "My city is smaller than London. London is more expensive. My city is better.",
+  "checklist": [
+   "Usei -er than",
+   "Usei more",
+   "Usei better ou worse"
+  ]
+ },
+ "vocabulary": []
+}

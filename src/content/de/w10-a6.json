@@ -1,0 +1,293 @@
+{
+ "id": "de-w10-a6",
+ "weekId": "de-w10",
+ "language": "de",
+ "title": "Um casaco vermelho",
+ "objective": "Descrever coisas.",
+ "steps": [
+  {
+   "id": "de-w10-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Este é o melhor filme.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "der",
+    "beste",
+    "Film"
+   ],
+   "answer": "Das ist der beste Film",
+   "explanation": "Das ist der beste Film. = Este é o melhor filme.",
+   "example": {
+    "text": "Das ist der beste Film.",
+    "translation": "Este é o melhor filme."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das ist ein roter Mantel.",
+   "translation": "Este é um casaco vermelho.",
+   "rule": "Ein com der: a característica ganha -er.",
+   "avoid": {
+    "wrong": "ein rote Mantel",
+    "right": "ein roter Mantel"
+   }
+  },
+  {
+   "id": "de-w10-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "ein roter Mantel",
+    "ein rote Mantel"
+   ],
+   "answer": 0,
+   "explanation": "Ein com der: a característica ganha -er.",
+   "example": {
+    "text": "Das ist ein roter Mantel.",
+    "translation": "Este é um casaco vermelho."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie hat ein neues Auto.",
+   "translation": "Ela tem um carro novo.",
+   "rule": "Ein com das: -es."
+  },
+  {
+   "id": "de-w10-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela tem um carro novo.”",
+   "tokens": [
+    "Sie",
+    "hat",
+    "ein",
+    "neues",
+    "Auto"
+   ],
+   "answer": "Sie hat ein neues Auto",
+   "explanation": "Ein com das: -es.",
+   "example": {
+    "text": "Sie hat ein neues Auto.",
+    "translation": "Ela tem um carro novo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich suche eine kleine Wohnung.",
+   "translation": "Procuro um apartamento pequeno.",
+   "rule": "Eine: -e."
+  },
+  {
+   "id": "de-w10-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich suche eine kleine Wohnung.”?",
+   "options": [
+    "Procuro um apartamento pequeno.",
+    "Ele usa um chapéu preto.",
+    "O carro novo é caro."
+   ],
+   "answer": 0,
+   "explanation": "Eine: -e.",
+   "why": [
+    "",
+    "“Ele usa um chapéu preto.” se diz “Er trägt einen schwarzen Hut.”.",
+    "“O carro novo é caro.” se diz “Das neue Auto ist teuer.”."
+   ],
+   "example": {
+    "text": "Ich suche eine kleine Wohnung.",
+    "translation": "Procuro um apartamento pequeno."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er trägt einen schwarzen Hut.",
+   "translation": "Ele usa um chapéu preto.",
+   "rule": "Einen: -en."
+  },
+  {
+   "id": "de-w10-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele usa um chapéu preto.”",
+   "tokens": [
+    "Er",
+    "trägt",
+    "einen",
+    "schwarzen",
+    "Hut"
+   ],
+   "answer": "Er trägt einen schwarzen Hut",
+   "explanation": "Einen: -en.",
+   "example": {
+    "text": "Er trägt einen schwarzen Hut.",
+    "translation": "Ele usa um chapéu preto."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das neue Auto ist teuer.",
+   "translation": "O carro novo é caro.",
+   "rule": "Com der, die ou das como sujeito: -e."
+  },
+  {
+   "id": "de-w10-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Das neue Auto ist teuer.”?",
+   "options": [
+    "O carro novo é caro.",
+    "Este é um casaco vermelho.",
+    "Ela tem um carro novo."
+   ],
+   "answer": 0,
+   "explanation": "Com der, die ou das como sujeito: -e.",
+   "why": [
+    "",
+    "“Este é um casaco vermelho.” se diz “Das ist ein roter Mantel.”.",
+    "“Ela tem um carro novo.” se diz “Sie hat ein neues Auto.”."
+   ],
+   "example": {
+    "text": "Das neue Auto ist teuer.",
+    "translation": "O carro novo é caro."
+   }
+  },
+  {
+   "id": "de-w10-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er trägt einen ___ Hut. (Ele usa um chapéu preto.)",
+   "answers": [
+    "schwarzen"
+   ],
+   "explanation": "Einen: -en.",
+   "example": {
+    "text": "Er trägt einen schwarzen Hut.",
+    "translation": "Ele usa um chapéu preto."
+   }
+  },
+  {
+   "id": "de-w10-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist ein ___ Mantel. (Este é um casaco vermelho.)",
+   "answers": [
+    "roter"
+   ],
+   "explanation": "Ein com der: a característica ganha -er.",
+   "example": {
+    "text": "Das ist ein roter Mantel.",
+    "translation": "Este é um casaco vermelho."
+   }
+  },
+  {
+   "id": "de-w10-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ Auto ist teuer. (O carro novo é caro.)",
+   "answers": [
+    "neue"
+   ],
+   "explanation": "Com der, die ou das como sujeito: -e.",
+   "example": {
+    "text": "Das neue Auto ist teuer.",
+    "translation": "O carro novo é caro."
+   }
+  },
+  {
+   "id": "de-w10-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela tem um carro novo.",
+   "instruction": "Escreva em alemão. Use: neues",
+   "answers": [
+    "Sie hat ein neues Auto."
+   ],
+   "explanation": "Ein com das: -es.",
+   "example": {
+    "text": "Sie hat ein neues Auto.",
+    "translation": "Ela tem um carro novo."
+   }
+  },
+  {
+   "id": "de-w10-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich suche eine kleine Wohnung.",
+   "answers": [
+    "Ich suche eine kleine Wohnung."
+   ],
+   "explanation": "Procuro um apartamento pequeno.",
+   "lang": "de",
+   "example": {
+    "text": "Ich suche eine kleine Wohnung.",
+    "translation": "Procuro um apartamento pequeno."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Meine Nachbarn",
+   "sentences": [
+    {
+     "text": "Im ersten Stock wohnt eine alte Frau mit einem kleinen Hund.",
+     "translation": "No primeiro andar mora uma senhora idosa com um cachorrinho."
+    },
+    {
+     "text": "Sie ist die netteste Person im Haus.",
+     "translation": "Ela é a pessoa mais simpática do prédio."
+    },
+    {
+     "text": "Neben ihr wohnt ein junger Mann.",
+     "translation": "Ao lado dela mora um rapaz."
+    },
+    {
+     "text": "Er hat ein teures Auto, aber seine Wohnung ist kleiner als meine.",
+     "translation": "Ele tem um carro caro, mas o apartamento dele é menor que o meu."
+    },
+    {
+     "text": "Am lautesten ist die Familie im dritten Stock: Sie haben vier Kinder und ein Klavier.",
+     "translation": "A mais barulhenta é a família do terceiro andar: eles têm quatro filhos e um piano."
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quem faz mais barulho?",
+   "options": [
+    "O rapaz",
+    "A senhora com o cachorro",
+    "A família do terceiro andar"
+   ],
+   "answer": 2,
+   "explanation": "A família do terceiro andar.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Am lautesten ist die Familie im dritten Stock: Sie haben vier Kinder und ein Klavier.",
+    "translation": "A mais barulhenta é a família do terceiro andar: eles têm quatro filhos e um piano."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w10-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Descreva 3 coisas suas com cor ou tamanho.",
+  "model": "Ich habe einen schwarzen Hut. Ich habe ein neues Auto. Das ist eine kleine Wohnung.",
+  "checklist": [
+   "Usei -en com einen",
+   "Usei -es com ein",
+   "Usei -e com eine"
+  ]
+ },
+ "vocabulary": []
+}

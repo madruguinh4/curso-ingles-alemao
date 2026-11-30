@@ -1,0 +1,293 @@
+{
+ "id": "de-w07-a4",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Você pode vir?",
+ "objective": "Convidar, aceitar e recusar.",
+ "steps": [
+  {
+   "id": "de-w07-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Quanto custam os sapatos?”",
+   "tokens": [
+    "Was",
+    "kosten",
+    "die",
+    "Schuhe"
+   ],
+   "answer": "Was kosten die Schuhe",
+   "explanation": "Was kosten die Schuhe? = Quanto custam os sapatos?",
+   "example": {
+    "text": "Was kosten die Schuhe?",
+    "translation": "Quanto custam os sapatos?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Kannst du schwimmen?",
+   "translation": "Você sabe nadar?",
+   "rule": "Können = saber ou poder."
+  },
+  {
+   "id": "de-w07-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Kannst du schwimmen?”?",
+   "options": [
+    "Não posso ir hoje.",
+    "Vamos ao cinema!",
+    "Você sabe nadar?"
+   ],
+   "answer": 2,
+   "explanation": "Können = saber ou poder.",
+   "why": [
+    "“Não posso ir hoje.” se diz “Ich kann heute nicht kommen.”.",
+    "“Vamos ao cinema!” se diz “Gehen wir ins Kino!”.",
+    ""
+   ],
+   "example": {
+    "text": "Kannst du schwimmen?",
+    "translation": "Você sabe nadar?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich kann heute nicht kommen.",
+   "translation": "Não posso ir hoje.",
+   "rule": "Nicht vem antes da ação final.",
+   "avoid": {
+    "wrong": "Ich kann heute kommen nicht.",
+    "right": "Ich kann heute nicht kommen."
+   }
+  },
+  {
+   "id": "de-w07-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich kann heute kommen nicht.",
+    "Ich kann heute nicht kommen."
+   ],
+   "answer": 1,
+   "explanation": "Nicht vem antes da ação final.",
+   "example": {
+    "text": "Ich kann heute nicht kommen.",
+    "translation": "Não posso ir hoje."
+   },
+   "more": {
+    "text": "Leider nicht.",
+    "translation": "Infelizmente não."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Gehen wir ins Kino!",
+   "translation": "Vamos ao cinema!",
+   "rule": "Convite: verbo antes de wir."
+  },
+  {
+   "id": "de-w07-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Gehen wir ins Kino!”?",
+   "options": [
+    "Você tem tempo na sexta?",
+    "Infelizmente não tenho tempo.",
+    "Vamos ao cinema!"
+   ],
+   "answer": 2,
+   "explanation": "Convite: verbo antes de wir.",
+   "why": [
+    "“Você tem tempo na sexta?” se diz “Hast du am Freitag Zeit?”.",
+    "“Infelizmente não tenho tempo.” se diz “Leider habe ich keine Zeit.”.",
+    ""
+   ],
+   "example": {
+    "text": "Gehen wir ins Kino!",
+    "translation": "Vamos ao cinema!"
+   },
+   "more": {
+    "text": "Ja, gern! Gehen wir ins Kino!",
+    "translation": "Sim, com prazer! Vamos ao cinema!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Hast du am Freitag Zeit?",
+   "translation": "Você tem tempo na sexta?",
+   "rule": "Dia da semana usa am."
+  },
+  {
+   "id": "de-w07-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tem tempo na sexta?”",
+   "tokens": [
+    "Hast",
+    "du",
+    "am",
+    "Freitag",
+    "Zeit"
+   ],
+   "answer": "Hast du am Freitag Zeit",
+   "explanation": "Dia da semana usa am.",
+   "example": {
+    "text": "Hast du am Freitag Zeit?",
+    "translation": "Você tem tempo na sexta?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Leider habe ich keine Zeit.",
+   "translation": "Infelizmente não tenho tempo.",
+   "rule": "Leider suaviza o não."
+  },
+  {
+   "id": "de-w07-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Leider habe ich keine Zeit.”?",
+   "options": [
+    "Você sabe nadar?",
+    "Não posso ir hoje.",
+    "Infelizmente não tenho tempo."
+   ],
+   "answer": 2,
+   "explanation": "Leider suaviza o não.",
+   "why": [
+    "“Você sabe nadar?” se diz “Kannst du schwimmen?”.",
+    "“Não posso ir hoje.” se diz “Ich kann heute nicht kommen.”.",
+    ""
+   ],
+   "example": {
+    "text": "Leider habe ich keine Zeit.",
+    "translation": "Infelizmente não tenho tempo."
+   },
+   "more": {
+    "text": "Leider nicht.",
+    "translation": "Infelizmente não."
+   }
+  },
+  {
+   "id": "de-w07-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Hast du am ___ Zeit? (Você tem tempo na sexta?)",
+   "answers": [
+    "Freitag"
+   ],
+   "explanation": "Dia da semana usa am.",
+   "example": {
+    "text": "Hast du am Freitag Zeit?",
+    "translation": "Você tem tempo na sexta?"
+   }
+  },
+  {
+   "id": "de-w07-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Kannst du ___? (Você sabe nadar?)",
+   "answers": [
+    "schwimmen"
+   ],
+   "explanation": "Können = saber ou poder.",
+   "example": {
+    "text": "Kannst du schwimmen?",
+    "translation": "Você sabe nadar?"
+   }
+  },
+  {
+   "id": "de-w07-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ habe ich keine Zeit. (Infelizmente não tenho tempo.)",
+   "answers": [
+    "Leider"
+   ],
+   "explanation": "Leider suaviza o não.",
+   "example": {
+    "text": "Leider habe ich keine Zeit.",
+    "translation": "Infelizmente não tenho tempo."
+   },
+   "more": {
+    "text": "Leider nicht.",
+    "translation": "Infelizmente não."
+   }
+  },
+  {
+   "id": "de-w07-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Não posso ir hoje.",
+   "instruction": "Escreva em alemão. Use: nicht",
+   "answers": [
+    "Ich kann heute nicht kommen."
+   ],
+   "explanation": "Nicht vem antes da ação final.",
+   "example": {
+    "text": "Ich kann heute nicht kommen.",
+    "translation": "Não posso ir hoje."
+   },
+   "more": {
+    "text": "Leider nicht.",
+    "translation": "Infelizmente não."
+   }
+  },
+  {
+   "id": "de-w07-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich kann nicht schwimmen.",
+   "answers": [
+    "Ich kann nicht schwimmen."
+   ],
+   "explanation": "Eu não sei nadar.",
+   "lang": "de",
+   "example": {
+    "text": "Ich kann nicht schwimmen.",
+    "translation": "Eu não sei nadar."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Hast du am Freitag Zeit?",
+     "translation": "Você tem tempo na sexta?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Leider nicht.",
+     "translation": "Infelizmente não."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Kannst du am Sonntag kommen?",
+     "translation": "Você pode vir no domingo?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Ja, gern! Gehen wir ins Kino!",
+     "translation": "Sim, com prazer! Vamos ao cinema!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w07-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Convide alguém e dê uma desculpa educada.",
+  "model": "Gehen wir ins Kino! Hast du am Freitag Zeit? Leider habe ich keine Zeit.",
+  "checklist": [
+   "Convidei com Gehen wir",
+   "Usei am com o dia",
+   "Recusei com leider"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/785332"
+}

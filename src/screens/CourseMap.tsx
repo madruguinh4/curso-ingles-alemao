@@ -6,7 +6,7 @@ import { db } from '../lib/db'
 import { MONTH_TITLES, TOTAL_MONTHS, TOTAL_WEEKS, weeksFor } from '../content/curriculum'
 import { contentStats, lessonsForWeek } from '../lib/content'
 import { demonstratedObjectives } from '../lib/progress'
-import { currentWeek, lessonStatus, lessonsBefore } from '../lib/course'
+import { currentCompletions, currentWeek, lessonStatus, lessonsBefore } from '../lib/course'
 import { skipLesson, unskipLesson, skipBefore } from '../lib/skip'
 import { LANGUAGE_NAMES } from '../lib/types'
 import { useActiveEnrollment } from '../state/useEnrollments'
@@ -16,7 +16,7 @@ export function CourseMap() {
   const { enrollmentId } = useParams()
   const { enrollment: e, loading } = useActiveEnrollment(enrollmentId)
   const eid = e?.id ?? -1
-  const completions = useLiveQuery(() => db.completions.where('enrollmentId').equals(eid).toArray(), [eid])
+  const completions = useLiveQuery(() => currentCompletions(eid), [eid])
   const attempts = useLiveQuery(() => db.attempts.where('enrollmentId').equals(eid).toArray(), [eid])
   const [flash, setFlash] = useState<string>()
   if (loading || !e || !completions || !attempts) return <Spinner />
@@ -35,9 +35,9 @@ export function CourseMap() {
   }
 
   return (
-    <Screen title={`Trilha de ${LANGUAGE_NAMES[lang]}`} subtitle={`${TOTAL_WEEKS} semanas em ${TOTAL_MONTHS} meses · A1 → A2 → B1`}>
+    <Screen title={`Trilha de ${LANGUAGE_NAMES[lang]}`} subtitle={`${TOTAL_WEEKS} unidades · ${stats.lessons} aulas · A1, A2 e B1`}>
       <Notice>
-        <b>{stats.lessons} aulas prontas</b> em {stats.weeksWithLessons} de {TOTAL_WEEKS} semanas. Nada fica bloqueado: abra qualquer aula, pule o que já sabe ou use <b>Começar daqui</b> em uma semana.
+        Nada fica bloqueado: abra qualquer aula, pule o que já sabe ou use <b>Começar daqui</b> em uma unidade.
       </Notice>
       {flash && <div className="mt-2"><Notice kind="ok">{flash}</Notice></div>}
       <div className="grid gap-3 mt-4">
@@ -57,13 +57,12 @@ export function CourseMap() {
                   return (
                     <li key={w.id} className="border-t pt-3" style={{ borderColor: 'var(--border)' }}>
                       <div className="flex items-center gap-2 flex-wrap">
-                        <span className="chip">S{w.number}</span>
+                        <span className="chip">U{w.number}</span>
                         <b>{w.title}</b>
                         {w.number === cw?.number && <span className="chip chip-accent">atual</span>}
                         {demonstrated.has(w.id) && <span className="chip chip-ok"><Award size={14} /> objetivo demonstrado</span>}
                       </div>
                       <p className="text-sm mt-1"><i>{w.canDo}</i></p>
-                      <p className="text-xs muted mt-1">{w.grammar.join(' · ')}</p>
                       {lessons.length ? (
                         <>
                           <ul className="mt-2 grid gap-1">

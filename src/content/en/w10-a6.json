@@ -1,0 +1,320 @@
+{
+ "id": "en-w10-a6",
+ "weekId": "en-w10",
+ "language": "en",
+ "title": "Tão bom quanto",
+ "objective": "Dizer que são iguais ou que não bastam.",
+ "steps": [
+  {
+   "id": "en-w10-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Esta é a praia mais bonita.”",
+   "tokens": [
+    "This",
+    "is",
+    "the",
+    "most",
+    "beautiful",
+    "beach"
+   ],
+   "answer": "This is the most beautiful beach",
+   "explanation": "This is the most beautiful beach. = Esta é a praia mais bonita.",
+   "example": {
+    "text": "This is the most beautiful beach.",
+    "translation": "Esta é a praia mais bonita."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "He is as tall as his father.",
+   "translation": "Ele é tão alto quanto o pai.",
+   "rule": "Tão… quanto = as… as."
+  },
+  {
+   "id": "en-w10-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “He is as tall as his father.”?",
+   "options": [
+    "Ele é tão alto quanto o pai.",
+    "Não é tão difícil quanto eu pensava.",
+    "Não tenho idade suficiente para dirigir."
+   ],
+   "answer": 0,
+   "explanation": "Tão… quanto = as… as.",
+   "why": [
+    "",
+    "“Não é tão difícil quanto eu pensava.” se diz “It isn't as hard as I thought.”.",
+    "“Não tenho idade suficiente para dirigir.” se diz “I'm not old enough to drive.”."
+   ],
+   "example": {
+    "text": "He is as tall as his father.",
+    "translation": "Ele é tão alto quanto o pai."
+   },
+   "more": {
+    "text": "She is tall.",
+    "translation": "Ela é alta."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It isn't as hard as I thought.",
+   "translation": "Não é tão difícil quanto eu pensava.",
+   "rule": "Negue com isn't as… as."
+  },
+  {
+   "id": "en-w10-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não é tão difícil quanto eu pensava.”",
+   "tokens": [
+    "It",
+    "isn't",
+    "as",
+    "hard",
+    "as",
+    "I",
+    "thought"
+   ],
+   "answer": "It isn't as hard as I thought",
+   "explanation": "Negue com isn't as… as.",
+   "example": {
+    "text": "It isn't as hard as I thought.",
+    "translation": "Não é tão difícil quanto eu pensava."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm not old enough to drive.",
+   "translation": "Não tenho idade suficiente para dirigir.",
+   "rule": "Enough vem depois da característica.",
+   "avoid": {
+    "wrong": "enough old",
+    "right": "old enough"
+   }
+  },
+  {
+   "id": "en-w10-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "old enough",
+    "enough old"
+   ],
+   "answer": 0,
+   "explanation": "Enough vem depois da característica.",
+   "example": {
+    "text": "I'm not old enough to drive.",
+    "translation": "Não tenho idade suficiente para dirigir."
+   },
+   "more": {
+    "text": "We don't have enough money.",
+    "translation": "Não temos dinheiro suficiente."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "There are too many people.",
+   "translation": "Há gente demais.",
+   "rule": "O que se conta: too many."
+  },
+  {
+   "id": "en-w10-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Há gente demais.”",
+   "tokens": [
+    "There",
+    "are",
+    "too",
+    "many",
+    "people"
+   ],
+   "answer": "There are too many people",
+   "explanation": "O que se conta: too many.",
+   "example": {
+    "text": "There are too many people.",
+    "translation": "Há gente demais."
+   },
+   "more": {
+    "text": "How many apples do you want?",
+    "translation": "Quantas maçãs você quer?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We don't have enough money.",
+   "translation": "Não temos dinheiro suficiente.",
+   "rule": "Com coisa, enough vem antes."
+  },
+  {
+   "id": "en-w10-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “We don't have enough money.”?",
+   "options": [
+    "Não temos dinheiro suficiente.",
+    "Ele é tão alto quanto o pai.",
+    "Não é tão difícil quanto eu pensava."
+   ],
+   "answer": 0,
+   "explanation": "Com coisa, enough vem antes.",
+   "why": [
+    "",
+    "“Ele é tão alto quanto o pai.” se diz “He is as tall as his father.”.",
+    "“Não é tão difícil quanto eu pensava.” se diz “It isn't as hard as I thought.”."
+   ],
+   "example": {
+    "text": "We don't have enough money.",
+    "translation": "Não temos dinheiro suficiente."
+   }
+  },
+  {
+   "id": "en-w10-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "There are too ___ people. (Há gente demais.)",
+   "answers": [
+    "many"
+   ],
+   "explanation": "O que se conta: too many.",
+   "example": {
+    "text": "There are too many people.",
+    "translation": "Há gente demais."
+   },
+   "more": {
+    "text": "How many apples do you want?",
+    "translation": "Quantas maçãs você quer?"
+   }
+  },
+  {
+   "id": "en-w10-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He is as ___ as his father. (Ele é tão alto quanto o pai.)",
+   "answers": [
+    "tall"
+   ],
+   "explanation": "Tão… quanto = as… as.",
+   "example": {
+    "text": "He is as tall as his father.",
+    "translation": "Ele é tão alto quanto o pai."
+   },
+   "more": {
+    "text": "She is tall.",
+    "translation": "Ela é alta."
+   }
+  },
+  {
+   "id": "en-w10-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We don't have enough ___. (Não temos dinheiro suficiente.)",
+   "answers": [
+    "money"
+   ],
+   "explanation": "Com coisa, enough vem antes.",
+   "example": {
+    "text": "We don't have enough money.",
+    "translation": "Não temos dinheiro suficiente."
+   }
+  },
+  {
+   "id": "en-w10-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Não é tão difícil quanto eu pensava.",
+   "instruction": "Escreva em inglês. Use: hard",
+   "answers": [
+    "It isn't as hard as I thought.",
+    "It is not as hard as I thought.",
+    "It'sn't as hard as I thought.",
+    "It's not as hard as I thought."
+   ],
+   "explanation": "Negue com isn't as… as.",
+   "example": {
+    "text": "It isn't as hard as I thought.",
+    "translation": "Não é tão difícil quanto eu pensava."
+   }
+  },
+  {
+   "id": "en-w10-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I'm not old enough to drive.",
+   "answers": [
+    "I'm not old enough to drive.",
+    "I am not old enough to drive."
+   ],
+   "explanation": "Não tenho idade suficiente para dirigir.",
+   "lang": "en",
+   "example": {
+    "text": "I'm not old enough to drive.",
+    "translation": "Não tenho idade suficiente para dirigir."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "City or village?",
+   "sentences": [
+    {
+     "text": "Mark lives in London.",
+     "translation": "Mark mora em Londres."
+    },
+    {
+     "text": "He likes it, but there are too many people and the flats are expensive.",
+     "translation": "Ele gosta, mas há gente demais e os apartamentos são caros."
+    },
+    {
+     "text": "His sister Amy lives in a village.",
+     "translation": "Sua irmã Amy mora em um vilarejo."
+    },
+    {
+     "text": "Her house is as big as four London flats.",
+     "translation": "A casa dela é tão grande quanto quatro apartamentos de Londres."
+    },
+    {
+     "text": "The village isn't as exciting as the city, but Amy is happier than Mark.",
+     "translation": "O vilarejo não é tão empolgante quanto a cidade, mas Amy é mais feliz que Mark."
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que o texto diz de Amy?",
+   "options": [
+    "Mora em Londres",
+    "É mais feliz que Mark",
+    "Tem quatro casas"
+   ],
+   "answer": 1,
+   "explanation": "É mais feliz que Mark.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "The village isn't as exciting as the city, but Amy is happier than Mark.",
+    "translation": "O vilarejo não é tão empolgante quanto a cidade, mas Amy é mais feliz que Mark."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w10-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Compare sua cidade com outra usando as… as e enough.",
+  "model": "My city isn't as big as London. There are enough parks. It's as beautiful as Rio.",
+  "checklist": [
+   "Usei as… as",
+   "Usei enough",
+   "Escrevi 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

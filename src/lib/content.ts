@@ -26,6 +26,14 @@ export function contentStats(language: Language) {
 const vocabById = new Map(LESSONS.flatMap((l) => l.vocabulary.map((v) => [v.id, { ...v, lessonId: l.id, language: l.language }] as const)))
 export const getVocab = (id: string) => vocabById.get(id)
 
-export const isExercise = (s: Step): s is Exercise => s.type !== 'learn' && s.type !== 'dialogue'
+export const isExercise = (s: Step): s is Exercise => s.type !== 'learn' && s.type !== 'dialogue' && s.type !== 'reading' && s.type !== 'words'
 /** Exercícios guiados da aula, na ordem em que aparecem (sem a produção final). */
 export const exercisesOf = (l: Lesson): Exercise[] => l.steps.filter(isExercise)
+
+// Significado de cada palavra ensinada, para explicar erros ("você usou X, que quer dizer…").
+const glosses = new Map<string, string>()
+for (const l of LESSONS) for (const s of l.steps) if (s.type === 'words') for (const w of s.items) {
+  const form = w.term.replace(/^(der|die|das) /, '').split(',')[0].trim().toLowerCase().replace(/ß/g, 'ss')
+  if (!form.includes(' ') && !glosses.has(`${l.language}:${form}`)) glosses.set(`${l.language}:${form}`, w.translation)
+}
+export const glossOf = (language: Language, form: string): string | undefined => glosses.get(`${language}:${form}`)

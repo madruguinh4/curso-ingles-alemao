@@ -1,0 +1,350 @@
+{
+ "id": "de-w13-a5",
+ "weekId": "de-w13",
+ "language": "de",
+ "title": "Palavras: Faça assim",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w13-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Amanhã vai esquentar.”",
+   "tokens": [
+    "Morgen",
+    "wird",
+    "es",
+    "warm"
+   ],
+   "answer": "Morgen wird es warm",
+   "explanation": "Morgen wird es warm. = Amanhã vai esquentar.",
+   "example": {
+    "text": "Morgen wird es warm.",
+    "translation": "Amanhã vai esquentar."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ausmachen",
+     "translation": "apagar, desligar"
+    },
+    {
+     "term": "das Licht, die Lichter",
+     "translation": "luz"
+    },
+    {
+     "term": "die Tablette, die Tabletten",
+     "translation": "comprimido"
+    },
+    {
+     "term": "leise",
+     "translation": "baixo, silencioso"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ausmachen",
+     "translation": "apagar, desligar"
+    },
+    {
+     "term": "das Licht",
+     "translation": "luz"
+    },
+    {
+     "term": "die Tablette",
+     "translation": "comprimido"
+    },
+    {
+     "term": "leise",
+     "translation": "baixo, silencioso"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Mach bitte das Licht aus.",
+    "translation": "Apague a luz, por favor."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Platz nehmen",
+     "translation": "sentar-se"
+    },
+    {
+     "term": "vergessen",
+     "translation": "esquecer"
+    },
+    {
+     "term": "mach",
+     "translation": "faça"
+    },
+    {
+     "term": "nimm",
+     "translation": "pegue, tome"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Platz nehmen",
+     "translation": "sentar-se"
+    },
+    {
+     "term": "vergessen",
+     "translation": "esquecer"
+    },
+    {
+     "term": "mach",
+     "translation": "faça"
+    },
+    {
+     "term": "nimm",
+     "translation": "pegue, tome"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Mach bitte das Licht aus.",
+    "translation": "Apague a luz, por favor."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "seid",
+     "translation": "sejam"
+    },
+    {
+     "term": "vergiss",
+     "translation": "esqueça"
+    },
+    {
+     "term": "macht",
+     "translation": "façam"
+    },
+    {
+     "term": "vergesst",
+     "translation": "esqueçam"
+    },
+    {
+     "term": "neuer",
+     "translation": "novo"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "seid",
+     "translation": "sejam"
+    },
+    {
+     "term": "vergiss",
+     "translation": "esqueça"
+    },
+    {
+     "term": "macht",
+     "translation": "façam"
+    },
+    {
+     "term": "vergesst",
+     "translation": "esqueçam"
+    },
+    {
+     "term": "neuer",
+     "translation": "novo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Seid bitte leise!",
+    "translation": "Façam silêncio, por favor!"
+   }
+  },
+  {
+   "id": "de-w13-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “apagar, desligar”?",
+   "options": [
+    "das Licht",
+    "ausmachen",
+    "die Tablette"
+   ],
+   "answer": 1,
+   "explanation": "ausmachen = apagar, desligar",
+   "why": [
+    "“das Licht” quer dizer “luz”.",
+    "",
+    "“die Tablette” quer dizer “comprimido”."
+   ],
+   "example": {
+    "text": "Mach bitte das Licht aus.",
+    "translation": "Apague a luz, por favor."
+   }
+  },
+  {
+   "id": "de-w13-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “comprimido”?",
+   "options": [
+    "leise",
+    "die Tablette",
+    "Platz nehmen"
+   ],
+   "answer": 1,
+   "explanation": "die Tablette = comprimido",
+   "why": [
+    "“leise” quer dizer “baixo, silencioso”.",
+    "",
+    "“Platz nehmen” quer dizer “sentar-se”."
+   ],
+   "example": {
+    "text": "Nimm zwei Tabletten am Tag.",
+    "translation": "Tome dois comprimidos por dia."
+   }
+  },
+  {
+   "id": "de-w13-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “sentar-se”?",
+   "options": [
+    "vergessen",
+    "ausmachen",
+    "Platz nehmen"
+   ],
+   "answer": 2,
+   "explanation": "Platz nehmen = sentar-se",
+   "why": [
+    "“vergessen” quer dizer “esquecer”.",
+    "“ausmachen” quer dizer “apagar, desligar”.",
+    ""
+   ],
+   "example": {
+    "text": "Nehmen Sie Platz.",
+    "translation": "Sente-se, por favor."
+   }
+  },
+  {
+   "id": "de-w13-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "das Licht",
+   "answers": [
+    "das Licht",
+    "Licht"
+   ],
+   "explanation": "luz",
+   "lang": "de",
+   "example": {
+    "text": "Mach bitte das Licht aus.",
+    "translation": "Apague a luz, por favor."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w13-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "ausmachen\ndas Licht\ndie Tablette\nleise\nPlatz nehmen\nvergessen",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w13-a5-v1",
+   "term": "ausmachen",
+   "translation": "apagar, desligar",
+   "example": "Mach bitte das Licht aus.",
+   "exampleTranslation": "Apague a luz, por favor."
+  },
+  {
+   "id": "de-w13-a5-v2",
+   "term": "Licht",
+   "translation": "luz",
+   "example": "Mach bitte das Licht aus.",
+   "exampleTranslation": "Apague a luz, por favor.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Lichter"
+  },
+  {
+   "id": "de-w13-a5-v3",
+   "term": "Tablette",
+   "translation": "comprimido",
+   "example": "Nimm zwei Tabletten am Tag.",
+   "exampleTranslation": "Tome dois comprimidos por dia.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Tabletten"
+  },
+  {
+   "id": "de-w13-a5-v4",
+   "term": "leise",
+   "translation": "baixo, silencioso",
+   "example": "Seid bitte leise!",
+   "exampleTranslation": "Façam silêncio, por favor!"
+  },
+  {
+   "id": "de-w13-a5-v5",
+   "term": "Platz nehmen",
+   "translation": "sentar-se",
+   "example": "Nehmen Sie Platz.",
+   "exampleTranslation": "Sente-se, por favor."
+  },
+  {
+   "id": "de-w13-a5-v6",
+   "term": "vergessen",
+   "translation": "esquecer",
+   "example": "Vergiss den Schlüssel nicht!",
+   "exampleTranslation": "Não esqueça a chave!"
+  },
+  {
+   "id": "de-w13-a5-x1",
+   "term": "macht",
+   "translation": "façam",
+   "example": "Macht bitte das Licht aus, wenn ihr geht.",
+   "exampleTranslation": "Apaguem a luz quando saírem."
+  },
+  {
+   "id": "de-w13-a5-x2",
+   "term": "vergesst",
+   "translation": "esqueçam",
+   "example": "Und vergesst den Schlüssel nicht: Ein neuer kostet dreißig Euro!",
+   "exampleTranslation": "E não esqueçam a chave: uma nova custa trinta euros!"
+  },
+  {
+   "id": "de-w13-a5-x3",
+   "term": "neuer",
+   "translation": "novo",
+   "example": "Und vergesst den Schlüssel nicht: Ein neuer kostet dreißig Euro!",
+   "exampleTranslation": "E não esqueçam a chave: uma nova custa trinta euros!"
+  }
+ ]
+}

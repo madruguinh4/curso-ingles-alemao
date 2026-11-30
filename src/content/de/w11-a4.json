@@ -1,0 +1,313 @@
+{
+ "id": "de-w11-a4",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Se e quando",
+ "objective": "Falar de condições.",
+ "steps": [
+  {
+   "id": "de-w11-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Que bom que você está aqui.”",
+   "tokens": [
+    "Es",
+    "ist",
+    "gut",
+    "dass",
+    "du",
+    "da",
+    "bist"
+   ],
+   "answer": "Es ist gut dass du da bist",
+   "explanation": "Es ist gut, dass du da bist. = Que bom que você está aqui.",
+   "example": {
+    "text": "Es ist gut, dass du da bist.",
+    "translation": "Que bom que você está aqui."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wenn es regnet, bleibe ich zu Hause.",
+   "translation": "Se chover, fico em casa.",
+   "rule": "Depois da parte com wenn vem logo o verbo.",
+   "avoid": {
+    "wrong": "Wenn es regnet, ich bleibe",
+    "right": "Wenn es regnet, bleibe ich"
+   }
+  },
+  {
+   "id": "de-w11-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Wenn es regnet, bleibe ich",
+    "Wenn es regnet, ich bleibe"
+   ],
+   "answer": 0,
+   "explanation": "Depois da parte com wenn vem logo o verbo.",
+   "example": {
+    "text": "Wenn es regnet, bleibe ich zu Hause.",
+    "translation": "Se chover, fico em casa."
+   },
+   "more": {
+    "text": "Ich bleibe hier, weil ich müde bin.",
+    "translation": "Fico aqui porque estou cansado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ruf mich an, wenn du Hilfe brauchst.",
+   "translation": "Me ligue se precisar de ajuda.",
+   "rule": "Com wenn, o verbo vai para o fim."
+  },
+  {
+   "id": "de-w11-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Me ligue se precisar de ajuda.”",
+   "tokens": [
+    "Ruf",
+    "mich",
+    "an",
+    "wenn",
+    "du",
+    "Hilfe",
+    "brauchst"
+   ],
+   "answer": "Ruf mich an wenn du Hilfe brauchst",
+   "explanation": "Com wenn, o verbo vai para o fim.",
+   "example": {
+    "text": "Ruf mich an, wenn du Hilfe brauchst.",
+    "translation": "Me ligue se precisar de ajuda."
+   },
+   "more": {
+    "text": "Wie viel Zucker brauchst du?",
+    "translation": "De quanto açúcar você precisa?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wenn ich Zeit habe, koche ich.",
+   "translation": "Quando tenho tempo, cozinho.",
+   "rule": "Wenn = se, ou sempre que."
+  },
+  {
+   "id": "de-w11-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wenn ich Zeit habe, koche ich.”?",
+   "options": [
+    "O que você faz se o ônibus não vier?",
+    "Espere aqui até eu chegar.",
+    "Quando tenho tempo, cozinho."
+   ],
+   "answer": 2,
+   "explanation": "Wenn = se, ou sempre que.",
+   "why": [
+    "“O que você faz se o ônibus não vier?” se diz “Was machst du, wenn der Bus nicht kommt?”.",
+    "“Espere aqui até eu chegar.” se diz “Warte hier, bis ich komme.”.",
+    ""
+   ],
+   "example": {
+    "text": "Wenn ich Zeit habe, koche ich.",
+    "translation": "Quando tenho tempo, cozinho."
+   },
+   "more": {
+    "text": "Ich habe Hunger, denn ich habe nichts gegessen.",
+    "translation": "Estou com fome, pois não comi nada."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Was machst du, wenn der Bus nicht kommt?",
+   "translation": "O que você faz se o ônibus não vier?",
+   "rule": "Não existe \"se vier\": use o presente."
+  },
+  {
+   "id": "de-w11-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que você faz se o ônibus não vier?”",
+   "tokens": [
+    "Was",
+    "machst",
+    "du",
+    "wenn",
+    "der",
+    "Bus",
+    "nicht",
+    "kommt"
+   ],
+   "answer": "Was machst du wenn der Bus nicht kommt",
+   "explanation": "Não existe \"se vier\": use o presente.",
+   "example": {
+    "text": "Was machst du, wenn der Bus nicht kommt?",
+    "translation": "O que você faz se o ônibus não vier?"
+   },
+   "more": {
+    "text": "Er kommt nicht, weil er arbeiten muss.",
+    "translation": "Ele não vem porque tem que trabalhar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Warte hier, bis ich komme.",
+   "translation": "Espere aqui até eu chegar.",
+   "rule": "Bis = até."
+  },
+  {
+   "id": "de-w11-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Warte hier, bis ich komme.”?",
+   "options": [
+    "Se chover, fico em casa.",
+    "Me ligue se precisar de ajuda.",
+    "Espere aqui até eu chegar."
+   ],
+   "answer": 2,
+   "explanation": "Bis = até.",
+   "why": [
+    "“Se chover, fico em casa.” se diz “Wenn es regnet, bleibe ich zu Hause.”.",
+    "“Me ligue se precisar de ajuda.” se diz “Ruf mich an, wenn du Hilfe brauchst.”.",
+    ""
+   ],
+   "example": {
+    "text": "Warte hier, bis ich komme.",
+    "translation": "Espere aqui até eu chegar."
+   },
+   "more": {
+    "text": "Bis später!",
+    "translation": "Até mais!"
+   }
+  },
+  {
+   "id": "de-w11-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Was machst du, wenn der Bus nicht ___? (O que você faz se o ônibus não vier?)",
+   "answers": [
+    "kommt"
+   ],
+   "explanation": "Não existe \"se vier\": use o presente.",
+   "example": {
+    "text": "Was machst du, wenn der Bus nicht kommt?",
+    "translation": "O que você faz se o ônibus não vier?"
+   },
+   "more": {
+    "text": "Er kommt nicht, weil er arbeiten muss.",
+    "translation": "Ele não vem porque tem que trabalhar."
+   }
+  },
+  {
+   "id": "de-w11-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wenn es regnet, ___ ich zu Hause. (Se chover, fico em casa.)",
+   "answers": [
+    "bleibe"
+   ],
+   "explanation": "Depois da parte com wenn vem logo o verbo.",
+   "example": {
+    "text": "Wenn es regnet, bleibe ich zu Hause.",
+    "translation": "Se chover, fico em casa."
+   },
+   "more": {
+    "text": "Ich bleibe hier, weil ich müde bin.",
+    "translation": "Fico aqui porque estou cansado."
+   }
+  },
+  {
+   "id": "de-w11-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Warte hier, ___ ich komme. (Espere aqui até eu chegar.)",
+   "answers": [
+    "bis"
+   ],
+   "explanation": "Bis = até.",
+   "example": {
+    "text": "Warte hier, bis ich komme.",
+    "translation": "Espere aqui até eu chegar."
+   },
+   "more": {
+    "text": "Bis später!",
+    "translation": "Até mais!"
+   }
+  },
+  {
+   "id": "de-w11-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Me ligue se precisar de ajuda.",
+   "instruction": "Escreva em alemão. Use: brauchst",
+   "answers": [
+    "Ruf mich an, wenn du Hilfe brauchst."
+   ],
+   "explanation": "Com wenn, o verbo vai para o fim.",
+   "example": {
+    "text": "Ruf mich an, wenn du Hilfe brauchst.",
+    "translation": "Me ligue se precisar de ajuda."
+   },
+   "more": {
+    "text": "Wie viel Zucker brauchst du?",
+    "translation": "De quanto açúcar você precisa?"
+   }
+  },
+  {
+   "id": "de-w11-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wenn ich Zeit habe, koche ich.",
+   "answers": [
+    "Wenn ich Zeit habe, koche ich."
+   ],
+   "explanation": "Quando tenho tempo, cozinho.",
+   "lang": "de",
+   "example": {
+    "text": "Wenn ich Zeit habe, koche ich.",
+    "translation": "Quando tenho tempo, cozinho."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Was machen wir, wenn es regnet?",
+     "translation": "O que fazemos se chover?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Dann gehen wir ins Museum.",
+     "translation": "Então vamos ao museu."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Und wenn das Museum zu ist?",
+     "translation": "E se o museu estiver fechado?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Dann trinken wir Kaffee!",
+     "translation": "Aí tomamos café!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w11-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga o que faz em 3 situações com wenn.",
+  "model": "Wenn es regnet, bleibe ich zu Hause. Wenn ich Zeit habe, koche ich. Wenn ich krank bin, gehe ich zum Arzt.",
+  "checklist": [
+   "Usei wenn",
+   "Pus o verbo logo após a vírgula",
+   "Falei 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

@@ -1,0 +1,287 @@
+{
+ "id": "en-w08-a5",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Palavras: E amanhã?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w08-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Uma passagem para Londres, por favor.”",
+   "tokens": [
+    "A",
+    "ticket",
+    "to",
+    "London",
+    "please"
+   ],
+   "answer": "A ticket to London please",
+   "explanation": "A ticket to London, please. = Uma passagem para Londres, por favor.",
+   "example": {
+    "text": "A ticket to London, please.",
+    "translation": "Uma passagem para Londres, por favor."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "travel",
+     "translation": "viajar"
+    },
+    {
+     "term": "tomorrow",
+     "translation": "amanhã"
+    },
+    {
+     "term": "buy",
+     "translation": "comprar"
+    },
+    {
+     "term": "car",
+     "translation": "carro"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "travel",
+     "translation": "viajar"
+    },
+    {
+     "term": "tomorrow",
+     "translation": "amanhã"
+    },
+    {
+     "term": "buy",
+     "translation": "comprar"
+    },
+    {
+     "term": "car",
+     "translation": "carro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "I'm going to travel tomorrow.",
+    "translation": "Eu vou viajar amanhã."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "study",
+     "translation": "estudar"
+    },
+    {
+     "term": "hope",
+     "translation": "esperar (ter esperança)"
+    },
+    {
+     "term": "see",
+     "translation": "ver"
+    },
+    {
+     "term": "soon",
+     "translation": "em breve"
+    },
+    {
+     "term": "she's",
+     "translation": "ela é, está"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "study",
+     "translation": "estudar"
+    },
+    {
+     "term": "hope",
+     "translation": "esperar (ter esperança)"
+    },
+    {
+     "term": "see",
+     "translation": "ver"
+    },
+    {
+     "term": "soon",
+     "translation": "em breve"
+    },
+    {
+     "term": "she's",
+     "translation": "ela é, está"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "She's going to buy a car.",
+    "translation": "Ela vai comprar um carro."
+   }
+  },
+  {
+   "id": "en-w08-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “viajar”?",
+   "options": [
+    "tomorrow",
+    "travel",
+    "buy"
+   ],
+   "answer": 1,
+   "explanation": "travel = viajar",
+   "why": [
+    "“tomorrow” quer dizer “amanhã”.",
+    "",
+    "“buy” quer dizer “comprar”."
+   ],
+   "example": {
+    "text": "I'm going to travel tomorrow.",
+    "translation": "Eu vou viajar amanhã."
+   }
+  },
+  {
+   "id": "en-w08-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “comprar”?",
+   "options": [
+    "car",
+    "buy",
+    "study"
+   ],
+   "answer": 1,
+   "explanation": "buy = comprar",
+   "why": [
+    "“car” quer dizer “carro”.",
+    "",
+    "“study” quer dizer “estudar”."
+   ],
+   "example": {
+    "text": "She's going to buy a car.",
+    "translation": "Ela vai comprar um carro."
+   }
+  },
+  {
+   "id": "en-w08-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “estudar”?",
+   "options": [
+    "hope",
+    "study",
+    "see"
+   ],
+   "answer": 1,
+   "explanation": "study = estudar",
+   "why": [
+    "“hope” quer dizer “esperar (ter esperança)”.",
+    "",
+    "“see” quer dizer “ver”."
+   ],
+   "example": {
+    "text": "Are you going to study?",
+    "translation": "Você vai estudar?"
+   }
+  },
+  {
+   "id": "en-w08-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "tomorrow",
+   "answers": [
+    "tomorrow"
+   ],
+   "explanation": "amanhã",
+   "lang": "en",
+   "example": {
+    "text": "I'm going to travel tomorrow.",
+    "translation": "Eu vou viajar amanhã."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w08-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "travel\ntomorrow\nbuy\ncar\nstudy\nhope\nsee\nsoon",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w08-a5-v1",
+   "term": "travel",
+   "translation": "viajar",
+   "example": "I'm going to travel tomorrow.",
+   "exampleTranslation": "Eu vou viajar amanhã."
+  },
+  {
+   "id": "en-w08-a5-v2",
+   "term": "tomorrow",
+   "translation": "amanhã",
+   "example": "I'm going to travel tomorrow.",
+   "exampleTranslation": "Eu vou viajar amanhã."
+  },
+  {
+   "id": "en-w08-a5-v3",
+   "term": "buy",
+   "translation": "comprar",
+   "example": "She's going to buy a car.",
+   "exampleTranslation": "Ela vai comprar um carro."
+  },
+  {
+   "id": "en-w08-a5-v4",
+   "term": "car",
+   "translation": "carro",
+   "example": "She's going to buy a car.",
+   "exampleTranslation": "Ela vai comprar um carro."
+  },
+  {
+   "id": "en-w08-a5-v5",
+   "term": "study",
+   "translation": "estudar",
+   "example": "Are you going to study?",
+   "exampleTranslation": "Você vai estudar?"
+  },
+  {
+   "id": "en-w08-a5-v6",
+   "term": "hope",
+   "translation": "esperar (ter esperança)",
+   "example": "I hope to see you soon.",
+   "exampleTranslation": "Espero ver você em breve."
+  },
+  {
+   "id": "en-w08-a5-v7",
+   "term": "see",
+   "translation": "ver",
+   "example": "I hope to see you soon.",
+   "exampleTranslation": "Espero ver você em breve."
+  },
+  {
+   "id": "en-w08-a5-v8",
+   "term": "soon",
+   "translation": "em breve",
+   "example": "I hope to see you soon.",
+   "exampleTranslation": "Espero ver você em breve."
+  }
+ ]
+}

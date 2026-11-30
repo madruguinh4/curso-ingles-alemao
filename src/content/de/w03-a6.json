@@ -1,0 +1,288 @@
+{
+ "id": "de-w03-a6",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Do que você gosta?",
+ "objective": "Falar de gostos.",
+ "steps": [
+  {
+   "id": "de-w03-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ele tem cabelo curto.”",
+   "tokens": [
+    "Er",
+    "hat",
+    "kurze",
+    "Haare"
+   ],
+   "answer": "Er hat kurze Haare",
+   "explanation": "Er hat kurze Haare. = Ele tem cabelo curto.",
+   "example": {
+    "text": "Er hat kurze Haare.",
+    "translation": "Ele tem cabelo curto."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich mag Musik.",
+   "translation": "Eu gosto de música.",
+   "rule": "Coisa de que gosto: ich mag."
+  },
+  {
+   "id": "de-w03-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich mag Musik.”?",
+   "options": [
+    "Eu gosto de beber chá.",
+    "Você gosta de cachorros?",
+    "Eu gosto de música."
+   ],
+   "answer": 2,
+   "explanation": "Coisa de que gosto: ich mag.",
+   "why": [
+    "“Eu gosto de beber chá.” se diz “Ich trinke gern Tee.”.",
+    "“Você gosta de cachorros?” se diz “Magst du Hunde?”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich mag Musik.",
+    "translation": "Eu gosto de música."
+   },
+   "more": {
+    "text": "Ich mag keinen Kaffee.",
+    "translation": "Eu não gosto de café."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich trinke gern Tee.",
+   "translation": "Eu gosto de beber chá.",
+   "rule": "Ação de que gosto: verbo + gern.",
+   "avoid": {
+    "wrong": "Ich mag trinken Tee.",
+    "right": "Ich trinke gern Tee."
+   }
+  },
+  {
+   "id": "de-w03-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich mag trinken Tee.",
+    "Ich trinke gern Tee."
+   ],
+   "answer": 1,
+   "explanation": "Ação de que gosto: verbo + gern.",
+   "example": {
+    "text": "Ich trinke gern Tee.",
+    "translation": "Eu gosto de beber chá."
+   },
+   "more": {
+    "text": "Sie liest gern Bücher.",
+    "translation": "Ela gosta de ler livros."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Magst du Hunde?",
+   "translation": "Você gosta de cachorros?",
+   "rule": "Hund no plural = Hunde."
+  },
+  {
+   "id": "de-w03-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Magst du Hunde?”?",
+   "options": [
+    "Eu não gosto de café.",
+    "Ela gosta de ler livros.",
+    "Você gosta de cachorros?"
+   ],
+   "answer": 2,
+   "explanation": "Hund no plural = Hunde.",
+   "why": [
+    "“Eu não gosto de café.” se diz “Ich mag keinen Kaffee.”.",
+    "“Ela gosta de ler livros.” se diz “Sie liest gern Bücher.”.",
+    ""
+   ],
+   "example": {
+    "text": "Magst du Hunde?",
+    "translation": "Você gosta de cachorros?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich mag keinen Kaffee.",
+   "translation": "Eu não gosto de café.",
+   "rule": "Negar coisa: kein. Com der, depois de mag: keinen."
+  },
+  {
+   "id": "de-w03-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não gosto de café.”",
+   "tokens": [
+    "Ich",
+    "mag",
+    "keinen",
+    "Kaffee"
+   ],
+   "answer": "Ich mag keinen Kaffee",
+   "explanation": "Negar coisa: kein. Com der, depois de mag: keinen.",
+   "example": {
+    "text": "Ich mag keinen Kaffee.",
+    "translation": "Eu não gosto de café."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sie liest gern Bücher.",
+   "translation": "Ela gosta de ler livros.",
+   "rule": "Lesen muda: sie liest."
+  },
+  {
+   "id": "de-w03-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Sie liest gern Bücher.”?",
+   "options": [
+    "Eu gosto de música.",
+    "Eu gosto de beber chá.",
+    "Ela gosta de ler livros."
+   ],
+   "answer": 2,
+   "explanation": "Lesen muda: sie liest.",
+   "why": [
+    "“Eu gosto de música.” se diz “Ich mag Musik.”.",
+    "“Eu gosto de beber chá.” se diz “Ich trinke gern Tee.”.",
+    ""
+   ],
+   "example": {
+    "text": "Sie liest gern Bücher.",
+    "translation": "Ela gosta de ler livros."
+   }
+  },
+  {
+   "id": "de-w03-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich mag ___ Kaffee. (Eu não gosto de café.)",
+   "answers": [
+    "keinen"
+   ],
+   "explanation": "Negar coisa: kein. Com der, depois de mag: keinen.",
+   "example": {
+    "text": "Ich mag keinen Kaffee.",
+    "translation": "Eu não gosto de café."
+   }
+  },
+  {
+   "id": "de-w03-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ Musik. (Eu gosto de música.)",
+   "answers": [
+    "mag"
+   ],
+   "explanation": "Coisa de que gosto: ich mag.",
+   "example": {
+    "text": "Ich mag Musik.",
+    "translation": "Eu gosto de música."
+   },
+   "more": {
+    "text": "Ich mag keinen Kaffee.",
+    "translation": "Eu não gosto de café."
+   }
+  },
+  {
+   "id": "de-w03-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie ___ gern Bücher. (Ela gosta de ler livros.)",
+   "answers": [
+    "liest"
+   ],
+   "explanation": "Lesen muda: sie liest.",
+   "example": {
+    "text": "Sie liest gern Bücher.",
+    "translation": "Ela gosta de ler livros."
+   }
+  },
+  {
+   "id": "de-w03-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu gosto de beber chá.",
+   "instruction": "Escreva em alemão. Use: gern",
+   "answers": [
+    "Ich trinke gern Tee."
+   ],
+   "explanation": "Ação de que gosto: verbo + gern.",
+   "example": {
+    "text": "Ich trinke gern Tee.",
+    "translation": "Eu gosto de beber chá."
+   },
+   "more": {
+    "text": "Sie liest gern Bücher.",
+    "translation": "Ela gosta de ler livros."
+   }
+  },
+  {
+   "id": "de-w03-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich mag Tee.",
+   "answers": [
+    "Ich mag Tee."
+   ],
+   "explanation": "Eu gosto de chá.",
+   "lang": "de",
+   "example": {
+    "text": "Ich mag Tee.",
+    "translation": "Eu gosto de chá."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Magst du Musik?",
+     "translation": "Você gosta de música?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Ja, und ich lese gern.",
+     "translation": "Sim, e gosto de ler."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Trinkst du gern Kaffee?",
+     "translation": "Você gosta de tomar café?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Nein, ich trinke gern Tee.",
+     "translation": "Não, gosto de tomar chá."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w03-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 2 coisas de que você gosta e 1 de que não gosta.",
+  "model": "Ich mag Musik. Ich lese gern. Ich mag keinen Kaffee.",
+  "checklist": [
+   "Usei ich mag",
+   "Usei gern",
+   "Neguei com kein"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/341686"
+}

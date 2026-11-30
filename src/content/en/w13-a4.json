@@ -1,0 +1,290 @@
+{
+ "id": "en-w13-a4",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "O que eu faria",
+ "objective": "Dar conselhos.",
+ "steps": [
+  {
+   "id": "en-w13-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela tem que usar uniforme.”",
+   "tokens": [
+    "She",
+    "has",
+    "to",
+    "wear",
+    "a",
+    "uniform"
+   ],
+   "answer": "She has to wear a uniform",
+   "explanation": "She has to wear a uniform. = Ela tem que usar uniforme.",
+   "example": {
+    "text": "She has to wear a uniform.",
+    "translation": "Ela tem que usar uniforme."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "You should rest more.",
+   "translation": "Você deveria descansar mais.",
+   "rule": "Depois de should, sem to.",
+   "avoid": {
+    "wrong": "You should to rest.",
+    "right": "You should rest."
+   }
+  },
+  {
+   "id": "en-w13-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "You should rest.",
+    "You should to rest."
+   ],
+   "answer": 0,
+   "explanation": "Depois de should, sem to.",
+   "example": {
+    "text": "You should rest more.",
+    "translation": "Você deveria descansar mais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "You shouldn't worry.",
+   "translation": "Você não deveria se preocupar.",
+   "rule": "Não deveria = shouldn't."
+  },
+  {
+   "id": "en-w13-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você não deveria se preocupar.”",
+   "tokens": [
+    "You",
+    "shouldn't",
+    "worry"
+   ],
+   "answer": "You shouldn't worry",
+   "explanation": "Não deveria = shouldn't.",
+   "example": {
+    "text": "You shouldn't worry.",
+    "translation": "Você não deveria se preocupar."
+   },
+   "more": {
+    "text": "You shouldn't drink coffee at night.",
+    "translation": "Você não deveria tomar café à noite."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Why don't you ask her?",
+   "translation": "Por que você não pergunta a ela?",
+   "rule": "Sugestão gentil: why don't you…?"
+  },
+  {
+   "id": "en-w13-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Why don't you ask her?”?",
+   "options": [
+    "Que tal chamar um táxi?",
+    "Se eu fosse você, esperaria.",
+    "Por que você não pergunta a ela?"
+   ],
+   "answer": 2,
+   "explanation": "Sugestão gentil: why don't you…?",
+   "why": [
+    "“Que tal chamar um táxi?” se diz “What about calling a taxi?”.",
+    "“Se eu fosse você, esperaria.” se diz “If I were you, I'd wait.”.",
+    ""
+   ],
+   "example": {
+    "text": "Why don't you ask her?",
+    "translation": "Por que você não pergunta a ela?"
+   },
+   "more": {
+    "text": "Why don't you read a book?",
+    "translation": "Por que você não lê um livro?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "What about calling a taxi?",
+   "translation": "Que tal chamar um táxi?",
+   "rule": "Depois de what about, -ing."
+  },
+  {
+   "id": "en-w13-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Que tal chamar um táxi?”",
+   "tokens": [
+    "What",
+    "about",
+    "calling",
+    "a",
+    "taxi"
+   ],
+   "answer": "What about calling a taxi",
+   "explanation": "Depois de what about, -ing.",
+   "example": {
+    "text": "What about calling a taxi?",
+    "translation": "Que tal chamar um táxi?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "If I were you, I'd wait.",
+   "translation": "Se eu fosse você, esperaria.",
+   "rule": "Frase pronta para aconselhar."
+  },
+  {
+   "id": "en-w13-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “If I were you, I'd wait.”?",
+   "options": [
+    "Você deveria descansar mais.",
+    "Você não deveria se preocupar.",
+    "Se eu fosse você, esperaria."
+   ],
+   "answer": 2,
+   "explanation": "Frase pronta para aconselhar.",
+   "why": [
+    "“Você deveria descansar mais.” se diz “You should rest more.”.",
+    "“Você não deveria se preocupar.” se diz “You shouldn't worry.”.",
+    ""
+   ],
+   "example": {
+    "text": "If I were you, I'd wait.",
+    "translation": "Se eu fosse você, esperaria."
+   },
+   "more": {
+    "text": "Wait here until I come back.",
+    "translation": "Espere aqui até eu voltar."
+   }
+  },
+  {
+   "id": "en-w13-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What ___ calling a taxi? (Que tal chamar um táxi?)",
+   "answers": [
+    "about"
+   ],
+   "explanation": "Depois de what about, -ing.",
+   "example": {
+    "text": "What about calling a taxi?",
+    "translation": "Que tal chamar um táxi?"
+   }
+  },
+  {
+   "id": "en-w13-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You should ___ more. (Você deveria descansar mais.)",
+   "answers": [
+    "rest"
+   ],
+   "explanation": "Depois de should, sem to.",
+   "example": {
+    "text": "You should rest more.",
+    "translation": "Você deveria descansar mais."
+   }
+  },
+  {
+   "id": "en-w13-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "If I were you, I'd ___. (Se eu fosse você, esperaria.)",
+   "answers": [
+    "wait"
+   ],
+   "explanation": "Frase pronta para aconselhar.",
+   "example": {
+    "text": "If I were you, I'd wait.",
+    "translation": "Se eu fosse você, esperaria."
+   },
+   "more": {
+    "text": "Wait here until I come back.",
+    "translation": "Espere aqui até eu voltar."
+   }
+  },
+  {
+   "id": "en-w13-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Você não deveria se preocupar.",
+   "instruction": "Escreva em inglês. Use: shouldn't",
+   "answers": [
+    "You shouldn't worry."
+   ],
+   "explanation": "Não deveria = shouldn't.",
+   "example": {
+    "text": "You shouldn't worry.",
+    "translation": "Você não deveria se preocupar."
+   },
+   "more": {
+    "text": "You shouldn't drink coffee at night.",
+    "translation": "Você não deveria tomar café à noite."
+   }
+  },
+  {
+   "id": "en-w13-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Why don't you ask her?",
+   "answers": [
+    "Why don't you ask her?",
+    "Why do not you ask her?"
+   ],
+   "explanation": "Por que você não pergunta a ela?",
+   "lang": "en",
+   "example": {
+    "text": "Why don't you ask her?",
+    "translation": "Por que você não pergunta a ela?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "I can't sleep.",
+     "translation": "Não consigo dormir."
+    },
+    {
+     "speaker": "Ana",
+     "text": "You shouldn't drink coffee at night.",
+     "translation": "Você não deveria tomar café à noite."
+    },
+    {
+     "speaker": "Tom",
+     "text": "What should I do?",
+     "translation": "O que eu deveria fazer?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Why don't you read a book?",
+     "translation": "Por que você não lê um livro?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w13-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Dê 3 conselhos a quem não dorme bem.",
+  "model": "You should rest more. You shouldn't drink coffee. Why don't you read a book?",
+  "checklist": [
+   "Usei should",
+   "Usei shouldn't",
+   "Usei why don't you"
+  ]
+ },
+ "vocabulary": []
+}

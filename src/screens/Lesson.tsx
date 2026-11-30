@@ -7,8 +7,8 @@ import { getLesson, getWeek, isExercise } from '../lib/content'
 import { ensureCards } from '../lib/srs'
 import { speak } from '../lib/tts'
 import { todayISO } from '../lib/dates'
-import { resumeIndex, screenKeys } from '../lib/course'
-import type { DialogueStep, Exercise, LearnStep, Lesson, Step } from '../lib/types'
+import { pendingFixes, resumeIndex, screenKeys } from '../lib/course'
+import type { DialogueStep, Exercise, LearnStep, Lesson, ReadingStep, Step, WordsStep } from '../lib/types'
 import { Button, Card, Notice, ProgressBar, Screen, Spinner } from '../components/ui'
 import { Say, NoVoiceNotice, useVoice } from '../components/Say'
 import { ExerciseStep } from '../components/exercises/ExerciseRunner'
@@ -26,13 +26,20 @@ const screensOf = (l: Lesson): Screenful[] => {
   return [...l.steps, l.production].map((step, i) => ({ key: keys[i], step }))
 }
 
+/** Uma instância por aula: ir de uma aula a outra não herda o estado da anterior. */
 export function LessonScreen() {
+  const { enrollmentId, lessonId } = useParams()
+  return <LessonRun key={`${enrollmentId}-${lessonId}`} />
+}
+
+function LessonRun() {
   const { enrollmentId, lessonId } = useParams()
   const eid = Number(enrollmentId)
   const lesson = getLesson(lessonId ?? '')
   const completion = useLiveQuery(() => db.completions.where('[enrollmentId+lessonId]').equals([eid, lessonId ?? '']).first().then((c) => c ?? null), [eid, lessonId])
   const [chosen, setIdx] = useState<number | null>(null)
   const [finished, setFinished] = useState(false)
+  const [round, setRound] = useState(0)
   const [startedAt] = useState(() => new Date().toISOString())
   // Erros desta sessão, para a Bia rever no fim (um por exercício).
   const sessionErrors = useLiveQuery(
@@ -49,25 +56,37 @@ export function LessonScreen() {
   // Até o aluno avançar, retoma na primeira tela ainda não feita.
   const idx = chosen ?? resumeIndex(lesson, completion)
   const week = getWeek(lesson.weekId)
-  const current = screens[idx]
+  // Depois da última tela voltam os exercícios errados, um por vez.
+  const fixing = idx >= screens.length
+  const toFix = fixing ? pendingFixes(lesson, completion?.blocksDone ?? []) : []
+  // Errou de novo: vai para o fim da fila, até acertar.
+  const fixKey = toFix[round % Math.max(1, toFix.length)]
+  const current = fixing ? screens.find((s) => s.key === fixKey) : screens[idx]
 
-  async function markDone(key: string) {
+  async function markDone(key: string, correct = true) {
     const existing = await db.completions.where('[enrollmentId+lessonId]').equals([eid, lesson!.id]).first()
     const wasSkipped = !!existing?.skipped
-    const blocksDone = Array.from(new Set([...(wasSkipped ? [] : existing?.blocksDone ?? []), key]))
-    const complete = screens.every((s) => blocksDone.includes(s.key))
+    const before = wasSkipped ? [] : existing?.blocksDone ?? []
+    const added = fixing ? (correct ? [`fix:${key}`] : []) : correct ? [key] : [key, `err:${key}`]
+    // Errar de novo ao refazer a aula reabre o conserto.
+    const kept = fixing || correct ? before : before.filter((b) => b !== `fix:${key}`)
+    const blocksDone = Array.from(new Set([...kept, ...added]))
+    const pending = pendingFixes(lesson!, blocksDone).length
+    const complete = screens.every((s) => blocksDone.includes(s.key)) && !pending
     const prevDone = wasSkipped ? null : existing?.completedAt ?? null
     const row = { enrollmentId: eid, lessonId: lesson!.id, blocksDone, completedAt: complete ? prevDone ?? new Date().toISOString() : prevDone, skipped: false }
     if (existing?.id) await db.completions.update(existing.id, row)
     else await db.completions.add(row)
     await recordStudyDay(eid, todayISO())
     if (complete) await ensureCards(eid, lesson!.vocabulary.map((v) => v.id))
+    return pending
   }
 
-  async function next() {
-    await markDone(current.key)
-    if (idx + 1 >= screens.length) setFinished(true)
-    else { setIdx(idx + 1); window.scrollTo({ top: 0 }) }
+  async function next(correct = true) {
+    if (!current) return
+    const pending = await markDone(current.key, correct)
+    if (idx + 1 >= screens.length && !pending) setFinished(true)
+    else { if (fixing && !correct) setRound(round + 1); setIdx(fixing ? idx : idx + 1); window.scrollTo({ top: 0 }) }
   }
 
   if (finished) {
@@ -82,31 +101,37 @@ export function LessonScreen() {
           {!!sessionErrors?.length && (
             <Coach who="bia" mood="calm">
               <p className="font-semibold">Vale rever:</p>
-              <ul className="grid gap-1 mt-1 text-sm">
+              <ul className="grid gap-2 mt-1 text-sm">
                 {[...new Map(sessionErrors.map((e) => [e.exerciseId, e])).values()].map((e) => (
-                  <li key={e.id}><span style={{ textDecoration: 'line-through' }}>{e.given}</span> → <b>{e.expected}</b></li>
+                  <li key={e.id}><span style={{ textDecoration: 'line-through' }}>{e.given}</span> → <b>{e.expected}</b>{e.explanation && <span className="block muted">{e.explanation}</span>}</li>
                 ))}
               </ul>
             </Coach>
           )}
           <Button to={`/review/${eid}`} block icon={<RefreshCw size={18} />}>Revisar agora</Button>
           <Button variant="secondary" to="/" block>Voltar ao início</Button>
+          {lesson.source && <a className="text-xs muted text-center underline" href={lesson.source}>Frase do ditado: Tatoeba, CC BY 2.0 FR</a>}
         </div>
       </Screen>
     )
   }
 
+  if (!current) return <Spinner />
   const step = current.step
   return (
-    <Screen title={lesson.title} back="/" subtitle={`${week ? `Semana ${week.number} · ` : ''}${lesson.objective}`}>
-      <ProgressBar value={idx / screens.length} label={`${idx + 1} de ${screens.length}`} />
+    <Screen title={lesson.title} back="/" subtitle={`${week ? `Unidade ${week.number} · ` : ''}${lesson.objective}`}>
+      {fixing
+        ? <div className="mb-2"><Coach who="bia" mood="calm"><p className="font-semibold">Hora de corrigir: {toFix.length === 1 ? 'falta 1' : `faltam ${toFix.length}`}.</p></Coach></div>
+        : <ProgressBar value={idx / screens.length} label={`${idx + 1} de ${screens.length}`} />}
       {idx === 0 && <NoVoiceNotice lang={lesson.language} />}
       {completion?.skipped && idx === 0 && <div className="mb-3"><Notice kind="warn">Você marcou esta aula como “já sei”. Fazer de novo também vale.</Notice></div>}
       <div ref={top} tabIndex={-1} className="outline-none mt-2">
-        {step.type === 'learn' && <LearnCard key={current.key} step={step} lesson={lesson} onNext={next} />}
-        {step.type === 'dialogue' && <DialogueCard key={current.key} step={step} lesson={lesson} onNext={next} />}
+        {step.type === 'learn' && <LearnCard key={current.key} step={step} lesson={lesson} onNext={() => next()} />}
+        {step.type === 'dialogue' && <DialogueCard key={current.key} step={step} lesson={lesson} onNext={() => next()} />}
+        {step.type === 'words' && <WordsCard key={current.key} step={step} lesson={lesson} onNext={() => next()} />}
+        {step.type === 'reading' && <ReadingCard key={current.key} step={step} lesson={lesson} onNext={() => next()} />}
         {isExercise(step) && (
-          <ExerciseStep key={current.key} ex={step as Exercise} lang={lesson.language} enrollmentId={eid} lessonId={lesson.id} mode="lesson" last={idx + 1 >= screens.length} onDone={next} />
+          <ExerciseStep key={`${fixing ? `fix${round}-` : ''}${current.key}`} ex={step as Exercise} lang={lesson.language} enrollmentId={eid} lessonId={lesson.id} mode={fixing ? 'fix' : 'lesson'} last={!fixing && idx + 1 >= screens.length} onDone={(r) => next(r.correct || step.type === 'free')} />
         )}
       </div>
     </Screen>
@@ -155,6 +180,47 @@ function DialogueCard({ step, lesson, onNext }: { step: DialogueStep; lesson: Le
           </li>
         ))}
       </ol>
+      <Button onClick={onNext} block>Continuar</Button>
+    </div>
+  )
+}
+
+function ReadingCard({ step, lesson, onNext }: { step: ReadingStep; lesson: Lesson; onNext: () => void }) {
+  const [open, setOpen] = useState<number | null>(null)
+  const lang = lesson.language
+  const has = useVoice(lang)
+  return (
+    <div className="grid gap-3 fade-in">
+      <Coach who="tico"><h2 className="font-bold">Leia o texto</h2><p className="text-sm">Tente entender. Se travar, toque na frase.</p></Coach>
+      {has && <div><Button variant="secondary" size="sm" icon={<Volume2 size={16} />} onClick={() => speak(step.sentences.map((s) => s.text).join(' '), lang, 1)}>Ouvir</Button></div>}
+      <Card>
+        <h3 className="font-bold mb-2">{step.title}</h3>
+        <ul className="grid gap-1">
+          {step.sentences.map((s, i) => (
+            <li key={s.text}>
+              <button type="button" className="text-left text-lg leading-relaxed w-full py-1" aria-expanded={open === i} onClick={() => setOpen(open === i ? null : i)}>{s.text}</button>
+              {open === i && <p className="text-sm muted mb-1">{s.translation}</p>}
+            </li>
+          ))}
+        </ul>
+      </Card>
+      <Button onClick={onNext} block>Continuar</Button>
+    </div>
+  )
+}
+
+function WordsCard({ step, lesson, onNext }: { step: WordsStep; lesson: Lesson; onNext: () => void }) {
+  return (
+    <div className="grid gap-3 fade-in">
+      <Coach who="tico"><h2 className="font-bold">Palavras novas</h2><p className="text-sm">Ouça e repita. Você vai usar já já.</p></Coach>
+      <ul className="grid gap-2">
+        {step.items.map((w) => (
+          <li key={w.term} className="card-flat flex items-center gap-3">
+            <Say text={w.term} lang={lesson.language} className="shrink-0" />
+            <span><b className="text-lg">{w.term}</b><span className="block muted">{w.translation}</span></span>
+          </li>
+        ))}
+      </ul>
       <Button onClick={onNext} block>Continuar</Button>
     </div>
   )

@@ -1,0 +1,288 @@
+{
+ "id": "en-w01-a1",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Palavras: Olá! Eu sou…",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "hi",
+     "translation": "oi"
+    },
+    {
+     "term": "name",
+     "translation": "nome"
+    },
+    {
+     "term": "my",
+     "translation": "meu, minha"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "hi",
+     "translation": "oi"
+    },
+    {
+     "term": "name",
+     "translation": "nome"
+    },
+    {
+     "term": "my",
+     "translation": "meu, minha"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Hi! I'm Tom.",
+    "translation": "Oi! Eu sou o Tom."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "nice to meet you",
+     "translation": "prazer em conhecer você"
+    },
+    {
+     "term": "you",
+     "translation": "você"
+    },
+    {
+     "term": "see you later",
+     "translation": "até mais"
+    },
+    {
+     "term": "I'm",
+     "translation": "eu sou, estou"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "nice to meet you",
+     "translation": "prazer em conhecer você"
+    },
+    {
+     "term": "you",
+     "translation": "você"
+    },
+    {
+     "term": "see you later",
+     "translation": "até mais"
+    },
+    {
+     "term": "I'm",
+     "translation": "eu sou, estou"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Hi! I'm Tom.",
+    "translation": "Oi! Eu sou o Tom."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "is",
+     "translation": "é, está"
+    },
+    {
+     "term": "are",
+     "translation": "é, são"
+    },
+    {
+     "term": "hello",
+     "translation": "olá"
+    },
+    {
+     "term": "too",
+     "translation": "também"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "is",
+     "translation": "é, está"
+    },
+    {
+     "term": "are",
+     "translation": "é, são"
+    },
+    {
+     "term": "hello",
+     "translation": "olá"
+    },
+    {
+     "term": "too",
+     "translation": "também"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "My name is Ana.",
+    "translation": "Meu nome é Ana."
+   }
+  },
+  {
+   "id": "en-w01-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “oi”?",
+   "options": [
+    "name",
+    "hi",
+    "my"
+   ],
+   "answer": 1,
+   "explanation": "hi = oi",
+   "why": [
+    "“name” quer dizer “nome”.",
+    "",
+    "“my” quer dizer “meu, minha”."
+   ],
+   "example": {
+    "text": "Hi! I'm Tom.",
+    "translation": "Oi! Eu sou o Tom."
+   }
+  },
+  {
+   "id": "en-w01-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “meu, minha”?",
+   "options": [
+    "nice to meet you",
+    "my",
+    "you"
+   ],
+   "answer": 1,
+   "explanation": "my = meu, minha",
+   "why": [
+    "“nice to meet you” quer dizer “prazer em conhecer você”.",
+    "",
+    "“you” quer dizer “você”."
+   ],
+   "example": {
+    "text": "My name is Ana.",
+    "translation": "Meu nome é Ana."
+   }
+  },
+  {
+   "id": "en-w01-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “você”?",
+   "options": [
+    "see you later",
+    "you",
+    "hi"
+   ],
+   "answer": 1,
+   "explanation": "you = você",
+   "why": [
+    "“see you later” quer dizer “até mais”.",
+    "",
+    "“hi” quer dizer “oi”."
+   ],
+   "example": {
+    "text": "You are Leo.",
+    "translation": "Você é o Leo."
+   }
+  },
+  {
+   "id": "en-w01-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "name",
+   "answers": [
+    "name"
+   ],
+   "explanation": "nome",
+   "lang": "en",
+   "example": {
+    "text": "My name is Ana.",
+    "translation": "Meu nome é Ana."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w01-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "hi\nname\nmy\nnice to meet you\nyou\nsee you later",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w01-a1-v1",
+   "term": "hi",
+   "translation": "oi",
+   "example": "Hi! I'm Tom.",
+   "exampleTranslation": "Oi! Eu sou o Tom."
+  },
+  {
+   "id": "en-w01-a1-v2",
+   "term": "name",
+   "translation": "nome",
+   "example": "My name is Ana.",
+   "exampleTranslation": "Meu nome é Ana."
+  },
+  {
+   "id": "en-w01-a1-v3",
+   "term": "my",
+   "translation": "meu, minha",
+   "example": "My name is Ana.",
+   "exampleTranslation": "Meu nome é Ana."
+  },
+  {
+   "id": "en-w01-a1-v4",
+   "term": "nice to meet you",
+   "translation": "prazer em conhecer você",
+   "example": "Nice to meet you.",
+   "exampleTranslation": "Prazer em conhecer você."
+  },
+  {
+   "id": "en-w01-a1-v5",
+   "term": "you",
+   "translation": "você",
+   "example": "You are Leo.",
+   "exampleTranslation": "Você é o Leo."
+  },
+  {
+   "id": "en-w01-a1-v6",
+   "term": "see you later",
+   "translation": "até mais",
+   "example": "See you later!",
+   "exampleTranslation": "Até mais!"
+  }
+ ]
+}

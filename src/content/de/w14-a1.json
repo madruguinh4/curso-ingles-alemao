@@ -1,0 +1,358 @@
+{
+ "id": "de-w14-a1",
+ "weekId": "de-w14",
+ "language": "de",
+ "title": "Palavras: Você sabe se…?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w14-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu gosto do livro.”",
+   "tokens": [
+    "Das",
+    "Buch",
+    "gefällt",
+    "mir"
+   ],
+   "answer": "Das Buch gefällt mir",
+   "explanation": "Das Buch gefällt mir. = Eu gosto do livro.",
+   "example": {
+    "text": "Das Buch gefällt mir.",
+    "translation": "Eu gosto do livro."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ob",
+     "translation": "se (dúvida)"
+    },
+    {
+     "term": "sagen",
+     "translation": "dizer"
+    },
+    {
+     "term": "fragen",
+     "translation": "perguntar"
+    },
+    {
+     "term": "kosten",
+     "translation": "custar"
+    }
+   ]
+  },
+  {
+   "id": "de-w14-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ob",
+     "translation": "se (dúvida)"
+    },
+    {
+     "term": "sagen",
+     "translation": "dizer"
+    },
+    {
+     "term": "fragen",
+     "translation": "perguntar"
+    },
+    {
+     "term": "kosten",
+     "translation": "custar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich weiß nicht, ob er kommt.",
+    "translation": "Não sei se ele vem."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "sich fragen",
+     "translation": "perguntar-se"
+    },
+    {
+     "term": "wissen",
+     "translation": "saber"
+    },
+    {
+     "term": "fragt",
+     "translation": "(ele) pergunta"
+    },
+    {
+     "term": "frage",
+     "translation": "(eu) pergunto"
+    },
+    {
+     "term": "Post",
+     "translation": "correio"
+    }
+   ]
+  },
+  {
+   "id": "de-w14-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "sich fragen",
+     "translation": "perguntar-se"
+    },
+    {
+     "term": "wissen",
+     "translation": "saber"
+    },
+    {
+     "term": "fragt",
+     "translation": "(ele) pergunta"
+    },
+    {
+     "term": "frage",
+     "translation": "(eu) pergunto"
+    },
+    {
+     "term": "Post",
+     "translation": "correio"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Wissen Sie, wo der Bahnhof ist?",
+    "translation": "O senhor sabe onde fica a estação?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "offen",
+     "translation": "aberto"
+    },
+    {
+     "term": "letzten",
+     "translation": "último, passado"
+    },
+    {
+     "term": "Sommer",
+     "translation": "verão"
+    },
+    {
+     "term": "Internet",
+     "translation": "internet"
+    },
+    {
+     "term": "ausgesehen",
+     "translation": "parecido"
+    }
+   ]
+  },
+  {
+   "id": "de-w14-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "offen",
+     "translation": "aberto"
+    },
+    {
+     "term": "letzten",
+     "translation": "último, passado"
+    },
+    {
+     "term": "Sommer",
+     "translation": "verão"
+    },
+    {
+     "term": "Internet",
+     "translation": "internet"
+    },
+    {
+     "term": "ausgesehen",
+     "translation": "parecido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Und wissen Sie, ob sie offen ist?",
+    "translation": "E sabe se está aberto?"
+   }
+  },
+  {
+   "id": "de-w14-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “se (dúvida)”?",
+   "options": [
+    "sagen",
+    "ob",
+    "fragen"
+   ],
+   "answer": 1,
+   "explanation": "ob = se (dúvida)",
+   "why": [
+    "“sagen” quer dizer “dizer”.",
+    "",
+    "“fragen” quer dizer “perguntar”."
+   ],
+   "example": {
+    "text": "Ich weiß nicht, ob er kommt.",
+    "translation": "Não sei se ele vem."
+   }
+  },
+  {
+   "id": "de-w14-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “perguntar”?",
+   "options": [
+    "kosten",
+    "fragen",
+    "sich fragen"
+   ],
+   "answer": 1,
+   "explanation": "fragen = perguntar",
+   "why": [
+    "“kosten” quer dizer “custar”.",
+    "",
+    "“sich fragen” quer dizer “perguntar-se”."
+   ],
+   "example": {
+    "text": "Sie fragt, was das kostet.",
+    "translation": "Ela pergunta quanto custa isso."
+   }
+  },
+  {
+   "id": "de-w14-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “perguntar-se”?",
+   "options": [
+    "wissen",
+    "sich fragen",
+    "ob"
+   ],
+   "answer": 1,
+   "explanation": "sich fragen = perguntar-se",
+   "why": [
+    "“wissen” quer dizer “saber”.",
+    "",
+    "“ob” quer dizer “se (dúvida)”."
+   ],
+   "example": {
+    "text": "Ich frage mich, warum er so müde ist.",
+    "translation": "Eu me pergunto por que ele está tão cansado."
+   }
+  },
+  {
+   "id": "de-w14-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "sagen",
+   "answers": [
+    "sagen"
+   ],
+   "explanation": "dizer",
+   "lang": "de",
+   "example": {
+    "text": "Können Sie mir sagen, wann der Zug fährt?",
+    "translation": "Pode me dizer quando o trem sai?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w14-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "ob\nsagen\nfragen\nkosten\nsich fragen\nwissen",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w14-a1-v1",
+   "term": "ob",
+   "translation": "se (dúvida)",
+   "example": "Ich weiß nicht, ob er kommt.",
+   "exampleTranslation": "Não sei se ele vem."
+  },
+  {
+   "id": "de-w14-a1-v2",
+   "term": "sagen",
+   "translation": "dizer",
+   "example": "Können Sie mir sagen, wann der Zug fährt?",
+   "exampleTranslation": "Pode me dizer quando o trem sai?"
+  },
+  {
+   "id": "de-w14-a1-v3",
+   "term": "fragen",
+   "translation": "perguntar",
+   "example": "Sie fragt, was das kostet.",
+   "exampleTranslation": "Ela pergunta quanto custa isso."
+  },
+  {
+   "id": "de-w14-a1-v4",
+   "term": "kosten",
+   "translation": "custar",
+   "example": "Sie fragt, was das kostet.",
+   "exampleTranslation": "Ela pergunta quanto custa isso."
+  },
+  {
+   "id": "de-w14-a1-v5",
+   "term": "sich fragen",
+   "translation": "perguntar-se",
+   "example": "Ich frage mich, warum er so müde ist.",
+   "exampleTranslation": "Eu me pergunto por que ele está tão cansado."
+  },
+  {
+   "id": "de-w14-a1-v6",
+   "term": "wissen",
+   "translation": "saber",
+   "example": "Wissen Sie, wo der Bahnhof ist?",
+   "exampleTranslation": "O senhor sabe onde fica a estação?"
+  },
+  {
+   "id": "de-w14-a1-x1",
+   "term": "letzten",
+   "translation": "último, passado",
+   "example": "Letzten Sommer waren wir in einem Hotel in Hamburg.",
+   "exampleTranslation": "No verão passado ficamos em um hotel em Hamburgo."
+  },
+  {
+   "id": "de-w14-a1-x2",
+   "term": "Sommer",
+   "translation": "verão",
+   "example": "Letzten Sommer waren wir in einem Hotel in Hamburg.",
+   "exampleTranslation": "No verão passado ficamos em um hotel em Hamburgo."
+  },
+  {
+   "id": "de-w14-a1-x3",
+   "term": "Internet",
+   "translation": "internet",
+   "example": "Im Internet hat es schön ausgesehen, aber das Zimmer war klein und die Heizung hat nicht funktioniert.",
+   "exampleTranslation": "Na internet parecia bonito, mas o quarto era pequeno e o aquecimento não funcionava."
+  },
+  {
+   "id": "de-w14-a1-x4",
+   "term": "ausgesehen",
+   "translation": "parecido",
+   "example": "Im Internet hat es schön ausgesehen, aber das Zimmer war klein und die Heizung hat nicht funktioniert.",
+   "exampleTranslation": "Na internet parecia bonito, mas o quarto era pequeno e o aquecimento não funcionava."
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "id": "en-w16-a4",
+ "weekId": "en-w16",
+ "language": "en",
+ "title": "Quem me dera",
+ "objective": "Expressar desejos.",
+ "steps": [
+  {
+   "id": "en-w16-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Se eu fosse rico, compraria um barco.”",
+   "tokens": [
+    "If",
+    "I",
+    "were",
+    "rich",
+    "I'd",
+    "buy",
+    "a",
+    "boat"
+   ],
+   "answer": "If I were rich I'd buy a boat",
+   "explanation": "If I were rich, I'd buy a boat. = Se eu fosse rico, compraria um barco.",
+   "example": {
+    "text": "If I were rich, I'd buy a boat.",
+    "translation": "Se eu fosse rico, compraria um barco."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I wish I spoke German.",
+   "translation": "Quem me dera falar alemão.",
+   "rule": "Desejo de agora: wish + passado.",
+   "avoid": {
+    "wrong": "I wish I speak German.",
+    "right": "I wish I spoke German."
+   }
+  },
+  {
+   "id": "en-w16-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I wish I spoke German.",
+    "I wish I speak German."
+   ],
+   "answer": 0,
+   "explanation": "Desejo de agora: wish + passado.",
+   "example": {
+    "text": "I wish I spoke German.",
+    "translation": "Quem me dera falar alemão."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I wish it weren't so cold.",
+   "translation": "Queria que não estivesse tão frio.",
+   "rule": "Com wish, were para todos."
+  },
+  {
+   "id": "en-w16-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Queria que não estivesse tão frio.”",
+   "tokens": [
+    "I",
+    "wish",
+    "it",
+    "weren't",
+    "so",
+    "cold"
+   ],
+   "answer": "I wish it weren't so cold",
+   "explanation": "Com wish, were para todos.",
+   "example": {
+    "text": "I wish it weren't so cold.",
+    "translation": "Queria que não estivesse tão frio."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "He wishes he had a garden.",
+   "translation": "Ele queria ter um jardim.",
+   "rule": "Com he e she, wishes."
+  },
+  {
+   "id": "en-w16-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “He wishes he had a garden.”?",
+   "options": [
+    "Ele queria ter um jardim.",
+    "Espero que você melhore logo.",
+    "Prefiro ficar em casa."
+   ],
+   "answer": 0,
+   "explanation": "Com he e she, wishes.",
+   "why": [
+    "",
+    "“Espero que você melhore logo.” se diz “I hope you get better soon.”.",
+    "“Prefiro ficar em casa.” se diz “I'd rather stay at home.”."
+   ],
+   "example": {
+    "text": "He wishes he had a garden.",
+    "translation": "Ele queria ter um jardim."
+   },
+   "more": {
+    "text": "I wish I had more free time.",
+    "translation": "Queria ter mais tempo livre."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I hope you get better soon.",
+   "translation": "Espero que você melhore logo.",
+   "rule": "O que é possível: hope + presente."
+  },
+  {
+   "id": "en-w16-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Espero que você melhore logo.”",
+   "tokens": [
+    "I",
+    "hope",
+    "you",
+    "get",
+    "better",
+    "soon"
+   ],
+   "answer": "I hope you get better soon",
+   "explanation": "O que é possível: hope + presente.",
+   "example": {
+    "text": "I hope you get better soon.",
+    "translation": "Espero que você melhore logo."
+   },
+   "more": {
+    "text": "I hope to see you soon.",
+    "translation": "Espero ver você em breve."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'd rather stay at home.",
+   "translation": "Prefiro ficar em casa.",
+   "rule": "I'd rather, sem to."
+  },
+  {
+   "id": "en-w16-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I'd rather stay at home.”?",
+   "options": [
+    "Quem me dera falar alemão.",
+    "Prefiro ficar em casa.",
+    "Queria que não estivesse tão frio."
+   ],
+   "answer": 1,
+   "explanation": "I'd rather, sem to.",
+   "why": [
+    "“Quem me dera falar alemão.” se diz “I wish I spoke German.”.",
+    "",
+    "“Queria que não estivesse tão frio.” se diz “I wish it weren't so cold.”."
+   ],
+   "example": {
+    "text": "I'd rather stay at home.",
+    "translation": "Prefiro ficar em casa."
+   },
+   "more": {
+    "text": "I'd rather sleep!",
+    "translation": "Eu prefiro dormir!"
+   }
+  },
+  {
+   "id": "en-w16-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ you get better soon. (Espero que você melhore logo.)",
+   "answers": [
+    "hope"
+   ],
+   "explanation": "O que é possível: hope + presente.",
+   "example": {
+    "text": "I hope you get better soon.",
+    "translation": "Espero que você melhore logo."
+   },
+   "more": {
+    "text": "I hope to see you soon.",
+    "translation": "Espero ver você em breve."
+   }
+  },
+  {
+   "id": "en-w16-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I wish I ___ German. (Quem me dera falar alemão.)",
+   "answers": [
+    "spoke"
+   ],
+   "explanation": "Desejo de agora: wish + passado.",
+   "example": {
+    "text": "I wish I spoke German.",
+    "translation": "Quem me dera falar alemão."
+   }
+  },
+  {
+   "id": "en-w16-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'd ___ stay at home. (Prefiro ficar em casa.)",
+   "answers": [
+    "rather"
+   ],
+   "explanation": "I'd rather, sem to.",
+   "example": {
+    "text": "I'd rather stay at home.",
+    "translation": "Prefiro ficar em casa."
+   },
+   "more": {
+    "text": "I'd rather sleep!",
+    "translation": "Eu prefiro dormir!"
+   }
+  },
+  {
+   "id": "en-w16-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Queria que não estivesse tão frio.",
+   "instruction": "Escreva em inglês. Use: weren't",
+   "answers": [
+    "I wish it weren't so cold."
+   ],
+   "explanation": "Com wish, were para todos.",
+   "example": {
+    "text": "I wish it weren't so cold.",
+    "translation": "Queria que não estivesse tão frio."
+   }
+  },
+  {
+   "id": "en-w16-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "He wishes he had a garden.",
+   "answers": [
+    "He wishes he had a garden."
+   ],
+   "explanation": "Ele queria ter um jardim.",
+   "lang": "en",
+   "example": {
+    "text": "He wishes he had a garden.",
+    "translation": "Ele queria ter um jardim."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "I wish I had more free time.",
+     "translation": "Queria ter mais tempo livre."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Why? What would you do?",
+     "translation": "Por quê? O que você faria?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "I'd learn the piano.",
+     "translation": "Aprenderia piano."
+    },
+    {
+     "speaker": "Tom",
+     "text": "I'd rather sleep!",
+     "translation": "Eu prefiro dormir!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w16-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 3 desejos sobre a sua vida hoje.",
+  "model": "I wish I spoke German. I wish I had a garden. I wish it weren't so cold.",
+  "checklist": [
+   "Usei I wish",
+   "Usei o passado",
+   "Falei 3 desejos"
+  ]
+ },
+ "vocabulary": []
+}

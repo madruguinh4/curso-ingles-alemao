@@ -1,0 +1,306 @@
+{
+ "id": "en-w01-a5",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Palavras: Como vai?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w01-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Meu nome é Ana.”",
+   "tokens": [
+    "My",
+    "name",
+    "is",
+    "Ana"
+   ],
+   "answer": "My name is Ana",
+   "explanation": "My name is Ana. = Meu nome é Ana.",
+   "example": {
+    "text": "My name is Ana.",
+    "translation": "Meu nome é Ana."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "good morning",
+     "translation": "bom dia"
+    },
+    {
+     "term": "how",
+     "translation": "como"
+    },
+    {
+     "term": "fine",
+     "translation": "bem"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "good morning",
+     "translation": "bom dia"
+    },
+    {
+     "term": "how",
+     "translation": "como"
+    },
+    {
+     "term": "fine",
+     "translation": "bem"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Good morning!",
+    "translation": "Bom dia!"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "thanks",
+     "translation": "obrigado(a)"
+    },
+    {
+     "term": "good night",
+     "translation": "boa noite (despedida)"
+    },
+    {
+     "term": "not",
+     "translation": "não"
+    },
+    {
+     "term": "here",
+     "translation": "aqui"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "thanks",
+     "translation": "obrigado(a)"
+    },
+    {
+     "term": "good night",
+     "translation": "boa noite (despedida)"
+    },
+    {
+     "term": "not",
+     "translation": "não"
+    },
+    {
+     "term": "here",
+     "translation": "aqui"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Good morning!",
+    "translation": "Bom dia!"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "have",
+     "translation": "ter"
+    },
+    {
+     "term": "a",
+     "translation": "um, uma"
+    },
+    {
+     "term": "nice",
+     "translation": "legal, simpático"
+    },
+    {
+     "term": "day",
+     "translation": "dia"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a5-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "have",
+     "translation": "ter"
+    },
+    {
+     "term": "a",
+     "translation": "um, uma"
+    },
+    {
+     "term": "nice",
+     "translation": "legal, simpático"
+    },
+    {
+     "term": "day",
+     "translation": "dia"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Have a nice day!",
+    "translation": "Tenha um bom dia!"
+   }
+  },
+  {
+   "id": "en-w01-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “bom dia”?",
+   "options": [
+    "how",
+    "fine",
+    "good morning"
+   ],
+   "answer": 2,
+   "explanation": "good morning = bom dia",
+   "why": [
+    "“how” quer dizer “como”.",
+    "“fine” quer dizer “bem”.",
+    ""
+   ],
+   "example": {
+    "text": "Good morning!",
+    "translation": "Bom dia!"
+   }
+  },
+  {
+   "id": "en-w01-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “bem”?",
+   "options": [
+    "thanks",
+    "good night",
+    "fine"
+   ],
+   "answer": 2,
+   "explanation": "fine = bem",
+   "why": [
+    "“thanks” quer dizer “obrigado(a)”.",
+    "“good night” quer dizer “boa noite (despedida)”.",
+    ""
+   ],
+   "example": {
+    "text": "I'm fine, thanks.",
+    "translation": "Estou bem, obrigado."
+   }
+  },
+  {
+   "id": "en-w01-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “boa noite (despedida)”?",
+   "options": [
+    "good night",
+    "not",
+    "good morning"
+   ],
+   "answer": 0,
+   "explanation": "good night = boa noite (despedida)",
+   "why": [
+    "",
+    "“not” quer dizer “não”.",
+    "“good morning” quer dizer “bom dia”."
+   ],
+   "example": {
+    "text": "Good night!",
+    "translation": "Boa noite, até amanhã!"
+   }
+  },
+  {
+   "id": "en-w01-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "how",
+   "answers": [
+    "how"
+   ],
+   "explanation": "como",
+   "lang": "en",
+   "example": {
+    "text": "How are you?",
+    "translation": "Como vai você?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w01-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "good morning\nhow\nfine\nthanks\ngood night\nnot",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w01-a5-v1",
+   "term": "good morning",
+   "translation": "bom dia",
+   "example": "Good morning!",
+   "exampleTranslation": "Bom dia!"
+  },
+  {
+   "id": "en-w01-a5-v2",
+   "term": "how",
+   "translation": "como",
+   "example": "How are you?",
+   "exampleTranslation": "Como vai você?"
+  },
+  {
+   "id": "en-w01-a5-v3",
+   "term": "fine",
+   "translation": "bem",
+   "example": "I'm fine, thanks.",
+   "exampleTranslation": "Estou bem, obrigado."
+  },
+  {
+   "id": "en-w01-a5-v4",
+   "term": "thanks",
+   "translation": "obrigado(a)",
+   "example": "I'm fine, thanks.",
+   "exampleTranslation": "Estou bem, obrigado."
+  },
+  {
+   "id": "en-w01-a5-v5",
+   "term": "good night",
+   "translation": "boa noite (despedida)",
+   "example": "Good night!",
+   "exampleTranslation": "Boa noite, até amanhã!"
+  },
+  {
+   "id": "en-w01-a5-v6",
+   "term": "not",
+   "translation": "não",
+   "example": "I'm not from here.",
+   "exampleTranslation": "Eu não sou daqui."
+  }
+ ]
+}

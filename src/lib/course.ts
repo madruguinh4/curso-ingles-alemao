@@ -1,12 +1,16 @@
-import type { Completion, AssessmentResult } from './db'
+import { db, type Completion, type AssessmentResult } from './db'
 import type { Language, Lesson, Week } from './types'
-import { lessonsFor, lessonsForWeek } from './content'
+import { getLesson, lessonsFor, lessonsForWeek } from './content'
 import { weeksFor } from '../content/curriculum'
 
 // Progressão sem agenda: a próxima aula é a primeira não concluída nem pulada;
 // a verificação da semana aparece quando as aulas da semana estão concluídas.
 // Quem já sabe pode pular aulas ("já sei") — elas saem da fila, mas não
 // contam como concluídas nem demonstram objetivo.
+
+/** Conclusões de aulas que existem hoje: as de versões antigas do curso ficam guardadas, mas não contam. */
+export const currentCompletions = (enrollmentId: number): Promise<Completion[]> =>
+  db.completions.where('enrollmentId').equals(enrollmentId).filter((c) => !!getLesson(c.lessonId)).toArray()
 
 export type LessonStatus = 'done' | 'progress' | 'todo' | 'skipped'
 
@@ -59,8 +63,16 @@ export function lessonsBefore(lang: Language, weekNumber: number): Lesson[] {
 /** Chaves das telas de uma aula, na ordem: s0, s1… e "production". */
 export const screenKeys = (l: Lesson): string[] => [...l.steps.map((_, i) => `s${i}`), 'production']
 
+/** Erros da aula que ainda não voltaram: ficam em blocksDone como "err:chave" e, depois de refeitos, "fix:chave". */
+export const pendingFixes = (l: Lesson, blocksDone: string[]): string[] =>
+  screenKeys(l).filter((k) => blocksDone.includes(`err:${k}`) && !blocksDone.includes(`fix:${k}`))
+
 /** Onde a aula reabre: a primeira tela ainda não feita (aula pulada ou já concluída recomeça do início). */
 export function resumeIndex(l: Lesson, c: Completion | null | undefined): number {
+  const keys = screenKeys(l)
   const done = new Set(c && !c.skipped ? c.blocksDone : [])
-  return Math.max(0, screenKeys(l).findIndex((k) => !done.has(k)))
+  const i = keys.findIndex((k) => !done.has(k))
+  if (i >= 0) return i
+  // Tudo feito, mas com erro por refazer: reabre na rodada de erros (logo após a última tela).
+  return c && !c.completedAt && pendingFixes(l, c.blocksDone).length ? keys.length : 0
 }

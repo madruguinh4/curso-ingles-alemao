@@ -1,0 +1,329 @@
+{
+ "id": "de-w05-a1",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "Palavras: Pedindo no café",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w05-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Esta é a minha mãe.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "meine",
+    "Mutter"
+   ],
+   "answer": "Das ist meine Mutter",
+   "explanation": "Das ist meine Mutter. = Esta é a minha mãe.",
+   "example": {
+    "text": "Das ist meine Mutter.",
+    "translation": "Esta é a minha mãe."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ich möchte",
+     "translation": "eu queria"
+    },
+    {
+     "term": "ich hätte gern",
+     "translation": "eu gostaria de"
+    },
+    {
+     "term": "die Milch",
+     "translation": "leite"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ich möchte",
+     "translation": "eu queria"
+    },
+    {
+     "term": "ich hätte gern",
+     "translation": "eu gostaria de"
+    },
+    {
+     "term": "die Milch",
+     "translation": "leite"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich möchte einen Kaffee, bitte.",
+    "translation": "Eu queria um café, por favor."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Apfelsaft, die Apfelsäfte",
+     "translation": "suco de maçã"
+    },
+    {
+     "term": "das Brötchen, die Brötchen",
+     "translation": "pãozinho"
+    },
+    {
+     "term": "und",
+     "translation": "e"
+    },
+    {
+     "term": "alles",
+     "translation": "tudo"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Apfelsaft",
+     "translation": "suco de maçã"
+    },
+    {
+     "term": "das Brötchen",
+     "translation": "pãozinho"
+    },
+    {
+     "term": "und",
+     "translation": "e"
+    },
+    {
+     "term": "alles",
+     "translation": "tudo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Einen Apfelsaft und ein Brötchen, bitte.",
+    "translation": "Um suco de maçã e um pãozinho, por favor."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "danke",
+     "translation": "obrigado(a)"
+    },
+    {
+     "term": "ein",
+     "translation": "um"
+    },
+    {
+     "term": "möchten",
+     "translation": "gostariam"
+    },
+    {
+     "term": "Tag",
+     "translation": "dia"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "danke",
+     "translation": "obrigado(a)"
+    },
+    {
+     "term": "ein",
+     "translation": "um"
+    },
+    {
+     "term": "möchten",
+     "translation": "gostariam"
+    },
+    {
+     "term": "Tag",
+     "translation": "dia"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich hätte gern ein Wasser.",
+    "translation": "Eu gostaria de uma água."
+   }
+  },
+  {
+   "id": "de-w05-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “eu queria”?",
+   "options": [
+    "ich hätte gern",
+    "ich möchte",
+    "die Milch"
+   ],
+   "answer": 1,
+   "explanation": "ich möchte = eu queria",
+   "why": [
+    "“ich hätte gern” quer dizer “eu gostaria de”.",
+    "",
+    "“die Milch” quer dizer “leite”."
+   ],
+   "example": {
+    "text": "Ich möchte einen Kaffee, bitte.",
+    "translation": "Eu queria um café, por favor."
+   }
+  },
+  {
+   "id": "de-w05-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “leite”?",
+   "options": [
+    "der Apfelsaft",
+    "die Milch",
+    "das Brötchen"
+   ],
+   "answer": 1,
+   "explanation": "die Milch = leite",
+   "why": [
+    "“der Apfelsaft” quer dizer “suco de maçã”.",
+    "",
+    "“das Brötchen” quer dizer “pãozinho”."
+   ],
+   "example": {
+    "text": "Möchten Sie Milch?",
+    "translation": "O senhor gostaria de leite?"
+   }
+  },
+  {
+   "id": "de-w05-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “pãozinho”?",
+   "options": [
+    "und",
+    "das Brötchen",
+    "alles"
+   ],
+   "answer": 1,
+   "explanation": "das Brötchen = pãozinho",
+   "why": [
+    "“und” quer dizer “e”.",
+    "",
+    "“alles” quer dizer “tudo”."
+   ],
+   "example": {
+    "text": "Einen Apfelsaft und ein Brötchen, bitte.",
+    "translation": "Um suco de maçã e um pãozinho, por favor."
+   }
+  },
+  {
+   "id": "de-w05-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "ich hätte gern",
+   "answers": [
+    "ich hätte gern"
+   ],
+   "explanation": "eu gostaria de",
+   "lang": "de",
+   "example": {
+    "text": "Ich hätte gern ein Wasser.",
+    "translation": "Eu gostaria de uma água."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w05-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "ich möchte\nich hätte gern\ndie Milch\nder Apfelsaft\ndas Brötchen\nund\nalles\ndanke",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w05-a1-v1",
+   "term": "ich möchte",
+   "translation": "eu queria",
+   "example": "Ich möchte einen Kaffee, bitte.",
+   "exampleTranslation": "Eu queria um café, por favor."
+  },
+  {
+   "id": "de-w05-a1-v2",
+   "term": "ich hätte gern",
+   "translation": "eu gostaria de",
+   "example": "Ich hätte gern ein Wasser.",
+   "exampleTranslation": "Eu gostaria de uma água."
+  },
+  {
+   "id": "de-w05-a1-v3",
+   "term": "Milch",
+   "translation": "leite",
+   "example": "Möchten Sie Milch?",
+   "exampleTranslation": "O senhor gostaria de leite?",
+   "noun": true,
+   "article": "die",
+   "plural": "sem plural"
+  },
+  {
+   "id": "de-w05-a1-v4",
+   "term": "Apfelsaft",
+   "translation": "suco de maçã",
+   "example": "Einen Apfelsaft und ein Brötchen, bitte.",
+   "exampleTranslation": "Um suco de maçã e um pãozinho, por favor.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Apfelsäfte"
+  },
+  {
+   "id": "de-w05-a1-v5",
+   "term": "Brötchen",
+   "translation": "pãozinho",
+   "example": "Einen Apfelsaft und ein Brötchen, bitte.",
+   "exampleTranslation": "Um suco de maçã e um pãozinho, por favor.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Brötchen"
+  },
+  {
+   "id": "de-w05-a1-v6",
+   "term": "und",
+   "translation": "e",
+   "example": "Einen Apfelsaft und ein Brötchen, bitte.",
+   "exampleTranslation": "Um suco de maçã e um pãozinho, por favor."
+  },
+  {
+   "id": "de-w05-a1-v7",
+   "term": "alles",
+   "translation": "tudo",
+   "example": "Das ist alles, danke.",
+   "exampleTranslation": "É só isso, obrigado."
+  },
+  {
+   "id": "de-w05-a1-v8",
+   "term": "danke",
+   "translation": "obrigado(a)",
+   "example": "Das ist alles, danke.",
+   "exampleTranslation": "É só isso, obrigado."
+  }
+ ]
+}

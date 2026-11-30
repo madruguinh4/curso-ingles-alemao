@@ -1,0 +1,288 @@
+{
+ "id": "de-w01-a1",
+ "weekId": "de-w01",
+ "language": "de",
+ "title": "Palavras: Olá! Eu sou…",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "hallo",
+     "translation": "olá"
+    },
+    {
+     "term": "ich bin",
+     "translation": "eu sou"
+    },
+    {
+     "term": "heißen",
+     "translation": "chamar-se"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "hallo",
+     "translation": "olá"
+    },
+    {
+     "term": "ich bin",
+     "translation": "eu sou"
+    },
+    {
+     "term": "heißen",
+     "translation": "chamar-se"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Hallo! Ich bin Ana.",
+    "translation": "Olá! Eu sou a Ana."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wie",
+     "translation": "como"
+    },
+    {
+     "term": "du",
+     "translation": "você"
+    },
+    {
+     "term": "bis später",
+     "translation": "até mais"
+    },
+    {
+     "term": "heiße",
+     "translation": "me chamo"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wie",
+     "translation": "como"
+    },
+    {
+     "term": "du",
+     "translation": "você"
+    },
+    {
+     "term": "bis später",
+     "translation": "até mais"
+    },
+    {
+     "term": "heiße",
+     "translation": "me chamo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich heiße Lukas.",
+    "translation": "Eu me chamo Lukas."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "heißt",
+     "translation": "se chama"
+    },
+    {
+     "term": "bist",
+     "translation": "(você) é, está"
+    },
+    {
+     "term": "freut",
+     "translation": "alegra"
+    },
+    {
+     "term": "mich",
+     "translation": "me, mim"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "heißt",
+     "translation": "se chama"
+    },
+    {
+     "term": "bist",
+     "translation": "(você) é, está"
+    },
+    {
+     "term": "freut",
+     "translation": "alegra"
+    },
+    {
+     "term": "mich",
+     "translation": "me, mim"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Wie heißt du?",
+    "translation": "Como você se chama?"
+   }
+  },
+  {
+   "id": "de-w01-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “olá”?",
+   "options": [
+    "ich bin",
+    "hallo",
+    "heißen"
+   ],
+   "answer": 1,
+   "explanation": "hallo = olá",
+   "why": [
+    "“ich bin” quer dizer “eu sou”.",
+    "",
+    "“heißen” quer dizer “chamar-se”."
+   ],
+   "example": {
+    "text": "Hallo! Ich bin Ana.",
+    "translation": "Olá! Eu sou a Ana."
+   }
+  },
+  {
+   "id": "de-w01-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “chamar-se”?",
+   "options": [
+    "wie",
+    "du",
+    "heißen"
+   ],
+   "answer": 2,
+   "explanation": "heißen = chamar-se",
+   "why": [
+    "“wie” quer dizer “como”.",
+    "“du” quer dizer “você”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich heiße Lukas.",
+    "translation": "Eu me chamo Lukas."
+   }
+  },
+  {
+   "id": "de-w01-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “você”?",
+   "options": [
+    "bis später",
+    "hallo",
+    "du"
+   ],
+   "answer": 2,
+   "explanation": "du = você",
+   "why": [
+    "“bis später” quer dizer “até mais”.",
+    "“hallo” quer dizer “olá”.",
+    ""
+   ],
+   "example": {
+    "text": "Du bist Leo.",
+    "translation": "Você é o Leo."
+   }
+  },
+  {
+   "id": "de-w01-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "ich bin",
+   "answers": [
+    "ich bin"
+   ],
+   "explanation": "eu sou",
+   "lang": "de",
+   "example": {
+    "text": "Hallo! Ich bin Ana.",
+    "translation": "Olá! Eu sou a Ana."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w01-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "hallo\nich bin\nheißen\nwie\ndu\nbis später",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w01-a1-v1",
+   "term": "hallo",
+   "translation": "olá",
+   "example": "Hallo! Ich bin Ana.",
+   "exampleTranslation": "Olá! Eu sou a Ana."
+  },
+  {
+   "id": "de-w01-a1-v2",
+   "term": "ich bin",
+   "translation": "eu sou",
+   "example": "Hallo! Ich bin Ana.",
+   "exampleTranslation": "Olá! Eu sou a Ana."
+  },
+  {
+   "id": "de-w01-a1-v3",
+   "term": "heißen",
+   "translation": "chamar-se",
+   "example": "Ich heiße Lukas.",
+   "exampleTranslation": "Eu me chamo Lukas."
+  },
+  {
+   "id": "de-w01-a1-v4",
+   "term": "wie",
+   "translation": "como",
+   "example": "Wie heißt du?",
+   "exampleTranslation": "Como você se chama?"
+  },
+  {
+   "id": "de-w01-a1-v5",
+   "term": "du",
+   "translation": "você",
+   "example": "Du bist Leo.",
+   "exampleTranslation": "Você é o Leo."
+  },
+  {
+   "id": "de-w01-a1-v6",
+   "term": "bis später",
+   "translation": "até mais",
+   "example": "Bis später!",
+   "exampleTranslation": "Até mais!"
+  }
+ ]
+}

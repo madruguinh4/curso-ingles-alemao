@@ -1,0 +1,294 @@
+{
+ "id": "de-w13-a2",
+ "weekId": "de-w13",
+ "language": "de",
+ "title": "Eu me visto",
+ "objective": "Falar de si mesmo.",
+ "steps": [
+  {
+   "id": "de-w13-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Aprendo alemão há um ano.”",
+   "tokens": [
+    "Ich",
+    "lerne",
+    "seit",
+    "einem",
+    "Jahr",
+    "Deutsch"
+   ],
+   "answer": "Ich lerne seit einem Jahr Deutsch",
+   "explanation": "Ich lerne seit einem Jahr Deutsch. = Aprendo alemão há um ano.",
+   "example": {
+    "text": "Ich lerne seit einem Jahr Deutsch.",
+    "translation": "Aprendo alemão há um ano."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich freue mich auf den Urlaub.",
+   "translation": "Estou ansioso pelas férias.",
+   "rule": "Esperar com alegria = sich freuen auf."
+  },
+  {
+   "id": "de-w13-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich freue mich auf den Urlaub.”?",
+   "options": [
+    "Ele lava as mãos.",
+    "Nós nos encontramos às oito.",
+    "Estou ansioso pelas férias."
+   ],
+   "answer": 2,
+   "explanation": "Esperar com alegria = sich freuen auf.",
+   "why": [
+    "“Ele lava as mãos.” se diz “Er wäscht sich die Hände.”.",
+    "“Nós nos encontramos às oito.” se diz “Wir treffen uns um acht.”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich freue mich auf den Urlaub.",
+    "translation": "Estou ansioso pelas férias."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Er wäscht sich die Hände.",
+   "translation": "Ele lava as mãos.",
+   "rule": "Mãos não são \"suas\": sich die Hände.",
+   "avoid": {
+    "wrong": "Er wäscht seine Hände sich.",
+    "right": "Er wäscht sich die Hände."
+   }
+  },
+  {
+   "id": "de-w13-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Er wäscht sich die Hände.",
+    "Er wäscht seine Hände sich."
+   ],
+   "answer": 0,
+   "explanation": "Mãos não são \"suas\": sich die Hände.",
+   "example": {
+    "text": "Er wäscht sich die Hände.",
+    "translation": "Ele lava as mãos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir treffen uns um acht.",
+   "translation": "Nós nos encontramos às oito.",
+   "rule": "Nós nos = wir… uns."
+  },
+  {
+   "id": "de-w13-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wir treffen uns um acht.”?",
+   "options": [
+    "Nós nos encontramos às oito.",
+    "Você se interessa por arte?",
+    "Estou me sentindo mal."
+   ],
+   "answer": 0,
+   "explanation": "Nós nos = wir… uns.",
+   "why": [
+    "",
+    "“Você se interessa por arte?” se diz “Interessierst du dich für Kunst?”.",
+    "“Estou me sentindo mal.” se diz “Ich fühle mich schlecht.”."
+   ],
+   "example": {
+    "text": "Wir treffen uns um acht.",
+    "translation": "Nós nos encontramos às oito."
+   },
+   "more": {
+    "text": "Wann treffen wir uns?",
+    "translation": "Quando nos encontramos?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Interessierst du dich für Kunst?",
+   "translation": "Você se interessa por arte?",
+   "rule": "Você se = du… dich. Por = für."
+  },
+  {
+   "id": "de-w13-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você se interessa por arte?”",
+   "tokens": [
+    "Interessierst",
+    "du",
+    "dich",
+    "für",
+    "Kunst"
+   ],
+   "answer": "Interessierst du dich für Kunst",
+   "explanation": "Você se = du… dich. Por = für.",
+   "example": {
+    "text": "Interessierst du dich für Kunst?",
+    "translation": "Você se interessa por arte?"
+   },
+   "more": {
+    "text": "Um acht. Freust du dich?",
+    "translation": "Às oito. Está animada?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich fühle mich schlecht.",
+   "translation": "Estou me sentindo mal.",
+   "rule": "Sentir-se = sich fühlen."
+  },
+  {
+   "id": "de-w13-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich fühle mich schlecht.”?",
+   "options": [
+    "Estou me sentindo mal.",
+    "Estou ansioso pelas férias.",
+    "Ele lava as mãos."
+   ],
+   "answer": 0,
+   "explanation": "Sentir-se = sich fühlen.",
+   "why": [
+    "",
+    "“Estou ansioso pelas férias.” se diz “Ich freue mich auf den Urlaub.”.",
+    "“Ele lava as mãos.” se diz “Er wäscht sich die Hände.”."
+   ],
+   "example": {
+    "text": "Ich fühle mich schlecht.",
+    "translation": "Estou me sentindo mal."
+   },
+   "more": {
+    "text": "Nein, ich fühle mich schlecht.",
+    "translation": "Não, estou me sentindo mal."
+   }
+  },
+  {
+   "id": "de-w13-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Interessierst du ___ für Kunst? (Você se interessa por arte?)",
+   "answers": [
+    "dich"
+   ],
+   "explanation": "Você se = du… dich. Por = für.",
+   "example": {
+    "text": "Interessierst du dich für Kunst?",
+    "translation": "Você se interessa por arte?"
+   },
+   "more": {
+    "text": "Um acht. Freust du dich?",
+    "translation": "Às oito. Está animada?"
+   }
+  },
+  {
+   "id": "de-w13-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ mich auf den Urlaub. (Estou ansioso pelas férias.)",
+   "answers": [
+    "freue"
+   ],
+   "explanation": "Esperar com alegria = sich freuen auf.",
+   "example": {
+    "text": "Ich freue mich auf den Urlaub.",
+    "translation": "Estou ansioso pelas férias."
+   }
+  },
+  {
+   "id": "de-w13-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich fühle mich ___. (Estou me sentindo mal.)",
+   "answers": [
+    "schlecht"
+   ],
+   "explanation": "Sentir-se = sich fühlen.",
+   "example": {
+    "text": "Ich fühle mich schlecht.",
+    "translation": "Estou me sentindo mal."
+   },
+   "more": {
+    "text": "Nein, ich fühle mich schlecht.",
+    "translation": "Não, estou me sentindo mal."
+   }
+  },
+  {
+   "id": "de-w13-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ele lava as mãos.",
+   "instruction": "Escreva em alemão. Use: wäscht",
+   "answers": [
+    "Er wäscht sich die Hände."
+   ],
+   "explanation": "Mãos não são \"suas\": sich die Hände.",
+   "example": {
+    "text": "Er wäscht sich die Hände.",
+    "translation": "Ele lava as mãos."
+   }
+  },
+  {
+   "id": "de-w13-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wir treffen uns um acht.",
+   "answers": [
+    "Wir treffen uns um acht."
+   ],
+   "explanation": "Nós nos encontramos às oito.",
+   "lang": "de",
+   "example": {
+    "text": "Wir treffen uns um acht.",
+    "translation": "Nós nos encontramos às oito."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Wann treffen wir uns?",
+     "translation": "Quando nos encontramos?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Um acht. Freust du dich?",
+     "translation": "Às oito. Está animada?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Nein, ich fühle mich schlecht.",
+     "translation": "Não, estou me sentindo mal."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Dann treffen wir uns morgen.",
+     "translation": "Então nos encontramos amanhã."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w13-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale de si com 3 verbos com mich.",
+  "model": "Ich freue mich auf den Urlaub. Ich interessiere mich für Kunst. Ich fühle mich gut.",
+  "checklist": [
+   "Usei mich",
+   "Usei freuen auf",
+   "Usei interessieren für"
+  ]
+ },
+ "vocabulary": []
+}

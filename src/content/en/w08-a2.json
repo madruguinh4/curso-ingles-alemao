@@ -1,0 +1,291 @@
+{
+ "id": "en-w08-a2",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Como foi ontem?",
+ "objective": "Dizer como as coisas eram.",
+ "steps": [
+  {
+   "id": "en-w08-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Minhas costas doem.”",
+   "tokens": [
+    "My",
+    "back",
+    "hurts"
+   ],
+   "answer": "My back hurts",
+   "explanation": "My back hurts. = Minhas costas doem.",
+   "example": {
+    "text": "My back hurts.",
+    "translation": "Minhas costas doem."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I was at home yesterday.",
+   "translation": "Eu estava em casa ontem.",
+   "rule": "Am e is no passado = was."
+  },
+  {
+   "id": "en-w08-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I was at home yesterday.”?",
+   "options": [
+    "Nós estávamos cansados.",
+    "Você estava na festa?",
+    "Eu estava em casa ontem."
+   ],
+   "answer": 2,
+   "explanation": "Am e is no passado = was.",
+   "why": [
+    "“Nós estávamos cansados.” se diz “We were tired.”.",
+    "“Você estava na festa?” se diz “Were you at the party?”.",
+    ""
+   ],
+   "example": {
+    "text": "I was at home yesterday.",
+    "translation": "Eu estava em casa ontem."
+   },
+   "more": {
+    "text": "It was rainy last week.",
+    "translation": "Estava chuvoso na semana passada."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We were tired.",
+   "translation": "Nós estávamos cansados.",
+   "rule": "Are no passado = were.",
+   "avoid": {
+    "wrong": "We was tired.",
+    "right": "We were tired."
+   }
+  },
+  {
+   "id": "en-w08-a2-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "We were tired.",
+    "We was tired."
+   ],
+   "answer": 0,
+   "explanation": "Are no passado = were.",
+   "example": {
+    "text": "We were tired.",
+    "translation": "Nós estávamos cansados."
+   },
+   "more": {
+    "text": "Were you at the party?",
+    "translation": "Você estava na festa?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Were you at the party?",
+   "translation": "Você estava na festa?",
+   "rule": "Na pergunta, were vem primeiro."
+  },
+  {
+   "id": "en-w08-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Were you at the party?”?",
+   "options": [
+    "O filme não foi bom.",
+    "Estava chuvoso na semana passada.",
+    "Você estava na festa?"
+   ],
+   "answer": 2,
+   "explanation": "Na pergunta, were vem primeiro.",
+   "why": [
+    "“O filme não foi bom.” se diz “The film wasn't good.”.",
+    "“Estava chuvoso na semana passada.” se diz “It was rainy last week.”.",
+    ""
+   ],
+   "example": {
+    "text": "Were you at the party?",
+    "translation": "Você estava na festa?"
+   },
+   "more": {
+    "text": "We were tired.",
+    "translation": "Nós estávamos cansados."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The film wasn't good.",
+   "translation": "O filme não foi bom.",
+   "rule": "Não foi = wasn't."
+  },
+  {
+   "id": "en-w08-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O filme não foi bom.”",
+   "tokens": [
+    "The",
+    "film",
+    "wasn't",
+    "good"
+   ],
+   "answer": "The film wasn't good",
+   "explanation": "Não foi = wasn't.",
+   "example": {
+    "text": "The film wasn't good.",
+    "translation": "O filme não foi bom."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It was rainy last week.",
+   "translation": "Estava chuvoso na semana passada.",
+   "rule": "Last week = semana passada."
+  },
+  {
+   "id": "en-w08-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “It was rainy last week.”?",
+   "options": [
+    "Estava chuvoso na semana passada.",
+    "Eu estava em casa ontem.",
+    "Nós estávamos cansados."
+   ],
+   "answer": 0,
+   "explanation": "Last week = semana passada.",
+   "why": [
+    "",
+    "“Eu estava em casa ontem.” se diz “I was at home yesterday.”.",
+    "“Nós estávamos cansados.” se diz “We were tired.”."
+   ],
+   "example": {
+    "text": "It was rainy last week.",
+    "translation": "Estava chuvoso na semana passada."
+   }
+  },
+  {
+   "id": "en-w08-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The film ___ good. (O filme não foi bom.)",
+   "answers": [
+    "wasn't"
+   ],
+   "explanation": "Não foi = wasn't.",
+   "example": {
+    "text": "The film wasn't good.",
+    "translation": "O filme não foi bom."
+   }
+  },
+  {
+   "id": "en-w08-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ at home yesterday. (Eu estava em casa ontem.)",
+   "answers": [
+    "was"
+   ],
+   "explanation": "Am e is no passado = was.",
+   "example": {
+    "text": "I was at home yesterday.",
+    "translation": "Eu estava em casa ontem."
+   },
+   "more": {
+    "text": "It was rainy last week.",
+    "translation": "Estava chuvoso na semana passada."
+   }
+  },
+  {
+   "id": "en-w08-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It was ___ last week. (Estava chuvoso na semana passada.)",
+   "answers": [
+    "rainy"
+   ],
+   "explanation": "Last week = semana passada.",
+   "example": {
+    "text": "It was rainy last week.",
+    "translation": "Estava chuvoso na semana passada."
+   }
+  },
+  {
+   "id": "en-w08-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Nós estávamos cansados.",
+   "instruction": "Escreva em inglês. Use: were",
+   "answers": [
+    "We were tired."
+   ],
+   "explanation": "Are no passado = were.",
+   "example": {
+    "text": "We were tired.",
+    "translation": "Nós estávamos cansados."
+   },
+   "more": {
+    "text": "Were you at the party?",
+    "translation": "Você estava na festa?"
+   }
+  },
+  {
+   "id": "en-w08-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "We were all tired.",
+   "answers": [
+    "We were all tired."
+   ],
+   "explanation": "Todos nós estávamos cansados.",
+   "lang": "en",
+   "example": {
+    "text": "We were all tired.",
+    "translation": "Todos nós estávamos cansados."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "Were you at the party?",
+     "translation": "Você estava na festa?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "No, I was at home. I was tired.",
+     "translation": "Não, eu estava em casa. Estava cansada."
+    },
+    {
+     "speaker": "Tom",
+     "text": "The party was great!",
+     "translation": "A festa foi ótima!"
+    },
+    {
+     "speaker": "Ana",
+     "text": "And the music?",
+     "translation": "E a música?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w08-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga onde você estava ontem e como se sentia.",
+  "model": "I was at home yesterday. I was tired.",
+  "checklist": [
+   "Usei was",
+   "Disse yesterday",
+   "Falei 2 frases"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/248995"
+}

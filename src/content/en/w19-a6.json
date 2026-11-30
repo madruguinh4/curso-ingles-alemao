@@ -1,0 +1,317 @@
+{
+ "id": "en-w19-a6",
+ "weekId": "en-w19",
+ "language": "en",
+ "title": "Gosto de fazer, quero fazer",
+ "objective": "Juntar duas ações.",
+ "steps": [
+  {
+   "id": "en-w19-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Saímos apesar da chuva.”",
+   "tokens": [
+    "We",
+    "went",
+    "out",
+    "despite",
+    "the",
+    "rain"
+   ],
+   "answer": "We went out despite the rain",
+   "explanation": "We went out despite the rain. = Saímos apesar da chuva.",
+   "example": {
+    "text": "We went out despite the rain.",
+    "translation": "Saímos apesar da chuva."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I enjoy cooking.",
+   "translation": "Eu gosto de cozinhar.",
+   "rule": "Depois de enjoy, -ing.",
+   "avoid": {
+    "wrong": "I enjoy to cook.",
+    "right": "I enjoy cooking."
+   }
+  },
+  {
+   "id": "en-w19-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I enjoy to cook.",
+    "I enjoy cooking."
+   ],
+   "answer": 1,
+   "explanation": "Depois de enjoy, -ing.",
+   "example": {
+    "text": "I enjoy cooking.",
+    "translation": "Eu gosto de cozinhar."
+   },
+   "more": {
+    "text": "I was cooking at seven.",
+    "translation": "Eu estava cozinhando às sete."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She decided to leave.",
+   "translation": "Ela decidiu ir embora.",
+   "rule": "Depois de decide, to."
+  },
+  {
+   "id": "en-w19-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela decidiu ir embora.”",
+   "tokens": [
+    "She",
+    "decided",
+    "to",
+    "leave"
+   ],
+   "answer": "She decided to leave",
+   "explanation": "Depois de decide, to.",
+   "example": {
+    "text": "She decided to leave.",
+    "translation": "Ela decidiu ir embora."
+   },
+   "more": {
+    "text": "What time does the train leave?",
+    "translation": "A que horas o trem sai?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "He avoids driving at night.",
+   "translation": "Ele evita dirigir à noite.",
+   "rule": "Depois de avoid, -ing."
+  },
+  {
+   "id": "en-w19-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “He avoids driving at night.”?",
+   "options": [
+    "Sou bom em desenhar.",
+    "Ele evita dirigir à noite.",
+    "Parei de fumar no ano passado."
+   ],
+   "answer": 1,
+   "explanation": "Depois de avoid, -ing.",
+   "why": [
+    "“Sou bom em desenhar.” se diz “I'm good at drawing.”.",
+    "",
+    "“Parei de fumar no ano passado.” se diz “I stopped smoking last year.”."
+   ],
+   "example": {
+    "text": "He avoids driving at night.",
+    "translation": "Ele evita dirigir à noite."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm good at drawing.",
+   "translation": "Sou bom em desenhar.",
+   "rule": "Depois de at, of, for e about, -ing."
+  },
+  {
+   "id": "en-w19-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sou bom em desenhar.”",
+   "tokens": [
+    "I'm",
+    "good",
+    "at",
+    "drawing"
+   ],
+   "answer": "I'm good at drawing",
+   "explanation": "Depois de at, of, for e about, -ing.",
+   "example": {
+    "text": "I'm good at drawing.",
+    "translation": "Sou bom em desenhar."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I stopped smoking last year.",
+   "translation": "Parei de fumar no ano passado.",
+   "rule": "Stop + -ing = parar de fazer."
+  },
+  {
+   "id": "en-w19-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I stopped smoking last year.”?",
+   "options": [
+    "Eu gosto de cozinhar.",
+    "Parei de fumar no ano passado.",
+    "Ela decidiu ir embora."
+   ],
+   "answer": 1,
+   "explanation": "Stop + -ing = parar de fazer.",
+   "why": [
+    "“Eu gosto de cozinhar.” se diz “I enjoy cooking.”.",
+    "",
+    "“Ela decidiu ir embora.” se diz “She decided to leave.”."
+   ],
+   "example": {
+    "text": "I stopped smoking last year.",
+    "translation": "Parei de fumar no ano passado."
+   }
+  },
+  {
+   "id": "en-w19-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm good at ___. (Sou bom em desenhar.)",
+   "answers": [
+    "drawing"
+   ],
+   "explanation": "Depois de at, of, for e about, -ing.",
+   "example": {
+    "text": "I'm good at drawing.",
+    "translation": "Sou bom em desenhar."
+   }
+  },
+  {
+   "id": "en-w19-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I enjoy ___. (Eu gosto de cozinhar.)",
+   "answers": [
+    "cooking"
+   ],
+   "explanation": "Depois de enjoy, -ing.",
+   "example": {
+    "text": "I enjoy cooking.",
+    "translation": "Eu gosto de cozinhar."
+   },
+   "more": {
+    "text": "I was cooking at seven.",
+    "translation": "Eu estava cozinhando às sete."
+   }
+  },
+  {
+   "id": "en-w19-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I stopped ___ last year. (Parei de fumar no ano passado.)",
+   "answers": [
+    "smoking"
+   ],
+   "explanation": "Stop + -ing = parar de fazer.",
+   "example": {
+    "text": "I stopped smoking last year.",
+    "translation": "Parei de fumar no ano passado."
+   }
+  },
+  {
+   "id": "en-w19-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela decidiu ir embora.",
+   "instruction": "Escreva em inglês. Use: leave",
+   "answers": [
+    "She decided to leave."
+   ],
+   "explanation": "Depois de decide, to.",
+   "example": {
+    "text": "She decided to leave.",
+    "translation": "Ela decidiu ir embora."
+   },
+   "more": {
+    "text": "What time does the train leave?",
+    "translation": "A que horas o trem sai?"
+   }
+  },
+  {
+   "id": "en-w19-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "He avoids driving at night.",
+   "answers": [
+    "He avoids driving at night."
+   ],
+   "explanation": "Ele evita dirigir à noite.",
+   "lang": "en",
+   "example": {
+    "text": "He avoids driving at night.",
+    "translation": "Ele evita dirigir à noite."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Should phones be banned at school?",
+   "sentences": [
+    {
+     "text": "Many schools have decided to ban phones, and I agree with them.",
+     "translation": "Muitas escolas decidiram proibir celulares, e concordo com elas."
+    },
+    {
+     "text": "Although phones can be useful for learning, most students use them for games.",
+     "translation": "Embora possam ser úteis para aprender, a maioria dos alunos os usa para jogar."
+    },
+    {
+     "text": "Teachers say that pupils listen better and talk to each other more when phones are locked away.",
+     "translation": "Os professores dizem que os alunos escutam melhor e conversam mais quando os celulares ficam guardados."
+    },
+    {
+     "text": "Some parents disagree because they want to contact their children.",
+     "translation": "Alguns pais discordam porque querem falar com os filhos."
+    },
+    {
+     "text": "I see their point.",
+     "translation": "Entendo."
+    },
+    {
+     "text": "However, every school has an office with a telephone.",
+     "translation": "Porém, toda escola tem uma secretaria com telefone."
+    },
+    {
+     "text": "In my opinion, six hours without a screen is a gift, not a punishment.",
+     "translation": "Na minha opinião, seis horas sem tela são um presente, não um castigo."
+    }
+   ]
+  },
+  {
+   "id": "en-w19-a6-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a opinião de quem escreveu?",
+   "options": [
+    "Contra proibir",
+    "Só os pais deveriam decidir",
+    "A favor de proibir celulares na escola"
+   ],
+   "answer": 2,
+   "explanation": "A favor de proibir celulares na escola.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Many schools have decided to ban phones, and I agree with them.",
+    "translation": "Muitas escolas decidiram proibir celulares, e concordo com elas."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w19-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva 5 frases defendendo uma opinião.",
+  "model": "In my opinion, phones should be banned at school. Students listen better because there is no noise. Although phones are useful, they are a problem. Some people disagree. However, I think it's a good idea.",
+  "checklist": [
+   "Usei In my opinion",
+   "Usei because",
+   "Usei although ou however",
+   "Escrevi 5 frases"
+  ]
+ },
+ "vocabulary": []
+}

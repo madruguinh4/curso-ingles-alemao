@@ -1,0 +1,298 @@
+{
+ "id": "de-w06-a2",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "Minha casa",
+ "objective": "Descrever onde você mora.",
+ "steps": [
+  {
+   "id": "de-w06-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Isto está salgado demais.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "zu",
+    "salzig"
+   ],
+   "answer": "Das ist zu salzig",
+   "explanation": "Das ist zu salzig. = Isto está salgado demais.",
+   "example": {
+    "text": "Das ist zu salzig.",
+    "translation": "Isto está salgado demais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich wohne in einer Wohnung.",
+   "translation": "Eu moro em um apartamento.",
+   "rule": "Morar = wohnen."
+  },
+  {
+   "id": "de-w06-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich wohne in einer Wohnung.”?",
+   "options": [
+    "Há dois cômodos.",
+    "A chave está em cima da mesa.",
+    "Eu moro em um apartamento."
+   ],
+   "answer": 2,
+   "explanation": "Morar = wohnen.",
+   "why": [
+    "“Há dois cômodos.” se diz “Es gibt zwei Zimmer.”.",
+    "“A chave está em cima da mesa.” se diz “Der Schlüssel liegt auf dem Tisch.”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich wohne in einer Wohnung.",
+    "translation": "Eu moro em um apartamento."
+   },
+   "more": {
+    "text": "Ich wohne in São Paulo.",
+    "translation": "Eu moro em São Paulo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Es gibt zwei Zimmer.",
+   "translation": "Há dois cômodos.",
+   "rule": "Zimmer é igual no singular e no plural."
+  },
+  {
+   "id": "de-w06-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Há dois cômodos.”",
+   "tokens": [
+    "Es",
+    "gibt",
+    "zwei",
+    "Zimmer"
+   ],
+   "answer": "Es gibt zwei Zimmer",
+   "explanation": "Zimmer é igual no singular e no plural.",
+   "example": {
+    "text": "Es gibt zwei Zimmer.",
+    "translation": "Há dois cômodos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Der Schlüssel liegt auf dem Tisch.",
+   "translation": "A chave está em cima da mesa.",
+   "rule": "Lugar parado: der vira dem.",
+   "avoid": {
+    "wrong": "auf der Tisch",
+    "right": "auf dem Tisch"
+   }
+  },
+  {
+   "id": "de-w06-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "auf der Tisch",
+    "auf dem Tisch"
+   ],
+   "answer": 1,
+   "explanation": "Lugar parado: der vira dem.",
+   "example": {
+    "text": "Der Schlüssel liegt auf dem Tisch.",
+    "translation": "A chave está em cima da mesa."
+   },
+   "more": {
+    "text": "Liegt er auf dem Tisch?",
+    "translation": "Está em cima da mesa?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Die Katze ist unter dem Bett.",
+   "translation": "O gato está embaixo da cama.",
+   "rule": "Das também vira dem."
+  },
+  {
+   "id": "de-w06-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O gato está embaixo da cama.”",
+   "tokens": [
+    "Die",
+    "Katze",
+    "ist",
+    "unter",
+    "dem",
+    "Bett"
+   ],
+   "answer": "Die Katze ist unter dem Bett",
+   "explanation": "Das também vira dem.",
+   "example": {
+    "text": "Die Katze ist unter dem Bett.",
+    "translation": "O gato está embaixo da cama."
+   },
+   "more": {
+    "text": "Da! Er liegt unter dem Bett.",
+    "translation": "Ali! Está embaixo da cama."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Meine Tasche ist in der Küche.",
+   "translation": "Minha bolsa está na cozinha.",
+   "rule": "Lugar parado: die vira der."
+  },
+  {
+   "id": "de-w06-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Meine Tasche ist in der Küche.”?",
+   "options": [
+    "Eu moro em um apartamento.",
+    "Há dois cômodos.",
+    "Minha bolsa está na cozinha."
+   ],
+   "answer": 2,
+   "explanation": "Lugar parado: die vira der.",
+   "why": [
+    "“Eu moro em um apartamento.” se diz “Ich wohne in einer Wohnung.”.",
+    "“Há dois cômodos.” se diz “Es gibt zwei Zimmer.”.",
+    ""
+   ],
+   "example": {
+    "text": "Meine Tasche ist in der Küche.",
+    "translation": "Minha bolsa está na cozinha."
+   },
+   "more": {
+    "text": "Ich wohne in einer Wohnung.",
+    "translation": "Eu moro em um apartamento."
+   }
+  },
+  {
+   "id": "de-w06-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Katze ist ___ dem Bett. (O gato está embaixo da cama.)",
+   "answers": [
+    "unter"
+   ],
+   "explanation": "Das também vira dem.",
+   "example": {
+    "text": "Die Katze ist unter dem Bett.",
+    "translation": "O gato está embaixo da cama."
+   },
+   "more": {
+    "text": "Da! Er liegt unter dem Bett.",
+    "translation": "Ali! Está embaixo da cama."
+   }
+  },
+  {
+   "id": "de-w06-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ in einer Wohnung. (Eu moro em um apartamento.)",
+   "answers": [
+    "wohne"
+   ],
+   "explanation": "Morar = wohnen.",
+   "example": {
+    "text": "Ich wohne in einer Wohnung.",
+    "translation": "Eu moro em um apartamento."
+   },
+   "more": {
+    "text": "Ich wohne in São Paulo.",
+    "translation": "Eu moro em São Paulo."
+   }
+  },
+  {
+   "id": "de-w06-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Meine Tasche ist ___ der Küche. (Minha bolsa está na cozinha.)",
+   "answers": [
+    "in"
+   ],
+   "explanation": "Lugar parado: die vira der.",
+   "example": {
+    "text": "Meine Tasche ist in der Küche.",
+    "translation": "Minha bolsa está na cozinha."
+   },
+   "more": {
+    "text": "Ich wohne in einer Wohnung.",
+    "translation": "Eu moro em um apartamento."
+   }
+  },
+  {
+   "id": "de-w06-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Há dois cômodos.",
+   "instruction": "Escreva em alemão. Use: Zimmer",
+   "answers": [
+    "Es gibt zwei Zimmer."
+   ],
+   "explanation": "Zimmer é igual no singular e no plural.",
+   "example": {
+    "text": "Es gibt zwei Zimmer.",
+    "translation": "Há dois cômodos."
+   }
+  },
+  {
+   "id": "de-w06-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wo ist die Katze?",
+   "answers": [
+    "Wo ist die Katze?"
+   ],
+   "explanation": "Onde está o gato?",
+   "lang": "de",
+   "example": {
+    "text": "Wo ist die Katze?",
+    "translation": "Onde está o gato?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Wo ist mein Schlüssel?",
+     "translation": "Onde está minha chave?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Liegt er auf dem Tisch?",
+     "translation": "Está em cima da mesa?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Nein.",
+     "translation": "Não."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Da! Er liegt unter dem Bett.",
+     "translation": "Ali! Está embaixo da cama."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w06-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Descreva sua casa e diga onde está um objeto.",
+  "model": "Ich wohne in einer Wohnung. Es gibt zwei Zimmer. Meine Tasche ist in der Küche.",
+  "checklist": [
+   "Disse Ich wohne",
+   "Usei es gibt",
+   "Usei auf, unter ou in"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/1687842"
+}

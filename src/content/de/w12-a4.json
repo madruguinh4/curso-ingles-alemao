@@ -1,0 +1,310 @@
+{
+ "id": "de-w12-a4",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Onde ou para onde?",
+ "objective": "Diferenciar lugar e movimento.",
+ "steps": [
+  {
+   "id": "de-w12-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu te dou meu número.”",
+   "tokens": [
+    "Ich",
+    "gebe",
+    "dir",
+    "meine",
+    "Nummer"
+   ],
+   "answer": "Ich gebe dir meine Nummer",
+   "explanation": "Ich gebe dir meine Nummer. = Eu te dou meu número.",
+   "example": {
+    "text": "Ich gebe dir meine Nummer.",
+    "translation": "Eu te dou meu número."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich gehe in die Schule.",
+   "translation": "Eu vou à escola.",
+   "rule": "Para onde? die continua die."
+  },
+  {
+   "id": "de-w12-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich gehe in die Schule.”?",
+   "options": [
+    "Eu vou à escola.",
+    "Eu estou na escola.",
+    "Ponha o livro na mesa."
+   ],
+   "answer": 0,
+   "explanation": "Para onde? die continua die.",
+   "why": [
+    "",
+    "“Eu estou na escola.” se diz “Ich bin in der Schule.”.",
+    "“Ponha o livro na mesa.” se diz “Leg das Buch auf den Tisch.”."
+   ],
+   "example": {
+    "text": "Ich gehe in die Schule.",
+    "translation": "Eu vou à escola."
+   },
+   "more": {
+    "text": "Du hast es in die Tasche gelegt!",
+    "translation": "Você pôs na bolsa!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich bin in der Schule.",
+   "translation": "Eu estou na escola.",
+   "rule": "Onde? die vira der.",
+   "avoid": {
+    "wrong": "Ich bin in die Schule.",
+    "right": "Ich bin in der Schule."
+   }
+  },
+  {
+   "id": "de-w12-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich bin in die Schule.",
+    "Ich bin in der Schule."
+   ],
+   "answer": 1,
+   "explanation": "Onde? die vira der.",
+   "example": {
+    "text": "Ich bin in der Schule.",
+    "translation": "Eu estou na escola."
+   },
+   "more": {
+    "text": "Was machst du, wenn der Bus nicht kommt?",
+    "translation": "O que você faz se o ônibus não vier?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Leg das Buch auf den Tisch.",
+   "translation": "Ponha o livro na mesa.",
+   "rule": "Para onde? der vira den."
+  },
+  {
+   "id": "de-w12-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Leg das Buch auf den Tisch.”?",
+   "options": [
+    "O livro está na mesa.",
+    "Ponha o livro na mesa.",
+    "Nós vamos ao mar."
+   ],
+   "answer": 1,
+   "explanation": "Para onde? der vira den.",
+   "why": [
+    "“O livro está na mesa.” se diz “Das Buch liegt auf dem Tisch.”.",
+    "",
+    "“Nós vamos ao mar.” se diz “Wir fahren ans Meer.”."
+   ],
+   "example": {
+    "text": "Leg das Buch auf den Tisch.",
+    "translation": "Ponha o livro na mesa."
+   },
+   "more": {
+    "text": "Ich finde den Film langweilig.",
+    "translation": "Acho o filme chato."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das Buch liegt auf dem Tisch.",
+   "translation": "O livro está na mesa.",
+   "rule": "Onde? der e das viram dem."
+  },
+  {
+   "id": "de-w12-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O livro está na mesa.”",
+   "tokens": [
+    "Das",
+    "Buch",
+    "liegt",
+    "auf",
+    "dem",
+    "Tisch"
+   ],
+   "answer": "Das Buch liegt auf dem Tisch",
+   "explanation": "Onde? der e das viram dem.",
+   "example": {
+    "text": "Das Buch liegt auf dem Tisch.",
+    "translation": "O livro está na mesa."
+   },
+   "more": {
+    "text": "Es liegt auf dem Tisch.",
+    "translation": "Está na mesa."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir fahren ans Meer.",
+   "translation": "Nós vamos ao mar.",
+   "rule": "Ans = an das, para onde."
+  },
+  {
+   "id": "de-w12-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wir fahren ans Meer.”?",
+   "options": [
+    "Eu vou à escola.",
+    "Nós vamos ao mar.",
+    "Eu estou na escola."
+   ],
+   "answer": 1,
+   "explanation": "Ans = an das, para onde.",
+   "why": [
+    "“Eu vou à escola.” se diz “Ich gehe in die Schule.”.",
+    "",
+    "“Eu estou na escola.” se diz “Ich bin in der Schule.”."
+   ],
+   "example": {
+    "text": "Wir fahren ans Meer.",
+    "translation": "Nós vamos ao mar."
+   },
+   "more": {
+    "text": "Wir sind ans Meer gefahren.",
+    "translation": "Nós fomos ao mar."
+   }
+  },
+  {
+   "id": "de-w12-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Buch liegt auf ___ Tisch. (O livro está na mesa.)",
+   "answers": [
+    "dem"
+   ],
+   "explanation": "Onde? der e das viram dem.",
+   "example": {
+    "text": "Das Buch liegt auf dem Tisch.",
+    "translation": "O livro está na mesa."
+   },
+   "more": {
+    "text": "Es liegt auf dem Tisch.",
+    "translation": "Está na mesa."
+   }
+  },
+  {
+   "id": "de-w12-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich gehe in ___ Schule. (Eu vou à escola.)",
+   "answers": [
+    "die"
+   ],
+   "explanation": "Para onde? die continua die.",
+   "example": {
+    "text": "Ich gehe in die Schule.",
+    "translation": "Eu vou à escola."
+   },
+   "more": {
+    "text": "Du hast es in die Tasche gelegt!",
+    "translation": "Você pôs na bolsa!"
+   }
+  },
+  {
+   "id": "de-w12-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir fahren ans ___. (Nós vamos ao mar.)",
+   "answers": [
+    "Meer"
+   ],
+   "explanation": "Ans = an das, para onde.",
+   "example": {
+    "text": "Wir fahren ans Meer.",
+    "translation": "Nós vamos ao mar."
+   },
+   "more": {
+    "text": "Wir sind ans Meer gefahren.",
+    "translation": "Nós fomos ao mar."
+   }
+  },
+  {
+   "id": "de-w12-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu estou na escola.",
+   "instruction": "Escreva em alemão. Use: der",
+   "answers": [
+    "Ich bin in der Schule."
+   ],
+   "explanation": "Onde? die vira der.",
+   "example": {
+    "text": "Ich bin in der Schule.",
+    "translation": "Eu estou na escola."
+   },
+   "more": {
+    "text": "Was machst du, wenn der Bus nicht kommt?",
+    "translation": "O que você faz se o ônibus não vier?"
+   }
+  },
+  {
+   "id": "de-w12-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Leg das Buch auf den Tisch.",
+   "answers": [
+    "Leg das Buch auf den Tisch."
+   ],
+   "explanation": "Ponha o livro na mesa.",
+   "lang": "de",
+   "example": {
+    "text": "Leg das Buch auf den Tisch.",
+    "translation": "Ponha o livro na mesa."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Wo ist mein Handy?",
+     "translation": "Onde está meu celular?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Es liegt auf dem Tisch.",
+     "translation": "Está na mesa."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Nein, da ist es nicht.",
+     "translation": "Não, ali não está."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Du hast es in die Tasche gelegt!",
+     "translation": "Você pôs na bolsa!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w12-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga onde estão 2 coisas e para onde você vai.",
+  "model": "Das Buch liegt auf dem Tisch. Das Handy ist in der Tasche. Ich gehe in die Schule.",
+  "checklist": [
+   "Usei dem ou der para onde está",
+   "Usei die ou den para onde vou",
+   "Falei 3 frases"
+  ]
+ },
+ "vocabulary": []
+}

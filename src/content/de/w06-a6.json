@@ -1,0 +1,275 @@
+{
+ "id": "de-w06-a6",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "De ônibus ou de trem?",
+ "objective": "Comprar passagem e viajar.",
+ "steps": [
+  {
+   "id": "de-w06-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Siga em frente.”",
+   "tokens": [
+    "Gehen",
+    "Sie",
+    "geradeaus"
+   ],
+   "answer": "Gehen Sie geradeaus",
+   "explanation": "Gehen Sie geradeaus. = Siga em frente.",
+   "example": {
+    "text": "Gehen Sie geradeaus.",
+    "translation": "Siga em frente."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Eine Fahrkarte nach Berlin, bitte.",
+   "translation": "Uma passagem para Berlim, por favor.",
+   "rule": "Para cidade = nach."
+  },
+  {
+   "id": "de-w06-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Eine Fahrkarte nach Berlin, bitte.”?",
+   "options": [
+    "Uma passagem para Berlim, por favor.",
+    "Quando o trem parte?",
+    "O trem sai da plataforma dois."
+   ],
+   "answer": 0,
+   "explanation": "Para cidade = nach.",
+   "why": [
+    "",
+    "“Quando o trem parte?” se diz “Wann fährt der Zug ab?”.",
+    "“O trem sai da plataforma dois.” se diz “Der Zug fährt von Gleis zwei.”."
+   ],
+   "example": {
+    "text": "Eine Fahrkarte nach Berlin, bitte.",
+    "translation": "Uma passagem para Berlim, por favor."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wann fährt der Zug ab?",
+   "translation": "Quando o trem parte?",
+   "rule": "Abfahren se separa: ab vai para o fim.",
+   "avoid": {
+    "wrong": "Wann abfährt der Zug?",
+    "right": "Wann fährt der Zug ab?"
+   }
+  },
+  {
+   "id": "de-w06-a6-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Wann abfährt der Zug?",
+    "Wann fährt der Zug ab?"
+   ],
+   "answer": 1,
+   "explanation": "Abfahren se separa: ab vai para o fim.",
+   "example": {
+    "text": "Wann fährt der Zug ab?",
+    "translation": "Quando o trem parte?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Der Zug fährt von Gleis zwei.",
+   "translation": "O trem sai da plataforma dois.",
+   "rule": "Gleis = plataforma, trilho."
+  },
+  {
+   "id": "de-w06-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Der Zug fährt von Gleis zwei.”?",
+   "options": [
+    "O trem sai da plataforma dois.",
+    "O ônibus está atrasado.",
+    "Temos que fazer baldeação."
+   ],
+   "answer": 0,
+   "explanation": "Gleis = plataforma, trilho.",
+   "why": [
+    "",
+    "“O ônibus está atrasado.” se diz “Der Bus hat Verspätung.”.",
+    "“Temos que fazer baldeação.” se diz “Wir müssen umsteigen.”."
+   ],
+   "example": {
+    "text": "Der Zug fährt von Gleis zwei.",
+    "translation": "O trem sai da plataforma dois."
+   },
+   "more": {
+    "text": "Um zehn Uhr, Gleis zwei.",
+    "translation": "Às dez horas, plataforma dois."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Der Bus hat Verspätung.",
+   "translation": "O ônibus está atrasado.",
+   "rule": "Atraso se tem: hat Verspätung."
+  },
+  {
+   "id": "de-w06-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O ônibus está atrasado.”",
+   "tokens": [
+    "Der",
+    "Bus",
+    "hat",
+    "Verspätung"
+   ],
+   "answer": "Der Bus hat Verspätung",
+   "explanation": "Atraso se tem: hat Verspätung.",
+   "example": {
+    "text": "Der Bus hat Verspätung.",
+    "translation": "O ônibus está atrasado."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Wir müssen umsteigen.",
+   "translation": "Temos que fazer baldeação.",
+   "rule": "Müssen = ter que. A ação vai para o fim."
+  },
+  {
+   "id": "de-w06-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Wir müssen umsteigen.”?",
+   "options": [
+    "Uma passagem para Berlim, por favor.",
+    "Temos que fazer baldeação.",
+    "Quando o trem parte?"
+   ],
+   "answer": 1,
+   "explanation": "Müssen = ter que. A ação vai para o fim.",
+   "why": [
+    "“Uma passagem para Berlim, por favor.” se diz “Eine Fahrkarte nach Berlin, bitte.”.",
+    "",
+    "“Quando o trem parte?” se diz “Wann fährt der Zug ab?”."
+   ],
+   "example": {
+    "text": "Wir müssen umsteigen.",
+    "translation": "Temos que fazer baldeação."
+   }
+  },
+  {
+   "id": "de-w06-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Bus hat ___. (O ônibus está atrasado.)",
+   "answers": [
+    "Verspätung"
+   ],
+   "explanation": "Atraso se tem: hat Verspätung.",
+   "example": {
+    "text": "Der Bus hat Verspätung.",
+    "translation": "O ônibus está atrasado."
+   }
+  },
+  {
+   "id": "de-w06-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Eine ___ nach Berlin, bitte. (Uma passagem para Berlim, por favor.)",
+   "answers": [
+    "Fahrkarte"
+   ],
+   "explanation": "Para cidade = nach.",
+   "example": {
+    "text": "Eine Fahrkarte nach Berlin, bitte.",
+    "translation": "Uma passagem para Berlim, por favor."
+   }
+  },
+  {
+   "id": "de-w06-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir ___ umsteigen. (Temos que fazer baldeação.)",
+   "answers": [
+    "müssen"
+   ],
+   "explanation": "Müssen = ter que. A ação vai para o fim.",
+   "example": {
+    "text": "Wir müssen umsteigen.",
+    "translation": "Temos que fazer baldeação."
+   }
+  },
+  {
+   "id": "de-w06-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Quando o trem parte?",
+   "instruction": "Escreva em alemão. Use: ab",
+   "answers": [
+    "Wann fährt der Zug ab?"
+   ],
+   "explanation": "Abfahren se separa: ab vai para o fim.",
+   "example": {
+    "text": "Wann fährt der Zug ab?",
+    "translation": "Quando o trem parte?"
+   }
+  },
+  {
+   "id": "de-w06-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Hier ist meine Fahrkarte.",
+   "answers": [
+    "Hier ist meine Fahrkarte."
+   ],
+   "explanation": "Aqui está minha passagem.",
+   "lang": "de",
+   "example": {
+    "text": "Hier ist meine Fahrkarte.",
+    "translation": "Aqui está minha passagem."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Eine Fahrkarte nach Berlin, bitte.",
+     "translation": "Uma passagem para Berlim, por favor."
+    },
+    {
+     "speaker": "Mann",
+     "text": "Hier, bitte.",
+     "translation": "Aqui está."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Wann fährt der Zug ab?",
+     "translation": "Quando o trem parte?"
+    },
+    {
+     "speaker": "Mann",
+     "text": "Um zehn Uhr, Gleis zwei.",
+     "translation": "Às dez horas, plataforma dois."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w06-a6-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Compre uma passagem e pergunte a hora.",
+  "model": "Eine Fahrkarte nach Berlin, bitte. Wann fährt der Zug ab?",
+  "checklist": [
+   "Pedi Fahrkarte nach…",
+   "Pus ab no fim",
+   "Usei bitte"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/1194736"
+}

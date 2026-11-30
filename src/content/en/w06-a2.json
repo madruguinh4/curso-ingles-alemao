@@ -1,0 +1,290 @@
+{
+ "id": "en-w06-a2",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "Minha casa",
+ "objective": "Descrever onde você mora.",
+ "steps": [
+  {
+   "id": "en-w06-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Isto está salgado demais.”",
+   "tokens": [
+    "This",
+    "is",
+    "too",
+    "salty"
+   ],
+   "answer": "This is too salty",
+   "explanation": "This is too salty. = Isto está salgado demais.",
+   "example": {
+    "text": "This is too salty.",
+    "translation": "Isto está salgado demais."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I live in a small flat.",
+   "translation": "Eu moro em um apartamento pequeno.",
+   "rule": "Flat no Reino Unido; apartment nos EUA."
+  },
+  {
+   "id": "en-w06-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I live in a small flat.”?",
+   "options": [
+    "Há dois quartos.",
+    "As chaves estão na mesa.",
+    "Eu moro em um apartamento pequeno."
+   ],
+   "answer": 2,
+   "explanation": "Flat no Reino Unido; apartment nos EUA.",
+   "why": [
+    "“Há dois quartos.” se diz “There are two bedrooms.”.",
+    "“As chaves estão na mesa.” se diz “The keys are on the table.”.",
+    ""
+   ],
+   "example": {
+    "text": "I live in a small flat.",
+    "translation": "Eu moro em um apartamento pequeno."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "There are two bedrooms.",
+   "translation": "Há dois quartos.",
+   "rule": "Bedroom = quarto de dormir."
+  },
+  {
+   "id": "en-w06-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Há dois quartos.”",
+   "tokens": [
+    "There",
+    "are",
+    "two",
+    "bedrooms"
+   ],
+   "answer": "There are two bedrooms",
+   "explanation": "Bedroom = quarto de dormir.",
+   "example": {
+    "text": "There are two bedrooms.",
+    "translation": "Há dois quartos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The keys are on the table.",
+   "translation": "As chaves estão na mesa.",
+   "rule": "On = em cima, encostado."
+  },
+  {
+   "id": "en-w06-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The keys are on the table.”?",
+   "options": [
+    "O gato está embaixo da cama.",
+    "Minha bolsa está na cozinha.",
+    "As chaves estão na mesa."
+   ],
+   "answer": 2,
+   "explanation": "On = em cima, encostado.",
+   "why": [
+    "“O gato está embaixo da cama.” se diz “The cat is under the bed.”.",
+    "“Minha bolsa está na cozinha.” se diz “My bag is in the kitchen.”.",
+    ""
+   ],
+   "example": {
+    "text": "The keys are on the table.",
+    "translation": "As chaves estão na mesa."
+   },
+   "more": {
+    "text": "Are they on the table?",
+    "translation": "Estão na mesa?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The cat is under the bed.",
+   "translation": "O gato está embaixo da cama.",
+   "rule": "Under = embaixo de."
+  },
+  {
+   "id": "en-w06-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O gato está embaixo da cama.”",
+   "tokens": [
+    "The",
+    "cat",
+    "is",
+    "under",
+    "the",
+    "bed"
+   ],
+   "answer": "The cat is under the bed",
+   "explanation": "Under = embaixo de.",
+   "example": {
+    "text": "The cat is under the bed.",
+    "translation": "O gato está embaixo da cama."
+   },
+   "more": {
+    "text": "Look! They're under the bed.",
+    "translation": "Olha! Estão embaixo da cama."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "My bag is in the kitchen.",
+   "translation": "Minha bolsa está na cozinha.",
+   "rule": "In = dentro.",
+   "avoid": {
+    "wrong": "My bag is on the kitchen.",
+    "right": "My bag is in the kitchen."
+   }
+  },
+  {
+   "id": "en-w06-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "My bag is in the kitchen.",
+    "My bag is on the kitchen."
+   ],
+   "answer": 0,
+   "explanation": "In = dentro.",
+   "example": {
+    "text": "My bag is in the kitchen.",
+    "translation": "Minha bolsa está na cozinha."
+   },
+   "more": {
+    "text": "I live in a small flat.",
+    "translation": "Eu moro em um apartamento pequeno."
+   }
+  },
+  {
+   "id": "en-w06-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The cat is ___ the bed. (O gato está embaixo da cama.)",
+   "answers": [
+    "under"
+   ],
+   "explanation": "Under = embaixo de.",
+   "example": {
+    "text": "The cat is under the bed.",
+    "translation": "O gato está embaixo da cama."
+   },
+   "more": {
+    "text": "Look! They're under the bed.",
+    "translation": "Olha! Estão embaixo da cama."
+   }
+  },
+  {
+   "id": "en-w06-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ in a small flat. (Eu moro em um apartamento pequeno.)",
+   "answers": [
+    "live"
+   ],
+   "explanation": "Flat no Reino Unido; apartment nos EUA.",
+   "example": {
+    "text": "I live in a small flat.",
+    "translation": "Eu moro em um apartamento pequeno."
+   }
+  },
+  {
+   "id": "en-w06-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My bag is ___ the kitchen. (Minha bolsa está na cozinha.)",
+   "answers": [
+    "in"
+   ],
+   "explanation": "In = dentro.",
+   "example": {
+    "text": "My bag is in the kitchen.",
+    "translation": "Minha bolsa está na cozinha."
+   },
+   "more": {
+    "text": "I live in a small flat.",
+    "translation": "Eu moro em um apartamento pequeno."
+   }
+  },
+  {
+   "id": "en-w06-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Há dois quartos.",
+   "instruction": "Escreva em inglês. Use: bedrooms",
+   "answers": [
+    "There are two bedrooms."
+   ],
+   "explanation": "Bedroom = quarto de dormir.",
+   "example": {
+    "text": "There are two bedrooms.",
+    "translation": "Há dois quartos."
+   }
+  },
+  {
+   "id": "en-w06-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I live in Brazil.",
+   "answers": [
+    "I live in Brazil."
+   ],
+   "explanation": "Eu moro no Brasil.",
+   "lang": "en",
+   "example": {
+    "text": "I live in Brazil.",
+    "translation": "Eu moro no Brasil."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Where are my keys?",
+     "translation": "Onde estão minhas chaves?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Are they on the table?",
+     "translation": "Estão na mesa?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "No, they aren't.",
+     "translation": "Não."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Look! They're under the bed.",
+     "translation": "Olha! Estão embaixo da cama."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w06-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Descreva sua casa e diga onde está um objeto.",
+  "model": "I live in a small flat. There are two bedrooms. My bag is in the kitchen.",
+  "checklist": [
+   "Disse I live in",
+   "Usei there is ou there are",
+   "Usei in, on ou under"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/6782507"
+}

@@ -1,0 +1,352 @@
+{
+ "id": "en-w04-a1",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Palavras: Que horas são?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "en-w04-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Quantos anos você tem?”",
+   "tokens": [
+    "How",
+    "old",
+    "are",
+    "you"
+   ],
+   "answer": "How old are you",
+   "explanation": "How old are you? = Quantos anos você tem?",
+   "example": {
+    "text": "How old are you?",
+    "translation": "Quantos anos você tem?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "time",
+     "translation": "hora, tempo"
+    },
+    {
+     "term": "o'clock",
+     "translation": "em ponto (hora cheia)"
+    },
+    {
+     "term": "half",
+     "translation": "metade, meia"
+    },
+    {
+     "term": "past",
+     "translation": "depois de (horas)"
+    },
+    {
+     "term": "class",
+     "translation": "aula"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "time",
+     "translation": "hora, tempo"
+    },
+    {
+     "term": "o'clock",
+     "translation": "em ponto (hora cheia)"
+    },
+    {
+     "term": "half",
+     "translation": "metade, meia"
+    },
+    {
+     "term": "past",
+     "translation": "depois de (horas)"
+    },
+    {
+     "term": "class",
+     "translation": "aula"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "What time is it?",
+    "translation": "Que horas são?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "shop",
+     "translation": "loja"
+    },
+    {
+     "term": "open",
+     "translation": "abrir"
+    },
+    {
+     "term": "at",
+     "translation": "às (horas)"
+    },
+    {
+     "term": "seven",
+     "translation": "sete"
+    },
+    {
+     "term": "eight",
+     "translation": "oito"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "shop",
+     "translation": "loja"
+    },
+    {
+     "term": "open",
+     "translation": "abrir"
+    },
+    {
+     "term": "at",
+     "translation": "às (horas)"
+    },
+    {
+     "term": "seven",
+     "translation": "sete"
+    },
+    {
+     "term": "eight",
+     "translation": "oito"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "It's seven o'clock.",
+    "translation": "São sete horas."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "the",
+     "translation": "o, a, os, as"
+    },
+    {
+     "term": "opens",
+     "translation": "abre"
+    },
+    {
+     "term": "excuse",
+     "translation": "desculpar"
+    },
+    {
+     "term": "oh",
+     "translation": "ah"
+    },
+    {
+     "term": "worry",
+     "translation": "preocupar-se"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "the",
+     "translation": "o, a, os, as"
+    },
+    {
+     "term": "opens",
+     "translation": "abre"
+    },
+    {
+     "term": "excuse",
+     "translation": "desculpar"
+    },
+    {
+     "term": "oh",
+     "translation": "ah"
+    },
+    {
+     "term": "worry",
+     "translation": "preocupar-se"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "The class is at nine.",
+    "translation": "A aula é às nove."
+   }
+  },
+  {
+   "id": "en-w04-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “hora, tempo”?",
+   "options": [
+    "o'clock",
+    "half",
+    "time"
+   ],
+   "answer": 2,
+   "explanation": "time = hora, tempo",
+   "why": [
+    "“o'clock” quer dizer “em ponto (hora cheia)”.",
+    "“half” quer dizer “metade, meia”.",
+    ""
+   ],
+   "example": {
+    "text": "What time is it?",
+    "translation": "Que horas são?"
+   }
+  },
+  {
+   "id": "en-w04-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “metade, meia”?",
+   "options": [
+    "past",
+    "class",
+    "half"
+   ],
+   "answer": 2,
+   "explanation": "half = metade, meia",
+   "why": [
+    "“past” quer dizer “depois de (horas)”.",
+    "“class” quer dizer “aula”.",
+    ""
+   ],
+   "example": {
+    "text": "It's half past eight.",
+    "translation": "São oito e meia."
+   }
+  },
+  {
+   "id": "en-w04-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “aula”?",
+   "options": [
+    "shop",
+    "open",
+    "class"
+   ],
+   "answer": 2,
+   "explanation": "class = aula",
+   "why": [
+    "“shop” quer dizer “loja”.",
+    "“open” quer dizer “abrir”.",
+    ""
+   ],
+   "example": {
+    "text": "The class is at nine.",
+    "translation": "A aula é às nove."
+   }
+  },
+  {
+   "id": "en-w04-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "o'clock",
+   "answers": [
+    "o'clock"
+   ],
+   "explanation": "em ponto (hora cheia)",
+   "lang": "en",
+   "example": {
+    "text": "It's seven o'clock.",
+    "translation": "São sete horas."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w04-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "time\no'clock\nhalf\npast\nclass\nshop\nopen\nat",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w04-a1-v1",
+   "term": "time",
+   "translation": "hora, tempo",
+   "example": "What time is it?",
+   "exampleTranslation": "Que horas são?"
+  },
+  {
+   "id": "en-w04-a1-v2",
+   "term": "o'clock",
+   "translation": "em ponto (hora cheia)",
+   "example": "It's seven o'clock.",
+   "exampleTranslation": "São sete horas."
+  },
+  {
+   "id": "en-w04-a1-v3",
+   "term": "half",
+   "translation": "metade, meia",
+   "example": "It's half past eight.",
+   "exampleTranslation": "São oito e meia."
+  },
+  {
+   "id": "en-w04-a1-v4",
+   "term": "past",
+   "translation": "depois de (horas)",
+   "example": "It's half past eight.",
+   "exampleTranslation": "São oito e meia."
+  },
+  {
+   "id": "en-w04-a1-v5",
+   "term": "class",
+   "translation": "aula",
+   "example": "The class is at nine.",
+   "exampleTranslation": "A aula é às nove."
+  },
+  {
+   "id": "en-w04-a1-v6",
+   "term": "shop",
+   "translation": "loja",
+   "example": "The shop opens at ten.",
+   "exampleTranslation": "A loja abre às dez."
+  },
+  {
+   "id": "en-w04-a1-v7",
+   "term": "open",
+   "translation": "abrir",
+   "example": "The shop opens at ten.",
+   "exampleTranslation": "A loja abre às dez."
+  },
+  {
+   "id": "en-w04-a1-v8",
+   "term": "at",
+   "translation": "às (horas)",
+   "example": "The class is at nine.",
+   "exampleTranslation": "A aula é às nove."
+  }
+ ]
+}

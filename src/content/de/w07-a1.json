@@ -1,0 +1,347 @@
+{
+ "id": "de-w07-a1",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Palavras: Na loja",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w07-a1-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu queria um café, por favor.”",
+   "tokens": [
+    "Ich",
+    "möchte",
+    "einen",
+    "Kaffee",
+    "bitte"
+   ],
+   "answer": "Ich möchte einen Kaffee bitte",
+   "explanation": "Ich möchte einen Kaffee, bitte. = Eu queria um café, por favor.",
+   "example": {
+    "text": "Ich möchte einen Kaffee, bitte.",
+    "translation": "Eu queria um café, por favor."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "kosten",
+     "translation": "custar"
+    },
+    {
+     "term": "das Hemd, die Hemden",
+     "translation": "camisa"
+    },
+    {
+     "term": "der Schuh, die Schuhe",
+     "translation": "sapato"
+    },
+    {
+     "term": "anprobieren",
+     "translation": "experimentar"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a1-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "kosten",
+     "translation": "custar"
+    },
+    {
+     "term": "das Hemd",
+     "translation": "camisa"
+    },
+    {
+     "term": "der Schuh",
+     "translation": "sapato"
+    },
+    {
+     "term": "anprobieren",
+     "translation": "experimentar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Was kostet das Hemd?",
+    "translation": "Quanto custa a camisa?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "für mich",
+     "translation": "para mim"
+    },
+    {
+     "term": "nehmen",
+     "translation": "levar, pegar"
+    },
+    {
+     "term": "blau",
+     "translation": "azul"
+    },
+    {
+     "term": "die Jacke, die Jacken",
+     "translation": "jaqueta"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a1-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "für mich",
+     "translation": "para mim"
+    },
+    {
+     "term": "nehmen",
+     "translation": "levar, pegar"
+    },
+    {
+     "term": "blau",
+     "translation": "azul"
+    },
+    {
+     "term": "die Jacke",
+     "translation": "jaqueta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Das ist zu groß für mich.",
+    "translation": "É grande demais para mim."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "kostet",
+     "translation": "custa"
+    },
+    {
+     "term": "nehme",
+     "translation": "(eu) pego, levo"
+    },
+    {
+     "term": "blaue",
+     "translation": "azul"
+    },
+    {
+     "term": "Euro",
+     "translation": "euro"
+    },
+    {
+     "term": "dort",
+     "translation": "lá"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a1-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "kostet",
+     "translation": "custa"
+    },
+    {
+     "term": "nehme",
+     "translation": "(eu) pego, levo"
+    },
+    {
+     "term": "blaue",
+     "translation": "azul"
+    },
+    {
+     "term": "Euro",
+     "translation": "euro"
+    },
+    {
+     "term": "dort",
+     "translation": "lá"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Was kostet das Hemd?",
+    "translation": "Quanto custa a camisa?"
+   }
+  },
+  {
+   "id": "de-w07-a1-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “custar”?",
+   "options": [
+    "kosten",
+    "das Hemd",
+    "der Schuh"
+   ],
+   "answer": 0,
+   "explanation": "kosten = custar",
+   "why": [
+    "",
+    "“das Hemd” quer dizer “camisa”.",
+    "“der Schuh” quer dizer “sapato”."
+   ],
+   "example": {
+    "text": "Was kostet das Hemd?",
+    "translation": "Quanto custa a camisa?"
+   }
+  },
+  {
+   "id": "de-w07-a1-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “sapato”?",
+   "options": [
+    "der Schuh",
+    "anprobieren",
+    "für mich"
+   ],
+   "answer": 0,
+   "explanation": "der Schuh = sapato",
+   "why": [
+    "",
+    "“anprobieren” quer dizer “experimentar”.",
+    "“für mich” quer dizer “para mim”."
+   ],
+   "example": {
+    "text": "Was kosten die Schuhe?",
+    "translation": "Quanto custam os sapatos?"
+   }
+  },
+  {
+   "id": "de-w07-a1-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “para mim”?",
+   "options": [
+    "nehmen",
+    "für mich",
+    "blau"
+   ],
+   "answer": 1,
+   "explanation": "für mich = para mim",
+   "why": [
+    "“nehmen” quer dizer “levar, pegar”.",
+    "",
+    "“blau” quer dizer “azul”."
+   ],
+   "example": {
+    "text": "Das ist zu groß für mich.",
+    "translation": "É grande demais para mim."
+   }
+  },
+  {
+   "id": "de-w07-a1-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "das Hemd",
+   "answers": [
+    "das Hemd",
+    "Hemd"
+   ],
+   "explanation": "camisa",
+   "lang": "de",
+   "example": {
+    "text": "Was kostet das Hemd?",
+    "translation": "Quanto custa a camisa?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w07-a1-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "kosten\ndas Hemd\nder Schuh\nanprobieren\nfür mich\nnehmen\nblau\ndie Jacke",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w07-a1-v1",
+   "term": "kosten",
+   "translation": "custar",
+   "example": "Was kostet das Hemd?",
+   "exampleTranslation": "Quanto custa a camisa?"
+  },
+  {
+   "id": "de-w07-a1-v2",
+   "term": "Hemd",
+   "translation": "camisa",
+   "example": "Was kostet das Hemd?",
+   "exampleTranslation": "Quanto custa a camisa?",
+   "noun": true,
+   "article": "das",
+   "plural": "die Hemden"
+  },
+  {
+   "id": "de-w07-a1-v3",
+   "term": "Schuh",
+   "translation": "sapato",
+   "example": "Was kosten die Schuhe?",
+   "exampleTranslation": "Quanto custam os sapatos?",
+   "noun": true,
+   "article": "der",
+   "plural": "die Schuhe"
+  },
+  {
+   "id": "de-w07-a1-v4",
+   "term": "anprobieren",
+   "translation": "experimentar",
+   "example": "Kann ich das anprobieren?",
+   "exampleTranslation": "Posso experimentar?"
+  },
+  {
+   "id": "de-w07-a1-v5",
+   "term": "für mich",
+   "translation": "para mim",
+   "example": "Das ist zu groß für mich.",
+   "exampleTranslation": "É grande demais para mim."
+  },
+  {
+   "id": "de-w07-a1-v6",
+   "term": "nehmen",
+   "translation": "levar, pegar",
+   "example": "Ich nehme die blaue Jacke.",
+   "exampleTranslation": "Vou levar a jaqueta azul."
+  },
+  {
+   "id": "de-w07-a1-v7",
+   "term": "blau",
+   "translation": "azul",
+   "example": "Ich nehme die blaue Jacke.",
+   "exampleTranslation": "Vou levar a jaqueta azul."
+  },
+  {
+   "id": "de-w07-a1-v8",
+   "term": "Jacke",
+   "translation": "jaqueta",
+   "example": "Ich nehme die blaue Jacke.",
+   "exampleTranslation": "Vou levar a jaqueta azul.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Jacken"
+  }
+ ]
+}

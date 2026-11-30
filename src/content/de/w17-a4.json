@@ -1,0 +1,289 @@
+{
+ "id": "de-w17-a4",
+ "weekId": "de-w17",
+ "language": "de",
+ "title": "Foi feito",
+ "objective": "Falar do que foi feito.",
+ "steps": [
+  {
+   "id": "de-w17-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Os carros são feitos em Wolfsburg.”",
+   "tokens": [
+    "Die",
+    "Autos",
+    "werden",
+    "in",
+    "Wolfsburg",
+    "gebaut"
+   ],
+   "answer": "Die Autos werden in Wolfsburg gebaut",
+   "explanation": "Die Autos werden in Wolfsburg gebaut. = Os carros são feitos em Wolfsburg.",
+   "example": {
+    "text": "Die Autos werden in Wolfsburg gebaut.",
+    "translation": "Os carros são feitos em Wolfsburg."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Die Brücke wurde 1890 gebaut.",
+   "translation": "A ponte foi construída em 1890.",
+   "rule": "Foi feito = wurde. Ano vem sem in.",
+   "avoid": {
+    "wrong": "wurde in 1890 gebaut",
+    "right": "wurde 1890 gebaut"
+   }
+  },
+  {
+   "id": "de-w17-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "wurde in 1890 gebaut",
+    "wurde 1890 gebaut"
+   ],
+   "answer": 1,
+   "explanation": "Foi feito = wurde. Ano vem sem in.",
+   "example": {
+    "text": "Die Brücke wurde 1890 gebaut.",
+    "translation": "A ponte foi construída em 1890."
+   },
+   "more": {
+    "text": "Mein Fahrrad wurde gestohlen.",
+    "translation": "Minha bicicleta foi roubada."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Mein Fahrrad wurde gestohlen.",
+   "translation": "Minha bicicleta foi roubada.",
+   "rule": "Stehlen vira gestohlen."
+  },
+  {
+   "id": "de-w17-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Minha bicicleta foi roubada.”",
+   "tokens": [
+    "Mein",
+    "Fahrrad",
+    "wurde",
+    "gestohlen"
+   ],
+   "answer": "Mein Fahrrad wurde gestohlen",
+   "explanation": "Stehlen vira gestohlen.",
+   "example": {
+    "text": "Mein Fahrrad wurde gestohlen.",
+    "translation": "Minha bicicleta foi roubada."
+   },
+   "more": {
+    "text": "Meine Tasche wurde gestohlen!",
+    "translation": "Minha bolsa foi roubada!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Das Buch wurde von einer Ärztin geschrieben.",
+   "translation": "O livro foi escrito por uma médica.",
+   "rule": "Por = von."
+  },
+  {
+   "id": "de-w17-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Das Buch wurde von einer Ärztin geschrieben.”?",
+   "options": [
+    "Duas pessoas ficaram feridas.",
+    "O livro foi escrito por uma médica.",
+    "A rua foi interditada."
+   ],
+   "answer": 1,
+   "explanation": "Por = von.",
+   "why": [
+    "“Duas pessoas ficaram feridas.” se diz “Zwei Personen wurden verletzt.”.",
+    "",
+    "“A rua foi interditada.” se diz “Die Straße ist gesperrt worden.”."
+   ],
+   "example": {
+    "text": "Das Buch wurde von einer Ärztin geschrieben.",
+    "translation": "O livro foi escrito por uma médica."
+   },
+   "more": {
+    "text": "Das Paket ist von meiner Schwester.",
+    "translation": "O pacote é da minha irmã."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Zwei Personen wurden verletzt.",
+   "translation": "Duas pessoas ficaram feridas.",
+   "rule": "Vários: wurden."
+  },
+  {
+   "id": "de-w17-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Duas pessoas ficaram feridas.”",
+   "tokens": [
+    "Zwei",
+    "Personen",
+    "wurden",
+    "verletzt"
+   ],
+   "answer": "Zwei Personen wurden verletzt",
+   "explanation": "Vários: wurden.",
+   "example": {
+    "text": "Zwei Personen wurden verletzt.",
+    "translation": "Duas pessoas ficaram feridas."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Die Straße ist gesperrt worden.",
+   "translation": "A rua foi interditada.",
+   "rule": "Na conversa: ist… worden."
+  },
+  {
+   "id": "de-w17-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Die Straße ist gesperrt worden.”?",
+   "options": [
+    "A ponte foi construída em 1890.",
+    "Minha bicicleta foi roubada.",
+    "A rua foi interditada."
+   ],
+   "answer": 2,
+   "explanation": "Na conversa: ist… worden.",
+   "why": [
+    "“A ponte foi construída em 1890.” se diz “Die Brücke wurde 1890 gebaut.”.",
+    "“Minha bicicleta foi roubada.” se diz “Mein Fahrrad wurde gestohlen.”.",
+    ""
+   ],
+   "example": {
+    "text": "Die Straße ist gesperrt worden.",
+    "translation": "A rua foi interditada."
+   }
+  },
+  {
+   "id": "de-w17-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Zwei Personen wurden ___. (Duas pessoas ficaram feridas.)",
+   "answers": [
+    "verletzt"
+   ],
+   "explanation": "Vários: wurden.",
+   "example": {
+    "text": "Zwei Personen wurden verletzt.",
+    "translation": "Duas pessoas ficaram feridas."
+   }
+  },
+  {
+   "id": "de-w17-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Brücke ___ 1890 gebaut. (A ponte foi construída em 1890.)",
+   "answers": [
+    "wurde"
+   ],
+   "explanation": "Foi feito = wurde. Ano vem sem in.",
+   "example": {
+    "text": "Die Brücke wurde 1890 gebaut.",
+    "translation": "A ponte foi construída em 1890."
+   },
+   "more": {
+    "text": "Mein Fahrrad wurde gestohlen.",
+    "translation": "Minha bicicleta foi roubada."
+   }
+  },
+  {
+   "id": "de-w17-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Straße ist gesperrt ___. (A rua foi interditada.)",
+   "answers": [
+    "worden"
+   ],
+   "explanation": "Na conversa: ist… worden.",
+   "example": {
+    "text": "Die Straße ist gesperrt worden.",
+    "translation": "A rua foi interditada."
+   }
+  },
+  {
+   "id": "de-w17-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Minha bicicleta foi roubada.",
+   "instruction": "Escreva em alemão. Use: gestohlen",
+   "answers": [
+    "Mein Fahrrad wurde gestohlen."
+   ],
+   "explanation": "Stehlen vira gestohlen.",
+   "example": {
+    "text": "Mein Fahrrad wurde gestohlen.",
+    "translation": "Minha bicicleta foi roubada."
+   },
+   "more": {
+    "text": "Meine Tasche wurde gestohlen!",
+    "translation": "Minha bolsa foi roubada!"
+   }
+  },
+  {
+   "id": "de-w17-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Das Buch wurde von einer Ärztin geschrieben.",
+   "answers": [
+    "Das Buch wurde von einer Ärztin geschrieben."
+   ],
+   "explanation": "O livro foi escrito por uma médica.",
+   "lang": "de",
+   "example": {
+    "text": "Das Buch wurde von einer Ärztin geschrieben.",
+    "translation": "O livro foi escrito por uma médica."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Meine Tasche wurde gestohlen!",
+     "translation": "Minha bolsa foi roubada!"
+    },
+    {
+     "speaker": "Mann",
+     "text": "Wo ist das passiert?",
+     "translation": "Onde aconteceu?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Im Zug. Ich habe geschlafen.",
+     "translation": "No trem. Eu estava dormindo."
+    },
+    {
+     "speaker": "Mann",
+     "text": "Wurde noch etwas gestohlen?",
+     "translation": "Roubaram mais alguma coisa?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w17-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Conte uma notícia em 3 frases.",
+  "model": "Gestern wurde ein Fahrrad gestohlen. Zwei Personen wurden verletzt. Die Straße ist gesperrt worden.",
+  "checklist": [
+   "Usei wurde",
+   "Usei wurden",
+   "Usei worden"
+  ]
+ },
+ "vocabulary": []
+}

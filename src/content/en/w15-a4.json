@@ -1,0 +1,285 @@
+{
+ "id": "en-w15-a4",
+ "weekId": "en-w15",
+ "language": "en",
+ "title": "Faz tempo que faço isso",
+ "objective": "Falar de algo que vem acontecendo.",
+ "steps": [
+  {
+   "id": "en-w15-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu tinha esquecido meu passaporte.”",
+   "tokens": [
+    "I",
+    "had",
+    "forgotten",
+    "my",
+    "passport"
+   ],
+   "answer": "I had forgotten my passport",
+   "explanation": "I had forgotten my passport. = Eu tinha esquecido meu passaporte.",
+   "example": {
+    "text": "I had forgotten my passport.",
+    "translation": "Eu tinha esquecido meu passaporte."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I've been learning English for a year.",
+   "translation": "Estou aprendendo inglês há um ano.",
+   "rule": "Começou antes e continua: have been + -ing.",
+   "avoid": {
+    "wrong": "I'm learning English for a year.",
+    "right": "I've been learning English for a year."
+   }
+  },
+  {
+   "id": "en-w15-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I've been learning English for a year.",
+    "I'm learning English for a year."
+   ],
+   "answer": 0,
+   "explanation": "Começou antes e continua: have been + -ing.",
+   "example": {
+    "text": "I've been learning English for a year.",
+    "translation": "Estou aprendendo inglês há um ano."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It's been raining all day.",
+   "translation": "Está chovendo o dia todo.",
+   "rule": "It's been = it has been."
+  },
+  {
+   "id": "en-w15-a4-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Está chovendo o dia todo.”",
+   "tokens": [
+    "It's",
+    "been",
+    "raining",
+    "all",
+    "day"
+   ],
+   "answer": "It's been raining all day",
+   "explanation": "It's been = it has been.",
+   "example": {
+    "text": "It's been raining all day.",
+    "translation": "Está chovendo o dia todo."
+   },
+   "more": {
+    "text": "It was raining when I left.",
+    "translation": "Estava chovendo quando eu saí."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "How long have you been waiting?",
+   "translation": "Há quanto tempo você está esperando?",
+   "rule": "Pergunta: how long have you been…"
+  },
+  {
+   "id": "en-w15-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “How long have you been waiting?”?",
+   "options": [
+    "Você parece cansado. Estava correndo?",
+    "Escrevi três e-mails hoje.",
+    "Há quanto tempo você está esperando?"
+   ],
+   "answer": 2,
+   "explanation": "Pergunta: how long have you been…",
+   "why": [
+    "“Você parece cansado. Estava correndo?” se diz “You look tired. Have you been running?”.",
+    "“Escrevi três e-mails hoje.” se diz “I've written three emails today.”.",
+    ""
+   ],
+   "example": {
+    "text": "How long have you been waiting?",
+    "translation": "Há quanto tempo você está esperando?"
+   },
+   "more": {
+    "text": "They were waiting for the bus.",
+    "translation": "Eles estavam esperando o ônibus."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "You look tired. Have you been running?",
+   "translation": "Você parece cansado. Estava correndo?",
+   "rule": "Serve para o resultado que se vê agora."
+  },
+  {
+   "id": "en-w15-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você parece cansado. Estava correndo?”",
+   "tokens": [
+    "You",
+    "look",
+    "tired.",
+    "Have",
+    "you",
+    "been",
+    "running"
+   ],
+   "answer": "You look tired. Have you been running",
+   "explanation": "Serve para o resultado que se vê agora.",
+   "example": {
+    "text": "You look tired. Have you been running?",
+    "translation": "Você parece cansado. Estava correndo?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I've written three emails today.",
+   "translation": "Escrevi três e-mails hoje.",
+   "rule": "Quantidade pronta: sem -ing."
+  },
+  {
+   "id": "en-w15-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I've written three emails today.”?",
+   "options": [
+    "Escrevi três e-mails hoje.",
+    "Estou aprendendo inglês há um ano.",
+    "Está chovendo o dia todo."
+   ],
+   "answer": 0,
+   "explanation": "Quantidade pronta: sem -ing.",
+   "why": [
+    "",
+    "“Estou aprendendo inglês há um ano.” se diz “I've been learning English for a year.”.",
+    "“Está chovendo o dia todo.” se diz “It's been raining all day.”."
+   ],
+   "example": {
+    "text": "I've written three emails today.",
+    "translation": "Escrevi três e-mails hoje."
+   }
+  },
+  {
+   "id": "en-w15-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You look tired. Have you been ___? (Você parece cansado. Estava correndo?)",
+   "answers": [
+    "running"
+   ],
+   "explanation": "Serve para o resultado que se vê agora.",
+   "example": {
+    "text": "You look tired. Have you been running?",
+    "translation": "Você parece cansado. Estava correndo?"
+   }
+  },
+  {
+   "id": "en-w15-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I've been ___ English for a year. (Estou aprendendo inglês há um ano.)",
+   "answers": [
+    "learning"
+   ],
+   "explanation": "Começou antes e continua: have been + -ing.",
+   "example": {
+    "text": "I've been learning English for a year.",
+    "translation": "Estou aprendendo inglês há um ano."
+   }
+  },
+  {
+   "id": "en-w15-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I've ___ three emails today. (Escrevi três e-mails hoje.)",
+   "answers": [
+    "written"
+   ],
+   "explanation": "Quantidade pronta: sem -ing.",
+   "example": {
+    "text": "I've written three emails today.",
+    "translation": "Escrevi três e-mails hoje."
+   }
+  },
+  {
+   "id": "en-w15-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Está chovendo o dia todo.",
+   "instruction": "Escreva em inglês. Use: raining",
+   "answers": [
+    "It's been raining all day.",
+    "It is been raining all day."
+   ],
+   "explanation": "It's been = it has been.",
+   "example": {
+    "text": "It's been raining all day.",
+    "translation": "Está chovendo o dia todo."
+   },
+   "more": {
+    "text": "It was raining when I left.",
+    "translation": "Estava chovendo quando eu saí."
+   }
+  },
+  {
+   "id": "en-w15-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "How long have you been waiting?",
+   "answers": [
+    "How long have you been waiting?"
+   ],
+   "explanation": "Há quanto tempo você está esperando?",
+   "lang": "en",
+   "example": {
+    "text": "How long have you been waiting?",
+    "translation": "Há quanto tempo você está esperando?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "How long have you been waiting?",
+     "translation": "Há quanto tempo você está esperando?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "For an hour!",
+     "translation": "Há uma hora!"
+    },
+    {
+     "speaker": "Tom",
+     "text": "I'm so sorry. I've been working all day.",
+     "translation": "Sinto muito. Estou trabalhando o dia todo."
+    },
+    {
+     "speaker": "Ana",
+     "text": "You look tired. Sit down.",
+     "translation": "Você parece cansado. Sente-se."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w15-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Diga 3 coisas que você vem fazendo há algum tempo.",
+  "model": "I've been learning English for a year. I've been working here since May. I've been living alone for two years.",
+  "checklist": [
+   "Usei I've been + -ing",
+   "Usei for",
+   "Usei since"
+  ]
+ },
+ "vocabulary": []
+}

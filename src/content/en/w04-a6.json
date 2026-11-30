@@ -1,0 +1,301 @@
+{
+ "id": "en-w04-a6",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Sempre ou nunca?",
+ "objective": "Dizer com que frequência.",
+ "steps": [
+  {
+   "id": "en-w04-a6-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Eu tomo café da manhã às sete.”",
+   "tokens": [
+    "I",
+    "have",
+    "breakfast",
+    "at",
+    "seven"
+   ],
+   "answer": "I have breakfast at seven",
+   "explanation": "I have breakfast at seven. = Eu tomo café da manhã às sete.",
+   "example": {
+    "text": "I have breakfast at seven.",
+    "translation": "Eu tomo café da manhã às sete."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I always drink water.",
+   "translation": "Eu sempre bebo água.",
+   "rule": "Always vem antes da ação.",
+   "avoid": {
+    "wrong": "I drink always water.",
+    "right": "I always drink water."
+   }
+  },
+  {
+   "id": "en-w04-a6-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I always drink water.",
+    "I drink always water."
+   ],
+   "answer": 0,
+   "explanation": "Always vem antes da ação.",
+   "example": {
+    "text": "I always drink water.",
+    "translation": "Eu sempre bebo água."
+   },
+   "more": {
+    "text": "I always cook on Sundays.",
+    "translation": "Eu sempre cozinho aos domingos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She never eats meat.",
+   "translation": "Ela nunca come carne.",
+   "rule": "Never já diz não."
+  },
+  {
+   "id": "en-w04-a6-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela nunca come carne.”",
+   "tokens": [
+    "She",
+    "never",
+    "eats",
+    "meat"
+   ],
+   "answer": "She never eats meat",
+   "explanation": "Never já diz não.",
+   "example": {
+    "text": "She never eats meat.",
+    "translation": "Ela nunca come carne."
+   },
+   "more": {
+    "text": "No, I never cook!",
+    "translation": "Não, eu nunca cozinho!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "We sometimes cook together.",
+   "translation": "Às vezes cozinhamos juntos.",
+   "rule": "Sometimes = às vezes."
+  },
+  {
+   "id": "en-w04-a6-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “We sometimes cook together.”?",
+   "options": [
+    "Às vezes cozinhamos juntos.",
+    "Eu trabalho todo dia.",
+    "Eu jogo futebol aos domingos."
+   ],
+   "answer": 0,
+   "explanation": "Sometimes = às vezes.",
+   "why": [
+    "",
+    "“Eu trabalho todo dia.” se diz “I work every day.”.",
+    "“Eu jogo futebol aos domingos.” se diz “I play football on Sundays.”."
+   ],
+   "example": {
+    "text": "We sometimes cook together.",
+    "translation": "Às vezes cozinhamos juntos."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I work every day.",
+   "translation": "Eu trabalho todo dia.",
+   "rule": "Every day = todo dia."
+  },
+  {
+   "id": "en-w04-a6-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu trabalho todo dia.”",
+   "tokens": [
+    "I",
+    "work",
+    "every",
+    "day"
+   ],
+   "answer": "I work every day",
+   "explanation": "Every day = todo dia.",
+   "example": {
+    "text": "I work every day.",
+    "translation": "Eu trabalho todo dia."
+   },
+   "more": {
+    "text": "Do you cook every day?",
+    "translation": "Você cozinha todo dia?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I play football on Sundays.",
+   "translation": "Eu jogo futebol aos domingos.",
+   "rule": "Dia da semana usa on."
+  },
+  {
+   "id": "en-w04-a6-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “I play football on Sundays.”?",
+   "options": [
+    "Eu sempre bebo água.",
+    "Eu jogo futebol aos domingos.",
+    "Ela nunca come carne."
+   ],
+   "answer": 1,
+   "explanation": "Dia da semana usa on.",
+   "why": [
+    "“Eu sempre bebo água.” se diz “I always drink water.”.",
+    "",
+    "“Ela nunca come carne.” se diz “She never eats meat.”."
+   ],
+   "example": {
+    "text": "I play football on Sundays.",
+    "translation": "Eu jogo futebol aos domingos."
+   },
+   "more": {
+    "text": "I always cook on Sundays.",
+    "translation": "Eu sempre cozinho aos domingos."
+   }
+  },
+  {
+   "id": "en-w04-a6-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I work ___ day. (Eu trabalho todo dia.)",
+   "answers": [
+    "every"
+   ],
+   "explanation": "Every day = todo dia.",
+   "example": {
+    "text": "I work every day.",
+    "translation": "Eu trabalho todo dia."
+   },
+   "more": {
+    "text": "Do you cook every day?",
+    "translation": "Você cozinha todo dia?"
+   }
+  },
+  {
+   "id": "en-w04-a6-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ drink water. (Eu sempre bebo água.)",
+   "answers": [
+    "always"
+   ],
+   "explanation": "Always vem antes da ação.",
+   "example": {
+    "text": "I always drink water.",
+    "translation": "Eu sempre bebo água."
+   },
+   "more": {
+    "text": "I always cook on Sundays.",
+    "translation": "Eu sempre cozinho aos domingos."
+   }
+  },
+  {
+   "id": "en-w04-a6-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I play football ___ Sundays. (Eu jogo futebol aos domingos.)",
+   "answers": [
+    "on"
+   ],
+   "explanation": "Dia da semana usa on.",
+   "example": {
+    "text": "I play football on Sundays.",
+    "translation": "Eu jogo futebol aos domingos."
+   },
+   "more": {
+    "text": "I always cook on Sundays.",
+    "translation": "Eu sempre cozinho aos domingos."
+   }
+  },
+  {
+   "id": "en-w04-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela nunca come carne.",
+   "instruction": "Escreva em inglês. Use: never",
+   "answers": [
+    "She never eats meat."
+   ],
+   "explanation": "Never já diz não.",
+   "example": {
+    "text": "She never eats meat.",
+    "translation": "Ela nunca come carne."
+   },
+   "more": {
+    "text": "No, I never cook!",
+    "translation": "Não, eu nunca cozinho!"
+   }
+  },
+  {
+   "id": "en-w04-a6-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Do you drink coffee every day?",
+   "answers": [
+    "Do you drink coffee every day?"
+   ],
+   "explanation": "Você bebe café todos os dias?",
+   "lang": "en",
+   "example": {
+    "text": "Do you drink coffee every day?",
+    "translation": "Você bebe café todos os dias?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Do you cook every day?",
+     "translation": "Você cozinha todo dia?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "No, I never cook!",
+     "translation": "Não, eu nunca cozinho!"
+    },
+    {
+     "speaker": "Ana",
+     "text": "I always cook on Sundays.",
+     "translation": "Eu sempre cozinho aos domingos."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Can I come on Sunday?",
+     "translation": "Posso ir no domingo?"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w04-a6-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva algo que você sempre, às vezes e nunca faz.",
+  "model": "I always drink water. I sometimes cook. I never eat meat.",
+  "checklist": [
+   "Usei always",
+   "Usei sometimes",
+   "Usei never"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/4049109"
+}

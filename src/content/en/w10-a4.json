@@ -1,0 +1,290 @@
+{
+ "id": "en-w10-a4",
+ "weekId": "en-w10",
+ "language": "en",
+ "title": "O melhor de todos",
+ "objective": "Falar do máximo.",
+ "steps": [
+  {
+   "id": "en-w10-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Trens são mais caros que ônibus.”",
+   "tokens": [
+    "Trains",
+    "are",
+    "more",
+    "expensive",
+    "than",
+    "buses"
+   ],
+   "answer": "Trains are more expensive than buses",
+   "explanation": "Trains are more expensive than buses. = Trens são mais caros que ônibus.",
+   "example": {
+    "text": "Trains are more expensive than buses.",
+    "translation": "Trens são mais caros que ônibus."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "It's the biggest city in the country.",
+   "translation": "É a maior cidade do país.",
+   "rule": "O mais = the + -est."
+  },
+  {
+   "id": "en-w10-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “It's the biggest city in the country.”?",
+   "options": [
+    "É a maior cidade do país.",
+    "Esta é a praia mais bonita.",
+    "Ela é minha melhor amiga."
+   ],
+   "answer": 0,
+   "explanation": "O mais = the + -est.",
+   "why": [
+    "",
+    "“Esta é a praia mais bonita.” se diz “This is the most beautiful beach.”.",
+    "“Ela é minha melhor amiga.” se diz “She is my best friend.”."
+   ],
+   "example": {
+    "text": "It's the biggest city in the country.",
+    "translation": "É a maior cidade do país."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "This is the most beautiful beach.",
+   "translation": "Esta é a praia mais bonita.",
+   "rule": "Palavra longa: the most.",
+   "avoid": {
+    "wrong": "the beautifulest beach",
+    "right": "the most beautiful beach"
+   }
+  },
+  {
+   "id": "en-w10-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "the most beautiful beach",
+    "the beautifulest beach"
+   ],
+   "answer": 0,
+   "explanation": "Palavra longa: the most.",
+   "example": {
+    "text": "This is the most beautiful beach.",
+    "translation": "Esta é a praia mais bonita."
+   },
+   "more": {
+    "text": "Is it the most expensive?",
+    "translation": "É o mais caro?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She is my best friend.",
+   "translation": "Ela é minha melhor amiga.",
+   "rule": "Good vira the best."
+  },
+  {
+   "id": "en-w10-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “She is my best friend.”?",
+   "options": [
+    "Aquele foi o pior dia da minha vida.",
+    "Ela é minha melhor amiga.",
+    "Qual é o jeito mais fácil?"
+   ],
+   "answer": 1,
+   "explanation": "Good vira the best.",
+   "why": [
+    "“Aquele foi o pior dia da minha vida.” se diz “That was the worst day of my life.”.",
+    "",
+    "“Qual é o jeito mais fácil?” se diz “What's the easiest way?”."
+   ],
+   "example": {
+    "text": "She is my best friend.",
+    "translation": "Ela é minha melhor amiga."
+   },
+   "more": {
+    "text": "What's the best restaurant here?",
+    "translation": "Qual é o melhor restaurante daqui?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "That was the worst day of my life.",
+   "translation": "Aquele foi o pior dia da minha vida.",
+   "rule": "Bad vira the worst."
+  },
+  {
+   "id": "en-w10-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Aquele foi o pior dia da minha vida.”",
+   "tokens": [
+    "That",
+    "was",
+    "the",
+    "worst",
+    "day",
+    "of",
+    "my",
+    "life"
+   ],
+   "answer": "That was the worst day of my life",
+   "explanation": "Bad vira the worst.",
+   "example": {
+    "text": "That was the worst day of my life.",
+    "translation": "Aquele foi o pior dia da minha vida."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "What's the easiest way?",
+   "translation": "Qual é o jeito mais fácil?",
+   "rule": "Easy troca o y por i: easiest."
+  },
+  {
+   "id": "en-w10-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “What's the easiest way?”?",
+   "options": [
+    "É a maior cidade do país.",
+    "Qual é o jeito mais fácil?",
+    "Esta é a praia mais bonita."
+   ],
+   "answer": 1,
+   "explanation": "Easy troca o y por i: easiest.",
+   "why": [
+    "“É a maior cidade do país.” se diz “It's the biggest city in the country.”.",
+    "",
+    "“Esta é a praia mais bonita.” se diz “This is the most beautiful beach.”."
+   ],
+   "example": {
+    "text": "What's the easiest way?",
+    "translation": "Qual é o jeito mais fácil?"
+   }
+  },
+  {
+   "id": "en-w10-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "That was the ___ day of my life. (Aquele foi o pior dia da minha vida.)",
+   "answers": [
+    "worst"
+   ],
+   "explanation": "Bad vira the worst.",
+   "example": {
+    "text": "That was the worst day of my life.",
+    "translation": "Aquele foi o pior dia da minha vida."
+   }
+  },
+  {
+   "id": "en-w10-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's the ___ city in the country. (É a maior cidade do país.)",
+   "answers": [
+    "biggest"
+   ],
+   "explanation": "O mais = the + -est.",
+   "example": {
+    "text": "It's the biggest city in the country.",
+    "translation": "É a maior cidade do país."
+   }
+  },
+  {
+   "id": "en-w10-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What's the ___ way? (Qual é o jeito mais fácil?)",
+   "answers": [
+    "easiest"
+   ],
+   "explanation": "Easy troca o y por i: easiest.",
+   "example": {
+    "text": "What's the easiest way?",
+    "translation": "Qual é o jeito mais fácil?"
+   }
+  },
+  {
+   "id": "en-w10-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Esta é a praia mais bonita.",
+   "instruction": "Escreva em inglês. Use: most",
+   "answers": [
+    "This is the most beautiful beach."
+   ],
+   "explanation": "Palavra longa: the most.",
+   "example": {
+    "text": "This is the most beautiful beach.",
+    "translation": "Esta é a praia mais bonita."
+   },
+   "more": {
+    "text": "Is it the most expensive?",
+    "translation": "É o mais caro?"
+   }
+  },
+  {
+   "id": "en-w10-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She is my best friend.",
+   "answers": [
+    "She is my best friend.",
+    "She's my best friend."
+   ],
+   "explanation": "Ela é minha melhor amiga.",
+   "lang": "en",
+   "example": {
+    "text": "She is my best friend.",
+    "translation": "Ela é minha melhor amiga."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "What's the best restaurant here?",
+     "translation": "Qual é o melhor restaurante daqui?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "The one next to the station.",
+     "translation": "O que fica ao lado da estação."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Is it the most expensive?",
+     "translation": "É o mais caro?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "No, it's the cheapest!",
+     "translation": "Não, é o mais barato!"
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w10-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale do melhor e do pior lugar que você conhece.",
+  "model": "The best beach is here. It's the most beautiful. The worst place is the station.",
+  "checklist": [
+   "Usei the best",
+   "Usei the most ou -est",
+   "Usei the worst"
+  ]
+ },
+ "vocabulary": []
+}

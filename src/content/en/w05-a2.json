@@ -1,0 +1,301 @@
+{
+ "id": "en-w05-a2",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "Pedindo no café",
+ "objective": "Fazer um pedido educado.",
+ "steps": [
+  {
+   "id": "en-w05-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela nunca come carne.”",
+   "tokens": [
+    "She",
+    "never",
+    "eats",
+    "meat"
+   ],
+   "answer": "She never eats meat",
+   "explanation": "She never eats meat. = Ela nunca come carne.",
+   "example": {
+    "text": "She never eats meat.",
+    "translation": "Ela nunca come carne."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'd like a coffee, please.",
+   "translation": "Eu queria um café, por favor.",
+   "rule": "I'd like é mais educado que I want.",
+   "avoid": {
+    "wrong": "I want a coffee.",
+    "right": "I'd like a coffee, please."
+   }
+  },
+  {
+   "id": "en-w05-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I'd like a coffee, please.",
+    "I want a coffee."
+   ],
+   "answer": 0,
+   "explanation": "I'd like é mais educado que I want.",
+   "example": {
+    "text": "I'd like a coffee, please.",
+    "translation": "Eu queria um café, por favor."
+   },
+   "more": {
+    "text": "Would you like milk?",
+    "translation": "Você gostaria de leite?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Can I have some water?",
+   "translation": "Pode me dar um pouco de água?",
+   "rule": "Can I have…? pede algo."
+  },
+  {
+   "id": "en-w05-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Pode me dar um pouco de água?”",
+   "tokens": [
+    "Can",
+    "I",
+    "have",
+    "some",
+    "water"
+   ],
+   "answer": "Can I have some water",
+   "explanation": "Can I have…? pede algo.",
+   "example": {
+    "text": "Can I have some water?",
+    "translation": "Pode me dar um pouco de água?"
+   },
+   "more": {
+    "text": "I have breakfast at seven.",
+    "translation": "Eu tomo café da manhã às sete."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Would you like milk?",
+   "translation": "Você gostaria de leite?",
+   "rule": "Would you like…? oferece algo."
+  },
+  {
+   "id": "en-w05-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Would you like milk?”?",
+   "options": [
+    "Um sanduíche e um suco de laranja, por favor.",
+    "Você gostaria de leite?",
+    "É só isso, obrigado."
+   ],
+   "answer": 1,
+   "explanation": "Would you like…? oferece algo.",
+   "why": [
+    "“Um sanduíche e um suco de laranja, por favor.” se diz “A sandwich and an orange juice, please.”.",
+    "",
+    "“É só isso, obrigado.” se diz “That's all, thank you.”."
+   ],
+   "example": {
+    "text": "Would you like milk?",
+    "translation": "Você gostaria de leite?"
+   },
+   "more": {
+    "text": "Hello! What would you like?",
+    "translation": "Olá! O que você gostaria?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "A sandwich and an orange juice, please.",
+   "translation": "Um sanduíche e um suco de laranja, por favor.",
+   "rule": "And = e."
+  },
+  {
+   "id": "en-w05-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Um sanduíche e um suco de laranja, por favor.”",
+   "tokens": [
+    "A",
+    "sandwich",
+    "and",
+    "an",
+    "orange",
+    "juice",
+    "please"
+   ],
+   "answer": "A sandwich and an orange juice please",
+   "explanation": "And = e.",
+   "example": {
+    "text": "A sandwich and an orange juice, please.",
+    "translation": "Um sanduíche e um suco de laranja, por favor."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "That's all, thank you.",
+   "translation": "É só isso, obrigado.",
+   "rule": "That's all = é só isso."
+  },
+  {
+   "id": "en-w05-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “That's all, thank you.”?",
+   "options": [
+    "Eu queria um café, por favor.",
+    "É só isso, obrigado.",
+    "Pode me dar um pouco de água?"
+   ],
+   "answer": 1,
+   "explanation": "That's all = é só isso.",
+   "why": [
+    "“Eu queria um café, por favor.” se diz “I'd like a coffee, please.”.",
+    "",
+    "“Pode me dar um pouco de água?” se diz “Can I have some water?”."
+   ],
+   "example": {
+    "text": "That's all, thank you.",
+    "translation": "É só isso, obrigado."
+   },
+   "more": {
+    "text": "No, thank you. That's all.",
+    "translation": "Não, obrigada. É só isso."
+   }
+  },
+  {
+   "id": "en-w05-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "A sandwich ___ an orange juice, please. (Um sanduíche e um suco de laranja, por favor.)",
+   "answers": [
+    "and"
+   ],
+   "explanation": "And = e.",
+   "example": {
+    "text": "A sandwich and an orange juice, please.",
+    "translation": "Um sanduíche e um suco de laranja, por favor."
+   }
+  },
+  {
+   "id": "en-w05-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'd ___ a coffee, please. (Eu queria um café, por favor.)",
+   "answers": [
+    "like"
+   ],
+   "explanation": "I'd like é mais educado que I want.",
+   "example": {
+    "text": "I'd like a coffee, please.",
+    "translation": "Eu queria um café, por favor."
+   },
+   "more": {
+    "text": "Would you like milk?",
+    "translation": "Você gostaria de leite?"
+   }
+  },
+  {
+   "id": "en-w05-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "That's ___, thank you. (É só isso, obrigado.)",
+   "answers": [
+    "all"
+   ],
+   "explanation": "That's all = é só isso.",
+   "example": {
+    "text": "That's all, thank you.",
+    "translation": "É só isso, obrigado."
+   },
+   "more": {
+    "text": "No, thank you. That's all.",
+    "translation": "Não, obrigada. É só isso."
+   }
+  },
+  {
+   "id": "en-w05-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Pode me dar um pouco de água?",
+   "instruction": "Escreva em inglês. Use: have",
+   "answers": [
+    "Can I have some water?"
+   ],
+   "explanation": "Can I have…? pede algo.",
+   "example": {
+    "text": "Can I have some water?",
+    "translation": "Pode me dar um pouco de água?"
+   },
+   "more": {
+    "text": "I have breakfast at seven.",
+    "translation": "Eu tomo café da manhã às sete."
+   }
+  },
+  {
+   "id": "en-w05-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Tom doesn't like milk.",
+   "answers": [
+    "Tom doesn't like milk.",
+    "Tom does not like milk."
+   ],
+   "explanation": "Tom não gosta de leite.",
+   "lang": "en",
+   "example": {
+    "text": "Tom doesn't like milk.",
+    "translation": "Tom não gosta de leite."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Waiter",
+     "text": "Hello! What would you like?",
+     "translation": "Olá! O que você gostaria?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "I'd like a coffee, please.",
+     "translation": "Queria um café, por favor."
+    },
+    {
+     "speaker": "Waiter",
+     "text": "Would you like milk?",
+     "translation": "Gostaria de leite?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "No, thank you. That's all.",
+     "translation": "Não, obrigada. É só isso."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w05-a2-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Peça uma bebida e uma comida.",
+  "model": "I'd like a coffee and a sandwich, please. That's all, thank you.",
+  "checklist": [
+   "Usei I'd like",
+   "Usei please",
+   "Terminei com thank you"
+  ]
+ },
+ "vocabulary": [],
+ "source": "https://tatoeba.org/sentences/show/3734204"
+}

@@ -1,0 +1,301 @@
+{
+ "id": "de-w12-a5",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Palavras: Com, desde, para",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w12-a5-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Este é um casaco vermelho.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "ein",
+    "roter",
+    "Mantel"
+   ],
+   "answer": "Das ist ein roter Mantel",
+   "explanation": "Das ist ein roter Mantel. = Este é um casaco vermelho.",
+   "example": {
+    "text": "Das ist ein roter Mantel.",
+    "translation": "Este é um casaco vermelho."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "mit",
+     "translation": "com, de (transporte)"
+    },
+    {
+     "term": "seit",
+     "translation": "há, desde"
+    },
+    {
+     "term": "bei",
+     "translation": "na casa de, junto a"
+    },
+    {
+     "term": "die Eltern, die Eltern",
+     "translation": "pais"
+    },
+    {
+     "term": "das Paket, die Pakete",
+     "translation": "pacote"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a5-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "mit",
+     "translation": "com, de (transporte)"
+    },
+    {
+     "term": "seit",
+     "translation": "há, desde"
+    },
+    {
+     "term": "bei",
+     "translation": "na casa de, junto a"
+    },
+    {
+     "term": "die Eltern",
+     "translation": "pais"
+    },
+    {
+     "term": "das Paket",
+     "translation": "pacote"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Ich fahre mit dem Zug.",
+    "translation": "Eu vou de trem."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "von",
+     "translation": "de"
+    },
+    {
+     "term": "ihren",
+     "translation": "dela, deles"
+    },
+    {
+     "term": "meinen",
+     "translation": "meus"
+    },
+    {
+     "term": "schlafe",
+     "translation": "(eu) durmo"
+    },
+    {
+     "term": "Büro",
+     "translation": "escritório"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a5-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "von",
+     "translation": "de"
+    },
+    {
+     "term": "ihren",
+     "translation": "dela, deles"
+    },
+    {
+     "term": "meinen",
+     "translation": "meus"
+    },
+    {
+     "term": "schlafe",
+     "translation": "(eu) durmo"
+    },
+    {
+     "term": "Büro",
+     "translation": "escritório"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Sie wohnt bei ihren Eltern.",
+    "translation": "Ela mora com os pais."
+   }
+  },
+  {
+   "id": "de-w12-a5-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “com, de (transporte)”?",
+   "options": [
+    "mit",
+    "seit",
+    "bei"
+   ],
+   "answer": 0,
+   "explanation": "mit = com, de (transporte)",
+   "why": [
+    "",
+    "“seit” quer dizer “há, desde”.",
+    "“bei” quer dizer “na casa de, junto a”."
+   ],
+   "example": {
+    "text": "Ich fahre mit dem Zug.",
+    "translation": "Eu vou de trem."
+   }
+  },
+  {
+   "id": "de-w12-a5-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “na casa de, junto a”?",
+   "options": [
+    "bei",
+    "die Eltern",
+    "das Paket"
+   ],
+   "answer": 0,
+   "explanation": "bei = na casa de, junto a",
+   "why": [
+    "",
+    "“die Eltern” quer dizer “pais”.",
+    "“das Paket” quer dizer “pacote”."
+   ],
+   "example": {
+    "text": "Sie wohnt bei ihren Eltern.",
+    "translation": "Ela mora com os pais."
+   }
+  },
+  {
+   "id": "de-w12-a5-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “pacote”?",
+   "options": [
+    "von",
+    "das Paket",
+    "mit"
+   ],
+   "answer": 1,
+   "explanation": "das Paket = pacote",
+   "why": [
+    "“von” quer dizer “de”.",
+    "",
+    "“mit” quer dizer “com, de (transporte)”."
+   ],
+   "example": {
+    "text": "Das Paket ist von meiner Schwester.",
+    "translation": "O pacote é da minha irmã."
+   }
+  },
+  {
+   "id": "de-w12-a5-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "seit",
+   "answers": [
+    "seit"
+   ],
+   "explanation": "há, desde",
+   "lang": "de",
+   "example": {
+    "text": "Ich lerne seit einem Jahr Deutsch.",
+    "translation": "Aprendo alemão há um ano."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w12-a5-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "mit\nseit\nbei\ndie Eltern\ndas Paket\nvon",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w12-a5-v1",
+   "term": "mit",
+   "translation": "com, de (transporte)",
+   "example": "Ich fahre mit dem Zug.",
+   "exampleTranslation": "Eu vou de trem."
+  },
+  {
+   "id": "de-w12-a5-v2",
+   "term": "seit",
+   "translation": "há, desde",
+   "example": "Ich lerne seit einem Jahr Deutsch.",
+   "exampleTranslation": "Aprendo alemão há um ano."
+  },
+  {
+   "id": "de-w12-a5-v3",
+   "term": "bei",
+   "translation": "na casa de, junto a",
+   "example": "Sie wohnt bei ihren Eltern.",
+   "exampleTranslation": "Ela mora com os pais."
+  },
+  {
+   "id": "de-w12-a5-v4",
+   "term": "Eltern",
+   "translation": "pais",
+   "example": "Sie wohnt bei ihren Eltern.",
+   "exampleTranslation": "Ela mora com os pais.",
+   "noun": true,
+   "article": "die",
+   "plural": "die Eltern"
+  },
+  {
+   "id": "de-w12-a5-v5",
+   "term": "Paket",
+   "translation": "pacote",
+   "example": "Das Paket ist von meiner Schwester.",
+   "exampleTranslation": "O pacote é da minha irmã.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Pakete"
+  },
+  {
+   "id": "de-w12-a5-v6",
+   "term": "von",
+   "translation": "de",
+   "example": "Das Paket ist von meiner Schwester.",
+   "exampleTranslation": "O pacote é da minha irmã."
+  },
+  {
+   "id": "de-w12-a5-x1",
+   "term": "schlafe",
+   "translation": "(eu) durmo",
+   "example": "Im Zug lese ich oder schlafe.",
+   "exampleTranslation": "No trem, leio ou durmo."
+  },
+  {
+   "id": "de-w12-a5-x2",
+   "term": "Büro",
+   "translation": "escritório",
+   "example": "Mein Büro gefällt mir sehr, denn es liegt neben einem Park.",
+   "exampleTranslation": "Gosto muito do meu escritório, pois fica ao lado de um parque."
+  }
+ ]
+}

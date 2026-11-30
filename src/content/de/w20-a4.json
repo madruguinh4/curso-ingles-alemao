@@ -1,0 +1,284 @@
+{
+ "id": "de-w20-a4",
+ "weekId": "de-w20",
+ "language": "de",
+ "title": "A entrevista",
+ "objective": "Falar de si no trabalho.",
+ "steps": [
+  {
+   "id": "de-w20-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Tenho interesse na vaga.”",
+   "tokens": [
+    "Ich",
+    "interessiere",
+    "mich",
+    "für",
+    "die",
+    "Stelle"
+   ],
+   "answer": "Ich interessiere mich für die Stelle",
+   "explanation": "Ich interessiere mich für die Stelle. = Tenho interesse na vaga.",
+   "example": {
+    "text": "Ich interessiere mich für die Stelle.",
+    "translation": "Tenho interesse na vaga."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich habe fünf Jahre Erfahrung.",
+   "translation": "Tenho cinco anos de experiência.",
+   "rule": "Erfahrung = experiência."
+  },
+  {
+   "id": "de-w20-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich habe fünf Jahre Erfahrung.”?",
+   "options": [
+    "Sou responsável por uma equipe.",
+    "Estou acostumado a trabalhar em equipe.",
+    "Tenho cinco anos de experiência."
+   ],
+   "answer": 2,
+   "explanation": "Erfahrung = experiência.",
+   "why": [
+    "“Sou responsável por uma equipe.” se diz “Ich bin für ein Team verantwortlich.”.",
+    "“Estou acostumado a trabalhar em equipe.” se diz “Ich bin daran gewöhnt, im Team zu arbeiten.”.",
+    ""
+   ],
+   "example": {
+    "text": "Ich habe fünf Jahre Erfahrung.",
+    "translation": "Tenho cinco anos de experiência."
+   },
+   "more": {
+    "text": "Erzählen Sie von Ihrer Erfahrung.",
+    "translation": "Fale da sua experiência."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich bin für ein Team verantwortlich.",
+   "translation": "Sou responsável por uma equipe.",
+   "rule": "Responsável por = verantwortlich für.",
+   "avoid": {
+    "wrong": "verantwortlich von einem Team",
+    "right": "verantwortlich für ein Team"
+   }
+  },
+  {
+   "id": "de-w20-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "verantwortlich für ein Team",
+    "verantwortlich von einem Team"
+   ],
+   "answer": 0,
+   "explanation": "Responsável por = verantwortlich für.",
+   "example": {
+    "text": "Ich bin für ein Team verantwortlich.",
+    "translation": "Sou responsável por uma equipe."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich bin daran gewöhnt, im Team zu arbeiten.",
+   "translation": "Estou acostumado a trabalhar em equipe.",
+   "rule": "Daran anuncia a ação com zu."
+  },
+  {
+   "id": "de-w20-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich bin daran gewöhnt, im Team zu arbeiten.”?",
+   "options": [
+    "Estou acostumado a trabalhar em equipe.",
+    "Meu maior ponto forte é a organização.",
+    "Quero melhorar meu alemão."
+   ],
+   "answer": 0,
+   "explanation": "Daran anuncia a ação com zu.",
+   "why": [
+    "",
+    "“Meu maior ponto forte é a organização.” se diz “Meine größte Stärke ist die Organisation.”.",
+    "“Quero melhorar meu alemão.” se diz “Ich möchte mein Deutsch verbessern.”."
+   ],
+   "example": {
+    "text": "Ich bin daran gewöhnt, im Team zu arbeiten.",
+    "translation": "Estou acostumado a trabalhar em equipe."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Meine größte Stärke ist die Organisation.",
+   "translation": "Meu maior ponto forte é a organização.",
+   "rule": "Stärke = ponto forte."
+  },
+  {
+   "id": "de-w20-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu maior ponto forte é a organização.”",
+   "tokens": [
+    "Meine",
+    "größte",
+    "Stärke",
+    "ist",
+    "die",
+    "Organisation"
+   ],
+   "answer": "Meine größte Stärke ist die Organisation",
+   "explanation": "Stärke = ponto forte.",
+   "example": {
+    "text": "Meine größte Stärke ist die Organisation.",
+    "translation": "Meu maior ponto forte é a organização."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich möchte mein Deutsch verbessern.",
+   "translation": "Quero melhorar meu alemão.",
+   "rule": "Com möchte, a ação vai para o fim."
+  },
+  {
+   "id": "de-w20-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Ich möchte mein Deutsch verbessern.”?",
+   "options": [
+    "Quero melhorar meu alemão.",
+    "Tenho cinco anos de experiência.",
+    "Sou responsável por uma equipe."
+   ],
+   "answer": 0,
+   "explanation": "Com möchte, a ação vai para o fim.",
+   "why": [
+    "",
+    "“Tenho cinco anos de experiência.” se diz “Ich habe fünf Jahre Erfahrung.”.",
+    "“Sou responsável por uma equipe.” se diz “Ich bin für ein Team verantwortlich.”."
+   ],
+   "example": {
+    "text": "Ich möchte mein Deutsch verbessern.",
+    "translation": "Quero melhorar meu alemão."
+   }
+  },
+  {
+   "id": "de-w20-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Meine größte ___ ist die Organisation. (Meu maior ponto forte é a organização.)",
+   "answers": [
+    "Stärke"
+   ],
+   "explanation": "Stärke = ponto forte.",
+   "example": {
+    "text": "Meine größte Stärke ist die Organisation.",
+    "translation": "Meu maior ponto forte é a organização."
+   }
+  },
+  {
+   "id": "de-w20-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe fünf Jahre ___. (Tenho cinco anos de experiência.)",
+   "answers": [
+    "Erfahrung"
+   ],
+   "explanation": "Erfahrung = experiência.",
+   "example": {
+    "text": "Ich habe fünf Jahre Erfahrung.",
+    "translation": "Tenho cinco anos de experiência."
+   },
+   "more": {
+    "text": "Erzählen Sie von Ihrer Erfahrung.",
+    "translation": "Fale da sua experiência."
+   }
+  },
+  {
+   "id": "de-w20-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich möchte mein Deutsch ___. (Quero melhorar meu alemão.)",
+   "answers": [
+    "verbessern"
+   ],
+   "explanation": "Com möchte, a ação vai para o fim.",
+   "example": {
+    "text": "Ich möchte mein Deutsch verbessern.",
+    "translation": "Quero melhorar meu alemão."
+   }
+  },
+  {
+   "id": "de-w20-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Sou responsável por uma equipe.",
+   "instruction": "Escreva em alemão. Use: verantwortlich",
+   "answers": [
+    "Ich bin für ein Team verantwortlich."
+   ],
+   "explanation": "Responsável por = verantwortlich für.",
+   "example": {
+    "text": "Ich bin für ein Team verantwortlich.",
+    "translation": "Sou responsável por uma equipe."
+   }
+  },
+  {
+   "id": "de-w20-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich bin daran gewöhnt, im Team zu arbeiten.",
+   "answers": [
+    "Ich bin daran gewöhnt, im Team zu arbeiten."
+   ],
+   "explanation": "Estou acostumado a trabalhar em equipe.",
+   "lang": "de",
+   "example": {
+    "text": "Ich bin daran gewöhnt, im Team zu arbeiten.",
+    "translation": "Estou acostumado a trabalhar em equipe."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Frau",
+     "text": "Erzählen Sie von Ihrer Erfahrung.",
+     "translation": "Fale da sua experiência."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Seit drei Jahren leite ich ein Team.",
+     "translation": "Há três anos lidero uma equipe."
+    },
+    {
+     "speaker": "Frau",
+     "text": "Warum haben Sie sich beworben?",
+     "translation": "Por que se candidatou?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Weil ich Neues lernen möchte.",
+     "translation": "Porque quero aprender coisas novas."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w20-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Apresente-se em uma entrevista, em 1 minuto.",
+  "model": "Ich habe fünf Jahre Erfahrung. Ich bin für ein Team verantwortlich. Meine größte Stärke ist die Organisation. Ich möchte mein Deutsch verbessern.",
+  "checklist": [
+   "Falei da experiência",
+   "Usei verantwortlich für",
+   "Falei um ponto forte",
+   "Falei um objetivo"
+  ]
+ },
+ "vocabulary": []
+}

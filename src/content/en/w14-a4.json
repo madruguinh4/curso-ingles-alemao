@@ -1,0 +1,291 @@
+{
+ "id": "en-w14-a4",
+ "weekId": "en-w14",
+ "language": "en",
+ "title": "Ligue, desligue, procure",
+ "objective": "Usar ações de duas palavras.",
+ "steps": [
+  {
+   "id": "en-w14-a4-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “O café da manhã está incluído?”",
+   "tokens": [
+    "Is",
+    "breakfast",
+    "included"
+   ],
+   "answer": "Is breakfast included",
+   "explanation": "Is breakfast included? = O café da manhã está incluído?",
+   "example": {
+    "text": "Is breakfast included?",
+    "translation": "O café da manhã está incluído?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Turn off the light, please.",
+   "translation": "Apague a luz, por favor.",
+   "rule": "Turn on liga, turn off desliga."
+  },
+  {
+   "id": "en-w14-a4-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Turn off the light, please.”?",
+   "options": [
+    "Apague a luz, por favor.",
+    "Estou procurando meus óculos.",
+    "Ela largou o açúcar."
+   ],
+   "answer": 0,
+   "explanation": "Turn on liga, turn off desliga.",
+   "why": [
+    "",
+    "“Estou procurando meus óculos.” se diz “I'm looking for my glasses.”.",
+    "“Ela largou o açúcar.” se diz “She gave up sugar.”."
+   ],
+   "example": {
+    "text": "Turn off the light, please.",
+    "translation": "Apague a luz, por favor."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "I'm looking for my glasses.",
+   "translation": "Estou procurando meus óculos.",
+   "rule": "Procurar = look for.",
+   "avoid": {
+    "wrong": "I'm looking my glasses.",
+    "right": "I'm looking for my glasses."
+   }
+  },
+  {
+   "id": "en-w14-a4-g2",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "I'm looking for my glasses.",
+    "I'm looking my glasses."
+   ],
+   "answer": 0,
+   "explanation": "Procurar = look for.",
+   "example": {
+    "text": "I'm looking for my glasses.",
+    "translation": "Estou procurando meus óculos."
+   },
+   "more": {
+    "text": "What are you looking for?",
+    "translation": "O que você está procurando?"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "She gave up sugar.",
+   "translation": "Ela largou o açúcar.",
+   "rule": "Give up = desistir, largar."
+  },
+  {
+   "id": "en-w14-a4-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “She gave up sugar.”?",
+   "options": [
+    "Ela largou o açúcar.",
+    "Vista seu casaco.",
+    "O carro quebrou."
+   ],
+   "answer": 0,
+   "explanation": "Give up = desistir, largar.",
+   "why": [
+    "",
+    "“Vista seu casaco.” se diz “Put on your coat.”.",
+    "“O carro quebrou.” se diz “The car broke down.”."
+   ],
+   "example": {
+    "text": "She gave up sugar.",
+    "translation": "Ela largou o açúcar."
+   },
+   "more": {
+    "text": "I have to get up early.",
+    "translation": "Tenho que levantar cedo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Put on your coat.",
+   "translation": "Vista seu casaco.",
+   "rule": "Put on veste, take off tira."
+  },
+  {
+   "id": "en-w14-a4-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vista seu casaco.”",
+   "tokens": [
+    "Put",
+    "on",
+    "your",
+    "coat"
+   ],
+   "answer": "Put on your coat",
+   "explanation": "Put on veste, take off tira.",
+   "example": {
+    "text": "Put on your coat.",
+    "translation": "Vista seu casaco."
+   },
+   "more": {
+    "text": "Turn on the light!",
+    "translation": "Acenda a luz!"
+   }
+  },
+  {
+   "type": "learn",
+   "text": "The car broke down.",
+   "translation": "O carro quebrou.",
+   "rule": "Break down = quebrar, parar de funcionar."
+  },
+  {
+   "id": "en-w14-a4-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “The car broke down.”?",
+   "options": [
+    "O carro quebrou.",
+    "Apague a luz, por favor.",
+    "Estou procurando meus óculos."
+   ],
+   "answer": 0,
+   "explanation": "Break down = quebrar, parar de funcionar.",
+   "why": [
+    "",
+    "“Apague a luz, por favor.” se diz “Turn off the light, please.”.",
+    "“Estou procurando meus óculos.” se diz “I'm looking for my glasses.”."
+   ],
+   "example": {
+    "text": "The car broke down.",
+    "translation": "O carro quebrou."
+   }
+  },
+  {
+   "id": "en-w14-a4-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Put ___ your coat. (Vista seu casaco.)",
+   "answers": [
+    "on"
+   ],
+   "explanation": "Put on veste, take off tira.",
+   "example": {
+    "text": "Put on your coat.",
+    "translation": "Vista seu casaco."
+   },
+   "more": {
+    "text": "Turn on the light!",
+    "translation": "Acenda a luz!"
+   }
+  },
+  {
+   "id": "en-w14-a4-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Turn ___ the light, please. (Apague a luz, por favor.)",
+   "answers": [
+    "off"
+   ],
+   "explanation": "Turn on liga, turn off desliga.",
+   "example": {
+    "text": "Turn off the light, please.",
+    "translation": "Apague a luz, por favor."
+   }
+  },
+  {
+   "id": "en-w14-a4-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The car broke ___. (O carro quebrou.)",
+   "answers": [
+    "down"
+   ],
+   "explanation": "Break down = quebrar, parar de funcionar.",
+   "example": {
+    "text": "The car broke down.",
+    "translation": "O carro quebrou."
+   }
+  },
+  {
+   "id": "en-w14-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Estou procurando meus óculos.",
+   "instruction": "Escreva em inglês. Use: for",
+   "answers": [
+    "I'm looking for my glasses.",
+    "I am looking for my glasses."
+   ],
+   "explanation": "Procurar = look for.",
+   "example": {
+    "text": "I'm looking for my glasses.",
+    "translation": "Estou procurando meus óculos."
+   },
+   "more": {
+    "text": "What are you looking for?",
+    "translation": "O que você está procurando?"
+   }
+  },
+  {
+   "id": "en-w14-a4-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She gave up sugar.",
+   "answers": [
+    "She gave up sugar."
+   ],
+   "explanation": "Ela largou o açúcar.",
+   "lang": "en",
+   "example": {
+    "text": "She gave up sugar.",
+    "translation": "Ela largou o açúcar."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Tom",
+     "text": "What are you looking for?",
+     "translation": "O que você está procurando?"
+    },
+    {
+     "speaker": "Ana",
+     "text": "My glasses.",
+     "translation": "Meus óculos."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Turn on the light!",
+     "translation": "Acenda a luz!"
+    },
+    {
+     "speaker": "Ana",
+     "text": "Oh, they're on my head.",
+     "translation": "Ah, estão na minha cabeça."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "en-w14-a4-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Use 3 ações de duas palavras sobre o seu dia.",
+  "model": "I turn off the light at eleven. I put on my coat. I'm looking for my keys.",
+  "checklist": [
+   "Usei turn off",
+   "Usei put on",
+   "Usei look for"
+  ]
+ },
+ "vocabulary": []
+}

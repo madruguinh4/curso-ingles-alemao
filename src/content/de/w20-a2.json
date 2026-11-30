@@ -1,0 +1,291 @@
+{
+ "id": "de-w20-a2",
+ "weekId": "de-w20",
+ "language": "de",
+ "title": "O e-mail formal",
+ "objective": "Escrever para quem você não conhece.",
+ "steps": [
+  {
+   "id": "de-w20-a2-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “Ela fala tanto alemão como inglês.”",
+   "tokens": [
+    "Sie",
+    "spricht",
+    "sowohl",
+    "Deutsch",
+    "als",
+    "auch",
+    "Englisch"
+   ],
+   "answer": "Sie spricht sowohl Deutsch als auch Englisch",
+   "explanation": "Sie spricht sowohl Deutsch als auch Englisch. = Ela fala tanto alemão como inglês.",
+   "example": {
+    "text": "Sie spricht sowohl Deutsch als auch Englisch.",
+    "translation": "Ela fala tanto alemão como inglês."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Sehr geehrte Frau Braun,",
+   "translation": "Prezada Sra. Braun,",
+   "rule": "Para homem: Sehr geehrter Herr."
+  },
+  {
+   "id": "de-w20-a2-g1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Sehr geehrte Frau Braun,”?",
+   "options": [
+    "Prezada Sra. Braun,",
+    "Tenho interesse na vaga.",
+    "Eu ficaria feliz com uma resposta."
+   ],
+   "answer": 0,
+   "explanation": "Para homem: Sehr geehrter Herr.",
+   "why": [
+    "",
+    "“Tenho interesse na vaga.” se diz “Ich interessiere mich für die Stelle.”.",
+    "“Eu ficaria feliz com uma resposta.” se diz “Ich würde mich über eine Antwort freuen.”."
+   ],
+   "example": {
+    "text": "Sehr geehrte Frau Braun,",
+    "translation": "Prezada Sra. Braun,"
+   },
+   "more": {
+    "text": "Mit \"Sehr geehrte Frau\" und dem Namen.",
+    "translation": "Com \"Sehr geehrte Frau\" e o nome."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich interessiere mich für die Stelle.",
+   "translation": "Tenho interesse na vaga.",
+   "rule": "Interessar-se por = sich interessieren für."
+  },
+  {
+   "id": "de-w20-a2-g2",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenho interesse na vaga.”",
+   "tokens": [
+    "Ich",
+    "interessiere",
+    "mich",
+    "für",
+    "die",
+    "Stelle"
+   ],
+   "answer": "Ich interessiere mich für die Stelle",
+   "explanation": "Interessar-se por = sich interessieren für.",
+   "example": {
+    "text": "Ich interessiere mich für die Stelle.",
+    "translation": "Tenho interesse na vaga."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Ich würde mich über eine Antwort freuen.",
+   "translation": "Eu ficaria feliz com uma resposta.",
+   "rule": "Freuen über. Formal: würde.",
+   "avoid": {
+    "wrong": "Ich würde mich für eine Antwort freuen",
+    "right": "Ich würde mich über eine Antwort freuen"
+   }
+  },
+  {
+   "id": "de-w20-a2-g3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é a melhor forma?",
+   "options": [
+    "Ich würde mich über eine Antwort freuen",
+    "Ich würde mich für eine Antwort freuen"
+   ],
+   "answer": 0,
+   "explanation": "Freuen über. Formal: würde.",
+   "example": {
+    "text": "Ich würde mich über eine Antwort freuen.",
+    "translation": "Eu ficaria feliz com uma resposta."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Im Anhang finden Sie meinen Lebenslauf.",
+   "translation": "Em anexo segue meu currículo.",
+   "rule": "Im Anhang = em anexo."
+  },
+  {
+   "id": "de-w20-a2-g4",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Em anexo segue meu currículo.”",
+   "tokens": [
+    "Im",
+    "Anhang",
+    "finden",
+    "Sie",
+    "meinen",
+    "Lebenslauf"
+   ],
+   "answer": "Im Anhang finden Sie meinen Lebenslauf",
+   "explanation": "Im Anhang = em anexo.",
+   "example": {
+    "text": "Im Anhang finden Sie meinen Lebenslauf.",
+    "translation": "Em anexo segue meu currículo."
+   }
+  },
+  {
+   "type": "learn",
+   "text": "Mit freundlichen Grüßen",
+   "translation": "Atenciosamente",
+   "rule": "Fecha todo e-mail formal, sem vírgula depois."
+  },
+  {
+   "id": "de-w20-a2-g5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que quer dizer “Mit freundlichen Grüßen”?",
+   "options": [
+    "Prezada Sra. Braun,",
+    "Atenciosamente",
+    "Tenho interesse na vaga."
+   ],
+   "answer": 1,
+   "explanation": "Fecha todo e-mail formal, sem vírgula depois.",
+   "why": [
+    "“Prezada Sra. Braun,” se diz “Sehr geehrte Frau Braun,”.",
+    "",
+    "“Tenho interesse na vaga.” se diz “Ich interessiere mich für die Stelle.”."
+   ],
+   "example": {
+    "text": "Mit freundlichen Grüßen",
+    "translation": "Atenciosamente"
+   },
+   "more": {
+    "text": "Mit freundlichen Grüßen.",
+    "translation": "Com \"Mit freundlichen Grüßen\"."
+   }
+  },
+  {
+   "id": "de-w20-a2-f4",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Im ___ finden Sie meinen Lebenslauf. (Em anexo segue meu currículo.)",
+   "answers": [
+    "Anhang"
+   ],
+   "explanation": "Im Anhang = em anexo.",
+   "example": {
+    "text": "Im Anhang finden Sie meinen Lebenslauf.",
+    "translation": "Em anexo segue meu currículo."
+   }
+  },
+  {
+   "id": "de-w20-a2-f1",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sehr ___ Frau Braun, (Prezada Sra. Braun,)",
+   "answers": [
+    "geehrte"
+   ],
+   "explanation": "Para homem: Sehr geehrter Herr.",
+   "example": {
+    "text": "Sehr geehrte Frau Braun,",
+    "translation": "Prezada Sra. Braun,"
+   },
+   "more": {
+    "text": "Mit \"Sehr geehrte Frau\" und dem Namen.",
+    "translation": "Com \"Sehr geehrte Frau\" e o nome."
+   }
+  },
+  {
+   "id": "de-w20-a2-f5",
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mit freundlichen ___ (Atenciosamente)",
+   "answers": [
+    "Grüßen"
+   ],
+   "explanation": "Fecha todo e-mail formal, sem vírgula depois.",
+   "example": {
+    "text": "Mit freundlichen Grüßen",
+    "translation": "Atenciosamente"
+   },
+   "more": {
+    "text": "Mit freundlichen Grüßen.",
+    "translation": "Com \"Mit freundlichen Grüßen\"."
+   }
+  },
+  {
+   "id": "de-w20-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Tenho interesse na vaga.",
+   "instruction": "Escreva em alemão. Use: interessiere",
+   "answers": [
+    "Ich interessiere mich für die Stelle."
+   ],
+   "explanation": "Interessar-se por = sich interessieren für.",
+   "example": {
+    "text": "Ich interessiere mich für die Stelle.",
+    "translation": "Tenho interesse na vaga."
+   }
+  },
+  {
+   "id": "de-w20-a2-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich würde mich über eine Antwort freuen.",
+   "answers": [
+    "Ich würde mich über eine Antwort freuen."
+   ],
+   "explanation": "Eu ficaria feliz com uma resposta.",
+   "lang": "de",
+   "example": {
+    "text": "Ich würde mich über eine Antwort freuen.",
+    "translation": "Eu ficaria feliz com uma resposta."
+   }
+  },
+  {
+   "type": "dialogue",
+   "lines": [
+    {
+     "speaker": "Ana",
+     "text": "Wie beginne ich eine formelle E-Mail?",
+     "translation": "Como começo um e-mail formal?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Mit \"Sehr geehrte Frau\" und dem Namen.",
+     "translation": "Com \"Sehr geehrte Frau\" e o nome."
+    },
+    {
+     "speaker": "Ana",
+     "text": "Und wie beende ich sie?",
+     "translation": "E como termino?"
+    },
+    {
+     "speaker": "Tom",
+     "text": "Mit freundlichen Grüßen.",
+     "translation": "Com \"Mit freundlichen Grüßen\"."
+    }
+   ]
+  }
+ ],
+ "production": {
+  "id": "de-w20-a2-p",
+  "type": "free",
+  "skill": "writing",
+  "prompt": "Escreva um e-mail formal de 4 frases sobre uma vaga.",
+  "model": "Sehr geehrte Frau Braun, ich interessiere mich für die Stelle. Im Anhang finden Sie meinen Lebenslauf. Könnten Sie mir mehr Informationen schicken? Ich würde mich über eine Antwort freuen. Mit freundlichen Grüßen Ana Lima",
+  "checklist": [
+   "Comecei com Sehr geehrte",
+   "Usei Im Anhang",
+   "Usei würde",
+   "Fechei com Mit freundlichen Grüßen"
+  ]
+ },
+ "vocabulary": []
+}

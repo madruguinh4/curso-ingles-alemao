@@ -1,0 +1,333 @@
+{
+ "id": "de-w03-a3",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Palavras: Como é essa pessoa?",
+ "objective": "Aprender as palavras da próxima aula.",
+ "steps": [
+  {
+   "id": "de-w03-a3-r1",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Você lembra? Monte: “De onde você vem?”",
+   "tokens": [
+    "Woher",
+    "kommst",
+    "du"
+   ],
+   "answer": "Woher kommst du",
+   "explanation": "Woher kommst du? = De onde você vem?",
+   "example": {
+    "text": "Woher kommst du?",
+    "translation": "De onde você vem?"
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "groß",
+     "translation": "alto, grande"
+    },
+    {
+     "term": "kurz",
+     "translation": "curto"
+    },
+    {
+     "term": "das Haar, die Haare",
+     "translation": "cabelo"
+    },
+    {
+     "term": "der Freund, die Freunde",
+     "translation": "amigo"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a3-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "groß",
+     "translation": "alto, grande"
+    },
+    {
+     "term": "kurz",
+     "translation": "curto"
+    },
+    {
+     "term": "das Haar",
+     "translation": "cabelo"
+    },
+    {
+     "term": "der Freund",
+     "translation": "amigo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Sie ist groß.",
+    "translation": "Ela é alta."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "lustig",
+     "translation": "engraçado"
+    },
+    {
+     "term": "sehr",
+     "translation": "muito"
+    },
+    {
+     "term": "nett",
+     "translation": "legal, simpático"
+    },
+    {
+     "term": "schüchtern",
+     "translation": "tímido"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a3-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "lustig",
+     "translation": "engraçado"
+    },
+    {
+     "term": "sehr",
+     "translation": "muito"
+    },
+    {
+     "term": "nett",
+     "translation": "legal, simpático"
+    },
+    {
+     "term": "schüchtern",
+     "translation": "tímido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Mein Freund ist lustig.",
+    "translation": "Meu amigo é engraçado."
+   }
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "kurze",
+     "translation": "curtos"
+    },
+    {
+     "term": "nicht",
+     "translation": "não"
+    },
+    {
+     "term": "dein",
+     "translation": "seu, teu"
+    },
+    {
+     "term": "nein",
+     "translation": "não (resposta)"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a3-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "kurze",
+     "translation": "curtos"
+    },
+    {
+     "term": "nicht",
+     "translation": "não"
+    },
+    {
+     "term": "dein",
+     "translation": "seu, teu"
+    },
+    {
+     "term": "nein",
+     "translation": "não (resposta)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Er hat kurze Haare.",
+    "translation": "Ele tem cabelo curto."
+   }
+  },
+  {
+   "id": "de-w03-a3-k1",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “alto, grande”?",
+   "options": [
+    "groß",
+    "kurz",
+    "das Haar"
+   ],
+   "answer": 0,
+   "explanation": "groß = alto, grande",
+   "why": [
+    "",
+    "“kurz” quer dizer “curto”.",
+    "“das Haar” quer dizer “cabelo”."
+   ],
+   "example": {
+    "text": "Sie ist groß.",
+    "translation": "Ela é alta."
+   }
+  },
+  {
+   "id": "de-w03-a3-k3",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “cabelo”?",
+   "options": [
+    "das Haar",
+    "der Freund",
+    "lustig"
+   ],
+   "answer": 0,
+   "explanation": "das Haar = cabelo",
+   "why": [
+    "",
+    "“der Freund” quer dizer “amigo”.",
+    "“lustig” quer dizer “engraçado”."
+   ],
+   "example": {
+    "text": "Er hat kurze Haare.",
+    "translation": "Ele tem cabelo curto."
+   }
+  },
+  {
+   "id": "de-w03-a3-k5",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como se diz “engraçado”?",
+   "options": [
+    "lustig",
+    "sehr",
+    "nett"
+   ],
+   "answer": 0,
+   "explanation": "lustig = engraçado",
+   "why": [
+    "",
+    "“sehr” quer dizer “muito”.",
+    "“nett” quer dizer “legal, simpático”."
+   ],
+   "example": {
+    "text": "Mein Freund ist lustig.",
+    "translation": "Meu amigo é engraçado."
+   }
+  },
+  {
+   "id": "de-w03-a3-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "kurz",
+   "answers": [
+    "kurz"
+   ],
+   "explanation": "curto",
+   "lang": "de",
+   "example": {
+    "text": "Er hat kurze Haare.",
+    "translation": "Ele tem cabelo curto."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w03-a3-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Fale cada palavra em voz alta e diga o que ela quer dizer.",
+  "model": "groß\nkurz\ndas Haar\nder Freund\nlustig\nsehr\nnett\nschüchtern",
+  "checklist": [
+   "Falei todas",
+   "Lembrei o que cada uma quer dizer",
+   "Ouvi de novo as que esqueci"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w03-a3-v1",
+   "term": "groß",
+   "translation": "alto, grande",
+   "example": "Sie ist groß.",
+   "exampleTranslation": "Ela é alta."
+  },
+  {
+   "id": "de-w03-a3-v2",
+   "term": "kurz",
+   "translation": "curto",
+   "example": "Er hat kurze Haare.",
+   "exampleTranslation": "Ele tem cabelo curto."
+  },
+  {
+   "id": "de-w03-a3-v3",
+   "term": "Haar",
+   "translation": "cabelo",
+   "example": "Er hat kurze Haare.",
+   "exampleTranslation": "Ele tem cabelo curto.",
+   "noun": true,
+   "article": "das",
+   "plural": "die Haare"
+  },
+  {
+   "id": "de-w03-a3-v4",
+   "term": "Freund",
+   "translation": "amigo",
+   "example": "Mein Freund ist lustig.",
+   "exampleTranslation": "Meu amigo é engraçado.",
+   "noun": true,
+   "article": "der",
+   "plural": "die Freunde"
+  },
+  {
+   "id": "de-w03-a3-v5",
+   "term": "lustig",
+   "translation": "engraçado",
+   "example": "Mein Freund ist lustig.",
+   "exampleTranslation": "Meu amigo é engraçado."
+  },
+  {
+   "id": "de-w03-a3-v6",
+   "term": "sehr",
+   "translation": "muito",
+   "example": "Sie sind sehr nett.",
+   "exampleTranslation": "Eles são muito legais."
+  },
+  {
+   "id": "de-w03-a3-v7",
+   "term": "nett",
+   "translation": "legal, simpático",
+   "example": "Sie sind sehr nett.",
+   "exampleTranslation": "Eles são muito legais."
+  },
+  {
+   "id": "de-w03-a3-v8",
+   "term": "schüchtern",
+   "translation": "tímido",
+   "example": "Er ist nicht schüchtern.",
+   "exampleTranslation": "Ele não é tímido."
+  }
+ ]
+}
