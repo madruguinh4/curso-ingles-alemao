@@ -1,5 +1,5 @@
 import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react'
-import { ArrowRight, Check } from 'lucide-react'
+import { ArrowRight, Check } from './icons'
 import { isMilestone, praise } from '../lib/streak'
 import { playFinale, playHit } from '../lib/sfx'
 import { Mascot, MASCOT_ORDER } from './mascots/Mascots'

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { CalendarRange, Library, MessageCircle, Download, Languages, Plus, Settings, Info, ChevronRight } from 'lucide-react'
+import { CalendarRange, Library, MessageCircle, Download, Languages, Plus, Settings, Info, ChevronRight } from '../components/icons'
 import { useActiveEnrollment } from '../state/useEnrollments'
 import { LANGUAGE_NAMES, type Language } from '../lib/types'
 import { Screen, Spinner } from '../components/ui'
@@ -22,10 +22,10 @@ export function More() {
   ]
   return (
     <Screen title="Mais">
-      <div className="grid gap-2">
+      <div className="menu">
         {links.map(({ to, label, desc, Icon }) => (
-          <Link key={to} to={to} className="card flex items-center gap-3 py-3">
-            <span className="grid place-items-center rounded-xl shrink-0" style={{ width: 40, height: 40, background: 'var(--accent-soft)', color: 'var(--accent)' }}><Icon size={20} /></span>
+          <Link key={to} to={to} className="menu-row">
+            <Icon size={28} className="menu-icon" />
             <span className="grow"><span className="font-semibold">{label}</span><span className="block text-sm muted">{desc}</span></span>
             <ChevronRight size={18} className="muted" />
           </Link>

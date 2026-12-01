@@ -1,9 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { RefreshCw } from 'lucide-react'
 import { Coach } from '../components/mascots/Coach'
-import { Mascot } from '../components/mascots/Mascots'
+import { Scene } from '../components/Scene'
 import { db, recordStudyDay, type CardRow } from '../lib/db'
 import { dueCards, gradeCard, nextDue, GRADE_LABELS, type Grade } from '../lib/srs'
 import { getVocab, glossOf } from '../lib/content'
@@ -42,10 +41,10 @@ export function Review() {
   if (queue.length === 0) {
     return (
       <Screen title="Revisão" subtitle={LANGUAGE_NAMES[lang]}>
-        <Card>
-          <p className="text-lg font-semibold flex items-center gap-2"><RefreshCw size={18} /> Nada para revisar agora.</p>
-          <p className="mt-1 muted">{next ? `Próximo cartão vence em ${formatBR(next.toISOString().slice(0, 10))}.` : 'Os cartões entram aqui quando você conclui uma aula.'}</p>
-        </Card>
+        <Scene unit={5} guide="nina" mood="calm" height={372} className="rounded-3xl">
+          <p className="text-2xl display font-bold">Nada para revisar agora.</p>
+          <p className="mt-1">{next ? `Próximo cartão vence em ${formatBR(next.toISOString().slice(0, 10))}.` : 'Os cartões entram aqui quando você conclui uma aula.'}</p>
+        </Scene>
         <p className="text-sm muted mt-3">O intervalo de cada cartão é calculado pelo FSRS (o mesmo algoritmo do Anki): revisar antes da hora não ajuda a memória, então o app não inventa revisão para te manter na tela.</p>
       </Screen>
     )
@@ -54,11 +53,10 @@ export function Review() {
   if (pos >= queue.length) {
     return (
       <Screen title="Revisão concluída">
-        <div className="hero text-center fade-in">
-          <Mascot id="nina" mood="cheer" size={88} className="mx-auto" decorative />
-          <p className="text-lg mt-2">Você revisou <b>{queue.length}</b> cartão(ões) de {LANGUAGE_NAMES[lang]}.</p>
+        <Scene unit={5} guide="nina" mood="cheer" height={372} className="rounded-3xl">
+          <p className="text-xl">Você revisou <b>{queue.length}</b> cartão(ões) de {LANGUAGE_NAMES[lang]}.</p>
           <p className="text-sm opacity-90 mt-1">Cada um foi reagendado conforme a sua resposta.</p>
-        </div>
+        </Scene>
         <Button to="/" block className="mt-4">Voltar ao início</Button>
       </Screen>
     )
@@ -89,8 +87,8 @@ export function Review() {
         <div className="mt-3"><Coach who="nina" mood={flipped ? 'happy' : 'think'}>{flipped ? (ask === 'recognize' ? 'Como foi? Sua nota decide quando o cartão volta.' : right ? 'Isso mesmo! Foi fácil ou difícil?' : 'Essa escapou. Marque “Errei” para ela voltar logo.') : ask === 'recognize' ? 'Você lembra o que significa?' : ask === 'cloze' ? 'Qual palavra completa?' : `Como se diz em ${LANGUAGE_NAMES[lang].toLowerCase()}?`}</Coach></div>
         <Card className="mt-3 text-center">
           {flipped || ask === 'recognize'
-            ? <p className="text-3xl font-bold my-4">{vocabFront(v, lang)} <Say text={v.term} lang={lang} /></p>
-            : <p className="text-2xl font-bold my-4">{ask === 'cloze' ? cloze(v) : v.translation}{ask === 'cloze' && <span className="block text-base font-normal muted mt-1">{v.exampleTranslation}</span>}</p>}
+            ? <p className="text-4xl display font-bold my-6">{vocabFront(v, lang)} <Say text={v.term} lang={lang} /></p>
+            : <p className="text-3xl display font-bold my-6">{ask === 'cloze' ? cloze(v) : v.translation}{ask === 'cloze' && <span className="block text-base font-normal muted mt-1">{v.exampleTranslation}</span>}</p>}
           {flipped ? (
             <div className="grid gap-2 text-left fade-in">
               <p className="text-xl text-center">{v.translation}</p>

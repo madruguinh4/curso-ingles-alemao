@@ -1,17 +1,19 @@
 import { Navigate, Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Play, RefreshCw, ClipboardCheck, ChevronRight, CheckCircle2, CircleDot, Circle, Languages, FastForward } from 'lucide-react'
+import { Play, ChevronRight, CheckCircle2, CircleDot, Circle, Languages, Flame } from '../components/icons'
 import { db, type Enrollment } from '../lib/db'
 import { dueCards } from '../lib/srs'
 import { todayISO } from '../lib/dates'
 import { getVocab, lessonsFor, contentStats } from '../lib/content'
-import { MONTH_TITLES, TOTAL_WEEKS } from '../content/curriculum'
 import { currentCompletions, nextLesson, upcomingLessons, currentWeek, pendingAssessments, pendingCheckpoints, lessonStatus } from '../lib/course'
 import { studyStats } from '../lib/study'
 import { LANGUAGE_NAMES } from '../lib/types'
 import { useActiveEnrollment } from '../state/useEnrollments'
 import { useProfile } from '../state/useTheme'
-import { Button, Card, Ring, Screen, SectionTitle, Spinner } from '../components/ui'
+import { Button, ProgressBar, Screen, SectionTitle, Spinner } from '../components/ui'
+import { promise, shortTitle } from '../lib/intro'
+import { Scene } from '../components/Scene'
+import { Mascot } from '../components/mascots/Mascots'
 import { StudyCalendar } from '../components/StudyCalendar'
 import { RemindersInvite } from '../components/Reminders'
 
@@ -51,64 +53,54 @@ function Today({ e, name, canSwitch }: { e: Enrollment; name: string; canSwitch:
 
   return (
     <div className="grid gap-4">
-      <section className="hero fade-in">
-        <div className="flex items-center justify-between">
-          <span className="chip" style={{ background: 'rgba(255,255,255,.2)', borderColor: 'transparent', color: 'inherit' }}><span className="font-mono">{lang.toUpperCase()}</span> {LANGUAGE_NAMES[lang]}</span>
-          <Button variant="ghost" size="sm" to="/language" icon={<Languages size={16} />}>{canSwitch ? 'Trocar' : 'Adicionar idioma'}</Button>
+      <Scene unit={week?.number ?? 2} crew={!next} mood={study.studiedToday ? 'cheer' : 'happy'} height={340} className="bleed">
+        <div className="flex items-center justify-between gap-2">
+          <Link to="/language" className="sky-chip"><Languages size={18} /> {LANGUAGE_NAMES[lang]}<span className="sr-only">{canSwitch ? ': trocar' : ': adicionar idioma'}</span></Link>
+          <span className="sky-chip"><Flame size={18} /> {study.currentStreak} dia{study.currentStreak === 1 ? '' : 's'}<span className="sr-only"> seguidos de estudo</span></span>
         </div>
-        <h1 className="text-2xl font-bold mt-3">{greet}{name ? `, ${name}` : ''}</h1>
-        {week && <p className="muted text-sm mt-0.5">Unidade {week.number} de {TOTAL_WEEKS} · {MONTH_TITLES[week.month]}</p>}
-        <div className="flex items-center gap-4 mt-4">
-          <Ring value={stats.lessons ? doneCount / stats.lessons : 0} size={76} label={`${doneCount} de ${stats.lessons} aulas`}>
-            <span className="font-bold text-lg leading-none">{doneCount}</span>
-            <span className="block text-[10px] opacity-80">de {stats.lessons}</span>
-          </Ring>
-          <div className="text-sm">
-            <p className="font-semibold">{week ? week.canDo : 'Todas as aulas disponíveis concluídas.'}</p>
-            <p className="muted mt-1">{week ? 'Objetivo da unidade' : 'Continue com a revisão.'}</p>
-          </div>
-        </div>
-      </section>
+        <h1 className="text-3xl leading-tight mt-4">{greet}{name ? `, ${name}` : ''}!</h1>
+        {week && <p className="font-semibold mt-1">Unidade {week.number}: {week.title}</p>}
+      </Scene>
 
       {next ? (
-        <Card>
-          <p className="text-xs muted uppercase tracking-wide">{lessonStatus(next.id, completions) === 'progress' ? 'Continuar de onde parou' : 'Próxima aula'}</p>
-          <h2 className="text-xl font-bold mt-1">{next.title}</h2>
-          <p className="text-sm muted mt-1">{next.objective}</p>
-          <Button className="mt-4" block to={`/lesson/${eid}/${next.id}`} icon={<Play size={18} />}>{lessonStatus(next.id, completions) === 'progress' ? 'Continuar aula' : 'Começar aula'}</Button>
-          <div className="flex justify-between mt-2">
-            <Button variant="ghost" size="sm" icon={<FastForward size={16} />} to={`/skip/${eid}/${next.id}`}>Já sei isso — fazer o teste</Button>
+        <section className="sheet">
+          <h2 className="text-3xl leading-tight">{shortTitle(next)}</h2>
+          <p className="muted mt-2 text-lg leading-snug">{promise(next)}</p>
+          <Button className="mt-4 btn-big" block to={`/lesson/${eid}/${next.id}`} icon={<Play size={22} />}>{lessonStatus(next.id, completions) === 'progress' ? 'Continuar aula' : 'Começar aula'}</Button>
+          <div className="flex justify-between mt-2 -mx-2">
+            <Button variant="ghost" size="sm" to={`/skip/${eid}/${next.id}`}>Já sei isso</Button>
             <Button variant="ghost" size="sm" to={`/map/${eid}`}>Escolher outra aula</Button>
           </div>
-        </Card>
+          <div className="mt-3"><ProgressBar value={stats.lessons ? doneCount / stats.lessons : 0} label={`${doneCount} de ${stats.lessons} aulas`} /></div>
+        </section>
       ) : (
-        <Card>
-          <h2 className="text-lg font-bold">Você concluiu o curso 🎉</h2>
-          <p className="text-sm muted mt-1">Foram {stats.lessons} aulas. Continue revisando os cartões e refazendo as falas.</p>
-        </Card>
+        <section className="sheet">
+          <h2 className="text-2xl">Você concluiu o curso!</h2>
+          <p className="muted mt-1">Foram {stats.lessons} aulas. Continue revisando os cartões e refazendo as falas.</p>
+        </section>
       )}
 
       {due.length > 0 && (
-        <Link to={`/review/${eid}`} className="card flex items-center gap-3">
-          <span className="grid place-items-center rounded-2xl" style={{ width: 44, height: 44, background: 'var(--accent-soft)', color: 'var(--accent)' }}><RefreshCw size={22} /></span>
-          <span className="grow"><b>Revisão</b><span className="block text-sm muted">{due.length} cartão(ões) de vocabulário para hoje</span></span>
-          <ChevronRight className="muted" />
+        <Link to={`/review/${eid}`} className="call call-pink">
+          <Mascot id="nina" size={72} decorative className="shrink-0" />
+          <span className="grow"><b className="call-title">Revisão</b><span className="block">{due.length} {due.length === 1 ? 'palavra' : 'palavras'} para hoje</span></span>
+          <ChevronRight size={22} />
         </Link>
       )}
 
       {checkpoints.map((c) => (
-        <Link key={c} to={`/assessment/${eid}/${100 + c}`} className="card flex items-center gap-3">
-          <span className="grid place-items-center rounded-2xl" style={{ width: 44, height: 44, background: 'var(--ok-soft)', color: 'var(--ok)' }}><ClipboardCheck size={22} /></span>
-          <span className="grow"><b>Revisão geral {c}</b><span className="block text-sm muted">Unidades {c * 4 - 3} a {c * 4}: veja o que ficou e o que rever.</span></span>
-          <ChevronRight className="muted" />
+        <Link key={c} to={`/assessment/${eid}/${100 + c}`} className="call call-green">
+          <Mascot id="tico" mood="think" size={72} decorative className="shrink-0" />
+          <span className="grow"><b className="call-title">Revisão geral {c}</b><span className="block">Unidades {c * 4 - 3} a {c * 4}: veja o que ficou e o que rever.</span></span>
+          <ChevronRight size={22} />
         </Link>
       ))}
 
       {checks.map((w) => (
-        <Link key={w.id} to={`/assessment/${eid}/${w.number}`} className="card flex items-center gap-3">
-          <span className="grid place-items-center rounded-2xl" style={{ width: 44, height: 44, background: 'var(--ok-soft)', color: 'var(--ok)' }}><ClipboardCheck size={22} /></span>
-          <span className="grow"><b>Verificação da unidade {w.number}</b><span className="block text-sm muted">Você concluiu as aulas — veja o que ficou.</span></span>
-          <ChevronRight className="muted" />
+        <Link key={w.id} to={`/assessment/${eid}/${w.number}`} className="call call-green">
+          <Mascot id="tico" mood="think" size={72} decorative className="shrink-0" />
+          <span className="grow"><b className="call-title">Verificação da unidade {w.number}</b><span className="block">Você concluiu as aulas — veja o que ficou.</span></span>
+          <ChevronRight size={22} />
         </Link>
       ))}
 
@@ -116,14 +108,14 @@ function Today({ e, name, canSwitch }: { e: Enrollment; name: string; canSwitch:
       <StudyCalendar stats={study} />
 
       <SectionTitle action={<Link to={`/map/${eid}`} className="text-sm font-semibold" style={{ color: 'var(--accent)' }}>Ver trilha</Link>}>Próximas aulas</SectionTitle>
-      <ul className="grid gap-2">
+      <ul className="route">
         {upcoming.map((l) => {
           const s = lessonStatus(l.id, completions)
           const Icon = s === 'done' ? CheckCircle2 : s === 'progress' ? CircleDot : Circle
           return (
             <li key={l.id}>
-              <Link to={`/lesson/${eid}/${l.id}`} className="card-flat flex items-center gap-3">
-                <Icon size={20} style={{ color: s === 'todo' ? 'var(--muted)' : 'var(--accent)' }} aria-hidden="true" />
+              <Link to={`/lesson/${eid}/${l.id}`} className="stop">
+                <span className={`pin pin-${s}`}>{s === 'todo' ? null : <Icon size={18} />}</span>
                 <span className="grow"><span className="font-semibold">{l.title}</span><span className="block text-xs muted">Unidade {Number(l.weekId.slice(-2))} · {l.objective}</span></span>
                 <ChevronRight size={18} className="muted" />
               </Link>

@@ -13,7 +13,7 @@ export function GapEx({ ex, disabled, onSubmit }: { ex: Ex; lang: Language; disa
   return (
     <Card>
       <p className="mb-3 muted text-sm">Complete.</p>
-      <form className="text-lg leading-loose" onSubmit={(e) => { e.preventDefault(); if (text.trim()) send() }}>
+      <form className="ask leading-loose" onSubmit={(e) => { e.preventDefault(); if (text.trim()) send() }}>
         <span>{before}</span>
         <input className="input inline-block w-32 mx-1 py-1 text-center" value={text} onChange={(e) => setText(e.target.value)} disabled={disabled} aria-label="Lacuna" autoCapitalize="none" autoCorrect="off" autoFocus />
         <span>{after}</span>

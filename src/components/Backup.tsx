@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { Download, Upload } from 'lucide-react'
+import { Download, Upload } from './icons'
 import { exportBackup, importBackup, backupFilename } from '../lib/backup'
 import { download } from '../lib/export'
 import { todayISO } from '../lib/dates'

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { canHear, speak } from '../lib/tts'
 import type { Language } from '../lib/types'
 import { LANGUAGE_NAMES } from '../lib/types'
+import { Turtle, Volume2 } from './icons'
 
 /** true/false quando resolvido; null enquanto carrega as vozes. */
 export function useVoice(lang: Language): boolean | null {
@@ -19,8 +20,8 @@ export function Say({ text, lang, rate = 1, label, className = '' }: { text: str
   const has = useVoice(lang)
   if (!has) return null
   return (
-    <button type="button" className={`btn btn-ghost px-2 py-1 min-h-0 ${className}`} aria-label={label ?? `Ouvir: ${text}`} onClick={() => speak(text, lang, rate)}>
-      {rate < 1 ? '🐢' : '🔊'}{label ? ` ${label}` : ''}
+    <button type="button" className={`say ${className}`} aria-label={label ?? `Ouvir: ${text}`} onClick={() => speak(text, lang, rate)}>
+      {rate < 1 ? <Turtle size={22} /> : <Volume2 size={22} />}{label ? ` ${label}` : ''}
     </button>
   )
 }

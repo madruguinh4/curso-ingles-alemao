@@ -21,25 +21,25 @@ function shuffled(tokens: string[], seed: string): number[] {
   return idx
 }
 
-export function OrderEx({ ex, disabled, onSubmit }: { ex: Ex; lang: Language; disabled: boolean; onSubmit: (i: SubmitInfo) => void }) {
+export function OrderEx({ ex, lang, disabled, onSubmit }: { ex: Ex; lang: Language; disabled: boolean; onSubmit: (i: SubmitInfo) => void }) {
   const pool = useMemo(() => shuffled(ex.tokens, ex.id), [ex])
   const [picked, setPicked] = useState<number[]>([])
   const remaining = pool.filter((i) => !picked.includes(i))
   const sentence = picked.map((i) => ex.tokens[i])
   return (
     <Card>
-      <p className="mb-3">{ex.prompt}</p>
-      <div className="min-h-12 p-2 rounded-lg flex flex-wrap gap-2 mb-3" style={{ border: '1px dashed var(--border)' }} aria-label="Sua frase">
+      <p className="mb-5 ask">{ex.prompt}</p>
+      <div className="line-box" aria-label="Sua frase">
         {sentence.length === 0 && <span className="muted text-sm">Toque nas palavras.</span>}
         {picked.map((i, pos) => (
-          <button key={`${i}-${pos}`} type="button" className="chip text-base" disabled={disabled} onClick={() => setPicked(picked.filter((_, p) => p !== pos))} aria-label={`Remover ${ex.tokens[i]}`}>
+          <button key={`${i}-${pos}`} type="button" lang={lang} className="btn picked py-1" disabled={disabled} onClick={() => setPicked(picked.filter((_, p) => p !== pos))} aria-label={`Remover ${ex.tokens[i]}`}>
             {ex.tokens[i]}
           </button>
         ))}
       </div>
       <div className="flex flex-wrap gap-2 mb-3">
         {remaining.map((i) => (
-          <button key={i} type="button" className="btn btn-secondary py-1" disabled={disabled} onClick={() => setPicked([...picked, i])}>{ex.tokens[i]}</button>
+          <button key={i} type="button" lang={lang} className="btn btn-secondary py-1" disabled={disabled} onClick={() => setPicked([...picked, i])}>{ex.tokens[i]}</button>
         ))}
       </div>
       <Button disabled={disabled || remaining.length > 0} onClick={() => onSubmit({ given: sentence.join(' '), correct: orderMatches(sentence, ex.answer), expected: ex.answer })}>Responder</Button>

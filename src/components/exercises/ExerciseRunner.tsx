@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight } from '../icons'
 import { Coach } from '../mascots/Coach'
 import { db, recordStudyDay } from '../../lib/db'
 import { todayISO } from '../../lib/dates'
@@ -102,7 +102,8 @@ export function ExerciseStep({ ex, lang, enrollmentId, lessonId, mode, last, onD
           ) : (
             <ErrorNotice ex={ex} info={feedback} lang={lang} later={mode === 'lesson'} />
           )}
-          <div className="flex gap-2 flex-wrap">
+          <div className="h-24" aria-hidden="true" />
+          <div className="dock dock-acts">
             <Button onClick={() => onDone(first!)} icon={<ArrowRight size={16} />}>{mode === 'fix' && !feedback.correct ? 'Corrigir depois' : last ? 'Concluir' : 'Continuar'}</Button>
             {!feedback.correct && ex.type === 'transform' && mode !== 'assessment' && mode !== 'probe' && <Button variant="ghost" onClick={accept}>A minha também serve</Button>}
             {!feedback.correct && mode === 'fix' && <Button variant="ghost" onClick={() => onDone({ ...first!, correct: true })}>Seguir assim mesmo</Button>}

@@ -10,7 +10,7 @@ export function TransformEx({ ex, disabled, onSubmit }: { ex: Ex; lang: Language
   const [text, setText] = useState('')
   return (
     <Card>
-      <p className="text-lg mb-1"><b>{ex.prompt}</b></p>
+      <p className="ask mb-2">{ex.prompt}</p>
       <p className="mb-3 muted text-sm">{ex.instruction}</p>
       <form onSubmit={(e) => { e.preventDefault(); if (text.trim()) onSubmit({ given: text, correct: matches(text, ex.answers), expected: ex.answers[0] }) }}>
         <input className="input" value={text} onChange={(e) => setText(e.target.value)} disabled={disabled} aria-label="Sua frase" autoCapitalize="sentences" autoCorrect="off" autoFocus />

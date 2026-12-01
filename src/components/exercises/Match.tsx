@@ -38,11 +38,11 @@ export function MatchEx({ ex, lang, disabled, onSubmit }: { ex: Ex; lang: Langua
 
   return (
     <Card>
-      <p className="mb-3">{ex.prompt}</p>
+      <p className="mb-5 ask">{ex.prompt}</p>
       <div className="grid grid-cols-2 gap-2">
         <div className="grid gap-2">
           {ex.pairs.map((p, i) => (
-            <button key={p.term} type="button" className={`choice ${missed.some((m) => m.term === p.term) ? 'choice-err' : done.includes(i) ? 'choice-ok' : term === i ? 'is-on' : ''}`} aria-pressed={term === i} disabled={disabled || done.includes(i)}
+            <button key={p.term} type="button" className={`choice ${missed.some((m) => m.term === p.term) ? 'choice-err' : done.includes(i) ? 'choice-ok' : term === i ? 'is-on' : ''}`} lang={lang} aria-pressed={term === i} disabled={disabled || done.includes(i)}
               onClick={() => { setTerm(i); speak(p.term, lang, 1) }}>{p.term}</button>
           ))}
         </div>

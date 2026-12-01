@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { BellRing, BellOff } from 'lucide-react'
+import { BellRing, BellOff } from './icons'
 import { db } from '../lib/db'
 import { pushState, enableReminders, disableReminders, testReminder, type PushState } from '../lib/push'
 import { LANGUAGE_NAMES, type Language } from '../lib/types'

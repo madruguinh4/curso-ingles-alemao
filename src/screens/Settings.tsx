@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { Volume2, Sparkles } from 'lucide-react'
+import { Volume2, Sparkles } from '../components/icons'
 import { db, storageAvailable } from '../lib/db'
 import { saveProfile, useProfile } from '../state/useTheme'
 import { useEnrollments } from '../state/useEnrollments'

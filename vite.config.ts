@@ -34,7 +34,7 @@ export default defineConfig({
         ],
       },
       // O curso inteiro vai no pacote, para funcionar offline: passa do limite padrão de 2 MB.
-        injectManifest: { globPatterns: ['**/*.{js,css,html,svg,png}'], maximumFileSizeToCacheInBytes: 8 * 1024 * 1024 },
+        injectManifest: { globPatterns: ['**/*.{js,css,html,svg,png}', 'assets/*-latin-wght-normal-*.woff2'], maximumFileSizeToCacheInBytes: 8 * 1024 * 1024 },
     }),
   ],
   test: {

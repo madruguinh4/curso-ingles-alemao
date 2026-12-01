@@ -1,6 +1,6 @@
 import { Navigate, useNavigate } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { ChevronRight, Plus } from 'lucide-react'
+import { ChevronRight, Plus } from '../components/icons'
 import { db } from '../lib/db'
 import { getLesson, lessonsFor } from '../lib/content'
 import { currentWeek } from '../lib/course'

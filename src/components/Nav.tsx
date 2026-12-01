@@ -1,5 +1,5 @@
 import { NavLink, useLocation } from 'react-router-dom'
-import { Home, Map, RefreshCw, BarChart3, MoreHorizontal } from 'lucide-react'
+import { Home, Map, RefreshCw, BarChart3, MoreHorizontal } from './icons'
 import { useActiveEnrollment } from '../state/useEnrollments'
 
 const HIDDEN = ['/welcome', '/language', '/lesson/', '/assessment/']

@@ -1,6 +1,6 @@
 import { useParams, Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Award, Headphones, BookOpenText, PencilLine, Mic } from 'lucide-react'
+import { Award, Headphones, BookOpenText, PencilLine, Mic } from '../components/icons'
 import { db } from '../lib/db'
 import { currentCompletions } from '../lib/course'
 import { skillScores, demonstratedObjectives, needsReview, completedCount, skippedCount } from '../lib/progress'

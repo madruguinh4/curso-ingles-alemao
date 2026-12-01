@@ -1,6 +1,6 @@
 import type { ReactNode, ButtonHTMLAttributes } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { ArrowLeft, Check, Info, AlertTriangle, CheckCircle2 } from 'lucide-react'
+import { ArrowLeft, Check, Info, AlertTriangle, CheckCircle2 } from './icons'
 
 // Componentes pequenos e compartilhados. Estilos vivem em index.css.
 
@@ -31,12 +31,12 @@ export function Notice({ kind = 'info', children }: { kind?: 'info' | 'warn' | '
   )
 }
 
-export function ProgressBar({ value, label }: { value: number; label?: string }) {
+export function ProgressBar({ value, label, name }: { value: number; label?: string; name?: string }) {
   const pct = Math.round(Math.max(0, Math.min(1, value)) * 100)
   return (
     <div className="my-2">
       {label && <div className="flex justify-between text-sm mb-1"><span>{label}</span><span className="muted">{pct}%</span></div>}
-      <div className="h-2.5 rounded-full overflow-hidden" style={{ background: 'var(--border)' }} role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label={label}>
+      <div className="h-3.5 rounded-full overflow-hidden" style={{ background: 'var(--border)' }} role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label={label ?? name}>
         <div className="h-full rounded-full transition-all" style={{ width: `${pct}%`, background: 'var(--accent)' }} />
       </div>
     </div>
@@ -87,22 +87,23 @@ export function Choice<T extends string | number>({ options, value, onChange, mu
   )
 }
 
-export function Screen({ title, back, onBack, children, wide, subtitle }: { title?: string; back?: string | true; onBack?: () => void; children: ReactNode; wide?: boolean; subtitle?: string }) {
+export function Screen({ title, back, onBack, children, wide, subtitle, head, className = '' }: { title?: string; back?: string | true; onBack?: () => void; children: ReactNode; wide?: boolean; subtitle?: string; head?: ReactNode; className?: string }) {
   const nav = useNavigate()
   const hasBack = !!back || !!onBack
   return (
-    <main className={`mx-auto px-4 pt-4 pb-28 ${wide ? 'max-w-3xl' : 'max-w-md'}`}>
-      {(title || hasBack) && (
+    <main className={`mx-auto px-4 pt-4 pb-28 ${wide ? 'max-w-3xl' : 'max-w-md'} ${className}`}>
+      {(title || hasBack || head) && (
         <header className="flex items-center gap-2 mb-4">
           {hasBack && (
             <button type="button" aria-label="Voltar" className="btn btn-ghost px-2" onClick={() => (onBack ? onBack() : back === true ? nav(-1) : nav(back as string))}>
               <ArrowLeft size={22} />
             </button>
           )}
-          <div>
-            {title && <h1 className="text-2xl font-bold leading-tight">{title}</h1>}
-            {subtitle && <p className="text-sm muted">{subtitle}</p>}
-          </div>
+          {head}
+          {(title || subtitle) && <div>
+            {title && <h1 className="text-3xl leading-tight">{title}</h1>}
+            {subtitle && <p className="muted">{subtitle}</p>}
+          </div>}
         </header>
       )}
       {children}
@@ -117,7 +118,7 @@ export function Spinner({ label = 'Carregando…' }: { label?: string }) {
 export function SectionTitle({ children, action }: { children: ReactNode; action?: ReactNode }) {
   return (
     <div className="flex items-center justify-between mt-6 mb-2">
-      <h2 className="text-lg font-bold">{children}</h2>
+      <h2 className="text-2xl">{children}</h2>
       {action}
     </div>
   )

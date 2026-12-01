@@ -10,7 +10,7 @@ export function ChoiceEx({ ex, disabled, onSubmit }: { ex: Ex; lang: Language; d
   const [picked, setPicked] = useState<number | null>(null)
   return (
     <Card>
-      <Md block className="mb-3 text-lg" text={ex.prompt} />
+      <Md block className="mb-5 ask" text={ex.prompt} />
       <div className="grid gap-2">
         {ex.options.map((o, i) => {
           const cls = picked === null ? '' : i === ex.answer ? 'choice-ok' : i === picked ? 'choice-err' : ''

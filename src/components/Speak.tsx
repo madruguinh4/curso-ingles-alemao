@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { Ear, Mic, Play, Square, Volume2 } from 'lucide-react'
+import { Ear, Mic, Play, Square, Volume2 } from './icons'
 import type { Language } from '../lib/types'
 import { speak, stop } from '../lib/tts'
 import { closest, explainError, understood } from '../lib/why'

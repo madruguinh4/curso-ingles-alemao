@@ -27,7 +27,7 @@ export function useApplyTheme(): void {
       const dark = p.theme === 'dark' || (p.theme === 'system' && mq.matches)
       root.dataset.theme = dark ? 'dark' : 'light'
       root.style.setProperty('--text-scale', String(p.textScale))
-      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#0b1220' : '#eef2f7')
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', getComputedStyle(root).getPropertyValue('--bg').trim())
     }
     apply()
     mq.addEventListener('change', apply)

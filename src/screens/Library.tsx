@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Search } from 'lucide-react'
+import { Search } from '../components/icons'
 import { currentCompletions } from '../lib/course'
 import { lessonsFor } from '../lib/content'
 import { vocabFront } from '../lib/export'
