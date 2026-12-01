@@ -130,14 +130,18 @@
   },
   {
    "id": "de-w18-a6-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Sie hat mich gebeten zu warten.",
-    "Sie hat mich gefragt zu warten."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela me pediu para esperar.”",
+   "tokens": [
+    "Sie",
+    "hat",
+    "mich",
+    "gebeten",
+    "zu",
+    "warten"
    ],
-   "answer": 0,
+   "answer": "Sie hat mich gebeten zu warten",
    "explanation": "Pedir para fazer = bitten… zu.",
    "example": {
     "text": "Sie hat mich gebeten, zu warten.",
@@ -156,16 +160,17 @@
   },
   {
    "id": "de-w18-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Laut Wetterbericht regnet es morgen.”?",
+   "explanation": "Laut = segundo.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Laut Wetterbericht regnet es morgen.",
+   "rate": 1.05,
    "options": [
     "Segundo a previsão, chove amanhã.",
     "Ela disse que estava cansada.",
     "Ele perguntou se eu tinha tempo."
    ],
    "answer": 0,
-   "explanation": "Laut = segundo.",
    "why": [
     "",
     "“Ela disse que estava cansada.” se diz “Sie hat gesagt, dass sie müde ist.”.",
@@ -224,6 +229,26 @@
    "example": {
     "text": "Laut Wetterbericht regnet es morgen.",
     "translation": "Segundo a previsão, chove amanhã."
+   }
+  },
+  {
+   "id": "de-w18-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Sie hat mich gefragt zu warten.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Sie hat mich gebeten zu warten.",
+    "Sie hat mich gebeten, zu warten."
+   ],
+   "explanation": "Pedir para fazer = bitten… zu.",
+   "example": {
+    "text": "Sie hat mich gebeten, zu warten.",
+    "translation": "Ela me pediu para esperar."
+   },
+   "more": {
+    "text": "An deiner Stelle würde ich warten.",
+    "translation": "No seu lugar, eu esperaria."
    }
   },
   {

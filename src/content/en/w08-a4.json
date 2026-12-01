@@ -66,14 +66,17 @@
   },
   {
    "id": "en-w08-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "We went to the beach.",
-    "We goed to the beach."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós fomos à praia.”",
+   "tokens": [
+    "We",
+    "went",
+    "to",
+    "the",
+    "beach"
    ],
-   "answer": 0,
+   "answer": "We went to the beach",
    "explanation": "Go no passado = went.",
    "example": {
     "text": "We went to the beach.",
@@ -144,16 +147,17 @@
   },
   {
    "id": "en-w08-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “What did you do yesterday?”?",
+   "explanation": "Pergunta no passado usa did.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "What did you do yesterday?",
+   "rate": 0.8,
    "options": [
     "Eu assisti a um filme ontem à noite.",
     "Nós fomos à praia.",
     "O que você fez ontem?"
    ],
    "answer": 2,
-   "explanation": "Pergunta no passado usa did.",
    "why": [
     "“Eu assisti a um filme ontem à noite.” se diz “I watched a film last night.”.",
     "“Nós fomos à praia.” se diz “We went to the beach.”.",
@@ -219,11 +223,11 @@
    }
   },
   {
-   "id": "en-w08-a4-t",
+   "id": "en-w08-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Nós fomos à praia.",
-   "instruction": "Escreva em inglês. Use: went",
+   "prompt": "We goed to the beach.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "We went to the beach."
    ],
@@ -235,6 +239,21 @@
    "more": {
     "text": "I went to the beach. And you?",
     "translation": "Fui à praia. E você?"
+   }
+  },
+  {
+   "id": "en-w08-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela comeu uma pizza.",
+   "instruction": "Escreva em inglês. Use: ate",
+   "answers": [
+    "She ate a pizza."
+   ],
+   "explanation": "Eat no passado = ate.",
+   "example": {
+    "text": "She ate a pizza.",
+    "translation": "Ela comeu uma pizza."
    }
   },
   {

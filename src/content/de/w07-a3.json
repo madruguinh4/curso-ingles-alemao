@@ -23,6 +23,35 @@
    }
   },
   {
+   "id": "de-w07-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Hemd",
+     "translation": "camisa"
+    },
+    {
+     "term": "nehmen",
+     "translation": "levar, pegar"
+    },
+    {
+     "term": "Flughafen",
+     "translation": "aeroporto"
+    },
+    {
+     "term": "dann",
+     "translation": "depois, então"
+    },
+    {
+     "term": "danke",
+     "translation": "obrigado(a)"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -168,25 +197,26 @@
   },
   {
    "id": "de-w07-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “ir ao cinema”?",
-   "options": [
-    "ins Kino gehen",
-    "der Freitag",
-    "die Zeit"
-   ],
-   "answer": 0,
    "explanation": "ins Kino gehen = ir ao cinema",
-   "why": [
-    "",
-    "“der Freitag” quer dizer “sexta-feira”.",
-    "“die Zeit” quer dizer “tempo”."
-   ],
    "example": {
     "text": "Gehen wir ins Kino!",
     "translation": "Vamos ao cinema!"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "ins Kino gehen",
+   "rate": 0.8,
+   "options": [
+    "ir ao cinema",
+    "sexta-feira",
+    "tempo"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“sexta-feira” se diz “der Freitag”.",
+    "“tempo” se diz “die Zeit”."
+   ]
   },
   {
    "id": "de-w07-a3-d",

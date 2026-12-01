@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w11-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "anyone",
+     "translation": "alguém, ninguém"
+    },
+    {
+     "term": "win",
+     "translation": "ganhar"
+    },
+    {
+     "term": "perfect",
+     "translation": "perfeito"
+    },
+    {
+     "term": "cheapest",
+     "translation": "o mais barato"
+    },
+    {
+     "term": "bought",
+     "translation": "comprou (passado de buy)"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -220,25 +249,26 @@
   },
   {
    "id": "en-w11-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “jantar”?",
-   "options": [
-    "outside",
-    "meet",
-    "dinner"
-   ],
-   "answer": 2,
    "explanation": "dinner = jantar",
-   "why": [
-    "“outside” quer dizer “do lado de fora”.",
-    "“meet” quer dizer “encontrar”.",
-    ""
-   ],
    "example": {
     "text": "She isn't coming to dinner.",
     "translation": "Ela não vem jantar."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "dinner",
+   "rate": 0.95,
+   "options": [
+    "do lado de fora",
+    "encontrar",
+    "jantar"
+   ],
+   "answer": 2,
+   "why": [
+    "“do lado de fora” se diz “outside”.",
+    "“encontrar” se diz “meet”.",
+    ""
+   ]
   },
   {
    "id": "en-w11-a3-d",
@@ -310,6 +340,34 @@
    "translation": "do lado de fora",
    "example": "Let's meet outside the cinema.",
    "exampleTranslation": "Vamos nos encontrar em frente ao cinema."
+  },
+  {
+   "id": "en-w11-a3-y1",
+   "term": "meeting",
+   "translation": "encontrando",
+   "example": "I'm meeting Ana at six.",
+   "exampleTranslation": "Vou encontrar a Ana às seis."
+  },
+  {
+   "id": "en-w11-a3-y2",
+   "term": "we're",
+   "translation": "nós somos, estamos",
+   "example": "We're flying to Rome on Monday.",
+   "exampleTranslation": "Vamos voar para Roma na segunda."
+  },
+  {
+   "id": "en-w11-a3-y3",
+   "term": "flying",
+   "translation": "voando",
+   "example": "We're flying to Rome on Monday.",
+   "exampleTranslation": "Vamos voar para Roma na segunda."
+  },
+  {
+   "id": "en-w11-a3-y4",
+   "term": "coming",
+   "translation": "vindo",
+   "example": "She isn't coming to dinner.",
+   "exampleTranslation": "Ela não vem jantar."
   },
   {
    "id": "en-w11-a3-x1",

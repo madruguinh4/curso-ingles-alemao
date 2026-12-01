@@ -1,0 +1,462 @@
+{
+ "id": "en-w08-a8",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "build",
+     "translation": "construir"
+    },
+    {
+     "term": "basketball",
+     "translation": "basquete"
+    },
+    {
+     "term": "lonely",
+     "translation": "solitário"
+    },
+    {
+     "term": "musician",
+     "translation": "músico"
+    },
+    {
+     "term": "foreigner",
+     "translation": "estrangeiro (pessoa)"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "build",
+     "translation": "construir"
+    },
+    {
+     "term": "basketball",
+     "translation": "basquete"
+    },
+    {
+     "term": "lonely",
+     "translation": "solitário"
+    },
+    {
+     "term": "musician",
+     "translation": "músico"
+    },
+    {
+     "term": "foreigner",
+     "translation": "estrangeiro (pessoa)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "clothes",
+     "translation": "roupas"
+    },
+    {
+     "term": "hide",
+     "translation": "esconder"
+    },
+    {
+     "term": "shoulder",
+     "translation": "ombro"
+    },
+    {
+     "term": "guest",
+     "translation": "convidado"
+    },
+    {
+     "term": "breathe",
+     "translation": "respirar"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "clothes",
+     "translation": "roupas"
+    },
+    {
+     "term": "hide",
+     "translation": "esconder"
+    },
+    {
+     "term": "shoulder",
+     "translation": "ombro"
+    },
+    {
+     "term": "guest",
+     "translation": "convidado"
+    },
+    {
+     "term": "breathe",
+     "translation": "respirar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w08-a8-s1",
+   "explanation": "build = construir",
+   "example": {
+    "text": "We didn't build it.",
+    "translation": "Nós não construímos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We didn't build it.",
+   "rate": 0.8,
+   "options": [
+    "Você joga basquete bem?",
+    "Nós não construímos.",
+    "Sei que se sente sozinho."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você joga basquete bem?” se diz “Do you play basketball well?”.",
+    "",
+    "“Sei que se sente sozinho.” se diz “I know you feel lonely.”."
+   ]
+  },
+  {
+   "id": "en-w08-a8-s2",
+   "explanation": "basketball = basquete",
+   "example": {
+    "text": "Do you play basketball well?",
+    "translation": "Você joga basquete bem?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você joga basquete bem?”",
+   "tokens": [
+    "Do",
+    "you",
+    "play",
+    "basketball",
+    "well"
+   ],
+   "answer": "Do you play basketball well"
+  },
+  {
+   "id": "en-w08-a8-s3",
+   "explanation": "lonely = solitário",
+   "example": {
+    "text": "I know you feel lonely.",
+    "translation": "Sei que se sente sozinho."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I know you feel ___. (Sei que se sente sozinho.)",
+   "answers": [
+    "lonely"
+   ]
+  },
+  {
+   "id": "en-w08-a8-s4",
+   "explanation": "musician = músico",
+   "example": {
+    "text": "I want to become a musician.",
+    "translation": "Eu quero me tornar músico."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I want to become a musician.",
+   "rate": 0.8,
+   "options": [
+    "Eu sou estrangeiro.",
+    "Eu gosto de comprar roupas.",
+    "Eu quero me tornar músico."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu sou estrangeiro.” se diz “I am a foreigner.”.",
+    "“Eu gosto de comprar roupas.” se diz “I like to buy clothes.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w08-a8-s5",
+   "explanation": "foreigner = estrangeiro (pessoa)",
+   "example": {
+    "text": "I am a foreigner.",
+    "translation": "Eu sou estrangeiro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sou estrangeiro.”",
+   "tokens": [
+    "I",
+    "am",
+    "a",
+    "foreigner"
+   ],
+   "answer": "I am a foreigner"
+  },
+  {
+   "id": "en-w08-a8-s6",
+   "explanation": "clothes = roupas",
+   "example": {
+    "text": "I like to buy clothes.",
+    "translation": "Eu gosto de comprar roupas."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I like to buy ___. (Eu gosto de comprar roupas.)",
+   "answers": [
+    "clothes"
+   ]
+  },
+  {
+   "id": "en-w08-a8-s7",
+   "explanation": "hide = esconder",
+   "example": {
+    "text": "I have nothing to hide.",
+    "translation": "Não tenho nada a esconder."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have nothing to hide.",
+   "rate": 0.8,
+   "options": [
+    "Meu ombro direito dói.",
+    "Eu trabalho aqui. Não sou hóspede.",
+    "Não tenho nada a esconder."
+   ],
+   "answer": 2,
+   "why": [
+    "“Meu ombro direito dói.” se diz “My right shoulder hurts.”.",
+    "“Eu trabalho aqui. Não sou hóspede.” se diz “I work here. I'm no guest.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w08-a8-s8",
+   "explanation": "shoulder = ombro",
+   "example": {
+    "text": "My right shoulder hurts.",
+    "translation": "Meu ombro direito dói."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu ombro direito dói.”",
+   "tokens": [
+    "My",
+    "right",
+    "shoulder",
+    "hurts"
+   ],
+   "answer": "My right shoulder hurts"
+  },
+  {
+   "id": "en-w08-a8-s9",
+   "explanation": "guest = convidado",
+   "example": {
+    "text": "I work here. I'm no guest.",
+    "translation": "Eu trabalho aqui. Não sou hóspede."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I work here. I'm no ___. (Eu trabalho aqui. Não sou hóspede.)",
+   "answers": [
+    "guest"
+   ]
+  },
+  {
+   "id": "en-w08-a8-s10",
+   "explanation": "breathe = respirar",
+   "example": {
+    "text": "I always forget to breathe.",
+    "translation": "Eu sempre me esqueço de respirar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I always forget to breathe.",
+   "rate": 0.8,
+   "options": [
+    "Nós não construímos.",
+    "Eu sempre me esqueço de respirar.",
+    "Você joga basquete bem?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Nós não construímos.” se diz “We didn't build it.”.",
+    "",
+    "“Você joga basquete bem?” se diz “Do you play basketball well?”."
+   ]
+  },
+  {
+   "id": "en-w08-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "We didn't build it.",
+   "answers": [
+    "We didn't build it."
+   ],
+   "explanation": "Nós não construímos.",
+   "lang": "en",
+   "example": {
+    "text": "We didn't build it.",
+    "translation": "Nós não construímos."
+   }
+  },
+  {
+   "id": "en-w08-a8-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "What did you do yesterday?",
+    "translation": "O que você fez ontem?"
+   },
+   "options": [
+    {
+     "text": "I went to the beach.",
+     "translation": "Eu fui à praia.",
+     "ok": true,
+     "reply": {
+      "text": "Great! Was it cold?",
+      "translation": "Que ótimo! Estava frio?"
+     }
+    },
+    {
+     "text": "I was at home. I was tired.",
+     "translation": "Eu estava em casa. Estava cansado.",
+     "ok": true,
+     "reply": {
+      "text": "Me too. I watched a film.",
+      "translation": "Eu também. Vi um filme."
+     }
+    },
+    {
+     "text": "I'm going to travel tomorrow.",
+     "translation": "Vou viajar amanhã.",
+     "ok": false,
+     "reply": {
+      "text": "And yesterday?",
+      "translation": "E ontem?"
+     },
+     "why": "Ele perguntou sobre ontem (yesterday); essa frase fala de amanhã."
+    }
+   ],
+   "example": {
+    "text": "I went to the beach.",
+    "translation": "Eu fui à praia."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w08-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "We didn't build it.\nDo you play basketball well?\nI know you feel lonely.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w08-a8-v1",
+   "term": "build",
+   "translation": "construir",
+   "example": "We didn't build it.",
+   "exampleTranslation": "Nós não construímos."
+  },
+  {
+   "id": "en-w08-a8-v2",
+   "term": "basketball",
+   "translation": "basquete",
+   "example": "Do you play basketball well?",
+   "exampleTranslation": "Você joga basquete bem?"
+  },
+  {
+   "id": "en-w08-a8-v3",
+   "term": "lonely",
+   "translation": "solitário",
+   "example": "I know you feel lonely.",
+   "exampleTranslation": "Sei que se sente sozinho."
+  },
+  {
+   "id": "en-w08-a8-v4",
+   "term": "musician",
+   "translation": "músico",
+   "example": "I want to become a musician.",
+   "exampleTranslation": "Eu quero me tornar músico."
+  },
+  {
+   "id": "en-w08-a8-v5",
+   "term": "foreigner",
+   "translation": "estrangeiro (pessoa)",
+   "example": "I am a foreigner.",
+   "exampleTranslation": "Eu sou estrangeiro."
+  },
+  {
+   "id": "en-w08-a8-v6",
+   "term": "clothes",
+   "translation": "roupas",
+   "example": "I like to buy clothes.",
+   "exampleTranslation": "Eu gosto de comprar roupas."
+  },
+  {
+   "id": "en-w08-a8-v7",
+   "term": "hide",
+   "translation": "esconder",
+   "example": "I have nothing to hide.",
+   "exampleTranslation": "Não tenho nada a esconder."
+  },
+  {
+   "id": "en-w08-a8-v8",
+   "term": "shoulder",
+   "translation": "ombro",
+   "example": "My right shoulder hurts.",
+   "exampleTranslation": "Meu ombro direito dói."
+  },
+  {
+   "id": "en-w08-a8-v9",
+   "term": "guest",
+   "translation": "convidado",
+   "example": "I work here. I'm no guest.",
+   "exampleTranslation": "Eu trabalho aqui. Não sou hóspede."
+  },
+  {
+   "id": "en-w08-a8-v10",
+   "term": "breathe",
+   "translation": "respirar",
+   "example": "I always forget to breathe.",
+   "exampleTranslation": "Eu sempre me esqueço de respirar."
+  }
+ ],
+ "sources": [
+  "2273832",
+  "69204",
+  "2376546",
+  "2595791",
+  "780858",
+  "1762329",
+  "249781",
+  "481812",
+  "455779",
+  "4142093"
+ ]
+}

@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "en-w16-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "garden",
+     "translation": "jardim"
+    },
+    {
+     "term": "weren't",
+     "translation": "não fosse, não eram"
+    },
+    {
+     "term": "seem",
+     "translation": "parecer"
+    },
+    {
+     "term": "farmer",
+     "translation": "fazendeiro"
+    },
+    {
+     "term": "glasses",
+     "translation": "óculos"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -226,25 +255,26 @@
   },
   {
    "id": "en-w16-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “poderia ter”?",
-   "options": [
-    "could have",
-    "regret",
-    "known"
-   ],
-   "answer": 0,
    "explanation": "could have = poderia ter",
-   "why": [
-    "",
-    "“regret” quer dizer “arrepender-se”.",
-    "“known” quer dizer “sabido”."
-   ],
    "example": {
     "text": "We could have died!",
     "translation": "Poderíamos ter morrido!"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "could have",
+   "rate": 1.05,
+   "options": [
+    "poderia ter",
+    "arrepender-se",
+    "sabido"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“arrepender-se” se diz “regret”.",
+    "“sabido” se diz “known”."
+   ]
   },
   {
    "id": "en-w16-a5-d",
@@ -316,6 +346,13 @@
    "translation": "arrepender-se",
    "example": "I regret leaving school.",
    "exampleTranslation": "Eu me arrependo de ter largado a escola."
+  },
+  {
+   "id": "en-w16-a5-y1",
+   "term": "died",
+   "translation": "morreu",
+   "example": "We could have died!",
+   "exampleTranslation": "Poderíamos ter morrido!"
   },
   {
    "id": "en-w16-a5-x1",

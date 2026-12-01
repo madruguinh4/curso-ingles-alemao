@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w16-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "könnte",
+     "translation": "poderia"
+    },
+    {
+     "term": "sagte",
+     "translation": "disse"
+    },
+    {
+     "term": "Maus",
+     "translation": "rato"
+    },
+    {
+     "term": "Geschichte",
+     "translation": "história"
+    },
+    {
+     "term": "leise",
+     "translation": "baixo, silencioso"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -41,10 +70,6 @@
     {
      "term": "sollen",
      "translation": "dever"
-    },
-    {
-     "term": "bereuen",
-     "translation": "arrepender-se de"
     }
    ]
   },
@@ -69,10 +94,6 @@
     {
      "term": "sollen",
      "translation": "dever"
-    },
-    {
-     "term": "bereuen",
-     "translation": "arrepender-se de"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -84,6 +105,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "bereuen",
+     "translation": "arrepender-se de"
+    },
     {
      "term": "die Entscheidung, die Entscheidungen",
      "translation": "decisão"
@@ -99,10 +124,6 @@
     {
      "term": "bereue",
      "translation": "(eu) me arrependo"
-    },
-    {
-     "term": "gebraucht",
-     "translation": "precisado"
     }
    ]
   },
@@ -112,6 +133,10 @@
    "skill": "reading",
    "prompt": "Ligue os pares.",
    "pairs": [
+    {
+     "term": "bereuen",
+     "translation": "arrepender-se de"
+    },
     {
      "term": "die Entscheidung",
      "translation": "decisão"
@@ -127,10 +152,6 @@
     {
      "term": "bereue",
      "translation": "(eu) me arrependo"
-    },
-    {
-     "term": "gebraucht",
-     "translation": "precisado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -143,12 +164,12 @@
    "type": "words",
    "items": [
     {
-     "term": "Firmen",
-     "translation": "empresas"
+     "term": "gebraucht",
+     "translation": "precisado"
     },
     {
-     "term": "viele",
-     "translation": "muitos"
+     "term": "Firmen",
+     "translation": "empresas"
     },
     {
      "term": "genommen",
@@ -171,12 +192,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Firmen",
-     "translation": "empresas"
+     "term": "gebraucht",
+     "translation": "precisado"
     },
     {
-     "term": "viele",
-     "translation": "muitos"
+     "term": "Firmen",
+     "translation": "empresas"
     },
     {
      "term": "genommen",
@@ -239,25 +260,26 @@
   },
   {
    "id": "de-w16-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “arrepender-se de”?",
-   "options": [
-    "bereuen",
-    "die Entscheidung",
-    "hätte angerufen"
-   ],
-   "answer": 0,
    "explanation": "bereuen = arrepender-se de",
-   "why": [
-    "",
-    "“die Entscheidung” quer dizer “decisão”.",
-    "“hätte angerufen” quer dizer “teria ligado”."
-   ],
    "example": {
     "text": "Ich bereue meine Entscheidung nicht.",
     "translation": "Não me arrependo da minha decisão."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "bereuen",
+   "rate": 1.05,
+   "options": [
+    "arrepender-se de",
+    "decisão",
+    "teria ligado"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“decisão” se diz “die Entscheidung”.",
+    "“teria ligado” se diz “hätte angerufen”."
+   ]
   },
   {
    "id": "de-w16-a5-d",
@@ -334,6 +356,27 @@
    "plural": "die Entscheidungen"
   },
   {
+   "id": "de-w16-a5-y1",
+   "term": "mitgekommen",
+   "translation": "ido junto",
+   "example": "Ich wäre gern mitgekommen.",
+   "exampleTranslation": "Eu teria gostado de ir junto."
+  },
+  {
+   "id": "de-w16-a5-y2",
+   "term": "hättest",
+   "translation": "(você) teria",
+   "example": "Du hättest mir das sagen sollen.",
+   "exampleTranslation": "Você deveria ter me dito isso."
+  },
+  {
+   "id": "de-w16-a5-y3",
+   "term": "bereue",
+   "translation": "(eu) me arrependo",
+   "example": "Ich bereue meine Entscheidung nicht.",
+   "exampleTranslation": "Não me arrependo da minha decisão."
+  },
+  {
    "id": "de-w16-a5-x1",
    "term": "Firmen",
    "translation": "empresas",
@@ -342,27 +385,20 @@
   },
   {
    "id": "de-w16-a5-x2",
-   "term": "viele",
-   "translation": "muitos",
-   "example": "Viele fragen mich, ob ich meine Entscheidung bereue.",
-   "exampleTranslation": "Muitos me perguntam se me arrependo."
-  },
-  {
-   "id": "de-w16-a5-x3",
    "term": "genommen",
    "translation": "pego, aceitado",
    "example": "Aber wenn ich die Stelle genommen hätte, wäre ich nicht nach Lissabon gezogen und hätte meine Frau nicht kennengelernt.",
    "exampleTranslation": "Mas, se eu tivesse aceitado o emprego, não teria me mudado para Lisboa nem conhecido minha esposa."
   },
   {
-   "id": "de-w16-a5-x4",
+   "id": "de-w16-a5-x3",
    "term": "gezogen",
    "translation": "mudado (de casa)",
    "example": "Aber wenn ich die Stelle genommen hätte, wäre ich nicht nach Lissabon gezogen und hätte meine Frau nicht kennengelernt.",
    "exampleTranslation": "Mas, se eu tivesse aceitado o emprego, não teria me mudado para Lisboa nem conhecido minha esposa."
   },
   {
-   "id": "de-w16-a5-x5",
+   "id": "de-w16-a5-x4",
    "term": "kennengelernt",
    "translation": "conhecido (pessoa)",
    "example": "Aber wenn ich die Stelle genommen hätte, wäre ich nicht nach Lissabon gezogen und hätte meine Frau nicht kennengelernt.",

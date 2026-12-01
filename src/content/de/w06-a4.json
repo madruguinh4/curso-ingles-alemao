@@ -92,13 +92,19 @@
    "id": "de-w06-a4-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Gehen Sie nach links.”?",
    "options": [
-    "Gehen Sie links nach.",
-    "Gehen Sie nach links."
+    "O hotel fica à direita.",
+    "Vá para a esquerda.",
+    "O banco fica ao lado do parque."
    ],
    "answer": 1,
    "explanation": "Movimento: nach links.",
+   "why": [
+    "“O hotel fica à direita.” se diz “Das Hotel ist rechts.”.",
+    "",
+    "“O banco fica ao lado do parque.” se diz “Die Bank ist neben dem Park.”."
+   ],
    "example": {
     "text": "Gehen Sie nach links.",
     "translation": "Vá para a esquerda."
@@ -140,16 +146,17 @@
   },
   {
    "id": "de-w06-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Die Bank ist neben dem Park.”?",
+   "explanation": "Neben = ao lado de.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Bank ist neben dem Park.",
+   "rate": 0.8,
    "options": [
     "Com licença, onde fica a estação?",
     "O banco fica ao lado do parque.",
     "Siga em frente."
    ],
    "answer": 1,
-   "explanation": "Neben = ao lado de.",
    "why": [
     "“Com licença, onde fica a estação?” se diz “Entschuldigung, wo ist der Bahnhof?”.",
     "",
@@ -208,6 +215,25 @@
    "more": {
     "text": "Nein, er ist neben dem Park.",
     "translation": "Não, fica ao lado do parque."
+   }
+  },
+  {
+   "id": "de-w06-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Gehen Sie links nach.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Gehen Sie nach links."
+   ],
+   "explanation": "Movimento: nach links.",
+   "example": {
+    "text": "Gehen Sie nach links.",
+    "translation": "Vá para a esquerda."
+   },
+   "more": {
+    "text": "Gehen Sie geradeaus und dann nach links.",
+    "translation": "Siga em frente e depois à esquerda."
    }
   },
   {

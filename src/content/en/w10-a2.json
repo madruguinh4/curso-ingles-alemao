@@ -67,14 +67,18 @@
   },
   {
    "id": "en-w10-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "expensiver",
-    "more expensive"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Trens são mais caros que ônibus.”",
+   "tokens": [
+    "Trains",
+    "are",
+    "more",
+    "expensive",
+    "than",
+    "buses"
    ],
-   "answer": 1,
+   "answer": "Trains are more expensive than buses",
    "explanation": "Palavra longa: more antes.",
    "example": {
     "text": "Trains are more expensive than buses.",
@@ -155,16 +159,17 @@
   },
   {
    "id": "en-w10-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “The weather is worse today.”?",
+   "explanation": "Bad vira worse.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "The weather is worse today.",
+   "rate": 0.95,
    "options": [
     "Meu apartamento é menor que o seu.",
     "Trens são mais caros que ônibus.",
     "O tempo está pior hoje."
    ],
    "answer": 2,
-   "explanation": "Bad vira worse.",
    "why": [
     "“Meu apartamento é menor que o seu.” se diz “My flat is smaller than yours.”.",
     "“Trens são mais caros que ônibus.” se diz “Trains are more expensive than buses.”.",
@@ -226,12 +231,13 @@
    }
   },
   {
-   "id": "en-w10-a2-t",
+   "id": "en-w10-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Trens são mais caros que ônibus.",
-   "instruction": "Escreva em inglês. Use: more",
+   "prompt": "expensiver",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "more expensive",
     "Trains are more expensive than buses."
    ],
    "explanation": "Palavra longa: more antes.",
@@ -242,6 +248,25 @@
    "more": {
     "text": "Yes, but it's more expensive.",
     "translation": "Sim, mas é mais caro."
+   }
+  },
+  {
+   "id": "en-w10-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Este é mais barato.",
+   "instruction": "Escreva em inglês. Use: cheaper",
+   "answers": [
+    "This one is cheaper."
+   ],
+   "explanation": "Cheap + er.",
+   "example": {
+    "text": "This one is cheaper.",
+    "translation": "Este é mais barato."
+   },
+   "more": {
+    "text": "Which hotel is cheaper?",
+    "translation": "Qual hotel é mais barato?"
    }
   },
   {

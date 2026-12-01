@@ -69,14 +69,20 @@
   },
   {
    "id": "de-w18-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "die hat mir geholfen",
-    "die mir geholfen hat"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esta é a mulher que me ajudou.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "die",
+    "Frau",
+    "die",
+    "mir",
+    "geholfen",
+    "hat"
    ],
-   "answer": 1,
+   "answer": "Das ist die Frau die mir geholfen hat",
    "explanation": "O verbo vai para o fim.",
    "example": {
     "text": "Das ist die Frau, die mir geholfen hat.",
@@ -158,16 +164,17 @@
   },
   {
    "id": "de-w18-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Kennst du jemanden, der Deutsch spricht?”?",
+   "explanation": "Jemand = alguém.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Kennst du jemanden, der Deutsch spricht?",
+   "rate": 1.05,
    "options": [
     "Este é o homem que mora aqui.",
     "Você conhece alguém que fala alemão?",
     "Esta é a mulher que me ajudou."
    ],
    "answer": 1,
-   "explanation": "Jemand = alguém.",
    "why": [
     "“Este é o homem que mora aqui.” se diz “Das ist der Mann, der hier wohnt.”.",
     "",
@@ -237,12 +244,13 @@
    }
   },
   {
-   "id": "de-w18-a2-t",
+   "id": "de-w18-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Esta é a mulher que me ajudou.",
-   "instruction": "Escreva em alemão. Use: hat",
+   "prompt": "die hat mir geholfen",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "die mir geholfen hat",
     "Das ist die Frau, die mir geholfen hat."
    ],
    "explanation": "O verbo vai para o fim.",
@@ -253,6 +261,25 @@
    "more": {
     "text": "Das ist der Arzt, der mir geholfen hat.",
     "translation": "É o médico que me ajudou."
+   }
+  },
+  {
+   "id": "de-w18-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "O filme que vimos foi bom.",
+   "instruction": "Escreva em alemão. Use: den",
+   "answers": [
+    "Der Film, den wir gesehen haben, war gut."
+   ],
+   "explanation": "Se não é quem faz a ação, der vira den.",
+   "example": {
+    "text": "Der Film, den wir gesehen haben, war gut.",
+    "translation": "O filme que vimos foi bom."
+   },
+   "more": {
+    "text": "Vergiss den Schlüssel nicht!",
+    "translation": "Não esqueça a chave!"
    }
   },
   {

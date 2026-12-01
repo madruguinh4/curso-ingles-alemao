@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "en-w08-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "yesterday",
+     "translation": "ontem"
+    },
+    {
+     "term": "party",
+     "translation": "festa"
+    },
+    {
+     "term": "Autumn",
+     "translation": "outono"
+    },
+    {
+     "term": "swim",
+     "translation": "nadar"
+    },
+    {
+     "term": "aren't",
+     "translation": "não são, não estão"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -179,25 +208,26 @@
   },
   {
    "id": "en-w08-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “comeu (passado de eat)”?",
-   "options": [
-    "pizza",
-    "didn't",
-    "ate"
-   ],
-   "answer": 2,
    "explanation": "ate = comeu (passado de eat)",
-   "why": [
-    "“pizza” quer dizer “pizza”.",
-    "“didn't” quer dizer “não (passado)”.",
-    ""
-   ],
    "example": {
     "text": "She ate a pizza.",
     "translation": "Ela comeu uma pizza."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "ate",
+   "rate": 0.8,
+   "options": [
+    "pizza",
+    "não (passado)",
+    "comeu (passado de eat)"
+   ],
+   "answer": 2,
+   "why": [
+    "“pizza” se diz “pizza”.",
+    "“não (passado)” se diz “didn't”.",
+    ""
+   ]
   },
   {
    "id": "en-w08-a3-d",
@@ -283,6 +313,13 @@
    "translation": "(marca pergunta no passado)",
    "example": "What did you do yesterday?",
    "exampleTranslation": "O que você fez ontem?"
+  },
+  {
+   "id": "en-w08-a3-y1",
+   "term": "watched",
+   "translation": "assistiu",
+   "example": "I watched a film last night.",
+   "exampleTranslation": "Eu assisti a um filme ontem à noite."
   }
  ]
 }

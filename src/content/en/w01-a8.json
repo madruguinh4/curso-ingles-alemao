@@ -1,0 +1,416 @@
+{
+ "id": "en-w01-a8",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "hot",
+     "translation": "quente"
+    },
+    {
+     "term": "happy",
+     "translation": "feliz"
+    },
+    {
+     "term": "smart",
+     "translation": "esperto"
+    },
+    {
+     "term": "mean",
+     "translation": "significar"
+    },
+    {
+     "term": "believe",
+     "translation": "acreditar"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "hot",
+     "translation": "quente"
+    },
+    {
+     "term": "happy",
+     "translation": "feliz"
+    },
+    {
+     "term": "smart",
+     "translation": "esperto"
+    },
+    {
+     "term": "mean",
+     "translation": "significar"
+    },
+    {
+     "term": "believe",
+     "translation": "acreditar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "baby",
+     "translation": "bebê"
+    },
+    {
+     "term": "sick",
+     "translation": "doente"
+    },
+    {
+     "term": "feel",
+     "translation": "sentir"
+    },
+    {
+     "term": "pen",
+     "translation": "caneta"
+    },
+    {
+     "term": "true",
+     "translation": "verdade, verdadeiro"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "baby",
+     "translation": "bebê"
+    },
+    {
+     "term": "sick",
+     "translation": "doente"
+    },
+    {
+     "term": "feel",
+     "translation": "sentir"
+    },
+    {
+     "term": "pen",
+     "translation": "caneta"
+    },
+    {
+     "term": "true",
+     "translation": "verdade, verdadeiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w01-a8-s1",
+   "explanation": "hot = quente",
+   "example": {
+    "text": "It is too hot.",
+    "translation": "Está muito quente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It is too hot.",
+   "rate": 0.8,
+   "options": [
+    "Como sou feliz!",
+    "Eu não sou muito inteligente.",
+    "Está muito quente."
+   ],
+   "answer": 2,
+   "why": [
+    "“Como sou feliz!” se diz “How happy I am!”.",
+    "“Eu não sou muito inteligente.” se diz “I'm not too smart.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w01-a8-s2",
+   "explanation": "happy = feliz",
+   "example": {
+    "text": "How happy I am!",
+    "translation": "Como sou feliz!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Como sou feliz!”",
+   "tokens": [
+    "How",
+    "happy",
+    "I",
+    "am"
+   ],
+   "answer": "How happy I am"
+  },
+  {
+   "id": "en-w01-a8-s3",
+   "explanation": "smart = esperto",
+   "example": {
+    "text": "I'm not too smart.",
+    "translation": "Eu não sou muito inteligente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm not too ___. (Eu não sou muito inteligente.)",
+   "answers": [
+    "smart"
+   ]
+  },
+  {
+   "id": "en-w01-a8-s4",
+   "explanation": "mean = significar",
+   "example": {
+    "text": "I mean it.",
+    "translation": "Estou falando sério."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I mean it.",
+   "rate": 0.8,
+   "options": [
+    "Estou falando sério.",
+    "Eu acredito em você.",
+    "Eu não sou um bebê."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu acredito em você.” se diz “I believe you.”.",
+    "“Eu não sou um bebê.” se diz “I'm not a baby.”."
+   ]
+  },
+  {
+   "id": "en-w01-a8-s5",
+   "explanation": "believe = acreditar",
+   "example": {
+    "text": "I believe you.",
+    "translation": "Eu acredito em você."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu acredito em você.”",
+   "tokens": [
+    "I",
+    "believe",
+    "you"
+   ],
+   "answer": "I believe you"
+  },
+  {
+   "id": "en-w01-a8-s6",
+   "explanation": "baby = bebê",
+   "example": {
+    "text": "I'm not a baby.",
+    "translation": "Eu não sou um bebê."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm not a ___. (Eu não sou um bebê.)",
+   "answers": [
+    "baby"
+   ]
+  },
+  {
+   "id": "en-w01-a8-s7",
+   "explanation": "sick = doente",
+   "example": {
+    "text": "I am not sick.",
+    "translation": "Eu não estou doente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I am not sick.",
+   "rate": 0.8,
+   "options": [
+    "Eu não estou doente.",
+    "Eu sei como você se sente.",
+    "Tenho uma caneta."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu sei como você se sente.” se diz “I know how you feel.”.",
+    "“Tenho uma caneta.” se diz “I have a pen.”."
+   ]
+  },
+  {
+   "id": "en-w01-a8-s8",
+   "explanation": "feel = sentir",
+   "example": {
+    "text": "I know how you feel.",
+    "translation": "Eu sei como você se sente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sei como você se sente.”",
+   "tokens": [
+    "I",
+    "know",
+    "how",
+    "you",
+    "feel"
+   ],
+   "answer": "I know how you feel"
+  },
+  {
+   "id": "en-w01-a8-s9",
+   "explanation": "pen = caneta",
+   "example": {
+    "text": "I have a pen.",
+    "translation": "Tenho uma caneta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have a ___. (Tenho uma caneta.)",
+   "answers": [
+    "pen"
+   ]
+  },
+  {
+   "id": "en-w01-a8-s10",
+   "explanation": "true = verdade, verdadeiro",
+   "example": {
+    "text": "Is it true?",
+    "translation": "É verdade?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Is it true?",
+   "rate": 0.8,
+   "options": [
+    "Está muito quente.",
+    "Como sou feliz!",
+    "É verdade?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Está muito quente.” se diz “It is too hot.”.",
+    "“Como sou feliz!” se diz “How happy I am!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w01-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "It is too hot.",
+   "answers": [
+    "It is too hot."
+   ],
+   "explanation": "Está muito quente.",
+   "lang": "en",
+   "example": {
+    "text": "It is too hot.",
+    "translation": "Está muito quente."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w01-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "It is too hot.\nHow happy I am!\nI'm not too smart.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w01-a8-v1",
+   "term": "hot",
+   "translation": "quente",
+   "example": "It is too hot.",
+   "exampleTranslation": "Está muito quente."
+  },
+  {
+   "id": "en-w01-a8-v2",
+   "term": "happy",
+   "translation": "feliz",
+   "example": "How happy I am!",
+   "exampleTranslation": "Como sou feliz!"
+  },
+  {
+   "id": "en-w01-a8-v3",
+   "term": "smart",
+   "translation": "esperto",
+   "example": "I'm not too smart.",
+   "exampleTranslation": "Eu não sou muito inteligente."
+  },
+  {
+   "id": "en-w01-a8-v4",
+   "term": "mean",
+   "translation": "significar",
+   "example": "I mean it.",
+   "exampleTranslation": "Estou falando sério."
+  },
+  {
+   "id": "en-w01-a8-v5",
+   "term": "believe",
+   "translation": "acreditar",
+   "example": "I believe you.",
+   "exampleTranslation": "Eu acredito em você."
+  },
+  {
+   "id": "en-w01-a8-v6",
+   "term": "baby",
+   "translation": "bebê",
+   "example": "I'm not a baby.",
+   "exampleTranslation": "Eu não sou um bebê."
+  },
+  {
+   "id": "en-w01-a8-v7",
+   "term": "sick",
+   "translation": "doente",
+   "example": "I am not sick.",
+   "exampleTranslation": "Eu não estou doente."
+  },
+  {
+   "id": "en-w01-a8-v8",
+   "term": "feel",
+   "translation": "sentir",
+   "example": "I know how you feel.",
+   "exampleTranslation": "Eu sei como você se sente."
+  },
+  {
+   "id": "en-w01-a8-v9",
+   "term": "pen",
+   "translation": "caneta",
+   "example": "I have a pen.",
+   "exampleTranslation": "Tenho uma caneta."
+  },
+  {
+   "id": "en-w01-a8-v10",
+   "term": "true",
+   "translation": "verdade, verdadeiro",
+   "example": "Is it true?",
+   "exampleTranslation": "É verdade?"
+  }
+ ],
+ "sources": [
+  "664952",
+  "28992",
+  "5858982",
+  "250804",
+  "17421",
+  "2549638",
+  "4773786",
+  "20318",
+  "255571",
+  "378827"
+ ]
+}

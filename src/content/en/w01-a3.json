@@ -6,6 +6,23 @@
  "objective": "Aprender as palavras da próxima aula.",
  "steps": [
   {
+   "id": "en-w01-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "name",
+     "translation": "nome"
+    },
+    {
+     "term": "I'm",
+     "translation": "eu sou, estou"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -209,25 +226,26 @@
   },
   {
    "id": "en-w01-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “ela”?",
-   "options": [
-    "she",
-    "they",
-    "where"
-   ],
-   "answer": 0,
    "explanation": "she = ela",
-   "why": [
-    "",
-    "“they” quer dizer “eles, elas”.",
-    "“where” quer dizer “onde”."
-   ],
    "example": {
     "text": "She is from Japan.",
     "translation": "Ela é do Japão."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "she",
+   "rate": 0.8,
+   "options": [
+    "ela",
+    "eles, elas",
+    "onde"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“eles, elas” se diz “they”.",
+    "“onde” se diz “where”."
+   ]
   },
   {
    "id": "en-w01-a3-d",
@@ -299,6 +317,55 @@
    "translation": "eles, elas",
    "example": "Are they from Canada?",
    "exampleTranslation": "Eles são do Canadá?"
+  },
+  {
+   "id": "en-w01-a3-y1",
+   "term": "I",
+   "translation": "eu",
+   "example": "I am Brazilian.",
+   "exampleTranslation": "Eu sou brasileira."
+  },
+  {
+   "id": "en-w01-a3-y2",
+   "term": "am",
+   "translation": "sou, estou",
+   "example": "I am Brazilian.",
+   "exampleTranslation": "Eu sou brasileira."
+  },
+  {
+   "id": "en-w01-a3-y3",
+   "term": "and",
+   "translation": "e",
+   "example": "I'm from Brazil. And you?",
+   "exampleTranslation": "Sou do Brasil. E você?"
+  },
+  {
+   "id": "en-w01-a3-y4",
+   "term": "cool",
+   "translation": "legal",
+   "example": "Cool! Is it cold there?",
+   "exampleTranslation": "Legal! É frio lá?"
+  },
+  {
+   "id": "en-w01-a3-y5",
+   "term": "it",
+   "translation": "isso, ele, ela",
+   "example": "Cool! Is it cold there?",
+   "exampleTranslation": "Legal! É frio lá?"
+  },
+  {
+   "id": "en-w01-a3-y6",
+   "term": "cold",
+   "translation": "frio",
+   "example": "Cool! Is it cold there?",
+   "exampleTranslation": "Legal! É frio lá?"
+  },
+  {
+   "id": "en-w01-a3-y7",
+   "term": "there",
+   "translation": "lá",
+   "example": "Cool! Is it cold there?",
+   "exampleTranslation": "Legal! É frio lá?"
   }
  ]
 }

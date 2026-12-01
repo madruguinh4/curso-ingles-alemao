@@ -1,0 +1,541 @@
+{
+ "id": "en-w01-a7",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "something",
+     "translation": "alguma coisa"
+    },
+    {
+     "term": "know",
+     "translation": "saber, conhecer"
+    },
+    {
+     "term": "girl",
+     "translation": "menina"
+    },
+    {
+     "term": "boy",
+     "translation": "menino"
+    },
+    {
+     "term": "important",
+     "translation": "importante"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "something",
+     "translation": "alguma coisa"
+    },
+    {
+     "term": "know",
+     "translation": "saber, conhecer"
+    },
+    {
+     "term": "girl",
+     "translation": "menina"
+    },
+    {
+     "term": "boy",
+     "translation": "menino"
+    },
+    {
+     "term": "important",
+     "translation": "importante"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "love",
+     "translation": "amar, amor"
+    },
+    {
+     "term": "nothing",
+     "translation": "nada"
+    },
+    {
+     "term": "fast",
+     "translation": "rápido"
+    },
+    {
+     "term": "question",
+     "translation": "pergunta"
+    },
+    {
+     "term": "dream",
+     "translation": "sonho"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "love",
+     "translation": "amar, amor"
+    },
+    {
+     "term": "nothing",
+     "translation": "nada"
+    },
+    {
+     "term": "fast",
+     "translation": "rápido"
+    },
+    {
+     "term": "question",
+     "translation": "pergunta"
+    },
+    {
+     "term": "dream",
+     "translation": "sonho"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "two",
+     "translation": "dois"
+    },
+    {
+     "term": "friends",
+     "translation": "amigos"
+    },
+    {
+     "term": "friend",
+     "translation": "amigo(a)"
+    },
+    {
+     "term": "he",
+     "translation": "ele"
+    },
+    {
+     "term": "his",
+     "translation": "dele"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "two",
+     "translation": "dois"
+    },
+    {
+     "term": "friends",
+     "translation": "amigos"
+    },
+    {
+     "term": "friend",
+     "translation": "amigo(a)"
+    },
+    {
+     "term": "he",
+     "translation": "ele"
+    },
+    {
+     "term": "his",
+     "translation": "dele"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w01-a7-s1",
+   "explanation": "something = alguma coisa",
+   "example": {
+    "text": "I have something.",
+    "translation": "Eu tenho algo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have something.",
+   "rate": 0.8,
+   "options": [
+    "Eu sei onde ela está.",
+    "Eu tenho algo.",
+    "Ela é uma menina."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu sei onde ela está.” se diz “I know where she is.”.",
+    "",
+    "“Ela é uma menina.” se diz “She is a girl.”."
+   ]
+  },
+  {
+   "id": "en-w01-a7-s2",
+   "explanation": "know = saber, conhecer",
+   "example": {
+    "text": "I know where she is.",
+    "translation": "Eu sei onde ela está."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sei onde ela está.”",
+   "tokens": [
+    "I",
+    "know",
+    "where",
+    "she",
+    "is"
+   ],
+   "answer": "I know where she is"
+  },
+  {
+   "id": "en-w01-a7-s3",
+   "explanation": "girl = menina",
+   "example": {
+    "text": "She is a girl.",
+    "translation": "Ela é uma menina."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She is a ___. (Ela é uma menina.)",
+   "answers": [
+    "girl"
+   ]
+  },
+  {
+   "id": "en-w01-a7-s4",
+   "explanation": "boy = menino",
+   "example": {
+    "text": "You are a nice boy.",
+    "translation": "Você é um menino gentil."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You are a nice boy.",
+   "rate": 0.8,
+   "options": [
+    "É alguma coisa importante?",
+    "Como é belo o meu amor!",
+    "Você é um menino gentil."
+   ],
+   "answer": 2,
+   "why": [
+    "“É alguma coisa importante?” se diz “Is it something important?”.",
+    "“Como é belo o meu amor!” se diz “How nice my love is!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w01-a7-s5",
+   "explanation": "important = importante",
+   "example": {
+    "text": "Is it something important?",
+    "translation": "É alguma coisa importante?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É alguma coisa importante?”",
+   "tokens": [
+    "Is",
+    "it",
+    "something",
+    "important"
+   ],
+   "answer": "Is it something important"
+  },
+  {
+   "id": "en-w01-a7-s6",
+   "explanation": "love = amar, amor",
+   "example": {
+    "text": "How nice my love is!",
+    "translation": "Como é belo o meu amor!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How nice my ___ is! (Como é belo o meu amor!)",
+   "answers": [
+    "love"
+   ]
+  },
+  {
+   "id": "en-w01-a7-s7",
+   "explanation": "nothing = nada",
+   "example": {
+    "text": "There is nothing here.",
+    "translation": "Não há nada aqui."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There is nothing here.",
+   "rate": 0.8,
+   "options": [
+    "Eu sei que o Tom é rápido.",
+    "Tenho uma pergunta.",
+    "Não há nada aqui."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu sei que o Tom é rápido.” se diz “I know Tom is fast.”.",
+    "“Tenho uma pergunta.” se diz “I have a question.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w01-a7-s8",
+   "explanation": "fast = rápido",
+   "example": {
+    "text": "I know Tom is fast.",
+    "translation": "Eu sei que o Tom é rápido."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sei que o Tom é rápido.”",
+   "tokens": [
+    "I",
+    "know",
+    "Tom",
+    "is",
+    "fast"
+   ],
+   "answer": "I know Tom is fast"
+  },
+  {
+   "id": "en-w01-a7-s9",
+   "explanation": "question = pergunta",
+   "example": {
+    "text": "I have a question.",
+    "translation": "Tenho uma pergunta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have a ___. (Tenho uma pergunta.)",
+   "answers": [
+    "question"
+   ]
+  },
+  {
+   "id": "en-w01-a7-s10",
+   "explanation": "dream = sonho",
+   "example": {
+    "text": "She is my dream girl.",
+    "translation": "Ela é a garota dos meus sonhos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She is my dream girl.",
+   "rate": 0.8,
+   "options": [
+    "Eu tenho algo.",
+    "Ela é a garota dos meus sonhos.",
+    "Eu sei onde ela está."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu tenho algo.” se diz “I have something.”.",
+    "",
+    "“Eu sei onde ela está.” se diz “I know where she is.”."
+   ]
+  },
+  {
+   "id": "en-w01-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I have something.",
+   "answers": [
+    "I have something."
+   ],
+   "explanation": "Eu tenho algo.",
+   "lang": "en",
+   "example": {
+    "text": "I have something.",
+    "translation": "Eu tenho algo."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Two friends",
+   "sentences": [
+    {
+     "text": "Hi!",
+     "translation": "Oi!"
+    },
+    {
+     "text": "My name is Ana.",
+     "translation": "Meu nome é Ana."
+    },
+    {
+     "text": "I'm from Brazil.",
+     "translation": "Eu sou do Brasil."
+    },
+    {
+     "text": "I have a nice friend.",
+     "translation": "Eu tenho um amigo legal."
+    },
+    {
+     "text": "He is from Canada and his name is Tom.",
+     "translation": "Ele é do Canadá e o nome dele é Tom."
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "De onde é o amigo de Ana?",
+   "options": [
+    "Do Brasil",
+    "Do Japão",
+    "Do Canadá"
+   ],
+   "answer": 2,
+   "explanation": "Do Canadá.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "I have a nice friend.",
+    "translation": "Eu tenho um amigo legal."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w01-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I have something.\nI know where she is.\nShe is a girl.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w01-a7-v1",
+   "term": "something",
+   "translation": "alguma coisa",
+   "example": "I have something.",
+   "exampleTranslation": "Eu tenho algo."
+  },
+  {
+   "id": "en-w01-a7-v2",
+   "term": "know",
+   "translation": "saber, conhecer",
+   "example": "I know where she is.",
+   "exampleTranslation": "Eu sei onde ela está."
+  },
+  {
+   "id": "en-w01-a7-v3",
+   "term": "girl",
+   "translation": "menina",
+   "example": "She is a girl.",
+   "exampleTranslation": "Ela é uma menina."
+  },
+  {
+   "id": "en-w01-a7-v4",
+   "term": "boy",
+   "translation": "menino",
+   "example": "You are a nice boy.",
+   "exampleTranslation": "Você é um menino gentil."
+  },
+  {
+   "id": "en-w01-a7-v5",
+   "term": "important",
+   "translation": "importante",
+   "example": "Is it something important?",
+   "exampleTranslation": "É alguma coisa importante?"
+  },
+  {
+   "id": "en-w01-a7-v6",
+   "term": "love",
+   "translation": "amar, amor",
+   "example": "How nice my love is!",
+   "exampleTranslation": "Como é belo o meu amor!"
+  },
+  {
+   "id": "en-w01-a7-v7",
+   "term": "nothing",
+   "translation": "nada",
+   "example": "There is nothing here.",
+   "exampleTranslation": "Não há nada aqui."
+  },
+  {
+   "id": "en-w01-a7-v8",
+   "term": "fast",
+   "translation": "rápido",
+   "example": "I know Tom is fast.",
+   "exampleTranslation": "Eu sei que o Tom é rápido."
+  },
+  {
+   "id": "en-w01-a7-v9",
+   "term": "question",
+   "translation": "pergunta",
+   "example": "I have a question.",
+   "exampleTranslation": "Tenho uma pergunta."
+  },
+  {
+   "id": "en-w01-a7-v10",
+   "term": "dream",
+   "translation": "sonho",
+   "example": "She is my dream girl.",
+   "exampleTranslation": "Ela é a garota dos meus sonhos."
+  },
+  {
+   "id": "en-w01-a7-x3",
+   "term": "friend",
+   "translation": "amigo(a)",
+   "example": "I have a nice friend.",
+   "exampleTranslation": "Eu tenho um amigo legal."
+  },
+  {
+   "id": "en-w01-a7-x4",
+   "term": "he",
+   "translation": "ele",
+   "example": "He is from Canada and his name is Tom.",
+   "exampleTranslation": "Ele é do Canadá e o nome dele é Tom."
+  },
+  {
+   "id": "en-w01-a7-x5",
+   "term": "his",
+   "translation": "dele",
+   "example": "He is from Canada and his name is Tom.",
+   "exampleTranslation": "Ele é do Canadá e o nome dele é Tom."
+  }
+ ],
+ "sources": [
+  "2245898",
+  "308095",
+  "3768695",
+  "70013",
+  "1105374",
+  "11595455",
+  "1588785",
+  "6838604",
+  "378292",
+  "317018"
+ ]
+}

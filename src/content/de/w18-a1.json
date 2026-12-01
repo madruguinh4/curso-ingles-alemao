@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w18-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Stuhl",
+     "translation": "cadeira"
+    },
+    {
+     "term": "Fabrik",
+     "translation": "fábrica"
+    },
+    {
+     "term": "online",
+     "translation": "online"
+    },
+    {
+     "term": "bisher",
+     "translation": "até agora"
+    },
+    {
+     "term": "durch",
+     "translation": "através de"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -42,10 +71,6 @@
     {
      "term": "stehen",
      "translation": "estar (em pé), ficar"
-    },
-    {
-     "term": "kennen",
-     "translation": "conhecer"
     }
    ]
   },
@@ -70,10 +95,6 @@
     {
      "term": "stehen",
      "translation": "estar (em pé), ficar"
-    },
-    {
-     "term": "kennen",
-     "translation": "conhecer"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -86,16 +107,16 @@
    "type": "words",
    "items": [
     {
+     "term": "kennen",
+     "translation": "conhecer"
+    },
+    {
      "term": "jemand",
      "translation": "alguém"
     },
     {
      "term": "geholfen",
      "translation": "ajudado"
-    },
-    {
-     "term": "steht",
-     "translation": "está (em pé), fica"
     },
     {
      "term": "kennst",
@@ -114,16 +135,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "kennen",
+     "translation": "conhecer"
+    },
+    {
      "term": "jemand",
      "translation": "alguém"
     },
     {
      "term": "geholfen",
      "translation": "ajudado"
-    },
-    {
-     "term": "steht",
-     "translation": "está (em pé), fica"
     },
     {
      "term": "kennst",
@@ -152,16 +173,16 @@
      "translation": "contou"
     },
     {
-     "term": "Café",
-     "translation": "café (lugar)"
-    },
-    {
      "term": "eröffnen",
      "translation": "abrir (negócio)"
     },
     {
      "term": "schlechte",
      "translation": "ruim"
+    },
+    {
+     "term": "behalten",
+     "translation": "manter"
     }
    ]
   },
@@ -180,16 +201,16 @@
      "translation": "contou"
     },
     {
-     "term": "Café",
-     "translation": "café (lugar)"
-    },
-    {
      "term": "eröffnen",
      "translation": "abrir (negócio)"
     },
     {
      "term": "schlechte",
      "translation": "ruim"
+    },
+    {
+     "term": "behalten",
+     "translation": "manter"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -240,25 +261,26 @@
   },
   {
    "id": "de-w18-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “conhecer”?",
-   "options": [
-    "jemand",
-    "der Mann",
-    "kennen"
-   ],
-   "answer": 2,
    "explanation": "kennen = conhecer",
-   "why": [
-    "“jemand” quer dizer “alguém”.",
-    "“der Mann” quer dizer “homem”.",
-    ""
-   ],
    "example": {
     "text": "Kennst du jemanden, der Deutsch spricht?",
     "translation": "Você conhece alguém que fala alemão?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "kennen",
+   "rate": 1.05,
+   "options": [
+    "alguém",
+    "homem",
+    "conhecer"
+   ],
+   "answer": 2,
+   "why": [
+    "“alguém” se diz “jemand”.",
+    "“homem” se diz “der Mann”.",
+    ""
+   ]
   },
   {
    "id": "de-w18-a1-d",
@@ -342,6 +364,27 @@
    "exampleTranslation": "Você conhece alguém que fala alemão?"
   },
   {
+   "id": "de-w18-a1-y1",
+   "term": "geholfen",
+   "translation": "ajudado",
+   "example": "Das ist die Frau, die mir geholfen hat.",
+   "exampleTranslation": "Esta é a mulher que me ajudou."
+  },
+  {
+   "id": "de-w18-a1-y2",
+   "term": "kennst",
+   "translation": "(você) conhece",
+   "example": "Kennst du jemanden, der Deutsch spricht?",
+   "exampleTranslation": "Você conhece alguém que fala alemão?"
+  },
+  {
+   "id": "de-w18-a1-y3",
+   "term": "jemanden",
+   "translation": "alguém (depois do verbo)",
+   "example": "Kennst du jemanden, der Deutsch spricht?",
+   "exampleTranslation": "Você conhece alguém que fala alemão?"
+  },
+  {
    "id": "de-w18-a1-x2",
    "term": "erzählte",
    "translation": "contou",
@@ -350,22 +393,22 @@
   },
   {
    "id": "de-w18-a1-x3",
-   "term": "Café",
-   "translation": "café (lugar)",
-   "example": "Als ich meiner Familie erzählte, dass ich ein Café eröffnen wollte, hatten alle eine Meinung.",
-   "exampleTranslation": "Quando contei à minha família que queria abrir um café, todos tinham uma opinião."
-  },
-  {
-   "id": "de-w18-a1-x4",
    "term": "eröffnen",
    "translation": "abrir (negócio)",
    "example": "Als ich meiner Familie erzählte, dass ich ein Café eröffnen wollte, hatten alle eine Meinung.",
    "exampleTranslation": "Quando contei à minha família que queria abrir um café, todos tinham uma opinião."
   },
   {
-   "id": "de-w18-a1-x5",
+   "id": "de-w18-a1-x4",
    "term": "schlechte",
    "translation": "ruim",
+   "example": "Mein Vater sagte, dass es eine schlechte Idee ist und dass ich meine Stelle behalten soll.",
+   "exampleTranslation": "Meu pai disse que era uma má ideia e que eu deveria manter meu emprego."
+  },
+  {
+   "id": "de-w18-a1-x5",
+   "term": "behalten",
+   "translation": "manter",
    "example": "Mein Vater sagte, dass es eine schlechte Idee ist und dass ich meine Stelle behalten soll.",
    "exampleTranslation": "Meu pai disse que era uma má ideia e que eu deveria manter meu emprego."
   }

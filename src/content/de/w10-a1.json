@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w10-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Theater",
+     "translation": "teatro"
+    },
+    {
+     "term": "Markt",
+     "translation": "mercado"
+    },
+    {
+     "term": "Hoffentlich",
+     "translation": "tomara que"
+    },
+    {
+     "term": "angekommen",
+     "translation": "chegado"
+    },
+    {
+     "term": "nass",
+     "translation": "molhado"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -92,10 +121,6 @@
     {
      "term": "oder",
      "translation": "ou"
-    },
-    {
-     "term": "billiger",
-     "translation": "mais barato"
     }
    ]
   },
@@ -120,10 +145,6 @@
     {
      "term": "oder",
      "translation": "ou"
-    },
-    {
-     "term": "billiger",
-     "translation": "mais barato"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -136,6 +157,10 @@
    "type": "words",
    "items": [
     {
+     "term": "billiger",
+     "translation": "mais barato"
+    },
+    {
      "term": "schöner",
      "translation": "mais bonito"
     },
@@ -146,10 +171,6 @@
     {
      "term": "ersten",
      "translation": "primeiro"
-    },
-    {
-     "term": "Stock",
-     "translation": "andar"
     }
    ]
   },
@@ -160,6 +181,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "billiger",
+     "translation": "mais barato"
+    },
+    {
      "term": "schöner",
      "translation": "mais bonito"
     },
@@ -170,17 +195,21 @@
     {
      "term": "ersten",
      "translation": "primeiro"
-    },
-    {
-     "term": "Stock",
-     "translation": "andar"
     }
    ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Aber der Bus ist billiger.",
+    "translation": "Mas o ônibus é mais barato."
+   }
   },
   {
    "type": "words",
    "items": [
+    {
+     "term": "Stock",
+     "translation": "andar"
+    },
     {
      "term": "wohnt",
      "translation": "(ele) mora"
@@ -192,10 +221,6 @@
     {
      "term": "Frau",
      "translation": "senhora, mulher"
-    },
-    {
-     "term": "einem",
-     "translation": "um (onde)"
     },
     {
      "term": "kleinen",
@@ -210,6 +235,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "Stock",
+     "translation": "andar"
+    },
+    {
      "term": "wohnt",
      "translation": "(ele) mora"
     },
@@ -220,10 +249,6 @@
     {
      "term": "Frau",
      "translation": "senhora, mulher"
-    },
-    {
-     "term": "einem",
-     "translation": "um (onde)"
     },
     {
      "term": "kleinen",
@@ -278,25 +303,26 @@
   },
   {
    "id": "de-w10-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “tão velho quanto”?",
-   "options": [
-    "lieber",
-    "größer",
-    "so alt wie"
-   ],
-   "answer": 2,
    "explanation": "so alt wie = tão velho quanto",
-   "why": [
-    "“lieber” quer dizer “de preferência”.",
-    "“größer” quer dizer “maior”.",
-    ""
-   ],
    "example": {
     "text": "Er ist so alt wie ich.",
     "translation": "Ele tem a mesma idade que eu."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "so alt wie",
+   "rate": 0.95,
+   "options": [
+    "de preferência",
+    "maior",
+    "tão velho quanto"
+   ],
+   "answer": 2,
+   "why": [
+    "“de preferência” se diz “lieber”.",
+    "“maior” se diz “größer”.",
+    ""
+   ]
   },
   {
    "id": "de-w10-a1-d",
@@ -373,6 +399,27 @@
    "exampleTranslation": "Prefiro chá a café."
   },
   {
+   "id": "de-w10-a1-y1",
+   "term": "schneller",
+   "translation": "mais rápido",
+   "example": "Der Zug ist schneller als der Bus.",
+   "exampleTranslation": "O trem é mais rápido que o ônibus."
+  },
+  {
+   "id": "de-w10-a1-y2",
+   "term": "oder",
+   "translation": "ou",
+   "example": "Nehmen wir den Zug oder den Bus?",
+   "exampleTranslation": "Pegamos o trem ou o ônibus?"
+  },
+  {
+   "id": "de-w10-a1-y3",
+   "term": "billiger",
+   "translation": "mais barato",
+   "example": "Aber der Bus ist billiger.",
+   "exampleTranslation": "Mas o ônibus é mais barato."
+  },
+  {
    "id": "de-w10-a1-x2",
    "term": "ersten",
    "translation": "primeiro",
@@ -409,13 +456,6 @@
   },
   {
    "id": "de-w10-a1-x7",
-   "term": "einem",
-   "translation": "um (onde)",
-   "example": "Im ersten Stock wohnt eine alte Frau mit einem kleinen Hund.",
-   "exampleTranslation": "No primeiro andar mora uma senhora idosa com um cachorrinho."
-  },
-  {
-   "id": "de-w10-a1-x8",
    "term": "kleinen",
    "translation": "pequeno",
    "example": "Im ersten Stock wohnt eine alte Frau mit einem kleinen Hund.",

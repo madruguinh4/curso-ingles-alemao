@@ -1,0 +1,416 @@
+{
+ "id": "de-w03-a10",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "perfekt",
+     "translation": "perfeito"
+    },
+    {
+     "term": "Bier",
+     "translation": "cerveja"
+    },
+    {
+     "term": "normal",
+     "translation": "normal"
+    },
+    {
+     "term": "Pferd",
+     "translation": "cavalo"
+    },
+    {
+     "term": "jung",
+     "translation": "jovem"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "perfekt",
+     "translation": "perfeito"
+    },
+    {
+     "term": "Bier",
+     "translation": "cerveja"
+    },
+    {
+     "term": "normal",
+     "translation": "normal"
+    },
+    {
+     "term": "Pferd",
+     "translation": "cavalo"
+    },
+    {
+     "term": "jung",
+     "translation": "jovem"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ruft",
+     "translation": "(ele) chama"
+    },
+    {
+     "term": "beschäftigt",
+     "translation": "ocupado"
+    },
+    {
+     "term": "Computer",
+     "translation": "computador"
+    },
+    {
+     "term": "Wein",
+     "translation": "vinho"
+    },
+    {
+     "term": "lebe",
+     "translation": "(eu) vivo"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ruft",
+     "translation": "(ele) chama"
+    },
+    {
+     "term": "beschäftigt",
+     "translation": "ocupado"
+    },
+    {
+     "term": "Computer",
+     "translation": "computador"
+    },
+    {
+     "term": "Wein",
+     "translation": "vinho"
+    },
+    {
+     "term": "lebe",
+     "translation": "(eu) vivo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w03-a10-s1",
+   "explanation": "perfekt = perfeito",
+   "example": {
+    "text": "Ich bin nicht perfekt.",
+    "translation": "Não sou perfeito."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin nicht perfekt.",
+   "rate": 0.8,
+   "options": [
+    "Eu bebo minha cerveja.",
+    "Você não é normal.",
+    "Não sou perfeito."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu bebo minha cerveja.” se diz “Ich trinke mein Bier.”.",
+    "“Você não é normal.” se diz “Du bist nicht normal.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w03-a10-s2",
+   "explanation": "Bier = cerveja",
+   "example": {
+    "text": "Ich trinke mein Bier.",
+    "translation": "Eu bebo minha cerveja."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu bebo minha cerveja.”",
+   "tokens": [
+    "Ich",
+    "trinke",
+    "mein",
+    "Bier"
+   ],
+   "answer": "Ich trinke mein Bier"
+  },
+  {
+   "id": "de-w03-a10-s3",
+   "explanation": "normal = normal",
+   "example": {
+    "text": "Du bist nicht normal.",
+    "translation": "Você não é normal."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du bist nicht ___. (Você não é normal.)",
+   "answers": [
+    "normal"
+   ]
+  },
+  {
+   "id": "de-w03-a10-s4",
+   "explanation": "Pferd = cavalo",
+   "example": {
+    "text": "Er sieht dein Pferd.",
+    "translation": "Ele está vendo o seu cavalo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er sieht dein Pferd.",
+   "rate": 0.8,
+   "options": [
+    "Não somos jovens.",
+    "Por favor, liguem para ele.",
+    "Ele está vendo o seu cavalo."
+   ],
+   "answer": 2,
+   "why": [
+    "“Não somos jovens.” se diz “Wir sind nicht jung.”.",
+    "“Por favor, liguem para ele.” se diz “Bitte ruft ihn an.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w03-a10-s5",
+   "explanation": "jung = jovem",
+   "example": {
+    "text": "Wir sind nicht jung.",
+    "translation": "Não somos jovens."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não somos jovens.”",
+   "tokens": [
+    "Wir",
+    "sind",
+    "nicht",
+    "jung"
+   ],
+   "answer": "Wir sind nicht jung"
+  },
+  {
+   "id": "de-w03-a10-s6",
+   "explanation": "ruft = (ele) chama",
+   "example": {
+    "text": "Bitte ruft ihn an.",
+    "translation": "Por favor, liguem para ele."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Bitte ___ ihn an. (Por favor, liguem para ele.)",
+   "answers": [
+    "ruft"
+   ]
+  },
+  {
+   "id": "de-w03-a10-s7",
+   "explanation": "beschäftigt = ocupado",
+   "example": {
+    "text": "Ich bin nicht beschäftigt.",
+    "translation": "Eu não estou ocupado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin nicht beschäftigt.",
+   "rate": 0.8,
+   "options": [
+    "Eu não tenho computador.",
+    "Não bebo vinho.",
+    "Eu não estou ocupado."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu não tenho computador.” se diz “Ich habe keinen Computer.”.",
+    "“Não bebo vinho.” se diz “Ich trinke keinen Wein.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w03-a10-s8",
+   "explanation": "Computer = computador",
+   "example": {
+    "text": "Ich habe keinen Computer.",
+    "translation": "Eu não tenho computador."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não tenho computador.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "keinen",
+    "Computer"
+   ],
+   "answer": "Ich habe keinen Computer"
+  },
+  {
+   "id": "de-w03-a10-s9",
+   "explanation": "Wein = vinho",
+   "example": {
+    "text": "Ich trinke keinen Wein.",
+    "translation": "Não bebo vinho."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich trinke keinen ___. (Não bebo vinho.)",
+   "answers": [
+    "Wein"
+   ]
+  },
+  {
+   "id": "de-w03-a10-s10",
+   "explanation": "lebe = (eu) vivo",
+   "example": {
+    "text": "Ich lebe gern allein.",
+    "translation": "Gosto de morar só."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich lebe gern allein.",
+   "rate": 0.8,
+   "options": [
+    "Não sou perfeito.",
+    "Eu bebo minha cerveja.",
+    "Gosto de morar só."
+   ],
+   "answer": 2,
+   "why": [
+    "“Não sou perfeito.” se diz “Ich bin nicht perfekt.”.",
+    "“Eu bebo minha cerveja.” se diz “Ich trinke mein Bier.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w03-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich bin nicht perfekt.",
+   "answers": [
+    "Ich bin nicht perfekt."
+   ],
+   "explanation": "Não sou perfeito.",
+   "lang": "de",
+   "example": {
+    "text": "Ich bin nicht perfekt.",
+    "translation": "Não sou perfeito."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w03-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich bin nicht perfekt.\nIch trinke mein Bier.\nDu bist nicht normal.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w03-a10-v1",
+   "term": "perfekt",
+   "translation": "perfeito",
+   "example": "Ich bin nicht perfekt.",
+   "exampleTranslation": "Não sou perfeito."
+  },
+  {
+   "id": "de-w03-a10-v2",
+   "term": "Bier",
+   "translation": "cerveja",
+   "example": "Ich trinke mein Bier.",
+   "exampleTranslation": "Eu bebo minha cerveja."
+  },
+  {
+   "id": "de-w03-a10-v3",
+   "term": "normal",
+   "translation": "normal",
+   "example": "Du bist nicht normal.",
+   "exampleTranslation": "Você não é normal."
+  },
+  {
+   "id": "de-w03-a10-v4",
+   "term": "Pferd",
+   "translation": "cavalo",
+   "example": "Er sieht dein Pferd.",
+   "exampleTranslation": "Ele está vendo o seu cavalo."
+  },
+  {
+   "id": "de-w03-a10-v5",
+   "term": "jung",
+   "translation": "jovem",
+   "example": "Wir sind nicht jung.",
+   "exampleTranslation": "Não somos jovens."
+  },
+  {
+   "id": "de-w03-a10-v6",
+   "term": "ruft",
+   "translation": "(ele) chama",
+   "example": "Bitte ruft ihn an.",
+   "exampleTranslation": "Por favor, liguem para ele."
+  },
+  {
+   "id": "de-w03-a10-v7",
+   "term": "beschäftigt",
+   "translation": "ocupado",
+   "example": "Ich bin nicht beschäftigt.",
+   "exampleTranslation": "Eu não estou ocupado."
+  },
+  {
+   "id": "de-w03-a10-v8",
+   "term": "Computer",
+   "translation": "computador",
+   "example": "Ich habe keinen Computer.",
+   "exampleTranslation": "Eu não tenho computador."
+  },
+  {
+   "id": "de-w03-a10-v9",
+   "term": "Wein",
+   "translation": "vinho",
+   "example": "Ich trinke keinen Wein.",
+   "exampleTranslation": "Não bebo vinho."
+  },
+  {
+   "id": "de-w03-a10-v10",
+   "term": "lebe",
+   "translation": "(eu) vivo",
+   "example": "Ich lebe gern allein.",
+   "exampleTranslation": "Gosto de morar só."
+  }
+ ],
+ "sources": [
+  "7451649",
+  "6011976",
+  "2185404",
+  "3033525",
+  "10057741",
+  "1314659",
+  "359103",
+  "3851291",
+  "1609235",
+  "13069747"
+ ]
+}

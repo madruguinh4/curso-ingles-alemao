@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w03-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "have",
+     "translation": "ter"
+    },
+    {
+     "term": "son",
+     "translation": "filho"
+    },
+    {
+     "term": "afraid",
+     "translation": "com medo"
+    },
+    {
+     "term": "students",
+     "translation": "estudantes"
+    },
+    {
+     "term": "I'm",
+     "translation": "eu sou, estou"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -128,7 +157,7 @@
     },
     {
      "term": "he's",
-     "translation": "ele é"
+     "translation": "ele é, está"
     },
     {
      "term": "no",
@@ -152,7 +181,7 @@
     },
     {
      "term": "he's",
-     "translation": "ele é"
+     "translation": "ele é, está"
     },
     {
      "term": "no",
@@ -211,25 +240,26 @@
   },
   {
    "id": "en-w03-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “engraçado(a)”?",
-   "options": [
-    "very",
-    "funny",
-    "nice"
-   ],
-   "answer": 1,
    "explanation": "funny = engraçado(a)",
-   "why": [
-    "“very” quer dizer “muito”.",
-    "",
-    "“nice” quer dizer “legal”."
-   ],
    "example": {
     "text": "My friend is funny.",
     "translation": "Meu amigo é engraçado."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "funny",
+   "rate": 0.8,
+   "options": [
+    "muito",
+    "engraçado(a)",
+    "legal"
+   ],
+   "answer": 1,
+   "why": [
+    "“muito” se diz “very”.",
+    "",
+    "“legal” se diz “nice”."
+   ]
   },
   {
    "id": "en-w03-a3-d",
@@ -315,6 +345,27 @@
    "translation": "tímido(a)",
    "example": "He isn't shy.",
    "exampleTranslation": "Ele não é tímido."
+  },
+  {
+   "id": "en-w03-a3-y1",
+   "term": "isn't",
+   "translation": "não é",
+   "example": "He isn't shy.",
+   "exampleTranslation": "Ele não é tímido."
+  },
+  {
+   "id": "en-w03-a3-y2",
+   "term": "he's",
+   "translation": "ele é, está",
+   "example": "Yes, he's tall and he has short hair.",
+   "exampleTranslation": "Sim, ele é alto e tem cabelo curto."
+  },
+  {
+   "id": "en-w03-a3-y3",
+   "term": "no",
+   "translation": "não",
+   "example": "No, he isn't. He's very funny!",
+   "exampleTranslation": "Não. Ele é muito engraçado!"
   }
  ]
 }

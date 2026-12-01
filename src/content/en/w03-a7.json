@@ -1,0 +1,490 @@
+{
+ "id": "en-w03-a7",
+ "weekId": "en-w03",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "cry",
+     "translation": "chorar"
+    },
+    {
+     "term": "brown",
+     "translation": "marrom"
+    },
+    {
+     "term": "church",
+     "translation": "igreja"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "cry",
+     "translation": "chorar"
+    },
+    {
+     "term": "brown",
+     "translation": "marrom"
+    },
+    {
+     "term": "church",
+     "translation": "igreja"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "zoo",
+     "translation": "zoológico"
+    },
+    {
+     "term": "bath",
+     "translation": "banho"
+    },
+    {
+     "term": "fun",
+     "translation": "diversão"
+    },
+    {
+     "term": "medicine",
+     "translation": "remédio"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "zoo",
+     "translation": "zoológico"
+    },
+    {
+     "term": "bath",
+     "translation": "banho"
+    },
+    {
+     "term": "fun",
+     "translation": "diversão"
+    },
+    {
+     "term": "medicine",
+     "translation": "remédio"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "laugh",
+     "translation": "rir"
+    },
+    {
+     "term": "careful",
+     "translation": "cuidadoso"
+    },
+    {
+     "term": "tennis",
+     "translation": "tênis (esporte)"
+    },
+    {
+     "term": "family",
+     "translation": "família"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "laugh",
+     "translation": "rir"
+    },
+    {
+     "term": "careful",
+     "translation": "cuidadoso"
+    },
+    {
+     "term": "tennis",
+     "translation": "tênis (esporte)"
+    },
+    {
+     "term": "family",
+     "translation": "família"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w03-a7-s1",
+   "explanation": "cry = chorar",
+   "example": {
+    "text": "I don't usually cry.",
+    "translation": "Eu não costumo chorar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't usually cry.",
+   "rate": 0.8,
+   "options": [
+    "Tenho cabelos castanhos.",
+    "Qual é a idade desta igreja?",
+    "Eu não costumo chorar."
+   ],
+   "answer": 2,
+   "why": [
+    "“Tenho cabelos castanhos.” se diz “I have brown hair.”.",
+    "“Qual é a idade desta igreja?” se diz “How old is this church?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w03-a7-s2",
+   "explanation": "brown = marrom",
+   "example": {
+    "text": "I have brown hair.",
+    "translation": "Tenho cabelos castanhos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenho cabelos castanhos.”",
+   "tokens": [
+    "I",
+    "have",
+    "brown",
+    "hair"
+   ],
+   "answer": "I have brown hair"
+  },
+  {
+   "id": "en-w03-a7-s3",
+   "explanation": "church = igreja",
+   "example": {
+    "text": "How old is this church?",
+    "translation": "Qual é a idade desta igreja?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How old is this ___? (Qual é a idade desta igreja?)",
+   "answers": [
+    "church"
+   ]
+  },
+  {
+   "id": "en-w03-a7-s4",
+   "explanation": "zoo = zoológico",
+   "example": {
+    "text": "How old is this zoo?",
+    "translation": "Qual a idade deste zoológico?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How old is this zoo?",
+   "rate": 0.8,
+   "options": [
+    "Seu banho está pronto.",
+    "Estou aqui para me divertir.",
+    "Qual a idade deste zoológico?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Seu banho está pronto.” se diz “Your bath is ready.”.",
+    "“Estou aqui para me divertir.” se diz “I'm here to have fun.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w03-a7-s5",
+   "explanation": "bath = banho",
+   "example": {
+    "text": "Your bath is ready.",
+    "translation": "Seu banho está pronto."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Seu banho está pronto.”",
+   "tokens": [
+    "Your",
+    "bath",
+    "is",
+    "ready"
+   ],
+   "answer": "Your bath is ready"
+  },
+  {
+   "id": "en-w03-a7-s6",
+   "explanation": "fun = diversão",
+   "example": {
+    "text": "I'm here to have fun.",
+    "translation": "Estou aqui para me divertir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm here to have ___. (Estou aqui para me divertir.)",
+   "answers": [
+    "fun"
+   ]
+  },
+  {
+   "id": "en-w03-a7-s7",
+   "explanation": "medicine = remédio",
+   "example": {
+    "text": "What's this medicine?",
+    "translation": "Que medicamento é esse?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What's this medicine?",
+   "rate": 0.8,
+   "options": [
+    "Eu não gosto de rir.",
+    "Eu sou uma pessoa muito cuidadosa.",
+    "Que medicamento é esse?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu não gosto de rir.” se diz “I don't like to laugh.”.",
+    "“Eu sou uma pessoa muito cuidadosa.” se diz “I'm a very careful person.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w03-a7-s8",
+   "explanation": "laugh = rir",
+   "example": {
+    "text": "I don't like to laugh.",
+    "translation": "Eu não gosto de rir."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não gosto de rir.”",
+   "tokens": [
+    "I",
+    "don't",
+    "like",
+    "to",
+    "laugh"
+   ],
+   "answer": "I don't like to laugh"
+  },
+  {
+   "id": "en-w03-a7-s9",
+   "explanation": "careful = cuidadoso",
+   "example": {
+    "text": "I'm a very careful person.",
+    "translation": "Eu sou uma pessoa muito cuidadosa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm a very ___ person. (Eu sou uma pessoa muito cuidadosa.)",
+   "answers": [
+    "careful"
+   ]
+  },
+  {
+   "id": "en-w03-a7-s10",
+   "explanation": "tennis = tênis (esporte)",
+   "example": {
+    "text": "You like tennis, don't you?",
+    "translation": "Você gosta de tênis, não gosta?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You like tennis, don't you?",
+   "rate": 0.8,
+   "options": [
+    "Você gosta de tênis, não gosta?",
+    "Eu não costumo chorar.",
+    "Tenho cabelos castanhos."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu não costumo chorar.” se diz “I don't usually cry.”.",
+    "“Tenho cabelos castanhos.” se diz “I have brown hair.”."
+   ]
+  },
+  {
+   "id": "en-w03-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I don't usually cry.",
+   "answers": [
+    "I don't usually cry."
+   ],
+   "explanation": "Eu não costumo chorar.",
+   "lang": "en",
+   "example": {
+    "text": "I don't usually cry.",
+    "translation": "Eu não costumo chorar."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "My family",
+   "sentences": [
+    {
+     "text": "This is my family.",
+     "translation": "Esta é a minha família."
+    },
+    {
+     "text": "I have two sisters and a brother.",
+     "translation": "Eu tenho duas irmãs e um irmão."
+    },
+    {
+     "text": "My brother is tall and funny.",
+     "translation": "Meu irmão é alto e engraçado."
+    },
+    {
+     "text": "My mother likes music, but she doesn't like dogs.",
+     "translation": "Minha mãe gosta de música, mas não gosta de cachorros."
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "De que a mãe não gosta?",
+   "options": [
+    "De música",
+    "De cachorros",
+    "De livros"
+   ],
+   "answer": 1,
+   "explanation": "De cachorros.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "My mother likes music, but she doesn't like dogs.",
+    "translation": "Minha mãe gosta de música, mas não gosta de cachorros."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w03-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I don't usually cry.\nI have brown hair.\nHow old is this church?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w03-a7-v1",
+   "term": "cry",
+   "translation": "chorar",
+   "example": "I don't usually cry.",
+   "exampleTranslation": "Eu não costumo chorar."
+  },
+  {
+   "id": "en-w03-a7-v2",
+   "term": "brown",
+   "translation": "marrom",
+   "example": "I have brown hair.",
+   "exampleTranslation": "Tenho cabelos castanhos."
+  },
+  {
+   "id": "en-w03-a7-v3",
+   "term": "church",
+   "translation": "igreja",
+   "example": "How old is this church?",
+   "exampleTranslation": "Qual é a idade desta igreja?"
+  },
+  {
+   "id": "en-w03-a7-v4",
+   "term": "zoo",
+   "translation": "zoológico",
+   "example": "How old is this zoo?",
+   "exampleTranslation": "Qual a idade deste zoológico?"
+  },
+  {
+   "id": "en-w03-a7-v5",
+   "term": "bath",
+   "translation": "banho",
+   "example": "Your bath is ready.",
+   "exampleTranslation": "Seu banho está pronto."
+  },
+  {
+   "id": "en-w03-a7-v6",
+   "term": "fun",
+   "translation": "diversão",
+   "example": "I'm here to have fun.",
+   "exampleTranslation": "Estou aqui para me divertir."
+  },
+  {
+   "id": "en-w03-a7-v7",
+   "term": "medicine",
+   "translation": "remédio",
+   "example": "What's this medicine?",
+   "exampleTranslation": "Que medicamento é esse?"
+  },
+  {
+   "id": "en-w03-a7-v8",
+   "term": "laugh",
+   "translation": "rir",
+   "example": "I don't like to laugh.",
+   "exampleTranslation": "Eu não gosto de rir."
+  },
+  {
+   "id": "en-w03-a7-v9",
+   "term": "careful",
+   "translation": "cuidadoso",
+   "example": "I'm a very careful person.",
+   "exampleTranslation": "Eu sou uma pessoa muito cuidadosa."
+  },
+  {
+   "id": "en-w03-a7-v10",
+   "term": "tennis",
+   "translation": "tênis (esporte)",
+   "example": "You like tennis, don't you?",
+   "exampleTranslation": "Você gosta de tênis, não gosta?"
+  },
+  {
+   "id": "en-w03-a7-x1",
+   "term": "family",
+   "translation": "família",
+   "example": "This is my family.",
+   "exampleTranslation": "Esta é a minha família."
+  }
+ ],
+ "sources": [
+  "2271931",
+  "436665",
+  "59672",
+  "436249",
+  "64041",
+  "2570869",
+  "3822482",
+  "3823129",
+  "5126493",
+  "2954577"
+ ]
+}

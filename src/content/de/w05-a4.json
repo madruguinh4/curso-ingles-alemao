@@ -38,13 +38,19 @@
    "id": "de-w05-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Es gibt Brot.”?",
    "options": [
-    "Es hat Brot.",
-    "Es gibt Brot."
+    "Tem pão.",
+    "Precisamos de três ovos.",
+    "Não temos arroz."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Tem = es gibt, para um ou vários.",
+   "why": [
+    "",
+    "“Precisamos de três ovos.” se diz “Wir brauchen drei Eier.”.",
+    "“Não temos arroz.” se diz “Wir haben keinen Reis.”."
+   ],
    "example": {
     "text": "Es gibt Brot.",
     "translation": "Tem pão."
@@ -147,16 +153,17 @@
   },
   {
    "id": "de-w05-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Wie viel Zucker brauchst du?”?",
+   "explanation": "Não dá para contar? Wie viel.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wie viel Zucker brauchst du?",
+   "rate": 0.8,
    "options": [
     "De quanto açúcar você precisa?",
     "Tem pão.",
     "Precisamos de três ovos."
    ],
    "answer": 0,
-   "explanation": "Não dá para contar? Wie viel.",
    "why": [
     "",
     "“Tem pão.” se diz “Es gibt Brot.”.",
@@ -211,6 +218,25 @@
    "example": {
     "text": "Wie viel Zucker brauchst du?",
     "translation": "De quanto açúcar você precisa?"
+   }
+  },
+  {
+   "id": "de-w05-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Es hat Brot.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Es gibt Brot."
+   ],
+   "explanation": "Tem = es gibt, para um ou vários.",
+   "example": {
+    "text": "Es gibt Brot.",
+    "translation": "Tem pão."
+   },
+   "more": {
+    "text": "Es gibt noch Brot.",
+    "translation": "Ainda tem pão."
    }
   },
   {

@@ -68,14 +68,19 @@
   },
   {
    "id": "en-w20-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "responsible for a team",
-    "responsible of a team"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sou responsável por uma equipe de seis.”",
+   "tokens": [
+    "I'm",
+    "responsible",
+    "for",
+    "a",
+    "team",
+    "of",
+    "six"
    ],
-   "answer": 0,
+   "answer": "I'm responsible for a team of six",
    "explanation": "Responsável por = responsible for.",
    "example": {
     "text": "I'm responsible for a team of six.",
@@ -143,16 +148,17 @@
   },
   {
    "id": "en-w20-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I'd like to improve my English.”?",
+   "explanation": "Responde bem a \"qual o seu ponto fraco?\".",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'd like to improve my English.",
+   "rate": 1.05,
    "options": [
     "Gostaria de melhorar meu inglês.",
     "Tenho cinco anos de experiência.",
     "Sou responsável por uma equipe de seis."
    ],
    "answer": 0,
-   "explanation": "Responde bem a \"qual o seu ponto fraco?\".",
    "why": [
     "",
     "“Tenho cinco anos de experiência.” se diz “I have five years of experience.”.",
@@ -210,12 +216,13 @@
    }
   },
   {
-   "id": "en-w20-a4-t",
+   "id": "en-w20-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Sou responsável por uma equipe de seis.",
-   "instruction": "Escreva em inglês. Use: responsible",
+   "prompt": "responsible of a team",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "responsible for a team",
     "I'm responsible for a team of six.",
     "I am responsible for a team of six."
    ],
@@ -223,6 +230,22 @@
    "example": {
     "text": "I'm responsible for a team of six.",
     "translation": "Sou responsável por uma equipe de seis."
+   }
+  },
+  {
+   "id": "en-w20-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Estou acostumado a trabalhar sob pressão.",
+   "instruction": "Escreva em inglês. Use: working",
+   "answers": [
+    "I'm used to working under pressure.",
+    "I am used to working under pressure."
+   ],
+   "explanation": "Be used to + -ing = estar acostumado.",
+   "example": {
+    "text": "I'm used to working under pressure.",
+    "translation": "Estou acostumado a trabalhar sob pressão."
    }
   },
   {

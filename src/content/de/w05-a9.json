@@ -1,0 +1,414 @@
+{
+ "id": "de-w05-a9",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "höre",
+     "translation": "(eu) ouço"
+    },
+    {
+     "term": "Möchtest",
+     "translation": "(você) gostaria"
+    },
+    {
+     "term": "bezahlt",
+     "translation": "pago"
+    },
+    {
+     "term": "Traum",
+     "translation": "sonho"
+    },
+    {
+     "term": "gehabt",
+     "translation": "tido"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "höre",
+     "translation": "(eu) ouço"
+    },
+    {
+     "term": "Möchtest",
+     "translation": "(você) gostaria"
+    },
+    {
+     "term": "bezahlt",
+     "translation": "pago"
+    },
+    {
+     "term": "Traum",
+     "translation": "sonho"
+    },
+    {
+     "term": "gehabt",
+     "translation": "tido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Fuß",
+     "translation": "pé"
+    },
+    {
+     "term": "Gold",
+     "translation": "ouro"
+    },
+    {
+     "term": "Glas",
+     "translation": "copo, vidro"
+    },
+    {
+     "term": "danken",
+     "translation": "agradecer"
+    },
+    {
+     "term": "eure",
+     "translation": "de vocês"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Fuß",
+     "translation": "pé"
+    },
+    {
+     "term": "Gold",
+     "translation": "ouro"
+    },
+    {
+     "term": "Glas",
+     "translation": "copo, vidro"
+    },
+    {
+     "term": "danken",
+     "translation": "agradecer"
+    },
+    {
+     "term": "eure",
+     "translation": "de vocês"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w05-a9-s1",
+   "explanation": "höre = (eu) ouço",
+   "example": {
+    "text": "Ich höre alles.",
+    "translation": "Eu ouço tudo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich höre alles.",
+   "rate": 0.8,
+   "options": [
+    "Você gostaria de gelo?",
+    "Eu ouço tudo.",
+    "Quanto você pagou por isto?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Você gostaria de gelo?” se diz “Möchtest du Eis?”.",
+    "",
+    "“Quanto você pagou por isto?” se diz “Was hast du dafür bezahlt?”."
+   ]
+  },
+  {
+   "id": "de-w05-a9-s2",
+   "explanation": "Möchtest = (você) gostaria",
+   "example": {
+    "text": "Möchtest du Eis?",
+    "translation": "Você gostaria de gelo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você gostaria de gelo?”",
+   "tokens": [
+    "Möchtest",
+    "du",
+    "Eis"
+   ],
+   "answer": "Möchtest du Eis"
+  },
+  {
+   "id": "de-w05-a9-s3",
+   "explanation": "bezahlt = pago",
+   "example": {
+    "text": "Was hast du dafür bezahlt?",
+    "translation": "Quanto você pagou por isto?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Was hast du dafür ___? (Quanto você pagou por isto?)",
+   "answers": [
+    "bezahlt"
+   ]
+  },
+  {
+   "id": "de-w05-a9-s4",
+   "explanation": "Traum = sonho",
+   "example": {
+    "text": "Du bist ein Traum.",
+    "translation": "Você é um sonho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du bist ein Traum.",
+   "rate": 0.8,
+   "options": [
+    "Tudo como antes.",
+    "Você é um sonho.",
+    "Meu pé adormeceu de novo!"
+   ],
+   "answer": 1,
+   "why": [
+    "“Tudo como antes.” se diz “Alles wie gehabt.”.",
+    "",
+    "“Meu pé adormeceu de novo!” se diz “Mein Fuß schläft wieder ein!”."
+   ]
+  },
+  {
+   "id": "de-w05-a9-s5",
+   "explanation": "gehabt = tido",
+   "example": {
+    "text": "Alles wie gehabt.",
+    "translation": "Tudo como antes."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tudo como antes.”",
+   "tokens": [
+    "Alles",
+    "wie",
+    "gehabt"
+   ],
+   "answer": "Alles wie gehabt"
+  },
+  {
+   "id": "de-w05-a9-s6",
+   "explanation": "Fuß = pé",
+   "example": {
+    "text": "Mein Fuß schläft wieder ein!",
+    "translation": "Meu pé adormeceu de novo!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein ___ schläft wieder ein! (Meu pé adormeceu de novo!)",
+   "answers": [
+    "Fuß"
+   ]
+  },
+  {
+   "id": "de-w05-a9-s7",
+   "explanation": "Gold = ouro",
+   "example": {
+    "text": "Sie hat ein Herz aus Gold.",
+    "translation": "Ela tem um coração de ouro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie hat ein Herz aus Gold.",
+   "rate": 0.8,
+   "options": [
+    "Um copo de água, por favor.",
+    "Você não tem que me agradecer.",
+    "Ela tem um coração de ouro."
+   ],
+   "answer": 2,
+   "why": [
+    "“Um copo de água, por favor.” se diz “Ein Glas Wasser, bitte!”.",
+    "“Você não tem que me agradecer.” se diz “Sie brauchen mir nicht zu danken.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w05-a9-s8",
+   "explanation": "Glas = copo, vidro",
+   "example": {
+    "text": "Ein Glas Wasser, bitte!",
+    "translation": "Um copo de água, por favor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Um copo de água, por favor.”",
+   "tokens": [
+    "Ein",
+    "Glas",
+    "Wasser",
+    "bitte"
+   ],
+   "answer": "Ein Glas Wasser bitte"
+  },
+  {
+   "id": "de-w05-a9-s9",
+   "explanation": "danken = agradecer",
+   "example": {
+    "text": "Sie brauchen mir nicht zu danken.",
+    "translation": "Você não tem que me agradecer."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie brauchen mir nicht zu ___. (Você não tem que me agradecer.)",
+   "answers": [
+    "danken"
+   ]
+  },
+  {
+   "id": "de-w05-a9-s10",
+   "explanation": "eure = de vocês",
+   "example": {
+    "text": "Ich mag eure Freunde nicht.",
+    "translation": "Eu não gosto de seus amigos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich mag eure Freunde nicht.",
+   "rate": 0.8,
+   "options": [
+    "Eu ouço tudo.",
+    "Eu não gosto de seus amigos.",
+    "Você gostaria de gelo?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu ouço tudo.” se diz “Ich höre alles.”.",
+    "",
+    "“Você gostaria de gelo?” se diz “Möchtest du Eis?”."
+   ]
+  },
+  {
+   "id": "de-w05-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich höre alles.",
+   "answers": [
+    "Ich höre alles."
+   ],
+   "explanation": "Eu ouço tudo.",
+   "lang": "de",
+   "example": {
+    "text": "Ich höre alles.",
+    "translation": "Eu ouço tudo."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w05-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich höre alles.\nMöchtest du Eis?\nWas hast du dafür bezahlt?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w05-a9-v1",
+   "term": "höre",
+   "translation": "(eu) ouço",
+   "example": "Ich höre alles.",
+   "exampleTranslation": "Eu ouço tudo."
+  },
+  {
+   "id": "de-w05-a9-v2",
+   "term": "Möchtest",
+   "translation": "(você) gostaria",
+   "example": "Möchtest du Eis?",
+   "exampleTranslation": "Você gostaria de gelo?"
+  },
+  {
+   "id": "de-w05-a9-v3",
+   "term": "bezahlt",
+   "translation": "pago",
+   "example": "Was hast du dafür bezahlt?",
+   "exampleTranslation": "Quanto você pagou por isto?"
+  },
+  {
+   "id": "de-w05-a9-v4",
+   "term": "Traum",
+   "translation": "sonho",
+   "example": "Du bist ein Traum.",
+   "exampleTranslation": "Você é um sonho."
+  },
+  {
+   "id": "de-w05-a9-v5",
+   "term": "gehabt",
+   "translation": "tido",
+   "example": "Alles wie gehabt.",
+   "exampleTranslation": "Tudo como antes."
+  },
+  {
+   "id": "de-w05-a9-v6",
+   "term": "Fuß",
+   "translation": "pé",
+   "example": "Mein Fuß schläft wieder ein!",
+   "exampleTranslation": "Meu pé adormeceu de novo!"
+  },
+  {
+   "id": "de-w05-a9-v7",
+   "term": "Gold",
+   "translation": "ouro",
+   "example": "Sie hat ein Herz aus Gold.",
+   "exampleTranslation": "Ela tem um coração de ouro."
+  },
+  {
+   "id": "de-w05-a9-v8",
+   "term": "Glas",
+   "translation": "copo, vidro",
+   "example": "Ein Glas Wasser, bitte!",
+   "exampleTranslation": "Um copo de água, por favor."
+  },
+  {
+   "id": "de-w05-a9-v9",
+   "term": "danken",
+   "translation": "agradecer",
+   "example": "Sie brauchen mir nicht zu danken.",
+   "exampleTranslation": "Você não tem que me agradecer."
+  },
+  {
+   "id": "de-w05-a9-v10",
+   "term": "eure",
+   "translation": "de vocês",
+   "example": "Ich mag eure Freunde nicht.",
+   "exampleTranslation": "Eu não gosto de seus amigos."
+  }
+ ],
+ "sources": [
+  "7798693",
+  "1343494",
+  "2915014",
+  "10082236",
+  "6368149",
+  "862962",
+  "2217668",
+  "639761",
+  "1907365",
+  "5319668"
+ ]
+}

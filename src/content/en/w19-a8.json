@@ -1,0 +1,418 @@
+{
+ "id": "en-w19-a8",
+ "weekId": "en-w19",
+ "language": "en",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "compare",
+     "translation": "comparar"
+    },
+    {
+     "term": "behavior",
+     "translation": "comportamento"
+    },
+    {
+     "term": "mark",
+     "translation": "marca"
+    },
+    {
+     "term": "effect",
+     "translation": "efeito"
+    },
+    {
+     "term": "west",
+     "translation": "oeste"
+    }
+   ]
+  },
+  {
+   "id": "en-w19-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "compare",
+     "translation": "comparar"
+    },
+    {
+     "term": "behavior",
+     "translation": "comportamento"
+    },
+    {
+     "term": "mark",
+     "translation": "marca"
+    },
+    {
+     "term": "effect",
+     "translation": "efeito"
+    },
+    {
+     "term": "west",
+     "translation": "oeste"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "theory",
+     "translation": "teoria"
+    },
+    {
+     "term": "curious",
+     "translation": "curioso"
+    },
+    {
+     "term": "propose",
+     "translation": "propor"
+    },
+    {
+     "term": "justice",
+     "translation": "justiça"
+    },
+    {
+     "term": "independent",
+     "translation": "independente"
+    }
+   ]
+  },
+  {
+   "id": "en-w19-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "theory",
+     "translation": "teoria"
+    },
+    {
+     "term": "curious",
+     "translation": "curioso"
+    },
+    {
+     "term": "propose",
+     "translation": "propor"
+    },
+    {
+     "term": "justice",
+     "translation": "justiça"
+    },
+    {
+     "term": "independent",
+     "translation": "independente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w19-a8-s1",
+   "explanation": "compare = comparar",
+   "example": {
+    "text": "Which animal would you compare me to?",
+    "translation": "A que animal você me compararia?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Which animal would you compare me to?",
+   "rate": 1.05,
+   "options": [
+    "Estou surpreso com o seu comportamento.",
+    "O que esta marca significa?",
+    "A que animal você me compararia?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Estou surpreso com o seu comportamento.” se diz “I'm surprised at your behavior.”.",
+    "“O que esta marca significa?” se diz “What does this mark mean?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w19-a8-s2",
+   "explanation": "behavior = comportamento",
+   "example": {
+    "text": "I'm surprised at your behavior.",
+    "translation": "Estou surpreso com o seu comportamento."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou surpreso com o seu comportamento.”",
+   "tokens": [
+    "I'm",
+    "surprised",
+    "at",
+    "your",
+    "behavior"
+   ],
+   "answer": "I'm surprised at your behavior"
+  },
+  {
+   "id": "en-w19-a8-s3",
+   "explanation": "mark = marca",
+   "example": {
+    "text": "What does this mark mean?",
+    "translation": "O que esta marca significa?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What does this ___ mean? (O que esta marca significa?)",
+   "answers": [
+    "mark"
+   ]
+  },
+  {
+   "id": "en-w19-a8-s4",
+   "explanation": "effect = efeito",
+   "example": {
+    "text": "Every mistake has an effect.",
+    "translation": "Todo erro tem um efeito."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Every mistake has an effect.",
+   "rate": 1.05,
+   "options": [
+    "Ela voltará para o oeste.",
+    "Você tem uma teoria?",
+    "Todo erro tem um efeito."
+   ],
+   "answer": 2,
+   "why": [
+    "“Ela voltará para o oeste.” se diz “She'll go back west.”.",
+    "“Você tem uma teoria?” se diz “Do you have a theory?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w19-a8-s5",
+   "explanation": "west = oeste",
+   "example": {
+    "text": "She'll go back west.",
+    "translation": "Ela voltará para o oeste."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela voltará para o oeste.”",
+   "tokens": [
+    "She'll",
+    "go",
+    "back",
+    "west"
+   ],
+   "answer": "She'll go back west"
+  },
+  {
+   "id": "en-w19-a8-s6",
+   "explanation": "theory = teoria",
+   "example": {
+    "text": "Do you have a theory?",
+    "translation": "Você tem uma teoria?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you have a ___? (Você tem uma teoria?)",
+   "answers": [
+    "theory"
+   ]
+  },
+  {
+   "id": "en-w19-a8-s7",
+   "explanation": "curious = curioso",
+   "example": {
+    "text": "I'm curious about his past.",
+    "translation": "Estou curiosa sobre o passado dele."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm curious about his past.",
+   "rate": 1.05,
+   "options": [
+    "Eu gostaria de propor uma coisa.",
+    "Nossa meta é a justiça.",
+    "Estou curiosa sobre o passado dele."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu gostaria de propor uma coisa.” se diz “I'd like to propose something.”.",
+    "“Nossa meta é a justiça.” se diz “Our goal is justice.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w19-a8-s8",
+   "explanation": "propose = propor",
+   "example": {
+    "text": "I'd like to propose something.",
+    "translation": "Eu gostaria de propor uma coisa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu gostaria de propor uma coisa.”",
+   "tokens": [
+    "I'd",
+    "like",
+    "to",
+    "propose",
+    "something"
+   ],
+   "answer": "I'd like to propose something"
+  },
+  {
+   "id": "en-w19-a8-s9",
+   "explanation": "justice = justiça",
+   "example": {
+    "text": "Our goal is justice.",
+    "translation": "Nossa meta é a justiça."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Our goal is ___. (Nossa meta é a justiça.)",
+   "answers": [
+    "justice"
+   ]
+  },
+  {
+   "id": "en-w19-a8-s10",
+   "explanation": "independent = independente",
+   "example": {
+    "text": "I'm a very independent person.",
+    "translation": "Eu sou uma pessoa muito independente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm a very independent person.",
+   "rate": 1.05,
+   "options": [
+    "Eu sou uma pessoa muito independente.",
+    "A que animal você me compararia?",
+    "Estou surpreso com o seu comportamento."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A que animal você me compararia?” se diz “Which animal would you compare me to?”.",
+    "“Estou surpreso com o seu comportamento.” se diz “I'm surprised at your behavior.”."
+   ]
+  },
+  {
+   "id": "en-w19-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Which animal would you compare me to?",
+   "answers": [
+    "Which animal would you compare me to?"
+   ],
+   "explanation": "A que animal você me compararia?",
+   "lang": "en",
+   "example": {
+    "text": "Which animal would you compare me to?",
+    "translation": "A que animal você me compararia?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w19-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Which animal would you compare me to?\nI'm surprised at your behavior.\nWhat does this mark mean?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w19-a8-v1",
+   "term": "compare",
+   "translation": "comparar",
+   "example": "Which animal would you compare me to?",
+   "exampleTranslation": "A que animal você me compararia?"
+  },
+  {
+   "id": "en-w19-a8-v2",
+   "term": "behavior",
+   "translation": "comportamento",
+   "example": "I'm surprised at your behavior.",
+   "exampleTranslation": "Estou surpreso com o seu comportamento."
+  },
+  {
+   "id": "en-w19-a8-v3",
+   "term": "mark",
+   "translation": "marca",
+   "example": "What does this mark mean?",
+   "exampleTranslation": "O que esta marca significa?"
+  },
+  {
+   "id": "en-w19-a8-v4",
+   "term": "effect",
+   "translation": "efeito",
+   "example": "Every mistake has an effect.",
+   "exampleTranslation": "Todo erro tem um efeito."
+  },
+  {
+   "id": "en-w19-a8-v5",
+   "term": "west",
+   "translation": "oeste",
+   "example": "She'll go back west.",
+   "exampleTranslation": "Ela voltará para o oeste."
+  },
+  {
+   "id": "en-w19-a8-v6",
+   "term": "theory",
+   "translation": "teoria",
+   "example": "Do you have a theory?",
+   "exampleTranslation": "Você tem uma teoria?"
+  },
+  {
+   "id": "en-w19-a8-v7",
+   "term": "curious",
+   "translation": "curioso",
+   "example": "I'm curious about his past.",
+   "exampleTranslation": "Estou curiosa sobre o passado dele."
+  },
+  {
+   "id": "en-w19-a8-v8",
+   "term": "propose",
+   "translation": "propor",
+   "example": "I'd like to propose something.",
+   "exampleTranslation": "Eu gostaria de propor uma coisa."
+  },
+  {
+   "id": "en-w19-a8-v9",
+   "term": "justice",
+   "translation": "justiça",
+   "example": "Our goal is justice.",
+   "exampleTranslation": "Nossa meta é a justiça."
+  },
+  {
+   "id": "en-w19-a8-v10",
+   "term": "independent",
+   "translation": "independente",
+   "example": "I'm a very independent person.",
+   "exampleTranslation": "Eu sou uma pessoa muito independente."
+  }
+ ],
+ "sources": [
+  "10547995",
+  "17982",
+  "60275",
+  "11609788",
+  "12456688",
+  "2547956",
+  "2368433",
+  "8936784",
+  "5754486",
+  "5642782"
+ ]
+}

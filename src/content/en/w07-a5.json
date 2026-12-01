@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w07-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "tonight",
+     "translation": "hoje à noite"
+    },
+    {
+     "term": "free",
+     "translation": "livre"
+    },
+    {
+     "term": "face",
+     "translation": "rosto"
+    },
+    {
+     "term": "platform",
+     "translation": "plataforma"
+    },
+    {
+     "term": "any",
+     "translation": "nenhum, algum"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -185,25 +214,26 @@
   },
   {
    "id": "en-w07-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “médico(a)”?",
-   "options": [
-    "cold",
-    "help",
-    "doctor"
-   ],
-   "answer": 2,
    "explanation": "doctor = médico(a)",
-   "why": [
-    "“cold” quer dizer “com frio”.",
-    "“help” quer dizer “ajudar”.",
-    ""
-   ],
    "example": {
     "text": "You should see a doctor.",
     "translation": "Você deveria ir ao médico."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "doctor",
+   "rate": 0.8,
+   "options": [
+    "com frio",
+    "ajudar",
+    "médico(a)"
+   ],
+   "answer": 2,
+   "why": [
+    "“com frio” se diz “cold”.",
+    "“ajudar” se diz “help”.",
+    ""
+   ]
   },
   {
    "id": "en-w07-a5-d",
@@ -289,6 +319,20 @@
    "translation": "me, mim",
    "example": "Can you help me, please?",
    "exampleTranslation": "Você pode me ajudar, por favor?"
+  },
+  {
+   "id": "en-w07-a5-y1",
+   "term": "hurts",
+   "translation": "dói",
+   "example": "My back hurts.",
+   "exampleTranslation": "Minhas costas doem."
+  },
+  {
+   "id": "en-w07-a5-y2",
+   "term": "see",
+   "translation": "ver",
+   "example": "You should see a doctor.",
+   "exampleTranslation": "Você deveria ir ao médico."
   }
  ]
 }

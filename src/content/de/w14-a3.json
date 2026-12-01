@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w14-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "sagen",
+     "translation": "dizer"
+    },
+    {
+     "term": "wissen",
+     "translation": "saber"
+    },
+    {
+     "term": "aufhören",
+     "translation": "parar"
+    },
+    {
+     "term": "interessiere",
+     "translation": "(me) interesso"
+    },
+    {
+     "term": "ehrlich",
+     "translation": "honesto"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -240,25 +269,26 @@
   },
   {
    "id": "de-w14-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “para que”?",
-   "options": [
-    "wozu",
-    "damit",
-    "um zu"
-   ],
-   "answer": 1,
    "explanation": "damit = para que",
-   "why": [
-    "“wozu” quer dizer “para quê”.",
-    "",
-    "“um zu” quer dizer “para (fazer)”."
-   ],
    "example": {
     "text": "Ich gebe dir Geld, damit du kaufen kannst.",
     "translation": "Te dou dinheiro para que você possa comprar."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "damit",
+   "rate": 0.95,
+   "options": [
+    "para quê",
+    "para que",
+    "para (fazer)"
+   ],
+   "answer": 1,
+   "why": [
+    "“para quê” se diz “wozu”.",
+    "",
+    "“para (fazer)” se diz “um zu”."
+   ]
   },
   {
    "id": "de-w14-a3-d",
@@ -333,6 +363,34 @@
    "translation": "para quê",
    "example": "Wozu brauchst du das?",
    "exampleTranslation": "Para que você precisa disso?"
+  },
+  {
+   "id": "de-w14-a3-y1",
+   "term": "spart",
+   "translation": "(ele) economiza",
+   "example": "Sie spart, um ein Auto zu kaufen.",
+   "exampleTranslation": "Ela economiza para comprar um carro."
+  },
+  {
+   "id": "de-w14-a3-y2",
+   "term": "rufe",
+   "translation": "(eu) ligo",
+   "example": "Ich rufe an, um einen Tisch zu reservieren.",
+   "exampleTranslation": "Estou ligando para reservar uma mesa."
+  },
+  {
+   "id": "de-w14-a3-y3",
+   "term": "studieren",
+   "translation": "estudar (faculdade)",
+   "example": "Um in Berlin zu studieren.",
+   "exampleTranslation": "Para estudar em Berlim."
+  },
+  {
+   "id": "de-w14-a3-y4",
+   "term": "sparst",
+   "translation": "(você) economiza",
+   "example": "Und wozu sparst du?",
+   "exampleTranslation": "E para que economiza?"
   },
   {
    "id": "de-w14-a3-x1",

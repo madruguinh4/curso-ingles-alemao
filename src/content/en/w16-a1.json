@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "en-w16-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "simple",
+     "translation": "simples"
+    },
+    {
+     "term": "manage",
+     "translation": "conseguir, administrar"
+    },
+    {
+     "term": "soft",
+     "translation": "macio"
+    },
+    {
+     "term": "driver",
+     "translation": "motorista"
+    },
+    {
+     "term": "spoon",
+     "translation": "colher"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -87,10 +116,6 @@
      "translation": "mais feliz"
     },
     {
-     "term": "would",
-     "translation": "(faria, seria)"
-    },
-    {
      "term": "wouldn't",
      "translation": "não (faria)"
     },
@@ -115,10 +140,6 @@
      "translation": "mais feliz"
     },
     {
-     "term": "would",
-     "translation": "(faria, seria)"
-    },
-    {
      "term": "wouldn't",
      "translation": "não (faria)"
     },
@@ -129,8 +150,8 @@
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "What would you do if you won?",
-    "translation": "O que você faria se ganhasse?"
+    "text": "I wouldn't say that.",
+    "translation": "Eu não diria isso."
    }
   },
   {
@@ -147,10 +168,6 @@
     {
      "term": "really",
      "translation": "mesmo, de verdade"
-    },
-    {
-     "term": "job",
-     "translation": "emprego"
     },
     {
      "term": "loved",
@@ -175,10 +192,6 @@
     {
      "term": "really",
      "translation": "mesmo, de verdade"
-    },
-    {
-     "term": "job",
-     "translation": "emprego"
     },
     {
      "term": "loved",
@@ -291,25 +304,26 @@
   },
   {
    "id": "en-w16-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “dizer”?",
-   "options": [
-    "happier",
-    "time",
-    "say"
-   ],
-   "answer": 2,
    "explanation": "say = dizer",
-   "why": [
-    "“happier” quer dizer “mais feliz”.",
-    "“time” quer dizer “tempo”.",
-    ""
-   ],
    "example": {
     "text": "I wouldn't say that.",
     "translation": "Eu não diria isso."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "say",
+   "rate": 1.05,
+   "options": [
+    "mais feliz",
+    "tempo",
+    "dizer"
+   ],
+   "answer": 2,
+   "why": [
+    "“mais feliz” se diz “happier”.",
+    "“tempo” se diz “time”.",
+    ""
+   ]
   },
   {
    "id": "en-w16-a1-d",
@@ -381,6 +395,48 @@
    "translation": "mais feliz",
    "example": "She'd be happier if she lived here.",
    "exampleTranslation": "Ela seria mais feliz se morasse aqui."
+  },
+  {
+   "id": "en-w16-a1-y1",
+   "term": "wouldn't",
+   "translation": "não (faria)",
+   "example": "I wouldn't say that.",
+   "exampleTranslation": "Eu não diria isso."
+  },
+  {
+   "id": "en-w16-a1-y2",
+   "term": "she'd",
+   "translation": "ela (faria)",
+   "example": "She'd be happier if she lived here.",
+   "exampleTranslation": "Ela seria mais feliz se morasse aqui."
+  },
+  {
+   "id": "en-w16-a1-y3",
+   "term": "lot",
+   "translation": "(a lot) muito",
+   "example": "What would you do if you won a lot of money?",
+   "exampleTranslation": "O que você faria se ganhasse muito dinheiro?"
+  },
+  {
+   "id": "en-w16-a1-y4",
+   "term": "stop",
+   "translation": "parar",
+   "example": "I'd stop working.",
+   "exampleTranslation": "Eu pararia de trabalhar."
+  },
+  {
+   "id": "en-w16-a1-y5",
+   "term": "really",
+   "translation": "mesmo, de verdade",
+   "example": "Really? I'd keep my job.",
+   "exampleTranslation": "Sério? Eu manteria meu emprego."
+  },
+  {
+   "id": "en-w16-a1-y6",
+   "term": "loved",
+   "translation": "amava, amasse",
+   "example": "If I loved my job, I'd keep it too!",
+   "exampleTranslation": "Se eu amasse meu emprego, também manteria!"
   },
   {
    "id": "en-w16-a1-x1",

@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "en-w11-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Monday",
+     "translation": "segunda-feira"
+    },
+    {
+     "term": "outside",
+     "translation": "do lado de fora"
+    },
+    {
+     "term": "recently",
+     "translation": "recentemente"
+    },
+    {
+     "term": "father",
+     "translation": "pai"
+    },
+    {
+     "term": "had",
+     "translation": "tinha, teve"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -214,25 +243,26 @@
   },
   {
    "id": "en-w11-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “até”?",
-   "options": [
-    "come back",
-    "if",
-    "until"
-   ],
-   "answer": 2,
    "explanation": "until = até",
-   "why": [
-    "“come back” quer dizer “voltar”.",
-    "“if” quer dizer “se”.",
-    ""
-   ],
    "example": {
     "text": "Wait here until I come back.",
     "translation": "Espere aqui até eu voltar."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "until",
+   "rate": 0.95,
+   "options": [
+    "voltar",
+    "se",
+    "até"
+   ],
+   "answer": 2,
+   "why": [
+    "“voltar” se diz “come back”.",
+    "“se” se diz “if”.",
+    ""
+   ]
   },
   {
    "id": "en-w11-a5-d",
@@ -302,6 +332,34 @@
    "id": "en-w11-a5-v6",
    "term": "come back",
    "translation": "voltar",
+   "example": "Wait here until I come back.",
+   "exampleTranslation": "Espere aqui até eu voltar."
+  },
+  {
+   "id": "en-w11-a5-y1",
+   "term": "rains",
+   "translation": "chove",
+   "example": "If it rains, we'll stay home.",
+   "exampleTranslation": "Se chover, ficaremos em casa."
+  },
+  {
+   "id": "en-w11-a5-y2",
+   "term": "we'll",
+   "translation": "nós vamos (futuro)",
+   "example": "If it rains, we'll stay home.",
+   "exampleTranslation": "Se chover, ficaremos em casa."
+  },
+  {
+   "id": "en-w11-a5-y3",
+   "term": "you'll",
+   "translation": "você vai (futuro)",
+   "example": "If you don't hurry, you'll be late.",
+   "exampleTranslation": "Se não se apressar, vai se atrasar."
+  },
+  {
+   "id": "en-w11-a5-y4",
+   "term": "wait",
+   "translation": "esperar",
    "example": "Wait here until I come back.",
    "exampleTranslation": "Espere aqui até eu voltar."
   },

@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w18-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "told",
+     "translation": "contou, disse a"
+    },
+    {
+     "term": "couldn't",
+     "translation": "não podia, não sabia"
+    },
+    {
+     "term": "familiar",
+     "translation": "familiar"
+    },
+    {
+     "term": "roads",
+     "translation": "estradas"
+    },
+    {
+     "term": "offered",
+     "translation": "ofereceu"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -94,16 +123,16 @@
      "translation": "entrevista"
     },
     {
-     "term": "terrible",
-     "translation": "péssimo"
-    },
-    {
      "term": "aunt",
      "translation": "tia"
     },
     {
      "term": "grandmother",
      "translation": "avó"
+    },
+    {
+     "term": "proud",
+     "translation": "orgulhoso"
     }
    ]
   },
@@ -122,16 +151,16 @@
      "translation": "entrevista"
     },
     {
-     "term": "terrible",
-     "translation": "péssimo"
-    },
-    {
      "term": "aunt",
      "translation": "tia"
     },
     {
      "term": "grandmother",
      "translation": "avó"
+    },
+    {
+     "term": "proud",
+     "translation": "orgulhoso"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -186,25 +215,26 @@
   },
   {
    "id": "en-w18-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “perguntar-se”?",
-   "options": [
-    "wonder",
-    "why",
-    "asked"
-   ],
-   "answer": 0,
    "explanation": "wonder = perguntar-se",
-   "why": [
-    "",
-    "“why” quer dizer “por que”.",
-    "“asked” quer dizer “perguntou”."
-   ],
    "example": {
     "text": "I wonder why she left.",
     "translation": "Eu me pergunto por que ela foi embora."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "wonder",
+   "rate": 1.05,
+   "options": [
+    "perguntar-se",
+    "por que",
+    "perguntou"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“por que” se diz “why”.",
+    "“perguntou” se diz “asked”."
+   ]
   },
   {
    "id": "en-w18-a3-d",
@@ -278,25 +308,32 @@
    "exampleTranslation": "Eu me pergunto por que ela foi embora."
   },
   {
-   "id": "en-w18-a3-x1",
-   "term": "terrible",
-   "translation": "péssimo",
-   "example": "My father said it was a terrible idea and advised me to keep my job.",
-   "exampleTranslation": "Meu pai disse que era uma péssima ideia e me aconselhou a manter o emprego."
+   "id": "en-w18-a3-y1",
+   "term": "interview",
+   "translation": "entrevista",
+   "example": "How was the interview?",
+   "exampleTranslation": "Como foi a entrevista?"
   },
   {
-   "id": "en-w18-a3-x2",
+   "id": "en-w18-a3-x1",
    "term": "aunt",
    "translation": "tia",
    "example": "My aunt told me not to listen to them and promised to come every day.",
    "exampleTranslation": "Minha tia me disse para não dar ouvidos a eles e prometeu ir todo dia."
   },
   {
-   "id": "en-w18-a3-x3",
+   "id": "en-w18-a3-x2",
    "term": "grandmother",
    "translation": "avó",
    "example": "Only my grandmother asked me what I really wanted.",
    "exampleTranslation": "Só minha avó me perguntou o que eu realmente queria."
+  },
+  {
+   "id": "en-w18-a3-x3",
+   "term": "proud",
+   "translation": "orgulhoso",
+   "example": "I told her I wanted to be proud of my work.",
+   "exampleTranslation": "Eu disse que queria ter orgulho do meu trabalho."
   }
  ]
 }

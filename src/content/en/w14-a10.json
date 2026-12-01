@@ -1,0 +1,420 @@
+{
+ "id": "en-w14-a10",
+ "weekId": "en-w14",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "attitude",
+     "translation": "atitude"
+    },
+    {
+     "term": "sense",
+     "translation": "sentido"
+    },
+    {
+     "term": "harm",
+     "translation": "mal, dano"
+    },
+    {
+     "term": "pretend",
+     "translation": "fingir"
+    },
+    {
+     "term": "natural",
+     "translation": "natural"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "attitude",
+     "translation": "atitude"
+    },
+    {
+     "term": "sense",
+     "translation": "sentido"
+    },
+    {
+     "term": "harm",
+     "translation": "mal, dano"
+    },
+    {
+     "term": "pretend",
+     "translation": "fingir"
+    },
+    {
+     "term": "natural",
+     "translation": "natural"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "explain",
+     "translation": "explicar"
+    },
+    {
+     "term": "emergency",
+     "translation": "emergência"
+    },
+    {
+     "term": "wedding",
+     "translation": "casamento"
+    },
+    {
+     "term": "wet",
+     "translation": "molhado"
+    },
+    {
+     "term": "unusual",
+     "translation": "incomum"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "explain",
+     "translation": "explicar"
+    },
+    {
+     "term": "emergency",
+     "translation": "emergência"
+    },
+    {
+     "term": "wedding",
+     "translation": "casamento"
+    },
+    {
+     "term": "wet",
+     "translation": "molhado"
+    },
+    {
+     "term": "unusual",
+     "translation": "incomum"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w14-a10-s1",
+   "explanation": "attitude = atitude",
+   "example": {
+    "text": "I don't understand your attitude.",
+    "translation": "Eu não compreendo a sua atitude."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't understand your attitude.",
+   "rate": 0.95,
+   "options": [
+    "Em certo sentido, você tem razão.",
+    "Eu não compreendo a sua atitude.",
+    "Eles não pretendiam fazer nenhum mal."
+   ],
+   "answer": 1,
+   "why": [
+    "“Em certo sentido, você tem razão.” se diz “You're right in a sense.”.",
+    "",
+    "“Eles não pretendiam fazer nenhum mal.” se diz “They didn't mean any harm.”."
+   ]
+  },
+  {
+   "id": "en-w14-a10-s2",
+   "explanation": "sense = sentido",
+   "example": {
+    "text": "You're right in a sense.",
+    "translation": "Em certo sentido, você tem razão."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Em certo sentido, você tem razão.”",
+   "tokens": [
+    "You're",
+    "right",
+    "in",
+    "a",
+    "sense"
+   ],
+   "answer": "You're right in a sense"
+  },
+  {
+   "id": "en-w14-a10-s3",
+   "explanation": "harm = mal, dano",
+   "example": {
+    "text": "They didn't mean any harm.",
+    "translation": "Eles não pretendiam fazer nenhum mal."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "They didn't mean any ___. (Eles não pretendiam fazer nenhum mal.)",
+   "answers": [
+    "harm"
+   ]
+  },
+  {
+   "id": "en-w14-a10-s4",
+   "explanation": "pretend = fingir",
+   "example": {
+    "text": "Just pretend I'm not here.",
+    "translation": "Só finja que eu não estou aqui."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Just pretend I'm not here.",
+   "rate": 0.95,
+   "options": [
+    "É uma frase boa e natural.",
+    "Só finja que eu não estou aqui.",
+    "Como você explica isso?"
+   ],
+   "answer": 1,
+   "why": [
+    "“É uma frase boa e natural.” se diz “It's a good and natural sentence.”.",
+    "",
+    "“Como você explica isso?” se diz “How do you explain this?”."
+   ]
+  },
+  {
+   "id": "en-w14-a10-s5",
+   "explanation": "natural = natural",
+   "example": {
+    "text": "It's a good and natural sentence.",
+    "translation": "É uma frase boa e natural."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É uma frase boa e natural.”",
+   "tokens": [
+    "It's",
+    "a",
+    "good",
+    "and",
+    "natural",
+    "sentence"
+   ],
+   "answer": "It's a good and natural sentence"
+  },
+  {
+   "id": "en-w14-a10-s6",
+   "explanation": "explain = explicar",
+   "example": {
+    "text": "How do you explain this?",
+    "translation": "Como você explica isso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How do you ___ this? (Como você explica isso?)",
+   "answers": [
+    "explain"
+   ]
+  },
+  {
+   "id": "en-w14-a10-s7",
+   "explanation": "emergency = emergência",
+   "example": {
+    "text": "This is an emergency.",
+    "translation": "Esta é uma emergência."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is an emergency.",
+   "rate": 0.95,
+   "options": [
+    "Foi um casamento lindo.",
+    "Meu cabelo ainda está molhado.",
+    "Esta é uma emergência."
+   ],
+   "answer": 2,
+   "why": [
+    "“Foi um casamento lindo.” se diz “It was a beautiful wedding.”.",
+    "“Meu cabelo ainda está molhado.” se diz “My hair is still wet.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w14-a10-s8",
+   "explanation": "wedding = casamento",
+   "example": {
+    "text": "It was a beautiful wedding.",
+    "translation": "Foi um casamento lindo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Foi um casamento lindo.”",
+   "tokens": [
+    "It",
+    "was",
+    "a",
+    "beautiful",
+    "wedding"
+   ],
+   "answer": "It was a beautiful wedding"
+  },
+  {
+   "id": "en-w14-a10-s9",
+   "explanation": "wet = molhado",
+   "example": {
+    "text": "My hair is still wet.",
+    "translation": "Meu cabelo ainda está molhado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My hair is still ___. (Meu cabelo ainda está molhado.)",
+   "answers": [
+    "wet"
+   ]
+  },
+  {
+   "id": "en-w14-a10-s10",
+   "explanation": "unusual = incomum",
+   "example": {
+    "text": "I didn't notice anything unusual.",
+    "translation": "Não notei nada fora do comum."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I didn't notice anything unusual.",
+   "rate": 0.95,
+   "options": [
+    "Eu não compreendo a sua atitude.",
+    "Não notei nada fora do comum.",
+    "Em certo sentido, você tem razão."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu não compreendo a sua atitude.” se diz “I don't understand your attitude.”.",
+    "",
+    "“Em certo sentido, você tem razão.” se diz “You're right in a sense.”."
+   ]
+  },
+  {
+   "id": "en-w14-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I don't understand your attitude.",
+   "answers": [
+    "I don't understand your attitude."
+   ],
+   "explanation": "Eu não compreendo a sua atitude.",
+   "lang": "en",
+   "example": {
+    "text": "I don't understand your attitude.",
+    "translation": "Eu não compreendo a sua atitude."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w14-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I don't understand your attitude.\nYou're right in a sense.\nThey didn't mean any harm.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w14-a10-v1",
+   "term": "attitude",
+   "translation": "atitude",
+   "example": "I don't understand your attitude.",
+   "exampleTranslation": "Eu não compreendo a sua atitude."
+  },
+  {
+   "id": "en-w14-a10-v2",
+   "term": "sense",
+   "translation": "sentido",
+   "example": "You're right in a sense.",
+   "exampleTranslation": "Em certo sentido, você tem razão."
+  },
+  {
+   "id": "en-w14-a10-v3",
+   "term": "harm",
+   "translation": "mal, dano",
+   "example": "They didn't mean any harm.",
+   "exampleTranslation": "Eles não pretendiam fazer nenhum mal."
+  },
+  {
+   "id": "en-w14-a10-v4",
+   "term": "pretend",
+   "translation": "fingir",
+   "example": "Just pretend I'm not here.",
+   "exampleTranslation": "Só finja que eu não estou aqui."
+  },
+  {
+   "id": "en-w14-a10-v5",
+   "term": "natural",
+   "translation": "natural",
+   "example": "It's a good and natural sentence.",
+   "exampleTranslation": "É uma frase boa e natural."
+  },
+  {
+   "id": "en-w14-a10-v6",
+   "term": "explain",
+   "translation": "explicar",
+   "example": "How do you explain this?",
+   "exampleTranslation": "Como você explica isso?"
+  },
+  {
+   "id": "en-w14-a10-v7",
+   "term": "emergency",
+   "translation": "emergência",
+   "example": "This is an emergency.",
+   "exampleTranslation": "Esta é uma emergência."
+  },
+  {
+   "id": "en-w14-a10-v8",
+   "term": "wedding",
+   "translation": "casamento",
+   "example": "It was a beautiful wedding.",
+   "exampleTranslation": "Foi um casamento lindo."
+  },
+  {
+   "id": "en-w14-a10-v9",
+   "term": "wet",
+   "translation": "molhado",
+   "example": "My hair is still wet.",
+   "exampleTranslation": "Meu cabelo ainda está molhado."
+  },
+  {
+   "id": "en-w14-a10-v10",
+   "term": "unusual",
+   "translation": "incomum",
+   "example": "I didn't notice anything unusual.",
+   "exampleTranslation": "Não notei nada fora do comum."
+  }
+ ],
+ "sources": [
+  "2276252",
+  "71012",
+  "2276869",
+  "1860678",
+  "8880304",
+  "1078156",
+  "236828",
+  "2045785",
+  "2871394",
+  "2821271"
+ ]
+}

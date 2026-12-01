@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "en-w12-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "already",
+     "translation": "já"
+    },
+    {
+     "term": "still",
+     "translation": "ainda"
+    },
+    {
+     "term": "earth",
+     "translation": "terra"
+    },
+    {
+     "term": "stay",
+     "translation": "ficar"
+    },
+    {
+     "term": "country",
+     "translation": "país"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -222,25 +251,26 @@
   },
   {
    "id": "en-w12-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “há quanto tempo”?",
-   "options": [
-    "married",
-    "how long",
-    "for"
-   ],
-   "answer": 1,
    "explanation": "how long = há quanto tempo",
-   "why": [
-    "“married” quer dizer “casado”.",
-    "",
-    "“for” quer dizer “por, há (duração)”."
-   ],
    "example": {
     "text": "How long have you known him?",
     "translation": "Há quanto tempo você o conhece?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "how long",
+   "rate": 0.95,
+   "options": [
+    "casado",
+    "há quanto tempo",
+    "por, há (duração)"
+   ],
+   "answer": 1,
+   "why": [
+    "“casado” se diz “married”.",
+    "",
+    "“por, há (duração)” se diz “for”."
+   ]
   },
   {
    "id": "en-w12-a5-d",
@@ -312,6 +342,34 @@
    "translation": "casado",
    "example": "We've been married since 2015.",
    "exampleTranslation": "Somos casados desde 2015."
+  },
+  {
+   "id": "en-w12-a5-y1",
+   "term": "worked",
+   "translation": "trabalhou, trabalhado",
+   "example": "She has worked here since May.",
+   "exampleTranslation": "Ela trabalha aqui desde maio."
+  },
+  {
+   "id": "en-w12-a5-y2",
+   "term": "him",
+   "translation": "ele, o",
+   "example": "How long have you known him?",
+   "exampleTranslation": "Há quanto tempo você o conhece?"
+  },
+  {
+   "id": "en-w12-a5-y3",
+   "term": "we've",
+   "translation": "nós (temos feito)",
+   "example": "We've been married since 2015.",
+   "exampleTranslation": "Somos casados desde 2015."
+  },
+  {
+   "id": "en-w12-a5-y4",
+   "term": "weeks",
+   "translation": "semanas",
+   "example": "I haven't seen her for weeks.",
+   "exampleTranslation": "Não a vejo há semanas."
   },
   {
    "id": "en-w12-a5-x1",

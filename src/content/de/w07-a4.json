@@ -63,14 +63,17 @@
   },
   {
    "id": "de-w07-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Ich kann heute kommen nicht.",
-    "Ich kann heute nicht kommen."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não posso ir hoje.”",
+   "tokens": [
+    "Ich",
+    "kann",
+    "heute",
+    "nicht",
+    "kommen"
    ],
-   "answer": 1,
+   "answer": "Ich kann heute nicht kommen",
    "explanation": "Nicht vem antes da ação final.",
    "example": {
     "text": "Ich kann heute nicht kommen.",
@@ -146,16 +149,17 @@
   },
   {
    "id": "de-w07-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Leider habe ich keine Zeit.”?",
+   "explanation": "Leider suaviza o não.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Leider habe ich keine Zeit.",
+   "rate": 0.8,
    "options": [
     "Você sabe nadar?",
     "Não posso ir hoje.",
     "Infelizmente não tenho tempo."
    ],
    "answer": 2,
-   "explanation": "Leider suaviza o não.",
    "why": [
     "“Você sabe nadar?” se diz “Kannst du schwimmen?”.",
     "“Não posso ir hoje.” se diz “Ich kann heute nicht kommen.”.",
@@ -217,11 +221,11 @@
    }
   },
   {
-   "id": "de-w07-a4-t",
+   "id": "de-w07-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Não posso ir hoje.",
-   "instruction": "Escreva em alemão. Use: nicht",
+   "prompt": "Ich kann heute kommen nicht.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Ich kann heute nicht kommen."
    ],
@@ -233,6 +237,25 @@
    "more": {
     "text": "Leider nicht.",
     "translation": "Infelizmente não."
+   }
+  },
+  {
+   "id": "de-w07-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Vamos ao cinema!",
+   "instruction": "Escreva em alemão. Use: Gehen",
+   "answers": [
+    "Gehen wir ins Kino!"
+   ],
+   "explanation": "Convite: verbo antes de wir.",
+   "example": {
+    "text": "Gehen wir ins Kino!",
+    "translation": "Vamos ao cinema!"
+   },
+   "more": {
+    "text": "Ja, gern! Gehen wir ins Kino!",
+    "translation": "Sim, com prazer! Vamos ao cinema!"
    }
   },
   {

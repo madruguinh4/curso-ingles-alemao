@@ -67,14 +67,18 @@
   },
   {
    "id": "en-w19-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "despite of the rain",
-    "despite the rain"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Saímos apesar da chuva.”",
+   "tokens": [
+    "We",
+    "went",
+    "out",
+    "despite",
+    "the",
+    "rain"
    ],
-   "answer": 1,
+   "answer": "We went out despite the rain",
    "explanation": "Despite + coisa, sem of.",
    "example": {
     "text": "We went out despite the rain.",
@@ -147,16 +151,17 @@
   },
   {
    "id": "en-w19-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “It was full, so we left.”?",
+   "explanation": "So + resultado.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "It was full, so we left.",
+   "rate": 1.05,
    "options": [
     "Embora fosse tarde, saímos.",
     "Saímos apesar da chuva.",
     "Estava cheio, então saímos."
    ],
    "answer": 2,
-   "explanation": "So + resultado.",
    "why": [
     "“Embora fosse tarde, saímos.” se diz “Although it was late, we went out.”.",
     "“Saímos apesar da chuva.” se diz “We went out despite the rain.”.",
@@ -222,18 +227,39 @@
    }
   },
   {
-   "id": "en-w19-a4-t",
+   "id": "en-w19-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Saímos apesar da chuva.",
-   "instruction": "Escreva em inglês. Use: despite",
+   "prompt": "despite of the rain",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "despite the rain",
     "We went out despite the rain."
    ],
    "explanation": "Despite + coisa, sem of.",
    "example": {
     "text": "We went out despite the rain.",
     "translation": "Saímos apesar da chuva."
+   }
+  },
+  {
+   "id": "en-w19-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "É barato. Porém, é longe.",
+   "instruction": "Escreva em inglês. Use: However",
+   "answers": [
+    "It's cheap. However, it's far.",
+    "It is cheap. However, it's far."
+   ],
+   "explanation": "However começa frase nova e leva vírgula.",
+   "example": {
+    "text": "It's cheap. However, it's far.",
+    "translation": "É barato. Porém, é longe."
+   },
+   "more": {
+    "text": "Yes, so I need a car. However, it's cheap.",
+    "translation": "É, então preciso de carro. Porém, é barato."
    }
   },
   {

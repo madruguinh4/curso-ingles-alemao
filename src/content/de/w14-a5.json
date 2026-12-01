@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w14-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Geld",
+     "translation": "dinheiro"
+    },
+    {
+     "term": "spart",
+     "translation": "(ele) economiza"
+    },
+    {
+     "term": "schuldig",
+     "translation": "culpado"
+    },
+    {
+     "term": "fotografieren",
+     "translation": "fotografar"
+    },
+    {
+     "term": "dauert",
+     "translation": "dura"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -42,10 +71,6 @@
     {
      "term": "reparieren",
      "translation": "consertar"
-    },
-    {
-     "term": "das Frühstück, die Frühstücke",
-     "translation": "café da manhã"
     }
    ]
   },
@@ -70,10 +95,6 @@
     {
      "term": "reparieren",
      "translation": "consertar"
-    },
-    {
-     "term": "das Frühstück",
-     "translation": "café da manhã"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -85,6 +106,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "das Frühstück, die Frühstücke",
+     "translation": "café da manhã"
+    },
     {
      "term": "sich beschweren",
      "translation": "reclamar"
@@ -100,10 +125,6 @@
     {
      "term": "könnten",
      "translation": "poderiam"
-    },
-    {
-     "term": "inklusive",
-     "translation": "incluído"
     }
    ]
   },
@@ -114,6 +135,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "das Frühstück",
+     "translation": "café da manhã"
+    },
+    {
      "term": "sich beschweren",
      "translation": "reclamar"
     },
@@ -128,10 +153,6 @@
     {
      "term": "könnten",
      "translation": "poderiam"
-    },
-    {
-     "term": "inklusive",
-     "translation": "incluído"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -144,8 +165,8 @@
    "type": "words",
    "items": [
     {
-     "term": "möchte",
-     "translation": "gostaria"
+     "term": "inklusive",
+     "translation": "incluído"
     },
     {
      "term": "wusste",
@@ -172,8 +193,8 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "möchte",
-     "translation": "gostaria"
+     "term": "inklusive",
+     "translation": "incluído"
     },
     {
      "term": "wusste",
@@ -194,8 +215,8 @@
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "Ich möchte mich beschweren.",
-    "translation": "Quero fazer uma reclamação."
+    "text": "Das Frühstück ist nicht inklusive.",
+    "translation": "O café da manhã não está incluído."
    }
   },
   {
@@ -244,25 +265,26 @@
   },
   {
    "id": "de-w14-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “café da manhã”?",
-   "options": [
-    "das Frühstück",
-    "sich beschweren",
-    "die Heizung"
-   ],
-   "answer": 0,
    "explanation": "das Frühstück = café da manhã",
-   "why": [
-    "",
-    "“sich beschweren” quer dizer “reclamar”.",
-    "“die Heizung” quer dizer “aquecimento”."
-   ],
    "example": {
     "text": "Das Frühstück ist nicht inklusive.",
     "translation": "O café da manhã não está incluído."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "das Frühstück",
+   "rate": 0.95,
+   "options": [
+    "café da manhã",
+    "reclamar",
+    "aquecimento"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“reclamar” se diz “sich beschweren”.",
+    "“aquecimento” se diz “die Heizung”."
+   ]
   },
   {
    "id": "de-w14-a5-d",
@@ -340,6 +362,34 @@
    "translation": "reclamar",
    "example": "Ich möchte mich beschweren.",
    "exampleTranslation": "Quero fazer uma reclamação."
+  },
+  {
+   "id": "de-w14-a5-y1",
+   "term": "funktioniert",
+   "translation": "funciona",
+   "example": "Die Heizung funktioniert nicht.",
+   "exampleTranslation": "O aquecimento não funciona."
+  },
+  {
+   "id": "de-w14-a5-y2",
+   "term": "hätte",
+   "translation": "(eu, ele) teria",
+   "example": "Ich hätte gern ein anderes Zimmer.",
+   "exampleTranslation": "Eu gostaria de outro quarto."
+  },
+  {
+   "id": "de-w14-a5-y3",
+   "term": "könnten",
+   "translation": "poderiam",
+   "example": "Könnten Sie das reparieren?",
+   "exampleTranslation": "O senhor poderia consertar isso?"
+  },
+  {
+   "id": "de-w14-a5-y4",
+   "term": "inklusive",
+   "translation": "incluído",
+   "example": "Das Frühstück ist nicht inklusive.",
+   "exampleTranslation": "O café da manhã não está incluído."
   },
   {
    "id": "de-w14-a5-x1",

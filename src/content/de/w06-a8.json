@@ -1,0 +1,461 @@
+{
+ "id": "de-w06-a8",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Abendessen",
+     "translation": "jantar"
+    },
+    {
+     "term": "Flasche",
+     "translation": "garrafa"
+    },
+    {
+     "term": "Rose",
+     "translation": "rosa"
+    },
+    {
+     "term": "Solange",
+     "translation": "enquanto"
+    },
+    {
+     "term": "Freunden",
+     "translation": "amigos (depois de mit, von)"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Abendessen",
+     "translation": "jantar"
+    },
+    {
+     "term": "Flasche",
+     "translation": "garrafa"
+    },
+    {
+     "term": "Rose",
+     "translation": "rosa"
+    },
+    {
+     "term": "Solange",
+     "translation": "enquanto"
+    },
+    {
+     "term": "Freunden",
+     "translation": "amigos (depois de mit, von)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "schwarze",
+     "translation": "preta"
+    },
+    {
+     "term": "Beweis",
+     "translation": "prova"
+    },
+    {
+     "term": "Held",
+     "translation": "herói"
+    },
+    {
+     "term": "getrunken",
+     "translation": "bebido"
+    },
+    {
+     "term": "weiße",
+     "translation": "branca"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "schwarze",
+     "translation": "preta"
+    },
+    {
+     "term": "Beweis",
+     "translation": "prova"
+    },
+    {
+     "term": "Held",
+     "translation": "herói"
+    },
+    {
+     "term": "getrunken",
+     "translation": "bebido"
+    },
+    {
+     "term": "weiße",
+     "translation": "branca"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w06-a8-s1",
+   "explanation": "Abendessen = jantar",
+   "example": {
+    "text": "Wir gehen nach dem Abendessen.",
+    "translation": "Caminhamos depois do jantar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir gehen nach dem Abendessen.",
+   "rate": 0.8,
+   "options": [
+    "Uma garrafa de água, por favor.",
+    "Caminhamos depois do jantar.",
+    "Ela tem uma rosa nos cabelos."
+   ],
+   "answer": 1,
+   "why": [
+    "“Uma garrafa de água, por favor.” se diz “Eine Flasche Wasser bitte.”.",
+    "",
+    "“Ela tem uma rosa nos cabelos.” se diz “Sie hat eine Rose im Haar.”."
+   ]
+  },
+  {
+   "id": "de-w06-a8-s2",
+   "explanation": "Flasche = garrafa",
+   "example": {
+    "text": "Eine Flasche Wasser bitte.",
+    "translation": "Uma garrafa de água, por favor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Uma garrafa de água, por favor.”",
+   "tokens": [
+    "Eine",
+    "Flasche",
+    "Wasser",
+    "bitte"
+   ],
+   "answer": "Eine Flasche Wasser bitte"
+  },
+  {
+   "id": "de-w06-a8-s3",
+   "explanation": "Rose = rosa",
+   "example": {
+    "text": "Sie hat eine Rose im Haar.",
+    "translation": "Ela tem uma rosa nos cabelos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie hat eine ___ im Haar. (Ela tem uma rosa nos cabelos.)",
+   "answers": [
+    "Rose"
+   ]
+  },
+  {
+   "id": "de-w06-a8-s4",
+   "explanation": "Solange = enquanto",
+   "example": {
+    "text": "Solange wir leben, müssen wir arbeiten.",
+    "translation": "Enquanto estamos vivos, temos de trabalhar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Solange wir leben, müssen wir arbeiten.",
+   "rate": 0.8,
+   "options": [
+    "Estamos entre amigos.",
+    "Enquanto estamos vivos, temos de trabalhar.",
+    "Tenho um gato preto."
+   ],
+   "answer": 1,
+   "why": [
+    "“Estamos entre amigos.” se diz “Wir sind unter Freunden.”.",
+    "",
+    "“Tenho um gato preto.” se diz “Ich habe eine schwarze Katze.”."
+   ]
+  },
+  {
+   "id": "de-w06-a8-s5",
+   "explanation": "Freunden = amigos (depois de mit, von)",
+   "example": {
+    "text": "Wir sind unter Freunden.",
+    "translation": "Estamos entre amigos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estamos entre amigos.”",
+   "tokens": [
+    "Wir",
+    "sind",
+    "unter",
+    "Freunden"
+   ],
+   "answer": "Wir sind unter Freunden"
+  },
+  {
+   "id": "de-w06-a8-s6",
+   "explanation": "schwarze = preta",
+   "example": {
+    "text": "Ich habe eine schwarze Katze.",
+    "translation": "Tenho um gato preto."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe eine ___ Katze. (Tenho um gato preto.)",
+   "answers": [
+    "schwarze"
+   ]
+  },
+  {
+   "id": "de-w06-a8-s7",
+   "explanation": "Beweis = prova",
+   "example": {
+    "text": "Beweis es mir.",
+    "translation": "Prove-o para mim."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Beweis es mir.",
+   "rate": 0.8,
+   "options": [
+    "Eu sou um herói.",
+    "Você bebeu muita água.",
+    "Prove-o para mim."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu sou um herói.” se diz “Ich bin ein Held.”.",
+    "“Você bebeu muita água.” se diz “Du hast viel Wasser getrunken.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w06-a8-s8",
+   "explanation": "Held = herói",
+   "example": {
+    "text": "Ich bin ein Held.",
+    "translation": "Eu sou um herói."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sou um herói.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "ein",
+    "Held"
+   ],
+   "answer": "Ich bin ein Held"
+  },
+  {
+   "id": "de-w06-a8-s9",
+   "explanation": "getrunken = bebido",
+   "example": {
+    "text": "Du hast viel Wasser getrunken.",
+    "translation": "Você bebeu muita água."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du hast viel Wasser ___. (Você bebeu muita água.)",
+   "answers": [
+    "getrunken"
+   ]
+  },
+  {
+   "id": "de-w06-a8-s10",
+   "explanation": "weiße = branca",
+   "example": {
+    "text": "Sie hat eine weiße Katze.",
+    "translation": "Ela tem um gato branco."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie hat eine weiße Katze.",
+   "rate": 0.8,
+   "options": [
+    "Caminhamos depois do jantar.",
+    "Uma garrafa de água, por favor.",
+    "Ela tem um gato branco."
+   ],
+   "answer": 2,
+   "why": [
+    "“Caminhamos depois do jantar.” se diz “Wir gehen nach dem Abendessen.”.",
+    "“Uma garrafa de água, por favor.” se diz “Eine Flasche Wasser bitte.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w06-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wir gehen nach dem Abendessen.",
+   "answers": [
+    "Wir gehen nach dem Abendessen."
+   ],
+   "explanation": "Caminhamos depois do jantar.",
+   "lang": "de",
+   "example": {
+    "text": "Wir gehen nach dem Abendessen.",
+    "translation": "Caminhamos depois do jantar."
+   }
+  },
+  {
+   "id": "de-w06-a8-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Mann",
+   "line": {
+    "text": "Entschuldigung, wo ist der Bahnhof?",
+    "translation": "Com licença, onde fica a estação?"
+   },
+   "options": [
+    {
+     "text": "Gehen Sie geradeaus und dann nach links.",
+     "translation": "Siga em frente e depois à esquerda.",
+     "ok": true,
+     "reply": {
+      "text": "Danke sehr!",
+      "translation": "Muito obrigado!"
+     }
+    },
+    {
+     "text": "Der Bahnhof ist neben dem Park.",
+     "translation": "A estação fica ao lado do parque.",
+     "ok": true,
+     "reply": {
+      "text": "Ist es weit?",
+      "translation": "É longe?"
+     }
+    },
+    {
+     "text": "Eine Fahrkarte nach Berlin, bitte.",
+     "translation": "Uma passagem para Berlim, por favor.",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "Ele está pedindo informação. Essa frase serve para comprar passagem."
+    }
+   ],
+   "example": {
+    "text": "Gehen Sie geradeaus und dann nach links.",
+    "translation": "Siga em frente e depois à esquerda."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w06-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Wir gehen nach dem Abendessen.\nEine Flasche Wasser bitte.\nSie hat eine Rose im Haar.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w06-a8-v1",
+   "term": "Abendessen",
+   "translation": "jantar",
+   "example": "Wir gehen nach dem Abendessen.",
+   "exampleTranslation": "Caminhamos depois do jantar."
+  },
+  {
+   "id": "de-w06-a8-v2",
+   "term": "Flasche",
+   "translation": "garrafa",
+   "example": "Eine Flasche Wasser bitte.",
+   "exampleTranslation": "Uma garrafa de água, por favor."
+  },
+  {
+   "id": "de-w06-a8-v3",
+   "term": "Rose",
+   "translation": "rosa",
+   "example": "Sie hat eine Rose im Haar.",
+   "exampleTranslation": "Ela tem uma rosa nos cabelos."
+  },
+  {
+   "id": "de-w06-a8-v4",
+   "term": "Solange",
+   "translation": "enquanto",
+   "example": "Solange wir leben, müssen wir arbeiten.",
+   "exampleTranslation": "Enquanto estamos vivos, temos de trabalhar."
+  },
+  {
+   "id": "de-w06-a8-v5",
+   "term": "Freunden",
+   "translation": "amigos (depois de mit, von)",
+   "example": "Wir sind unter Freunden.",
+   "exampleTranslation": "Estamos entre amigos."
+  },
+  {
+   "id": "de-w06-a8-v6",
+   "term": "schwarze",
+   "translation": "preta",
+   "example": "Ich habe eine schwarze Katze.",
+   "exampleTranslation": "Tenho um gato preto."
+  },
+  {
+   "id": "de-w06-a8-v7",
+   "term": "Beweis",
+   "translation": "prova",
+   "example": "Beweis es mir.",
+   "exampleTranslation": "Prove-o para mim."
+  },
+  {
+   "id": "de-w06-a8-v8",
+   "term": "Held",
+   "translation": "herói",
+   "example": "Ich bin ein Held.",
+   "exampleTranslation": "Eu sou um herói."
+  },
+  {
+   "id": "de-w06-a8-v9",
+   "term": "getrunken",
+   "translation": "bebido",
+   "example": "Du hast viel Wasser getrunken.",
+   "exampleTranslation": "Você bebeu muita água."
+  },
+  {
+   "id": "de-w06-a8-v10",
+   "term": "weiße",
+   "translation": "branca",
+   "example": "Sie hat eine weiße Katze.",
+   "exampleTranslation": "Ela tem um gato branco."
+  }
+ ],
+ "sources": [
+  "9018778",
+  "2812082",
+  "11956604",
+  "379075",
+  "7413675",
+  "6942215",
+  "1743344",
+  "360810",
+  "12584145",
+  "1037499"
+ ]
+}

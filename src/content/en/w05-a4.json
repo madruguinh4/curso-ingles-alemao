@@ -38,13 +38,19 @@
    "id": "en-w05-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “There is some bread.”?",
    "options": [
-    "There is some bread.",
-    "Have some bread."
+    "Tem um pouco de pão.",
+    "Tem três ovos.",
+    "Não temos arroz nenhum."
    ],
    "answer": 0,
    "explanation": "Tem (um só) = there is.",
+   "why": [
+    "",
+    "“Tem três ovos.” se diz “There are three eggs.”.",
+    "“Não temos arroz nenhum.” se diz “We don't have any rice.”."
+   ],
    "example": {
     "text": "There is some bread.",
     "translation": "Tem um pouco de pão."
@@ -148,16 +154,17 @@
   },
   {
    "id": "en-w05-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “How much sugar do you want?”?",
+   "explanation": "Não dá para contar? How much.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "How much sugar do you want?",
+   "rate": 0.8,
    "options": [
     "Quanto açúcar você quer?",
     "Tem um pouco de pão.",
     "Tem três ovos."
    ],
    "answer": 0,
-   "explanation": "Não dá para contar? How much.",
    "why": [
     "",
     "“Tem um pouco de pão.” se diz “There is some bread.”.",
@@ -212,6 +219,25 @@
    "example": {
     "text": "How much sugar do you want?",
     "translation": "Quanto açúcar você quer?"
+   }
+  },
+  {
+   "id": "en-w05-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Have some bread.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "There is some bread."
+   ],
+   "explanation": "Tem (um só) = there is.",
+   "example": {
+    "text": "There is some bread.",
+    "translation": "Tem um pouco de pão."
+   },
+   "more": {
+    "text": "The class is at nine.",
+    "translation": "A aula é às nove."
    }
   },
   {

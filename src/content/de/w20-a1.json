@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "de-w20-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Farbe",
+     "translation": "cor"
+    },
+    {
+     "term": "Bibliothek",
+     "translation": "biblioteca"
+    },
+    {
+     "term": "Fisch",
+     "translation": "peixe"
+    },
+    {
+     "term": "stolz",
+     "translation": "orgulhoso"
+    },
+    {
+     "term": "erreicht",
+     "translation": "alcançado"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -292,25 +321,26 @@
   },
   {
    "id": "de-w20-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “currículo”?",
-   "options": [
-    "mit freundlichen Grüßen",
-    "der Lebenslauf",
-    "sehr geehrte"
-   ],
-   "answer": 1,
    "explanation": "der Lebenslauf = currículo",
-   "why": [
-    "“mit freundlichen Grüßen” quer dizer “atenciosamente”.",
-    "",
-    "“sehr geehrte” quer dizer “prezada”."
-   ],
    "example": {
     "text": "Im Anhang finden Sie meinen Lebenslauf.",
     "translation": "Em anexo segue meu currículo."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "der Lebenslauf",
+   "rate": 1.05,
+   "options": [
+    "atenciosamente",
+    "currículo",
+    "prezada"
+   ],
+   "answer": 1,
+   "why": [
+    "“atenciosamente” se diz “mit freundlichen Grüßen”.",
+    "",
+    "“prezada” se diz “sehr geehrte”."
+   ]
   },
   {
    "id": "de-w20-a1-d",
@@ -395,6 +425,48 @@
    "translation": "atenciosamente",
    "example": "Mit freundlichen Grüßen",
    "exampleTranslation": "Atenciosamente"
+  },
+  {
+   "id": "de-w20-a1-y1",
+   "term": "freuen",
+   "translation": "alegrar",
+   "example": "Ich würde mich über eine Antwort freuen.",
+   "exampleTranslation": "Eu ficaria feliz com uma resposta."
+  },
+  {
+   "id": "de-w20-a1-y2",
+   "term": "finden",
+   "translation": "achar, encontrar",
+   "example": "Im Anhang finden Sie meinen Lebenslauf.",
+   "exampleTranslation": "Em anexo segue meu currículo."
+  },
+  {
+   "id": "de-w20-a1-y3",
+   "term": "beginne",
+   "translation": "(eu) começo",
+   "example": "Wie beginne ich eine formelle E-Mail?",
+   "exampleTranslation": "Como começo um e-mail formal?"
+  },
+  {
+   "id": "de-w20-a1-y4",
+   "term": "formelle",
+   "translation": "formal",
+   "example": "Wie beginne ich eine formelle E-Mail?",
+   "exampleTranslation": "Como começo um e-mail formal?"
+  },
+  {
+   "id": "de-w20-a1-y5",
+   "term": "E-Mail",
+   "translation": "e-mail",
+   "example": "Wie beginne ich eine formelle E-Mail?",
+   "exampleTranslation": "Como começo um e-mail formal?"
+  },
+  {
+   "id": "de-w20-a1-y6",
+   "term": "beende",
+   "translation": "(eu) termino",
+   "example": "Und wie beende ich sie?",
+   "exampleTranslation": "E como termino?"
   },
   {
    "id": "de-w20-a1-x2",

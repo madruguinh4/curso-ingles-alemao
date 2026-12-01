@@ -1,0 +1,382 @@
+{
+ "id": "de-w11-a8",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "verkaufen",
+     "translation": "vender"
+    },
+    {
+     "term": "gewinnen",
+     "translation": "ganhar"
+    },
+    {
+     "term": "Worte",
+     "translation": "palavras"
+    },
+    {
+     "term": "Hochzeit",
+     "translation": "casamento"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "verkaufen",
+     "translation": "vender"
+    },
+    {
+     "term": "gewinnen",
+     "translation": "ganhar"
+    },
+    {
+     "term": "Worte",
+     "translation": "palavras"
+    },
+    {
+     "term": "Hochzeit",
+     "translation": "casamento"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "heiß",
+     "translation": "quente"
+    },
+    {
+     "term": "dauert",
+     "translation": "dura"
+    },
+    {
+     "term": "wütend",
+     "translation": "furioso"
+    },
+    {
+     "term": "Freude",
+     "translation": "alegria"
+    },
+    {
+     "term": "ihrem",
+     "translation": "dela (depois de mit, in)"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "heiß",
+     "translation": "quente"
+    },
+    {
+     "term": "dauert",
+     "translation": "dura"
+    },
+    {
+     "term": "wütend",
+     "translation": "furioso"
+    },
+    {
+     "term": "Freude",
+     "translation": "alegria"
+    },
+    {
+     "term": "ihrem",
+     "translation": "dela (depois de mit, in)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w11-a8-s1",
+   "explanation": "verkaufen = vender",
+   "example": {
+    "text": "Ich werde mein Auto verkaufen.",
+    "translation": "Vou vender o meu carro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich werde mein Auto verkaufen.",
+   "rate": 0.95,
+   "options": [
+    "Você acha que vamos vencer?",
+    "Vou vender o meu carro.",
+    "Não encontro as palavras."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você acha que vamos vencer?” se diz “Glauben Sie, dass wir gewinnen?”.",
+    "",
+    "“Não encontro as palavras.” se diz “Ich finde keine Worte.”."
+   ]
+  },
+  {
+   "id": "de-w11-a8-s2",
+   "explanation": "gewinnen = ganhar",
+   "example": {
+    "text": "Glauben Sie, dass wir gewinnen?",
+    "translation": "Você acha que vamos vencer?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você acha que vamos vencer?”",
+   "tokens": [
+    "Glauben",
+    "Sie",
+    "dass",
+    "wir",
+    "gewinnen"
+   ],
+   "answer": "Glauben Sie dass wir gewinnen"
+  },
+  {
+   "id": "de-w11-a8-s3",
+   "explanation": "Worte = palavras",
+   "example": {
+    "text": "Ich finde keine Worte.",
+    "translation": "Não encontro as palavras."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich finde keine ___. (Não encontro as palavras.)",
+   "answers": [
+    "Worte"
+   ]
+  },
+  {
+   "id": "de-w11-a8-s4",
+   "explanation": "Hochzeit = casamento",
+   "example": {
+    "text": "Warum bist du nicht zu meiner Hochzeit gekommen?",
+    "translation": "Por que você não veio ao meu casamento?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Warum bist du nicht zu meiner Hochzeit gekommen?",
+   "rate": 0.95,
+   "options": [
+    "Será que amanhã vai fazer calor de novo?",
+    "Não sei quanto tempo mais vai demorar.",
+    "Por que você não veio ao meu casamento?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Será que amanhã vai fazer calor de novo?” se diz “Wird es morgen wieder heiß werden?”.",
+    "“Não sei quanto tempo mais vai demorar.” se diz “Ich weiß nicht, wie lange es noch dauert.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w11-a8-s5",
+   "explanation": "heiß = quente",
+   "example": {
+    "text": "Wird es morgen wieder heiß werden?",
+    "translation": "Será que amanhã vai fazer calor de novo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Será que amanhã vai fazer calor de novo?”",
+   "tokens": [
+    "Wird",
+    "es",
+    "morgen",
+    "wieder",
+    "heiß",
+    "werden"
+   ],
+   "answer": "Wird es morgen wieder heiß werden"
+  },
+  {
+   "id": "de-w11-a8-s6",
+   "explanation": "dauert = dura",
+   "example": {
+    "text": "Ich weiß nicht, wie lange es noch dauert.",
+    "translation": "Não sei quanto tempo mais vai demorar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich weiß nicht, wie lange es noch ___. (Não sei quanto tempo mais vai demorar.)",
+   "answers": [
+    "dauert"
+   ]
+  },
+  {
+   "id": "de-w11-a8-s7",
+   "explanation": "wütend = furioso",
+   "example": {
+    "text": "Ich weiß, wie wütend du bist.",
+    "translation": "Sei o quão furioso você está."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich weiß, wie wütend du bist.",
+   "rate": 0.95,
+   "options": [
+    "Estou cheio de alegria.",
+    "Ele está falando com o pai dela.",
+    "Sei o quão furioso você está."
+   ],
+   "answer": 2,
+   "why": [
+    "“Estou cheio de alegria.” se diz “Ich bin außer mir vor Freude.”.",
+    "“Ele está falando com o pai dela.” se diz “Er spricht mit ihrem Vater.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w11-a8-s8",
+   "explanation": "Freude = alegria",
+   "example": {
+    "text": "Ich bin außer mir vor Freude.",
+    "translation": "Estou cheio de alegria."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou cheio de alegria.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "außer",
+    "mir",
+    "vor",
+    "Freude"
+   ],
+   "answer": "Ich bin außer mir vor Freude"
+  },
+  {
+   "id": "de-w11-a8-s9",
+   "explanation": "ihrem = dela (depois de mit, in)",
+   "example": {
+    "text": "Er spricht mit ihrem Vater.",
+    "translation": "Ele está falando com o pai dela."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er spricht mit ___ Vater. (Ele está falando com o pai dela.)",
+   "answers": [
+    "ihrem"
+   ]
+  },
+  {
+   "id": "de-w11-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich werde mein Auto verkaufen.",
+   "answers": [
+    "Ich werde mein Auto verkaufen."
+   ],
+   "explanation": "Vou vender o meu carro.",
+   "lang": "de",
+   "example": {
+    "text": "Ich werde mein Auto verkaufen.",
+    "translation": "Vou vender o meu carro."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w11-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich werde mein Auto verkaufen.\nGlauben Sie, dass wir gewinnen?\nIch finde keine Worte.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w11-a8-v1",
+   "term": "verkaufen",
+   "translation": "vender",
+   "example": "Ich werde mein Auto verkaufen.",
+   "exampleTranslation": "Vou vender o meu carro."
+  },
+  {
+   "id": "de-w11-a8-v2",
+   "term": "gewinnen",
+   "translation": "ganhar",
+   "example": "Glauben Sie, dass wir gewinnen?",
+   "exampleTranslation": "Você acha que vamos vencer?"
+  },
+  {
+   "id": "de-w11-a8-v3",
+   "term": "Worte",
+   "translation": "palavras",
+   "example": "Ich finde keine Worte.",
+   "exampleTranslation": "Não encontro as palavras."
+  },
+  {
+   "id": "de-w11-a8-v4",
+   "term": "Hochzeit",
+   "translation": "casamento",
+   "example": "Warum bist du nicht zu meiner Hochzeit gekommen?",
+   "exampleTranslation": "Por que você não veio ao meu casamento?"
+  },
+  {
+   "id": "de-w11-a8-v5",
+   "term": "heiß",
+   "translation": "quente",
+   "example": "Wird es morgen wieder heiß werden?",
+   "exampleTranslation": "Será que amanhã vai fazer calor de novo?"
+  },
+  {
+   "id": "de-w11-a8-v6",
+   "term": "dauert",
+   "translation": "dura",
+   "example": "Ich weiß nicht, wie lange es noch dauert.",
+   "exampleTranslation": "Não sei quanto tempo mais vai demorar."
+  },
+  {
+   "id": "de-w11-a8-v7",
+   "term": "wütend",
+   "translation": "furioso",
+   "example": "Ich weiß, wie wütend du bist.",
+   "exampleTranslation": "Sei o quão furioso você está."
+  },
+  {
+   "id": "de-w11-a8-v8",
+   "term": "Freude",
+   "translation": "alegria",
+   "example": "Ich bin außer mir vor Freude.",
+   "exampleTranslation": "Estou cheio de alegria."
+  },
+  {
+   "id": "de-w11-a8-v9",
+   "term": "ihrem",
+   "translation": "dela (depois de mit, in)",
+   "example": "Er spricht mit ihrem Vater.",
+   "exampleTranslation": "Ele está falando com o pai dela."
+  }
+ ],
+ "sources": [
+  "6563946",
+  "4049348",
+  "87",
+  "10987609",
+  "641594",
+  "12884564",
+  "2654066",
+  "617",
+  "6313350"
+ ]
+}

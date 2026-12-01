@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w09-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "goal",
+     "translation": "meta, gol"
+    },
+    {
+     "term": "personal",
+     "translation": "pessoal"
+    },
+    {
+     "term": "hide",
+     "translation": "esconder"
+    },
+    {
+     "term": "all",
+     "translation": "todo, tudo"
+    },
+    {
+     "term": "mail",
+     "translation": "correio"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -92,10 +121,6 @@
     {
      "term": "days",
      "translation": "dias"
-    },
-    {
-     "term": "last",
-     "translation": "último, passado"
     }
    ]
   },
@@ -120,10 +145,6 @@
     {
      "term": "days",
      "translation": "dias"
-    },
-    {
-     "term": "last",
-     "translation": "último, passado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -135,10 +156,6 @@
   {
    "type": "words",
    "items": [
-    {
-     "term": "week",
-     "translation": "semana"
-    },
     {
      "term": "child",
      "translation": "criança"
@@ -164,10 +181,6 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "week",
-     "translation": "semana"
-    },
-    {
      "term": "child",
      "translation": "criança"
     },
@@ -184,11 +197,7 @@
      "translation": "cada, todo"
     }
    ],
-   "explanation": "Essas palavras aparecem daqui a pouco.",
-   "example": {
-    "text": "No, she left last week.",
-    "translation": "Não, ela viajou na semana passada."
-   }
+   "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w09-a1-k1",
@@ -236,25 +245,26 @@
   },
   {
    "id": "en-w09-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “conheceu (passado de meet)”?",
-   "options": [
-    "come",
-    "met",
-    "arrive"
-   ],
-   "answer": 1,
    "explanation": "met = conheceu (passado de meet)",
-   "why": [
-    "“come” quer dizer “vir”.",
-    "",
-    "“arrive” quer dizer “chegar”."
-   ],
    "example": {
     "text": "We met in 2019.",
     "translation": "Nós nos conhecemos em 2019."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "met",
+   "rate": 0.95,
+   "options": [
+    "vir",
+    "conheceu (passado de meet)",
+    "chegar"
+   ],
+   "answer": 1,
+   "why": [
+    "“vir” se diz “come”.",
+    "",
+    "“chegar” se diz “arrive”."
+   ]
   },
   {
    "id": "en-w09-a1-d",
@@ -326,6 +336,20 @@
    "translation": "vir",
    "example": "They didn't come to the party.",
    "exampleTranslation": "Eles não vieram à festa."
+  },
+  {
+   "id": "en-w09-a1-y1",
+   "term": "when",
+   "translation": "quando",
+   "example": "When did you arrive?",
+   "exampleTranslation": "Quando você chegou?"
+  },
+  {
+   "id": "en-w09-a1-y2",
+   "term": "days",
+   "translation": "dias",
+   "example": "I bought it two days ago.",
+   "exampleTranslation": "Eu comprei há dois dias."
   },
   {
    "id": "en-w09-a1-x1",

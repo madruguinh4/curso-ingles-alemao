@@ -1,0 +1,307 @@
+{
+ "id": "de-w14-a7",
+ "weekId": "de-w14",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Maschine",
+     "translation": "máquina"
+    },
+    {
+     "term": "verdienen",
+     "translation": "ganhar (dinheiro)"
+    },
+    {
+     "term": "beantworten",
+     "translation": "responder a"
+    }
+   ]
+  },
+  {
+   "id": "de-w14-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Maschine",
+     "translation": "máquina"
+    },
+    {
+     "term": "verdienen",
+     "translation": "ganhar (dinheiro)"
+    },
+    {
+     "term": "beantworten",
+     "translation": "responder a"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Ausland",
+     "translation": "exterior"
+    },
+    {
+     "term": "Zoo",
+     "translation": "zoológico"
+    },
+    {
+     "term": "viele",
+     "translation": "muitos"
+    }
+   ]
+  },
+  {
+   "id": "de-w14-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Ausland",
+     "translation": "exterior"
+    },
+    {
+     "term": "Zoo",
+     "translation": "zoológico"
+    },
+    {
+     "term": "viele",
+     "translation": "muitos"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w14-a7-s1",
+   "explanation": "Maschine = máquina",
+   "example": {
+    "text": "Ich bin überrascht, dass diese Maschine noch funktioniert.",
+    "translation": "Estou surpreso que esta máquina ainda funcione."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin überrascht, dass diese Maschine noch funktioniert.",
+   "rate": 0.95,
+   "options": [
+    "Quer ganhar muito dinheiro?",
+    "Eu não sei responder à sua pergunta.",
+    "Estou surpreso que esta máquina ainda funcione."
+   ],
+   "answer": 2,
+   "why": [
+    "“Quer ganhar muito dinheiro?” se diz “Wollen Sie viel Geld verdienen?”.",
+    "“Eu não sei responder à sua pergunta.” se diz “Ich kann deine Frage nicht beantworten.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w14-a7-s2",
+   "explanation": "verdienen = ganhar (dinheiro)",
+   "example": {
+    "text": "Wollen Sie viel Geld verdienen?",
+    "translation": "Quer ganhar muito dinheiro?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quer ganhar muito dinheiro?”",
+   "tokens": [
+    "Wollen",
+    "Sie",
+    "viel",
+    "Geld",
+    "verdienen"
+   ],
+   "answer": "Wollen Sie viel Geld verdienen"
+  },
+  {
+   "id": "de-w14-a7-s3",
+   "explanation": "beantworten = responder a",
+   "example": {
+    "text": "Ich kann deine Frage nicht beantworten.",
+    "translation": "Eu não sei responder à sua pergunta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich kann deine Frage nicht ___. (Eu não sei responder à sua pergunta.)",
+   "answers": [
+    "beantworten"
+   ]
+  },
+  {
+   "id": "de-w14-a7-s4",
+   "explanation": "Ausland = exterior",
+   "example": {
+    "text": "Ich will im Ausland studieren.",
+    "translation": "Eu quero estudar no exterior."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich will im Ausland studieren.",
+   "rate": 0.95,
+   "options": [
+    "Nós fomos ao zoológico.",
+    "Estou surpreso que esta máquina ainda funcione.",
+    "Eu quero estudar no exterior."
+   ],
+   "answer": 2,
+   "why": [
+    "“Nós fomos ao zoológico.” se diz “Wir sind in den Zoo gegangen.”.",
+    "“Estou surpreso que esta máquina ainda funcione.” se diz “Ich bin überrascht, dass diese Maschine noch funktioniert.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w14-a7-s5",
+   "explanation": "Zoo = zoológico",
+   "example": {
+    "text": "Wir sind in den Zoo gegangen.",
+    "translation": "Nós fomos ao zoológico."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós fomos ao zoológico.”",
+   "tokens": [
+    "Wir",
+    "sind",
+    "in",
+    "den",
+    "Zoo",
+    "gegangen"
+   ],
+   "answer": "Wir sind in den Zoo gegangen"
+  },
+  {
+   "id": "de-w14-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich bin überrascht, dass diese Maschine noch funktioniert.",
+   "answers": [
+    "Ich bin überrascht, dass diese Maschine noch funktioniert."
+   ],
+   "explanation": "Estou surpreso que esta máquina ainda funcione.",
+   "lang": "de",
+   "example": {
+    "text": "Ich bin überrascht, dass diese Maschine noch funktioniert.",
+    "translation": "Estou surpreso que esta máquina ainda funcione."
+   }
+  },
+  {
+   "id": "de-w14-a7-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Mann",
+   "line": {
+    "text": "Guten Abend. Wie kann ich Ihnen helfen?",
+    "translation": "Boa noite. Como posso ajudar?"
+   },
+   "options": [
+    {
+     "text": "Die Heizung funktioniert nicht.",
+     "translation": "O aquecimento não funciona.",
+     "ok": true,
+     "reply": {
+      "text": "Ich gebe Ihnen ein anderes Zimmer.",
+      "translation": "Vou lhe dar outro quarto."
+     }
+    },
+    {
+     "text": "Ich möchte ein Zimmer reservieren.",
+     "translation": "Eu gostaria de reservar um quarto.",
+     "ok": true,
+     "reply": {
+      "text": "Gern. Für wie viele Tage?",
+      "translation": "Claro. Para quantos dias?"
+     }
+    },
+    {
+     "text": "Gib mir ein Zimmer!",
+     "translation": "Me dá um quarto!",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como é?"
+     },
+     "why": "Com desconhecidos, use a forma respeitosa: Ich möchte… ou Könnten Sie…"
+    }
+   ],
+   "example": {
+    "text": "Die Heizung funktioniert nicht.",
+    "translation": "O aquecimento não funciona."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w14-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich bin überrascht, dass diese Maschine noch funktioniert.\nWollen Sie viel Geld verdienen?\nIch kann deine Frage nicht beantworten.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w14-a7-v1",
+   "term": "Maschine",
+   "translation": "máquina",
+   "example": "Ich bin überrascht, dass diese Maschine noch funktioniert.",
+   "exampleTranslation": "Estou surpreso que esta máquina ainda funcione."
+  },
+  {
+   "id": "de-w14-a7-v2",
+   "term": "verdienen",
+   "translation": "ganhar (dinheiro)",
+   "example": "Wollen Sie viel Geld verdienen?",
+   "exampleTranslation": "Quer ganhar muito dinheiro?"
+  },
+  {
+   "id": "de-w14-a7-v3",
+   "term": "beantworten",
+   "translation": "responder a",
+   "example": "Ich kann deine Frage nicht beantworten.",
+   "exampleTranslation": "Eu não sei responder à sua pergunta."
+  },
+  {
+   "id": "de-w14-a7-v4",
+   "term": "Ausland",
+   "translation": "exterior",
+   "example": "Ich will im Ausland studieren.",
+   "exampleTranslation": "Eu quero estudar no exterior."
+  },
+  {
+   "id": "de-w14-a7-v5",
+   "term": "Zoo",
+   "translation": "zoológico",
+   "example": "Wir sind in den Zoo gegangen.",
+   "exampleTranslation": "Nós fomos ao zoológico."
+  },
+  {
+   "id": "de-w14-a7-x1",
+   "term": "viele",
+   "translation": "muitos",
+   "example": "Gern. Für wie viele Tage?",
+   "exampleTranslation": "Claro. Para quantos dias?"
+  }
+ ],
+ "sources": [
+  "11796718",
+  "11230058",
+  "342485",
+  "360759",
+  "4057734"
+ ]
+}

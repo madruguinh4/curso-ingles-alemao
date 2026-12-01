@@ -1,0 +1,419 @@
+{
+ "id": "en-w05-a10",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "dirty",
+     "translation": "sujo"
+    },
+    {
+     "term": "salad",
+     "translation": "salada"
+    },
+    {
+     "term": "soccer",
+     "translation": "futebol"
+    },
+    {
+     "term": "umbrella",
+     "translation": "guarda-chuva"
+    },
+    {
+     "term": "reason",
+     "translation": "motivo"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dirty",
+     "translation": "sujo"
+    },
+    {
+     "term": "salad",
+     "translation": "salada"
+    },
+    {
+     "term": "soccer",
+     "translation": "futebol"
+    },
+    {
+     "term": "umbrella",
+     "translation": "guarda-chuva"
+    },
+    {
+     "term": "reason",
+     "translation": "motivo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "garbage",
+     "translation": "lixo"
+    },
+    {
+     "term": "rose",
+     "translation": "rosa"
+    },
+    {
+     "term": "smell",
+     "translation": "cheiro"
+    },
+    {
+     "term": "discuss",
+     "translation": "discutir (um tema)"
+    },
+    {
+     "term": "sentence",
+     "translation": "frase"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "garbage",
+     "translation": "lixo"
+    },
+    {
+     "term": "rose",
+     "translation": "rosa"
+    },
+    {
+     "term": "smell",
+     "translation": "cheiro"
+    },
+    {
+     "term": "discuss",
+     "translation": "discutir (um tema)"
+    },
+    {
+     "term": "sentence",
+     "translation": "frase"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w05-a10-s1",
+   "explanation": "dirty = sujo",
+   "example": {
+    "text": "This glass is dirty.",
+    "translation": "Este copo está sujo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This glass is dirty.",
+   "rate": 0.8,
+   "options": [
+    "Você gosta de salada de frutas?",
+    "Este copo está sujo.",
+    "Meu esporte favorito é o futebol."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você gosta de salada de frutas?” se diz “Do you like fruit salad?”.",
+    "",
+    "“Meu esporte favorito é o futebol.” se diz “My favorite sport is soccer.”."
+   ]
+  },
+  {
+   "id": "en-w05-a10-s2",
+   "explanation": "salad = salada",
+   "example": {
+    "text": "Do you like fruit salad?",
+    "translation": "Você gosta de salada de frutas?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você gosta de salada de frutas?”",
+   "tokens": [
+    "Do",
+    "you",
+    "like",
+    "fruit",
+    "salad"
+   ],
+   "answer": "Do you like fruit salad"
+  },
+  {
+   "id": "en-w05-a10-s3",
+   "explanation": "soccer = futebol",
+   "example": {
+    "text": "My favorite sport is soccer.",
+    "translation": "Meu esporte favorito é o futebol."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My favorite sport is ___. (Meu esporte favorito é o futebol.)",
+   "answers": [
+    "soccer"
+   ]
+  },
+  {
+   "id": "en-w05-a10-s4",
+   "explanation": "umbrella = guarda-chuva",
+   "example": {
+    "text": "I don't want your umbrella.",
+    "translation": "Eu não quero o seu guarda-chuva."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't want your umbrella.",
+   "rate": 0.8,
+   "options": [
+    "Quer um motivo?",
+    "Eu não quero o seu guarda-chuva.",
+    "Onde está sua lata de lixo?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Quer um motivo?” se diz “Do you want a reason?”.",
+    "",
+    "“Onde está sua lata de lixo?” se diz “Where is your garbage can?”."
+   ]
+  },
+  {
+   "id": "en-w05-a10-s5",
+   "explanation": "reason = motivo",
+   "example": {
+    "text": "Do you want a reason?",
+    "translation": "Quer um motivo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quer um motivo?”",
+   "tokens": [
+    "Do",
+    "you",
+    "want",
+    "a",
+    "reason"
+   ],
+   "answer": "Do you want a reason"
+  },
+  {
+   "id": "en-w05-a10-s6",
+   "explanation": "garbage = lixo",
+   "example": {
+    "text": "Where is your garbage can?",
+    "translation": "Onde está sua lata de lixo?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Where is your ___ can? (Onde está sua lata de lixo?)",
+   "answers": [
+    "garbage"
+   ]
+  },
+  {
+   "id": "en-w05-a10-s7",
+   "explanation": "rose = rosa",
+   "example": {
+    "text": "She has a rose in her hand.",
+    "translation": "Ela tem uma rosa na mão."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She has a rose in her hand.",
+   "rate": 0.8,
+   "options": [
+    "Isso tem cheiro de quê?",
+    "Nós não temos nada a discutir.",
+    "Ela tem uma rosa na mão."
+   ],
+   "answer": 2,
+   "why": [
+    "“Isso tem cheiro de quê?” se diz “What does this smell like?”.",
+    "“Nós não temos nada a discutir.” se diz “We have nothing to discuss.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w05-a10-s8",
+   "explanation": "smell = cheiro",
+   "example": {
+    "text": "What does this smell like?",
+    "translation": "Isso tem cheiro de quê?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isso tem cheiro de quê?”",
+   "tokens": [
+    "What",
+    "does",
+    "this",
+    "smell",
+    "like"
+   ],
+   "answer": "What does this smell like"
+  },
+  {
+   "id": "en-w05-a10-s9",
+   "explanation": "discuss = discutir (um tema)",
+   "example": {
+    "text": "We have nothing to discuss.",
+    "translation": "Nós não temos nada a discutir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We have nothing to ___. (Nós não temos nada a discutir.)",
+   "answers": [
+    "discuss"
+   ]
+  },
+  {
+   "id": "en-w05-a10-s10",
+   "explanation": "sentence = frase",
+   "example": {
+    "text": "What is your favorite sentence?",
+    "translation": "Qual é a sua frase preferida?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What is your favorite sentence?",
+   "rate": 0.8,
+   "options": [
+    "Este copo está sujo.",
+    "Você gosta de salada de frutas?",
+    "Qual é a sua frase preferida?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Este copo está sujo.” se diz “This glass is dirty.”.",
+    "“Você gosta de salada de frutas?” se diz “Do you like fruit salad?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w05-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This glass is dirty.",
+   "answers": [
+    "This glass is dirty."
+   ],
+   "explanation": "Este copo está sujo.",
+   "lang": "en",
+   "example": {
+    "text": "This glass is dirty.",
+    "translation": "Este copo está sujo."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w05-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "This glass is dirty.\nDo you like fruit salad?\nMy favorite sport is soccer.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w05-a10-v1",
+   "term": "dirty",
+   "translation": "sujo",
+   "example": "This glass is dirty.",
+   "exampleTranslation": "Este copo está sujo."
+  },
+  {
+   "id": "en-w05-a10-v2",
+   "term": "salad",
+   "translation": "salada",
+   "example": "Do you like fruit salad?",
+   "exampleTranslation": "Você gosta de salada de frutas?"
+  },
+  {
+   "id": "en-w05-a10-v3",
+   "term": "soccer",
+   "translation": "futebol",
+   "example": "My favorite sport is soccer.",
+   "exampleTranslation": "Meu esporte favorito é o futebol."
+  },
+  {
+   "id": "en-w05-a10-v4",
+   "term": "umbrella",
+   "translation": "guarda-chuva",
+   "example": "I don't want your umbrella.",
+   "exampleTranslation": "Eu não quero o seu guarda-chuva."
+  },
+  {
+   "id": "en-w05-a10-v5",
+   "term": "reason",
+   "translation": "motivo",
+   "example": "Do you want a reason?",
+   "exampleTranslation": "Quer um motivo?"
+  },
+  {
+   "id": "en-w05-a10-v6",
+   "term": "garbage",
+   "translation": "lixo",
+   "example": "Where is your garbage can?",
+   "exampleTranslation": "Onde está sua lata de lixo?"
+  },
+  {
+   "id": "en-w05-a10-v7",
+   "term": "rose",
+   "translation": "rosa",
+   "example": "She has a rose in her hand.",
+   "exampleTranslation": "Ela tem uma rosa na mão."
+  },
+  {
+   "id": "en-w05-a10-v8",
+   "term": "smell",
+   "translation": "cheiro",
+   "example": "What does this smell like?",
+   "exampleTranslation": "Isso tem cheiro de quê?"
+  },
+  {
+   "id": "en-w05-a10-v9",
+   "term": "discuss",
+   "translation": "discutir (um tema)",
+   "example": "We have nothing to discuss.",
+   "exampleTranslation": "Nós não temos nada a discutir."
+  },
+  {
+   "id": "en-w05-a10-v10",
+   "term": "sentence",
+   "translation": "frase",
+   "example": "What is your favorite sentence?",
+   "exampleTranslation": "Qual é a sua frase preferida?"
+  }
+ ],
+ "sources": [
+  "2516414",
+  "1658664",
+  "250849",
+  "2276264",
+  "2547955",
+  "2997234",
+  "317534",
+  "1553322",
+  "2543919",
+  "543151"
+ ]
+}

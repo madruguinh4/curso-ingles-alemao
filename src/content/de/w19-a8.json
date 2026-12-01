@@ -1,0 +1,315 @@
+{
+ "id": "de-w19-a8",
+ "weekId": "de-w19",
+ "language": "de",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Farbe",
+     "translation": "cor"
+    },
+    {
+     "term": "Schönheit",
+     "translation": "beleza"
+    },
+    {
+     "term": "Unterricht",
+     "translation": "aula"
+    }
+   ]
+  },
+  {
+   "id": "de-w19-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Farbe",
+     "translation": "cor"
+    },
+    {
+     "term": "Schönheit",
+     "translation": "beleza"
+    },
+    {
+     "term": "Unterricht",
+     "translation": "aula"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Bibliothek",
+     "translation": "biblioteca"
+    },
+    {
+     "term": "Puppe",
+     "translation": "boneca"
+    },
+    {
+     "term": "leiser",
+     "translation": "mais baixo (som)"
+    },
+    {
+     "term": "Kartoffeln",
+     "translation": "batatas"
+    }
+   ]
+  },
+  {
+   "id": "de-w19-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Bibliothek",
+     "translation": "biblioteca"
+    },
+    {
+     "term": "Puppe",
+     "translation": "boneca"
+    },
+    {
+     "term": "leiser",
+     "translation": "mais baixo (som)"
+    },
+    {
+     "term": "Kartoffeln",
+     "translation": "batatas"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w19-a8-s1",
+   "explanation": "Farbe = cor",
+   "example": {
+    "text": "Welche Farbe hat dieser Fisch?",
+    "translation": "De que cor é este peixe?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Welche Farbe hat dieser Fisch?",
+   "rate": 1.05,
+   "options": [
+    "A beleza tem seu preço.",
+    "De que cor é este peixe?",
+    "Nós falamos em inglês na aula."
+   ],
+   "answer": 1,
+   "why": [
+    "“A beleza tem seu preço.” se diz “Schönheit hat ihren Preis.”.",
+    "",
+    "“Nós falamos em inglês na aula.” se diz “Im Unterricht sprechen wir englisch.”."
+   ]
+  },
+  {
+   "id": "de-w19-a8-s2",
+   "explanation": "Schönheit = beleza",
+   "example": {
+    "text": "Schönheit hat ihren Preis.",
+    "translation": "A beleza tem seu preço."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A beleza tem seu preço.”",
+   "tokens": [
+    "Schönheit",
+    "hat",
+    "ihren",
+    "Preis"
+   ],
+   "answer": "Schönheit hat ihren Preis"
+  },
+  {
+   "id": "de-w19-a8-s3",
+   "explanation": "Unterricht = aula",
+   "example": {
+    "text": "Im Unterricht sprechen wir englisch.",
+    "translation": "Nós falamos em inglês na aula."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Im ___ sprechen wir englisch. (Nós falamos em inglês na aula.)",
+   "answers": [
+    "Unterricht"
+   ]
+  },
+  {
+   "id": "de-w19-a8-s4",
+   "explanation": "Bibliothek = biblioteca",
+   "example": {
+    "text": "In unserer Stadt gibt es eine Bibliothek.",
+    "translation": "Há uma biblioteca em nossa cidade."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "In unserer Stadt gibt es eine Bibliothek.",
+   "rate": 1.05,
+   "options": [
+    "A minha irmã brinca de boneca.",
+    "Você poderia falar mais baixo, por favor?",
+    "Há uma biblioteca em nossa cidade."
+   ],
+   "answer": 2,
+   "why": [
+    "“A minha irmã brinca de boneca.” se diz “Meine Schwester spielt mit einer Puppe.”.",
+    "“Você poderia falar mais baixo, por favor?” se diz “Würdest du bitte leiser sprechen?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w19-a8-s5",
+   "explanation": "Puppe = boneca",
+   "example": {
+    "text": "Meine Schwester spielt mit einer Puppe.",
+    "translation": "A minha irmã brinca de boneca."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A minha irmã brinca de boneca.”",
+   "tokens": [
+    "Meine",
+    "Schwester",
+    "spielt",
+    "mit",
+    "einer",
+    "Puppe"
+   ],
+   "answer": "Meine Schwester spielt mit einer Puppe"
+  },
+  {
+   "id": "de-w19-a8-s6",
+   "explanation": "leiser = mais baixo (som)",
+   "example": {
+    "text": "Würdest du bitte leiser sprechen?",
+    "translation": "Você poderia falar mais baixo, por favor?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Würdest du bitte ___ sprechen? (Você poderia falar mais baixo, por favor?)",
+   "answers": [
+    "leiser"
+   ]
+  },
+  {
+   "id": "de-w19-a8-s7",
+   "explanation": "Kartoffeln = batatas",
+   "example": {
+    "text": "Kartoffeln sind billig.",
+    "translation": "As batatas são baratas."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Kartoffeln sind billig.",
+   "rate": 1.05,
+   "options": [
+    "De que cor é este peixe?",
+    "A beleza tem seu preço.",
+    "As batatas são baratas."
+   ],
+   "answer": 2,
+   "why": [
+    "“De que cor é este peixe?” se diz “Welche Farbe hat dieser Fisch?”.",
+    "“A beleza tem seu preço.” se diz “Schönheit hat ihren Preis.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w19-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Welche Farbe hat dieser Fisch?",
+   "answers": [
+    "Welche Farbe hat dieser Fisch?"
+   ],
+   "explanation": "De que cor é este peixe?",
+   "lang": "de",
+   "example": {
+    "text": "Welche Farbe hat dieser Fisch?",
+    "translation": "De que cor é este peixe?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w19-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Welche Farbe hat dieser Fisch?\nSchönheit hat ihren Preis.\nIm Unterricht sprechen wir englisch.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w19-a8-v1",
+   "term": "Farbe",
+   "translation": "cor",
+   "example": "Welche Farbe hat dieser Fisch?",
+   "exampleTranslation": "De que cor é este peixe?"
+  },
+  {
+   "id": "de-w19-a8-v2",
+   "term": "Schönheit",
+   "translation": "beleza",
+   "example": "Schönheit hat ihren Preis.",
+   "exampleTranslation": "A beleza tem seu preço."
+  },
+  {
+   "id": "de-w19-a8-v3",
+   "term": "Unterricht",
+   "translation": "aula",
+   "example": "Im Unterricht sprechen wir englisch.",
+   "exampleTranslation": "Nós falamos em inglês na aula."
+  },
+  {
+   "id": "de-w19-a8-v4",
+   "term": "Bibliothek",
+   "translation": "biblioteca",
+   "example": "In unserer Stadt gibt es eine Bibliothek.",
+   "exampleTranslation": "Há uma biblioteca em nossa cidade."
+  },
+  {
+   "id": "de-w19-a8-v5",
+   "term": "Puppe",
+   "translation": "boneca",
+   "example": "Meine Schwester spielt mit einer Puppe.",
+   "exampleTranslation": "A minha irmã brinca de boneca."
+  },
+  {
+   "id": "de-w19-a8-v6",
+   "term": "leiser",
+   "translation": "mais baixo (som)",
+   "example": "Würdest du bitte leiser sprechen?",
+   "exampleTranslation": "Você poderia falar mais baixo, por favor?"
+  },
+  {
+   "id": "de-w19-a8-v7",
+   "term": "Kartoffeln",
+   "translation": "batatas",
+   "example": "Kartoffeln sind billig.",
+   "exampleTranslation": "As batatas são baratas."
+  }
+ ],
+ "sources": [
+  "11286235",
+  "3858713",
+  "8381099",
+  "367317",
+  "811471",
+  "6216302",
+  "2158486"
+ ]
+}

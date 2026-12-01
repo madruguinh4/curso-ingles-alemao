@@ -1,0 +1,415 @@
+{
+ "id": "en-w01-a9",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "teach",
+     "translation": "ensinar"
+    },
+    {
+     "term": "news",
+     "translation": "notícias"
+    },
+    {
+     "term": "well",
+     "translation": "bem"
+    },
+    {
+     "term": "person",
+     "translation": "pessoa"
+    },
+    {
+     "term": "knife",
+     "translation": "faca"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "teach",
+     "translation": "ensinar"
+    },
+    {
+     "term": "news",
+     "translation": "notícias"
+    },
+    {
+     "term": "well",
+     "translation": "bem"
+    },
+    {
+     "term": "person",
+     "translation": "pessoa"
+    },
+    {
+     "term": "knife",
+     "translation": "faca"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "glad",
+     "translation": "contente"
+    },
+    {
+     "term": "bird",
+     "translation": "pássaro"
+    },
+    {
+     "term": "clean",
+     "translation": "limpar, limpo"
+    },
+    {
+     "term": "minute",
+     "translation": "minuto"
+    },
+    {
+     "term": "someone",
+     "translation": "alguém"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "glad",
+     "translation": "contente"
+    },
+    {
+     "term": "bird",
+     "translation": "pássaro"
+    },
+    {
+     "term": "clean",
+     "translation": "limpar, limpo"
+    },
+    {
+     "term": "minute",
+     "translation": "minuto"
+    },
+    {
+     "term": "someone",
+     "translation": "alguém"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w01-a9-s1",
+   "explanation": "teach = ensinar",
+   "example": {
+    "text": "I teach here.",
+    "translation": "Eu leciono aqui."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I teach here.",
+   "rate": 0.8,
+   "options": [
+    "Tenho novidades.",
+    "Eu leciono aqui.",
+    "Não muito bem."
+   ],
+   "answer": 1,
+   "why": [
+    "“Tenho novidades.” se diz “I have news.”.",
+    "",
+    "“Não muito bem.” se diz “Not too well.”."
+   ]
+  },
+  {
+   "id": "en-w01-a9-s2",
+   "explanation": "news = notícias",
+   "example": {
+    "text": "I have news.",
+    "translation": "Tenho novidades."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenho novidades.”",
+   "tokens": [
+    "I",
+    "have",
+    "news"
+   ],
+   "answer": "I have news"
+  },
+  {
+   "id": "en-w01-a9-s3",
+   "explanation": "well = bem",
+   "example": {
+    "text": "Not too well.",
+    "translation": "Não muito bem."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Not too ___. (Não muito bem.)",
+   "answers": [
+    "well"
+   ]
+  },
+  {
+   "id": "en-w01-a9-s4",
+   "explanation": "person = pessoa",
+   "example": {
+    "text": "I'm not a person.",
+    "translation": "Não sou uma pessoa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm not a person.",
+   "rate": 0.8,
+   "options": [
+    "Há uma faca aqui.",
+    "Não sou uma pessoa.",
+    "Ainda bem que eles estão aqui."
+   ],
+   "answer": 1,
+   "why": [
+    "“Há uma faca aqui.” se diz “There is a knife here.”.",
+    "",
+    "“Ainda bem que eles estão aqui.” se diz “I'm glad they are here.”."
+   ]
+  },
+  {
+   "id": "en-w01-a9-s5",
+   "explanation": "knife = faca",
+   "example": {
+    "text": "There is a knife here.",
+    "translation": "Há uma faca aqui."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Há uma faca aqui.”",
+   "tokens": [
+    "There",
+    "is",
+    "a",
+    "knife",
+    "here"
+   ],
+   "answer": "There is a knife here"
+  },
+  {
+   "id": "en-w01-a9-s6",
+   "explanation": "glad = contente",
+   "example": {
+    "text": "I'm glad they are here.",
+    "translation": "Ainda bem que eles estão aqui."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm ___ they are here. (Ainda bem que eles estão aqui.)",
+   "answers": [
+    "glad"
+   ]
+  },
+  {
+   "id": "en-w01-a9-s7",
+   "explanation": "bird = pássaro",
+   "example": {
+    "text": "There is a bird here.",
+    "translation": "Há uma ave aqui."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There is a bird here.",
+   "rate": 0.8,
+   "options": [
+    "Está limpo?",
+    "Há uma ave aqui.",
+    "Eu tenho um minuto."
+   ],
+   "answer": 1,
+   "why": [
+    "“Está limpo?” se diz “Is it clean?”.",
+    "",
+    "“Eu tenho um minuto.” se diz “I have a minute.”."
+   ]
+  },
+  {
+   "id": "en-w01-a9-s8",
+   "explanation": "clean = limpar, limpo",
+   "example": {
+    "text": "Is it clean?",
+    "translation": "Está limpo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Está limpo?”",
+   "tokens": [
+    "Is",
+    "it",
+    "clean"
+   ],
+   "answer": "Is it clean"
+  },
+  {
+   "id": "en-w01-a9-s9",
+   "explanation": "minute = minuto",
+   "example": {
+    "text": "I have a minute.",
+    "translation": "Eu tenho um minuto."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have a ___. (Eu tenho um minuto.)",
+   "answers": [
+    "minute"
+   ]
+  },
+  {
+   "id": "en-w01-a9-s10",
+   "explanation": "someone = alguém",
+   "example": {
+    "text": "There is someone here.",
+    "translation": "Tem alguém aqui."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There is someone here.",
+   "rate": 0.8,
+   "options": [
+    "Eu leciono aqui.",
+    "Tem alguém aqui.",
+    "Tenho novidades."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu leciono aqui.” se diz “I teach here.”.",
+    "",
+    "“Tenho novidades.” se diz “I have news.”."
+   ]
+  },
+  {
+   "id": "en-w01-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I teach here.",
+   "answers": [
+    "I teach here."
+   ],
+   "explanation": "Eu leciono aqui.",
+   "lang": "en",
+   "example": {
+    "text": "I teach here.",
+    "translation": "Eu leciono aqui."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w01-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I teach here.\nI have news.\nNot too well.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w01-a9-v1",
+   "term": "teach",
+   "translation": "ensinar",
+   "example": "I teach here.",
+   "exampleTranslation": "Eu leciono aqui."
+  },
+  {
+   "id": "en-w01-a9-v2",
+   "term": "news",
+   "translation": "notícias",
+   "example": "I have news.",
+   "exampleTranslation": "Tenho novidades."
+  },
+  {
+   "id": "en-w01-a9-v3",
+   "term": "well",
+   "translation": "bem",
+   "example": "Not too well.",
+   "exampleTranslation": "Não muito bem."
+  },
+  {
+   "id": "en-w01-a9-v4",
+   "term": "person",
+   "translation": "pessoa",
+   "example": "I'm not a person.",
+   "exampleTranslation": "Não sou uma pessoa."
+  },
+  {
+   "id": "en-w01-a9-v5",
+   "term": "knife",
+   "translation": "faca",
+   "example": "There is a knife here.",
+   "exampleTranslation": "Há uma faca aqui."
+  },
+  {
+   "id": "en-w01-a9-v6",
+   "term": "glad",
+   "translation": "contente",
+   "example": "I'm glad they are here.",
+   "exampleTranslation": "Ainda bem que eles estão aqui."
+  },
+  {
+   "id": "en-w01-a9-v7",
+   "term": "bird",
+   "translation": "pássaro",
+   "example": "There is a bird here.",
+   "exampleTranslation": "Há uma ave aqui."
+  },
+  {
+   "id": "en-w01-a9-v8",
+   "term": "clean",
+   "translation": "limpar, limpo",
+   "example": "Is it clean?",
+   "exampleTranslation": "Está limpo?"
+  },
+  {
+   "id": "en-w01-a9-v9",
+   "term": "minute",
+   "translation": "minuto",
+   "example": "I have a minute.",
+   "exampleTranslation": "Eu tenho um minuto."
+  },
+  {
+   "id": "en-w01-a9-v10",
+   "term": "someone",
+   "translation": "alguém",
+   "example": "There is someone here.",
+   "exampleTranslation": "Tem alguém aqui."
+  }
+ ],
+ "sources": [
+  "2247419",
+  "3330281",
+  "67696",
+  "9495971",
+  "3603010",
+  "8200523",
+  "3719368",
+  "2248445",
+  "2358762",
+  "2892120"
+ ]
+}

@@ -1,0 +1,521 @@
+{
+ "id": "de-w01-a7",
+ "weekId": "de-w01",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "sicher",
+     "translation": "seguro, com certeza"
+    },
+    {
+     "term": "gleich",
+     "translation": "igual, já já"
+    },
+    {
+     "term": "kenne",
+     "translation": "(eu) conheço"
+    },
+    {
+     "term": "verrückt",
+     "translation": "louco"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "sicher",
+     "translation": "seguro, com certeza"
+    },
+    {
+     "term": "gleich",
+     "translation": "igual, já já"
+    },
+    {
+     "term": "kenne",
+     "translation": "(eu) conheço"
+    },
+    {
+     "term": "verrückt",
+     "translation": "louco"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wichtig",
+     "translation": "importante"
+    },
+    {
+     "term": "glücklich",
+     "translation": "feliz"
+    },
+    {
+     "term": "seht",
+     "translation": "(vocês) veem"
+    },
+    {
+     "term": "froh",
+     "translation": "contente"
+    },
+    {
+     "term": "verheiratet",
+     "translation": "casado"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wichtig",
+     "translation": "importante"
+    },
+    {
+     "term": "glücklich",
+     "translation": "feliz"
+    },
+    {
+     "term": "seht",
+     "translation": "(vocês) veem"
+    },
+    {
+     "term": "froh",
+     "translation": "contente"
+    },
+    {
+     "term": "verheiratet",
+     "translation": "casado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "traurig",
+     "translation": "triste"
+    },
+    {
+     "term": "zwei",
+     "translation": "dois"
+    },
+    {
+     "term": "freunde",
+     "translation": "amigos"
+    },
+    {
+     "term": "das",
+     "translation": "o, a, isso"
+    },
+    {
+     "term": "ist",
+     "translation": "é, está"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "traurig",
+     "translation": "triste"
+    },
+    {
+     "term": "zwei",
+     "translation": "dois"
+    },
+    {
+     "term": "freunde",
+     "translation": "amigos"
+    },
+    {
+     "term": "das",
+     "translation": "o, a, isso"
+    },
+    {
+     "term": "ist",
+     "translation": "é, está"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w01-a7-s1",
+   "explanation": "sicher = seguro, com certeza",
+   "example": {
+    "text": "Bist du sicher?",
+    "translation": "Você tem certeza?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Bist du sicher?",
+   "rate": 0.8,
+   "options": [
+    "Ele vem logo.",
+    "Conheço o Tom.",
+    "Você tem certeza?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Ele vem logo.” se diz “Er kommt gleich.”.",
+    "“Conheço o Tom.” se diz “Ich kenne Tom.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w01-a7-s2",
+   "explanation": "gleich = igual, já já",
+   "example": {
+    "text": "Er kommt gleich.",
+    "translation": "Ele vem logo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele vem logo.”",
+   "tokens": [
+    "Er",
+    "kommt",
+    "gleich"
+   ],
+   "answer": "Er kommt gleich"
+  },
+  {
+   "id": "de-w01-a7-s3",
+   "explanation": "kenne = (eu) conheço",
+   "example": {
+    "text": "Ich kenne Tom.",
+    "translation": "Conheço o Tom."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ Tom. (Conheço o Tom.)",
+   "answers": [
+    "kenne"
+   ]
+  },
+  {
+   "id": "de-w01-a7-s4",
+   "explanation": "verrückt = louco",
+   "example": {
+    "text": "Du bist verrückt.",
+    "translation": "Você é doida."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du bist verrückt.",
+   "rate": 0.8,
+   "options": [
+    "Você é importante!",
+    "Você é feliz?",
+    "Você é doida."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você é importante!” se diz “Du bist wichtig!”.",
+    "“Você é feliz?” se diz “Bist du glücklich?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w01-a7-s5",
+   "explanation": "wichtig = importante",
+   "example": {
+    "text": "Du bist wichtig!",
+    "translation": "Você é importante!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você é importante!”",
+   "tokens": [
+    "Du",
+    "bist",
+    "wichtig"
+   ],
+   "answer": "Du bist wichtig"
+  },
+  {
+   "id": "de-w01-a7-s6",
+   "explanation": "glücklich = feliz",
+   "example": {
+    "text": "Bist du glücklich?",
+    "translation": "Você é feliz?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Bist du ___? (Você é feliz?)",
+   "answers": [
+    "glücklich"
+   ]
+  },
+  {
+   "id": "de-w01-a7-s7",
+   "explanation": "seht = (vocês) veem",
+   "example": {
+    "text": "Kommt und seht!",
+    "translation": "Venham e vejam!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Kommt und seht!",
+   "rate": 0.8,
+   "options": [
+    "Venham e vejam!",
+    "Você está feliz?",
+    "É casado?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você está feliz?” se diz “Bist du froh?”.",
+    "“É casado?” se diz “Bist du verheiratet?”."
+   ]
+  },
+  {
+   "id": "de-w01-a7-s8",
+   "explanation": "froh = contente",
+   "example": {
+    "text": "Bist du froh?",
+    "translation": "Você está feliz?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você está feliz?”",
+   "tokens": [
+    "Bist",
+    "du",
+    "froh"
+   ],
+   "answer": "Bist du froh"
+  },
+  {
+   "id": "de-w01-a7-s9",
+   "explanation": "verheiratet = casado",
+   "example": {
+    "text": "Bist du verheiratet?",
+    "translation": "É casado?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Bist du ___? (É casado?)",
+   "answers": [
+    "verheiratet"
+   ]
+  },
+  {
+   "id": "de-w01-a7-s10",
+   "explanation": "traurig = triste",
+   "example": {
+    "text": "Bist du traurig?",
+    "translation": "Você está triste?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Bist du traurig?",
+   "rate": 0.8,
+   "options": [
+    "Você está triste?",
+    "Você tem certeza?",
+    "Ele vem logo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você tem certeza?” se diz “Bist du sicher?”.",
+    "“Ele vem logo.” se diz “Er kommt gleich.”."
+   ]
+  },
+  {
+   "id": "de-w01-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Bist du sicher?",
+   "answers": [
+    "Bist du sicher?"
+   ],
+   "explanation": "Você tem certeza?",
+   "lang": "de",
+   "example": {
+    "text": "Bist du sicher?",
+    "translation": "Você tem certeza?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Zwei Freunde",
+   "sentences": [
+    {
+     "text": "Hallo!",
+     "translation": "Olá!"
+    },
+    {
+     "text": "Ich heiße Ana.",
+     "translation": "Eu me chamo Ana."
+    },
+    {
+     "text": "Ich komme aus Brasilien und wohne in São Paulo.",
+     "translation": "Venho do Brasil e moro em São Paulo."
+    },
+    {
+     "text": "Das ist Leo.",
+     "translation": "Este é o Leo."
+    },
+    {
+     "text": "Er kommt aus Japan.",
+     "translation": "Ele vem do Japão."
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "De onde vem Leo?",
+   "options": [
+    "Do Brasil",
+    "De São Paulo",
+    "Do Japão"
+   ],
+   "answer": 2,
+   "explanation": "Do Japão.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Er kommt aus Japan.",
+    "translation": "Ele vem do Japão."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w01-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Bist du sicher?\nEr kommt gleich.\nIch kenne Tom.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w01-a7-v1",
+   "term": "sicher",
+   "translation": "seguro, com certeza",
+   "example": "Bist du sicher?",
+   "exampleTranslation": "Você tem certeza?"
+  },
+  {
+   "id": "de-w01-a7-v2",
+   "term": "gleich",
+   "translation": "igual, já já",
+   "example": "Er kommt gleich.",
+   "exampleTranslation": "Ele vem logo."
+  },
+  {
+   "id": "de-w01-a7-v3",
+   "term": "kenne",
+   "translation": "(eu) conheço",
+   "example": "Ich kenne Tom.",
+   "exampleTranslation": "Conheço o Tom."
+  },
+  {
+   "id": "de-w01-a7-v4",
+   "term": "verrückt",
+   "translation": "louco",
+   "example": "Du bist verrückt.",
+   "exampleTranslation": "Você é doida."
+  },
+  {
+   "id": "de-w01-a7-v5",
+   "term": "wichtig",
+   "translation": "importante",
+   "example": "Du bist wichtig!",
+   "exampleTranslation": "Você é importante!"
+  },
+  {
+   "id": "de-w01-a7-v6",
+   "term": "glücklich",
+   "translation": "feliz",
+   "example": "Bist du glücklich?",
+   "exampleTranslation": "Você é feliz?"
+  },
+  {
+   "id": "de-w01-a7-v7",
+   "term": "seht",
+   "translation": "(vocês) veem",
+   "example": "Kommt und seht!",
+   "exampleTranslation": "Venham e vejam!"
+  },
+  {
+   "id": "de-w01-a7-v8",
+   "term": "froh",
+   "translation": "contente",
+   "example": "Bist du froh?",
+   "exampleTranslation": "Você está feliz?"
+  },
+  {
+   "id": "de-w01-a7-v9",
+   "term": "verheiratet",
+   "translation": "casado",
+   "example": "Bist du verheiratet?",
+   "exampleTranslation": "É casado?"
+  },
+  {
+   "id": "de-w01-a7-v10",
+   "term": "traurig",
+   "translation": "triste",
+   "example": "Bist du traurig?",
+   "exampleTranslation": "Você está triste?"
+  },
+  {
+   "id": "de-w01-a7-x3",
+   "term": "das",
+   "translation": "o, a, isso",
+   "example": "Das ist Leo.",
+   "exampleTranslation": "Este é o Leo."
+  },
+  {
+   "id": "de-w01-a7-x4",
+   "term": "ist",
+   "translation": "é, está",
+   "example": "Das ist Leo.",
+   "exampleTranslation": "Este é o Leo."
+  }
+ ],
+ "sources": [
+  "128",
+  "2085152",
+  "3316805",
+  "587649",
+  "7587334",
+  "545360",
+  "4164334",
+  "1872040",
+  "501314",
+  "1872025"
+ ]
+}

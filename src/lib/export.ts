@@ -62,6 +62,8 @@ function exerciseAnswer(e: Exercise): string {
     case 'gap': return e.answers.join(' / ')
     case 'order': return e.answer
     case 'transform': return e.answers.join(' / ')
+    case 'listen': return `${e.text} — ${e.options[e.answer]}`
+    case 'chat': return e.options.filter((o) => o.ok).map((o) => o.text).join(' / ')
     case 'match': return e.pairs.map((p) => `${p.term} = ${p.translation}`).join(' · ')
     case 'dictation': return e.text
     case 'free': return e.model
@@ -73,6 +75,8 @@ function exercisePrompt(e: Exercise): string {
     case 'choice': return `${e.prompt} (${e.options.join(' · ')})`
     case 'transform': return `${e.prompt} — ${e.instruction}`
     case 'dictation': return `Ditado: ouça e escreva. (${e.answers.length} forma(s) aceita(s))`
+    case 'listen': return `Ouça e escolha. (${e.options.join(' · ')})`
+    case 'chat': return `${e.speaker}: ${e.line.text}`
     case 'order': return `Ordene: ${e.tokens.join(' / ')}`
     default: return e.prompt
   }

@@ -39,13 +39,19 @@
    "id": "en-w18-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “He asked me where I lived.”?",
    "options": [
-    "He asked me where I lived.",
-    "He asked me where did I live."
+    "Ela perguntou se eu era casado.",
+    "Perguntaram o que eu queria.",
+    "Ele me perguntou onde eu morava."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A pergunta vira frase comum: sem do ou did.",
+   "why": [
+    "“Ela perguntou se eu era casado.” se diz “She asked if I was married.”.",
+    "“Perguntaram o que eu queria.” se diz “They asked what I wanted.”.",
+    ""
+   ],
    "example": {
     "text": "He asked me where I lived.",
     "translation": "Ele me perguntou onde eu morava."
@@ -157,16 +163,17 @@
   },
   {
    "id": "en-w18-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I wonder why she left.”?",
+   "explanation": "I wonder = me pergunto.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I wonder why she left.",
+   "rate": 1.05,
    "options": [
     "Eu me pergunto por que ela foi embora.",
     "Ele me perguntou onde eu morava.",
     "Ela perguntou se eu era casado."
    ],
    "answer": 0,
-   "explanation": "I wonder = me pergunto.",
    "why": [
     "",
     "“Ele me perguntou onde eu morava.” se diz “He asked me where I lived.”.",
@@ -225,6 +232,25 @@
    "example": {
     "text": "I wonder why she left.",
     "translation": "Eu me pergunto por que ela foi embora."
+   }
+  },
+  {
+   "id": "en-w18-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "He asked me where did I live.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "He asked me where I lived."
+   ],
+   "explanation": "A pergunta vira frase comum: sem do ou did.",
+   "example": {
+    "text": "He asked me where I lived.",
+    "translation": "Ele me perguntou onde eu morava."
+   },
+   "more": {
+    "text": "Could you tell me where the bank is?",
+    "translation": "Poderia me dizer onde fica o banco?"
    }
   },
   {

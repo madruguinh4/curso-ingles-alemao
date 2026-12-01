@@ -1,0 +1,495 @@
+{
+ "id": "en-w10-a8",
+ "weekId": "en-w10",
+ "language": "en",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "apologize",
+     "translation": "desculpar-se"
+    },
+    {
+     "term": "necessary",
+     "translation": "necessário"
+    },
+    {
+     "term": "safe",
+     "translation": "seguro"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "apologize",
+     "translation": "desculpar-se"
+    },
+    {
+     "term": "necessary",
+     "translation": "necessário"
+    },
+    {
+     "term": "safe",
+     "translation": "seguro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "belong",
+     "translation": "pertencer"
+    },
+    {
+     "term": "adult",
+     "translation": "adulto"
+    },
+    {
+     "term": "count",
+     "translation": "contar"
+    },
+    {
+     "term": "pink",
+     "translation": "rosa (cor)"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "belong",
+     "translation": "pertencer"
+    },
+    {
+     "term": "adult",
+     "translation": "adulto"
+    },
+    {
+     "term": "count",
+     "translation": "contar"
+    },
+    {
+     "term": "pink",
+     "translation": "rosa (cor)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "traveller",
+     "translation": "viajante"
+    },
+    {
+     "term": "bite",
+     "translation": "morder"
+    },
+    {
+     "term": "essay",
+     "translation": "redação"
+    },
+    {
+     "term": "bigger",
+     "translation": "maior"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "traveller",
+     "translation": "viajante"
+    },
+    {
+     "term": "bite",
+     "translation": "morder"
+    },
+    {
+     "term": "essay",
+     "translation": "redação"
+    },
+    {
+     "term": "bigger",
+     "translation": "maior"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w10-a8-s1",
+   "explanation": "apologize = desculpar-se",
+   "example": {
+    "text": "You don't have to apologize.",
+    "translation": "Você não precisa se desculpar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You don't have to apologize.",
+   "rate": 0.95,
+   "options": [
+    "Você não precisa se desculpar.",
+    "Eu fiz o que era necessário.",
+    "As pessoas querem se sentir seguras."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu fiz o que era necessário.” se diz “I did what was necessary.”.",
+    "“As pessoas querem se sentir seguras.” se diz “People want to feel safe.”."
+   ]
+  },
+  {
+   "id": "en-w10-a8-s2",
+   "explanation": "necessary = necessário",
+   "example": {
+    "text": "I did what was necessary.",
+    "translation": "Eu fiz o que era necessário."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu fiz o que era necessário.”",
+   "tokens": [
+    "I",
+    "did",
+    "what",
+    "was",
+    "necessary"
+   ],
+   "answer": "I did what was necessary"
+  },
+  {
+   "id": "en-w10-a8-s3",
+   "explanation": "safe = seguro",
+   "example": {
+    "text": "People want to feel safe.",
+    "translation": "As pessoas querem se sentir seguras."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "People want to feel ___. (As pessoas querem se sentir seguras.)",
+   "answers": [
+    "safe"
+   ]
+  },
+  {
+   "id": "en-w10-a8-s4",
+   "explanation": "belong = pertencer",
+   "example": {
+    "text": "These books belong to me.",
+    "translation": "Estes livros são meus."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "These books belong to me.",
+   "rate": 0.95,
+   "options": [
+    "Agora você é adulto.",
+    "Estes livros são meus.",
+    "Conto com sua ajuda."
+   ],
+   "answer": 1,
+   "why": [
+    "“Agora você é adulto.” se diz “You are now an adult.”.",
+    "",
+    "“Conto com sua ajuda.” se diz “I count on your help.”."
+   ]
+  },
+  {
+   "id": "en-w10-a8-s5",
+   "explanation": "adult = adulto",
+   "example": {
+    "text": "You are now an adult.",
+    "translation": "Agora você é adulto."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Agora você é adulto.”",
+   "tokens": [
+    "You",
+    "are",
+    "now",
+    "an",
+    "adult"
+   ],
+   "answer": "You are now an adult"
+  },
+  {
+   "id": "en-w10-a8-s6",
+   "explanation": "count = contar",
+   "example": {
+    "text": "I count on your help.",
+    "translation": "Conto com sua ajuda."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ on your help. (Conto com sua ajuda.)",
+   "answers": [
+    "count"
+   ]
+  },
+  {
+   "id": "en-w10-a8-s7",
+   "explanation": "pink = rosa (cor)",
+   "example": {
+    "text": "I have a pink car.",
+    "translation": "Eu tenho um carro rosa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have a pink car.",
+   "rate": 0.95,
+   "options": [
+    "Eu não sou muito de viajar.",
+    "Eu tenho um carro rosa.",
+    "Posso dar uma mordidinha?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu não sou muito de viajar.” se diz “I am not much of a traveller.”.",
+    "",
+    "“Posso dar uma mordidinha?” se diz “Can I have a bite?”."
+   ]
+  },
+  {
+   "id": "en-w10-a8-s8",
+   "explanation": "traveller = viajante",
+   "example": {
+    "text": "I am not much of a traveller.",
+    "translation": "Eu não sou muito de viajar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não sou muito de viajar.”",
+   "tokens": [
+    "I",
+    "am",
+    "not",
+    "much",
+    "of",
+    "a",
+    "traveller"
+   ],
+   "answer": "I am not much of a traveller"
+  },
+  {
+   "id": "en-w10-a8-s9",
+   "explanation": "bite = morder",
+   "example": {
+    "text": "Can I have a bite?",
+    "translation": "Posso dar uma mordidinha?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Can I have a ___? (Posso dar uma mordidinha?)",
+   "answers": [
+    "bite"
+   ]
+  },
+  {
+   "id": "en-w10-a8-s10",
+   "explanation": "essay = redação",
+   "example": {
+    "text": "I have to write an essay.",
+    "translation": "Eu tenho de escrever uma redação."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have to write an essay.",
+   "rate": 0.95,
+   "options": [
+    "Você não precisa se desculpar.",
+    "Eu tenho de escrever uma redação.",
+    "Eu fiz o que era necessário."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você não precisa se desculpar.” se diz “You don't have to apologize.”.",
+    "",
+    "“Eu fiz o que era necessário.” se diz “I did what was necessary.”."
+   ]
+  },
+  {
+   "id": "en-w10-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "You don't have to apologize.",
+   "answers": [
+    "You don't have to apologize."
+   ],
+   "explanation": "Você não precisa se desculpar.",
+   "lang": "en",
+   "example": {
+    "text": "You don't have to apologize.",
+    "translation": "Você não precisa se desculpar."
+   }
+  },
+  {
+   "id": "en-w10-a8-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Which hotel is better?",
+    "translation": "Qual hotel é melhor?"
+   },
+   "options": [
+    {
+     "text": "This one is cheaper.",
+     "translation": "Este é mais barato.",
+     "ok": true,
+     "reply": {
+      "text": "OK, let's take it.",
+      "translation": "Certo, vamos ficar com ele."
+     }
+    },
+    {
+     "text": "This one is bigger, but more expensive.",
+     "translation": "Este é maior, porém mais caro.",
+     "ok": true,
+     "reply": {
+      "text": "We don't have enough money.",
+      "translation": "Não temos dinheiro suficiente."
+     }
+    },
+    {
+     "text": "I am better, thanks.",
+     "translation": "Estou melhor, obrigado.",
+     "ok": false,
+     "reply": {
+      "text": "No, the hotel!",
+      "translation": "Não, o hotel!"
+     },
+     "why": "Ela quer comparar hotéis; essa frase fala da sua saúde."
+    }
+   ],
+   "example": {
+    "text": "This one is cheaper.",
+    "translation": "Este é mais barato."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w10-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "You don't have to apologize.\nI did what was necessary.\nPeople want to feel safe.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w10-a8-v1",
+   "term": "apologize",
+   "translation": "desculpar-se",
+   "example": "You don't have to apologize.",
+   "exampleTranslation": "Você não precisa se desculpar."
+  },
+  {
+   "id": "en-w10-a8-v2",
+   "term": "necessary",
+   "translation": "necessário",
+   "example": "I did what was necessary.",
+   "exampleTranslation": "Eu fiz o que era necessário."
+  },
+  {
+   "id": "en-w10-a8-v3",
+   "term": "safe",
+   "translation": "seguro",
+   "example": "People want to feel safe.",
+   "exampleTranslation": "As pessoas querem se sentir seguras."
+  },
+  {
+   "id": "en-w10-a8-v4",
+   "term": "belong",
+   "translation": "pertencer",
+   "example": "These books belong to me.",
+   "exampleTranslation": "Estes livros são meus."
+  },
+  {
+   "id": "en-w10-a8-v5",
+   "term": "adult",
+   "translation": "adulto",
+   "example": "You are now an adult.",
+   "exampleTranslation": "Agora você é adulto."
+  },
+  {
+   "id": "en-w10-a8-v6",
+   "term": "count",
+   "translation": "contar",
+   "example": "I count on your help.",
+   "exampleTranslation": "Conto com sua ajuda."
+  },
+  {
+   "id": "en-w10-a8-v7",
+   "term": "pink",
+   "translation": "rosa (cor)",
+   "example": "I have a pink car.",
+   "exampleTranslation": "Eu tenho um carro rosa."
+  },
+  {
+   "id": "en-w10-a8-v8",
+   "term": "traveller",
+   "translation": "viajante",
+   "example": "I am not much of a traveller.",
+   "exampleTranslation": "Eu não sou muito de viajar."
+  },
+  {
+   "id": "en-w10-a8-v9",
+   "term": "bite",
+   "translation": "morder",
+   "example": "Can I have a bite?",
+   "exampleTranslation": "Posso dar uma mordidinha?"
+  },
+  {
+   "id": "en-w10-a8-v10",
+   "term": "essay",
+   "translation": "redação",
+   "example": "I have to write an essay.",
+   "exampleTranslation": "Eu tenho de escrever uma redação."
+  },
+  {
+   "id": "en-w10-a8-x1",
+   "term": "bigger",
+   "translation": "maior",
+   "example": "This one is bigger, but more expensive.",
+   "exampleTranslation": "Este é maior, porém mais caro."
+  }
+ ],
+ "sources": [
+  "2283649",
+  "2314870",
+  "2012175",
+  "454418",
+  "16387",
+  "17302",
+  "5175139",
+  "1450",
+  "27796",
+  "2360617"
+ ]
+}

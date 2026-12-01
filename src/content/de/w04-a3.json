@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w04-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Uhr",
+     "translation": "hora; relógio"
+    },
+    {
+     "term": "der Kurs",
+     "translation": "curso"
+    },
+    {
+     "term": "Schreiben",
+     "translation": "escrever"
+    },
+    {
+     "term": "dein",
+     "translation": "seu, teu"
+    },
+    {
+     "term": "das Jahr",
+     "translation": "ano"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -301,25 +330,26 @@
   },
   {
    "id": "de-w04-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “ônibus”?",
-   "options": [
-    "gehen",
-    "der Bus",
-    "nach Hause"
-   ],
-   "answer": 1,
    "explanation": "der Bus = ônibus",
-   "why": [
-    "“gehen” quer dizer “ir (a pé)”.",
-    "",
-    "“nach Hause” quer dizer “para casa”."
-   ],
    "example": {
     "text": "Ich fahre mit dem Bus.",
     "translation": "Eu vou de ônibus."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "der Bus",
+   "rate": 0.8,
+   "options": [
+    "ir (a pé)",
+    "ônibus",
+    "para casa"
+   ],
+   "answer": 1,
+   "why": [
+    "“ir (a pé)” se diz “gehen”.",
+    "",
+    "“para casa” se diz “nach Hause”."
+   ]
   },
   {
    "id": "de-w04-a3-d",
@@ -408,6 +438,90 @@
    "translation": "dormir",
    "example": "Wir schlafen um elf.",
    "exampleTranslation": "Nós dormimos às onze."
+  },
+  {
+   "id": "de-w04-a3-y1",
+   "term": "stehe",
+   "translation": "(eu) me levanto",
+   "example": "Ich stehe um sechs auf.",
+   "exampleTranslation": "Eu me levanto às seis."
+  },
+  {
+   "id": "de-w04-a3-y2",
+   "term": "auf",
+   "translation": "em cima de",
+   "example": "Ich stehe um sechs auf.",
+   "exampleTranslation": "Eu me levanto às seis."
+  },
+  {
+   "id": "de-w04-a3-y3",
+   "term": "frühstücke",
+   "translation": "(eu) tomo café da manhã",
+   "example": "Ich frühstücke um sieben.",
+   "exampleTranslation": "Eu tomo café da manhã às sete."
+  },
+  {
+   "id": "de-w04-a3-y4",
+   "term": "fahre",
+   "translation": "(eu) vou (de veículo)",
+   "example": "Ich fahre mit dem Bus.",
+   "exampleTranslation": "Eu vou de ônibus."
+  },
+  {
+   "id": "de-w04-a3-y5",
+   "term": "mit",
+   "translation": "com, de",
+   "example": "Ich fahre mit dem Bus.",
+   "exampleTranslation": "Eu vou de ônibus."
+  },
+  {
+   "id": "de-w04-a3-y6",
+   "term": "dem",
+   "translation": "o, ao (depois de mit)",
+   "example": "Ich fahre mit dem Bus.",
+   "exampleTranslation": "Eu vou de ônibus."
+  },
+  {
+   "id": "de-w04-a3-y7",
+   "term": "geht",
+   "translation": "vai",
+   "example": "Sie geht nach Hause.",
+   "exampleTranslation": "Ela vai para casa."
+  },
+  {
+   "id": "de-w04-a3-y8",
+   "term": "elf",
+   "translation": "onze",
+   "example": "Wir schlafen um elf.",
+   "exampleTranslation": "Nós dormimos às onze."
+  },
+  {
+   "id": "de-w04-a3-y9",
+   "term": "wann",
+   "translation": "quando",
+   "example": "Wann stehst du auf?",
+   "exampleTranslation": "Quando você se levanta?"
+  },
+  {
+   "id": "de-w04-a3-y10",
+   "term": "stehst",
+   "translation": "(você) se levanta",
+   "example": "Wann stehst du auf?",
+   "exampleTranslation": "Quando você se levanta?"
+  },
+  {
+   "id": "de-w04-a3-y11",
+   "term": "acht",
+   "translation": "oito",
+   "example": "Um acht. Ich frühstücke um neun.",
+   "exampleTranslation": "Às oito. Tomo café às nove."
+  },
+  {
+   "id": "de-w04-a3-y12",
+   "term": "Glück",
+   "translation": "sorte",
+   "example": "Du hast Glück!",
+   "exampleTranslation": "Que sorte!"
   }
  ]
 }

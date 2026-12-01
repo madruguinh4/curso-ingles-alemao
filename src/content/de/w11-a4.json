@@ -40,13 +40,19 @@
    "id": "de-w11-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Wenn es regnet, bleibe ich zu Hause.”?",
    "options": [
-    "Wenn es regnet, bleibe ich",
-    "Wenn es regnet, ich bleibe"
+    "Me ligue se precisar de ajuda.",
+    "Se chover, fico em casa.",
+    "Quando tenho tempo, cozinho."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Depois da parte com wenn vem logo o verbo.",
+   "why": [
+    "“Me ligue se precisar de ajuda.” se diz “Ruf mich an, wenn du Hilfe brauchst.”.",
+    "",
+    "“Quando tenho tempo, cozinho.” se diz “Wenn ich Zeit habe, koche ich.”."
+   ],
    "example": {
     "text": "Wenn es regnet, bleibe ich zu Hause.",
     "translation": "Se chover, fico em casa."
@@ -159,16 +165,17 @@
   },
   {
    "id": "de-w11-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Warte hier, bis ich komme.”?",
+   "explanation": "Bis = até.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Warte hier, bis ich komme.",
+   "rate": 0.95,
    "options": [
     "Se chover, fico em casa.",
     "Me ligue se precisar de ajuda.",
     "Espere aqui até eu chegar."
    ],
    "answer": 2,
-   "explanation": "Bis = até.",
    "why": [
     "“Se chover, fico em casa.” se diz “Wenn es regnet, bleibe ich zu Hause.”.",
     "“Me ligue se precisar de ajuda.” se diz “Ruf mich an, wenn du Hilfe brauchst.”.",
@@ -235,6 +242,26 @@
    "more": {
     "text": "Bis später!",
     "translation": "Até mais!"
+   }
+  },
+  {
+   "id": "de-w11-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Wenn es regnet, ich bleibe",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Wenn es regnet, bleibe ich",
+    "Wenn es regnet, bleibe ich zu Hause."
+   ],
+   "explanation": "Depois da parte com wenn vem logo o verbo.",
+   "example": {
+    "text": "Wenn es regnet, bleibe ich zu Hause.",
+    "translation": "Se chover, fico em casa."
+   },
+   "more": {
+    "text": "Ich bleibe hier, weil ich müde bin.",
+    "translation": "Fico aqui porque estou cansado."
    }
   },
   {

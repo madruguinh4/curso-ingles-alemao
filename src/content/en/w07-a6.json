@@ -37,13 +37,19 @@
    "id": "en-w07-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “I have a headache.”?",
    "options": [
-    "I have a headache.",
-    "I am with headache."
+    "Minhas costas doem.",
+    "Estou com dor de cabeça.",
+    "Você deveria ir ao médico."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Dor usa have.",
+   "why": [
+    "“Minhas costas doem.” se diz “My back hurts.”.",
+    "",
+    "“Você deveria ir ao médico.” se diz “You should see a doctor.”."
+   ],
    "example": {
     "text": "I have a headache.",
     "translation": "Estou com dor de cabeça."
@@ -138,16 +144,17 @@
   },
   {
    "id": "en-w07-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Can you help me, please?”?",
+   "explanation": "Help me = me ajude.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Can you help me, please?",
+   "rate": 0.8,
    "options": [
     "Estou com dor de cabeça.",
     "Minhas costas doem.",
     "Você pode me ajudar, por favor?"
    ],
    "answer": 2,
-   "explanation": "Help me = me ajude.",
    "why": [
     "“Estou com dor de cabeça.” se diz “I have a headache.”.",
     "“Minhas costas doem.” se diz “My back hurts.”.",
@@ -206,6 +213,25 @@
    "example": {
     "text": "Can you help me, please?",
     "translation": "Você pode me ajudar, por favor?"
+   }
+  },
+  {
+   "id": "en-w07-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "I am with headache.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "I have a headache."
+   ],
+   "explanation": "Dor usa have.",
+   "example": {
+    "text": "I have a headache.",
+    "translation": "Estou com dor de cabeça."
+   },
+   "more": {
+    "text": "No. I have a headache and I'm cold.",
+    "translation": "Não. Estou com dor de cabeça e com frio."
    }
   },
   {

@@ -1,0 +1,419 @@
+{
+ "id": "de-w09-a9",
+ "weekId": "de-w09",
+ "language": "de",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "liebst",
+     "translation": "(você) ama"
+    },
+    {
+     "term": "Kamera",
+     "translation": "câmera"
+    },
+    {
+     "term": "eingeladen",
+     "translation": "convidado"
+    },
+    {
+     "term": "Blut",
+     "translation": "sangue"
+    },
+    {
+     "term": "unbedingt",
+     "translation": "sem falta"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "liebst",
+     "translation": "(você) ama"
+    },
+    {
+     "term": "Kamera",
+     "translation": "câmera"
+    },
+    {
+     "term": "eingeladen",
+     "translation": "convidado"
+    },
+    {
+     "term": "Blut",
+     "translation": "sangue"
+    },
+    {
+     "term": "unbedingt",
+     "translation": "sem falta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "verändert",
+     "translation": "mudado"
+    },
+    {
+     "term": "bekam",
+     "translation": "recebeu"
+    },
+    {
+     "term": "ewig",
+     "translation": "eterno"
+    },
+    {
+     "term": "Polizist",
+     "translation": "policial"
+    },
+    {
+     "term": "geheiratet",
+     "translation": "casado"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "verändert",
+     "translation": "mudado"
+    },
+    {
+     "term": "bekam",
+     "translation": "recebeu"
+    },
+    {
+     "term": "ewig",
+     "translation": "eterno"
+    },
+    {
+     "term": "Polizist",
+     "translation": "policial"
+    },
+    {
+     "term": "geheiratet",
+     "translation": "casado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w09-a9-s1",
+   "explanation": "liebst = (você) ama",
+   "example": {
+    "text": "Warum liebst du mich?",
+    "translation": "Por que você me ama?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Warum liebst du mich?",
+   "rate": 0.95,
+   "options": [
+    "Por que você me ama?",
+    "Perdi a minha câmera.",
+    "Seus filhos estão convidados, também."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Perdi a minha câmera.” se diz “Ich habe meine Kamera verloren.”.",
+    "“Seus filhos estão convidados, também.” se diz “Eure Kinder sind auch eingeladen.”."
+   ]
+  },
+  {
+   "id": "de-w09-a9-s2",
+   "explanation": "Kamera = câmera",
+   "example": {
+    "text": "Ich habe meine Kamera verloren.",
+    "translation": "Perdi a minha câmera."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Perdi a minha câmera.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "meine",
+    "Kamera",
+    "verloren"
+   ],
+   "answer": "Ich habe meine Kamera verloren"
+  },
+  {
+   "id": "de-w09-a9-s3",
+   "explanation": "eingeladen = convidado",
+   "example": {
+    "text": "Eure Kinder sind auch eingeladen.",
+    "translation": "Seus filhos estão convidados, também."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Eure Kinder sind auch ___. (Seus filhos estão convidados, também.)",
+   "answers": [
+    "eingeladen"
+   ]
+  },
+  {
+   "id": "de-w09-a9-s4",
+   "explanation": "Blut = sangue",
+   "example": {
+    "text": "Du hast viel Blut verloren.",
+    "translation": "Você perdeu muito sangue."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du hast viel Blut verloren.",
+   "rate": 0.95,
+   "options": [
+    "Eu tenho que ir ao banco sem falta.",
+    "Você perdeu muito sangue.",
+    "Eu mudei tanto assim?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu tenho que ir ao banco sem falta.” se diz “Ich muss unbedingt zur Bank.”.",
+    "",
+    "“Eu mudei tanto assim?” se diz “Habe ich mich so sehr verändert?”."
+   ]
+  },
+  {
+   "id": "de-w09-a9-s5",
+   "explanation": "unbedingt = sem falta",
+   "example": {
+    "text": "Ich muss unbedingt zur Bank.",
+    "translation": "Eu tenho que ir ao banco sem falta."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tenho que ir ao banco sem falta.”",
+   "tokens": [
+    "Ich",
+    "muss",
+    "unbedingt",
+    "zur",
+    "Bank"
+   ],
+   "answer": "Ich muss unbedingt zur Bank"
+  },
+  {
+   "id": "de-w09-a9-s6",
+   "explanation": "verändert = mudado",
+   "example": {
+    "text": "Habe ich mich so sehr verändert?",
+    "translation": "Eu mudei tanto assim?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Habe ich mich so sehr ___? (Eu mudei tanto assim?)",
+   "answers": [
+    "verändert"
+   ]
+  },
+  {
+   "id": "de-w09-a9-s7",
+   "explanation": "bekam = recebeu",
+   "example": {
+    "text": "Sie bekam immer, was sie wollte.",
+    "translation": "Ela sempre conseguia o que queria."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie bekam immer, was sie wollte.",
+   "rate": 0.95,
+   "options": [
+    "Eu não posso esperar eternamente.",
+    "Ela sempre conseguia o que queria.",
+    "Por que você é um policial, Tom?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu não posso esperar eternamente.” se diz “Ich kann nicht ewig warten.”.",
+    "",
+    "“Por que você é um policial, Tom?” se diz “Warum bist du Polizist, Tom?”."
+   ]
+  },
+  {
+   "id": "de-w09-a9-s8",
+   "explanation": "ewig = eterno",
+   "example": {
+    "text": "Ich kann nicht ewig warten.",
+    "translation": "Eu não posso esperar eternamente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não posso esperar eternamente.”",
+   "tokens": [
+    "Ich",
+    "kann",
+    "nicht",
+    "ewig",
+    "warten"
+   ],
+   "answer": "Ich kann nicht ewig warten"
+  },
+  {
+   "id": "de-w09-a9-s9",
+   "explanation": "Polizist = policial",
+   "example": {
+    "text": "Warum bist du Polizist, Tom?",
+    "translation": "Por que você é um policial, Tom?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Warum bist du ___, Tom? (Por que você é um policial, Tom?)",
+   "answers": [
+    "Polizist"
+   ]
+  },
+  {
+   "id": "de-w09-a9-s10",
+   "explanation": "geheiratet = casado",
+   "example": {
+    "text": "Sie haben geheiratet, als sie jung waren.",
+    "translation": "Eles se casaram quando eram jovens."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie haben geheiratet, als sie jung waren.",
+   "rate": 0.95,
+   "options": [
+    "Eles se casaram quando eram jovens.",
+    "Por que você me ama?",
+    "Perdi a minha câmera."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Por que você me ama?” se diz “Warum liebst du mich?”.",
+    "“Perdi a minha câmera.” se diz “Ich habe meine Kamera verloren.”."
+   ]
+  },
+  {
+   "id": "de-w09-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Warum liebst du mich?",
+   "answers": [
+    "Warum liebst du mich?"
+   ],
+   "explanation": "Por que você me ama?",
+   "lang": "de",
+   "example": {
+    "text": "Warum liebst du mich?",
+    "translation": "Por que você me ama?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w09-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Warum liebst du mich?\nIch habe meine Kamera verloren.\nEure Kinder sind auch eingeladen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w09-a9-v1",
+   "term": "liebst",
+   "translation": "(você) ama",
+   "example": "Warum liebst du mich?",
+   "exampleTranslation": "Por que você me ama?"
+  },
+  {
+   "id": "de-w09-a9-v2",
+   "term": "Kamera",
+   "translation": "câmera",
+   "example": "Ich habe meine Kamera verloren.",
+   "exampleTranslation": "Perdi a minha câmera."
+  },
+  {
+   "id": "de-w09-a9-v3",
+   "term": "eingeladen",
+   "translation": "convidado",
+   "example": "Eure Kinder sind auch eingeladen.",
+   "exampleTranslation": "Seus filhos estão convidados, também."
+  },
+  {
+   "id": "de-w09-a9-v4",
+   "term": "Blut",
+   "translation": "sangue",
+   "example": "Du hast viel Blut verloren.",
+   "exampleTranslation": "Você perdeu muito sangue."
+  },
+  {
+   "id": "de-w09-a9-v5",
+   "term": "unbedingt",
+   "translation": "sem falta",
+   "example": "Ich muss unbedingt zur Bank.",
+   "exampleTranslation": "Eu tenho que ir ao banco sem falta."
+  },
+  {
+   "id": "de-w09-a9-v6",
+   "term": "verändert",
+   "translation": "mudado",
+   "example": "Habe ich mich so sehr verändert?",
+   "exampleTranslation": "Eu mudei tanto assim?"
+  },
+  {
+   "id": "de-w09-a9-v7",
+   "term": "bekam",
+   "translation": "recebeu",
+   "example": "Sie bekam immer, was sie wollte.",
+   "exampleTranslation": "Ela sempre conseguia o que queria."
+  },
+  {
+   "id": "de-w09-a9-v8",
+   "term": "ewig",
+   "translation": "eterno",
+   "example": "Ich kann nicht ewig warten.",
+   "exampleTranslation": "Eu não posso esperar eternamente."
+  },
+  {
+   "id": "de-w09-a9-v9",
+   "term": "Polizist",
+   "translation": "policial",
+   "example": "Warum bist du Polizist, Tom?",
+   "exampleTranslation": "Por que você é um policial, Tom?"
+  },
+  {
+   "id": "de-w09-a9-v10",
+   "term": "geheiratet",
+   "translation": "casado",
+   "example": "Sie haben geheiratet, als sie jung waren.",
+   "exampleTranslation": "Eles se casaram quando eram jovens."
+  }
+ ],
+ "sources": [
+  "703780",
+  "396503",
+  "13992428",
+  "3359210",
+  "2824645",
+  "3385097",
+  "966085",
+  "2886467",
+  "4236540",
+  "662280"
+ ]
+}

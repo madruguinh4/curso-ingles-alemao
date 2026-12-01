@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w06-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "left",
+     "translation": "esquerda"
+    },
+    {
+     "term": "bank",
+     "translation": "banco"
+    },
+    {
+     "term": "discuss",
+     "translation": "discutir (um tema)"
+    },
+    {
+     "term": "was",
+     "translation": "era, estava"
+    },
+    {
+     "term": "go",
+     "translation": "ir"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -169,25 +198,26 @@
   },
   {
    "id": "en-w06-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “plataforma”?",
-   "options": [
-    "late",
-    "platform",
-    "need"
-   ],
-   "answer": 1,
    "explanation": "platform = plataforma",
-   "why": [
-    "“late” quer dizer “atrasado(a)”.",
-    "",
-    "“need” quer dizer “precisar”."
-   ],
    "example": {
     "text": "Which platform is it?",
     "translation": "Qual é a plataforma?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "platform",
+   "rate": 0.8,
+   "options": [
+    "atrasado(a)",
+    "plataforma",
+    "precisar"
+   ],
+   "answer": 1,
+   "why": [
+    "“atrasado(a)” se diz “late”.",
+    "",
+    "“precisar” se diz “need”."
+   ]
   },
   {
    "id": "en-w06-a5-d",

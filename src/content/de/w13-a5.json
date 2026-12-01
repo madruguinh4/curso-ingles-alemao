@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w13-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "sollen",
+     "translation": "dever"
+    },
+    {
+     "term": "buchen",
+     "translation": "reservar"
+    },
+    {
+     "term": "schönes",
+     "translation": "bonito"
+    },
+    {
+     "term": "M",
+     "translation": "M (tamanho)"
+    },
+    {
+     "term": "Strand",
+     "translation": "praia"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -89,8 +118,8 @@
      "translation": "faça"
     },
     {
-     "term": "nimm",
-     "translation": "pegue, tome"
+     "term": "seid",
+     "translation": "sejam"
     }
    ]
   },
@@ -113,8 +142,8 @@
      "translation": "faça"
     },
     {
-     "term": "nimm",
-     "translation": "pegue, tome"
+     "term": "seid",
+     "translation": "sejam"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -126,10 +155,6 @@
   {
    "type": "words",
    "items": [
-    {
-     "term": "seid",
-     "translation": "sejam"
-    },
     {
      "term": "vergiss",
      "translation": "esqueça"
@@ -155,10 +180,6 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "seid",
-     "translation": "sejam"
-    },
-    {
      "term": "vergiss",
      "translation": "esqueça"
     },
@@ -177,8 +198,8 @@
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "Seid bitte leise!",
-    "translation": "Façam silêncio, por favor!"
+    "text": "Vergiss den Schlüssel nicht!",
+    "translation": "Não esqueça a chave!"
    }
   },
   {
@@ -227,25 +248,26 @@
   },
   {
    "id": "de-w13-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “sentar-se”?",
-   "options": [
-    "vergessen",
-    "ausmachen",
-    "Platz nehmen"
-   ],
-   "answer": 2,
    "explanation": "Platz nehmen = sentar-se",
-   "why": [
-    "“vergessen” quer dizer “esquecer”.",
-    "“ausmachen” quer dizer “apagar, desligar”.",
-    ""
-   ],
    "example": {
     "text": "Nehmen Sie Platz.",
     "translation": "Sente-se, por favor."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Platz nehmen",
+   "rate": 0.95,
+   "options": [
+    "esquecer",
+    "apagar, desligar",
+    "sentar-se"
+   ],
+   "answer": 2,
+   "why": [
+    "“esquecer” se diz “vergessen”.",
+    "“apagar, desligar” se diz “ausmachen”.",
+    ""
+   ]
   },
   {
    "id": "de-w13-a5-d",
@@ -322,6 +344,27 @@
    "id": "de-w13-a5-v6",
    "term": "vergessen",
    "translation": "esquecer",
+   "example": "Vergiss den Schlüssel nicht!",
+   "exampleTranslation": "Não esqueça a chave!"
+  },
+  {
+   "id": "de-w13-a5-y1",
+   "term": "mach",
+   "translation": "faça",
+   "example": "Mach bitte das Licht aus.",
+   "exampleTranslation": "Apague a luz, por favor."
+  },
+  {
+   "id": "de-w13-a5-y2",
+   "term": "seid",
+   "translation": "sejam",
+   "example": "Seid bitte leise!",
+   "exampleTranslation": "Façam silêncio, por favor!"
+  },
+  {
+   "id": "de-w13-a5-y3",
+   "term": "vergiss",
+   "translation": "esqueça",
    "example": "Vergiss den Schlüssel nicht!",
    "exampleTranslation": "Não esqueça a chave!"
   },

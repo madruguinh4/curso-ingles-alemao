@@ -24,7 +24,7 @@ export function Talk() {
     <Screen title={`Conversação — ${LANGUAGE_NAMES[lang]}`}>
       <div className="grid gap-4">
         <Notice kind="warn">
-          <b>O tutor de conversação com IA não está nesta versão.</b> Ele exige um servidor para guardar as chaves das APIs de IA, transcrição e voz — colocar chaves dentro do app seria inseguro. Reconhecimento de voz e avaliação de pronúncia também ficam de fora; o app não finge que avalia sua fala.
+          <b>O tutor de conversação com IA não está nesta versão.</b> Ele exige um servidor para guardar as chaves das APIs de IA, transcrição e voz — colocar chaves dentro do app seria inseguro. O botão “Falar e comparar” grava sua voz e mostra o que o navegador entendeu. Ele não dá nota de pronúncia.
         </Notice>
 
         <Card>

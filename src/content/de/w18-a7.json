@@ -1,0 +1,278 @@
+{
+ "id": "de-w18-a7",
+ "weekId": "de-w18",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "gegen",
+     "translation": "contra"
+    },
+    {
+     "term": "ganzen",
+     "translation": "inteiro"
+    },
+    {
+     "term": "Liste",
+     "translation": "lista"
+    },
+    {
+     "term": "Erklärt",
+     "translation": "explicado"
+    },
+    {
+     "term": "Konto",
+     "translation": "conta"
+    }
+   ]
+  },
+  {
+   "id": "de-w18-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gegen",
+     "translation": "contra"
+    },
+    {
+     "term": "ganzen",
+     "translation": "inteiro"
+    },
+    {
+     "term": "Liste",
+     "translation": "lista"
+    },
+    {
+     "term": "Erklärt",
+     "translation": "explicado"
+    },
+    {
+     "term": "Konto",
+     "translation": "conta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w18-a7-s1",
+   "explanation": "gegen = contra",
+   "example": {
+    "text": "Ich bin gegen diese Reise.",
+    "translation": "Sou contra essa viagem."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin gegen diese Reise.",
+   "rate": 1.05,
+   "options": [
+    "Devo passar a tarde toda aqui.",
+    "O meu nome deveria estar naquela lista.",
+    "Sou contra essa viagem."
+   ],
+   "answer": 2,
+   "why": [
+    "“Devo passar a tarde toda aqui.” se diz “Ich soll den ganzen Nachmittag hier sein.”.",
+    "“O meu nome deveria estar naquela lista.” se diz “Mein Name sollte auf dieser Liste stehen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w18-a7-s2",
+   "explanation": "ganzen = inteiro",
+   "example": {
+    "text": "Ich soll den ganzen Nachmittag hier sein.",
+    "translation": "Devo passar a tarde toda aqui."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Devo passar a tarde toda aqui.”",
+   "tokens": [
+    "Ich",
+    "soll",
+    "den",
+    "ganzen",
+    "Nachmittag",
+    "hier",
+    "sein"
+   ],
+   "answer": "Ich soll den ganzen Nachmittag hier sein"
+  },
+  {
+   "id": "de-w18-a7-s3",
+   "explanation": "Liste = lista",
+   "example": {
+    "text": "Mein Name sollte auf dieser Liste stehen.",
+    "translation": "O meu nome deveria estar naquela lista."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein Name sollte auf dieser ___ stehen. (O meu nome deveria estar naquela lista.)",
+   "answers": [
+    "Liste"
+   ]
+  },
+  {
+   "id": "de-w18-a7-s4",
+   "explanation": "Erklärt = explicado",
+   "example": {
+    "text": "Erklärt mir jemand, was da passiert?",
+    "translation": "Alguém me explica o que está acontecendo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Erklärt mir jemand, was da passiert?",
+   "rate": 1.05,
+   "options": [
+    "Abra a sua conta.",
+    "Sou contra essa viagem.",
+    "Alguém me explica o que está acontecendo?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Abra a sua conta.” se diz “Eröffnen Sie Ihr Konto.”.",
+    "“Sou contra essa viagem.” se diz “Ich bin gegen diese Reise.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w18-a7-s5",
+   "explanation": "Konto = conta",
+   "example": {
+    "text": "Eröffnen Sie Ihr Konto.",
+    "translation": "Abra a sua conta."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Abra a sua conta.”",
+   "tokens": [
+    "Eröffnen",
+    "Sie",
+    "Ihr",
+    "Konto"
+   ],
+   "answer": "Eröffnen Sie Ihr Konto"
+  },
+  {
+   "id": "de-w18-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich bin gegen diese Reise.",
+   "answers": [
+    "Ich bin gegen diese Reise."
+   ],
+   "explanation": "Sou contra essa viagem.",
+   "lang": "de",
+   "example": {
+    "text": "Ich bin gegen diese Reise.",
+    "translation": "Sou contra essa viagem."
+   }
+  },
+  {
+   "id": "de-w18-a7-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Was hat der Arzt gesagt?",
+    "translation": "O que o médico disse?"
+   },
+   "options": [
+    {
+     "text": "Er hat gesagt, ich soll mehr schlafen.",
+     "translation": "Ele disse para eu dormir mais.",
+     "ok": true,
+     "reply": {
+      "text": "Dann geh nach Hause!",
+      "translation": "Então vá para casa!"
+     }
+    },
+    {
+     "text": "Er hat gesagt, dass alles gut ist.",
+     "translation": "Ele disse que está tudo bem.",
+     "ok": true,
+     "reply": {
+      "text": "Zum Glück!",
+      "translation": "Que sorte!"
+     }
+    },
+    {
+     "text": "Er hat gesagt, dass ist alles gut.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "Depois de dass, o verbo vai para o fim: dass alles gut ist."
+    }
+   ],
+   "example": {
+    "text": "Er hat gesagt, ich soll mehr schlafen.",
+    "translation": "Ele disse para eu dormir mais."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w18-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich bin gegen diese Reise.\nIch soll den ganzen Nachmittag hier sein.\nMein Name sollte auf dieser Liste stehen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w18-a7-v1",
+   "term": "gegen",
+   "translation": "contra",
+   "example": "Ich bin gegen diese Reise.",
+   "exampleTranslation": "Sou contra essa viagem."
+  },
+  {
+   "id": "de-w18-a7-v2",
+   "term": "ganzen",
+   "translation": "inteiro",
+   "example": "Ich soll den ganzen Nachmittag hier sein.",
+   "exampleTranslation": "Devo passar a tarde toda aqui."
+  },
+  {
+   "id": "de-w18-a7-v3",
+   "term": "Liste",
+   "translation": "lista",
+   "example": "Mein Name sollte auf dieser Liste stehen.",
+   "exampleTranslation": "O meu nome deveria estar naquela lista."
+  },
+  {
+   "id": "de-w18-a7-v4",
+   "term": "Erklärt",
+   "translation": "explicado",
+   "example": "Erklärt mir jemand, was da passiert?",
+   "exampleTranslation": "Alguém me explica o que está acontecendo?"
+  },
+  {
+   "id": "de-w18-a7-v5",
+   "term": "Konto",
+   "translation": "conta",
+   "example": "Eröffnen Sie Ihr Konto.",
+   "exampleTranslation": "Abra a sua conta."
+  }
+ ],
+ "sources": [
+  "6167168",
+  "4951735",
+  "3831979",
+  "5173090",
+  "384912"
+ ]
+}

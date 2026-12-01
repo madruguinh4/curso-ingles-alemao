@@ -66,14 +66,15 @@
   },
   {
    "id": "en-w08-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "We were tired.",
-    "We was tired."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós estávamos cansados.”",
+   "tokens": [
+    "We",
+    "were",
+    "tired"
    ],
-   "answer": 0,
+   "answer": "We were tired",
    "explanation": "Are no passado = were.",
    "example": {
     "text": "We were tired.",
@@ -148,16 +149,17 @@
   },
   {
    "id": "en-w08-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “It was rainy last week.”?",
+   "explanation": "Last week = semana passada.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "It was rainy last week.",
+   "rate": 0.8,
    "options": [
     "Estava chuvoso na semana passada.",
     "Eu estava em casa ontem.",
     "Nós estávamos cansados."
    ],
    "answer": 0,
-   "explanation": "Last week = semana passada.",
    "why": [
     "",
     "“Eu estava em casa ontem.” se diz “I was at home yesterday.”.",
@@ -215,11 +217,11 @@
    }
   },
   {
-   "id": "en-w08-a2-t",
+   "id": "en-w08-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Nós estávamos cansados.",
-   "instruction": "Escreva em inglês. Use: were",
+   "prompt": "We was tired.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "We were tired."
    ],
@@ -231,6 +233,25 @@
    "more": {
     "text": "Were you at the party?",
     "translation": "Você estava na festa?"
+   }
+  },
+  {
+   "id": "en-w08-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Você estava na festa?",
+   "instruction": "Escreva em inglês. Use: Were",
+   "answers": [
+    "Were you at the party?"
+   ],
+   "explanation": "Na pergunta, were vem primeiro.",
+   "example": {
+    "text": "Were you at the party?",
+    "translation": "Você estava na festa?"
+   },
+   "more": {
+    "text": "We were tired.",
+    "translation": "Nós estávamos cansados."
    }
   },
   {

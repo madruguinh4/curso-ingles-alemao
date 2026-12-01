@@ -67,14 +67,17 @@
   },
   {
    "id": "de-w02-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Ich bin zwanzig Jahre alt.",
-    "Ich habe zwanzig Jahre."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tenho vinte anos.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "zwanzig",
+    "Jahre",
+    "alt"
    ],
-   "answer": 0,
+   "answer": "Ich bin zwanzig Jahre alt",
    "explanation": "Idade usa bin, não habe.",
    "example": {
     "text": "Ich bin zwanzig Jahre alt.",
@@ -149,16 +152,17 @@
   },
   {
    "id": "de-w02-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Mein Bruder ist achtzehn.”?",
+   "explanation": "De 13 a 19, o número termina em -zehn.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mein Bruder ist achtzehn.",
+   "rate": 0.8,
    "options": [
     "Meu irmão tem dezoito anos.",
     "Quantos anos você tem?",
     "Eu tenho vinte anos."
    ],
    "answer": 0,
-   "explanation": "De 13 a 19, o número termina em -zehn.",
    "why": [
     "",
     "“Quantos anos você tem?” se diz “Wie alt bist du?”.",
@@ -216,11 +220,11 @@
    }
   },
   {
-   "id": "de-w02-a2-t",
+   "id": "de-w02-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Eu tenho vinte anos.",
-   "instruction": "Escreva em alemão. Use: bin",
+   "prompt": "Ich habe zwanzig Jahre.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Ich bin zwanzig Jahre alt."
    ],
@@ -232,6 +236,25 @@
    "more": {
     "text": "Ich bin zwanzig. Und du?",
     "translation": "Tenho vinte. E você?"
+   }
+  },
+  {
+   "id": "de-w02-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela tem trinta anos.",
+   "instruction": "Escreva em alemão. Use: ist",
+   "answers": [
+    "Sie ist dreißig."
+   ],
+   "explanation": "Com er e sie (ela), use ist.",
+   "example": {
+    "text": "Sie ist dreißig.",
+    "translation": "Ela tem trinta anos."
+   },
+   "more": {
+    "text": "Er ist erst zehn.",
+    "translation": "Ele só tem dez anos."
    }
   },
   {

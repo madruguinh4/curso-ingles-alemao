@@ -1,0 +1,494 @@
+{
+ "id": "en-w16-a8",
+ "weekId": "en-w16",
+ "language": "en",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "shade",
+     "translation": "sombra"
+    },
+    {
+     "term": "silly",
+     "translation": "bobo"
+    },
+    {
+     "term": "crime",
+     "translation": "crime"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "shade",
+     "translation": "sombra"
+    },
+    {
+     "term": "silly",
+     "translation": "bobo"
+    },
+    {
+     "term": "crime",
+     "translation": "crime"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "appear",
+     "translation": "aparecer"
+    },
+    {
+     "term": "education",
+     "translation": "educação"
+    },
+    {
+     "term": "happily",
+     "translation": "alegremente"
+    },
+    {
+     "term": "direct",
+     "translation": "direto"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "appear",
+     "translation": "aparecer"
+    },
+    {
+     "term": "education",
+     "translation": "educação"
+    },
+    {
+     "term": "happily",
+     "translation": "alegremente"
+    },
+    {
+     "term": "direct",
+     "translation": "direto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "powerful",
+     "translation": "poderoso"
+    },
+    {
+     "term": "ability",
+     "translation": "habilidade"
+    },
+    {
+     "term": "expert",
+     "translation": "especialista"
+    },
+    {
+     "term": "first",
+     "translation": "primeiro"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "powerful",
+     "translation": "poderoso"
+    },
+    {
+     "term": "ability",
+     "translation": "habilidade"
+    },
+    {
+     "term": "expert",
+     "translation": "especialista"
+    },
+    {
+     "term": "first",
+     "translation": "primeiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w16-a8-s1",
+   "explanation": "shade = sombra",
+   "example": {
+    "text": "Let's sit where there is some shade.",
+    "translation": "Vamos sentar onde tem sombra."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Let's sit where there is some shade.",
+   "rate": 1.05,
+   "options": [
+    "Vamos sentar onde tem sombra.",
+    "Vamos, não seja bobo.",
+    "O amor não é um crime."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Vamos, não seja bobo.” se diz “Come on, don't be silly.”.",
+    "“O amor não é um crime.” se diz “Love is not a crime.”."
+   ]
+  },
+  {
+   "id": "en-w16-a8-s2",
+   "explanation": "silly = bobo",
+   "example": {
+    "text": "Come on, don't be silly.",
+    "translation": "Vamos, não seja bobo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vamos, não seja bobo.”",
+   "tokens": [
+    "Come",
+    "on",
+    "don't",
+    "be",
+    "silly"
+   ],
+   "answer": "Come on don't be silly"
+  },
+  {
+   "id": "en-w16-a8-s3",
+   "explanation": "crime = crime",
+   "example": {
+    "text": "Love is not a crime.",
+    "translation": "O amor não é um crime."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Love is not a ___. (O amor não é um crime.)",
+   "answers": [
+    "crime"
+   ]
+  },
+  {
+   "id": "en-w16-a8-s4",
+   "explanation": "appear = aparecer",
+   "example": {
+    "text": "You have to appear in person.",
+    "translation": "Deve apresentar-se pessoalmente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You have to appear in person.",
+   "rate": 1.05,
+   "options": [
+    "Este livro é sobre educação.",
+    "Deve apresentar-se pessoalmente.",
+    "Eles viveram felizes para sempre."
+   ],
+   "answer": 1,
+   "why": [
+    "“Este livro é sobre educação.” se diz “This book is about education.”.",
+    "",
+    "“Eles viveram felizes para sempre.” se diz “They lived happily ever after.”."
+   ]
+  },
+  {
+   "id": "en-w16-a8-s5",
+   "explanation": "education = educação",
+   "example": {
+    "text": "This book is about education.",
+    "translation": "Este livro é sobre educação."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este livro é sobre educação.”",
+   "tokens": [
+    "This",
+    "book",
+    "is",
+    "about",
+    "education"
+   ],
+   "answer": "This book is about education"
+  },
+  {
+   "id": "en-w16-a8-s6",
+   "explanation": "happily = alegremente",
+   "example": {
+    "text": "They lived happily ever after.",
+    "translation": "Eles viveram felizes para sempre."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "They lived ___ ever after. (Eles viveram felizes para sempre.)",
+   "answers": [
+    "happily"
+   ]
+  },
+  {
+   "id": "en-w16-a8-s7",
+   "explanation": "direct = direto",
+   "example": {
+    "text": "Is it a direct flight?",
+    "translation": "É um voo direto?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Is it a direct flight?",
+   "rate": 1.05,
+   "options": [
+    "A esperança é mais poderosa que o medo.",
+    "É um voo direto?",
+    "Eu realmente confio em sua capacidade."
+   ],
+   "answer": 1,
+   "why": [
+    "“A esperança é mais poderosa que o medo.” se diz “Hope is more powerful than fear.”.",
+    "",
+    "“Eu realmente confio em sua capacidade.” se diz “I really trust his ability.”."
+   ]
+  },
+  {
+   "id": "en-w16-a8-s8",
+   "explanation": "powerful = poderoso",
+   "example": {
+    "text": "Hope is more powerful than fear.",
+    "translation": "A esperança é mais poderosa que o medo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A esperança é mais poderosa que o medo.”",
+   "tokens": [
+    "Hope",
+    "is",
+    "more",
+    "powerful",
+    "than",
+    "fear"
+   ],
+   "answer": "Hope is more powerful than fear"
+  },
+  {
+   "id": "en-w16-a8-s9",
+   "explanation": "ability = habilidade",
+   "example": {
+    "text": "I really trust his ability.",
+    "translation": "Eu realmente confio em sua capacidade."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I really trust his ___. (Eu realmente confio em sua capacidade.)",
+   "answers": [
+    "ability"
+   ]
+  },
+  {
+   "id": "en-w16-a8-s10",
+   "explanation": "expert = especialista",
+   "example": {
+    "text": "I'm no expert.",
+    "translation": "Não sou muito entendido."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm no expert.",
+   "rate": 1.05,
+   "options": [
+    "Vamos sentar onde tem sombra.",
+    "Vamos, não seja bobo.",
+    "Não sou muito entendido."
+   ],
+   "answer": 2,
+   "why": [
+    "“Vamos sentar onde tem sombra.” se diz “Let's sit where there is some shade.”.",
+    "“Vamos, não seja bobo.” se diz “Come on, don't be silly.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w16-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Let's sit where there is some shade.",
+   "answers": [
+    "Let's sit where there is some shade."
+   ],
+   "explanation": "Vamos sentar onde tem sombra.",
+   "lang": "en",
+   "example": {
+    "text": "Let's sit where there is some shade.",
+    "translation": "Vamos sentar onde tem sombra."
+   }
+  },
+  {
+   "id": "en-w16-a8-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "I lost my job. What would you do?",
+    "translation": "Perdi meu emprego. O que você faria?"
+   },
+   "options": [
+    {
+     "text": "If I were you, I'd rest first.",
+     "translation": "Se eu fosse você, descansaria primeiro.",
+     "ok": true,
+     "reply": {
+      "text": "Thanks. I'm really tired.",
+      "translation": "Obrigada. Estou muito cansada."
+     }
+    },
+    {
+     "text": "I'd look for a new job.",
+     "translation": "Eu procuraria um novo emprego.",
+     "ok": true,
+     "reply": {
+      "text": "You're right. I'll start tomorrow.",
+      "translation": "Você tem razão. Começo amanhã."
+     }
+    },
+    {
+     "text": "You should have been better.",
+     "translation": "Você deveria ter sido melhor.",
+     "ok": false,
+     "reply": {
+      "text": "Oh. Thanks a lot.",
+      "translation": "Ah. Muito obrigada."
+     },
+     "why": "A frase está certa, mas culpa a pessoa. Para apoiar, dê um conselho: If I were you…"
+    }
+   ],
+   "example": {
+    "text": "If I were you, I'd rest first.",
+    "translation": "Se eu fosse você, descansaria primeiro."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w16-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Let's sit where there is some shade.\nCome on, don't be silly.\nLove is not a crime.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w16-a8-v1",
+   "term": "shade",
+   "translation": "sombra",
+   "example": "Let's sit where there is some shade.",
+   "exampleTranslation": "Vamos sentar onde tem sombra."
+  },
+  {
+   "id": "en-w16-a8-v2",
+   "term": "silly",
+   "translation": "bobo",
+   "example": "Come on, don't be silly.",
+   "exampleTranslation": "Vamos, não seja bobo."
+  },
+  {
+   "id": "en-w16-a8-v3",
+   "term": "crime",
+   "translation": "crime",
+   "example": "Love is not a crime.",
+   "exampleTranslation": "O amor não é um crime."
+  },
+  {
+   "id": "en-w16-a8-v4",
+   "term": "appear",
+   "translation": "aparecer",
+   "example": "You have to appear in person.",
+   "exampleTranslation": "Deve apresentar-se pessoalmente."
+  },
+  {
+   "id": "en-w16-a8-v5",
+   "term": "education",
+   "translation": "educação",
+   "example": "This book is about education.",
+   "exampleTranslation": "Este livro é sobre educação."
+  },
+  {
+   "id": "en-w16-a8-v6",
+   "term": "happily",
+   "translation": "alegremente",
+   "example": "They lived happily ever after.",
+   "exampleTranslation": "Eles viveram felizes para sempre."
+  },
+  {
+   "id": "en-w16-a8-v7",
+   "term": "direct",
+   "translation": "direto",
+   "example": "Is it a direct flight?",
+   "exampleTranslation": "É um voo direto?"
+  },
+  {
+   "id": "en-w16-a8-v8",
+   "term": "powerful",
+   "translation": "poderoso",
+   "example": "Hope is more powerful than fear.",
+   "exampleTranslation": "A esperança é mais poderosa que o medo."
+  },
+  {
+   "id": "en-w16-a8-v9",
+   "term": "ability",
+   "translation": "habilidade",
+   "example": "I really trust his ability.",
+   "exampleTranslation": "Eu realmente confio em sua capacidade."
+  },
+  {
+   "id": "en-w16-a8-v10",
+   "term": "expert",
+   "translation": "especialista",
+   "example": "I'm no expert.",
+   "exampleTranslation": "Não sou muito entendido."
+  },
+  {
+   "id": "en-w16-a8-x1",
+   "term": "first",
+   "translation": "primeiro",
+   "example": "If I were you, I'd rest first.",
+   "exampleTranslation": "Se eu fosse você, descansaria primeiro."
+  }
+ ],
+ "sources": [
+  "2494695",
+  "282403",
+  "1943951",
+  "264583",
+  "1404508",
+  "290772",
+  "42219",
+  "9007763",
+  "992007",
+  "869423"
+ ]
+}

@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "de-w15-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Maschine",
+     "translation": "máquina"
+    },
+    {
+     "term": "Ausland",
+     "translation": "exterior"
+    },
+    {
+     "term": "rufe",
+     "translation": "(eu) ligo"
+    },
+    {
+     "term": "große",
+     "translation": "grande"
+    },
+    {
+     "term": "helfe",
+     "translation": "(eu) ajudo"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -357,25 +386,26 @@
   },
   {
    "id": "de-w15-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “ninguém”?",
-   "options": [
-    "niemand",
-    "die Antwort",
-    "langsam"
-   ],
-   "answer": 0,
    "explanation": "niemand = ninguém",
-   "why": [
-    "",
-    "“die Antwort” quer dizer “resposta”.",
-    "“langsam” quer dizer “devagar”."
-   ],
    "example": {
     "text": "Niemand wusste die Antwort.",
     "translation": "Ninguém sabia a resposta."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "niemand",
+   "rate": 1.05,
+   "options": [
+    "ninguém",
+    "resposta",
+    "devagar"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“resposta” se diz “die Antwort”.",
+    "“devagar” se diz “langsam”."
+   ]
   },
   {
    "id": "de-w15-a1-d",
@@ -460,6 +490,76 @@
    "noun": true,
    "article": "die",
    "plural": "die Antworten"
+  },
+  {
+   "id": "de-w15-a1-y1",
+   "term": "ging",
+   "translation": "foi (a pé)",
+   "example": "Er ging langsam nach Hause.",
+   "exampleTranslation": "Ele foi devagar para casa."
+  },
+  {
+   "id": "de-w15-a1-y2",
+   "term": "fragte",
+   "translation": "perguntou",
+   "example": "Sie fragte nach dem Weg.",
+   "exampleTranslation": "Ela perguntou o caminho."
+  },
+  {
+   "id": "de-w15-a1-y3",
+   "term": "sahen",
+   "translation": "vimos",
+   "example": "Wir sahen ein altes Haus.",
+   "exampleTranslation": "Nós vimos uma casa antiga."
+  },
+  {
+   "id": "de-w15-a1-y4",
+   "term": "altes",
+   "translation": "velho",
+   "example": "Wir sahen ein altes Haus.",
+   "exampleTranslation": "Nós vimos uma casa antiga."
+  },
+  {
+   "id": "de-w15-a1-y5",
+   "term": "einmal",
+   "translation": "uma vez",
+   "example": "Es war einmal ein König.",
+   "exampleTranslation": "Era uma vez um rei."
+  },
+  {
+   "id": "de-w15-a1-y6",
+   "term": "Geschichte",
+   "translation": "história",
+   "example": "Eine Geschichte. Ein Mann ging durch den Wald.",
+   "exampleTranslation": "Uma história. Um homem andava pela floresta."
+  },
+  {
+   "id": "de-w15-a1-y7",
+   "term": "durch",
+   "translation": "através de",
+   "example": "Eine Geschichte. Ein Mann ging durch den Wald.",
+   "exampleTranslation": "Uma história. Um homem andava pela floresta."
+  },
+  {
+   "id": "de-w15-a1-y8",
+   "term": "Wald",
+   "translation": "floresta",
+   "example": "Eine Geschichte. Ein Mann ging durch den Wald.",
+   "exampleTranslation": "Uma história. Um homem andava pela floresta."
+  },
+  {
+   "id": "de-w15-a1-y9",
+   "term": "sah",
+   "translation": "viu",
+   "example": "Er sah ein Licht und hatte Angst.",
+   "exampleTranslation": "Ele viu uma luz e teve medo."
+  },
+  {
+   "id": "de-w15-a1-y10",
+   "term": "Angst",
+   "translation": "medo",
+   "example": "Er sah ein Licht und hatte Angst.",
+   "exampleTranslation": "Ele viu uma luz e teve medo."
   },
   {
    "id": "de-w15-a1-x1",

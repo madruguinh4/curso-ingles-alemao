@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w09-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Grund",
+     "translation": "motivo"
+    },
+    {
+     "term": "Kuchen",
+     "translation": "bolo"
+    },
+    {
+     "term": "nennen",
+     "translation": "chamar (dar nome)"
+    },
+    {
+     "term": "sprach",
+     "translation": "falava"
+    },
+    {
+     "term": "Radio",
+     "translation": "rádio"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -41,10 +70,6 @@
     {
      "term": "erzählen",
      "translation": "contar"
-    },
-    {
-     "term": "nichts",
-     "translation": "nada"
     }
    ]
   },
@@ -69,10 +94,6 @@
     {
      "term": "erzählen",
      "translation": "contar"
-    },
-    {
-     "term": "nichts",
-     "translation": "nada"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -85,16 +106,16 @@
    "type": "words",
    "items": [
     {
+     "term": "nichts",
+     "translation": "nada"
+    },
+    {
      "term": "ankommen",
      "translation": "chegar"
     },
     {
      "term": "eingekauft",
      "translation": "feito compras"
-    },
-    {
-     "term": "Hause",
-     "translation": "(nach Hause) casa"
     },
     {
      "term": "geblieben",
@@ -113,16 +134,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "nichts",
+     "translation": "nada"
+    },
+    {
      "term": "ankommen",
      "translation": "chegar"
     },
     {
      "term": "eingekauft",
      "translation": "feito compras"
-    },
-    {
-     "term": "Hause",
-     "translation": "(nach Hause) casa"
     },
     {
      "term": "geblieben",
@@ -243,25 +264,26 @@
   },
   {
    "id": "de-w09-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “nada”?",
-   "options": [
-    "ankommen",
-    "nichts",
-    "aufgestanden"
-   ],
-   "answer": 1,
    "explanation": "nichts = nada",
-   "why": [
-    "“ankommen” quer dizer “chegar”.",
-    "",
-    "“aufgestanden” quer dizer “levantado”."
-   ],
    "example": {
     "text": "Er hat mir nichts erzählt.",
     "translation": "Ele não me contou nada."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "nichts",
+   "rate": 0.95,
+   "options": [
+    "chegar",
+    "nada",
+    "levantado"
+   ],
+   "answer": 1,
+   "why": [
+    "“chegar” se diz “ankommen”.",
+    "",
+    "“levantado” se diz “aufgestanden”."
+   ]
   },
   {
    "id": "de-w09-a1-d",
@@ -333,6 +355,41 @@
    "translation": "chegar",
    "example": "Wann bist du angekommen?",
    "exampleTranslation": "Quando você chegou?"
+  },
+  {
+   "id": "de-w09-a1-y1",
+   "term": "eingekauft",
+   "translation": "feito compras",
+   "example": "Wir haben eingekauft.",
+   "exampleTranslation": "Nós fizemos compras."
+  },
+  {
+   "id": "de-w09-a1-y2",
+   "term": "geblieben",
+   "translation": "ficado",
+   "example": "Sie ist zu Hause geblieben.",
+   "exampleTranslation": "Ela ficou em casa."
+  },
+  {
+   "id": "de-w09-a1-y3",
+   "term": "erzählt",
+   "translation": "contado",
+   "example": "Er hat mir nichts erzählt.",
+   "exampleTranslation": "Ele não me contou nada."
+  },
+  {
+   "id": "de-w09-a1-y4",
+   "term": "angekommen",
+   "translation": "chegado",
+   "example": "Wann bist du angekommen?",
+   "exampleTranslation": "Quando você chegou?"
+  },
+  {
+   "id": "de-w09-a1-y5",
+   "term": "Abend",
+   "translation": "noite (começo)",
+   "example": "Gestern Abend. Und du?",
+   "exampleTranslation": "Ontem à noite. E você?"
   },
   {
    "id": "de-w09-a1-x2",

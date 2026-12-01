@@ -69,14 +69,18 @@
   },
   {
    "id": "de-w20-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "verantwortlich für ein Team",
-    "verantwortlich von einem Team"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sou responsável por uma equipe.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "für",
+    "ein",
+    "Team",
+    "verantwortlich"
    ],
-   "answer": 0,
+   "answer": "Ich bin für ein Team verantwortlich",
    "explanation": "Responsável por = verantwortlich für.",
    "example": {
     "text": "Ich bin für ein Team verantwortlich.",
@@ -145,16 +149,17 @@
   },
   {
    "id": "de-w20-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ich möchte mein Deutsch verbessern.”?",
+   "explanation": "Com möchte, a ação vai para o fim.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich möchte mein Deutsch verbessern.",
+   "rate": 1.05,
    "options": [
     "Quero melhorar meu alemão.",
     "Tenho cinco anos de experiência.",
     "Sou responsável por uma equipe."
    ],
    "answer": 0,
-   "explanation": "Com möchte, a ação vai para o fim.",
    "why": [
     "",
     "“Tenho cinco anos de experiência.” se diz “Ich habe fünf Jahre Erfahrung.”.",
@@ -212,18 +217,34 @@
    }
   },
   {
-   "id": "de-w20-a4-t",
+   "id": "de-w20-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Sou responsável por uma equipe.",
-   "instruction": "Escreva em alemão. Use: verantwortlich",
+   "prompt": "verantwortlich von einem Team",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "verantwortlich für ein Team",
     "Ich bin für ein Team verantwortlich."
    ],
    "explanation": "Responsável por = verantwortlich für.",
    "example": {
     "text": "Ich bin für ein Team verantwortlich.",
     "translation": "Sou responsável por uma equipe."
+   }
+  },
+  {
+   "id": "de-w20-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Estou acostumado a trabalhar em equipe.",
+   "instruction": "Escreva em alemão. Use: gewöhnt",
+   "answers": [
+    "Ich bin daran gewöhnt, im Team zu arbeiten."
+   ],
+   "explanation": "Daran anuncia a ação com zu.",
+   "example": {
+    "text": "Ich bin daran gewöhnt, im Team zu arbeiten.",
+    "translation": "Estou acostumado a trabalhar em equipe."
    }
   },
   {

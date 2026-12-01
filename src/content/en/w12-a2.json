@@ -70,14 +70,16 @@
   },
   {
    "id": "en-w12-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "I've never eaten",
-    "I've never ate"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nunca comi sushi.”",
+   "tokens": [
+    "I've",
+    "never",
+    "eaten",
+    "sushi"
    ],
-   "answer": 0,
+   "answer": "I've never eaten sushi",
    "explanation": "Nunca, na vida = have + never.",
    "example": {
     "text": "I've never eaten sushi.",
@@ -152,16 +154,17 @@
   },
   {
    "id": "en-w12-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I went there last year.”?",
+   "explanation": "Com data, passado simples: went.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I went there last year.",
+   "rate": 0.95,
    "options": [
     "Você já esteve em Paris?",
     "Nunca comi sushi.",
     "Fui lá no ano passado."
    ],
    "answer": 2,
-   "explanation": "Com data, passado simples: went.",
    "why": [
     "“Você já esteve em Paris?” se diz “Have you ever been to Paris?”.",
     "“Nunca comi sushi.” se diz “I've never eaten sushi.”.",
@@ -231,12 +234,13 @@
    }
   },
   {
-   "id": "en-w12-a2-t",
+   "id": "en-w12-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Nunca comi sushi.",
-   "instruction": "Escreva em inglês. Use: never",
+   "prompt": "I've never ate",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "I've never eaten",
     "I've never eaten sushi."
    ],
    "explanation": "Nunca, na vida = have + never.",
@@ -247,6 +251,21 @@
    "more": {
     "text": "She never eats meat.",
     "translation": "Ela nunca come carne."
+   }
+  },
+  {
+   "id": "en-w12-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela já viu esse filme.",
+   "instruction": "Escreva em inglês. Use: seen",
+   "answers": [
+    "She has seen that film."
+   ],
+   "explanation": "Com she e he, has.",
+   "example": {
+    "text": "She has seen that film.",
+    "translation": "Ela já viu esse filme."
    }
   },
   {

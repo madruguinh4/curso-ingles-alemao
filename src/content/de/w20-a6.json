@@ -65,14 +65,20 @@
   },
   {
    "id": "de-w20-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "das ich habe bestellt",
-    "das ich bestellt habe"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O produto que pedi está quebrado.”",
+   "tokens": [
+    "Das",
+    "Produkt",
+    "das",
+    "ich",
+    "bestellt",
+    "habe",
+    "ist",
+    "kaputt"
    ],
-   "answer": 1,
+   "answer": "Das Produkt das ich bestellt habe ist kaputt",
    "explanation": "Depois de \"das\", verbo no fim.",
    "example": {
     "text": "Das Produkt, das ich bestellt habe, ist kaputt.",
@@ -149,16 +155,17 @@
   },
   {
    "id": "de-w20-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Falls es keine Lösung gibt, rufe ich den Chef an.”?",
+   "explanation": "Falls = caso.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Falls es keine Lösung gibt, rufe ich den Chef an.",
+   "rate": 1.05,
    "options": [
     "Gostaria de apresentar uma reclamação.",
     "O produto que pedi está quebrado.",
     "Caso não haja solução, ligo para o chefe."
    ],
    "answer": 2,
-   "explanation": "Falls = caso.",
    "why": [
     "“Gostaria de apresentar uma reclamação.” se diz “Ich möchte eine Beschwerde einreichen.”.",
     "“O produto que pedi está quebrado.” se diz “Das Produkt, das ich bestellt habe, ist kaputt.”.",
@@ -212,12 +219,13 @@
    }
   },
   {
-   "id": "de-w20-a6-t",
+   "id": "de-w20-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "O produto que pedi está quebrado.",
-   "instruction": "Escreva em alemão. Use: habe",
+   "prompt": "das ich habe bestellt",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "das ich bestellt habe",
     "Das Produkt, das ich bestellt habe, ist kaputt."
    ],
    "explanation": "Depois de \"das\", verbo no fim.",
@@ -228,6 +236,25 @@
    "more": {
     "text": "Ich habe fünf Jahre Erfahrung.",
     "translation": "Tenho cinco anos de experiência."
+   }
+  },
+  {
+   "id": "de-w20-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Me disseram que chegaria na segunda.",
+   "instruction": "Escreva em alemão. Use: gesagt",
+   "answers": [
+    "Mir wurde gesagt, dass es am Montag kommt."
+   ],
+   "explanation": "Mir wurde gesagt = me disseram.",
+   "example": {
+    "text": "Mir wurde gesagt, dass es am Montag kommt.",
+    "translation": "Me disseram que chegaria na segunda."
+   },
+   "more": {
+    "text": "Der Arzt hat gesagt, ich soll mehr schlafen.",
+    "translation": "O médico disse para eu dormir mais."
    }
   },
   {

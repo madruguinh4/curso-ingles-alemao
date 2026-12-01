@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "en-w10-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "expensive",
+     "translation": "caro"
+    },
+    {
+     "term": "weather",
+     "translation": "tempo (clima)"
+    },
+    {
+     "term": "consider",
+     "translation": "considerar"
+    },
+    {
+     "term": "sleeping",
+     "translation": "dormindo"
+    },
+    {
+     "term": "tired",
+     "translation": "cansado(a)"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -43,10 +72,6 @@
     {
      "term": "worst",
      "translation": "pior (de todos)"
-    },
-    {
-     "term": "easy",
-     "translation": "fácil"
     }
    ]
   },
@@ -71,10 +96,6 @@
     {
      "term": "worst",
      "translation": "pior (de todos)"
-    },
-    {
-     "term": "easy",
-     "translation": "fácil"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -86,6 +107,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "easy",
+     "translation": "fácil"
+    },
     {
      "term": "way",
      "translation": "jeito, caminho"
@@ -101,10 +126,6 @@
     {
      "term": "easiest",
      "translation": "o mais fácil"
-    },
-    {
-     "term": "restaurant",
-     "translation": "restaurante"
     }
    ]
   },
@@ -115,6 +136,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "easy",
+     "translation": "fácil"
+    },
+    {
      "term": "way",
      "translation": "jeito, caminho"
     },
@@ -129,10 +154,6 @@
     {
      "term": "easiest",
      "translation": "o mais fácil"
-    },
-    {
-     "term": "restaurant",
-     "translation": "restaurante"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -145,8 +166,8 @@
    "type": "words",
    "items": [
     {
-     "term": "next",
-     "translation": "próximo"
+     "term": "restaurant",
+     "translation": "restaurante"
     },
     {
      "term": "cheapest",
@@ -173,8 +194,8 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "next",
-     "translation": "próximo"
+     "term": "restaurant",
+     "translation": "restaurante"
     },
     {
      "term": "cheapest",
@@ -195,8 +216,8 @@
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "The one next to the station.",
-    "translation": "O que fica ao lado da estação."
+    "text": "What's the best restaurant here?",
+    "translation": "Qual é o melhor restaurante daqui?"
    }
   },
   {
@@ -245,25 +266,26 @@
   },
   {
    "id": "en-w10-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “fácil”?",
-   "options": [
-    "way",
-    "easy",
-    "country"
-   ],
-   "answer": 1,
    "explanation": "easy = fácil",
-   "why": [
-    "“way” quer dizer “jeito, caminho”.",
-    "",
-    "“country” quer dizer “país”."
-   ],
    "example": {
     "text": "What's the easiest way?",
     "translation": "Qual é o jeito mais fácil?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "easy",
+   "rate": 0.95,
+   "options": [
+    "jeito, caminho",
+    "fácil",
+    "país"
+   ],
+   "answer": 1,
+   "why": [
+    "“jeito, caminho” se diz “way”.",
+    "",
+    "“país” se diz “country”."
+   ]
   },
   {
    "id": "en-w10-a3-d",
@@ -335,6 +357,41 @@
    "translation": "jeito, caminho",
    "example": "What's the easiest way?",
    "exampleTranslation": "Qual é o jeito mais fácil?"
+  },
+  {
+   "id": "en-w10-a3-y1",
+   "term": "biggest",
+   "translation": "o maior",
+   "example": "It's the biggest city in the country.",
+   "exampleTranslation": "É a maior cidade do país."
+  },
+  {
+   "id": "en-w10-a3-y2",
+   "term": "most",
+   "translation": "o mais",
+   "example": "This is the most beautiful beach.",
+   "exampleTranslation": "Esta é a praia mais bonita."
+  },
+  {
+   "id": "en-w10-a3-y3",
+   "term": "easiest",
+   "translation": "o mais fácil",
+   "example": "What's the easiest way?",
+   "exampleTranslation": "Qual é o jeito mais fácil?"
+  },
+  {
+   "id": "en-w10-a3-y4",
+   "term": "restaurant",
+   "translation": "restaurante",
+   "example": "What's the best restaurant here?",
+   "exampleTranslation": "Qual é o melhor restaurante daqui?"
+  },
+  {
+   "id": "en-w10-a3-y5",
+   "term": "cheapest",
+   "translation": "o mais barato",
+   "example": "No, it's the cheapest!",
+   "exampleTranslation": "Não, é o mais barato!"
   },
   {
    "id": "en-w10-a3-x1",

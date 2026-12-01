@@ -66,14 +66,18 @@
   },
   {
    "id": "de-w02-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Mein Nummer",
-    "Meine Nummer"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu número é cinco, dois, nove.”",
+   "tokens": [
+    "Meine",
+    "Nummer",
+    "ist",
+    "fünf",
+    "zwei",
+    "neun"
    ],
-   "answer": 1,
+   "answer": "Meine Nummer ist fünf zwei neun",
    "explanation": "Palavra com die: meine.",
    "example": {
     "text": "Meine Nummer ist fünf, zwei, neun.",
@@ -144,16 +148,17 @@
   },
   {
    "id": "de-w02-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ruf mich bitte an.”?",
+   "explanation": "Anrufen se separa: ruf … an.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ruf mich bitte an.",
+   "rate": 0.8,
    "options": [
     "Qual é o seu número?",
     "Me ligue, por favor.",
     "Meu número é cinco, dois, nove."
    ],
    "answer": 1,
-   "explanation": "Anrufen se separa: ruf … an.",
    "why": [
     "“Qual é o seu número?” se diz “Wie ist deine Nummer?”.",
     "",
@@ -223,18 +228,33 @@
    }
   },
   {
-   "id": "de-w02-a6-t",
+   "id": "de-w02-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Meu número é cinco, dois, nove.",
-   "instruction": "Escreva em alemão. Use: Meine",
+   "prompt": "Mein Nummer",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
-    "Meine Nummer ist fünf, zwei, neun."
+    "Meine Nummer"
    ],
    "explanation": "Palavra com die: meine.",
    "example": {
     "text": "Meine Nummer ist fünf, zwei, neun.",
     "translation": "Meu número é cinco, dois, nove."
+   }
+  },
+  {
+   "id": "de-w02-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Qual é o seu endereço?",
+   "instruction": "Escreva em alemão. Use: Adresse",
+   "answers": [
+    "Wie ist deine Adresse?"
+   ],
+   "explanation": "Deine = seu, sua, com palavras die.",
+   "example": {
+    "text": "Wie ist deine Adresse?",
+    "translation": "Qual é o seu endereço?"
    }
   },
   {

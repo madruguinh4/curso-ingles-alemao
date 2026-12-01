@@ -65,10 +65,16 @@ export function Settings() {
         </Card>
 
         <Card>
+          <h2 className="font-semibold mb-2">Sons da comemoração</h2>
+          <Choice legend="Sons da comemoração" value={p.sounds === false ? 'nao' : 'sim'} onChange={(v) => saveProfile({ sounds: v === 'sim' })}
+            options={[{ value: 'sim', label: 'Tocar e vibrar' }, { value: 'nao', label: 'Em silêncio' }]} />
+        </Card>
+
+        <Card>
           <h2 className="font-semibold mb-2">Falar em voz alta</h2>
           <Choice legend="Microfone" value={p.micAllowed ? 'sim' : 'nao'} onChange={(v) => saveProfile({ micAllowed: v === 'sim' })}
             options={[{ value: 'sim', label: 'Posso falar em voz alta' }, { value: 'nao', label: 'Nem sempre' }]} />
-          <p className="text-sm muted mt-2">Só muda as instruções das atividades orais. O app não grava nem reconhece voz nesta versão.</p>
+          <p className="text-sm muted mt-2">Só muda as instruções das atividades orais. A gravação de “Falar e comparar” nunca é salva.</p>
         </Card>
 
         <Card>

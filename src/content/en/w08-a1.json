@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "en-w08-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "grass",
+     "translation": "grama"
+    },
+    {
+     "term": "star",
+     "translation": "estrela"
+    },
+    {
+     "term": "note",
+     "translation": "anotação"
+    },
+    {
+     "term": "one",
+     "translation": "um"
+    },
+    {
+     "term": "soccer",
+     "translation": "futebol"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -213,25 +242,26 @@
   },
   {
    "id": "en-w08-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “festa”?",
-   "options": [
-    "party",
-    "film",
-    "rainy"
-   ],
-   "answer": 0,
    "explanation": "party = festa",
-   "why": [
-    "",
-    "“film” quer dizer “filme”.",
-    "“rainy” quer dizer “chuvoso(a)”."
-   ],
    "example": {
     "text": "Were you at the party?",
     "translation": "Você estava na festa?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "party",
+   "rate": 0.8,
+   "options": [
+    "festa",
+    "filme",
+    "chuvoso(a)"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“filme” se diz “film”.",
+    "“chuvoso(a)” se diz “rainy”."
+   ]
   },
   {
    "id": "en-w08-a1-d",
@@ -317,6 +347,27 @@
    "translation": "semana passada",
    "example": "It was rainy last week.",
    "exampleTranslation": "Estava chuvoso na semana passada."
+  },
+  {
+   "id": "en-w08-a1-y1",
+   "term": "wasn't",
+   "translation": "não era, não estava",
+   "example": "The film wasn't good.",
+   "exampleTranslation": "O filme não foi bom."
+  },
+  {
+   "id": "en-w08-a1-y2",
+   "term": "good",
+   "translation": "bom",
+   "example": "The film wasn't good.",
+   "exampleTranslation": "O filme não foi bom."
+  },
+  {
+   "id": "en-w08-a1-y3",
+   "term": "all",
+   "translation": "todo, tudo",
+   "example": "We were all tired.",
+   "exampleTranslation": "Todos nós estávamos cansados."
   }
  ]
 }

@@ -109,14 +109,15 @@
   },
   {
    "id": "en-w01-a2-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "You are Leo.",
-    "Are Leo."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você é o Leo.”",
+   "tokens": [
+    "You",
+    "are",
+    "Leo"
    ],
-   "answer": 0,
+   "answer": "You are Leo",
    "explanation": "Em inglês o \"você\" nunca some.",
    "example": {
     "text": "You are Leo.",
@@ -135,16 +136,17 @@
   },
   {
    "id": "en-w01-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “See you later!”?",
+   "explanation": "Para se despedir.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "See you later!",
+   "rate": 0.8,
    "options": [
     "Oi! Eu sou o Tom.",
     "Até mais!",
     "Meu nome é Ana."
    ],
    "answer": 1,
-   "explanation": "Para se despedir.",
    "why": [
     "“Oi! Eu sou o Tom.” se diz “Hi! I'm Tom.”.",
     "",
@@ -211,6 +213,25 @@
    "more": {
     "text": "Nice to meet you too. See you later!",
     "translation": "Prazer também. Até mais!"
+   }
+  },
+  {
+   "id": "en-w01-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Are Leo.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "You are Leo."
+   ],
+   "explanation": "Em inglês o \"você\" nunca some.",
+   "example": {
+    "text": "You are Leo.",
+    "translation": "Você é o Leo."
+   },
+   "more": {
+    "text": "Nice to meet you.",
+    "translation": "Prazer em conhecer você."
    }
   },
   {

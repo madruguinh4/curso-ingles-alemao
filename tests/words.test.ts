@@ -4,7 +4,7 @@ import { LESSONS } from '../src/lib/content'
 // A regra do curso: ninguém precisa usar uma palavra que ainda não aprendeu.
 // Verifica o conteúdo gerado, tela a tela, sem confiar no gerador.
 const forms = (s: string) => (s.replace(/’/g, "'").match(/\p{L}+(?:'\p{L}+)*(?:-\p{L}+)*/gu) ?? []).map((w) => w.toLowerCase())
-const NAMES = new Set('tom ana julia leo lukas weber mark amy sam lucy emma paul reed reiter sara lena maria lima brown braun london paris rome rio bristol lisbon brazil spain canada japan china dutch são paulo bonn berlin münchen wien hamburg wolfsburg lissabon olinda minas brasilien deutschland'.split(' '))
+const NAMES = new Set('mary anas tom ana julia leo lukas weber mark amy sam lucy emma paul reed reiter sara lena maria lima brown braun london paris rome rio bristol lisbon brazil spain canada japan china dutch são paulo bonn berlin münchen wien hamburg wolfsburg lissabon olinda minas brasilien deutschland'.split(' ')).add("ana's")
 
 describe('words are taught before they are used', () => {
   for (const lang of ['en', 'de'] as const) {
@@ -14,7 +14,7 @@ describe('words are taught before they are used', () => {
       const bad: string[] = []
       for (const l of LESSONS.filter((x) => x.language === lang)) {
         // Expressões valem na aula de palavras e na de uso que vem logo depois.
-        if (Number(l.id.slice(-1)) % 2 === 1) local = new Set<string>()
+        if (Number(l.id.match(/a(\d+)$/)![1]) % 2 === 1) local = new Set<string>()
         const need = (where: string, text: string) => { for (const f of forms(text)) if (!known.has(f) && !local.has(f) && !NAMES.has(f)) bad.push(`${l.id} ${where}: ${f}`) }
         l.steps.forEach((s, i) => {
           if (s.type === 'words') for (const w of s.items) {
@@ -28,9 +28,12 @@ describe('words are taught before they are used', () => {
           else if (s.type === 'dialogue') s.lines.forEach((x) => need(`s${i}`, x.text))
           else if (s.type === 'reading') { need(`s${i}`, s.title); s.sentences.forEach((x) => need(`s${i}`, x.text)) }
           else if (s.type === 'order' && !/-r\d$/.test(s.id)) need(`s${i}`, s.answer)
+          else if (s.type === 'listen') need(`s${i}`, s.text)
+          else if (s.type === 'chat') { need(`s${i}`, s.line.text); s.options.forEach((o) => { if (o.ok) need(`s${i}`, o.text); need(`s${i}`, o.reply.text) }) }
+          else if (s.type === 'gap') need(`s${i}`, s.prompt.replace(/ \([^()]*\)$/, '').replace('___', s.answers[0]))
           else if (s.type === 'dictation') need(`s${i}`, s.text)
           else if (s.type === 'transform') need(`s${i}`, s.answers[0])
-          else if (s.type === 'match') s.pairs.forEach((p) => need(`s${i}`, p.term))
+          else if (s.type === 'match') s.pairs.forEach((p) => need(`s${i}`, lang === 'de' ? p.term.replace(/^(der|die|das) /, '') : p.term))
         })
         need('production', l.production.type === 'free' ? l.production.model : '')
       }

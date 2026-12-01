@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w06-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Wohnung",
+     "translation": "apartamento"
+    },
+    {
+     "term": "der Tisch",
+     "translation": "mesa"
+    },
+    {
+     "term": "Glas",
+     "translation": "copo, vidro"
+    },
+    {
+     "term": "noch",
+     "translation": "ainda"
+    },
+    {
+     "term": "oh",
+     "translation": "ah"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -220,25 +249,26 @@
   },
   {
    "id": "de-w06-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “direita”?",
-   "options": [
-    "das Hotel",
-    "neben",
-    "rechts"
-   ],
-   "answer": 2,
    "explanation": "rechts = direita",
-   "why": [
-    "“das Hotel” quer dizer “hotel”.",
-    "“neben” quer dizer “ao lado de”.",
-    ""
-   ],
    "example": {
     "text": "Das Hotel ist rechts.",
     "translation": "O hotel fica à direita."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "rechts",
+   "rate": 0.8,
+   "options": [
+    "hotel",
+    "ao lado de",
+    "direita"
+   ],
+   "answer": 2,
+   "why": [
+    "“hotel” se diz “das Hotel”.",
+    "“ao lado de” se diz “neben”.",
+    ""
+   ]
   },
   {
    "id": "de-w06-a3-d",
@@ -337,6 +367,34 @@
    "noun": true,
    "article": "der",
    "plural": "die Parks"
+  },
+  {
+   "id": "de-w06-a3-y1",
+   "term": "nach",
+   "translation": "para, depois",
+   "example": "Gehen Sie nach links.",
+   "exampleTranslation": "Vá para a esquerda."
+  },
+  {
+   "id": "de-w06-a3-y2",
+   "term": "Bank",
+   "translation": "banco",
+   "example": "Die Bank ist neben dem Park.",
+   "exampleTranslation": "O banco fica ao lado do parque."
+  },
+  {
+   "id": "de-w06-a3-y3",
+   "term": "dann",
+   "translation": "depois, então",
+   "example": "Gehen Sie geradeaus und dann nach links.",
+   "exampleTranslation": "Siga em frente e depois à esquerda."
+  },
+  {
+   "id": "de-w06-a3-y4",
+   "term": "weit",
+   "translation": "longe",
+   "example": "Ist es weit?",
+   "exampleTranslation": "É longe?"
   }
  ]
 }

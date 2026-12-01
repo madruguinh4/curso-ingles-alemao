@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, type Profile } from '../lib/db'
 import { setPreferredVoices } from '../lib/tts'
+import { setSounds } from '../lib/sfx'
 
 export const DEFAULT_PROFILE: Profile = { id: 'me', name: '', theme: 'system', textScale: 1, micAllowed: false, createdAt: '' }
 
@@ -18,6 +19,7 @@ export async function saveProfile(patch: Partial<Profile>): Promise<void> {
 export function useApplyTheme(): void {
   const p = useProfile()
   useEffect(() => { setPreferredVoices(p.voices) }, [p.voices])
+  useEffect(() => { setSounds(p.sounds !== false) }, [p.sounds])
   useEffect(() => {
     const root = document.documentElement
     const mq = window.matchMedia('(prefers-color-scheme: dark)')

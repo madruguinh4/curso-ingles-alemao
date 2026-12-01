@@ -24,6 +24,31 @@
    }
   },
   {
+   "id": "en-w02-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "actor",
+     "translation": "ator"
+    },
+    {
+     "term": "they",
+     "translation": "eles, elas"
+    },
+    {
+     "term": "correct",
+     "translation": "correto"
+    },
+    {
+     "term": "thanks",
+     "translation": "obrigado(a)"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -41,10 +66,6 @@
     {
      "term": "your",
      "translation": "seu, sua"
-    },
-    {
-     "term": "address",
-     "translation": "endereço"
     }
    ]
   },
@@ -69,10 +90,6 @@
     {
      "term": "your",
      "translation": "seu, sua"
-    },
-    {
-     "term": "address",
-     "translation": "endereço"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -84,6 +101,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "address",
+     "translation": "endereço"
+    },
     {
      "term": "repeat",
      "translation": "repetir"
@@ -99,10 +120,6 @@
     {
      "term": "what's",
      "translation": "qual é"
-    },
-    {
-     "term": "five",
-     "translation": "cinco"
     }
    ]
   },
@@ -113,6 +130,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "address",
+     "translation": "endereço"
+    },
+    {
      "term": "repeat",
      "translation": "repetir"
     },
@@ -127,10 +148,6 @@
     {
      "term": "what's",
      "translation": "qual é"
-    },
-    {
-     "term": "five",
-     "translation": "cinco"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -143,8 +160,8 @@
    "type": "words",
    "items": [
     {
-     "term": "two",
-     "translation": "dois"
+     "term": "five",
+     "translation": "cinco"
     },
     {
      "term": "nine",
@@ -171,8 +188,8 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "two",
-     "translation": "dois"
+     "term": "five",
+     "translation": "cinco"
     },
     {
      "term": "nine",
@@ -301,25 +318,26 @@
   },
   {
    "id": "en-w02-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “endereço”?",
-   "options": [
-    "repeat",
-    "please",
-    "address"
-   ],
-   "answer": 2,
    "explanation": "address = endereço",
-   "why": [
-    "“repeat” quer dizer “repetir”.",
-    "“please” quer dizer “por favor”.",
-    ""
-   ],
    "example": {
     "text": "What's your email address?",
     "translation": "Qual é o seu endereço de e-mail?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "address",
+   "rate": 0.8,
+   "options": [
+    "repetir",
+    "por favor",
+    "endereço"
+   ],
+   "answer": 2,
+   "why": [
+    "“repetir” se diz “repeat”.",
+    "“por favor” se diz “please”.",
+    ""
+   ]
   },
   {
    "id": "en-w02-a5-d",
@@ -405,6 +423,83 @@
    "translation": "ligar, chamar",
    "example": "Please call me tomorrow.",
    "exampleTranslation": "Por favor, me ligue amanhã."
+  },
+  {
+   "id": "en-w02-a5-y1",
+   "term": "what's",
+   "translation": "qual é",
+   "example": "What's your phone number?",
+   "exampleTranslation": "Qual é o número do seu telefone?"
+  },
+  {
+   "id": "en-w02-a5-y2",
+   "term": "five",
+   "translation": "cinco",
+   "example": "My number is five, two, nine.",
+   "exampleTranslation": "Meu número é cinco, dois, nove."
+  },
+  {
+   "id": "en-w02-a5-y3",
+   "term": "nine",
+   "translation": "nove",
+   "example": "My number is five, two, nine.",
+   "exampleTranslation": "Meu número é cinco, dois, nove."
+  },
+  {
+   "id": "en-w02-a5-y4",
+   "term": "email",
+   "translation": "e-mail",
+   "example": "What's your email address?",
+   "exampleTranslation": "Qual é o seu endereço de e-mail?"
+  },
+  {
+   "id": "en-w02-a5-y5",
+   "term": "can",
+   "translation": "poder",
+   "example": "Can you repeat that, please?",
+   "exampleTranslation": "Você pode repetir isso, por favor?"
+  },
+  {
+   "id": "en-w02-a5-y6",
+   "term": "that",
+   "translation": "isso, que",
+   "example": "Can you repeat that, please?",
+   "exampleTranslation": "Você pode repetir isso, por favor?"
+  },
+  {
+   "id": "en-w02-a5-y7",
+   "term": "me",
+   "translation": "me, mim",
+   "example": "Please call me tomorrow.",
+   "exampleTranslation": "Por favor, me ligue amanhã."
+  },
+  {
+   "id": "en-w02-a5-y8",
+   "term": "tomorrow",
+   "translation": "amanhã",
+   "example": "Please call me tomorrow.",
+   "exampleTranslation": "Por favor, me ligue amanhã."
+  },
+  {
+   "id": "en-w02-a5-y9",
+   "term": "it's",
+   "translation": "é, está",
+   "example": "It's five, two, nine, four.",
+   "exampleTranslation": "É cinco, dois, nove, quatro."
+  },
+  {
+   "id": "en-w02-a5-y10",
+   "term": "four",
+   "translation": "quatro",
+   "example": "It's five, two, nine, four.",
+   "exampleTranslation": "É cinco, dois, nove, quatro."
+  },
+  {
+   "id": "en-w02-a5-y11",
+   "term": "sure",
+   "translation": "claro",
+   "example": "Sure! Five, two, nine, four.",
+   "exampleTranslation": "Claro! Cinco, dois, nove, quatro."
   }
  ]
 }

@@ -93,13 +93,19 @@
    "id": "de-w06-a2-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Der Schlüssel liegt auf dem Tisch.”?",
    "options": [
-    "auf der Tisch",
-    "auf dem Tisch"
+    "O gato está embaixo da cama.",
+    "Minha bolsa está na cozinha.",
+    "A chave está em cima da mesa."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Lugar parado: der vira dem.",
+   "why": [
+    "“O gato está embaixo da cama.” se diz “Die Katze ist unter dem Bett.”.",
+    "“Minha bolsa está na cozinha.” se diz “Meine Tasche ist in der Küche.”.",
+    ""
+   ],
    "example": {
     "text": "Der Schlüssel liegt auf dem Tisch.",
     "translation": "A chave está em cima da mesa."
@@ -147,16 +153,17 @@
   },
   {
    "id": "de-w06-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Meine Tasche ist in der Küche.”?",
+   "explanation": "Lugar parado: die vira der.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Meine Tasche ist in der Küche.",
+   "rate": 0.8,
    "options": [
     "Eu moro em um apartamento.",
     "Há dois cômodos.",
     "Minha bolsa está na cozinha."
    ],
    "answer": 2,
-   "explanation": "Lugar parado: die vira der.",
    "why": [
     "“Eu moro em um apartamento.” se diz “Ich wohne in einer Wohnung.”.",
     "“Há dois cômodos.” se diz “Es gibt zwei Zimmer.”.",
@@ -223,6 +230,26 @@
    "more": {
     "text": "Ich wohne in einer Wohnung.",
     "translation": "Eu moro em um apartamento."
+   }
+  },
+  {
+   "id": "de-w06-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "auf der Tisch",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "auf dem Tisch",
+    "Der Schlüssel liegt auf dem Tisch."
+   ],
+   "explanation": "Lugar parado: der vira dem.",
+   "example": {
+    "text": "Der Schlüssel liegt auf dem Tisch.",
+    "translation": "A chave está em cima da mesa."
+   },
+   "more": {
+    "text": "Liegt er auf dem Tisch?",
+    "translation": "Está em cima da mesa?"
    }
   },
   {

@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w06-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "small",
+     "translation": "pequeno(a)"
+    },
+    {
+     "term": "key",
+     "translation": "chave"
+    },
+    {
+     "term": "cousin",
+     "translation": "primo"
+    },
+    {
+     "term": "apples",
+     "translation": "maçãs"
+    },
+    {
+     "term": "worry",
+     "translation": "preocupar-se"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -212,25 +241,26 @@
   },
   {
    "id": "en-w06-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “esquerda”?",
-   "options": [
-    "right",
-    "next to",
-    "left"
-   ],
-   "answer": 2,
    "explanation": "left = esquerda",
-   "why": [
-    "“right” quer dizer “direita”.",
-    "“next to” quer dizer “ao lado de”.",
-    ""
-   ],
    "example": {
     "text": "Turn left at the bank.",
     "translation": "Vire à esquerda no banco."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "left",
+   "rate": 0.8,
+   "options": [
+    "direita",
+    "ao lado de",
+    "esquerda"
+   ],
+   "answer": 2,
+   "why": [
+    "“direita” se diz “right”.",
+    "“ao lado de” se diz “next to”.",
+    ""
+   ]
   },
   {
    "id": "en-w06-a3-d",
@@ -316,6 +346,27 @@
    "translation": "parque",
    "example": "The hotel is next to the park.",
    "exampleTranslation": "O hotel fica ao lado do parque."
+  },
+  {
+   "id": "en-w06-a3-y1",
+   "term": "bank",
+   "translation": "banco",
+   "example": "Turn left at the bank.",
+   "exampleTranslation": "Vire à esquerda no banco."
+  },
+  {
+   "id": "en-w06-a3-y2",
+   "term": "hotel",
+   "translation": "hotel",
+   "example": "The hotel is next to the park.",
+   "exampleTranslation": "O hotel fica ao lado do parque."
+  },
+  {
+   "id": "en-w06-a3-y3",
+   "term": "far",
+   "translation": "longe",
+   "example": "Is it far?",
+   "exampleTranslation": "É longe?"
   }
  ]
 }

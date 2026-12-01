@@ -1,0 +1,494 @@
+{
+ "id": "en-w06-a7",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "butter",
+     "translation": "manteiga"
+    },
+    {
+     "term": "fire",
+     "translation": "fogo"
+    },
+    {
+     "term": "snake",
+     "translation": "cobra"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "butter",
+     "translation": "manteiga"
+    },
+    {
+     "term": "fire",
+     "translation": "fogo"
+    },
+    {
+     "term": "snake",
+     "translation": "cobra"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "photo",
+     "translation": "foto"
+    },
+    {
+     "term": "difference",
+     "translation": "diferença"
+    },
+    {
+     "term": "thin",
+     "translation": "magro, fino"
+    },
+    {
+     "term": "factory",
+     "translation": "fábrica"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "photo",
+     "translation": "foto"
+    },
+    {
+     "term": "difference",
+     "translation": "diferença"
+    },
+    {
+     "term": "thin",
+     "translation": "magro, fino"
+    },
+    {
+     "term": "factory",
+     "translation": "fábrica"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "color",
+     "translation": "cor"
+    },
+    {
+     "term": "date",
+     "translation": "data, encontro"
+    },
+    {
+     "term": "clock",
+     "translation": "relógio de parede"
+    },
+    {
+     "term": "next",
+     "translation": "próximo"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "color",
+     "translation": "cor"
+    },
+    {
+     "term": "date",
+     "translation": "data, encontro"
+    },
+    {
+     "term": "clock",
+     "translation": "relógio de parede"
+    },
+    {
+     "term": "next",
+     "translation": "próximo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w06-a7-s1",
+   "explanation": "butter = manteiga",
+   "example": {
+    "text": "How much butter do you need?",
+    "translation": "De quanta manteiga você precisa?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How much butter do you need?",
+   "rate": 0.8,
+   "options": [
+    "De quanta manteiga você precisa?",
+    "Sua lata de lixo está em chamas.",
+    "Olhem, uma cobra!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Sua lata de lixo está em chamas.” se diz “Your garbage can is on fire.”.",
+    "“Olhem, uma cobra!” se diz “Look, a snake!”."
+   ]
+  },
+  {
+   "id": "en-w06-a7-s2",
+   "explanation": "fire = fogo",
+   "example": {
+    "text": "Your garbage can is on fire.",
+    "translation": "Sua lata de lixo está em chamas."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sua lata de lixo está em chamas.”",
+   "tokens": [
+    "Your",
+    "garbage",
+    "can",
+    "is",
+    "on",
+    "fire"
+   ],
+   "answer": "Your garbage can is on fire"
+  },
+  {
+   "id": "en-w06-a7-s3",
+   "explanation": "snake = cobra",
+   "example": {
+    "text": "Look, a snake!",
+    "translation": "Olhem, uma cobra!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Look, a ___! (Olhem, uma cobra!)",
+   "answers": [
+    "snake"
+   ]
+  },
+  {
+   "id": "en-w06-a7-s4",
+   "explanation": "photo = foto",
+   "example": {
+    "text": "Look at this photo.",
+    "translation": "Olhe essa foto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Look at this photo.",
+   "rate": 0.8,
+   "options": [
+    "Olhe essa foto.",
+    "Mas existe uma pequena diferença.",
+    "Este livro é muito fino."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Mas existe uma pequena diferença.” se diz “But there is a small difference.”.",
+    "“Este livro é muito fino.” se diz “This book is very thin.”."
+   ]
+  },
+  {
+   "id": "en-w06-a7-s5",
+   "explanation": "difference = diferença",
+   "example": {
+    "text": "But there is a small difference.",
+    "translation": "Mas existe uma pequena diferença."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Mas existe uma pequena diferença.”",
+   "tokens": [
+    "But",
+    "there",
+    "is",
+    "a",
+    "small",
+    "difference"
+   ],
+   "answer": "But there is a small difference"
+  },
+  {
+   "id": "en-w06-a7-s6",
+   "explanation": "thin = magro, fino",
+   "example": {
+    "text": "This book is very thin.",
+    "translation": "Este livro é muito fino."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This book is very ___. (Este livro é muito fino.)",
+   "answers": [
+    "thin"
+   ]
+  },
+  {
+   "id": "en-w06-a7-s7",
+   "explanation": "factory = fábrica",
+   "example": {
+    "text": "I work in a factory.",
+    "translation": "Eu trabalho em uma fábrica."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I work in a factory.",
+   "rate": 0.8,
+   "options": [
+    "Você gosta dessa cor?",
+    "Eu trabalho em uma fábrica.",
+    "Eu não tenho um encontro."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você gosta dessa cor?” se diz “Do you like this color?”.",
+    "",
+    "“Eu não tenho um encontro.” se diz “I don't have a date.”."
+   ]
+  },
+  {
+   "id": "en-w06-a7-s8",
+   "explanation": "color = cor",
+   "example": {
+    "text": "Do you like this color?",
+    "translation": "Você gosta dessa cor?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você gosta dessa cor?”",
+   "tokens": [
+    "Do",
+    "you",
+    "like",
+    "this",
+    "color"
+   ],
+   "answer": "Do you like this color"
+  },
+  {
+   "id": "en-w06-a7-s9",
+   "explanation": "date = data, encontro",
+   "example": {
+    "text": "I don't have a date.",
+    "translation": "Eu não tenho um encontro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't have a ___. (Eu não tenho um encontro.)",
+   "answers": [
+    "date"
+   ]
+  },
+  {
+   "id": "en-w06-a7-s10",
+   "explanation": "clock = relógio de parede",
+   "example": {
+    "text": "Where is my clock?",
+    "translation": "Onde está meu relógio?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Where is my clock?",
+   "rate": 0.8,
+   "options": [
+    "De quanta manteiga você precisa?",
+    "Sua lata de lixo está em chamas.",
+    "Onde está meu relógio?"
+   ],
+   "answer": 2,
+   "why": [
+    "“De quanta manteiga você precisa?” se diz “How much butter do you need?”.",
+    "“Sua lata de lixo está em chamas.” se diz “Your garbage can is on fire.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w06-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "How much butter do you need?",
+   "answers": [
+    "How much butter do you need?"
+   ],
+   "explanation": "De quanta manteiga você precisa?",
+   "lang": "en",
+   "example": {
+    "text": "How much butter do you need?",
+    "translation": "De quanta manteiga você precisa?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "A small flat",
+   "sentences": [
+    {
+     "text": "I live in a small flat next to the park.",
+     "translation": "Moro em um apartamento pequeno ao lado do parque."
+    },
+    {
+     "text": "There are two bedrooms and a kitchen.",
+     "translation": "Há dois quartos e uma cozinha."
+    },
+    {
+     "text": "My cat always sleeps under the bed.",
+     "translation": "Meu gato sempre dorme embaixo da cama."
+    },
+    {
+     "text": "The station is far, but there is a bus.",
+     "translation": "A estação é longe, mas tem um ônibus."
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde o gato dorme?",
+   "options": [
+    "Na cozinha",
+    "No parque",
+    "Embaixo da cama"
+   ],
+   "answer": 2,
+   "explanation": "Embaixo da cama.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "My cat always sleeps under the bed.",
+    "translation": "Meu gato sempre dorme embaixo da cama."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w06-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "How much butter do you need?\nYour garbage can is on fire.\nLook, a snake!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w06-a7-v1",
+   "term": "butter",
+   "translation": "manteiga",
+   "example": "How much butter do you need?",
+   "exampleTranslation": "De quanta manteiga você precisa?"
+  },
+  {
+   "id": "en-w06-a7-v2",
+   "term": "fire",
+   "translation": "fogo",
+   "example": "Your garbage can is on fire.",
+   "exampleTranslation": "Sua lata de lixo está em chamas."
+  },
+  {
+   "id": "en-w06-a7-v3",
+   "term": "snake",
+   "translation": "cobra",
+   "example": "Look, a snake!",
+   "exampleTranslation": "Olhem, uma cobra!"
+  },
+  {
+   "id": "en-w06-a7-v4",
+   "term": "photo",
+   "translation": "foto",
+   "example": "Look at this photo.",
+   "exampleTranslation": "Olhe essa foto."
+  },
+  {
+   "id": "en-w06-a7-v5",
+   "term": "difference",
+   "translation": "diferença",
+   "example": "But there is a small difference.",
+   "exampleTranslation": "Mas existe uma pequena diferença."
+  },
+  {
+   "id": "en-w06-a7-v6",
+   "term": "thin",
+   "translation": "magro, fino",
+   "example": "This book is very thin.",
+   "exampleTranslation": "Este livro é muito fino."
+  },
+  {
+   "id": "en-w06-a7-v7",
+   "term": "factory",
+   "translation": "fábrica",
+   "example": "I work in a factory.",
+   "exampleTranslation": "Eu trabalho em uma fábrica."
+  },
+  {
+   "id": "en-w06-a7-v8",
+   "term": "color",
+   "translation": "cor",
+   "example": "Do you like this color?",
+   "exampleTranslation": "Você gosta dessa cor?"
+  },
+  {
+   "id": "en-w06-a7-v9",
+   "term": "date",
+   "translation": "data, encontro",
+   "example": "I don't have a date.",
+   "exampleTranslation": "Eu não tenho um encontro."
+  },
+  {
+   "id": "en-w06-a7-v10",
+   "term": "clock",
+   "translation": "relógio de parede",
+   "example": "Where is my clock?",
+   "exampleTranslation": "Onde está meu relógio?"
+  },
+  {
+   "id": "en-w06-a7-x1",
+   "term": "next",
+   "translation": "próximo",
+   "example": "I live in a small flat next to the park.",
+   "exampleTranslation": "Moro em um apartamento pequeno ao lado do parque."
+  }
+ ],
+ "sources": [
+  "8276422",
+  "3723297",
+  "4824088",
+  "3630641",
+  "10973979",
+  "2915477",
+  "2412764",
+  "58382",
+  "6691365",
+  "410905"
+ ]
+}

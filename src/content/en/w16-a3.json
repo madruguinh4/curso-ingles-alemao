@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w16-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "rich",
+     "translation": "rico"
+    },
+    {
+     "term": "say",
+     "translation": "dizer"
+    },
+    {
+     "term": "truly",
+     "translation": "verdadeiramente"
+    },
+    {
+     "term": "living",
+     "translation": "morando"
+    },
+    {
+     "term": "looked",
+     "translation": "parecia, olhou"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -236,25 +265,26 @@
   },
   {
    "id": "en-w16-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “prefiro”?",
-   "options": [
-    "so",
-    "I'd rather",
-    "wish"
-   ],
-   "answer": 1,
    "explanation": "I'd rather = prefiro",
-   "why": [
-    "“so” quer dizer “tão”.",
-    "",
-    "“wish” quer dizer “desejar (o irreal)”."
-   ],
    "example": {
     "text": "I'd rather stay at home.",
     "translation": "Prefiro ficar em casa."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'd rather",
+   "rate": 1.05,
+   "options": [
+    "tão",
+    "prefiro",
+    "desejar (o irreal)"
+   ],
+   "answer": 1,
+   "why": [
+    "“tão” se diz “so”.",
+    "",
+    "“desejar (o irreal)” se diz “wish”."
+   ]
   },
   {
    "id": "en-w16-a3-d",
@@ -326,6 +356,34 @@
    "translation": "tão",
    "example": "I wish it weren't so cold.",
    "exampleTranslation": "Queria que não estivesse tão frio."
+  },
+  {
+   "id": "en-w16-a3-y1",
+   "term": "German",
+   "translation": "alemão",
+   "example": "I wish I spoke German.",
+   "exampleTranslation": "Quem me dera falar alemão."
+  },
+  {
+   "id": "en-w16-a3-y2",
+   "term": "weren't",
+   "translation": "não fosse, não eram",
+   "example": "I wish it weren't so cold.",
+   "exampleTranslation": "Queria que não estivesse tão frio."
+  },
+  {
+   "id": "en-w16-a3-y3",
+   "term": "wishes",
+   "translation": "deseja",
+   "example": "He wishes he had a garden.",
+   "exampleTranslation": "Ele queria ter um jardim."
+  },
+  {
+   "id": "en-w16-a3-y4",
+   "term": "piano",
+   "translation": "piano",
+   "example": "I'd learn the piano.",
+   "exampleTranslation": "Aprenderia piano."
   },
   {
    "id": "en-w16-a3-x1",

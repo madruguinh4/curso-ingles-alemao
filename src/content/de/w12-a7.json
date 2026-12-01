@@ -1,0 +1,317 @@
+{
+ "id": "de-w12-a7",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "paar",
+     "translation": "(ein paar) alguns"
+    },
+    {
+     "term": "Welche",
+     "translation": "qual, quais"
+    },
+    {
+     "term": "Tage",
+     "translation": "dias"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "paar",
+     "translation": "(ein paar) alguns"
+    },
+    {
+     "term": "Welche",
+     "translation": "qual, quais"
+    },
+    {
+     "term": "Tage",
+     "translation": "dias"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "allen",
+     "translation": "todos (depois de mit, von)"
+    },
+    {
+     "term": "alten",
+     "translation": "velhos"
+    },
+    {
+     "term": "Ball",
+     "translation": "bola"
+    },
+    {
+     "term": "Lächeln",
+     "translation": "sorrir"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "allen",
+     "translation": "todos (depois de mit, von)"
+    },
+    {
+     "term": "alten",
+     "translation": "velhos"
+    },
+    {
+     "term": "Ball",
+     "translation": "bola"
+    },
+    {
+     "term": "Lächeln",
+     "translation": "sorrir"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w12-a7-s1",
+   "explanation": "paar = (ein paar) alguns",
+   "example": {
+    "text": "Ich arbeite hier jetzt seit ein paar Jahren.",
+    "translation": "Eu tenho trabalhado aqui faz alguns anos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich arbeite hier jetzt seit ein paar Jahren.",
+   "rate": 0.95,
+   "options": [
+    "Qual o tamanho desses sapatos?",
+    "Fiquem alguns dias conosco!",
+    "Eu tenho trabalhado aqui faz alguns anos."
+   ],
+   "answer": 2,
+   "why": [
+    "“Qual o tamanho desses sapatos?” se diz “Welche Größe haben diese Schuhe?”.",
+    "“Fiquem alguns dias conosco!” se diz “Bleibt ein paar Tage bei uns!”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w12-a7-s2",
+   "explanation": "Welche = qual, quais",
+   "example": {
+    "text": "Welche Größe haben diese Schuhe?",
+    "translation": "Qual o tamanho desses sapatos?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Qual o tamanho desses sapatos?”",
+   "tokens": [
+    "Welche",
+    "Größe",
+    "haben",
+    "diese",
+    "Schuhe"
+   ],
+   "answer": "Welche Größe haben diese Schuhe"
+  },
+  {
+   "id": "de-w12-a7-s3",
+   "explanation": "Tage = dias",
+   "example": {
+    "text": "Bleibt ein paar Tage bei uns!",
+    "translation": "Fiquem alguns dias conosco!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Bleibt ein paar ___ bei uns! (Fiquem alguns dias conosco!)",
+   "answers": [
+    "Tage"
+   ]
+  },
+  {
+   "id": "de-w12-a7-s4",
+   "explanation": "allen = todos (depois de mit, von)",
+   "example": {
+    "text": "Sie gefällt uns allen.",
+    "translation": "Todos nós gostamos dela."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie gefällt uns allen.",
+   "rate": 0.95,
+   "options": [
+    "Todos nós gostamos dela.",
+    "Será que ela ainda pensa neste velho amigo?",
+    "Dê-me a bola!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Será que ela ainda pensa neste velho amigo?” se diz “Denkt sie noch an ihren alten Freund?”.",
+    "“Dê-me a bola!” se diz “Gib mir den Ball!”."
+   ]
+  },
+  {
+   "id": "de-w12-a7-s5",
+   "explanation": "alten = velhos",
+   "example": {
+    "text": "Denkt sie noch an ihren alten Freund?",
+    "translation": "Será que ela ainda pensa neste velho amigo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Será que ela ainda pensa neste velho amigo?”",
+   "tokens": [
+    "Denkt",
+    "sie",
+    "noch",
+    "an",
+    "ihren",
+    "alten",
+    "Freund"
+   ],
+   "answer": "Denkt sie noch an ihren alten Freund"
+  },
+  {
+   "id": "de-w12-a7-s6",
+   "explanation": "Ball = bola",
+   "example": {
+    "text": "Gib mir den Ball!",
+    "translation": "Dê-me a bola!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Gib mir den ___! (Dê-me a bola!)",
+   "answers": [
+    "Ball"
+   ]
+  },
+  {
+   "id": "de-w12-a7-s7",
+   "explanation": "Lächeln = sorrir",
+   "example": {
+    "text": "Mir gefällt dein Lächeln.",
+    "translation": "Eu gosto do seu sorriso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mir gefällt dein Lächeln.",
+   "rate": 0.95,
+   "options": [
+    "Eu gosto do seu sorriso.",
+    "Eu tenho trabalhado aqui faz alguns anos.",
+    "Qual o tamanho desses sapatos?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu tenho trabalhado aqui faz alguns anos.” se diz “Ich arbeite hier jetzt seit ein paar Jahren.”.",
+    "“Qual o tamanho desses sapatos?” se diz “Welche Größe haben diese Schuhe?”."
+   ]
+  },
+  {
+   "id": "de-w12-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich arbeite hier jetzt seit ein paar Jahren.",
+   "answers": [
+    "Ich arbeite hier jetzt seit ein paar Jahren."
+   ],
+   "explanation": "Eu tenho trabalhado aqui faz alguns anos.",
+   "lang": "de",
+   "example": {
+    "text": "Ich arbeite hier jetzt seit ein paar Jahren.",
+    "translation": "Eu tenho trabalhado aqui faz alguns anos."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w12-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich arbeite hier jetzt seit ein paar Jahren.\nWelche Größe haben diese Schuhe?\nBleibt ein paar Tage bei uns!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w12-a7-v1",
+   "term": "paar",
+   "translation": "(ein paar) alguns",
+   "example": "Ich arbeite hier jetzt seit ein paar Jahren.",
+   "exampleTranslation": "Eu tenho trabalhado aqui faz alguns anos."
+  },
+  {
+   "id": "de-w12-a7-v2",
+   "term": "Welche",
+   "translation": "qual, quais",
+   "example": "Welche Größe haben diese Schuhe?",
+   "exampleTranslation": "Qual o tamanho desses sapatos?"
+  },
+  {
+   "id": "de-w12-a7-v3",
+   "term": "Tage",
+   "translation": "dias",
+   "example": "Bleibt ein paar Tage bei uns!",
+   "exampleTranslation": "Fiquem alguns dias conosco!"
+  },
+  {
+   "id": "de-w12-a7-v4",
+   "term": "allen",
+   "translation": "todos (depois de mit, von)",
+   "example": "Sie gefällt uns allen.",
+   "exampleTranslation": "Todos nós gostamos dela."
+  },
+  {
+   "id": "de-w12-a7-v5",
+   "term": "alten",
+   "translation": "velhos",
+   "example": "Denkt sie noch an ihren alten Freund?",
+   "exampleTranslation": "Será que ela ainda pensa neste velho amigo?"
+  },
+  {
+   "id": "de-w12-a7-v6",
+   "term": "Ball",
+   "translation": "bola",
+   "example": "Gib mir den Ball!",
+   "exampleTranslation": "Dê-me a bola!"
+  },
+  {
+   "id": "de-w12-a7-v7",
+   "term": "Lächeln",
+   "translation": "sorrir",
+   "example": "Mir gefällt dein Lächeln.",
+   "exampleTranslation": "Eu gosto do seu sorriso."
+  }
+ ],
+ "sources": [
+  "2711024",
+  "5812253",
+  "4085878",
+  "924907",
+  "12902261",
+  "1636939",
+  "1918414"
+ ]
+}

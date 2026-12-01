@@ -1,0 +1,419 @@
+{
+ "id": "en-w09-a10",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "expect",
+     "translation": "esperar (contar com)"
+    },
+    {
+     "term": "wallet",
+     "translation": "carteira"
+    },
+    {
+     "term": "bored",
+     "translation": "entediado"
+    },
+    {
+     "term": "slowly",
+     "translation": "devagar"
+    },
+    {
+     "term": "police",
+     "translation": "polícia"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "expect",
+     "translation": "esperar (contar com)"
+    },
+    {
+     "term": "wallet",
+     "translation": "carteira"
+    },
+    {
+     "term": "bored",
+     "translation": "entediado"
+    },
+    {
+     "term": "slowly",
+     "translation": "devagar"
+    },
+    {
+     "term": "police",
+     "translation": "polícia"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "understand",
+     "translation": "entender"
+    },
+    {
+     "term": "university",
+     "translation": "universidade"
+    },
+    {
+     "term": "plenty",
+     "translation": "bastante"
+    },
+    {
+     "term": "wide",
+     "translation": "largo"
+    },
+    {
+     "term": "suggest",
+     "translation": "sugerir"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "understand",
+     "translation": "entender"
+    },
+    {
+     "term": "university",
+     "translation": "universidade"
+    },
+    {
+     "term": "plenty",
+     "translation": "bastante"
+    },
+    {
+     "term": "wide",
+     "translation": "largo"
+    },
+    {
+     "term": "suggest",
+     "translation": "sugerir"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w09-a10-s1",
+   "explanation": "expect = esperar (contar com)",
+   "example": {
+    "text": "I didn't expect this question.",
+    "translation": "Eu não esperava essa pergunta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I didn't expect this question.",
+   "rate": 0.95,
+   "options": [
+    "Devolva a minha carteira.",
+    "Eu não esperava essa pergunta.",
+    "Você não está aborrecido, está?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Devolva a minha carteira.” se diz “Give me back my wallet.”.",
+    "",
+    "“Você não está aborrecido, está?” se diz “You're not bored, are you?”."
+   ]
+  },
+  {
+   "id": "en-w09-a10-s2",
+   "explanation": "wallet = carteira",
+   "example": {
+    "text": "Give me back my wallet.",
+    "translation": "Devolva a minha carteira."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Devolva a minha carteira.”",
+   "tokens": [
+    "Give",
+    "me",
+    "back",
+    "my",
+    "wallet"
+   ],
+   "answer": "Give me back my wallet"
+  },
+  {
+   "id": "en-w09-a10-s3",
+   "explanation": "bored = entediado",
+   "example": {
+    "text": "You're not bored, are you?",
+    "translation": "Você não está aborrecido, está?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You're not ___, are you? (Você não está aborrecido, está?)",
+   "answers": [
+    "bored"
+   ]
+  },
+  {
+   "id": "en-w09-a10-s4",
+   "explanation": "slowly = devagar",
+   "example": {
+    "text": "She did it slowly.",
+    "translation": "Ela fez vagarosamente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She did it slowly.",
+   "rate": 0.95,
+   "options": [
+    "Preciso de um carro de polícia.",
+    "Ela fez vagarosamente.",
+    "Eu entendo o que você está sentindo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Preciso de um carro de polícia.” se diz “I need a police car.”.",
+    "",
+    "“Eu entendo o que você está sentindo.” se diz “I understand how you feel.”."
+   ]
+  },
+  {
+   "id": "en-w09-a10-s5",
+   "explanation": "police = polícia",
+   "example": {
+    "text": "I need a police car.",
+    "translation": "Preciso de um carro de polícia."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Preciso de um carro de polícia.”",
+   "tokens": [
+    "I",
+    "need",
+    "a",
+    "police",
+    "car"
+   ],
+   "answer": "I need a police car"
+  },
+  {
+   "id": "en-w09-a10-s6",
+   "explanation": "understand = entender",
+   "example": {
+    "text": "I understand how you feel.",
+    "translation": "Eu entendo o que você está sentindo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ how you feel. (Eu entendo o que você está sentindo.)",
+   "answers": [
+    "understand"
+   ]
+  },
+  {
+   "id": "en-w09-a10-s7",
+   "explanation": "university = universidade",
+   "example": {
+    "text": "My sister goes to a university.",
+    "translation": "Minha irmã vai para uma universidade."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My sister goes to a university.",
+   "rate": 0.95,
+   "options": [
+    "Você tinha muito tempo.",
+    "Minha irmã vai para uma universidade.",
+    "Abra bem a boca."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você tinha muito tempo.” se diz “You had plenty of time.”.",
+    "",
+    "“Abra bem a boca.” se diz “Open your mouth wide.”."
+   ]
+  },
+  {
+   "id": "en-w09-a10-s8",
+   "explanation": "plenty = bastante",
+   "example": {
+    "text": "You had plenty of time.",
+    "translation": "Você tinha muito tempo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tinha muito tempo.”",
+   "tokens": [
+    "You",
+    "had",
+    "plenty",
+    "of",
+    "time"
+   ],
+   "answer": "You had plenty of time"
+  },
+  {
+   "id": "en-w09-a10-s9",
+   "explanation": "wide = largo",
+   "example": {
+    "text": "Open your mouth wide.",
+    "translation": "Abra bem a boca."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Open your mouth ___. (Abra bem a boca.)",
+   "answers": [
+    "wide"
+   ]
+  },
+  {
+   "id": "en-w09-a10-s10",
+   "explanation": "suggest = sugerir",
+   "example": {
+    "text": "I suggest you eat it.",
+    "translation": "Eu sugiro que você coma."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I suggest you eat it.",
+   "rate": 0.95,
+   "options": [
+    "Eu não esperava essa pergunta.",
+    "Devolva a minha carteira.",
+    "Eu sugiro que você coma."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu não esperava essa pergunta.” se diz “I didn't expect this question.”.",
+    "“Devolva a minha carteira.” se diz “Give me back my wallet.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I didn't expect this question.",
+   "answers": [
+    "I didn't expect this question."
+   ],
+   "explanation": "Eu não esperava essa pergunta.",
+   "lang": "en",
+   "example": {
+    "text": "I didn't expect this question.",
+    "translation": "Eu não esperava essa pergunta."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w09-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I didn't expect this question.\nGive me back my wallet.\nYou're not bored, are you?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w09-a10-v1",
+   "term": "expect",
+   "translation": "esperar (contar com)",
+   "example": "I didn't expect this question.",
+   "exampleTranslation": "Eu não esperava essa pergunta."
+  },
+  {
+   "id": "en-w09-a10-v2",
+   "term": "wallet",
+   "translation": "carteira",
+   "example": "Give me back my wallet.",
+   "exampleTranslation": "Devolva a minha carteira."
+  },
+  {
+   "id": "en-w09-a10-v3",
+   "term": "bored",
+   "translation": "entediado",
+   "example": "You're not bored, are you?",
+   "exampleTranslation": "Você não está aborrecido, está?"
+  },
+  {
+   "id": "en-w09-a10-v4",
+   "term": "slowly",
+   "translation": "devagar",
+   "example": "She did it slowly.",
+   "exampleTranslation": "Ela fez vagarosamente."
+  },
+  {
+   "id": "en-w09-a10-v5",
+   "term": "police",
+   "translation": "polícia",
+   "example": "I need a police car.",
+   "exampleTranslation": "Preciso de um carro de polícia."
+  },
+  {
+   "id": "en-w09-a10-v6",
+   "term": "understand",
+   "translation": "entender",
+   "example": "I understand how you feel.",
+   "exampleTranslation": "Eu entendo o que você está sentindo."
+  },
+  {
+   "id": "en-w09-a10-v7",
+   "term": "university",
+   "translation": "universidade",
+   "example": "My sister goes to a university.",
+   "exampleTranslation": "Minha irmã vai para uma universidade."
+  },
+  {
+   "id": "en-w09-a10-v8",
+   "term": "plenty",
+   "translation": "bastante",
+   "example": "You had plenty of time.",
+   "exampleTranslation": "Você tinha muito tempo."
+  },
+  {
+   "id": "en-w09-a10-v9",
+   "term": "wide",
+   "translation": "largo",
+   "example": "Open your mouth wide.",
+   "exampleTranslation": "Abra bem a boca."
+  },
+  {
+   "id": "en-w09-a10-v10",
+   "term": "suggest",
+   "translation": "sugerir",
+   "example": "I suggest you eat it.",
+   "exampleTranslation": "Eu sugiro que você coma."
+  }
+ ],
+ "sources": [
+  "1672898",
+  "4317003",
+  "4269260",
+  "2179084",
+  "35134",
+  "20315",
+  "250970",
+  "2037",
+  "240560",
+  "8926291"
+ ]
+}

@@ -28,6 +28,35 @@
    }
   },
   {
+   "id": "de-w16-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "hätte",
+     "translation": "tivesse, teria"
+    },
+    {
+     "term": "tun",
+     "translation": "fazer"
+    },
+    {
+     "term": "Fühlen",
+     "translation": "sentir"
+    },
+    {
+     "term": "Maschine",
+     "translation": "máquina"
+    },
+    {
+     "term": "abgeben",
+     "translation": "entregar"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -219,25 +248,26 @@
   },
   {
    "id": "de-w16-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “poderia”?",
-   "options": [
-    "gesund",
-    "könnte",
-    "nur"
-   ],
-   "answer": 1,
    "explanation": "könnte = poderia",
-   "why": [
-    "“gesund” quer dizer “saudável”.",
-    "",
-    "“nur” quer dizer “só; quem dera”."
-   ],
    "example": {
     "text": "Ich könnte dir helfen.",
     "translation": "Eu poderia te ajudar."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "könnte",
+   "rate": 1.05,
+   "options": [
+    "saudável",
+    "poderia",
+    "só; quem dera"
+   ],
+   "answer": 1,
+   "why": [
+    "“saudável” se diz “gesund”.",
+    "",
+    "“só; quem dera” se diz “nur”."
+   ]
   },
   {
    "id": "de-w16-a3-d",
@@ -309,6 +339,13 @@
    "translation": "saudável",
    "example": "Ich hoffe, dass du bald gesund wirst.",
    "exampleTranslation": "Espero que você melhore logo."
+  },
+  {
+   "id": "de-w16-a3-y1",
+   "term": "zeigen",
+   "translation": "mostrar",
+   "example": "Ich könnte es dir zeigen!",
+   "exampleTranslation": "Eu poderia te mostrar!"
   },
   {
    "id": "de-w16-a3-x1",

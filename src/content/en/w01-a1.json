@@ -193,25 +193,26 @@
   },
   {
    "id": "en-w01-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “você”?",
-   "options": [
-    "see you later",
-    "you",
-    "hi"
-   ],
-   "answer": 1,
    "explanation": "you = você",
-   "why": [
-    "“see you later” quer dizer “até mais”.",
-    "",
-    "“hi” quer dizer “oi”."
-   ],
    "example": {
     "text": "You are Leo.",
     "translation": "Você é o Leo."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "you",
+   "rate": 0.8,
+   "options": [
+    "até mais",
+    "você",
+    "oi"
+   ],
+   "answer": 1,
+   "why": [
+    "“até mais” se diz “see you later”.",
+    "",
+    "“oi” se diz “hi”."
+   ]
   },
   {
    "id": "en-w01-a1-d",
@@ -283,6 +284,41 @@
    "translation": "até mais",
    "example": "See you later!",
    "exampleTranslation": "Até mais!"
+  },
+  {
+   "id": "en-w01-a1-y1",
+   "term": "I'm",
+   "translation": "eu sou, estou",
+   "example": "Hi! I'm Tom.",
+   "exampleTranslation": "Oi! Eu sou o Tom."
+  },
+  {
+   "id": "en-w01-a1-y2",
+   "term": "is",
+   "translation": "é, está",
+   "example": "My name is Ana.",
+   "exampleTranslation": "Meu nome é Ana."
+  },
+  {
+   "id": "en-w01-a1-y3",
+   "term": "are",
+   "translation": "é, são",
+   "example": "You are Leo.",
+   "exampleTranslation": "Você é o Leo."
+  },
+  {
+   "id": "en-w01-a1-y4",
+   "term": "hello",
+   "translation": "olá",
+   "example": "Hello, Tom. My name is Ana.",
+   "exampleTranslation": "Olá, Tom. Meu nome é Ana."
+  },
+  {
+   "id": "en-w01-a1-y5",
+   "term": "too",
+   "translation": "também",
+   "example": "Nice to meet you too. See you later!",
+   "exampleTranslation": "Prazer também. Até mais!"
   }
  ]
 }

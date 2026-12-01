@@ -23,6 +23,31 @@
    }
   },
   {
+   "id": "de-w03-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Vater",
+     "translation": "pai"
+    },
+    {
+     "term": "hat",
+     "translation": "tem (ele, ela)"
+    },
+    {
+     "term": "schläft",
+     "translation": "(ele) dorme"
+    },
+    {
+     "term": "beruflich",
+     "translation": "profissionalmente"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -218,25 +243,26 @@
   },
   {
    "id": "de-w03-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “engraçado”?",
-   "options": [
-    "lustig",
-    "sehr",
-    "nett"
-   ],
-   "answer": 0,
    "explanation": "lustig = engraçado",
-   "why": [
-    "",
-    "“sehr” quer dizer “muito”.",
-    "“nett” quer dizer “legal, simpático”."
-   ],
    "example": {
     "text": "Mein Freund ist lustig.",
     "translation": "Meu amigo é engraçado."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "lustig",
+   "rate": 0.8,
+   "options": [
+    "engraçado",
+    "muito",
+    "legal, simpático"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“muito” se diz “sehr”.",
+    "“legal, simpático” se diz “nett”."
+   ]
   },
   {
    "id": "de-w03-a3-d",
@@ -328,6 +354,34 @@
    "translation": "tímido",
    "example": "Er ist nicht schüchtern.",
    "exampleTranslation": "Ele não é tímido."
+  },
+  {
+   "id": "de-w03-a3-y1",
+   "term": "kurze",
+   "translation": "curtos",
+   "example": "Er hat kurze Haare.",
+   "exampleTranslation": "Ele tem cabelo curto."
+  },
+  {
+   "id": "de-w03-a3-y2",
+   "term": "nicht",
+   "translation": "não",
+   "example": "Er ist nicht schüchtern.",
+   "exampleTranslation": "Ele não é tímido."
+  },
+  {
+   "id": "de-w03-a3-y3",
+   "term": "dein",
+   "translation": "seu, teu",
+   "example": "Ist dein Bruder groß?",
+   "exampleTranslation": "Seu irmão é alto?"
+  },
+  {
+   "id": "de-w03-a3-y4",
+   "term": "nein",
+   "translation": "não (resposta)",
+   "example": "Nein, er ist sehr lustig!",
+   "exampleTranslation": "Não, ele é muito engraçado!"
   }
  ]
 }

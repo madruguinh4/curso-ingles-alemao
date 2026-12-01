@@ -23,6 +23,35 @@
    }
   },
   {
+   "id": "en-w05-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "any",
+     "translation": "nenhum, algum"
+    },
+    {
+     "term": "sugar",
+     "translation": "açúcar"
+    },
+    {
+     "term": "practice",
+     "translation": "praticar"
+    },
+    {
+     "term": "football",
+     "translation": "futebol"
+    },
+    {
+     "term": "friend",
+     "translation": "amigo(a)"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -40,10 +69,6 @@
     {
      "term": "salty",
      "translation": "salgado(a)"
-    },
-    {
-     "term": "bill",
-     "translation": "conta"
     }
    ]
   },
@@ -68,10 +93,6 @@
     {
      "term": "salty",
      "translation": "salgado(a)"
-    },
-    {
-     "term": "bill",
-     "translation": "conta"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -84,6 +105,10 @@
    "type": "words",
    "items": [
     {
+     "term": "bill",
+     "translation": "conta"
+    },
+    {
      "term": "pay",
      "translation": "pagar"
     },
@@ -98,10 +123,6 @@
     {
      "term": "keep",
      "translation": "manter, ficar com"
-    },
-    {
-     "term": "of",
-     "translation": "de"
     }
    ]
   },
@@ -112,6 +133,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "bill",
+     "translation": "conta"
+    },
+    {
      "term": "pay",
      "translation": "pagar"
     },
@@ -126,21 +151,21 @@
     {
      "term": "keep",
      "translation": "manter, ficar com"
-    },
-    {
-     "term": "of",
-     "translation": "de"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "Can I pay by card?",
-    "translation": "Posso pagar com cartão?"
+    "text": "Can I have the bill, please?",
+    "translation": "Pode trazer a conta, por favor?"
    }
   },
   {
    "type": "words",
    "items": [
+    {
+     "term": "of",
+     "translation": "de"
+    },
     {
      "term": "course",
      "translation": "(of course) claro"
@@ -152,10 +177,6 @@
     {
      "term": "everything",
      "translation": "tudo"
-    },
-    {
-     "term": "OK",
-     "translation": "bem, certo"
     },
     {
      "term": "problem",
@@ -170,6 +191,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "of",
+     "translation": "de"
+    },
+    {
      "term": "course",
      "translation": "(of course) claro"
     },
@@ -180,10 +205,6 @@
     {
      "term": "everything",
      "translation": "tudo"
-    },
-    {
-     "term": "OK",
-     "translation": "bem, certo"
     },
     {
      "term": "problem",
@@ -242,25 +263,26 @@
   },
   {
    "id": "en-w05-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “conta”?",
-   "options": [
-    "bill",
-    "pay",
-    "card"
-   ],
-   "answer": 0,
    "explanation": "bill = conta",
-   "why": [
-    "",
-    "“pay” quer dizer “pagar”.",
-    "“card” quer dizer “cartão”."
-   ],
    "example": {
     "text": "Can I have the bill, please?",
     "translation": "Pode trazer a conta, por favor?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "bill",
+   "rate": 0.8,
+   "options": [
+    "conta",
+    "pagar",
+    "cartão"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“pagar” se diz “pay”.",
+    "“cartão” se diz “card”."
+   ]
   },
   {
    "id": "en-w05-a5-d",
@@ -346,6 +368,48 @@
    "translation": "troco",
    "example": "Keep the change.",
    "exampleTranslation": "Fique com o troco."
+  },
+  {
+   "id": "en-w05-a5-y1",
+   "term": "keep",
+   "translation": "manter, ficar com",
+   "example": "Keep the change.",
+   "exampleTranslation": "Fique com o troco."
+  },
+  {
+   "id": "en-w05-a5-y2",
+   "term": "of",
+   "translation": "de",
+   "example": "Of course. Was everything OK?",
+   "exampleTranslation": "Claro. Estava tudo bem?"
+  },
+  {
+   "id": "en-w05-a5-y3",
+   "term": "course",
+   "translation": "(of course) claro",
+   "example": "Of course. Was everything OK?",
+   "exampleTranslation": "Claro. Estava tudo bem?"
+  },
+  {
+   "id": "en-w05-a5-y4",
+   "term": "was",
+   "translation": "era, estava",
+   "example": "Of course. Was everything OK?",
+   "exampleTranslation": "Claro. Estava tudo bem?"
+  },
+  {
+   "id": "en-w05-a5-y5",
+   "term": "everything",
+   "translation": "tudo",
+   "example": "Of course. Was everything OK?",
+   "exampleTranslation": "Claro. Estava tudo bem?"
+  },
+  {
+   "id": "en-w05-a5-y6",
+   "term": "problem",
+   "translation": "problema",
+   "example": "Yes, no problem.",
+   "exampleTranslation": "Sim, sem problema."
   }
  ]
 }

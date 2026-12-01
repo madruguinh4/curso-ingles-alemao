@@ -38,13 +38,19 @@
    "id": "de-w10-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Das ist ein roter Mantel.”?",
    "options": [
-    "ein roter Mantel",
-    "ein rote Mantel"
+    "Ela tem um carro novo.",
+    "Procuro um apartamento pequeno.",
+    "Este é um casaco vermelho."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Ein com der: a característica ganha -er.",
+   "why": [
+    "“Ela tem um carro novo.” se diz “Sie hat ein neues Auto.”.",
+    "“Procuro um apartamento pequeno.” se diz “Ich suche eine kleine Wohnung.”.",
+    ""
+   ],
    "example": {
     "text": "Das ist ein roter Mantel.",
     "translation": "Este é um casaco vermelho."
@@ -136,16 +142,17 @@
   },
   {
    "id": "de-w10-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Das neue Auto ist teuer.”?",
+   "explanation": "Com der, die ou das como sujeito: -e.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das neue Auto ist teuer.",
+   "rate": 0.95,
    "options": [
     "O carro novo é caro.",
     "Este é um casaco vermelho.",
     "Ela tem um carro novo."
    ],
    "answer": 0,
-   "explanation": "Com der, die ou das como sujeito: -e.",
    "why": [
     "",
     "“Este é um casaco vermelho.” se diz “Das ist ein roter Mantel.”.",
@@ -196,6 +203,22 @@
    "example": {
     "text": "Das neue Auto ist teuer.",
     "translation": "O carro novo é caro."
+   }
+  },
+  {
+   "id": "de-w10-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "ein rote Mantel",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "ein roter Mantel",
+    "Das ist ein roter Mantel."
+   ],
+   "explanation": "Ein com der: a característica ganha -er.",
+   "example": {
+    "text": "Das ist ein roter Mantel.",
+    "translation": "Este é um casaco vermelho."
    }
   },
   {

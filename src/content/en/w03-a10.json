@@ -1,0 +1,419 @@
+{
+ "id": "en-w03-a10",
+ "weekId": "en-w03",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "business",
+     "translation": "negócio"
+    },
+    {
+     "term": "special",
+     "translation": "especial"
+    },
+    {
+     "term": "boring",
+     "translation": "chato"
+    },
+    {
+     "term": "band",
+     "translation": "banda"
+    },
+    {
+     "term": "imagine",
+     "translation": "imaginar"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "business",
+     "translation": "negócio"
+    },
+    {
+     "term": "special",
+     "translation": "especial"
+    },
+    {
+     "term": "boring",
+     "translation": "chato"
+    },
+    {
+     "term": "band",
+     "translation": "banda"
+    },
+    {
+     "term": "imagine",
+     "translation": "imaginar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "pencil",
+     "translation": "lápis"
+    },
+    {
+     "term": "hold",
+     "translation": "segurar"
+    },
+    {
+     "term": "pretty",
+     "translation": "bonito"
+    },
+    {
+     "term": "movie",
+     "translation": "filme"
+    },
+    {
+     "term": "arm",
+     "translation": "braço"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "pencil",
+     "translation": "lápis"
+    },
+    {
+     "term": "hold",
+     "translation": "segurar"
+    },
+    {
+     "term": "pretty",
+     "translation": "bonito"
+    },
+    {
+     "term": "movie",
+     "translation": "filme"
+    },
+    {
+     "term": "arm",
+     "translation": "braço"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w03-a10-s1",
+   "explanation": "business = negócio",
+   "example": {
+    "text": "This is my business address.",
+    "translation": "Esse é o meu endereço comercial."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is my business address.",
+   "rate": 0.8,
+   "options": [
+    "Hoje é um dia muito especial.",
+    "Esse é o meu endereço comercial.",
+    "Não é chato; é legal."
+   ],
+   "answer": 1,
+   "why": [
+    "“Hoje é um dia muito especial.” se diz “This is a very special day.”.",
+    "",
+    "“Não é chato; é legal.” se diz “It's not boring. It's cool.”."
+   ]
+  },
+  {
+   "id": "en-w03-a10-s2",
+   "explanation": "special = especial",
+   "example": {
+    "text": "This is a very special day.",
+    "translation": "Hoje é um dia muito especial."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Hoje é um dia muito especial.”",
+   "tokens": [
+    "This",
+    "is",
+    "a",
+    "very",
+    "special",
+    "day"
+   ],
+   "answer": "This is a very special day"
+  },
+  {
+   "id": "en-w03-a10-s3",
+   "explanation": "boring = chato",
+   "example": {
+    "text": "It's not boring. It's cool.",
+    "translation": "Não é chato; é legal."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's not ___. It's cool. (Não é chato; é legal.)",
+   "answers": [
+    "boring"
+   ]
+  },
+  {
+   "id": "en-w03-a10-s4",
+   "explanation": "band = banda",
+   "example": {
+    "text": "Do you have a band?",
+    "translation": "Você tem uma banda?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you have a band?",
+   "rate": 0.8,
+   "options": [
+    "Você pode imaginar isso?",
+    "Você tem uma banda?",
+    "Seu lápis é muito escuro."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você pode imaginar isso?” se diz “Can you imagine it?”.",
+    "",
+    "“Seu lápis é muito escuro.” se diz “Your pencil is very dark.”."
+   ]
+  },
+  {
+   "id": "en-w03-a10-s5",
+   "explanation": "imagine = imaginar",
+   "example": {
+    "text": "Can you imagine it?",
+    "translation": "Você pode imaginar isso?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode imaginar isso?”",
+   "tokens": [
+    "Can",
+    "you",
+    "imagine",
+    "it"
+   ],
+   "answer": "Can you imagine it"
+  },
+  {
+   "id": "en-w03-a10-s6",
+   "explanation": "pencil = lápis",
+   "example": {
+    "text": "Your pencil is very dark.",
+    "translation": "Seu lápis é muito escuro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Your ___ is very dark. (Seu lápis é muito escuro.)",
+   "answers": [
+    "pencil"
+   ]
+  },
+  {
+   "id": "en-w03-a10-s7",
+   "explanation": "hold = segurar",
+   "example": {
+    "text": "Can I hold your hand?",
+    "translation": "Posso apertar sua mão?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Can I hold your hand?",
+   "rate": 0.8,
+   "options": [
+    "Que linda é esta flor!",
+    "Você se lembra desse filme?",
+    "Posso apertar sua mão?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Que linda é esta flor!” se diz “How pretty is this flower!”.",
+    "“Você se lembra desse filme?” se diz “Do you remember this movie?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w03-a10-s8",
+   "explanation": "pretty = bonito",
+   "example": {
+    "text": "How pretty is this flower!",
+    "translation": "Que linda é esta flor!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Que linda é esta flor!”",
+   "tokens": [
+    "How",
+    "pretty",
+    "is",
+    "this",
+    "flower"
+   ],
+   "answer": "How pretty is this flower"
+  },
+  {
+   "id": "en-w03-a10-s9",
+   "explanation": "movie = filme",
+   "example": {
+    "text": "Do you remember this movie?",
+    "translation": "Você se lembra desse filme?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you remember this ___? (Você se lembra desse filme?)",
+   "answers": [
+    "movie"
+   ]
+  },
+  {
+   "id": "en-w03-a10-s10",
+   "explanation": "arm = braço",
+   "example": {
+    "text": "Give me your arm.",
+    "translation": "Dê-me o seu braço."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Give me your arm.",
+   "rate": 0.8,
+   "options": [
+    "Esse é o meu endereço comercial.",
+    "Hoje é um dia muito especial.",
+    "Dê-me o seu braço."
+   ],
+   "answer": 2,
+   "why": [
+    "“Esse é o meu endereço comercial.” se diz “This is my business address.”.",
+    "“Hoje é um dia muito especial.” se diz “This is a very special day.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w03-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This is my business address.",
+   "answers": [
+    "This is my business address."
+   ],
+   "explanation": "Esse é o meu endereço comercial.",
+   "lang": "en",
+   "example": {
+    "text": "This is my business address.",
+    "translation": "Esse é o meu endereço comercial."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w03-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "This is my business address.\nThis is a very special day.\nIt's not boring. It's cool.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w03-a10-v1",
+   "term": "business",
+   "translation": "negócio",
+   "example": "This is my business address.",
+   "exampleTranslation": "Esse é o meu endereço comercial."
+  },
+  {
+   "id": "en-w03-a10-v2",
+   "term": "special",
+   "translation": "especial",
+   "example": "This is a very special day.",
+   "exampleTranslation": "Hoje é um dia muito especial."
+  },
+  {
+   "id": "en-w03-a10-v3",
+   "term": "boring",
+   "translation": "chato",
+   "example": "It's not boring. It's cool.",
+   "exampleTranslation": "Não é chato; é legal."
+  },
+  {
+   "id": "en-w03-a10-v4",
+   "term": "band",
+   "translation": "banda",
+   "example": "Do you have a band?",
+   "exampleTranslation": "Você tem uma banda?"
+  },
+  {
+   "id": "en-w03-a10-v5",
+   "term": "imagine",
+   "translation": "imaginar",
+   "example": "Can you imagine it?",
+   "exampleTranslation": "Você pode imaginar isso?"
+  },
+  {
+   "id": "en-w03-a10-v6",
+   "term": "pencil",
+   "translation": "lápis",
+   "example": "Your pencil is very dark.",
+   "exampleTranslation": "Seu lápis é muito escuro."
+  },
+  {
+   "id": "en-w03-a10-v7",
+   "term": "hold",
+   "translation": "segurar",
+   "example": "Can I hold your hand?",
+   "exampleTranslation": "Posso apertar sua mão?"
+  },
+  {
+   "id": "en-w03-a10-v8",
+   "term": "pretty",
+   "translation": "bonito",
+   "example": "How pretty is this flower!",
+   "exampleTranslation": "Que linda é esta flor!"
+  },
+  {
+   "id": "en-w03-a10-v9",
+   "term": "movie",
+   "translation": "filme",
+   "example": "Do you remember this movie?",
+   "exampleTranslation": "Você se lembra desse filme?"
+  },
+  {
+   "id": "en-w03-a10-v10",
+   "term": "arm",
+   "translation": "braço",
+   "example": "Give me your arm.",
+   "exampleTranslation": "Dê-me o seu braço."
+  }
+ ],
+ "sources": [
+  "56209",
+  "3124781",
+  "6549812",
+  "2648152",
+  "11464692",
+  "1764757",
+  "3024531",
+  "60067",
+  "3340776",
+  "3151449"
+ ]
+}

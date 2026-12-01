@@ -97,13 +97,19 @@
    "id": "de-w13-a4-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Sie müssen nicht bezahlen.”?",
    "options": [
-    "Hier man darf nicht parken.",
-    "Hier darf man nicht parken."
+    "Posso abrir a janela?",
+    "Convém reservar cedo.",
+    "O senhor não precisa pagar."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Muss nicht = não precisa. Proibido = darf nicht.",
+   "why": [
+    "“Posso abrir a janela?” se diz “Darf ich das Fenster öffnen?”.",
+    "“Convém reservar cedo.” se diz “Man sollte früh buchen.”.",
+    ""
+   ],
    "example": {
     "text": "Sie müssen nicht bezahlen.",
     "translation": "O senhor não precisa pagar."
@@ -150,16 +156,17 @@
   },
   {
    "id": "de-w13-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Man sollte früh buchen.”?",
+   "explanation": "Sollte = deveria.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Man sollte früh buchen.",
+   "rate": 0.95,
    "options": [
     "Aqui não é permitido estacionar.",
     "O médico disse para você beber mais.",
     "Convém reservar cedo."
    ],
    "answer": 2,
-   "explanation": "Sollte = deveria.",
    "why": [
     "“Aqui não é permitido estacionar.” se diz “Hier darf man nicht parken.”.",
     "“O médico disse para você beber mais.” se diz “Du sollst mehr trinken, sagt der Arzt.”.",
@@ -218,6 +225,26 @@
    "example": {
     "text": "Man sollte früh buchen.",
     "translation": "Convém reservar cedo."
+   }
+  },
+  {
+   "id": "de-w13-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Hier man darf nicht parken.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Hier darf man nicht parken.",
+    "Sie müssen nicht bezahlen."
+   ],
+   "explanation": "Muss nicht = não precisa. Proibido = darf nicht.",
+   "example": {
+    "text": "Sie müssen nicht bezahlen.",
+    "translation": "O senhor não precisa pagar."
+   },
+   "more": {
+    "text": "Nein, das müssen Sie nicht.",
+    "translation": "Não precisa."
    }
   },
   {

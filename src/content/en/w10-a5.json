@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w10-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "best",
+     "translation": "melhor (de todos)"
+    },
+    {
+     "term": "way",
+     "translation": "jeito, caminho"
+    },
+    {
+     "term": "wide",
+     "translation": "largo"
+    },
+    {
+     "term": "village",
+     "translation": "vilarejo"
+    },
+    {
+     "term": "did",
+     "translation": "(marca pergunta no passado)"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -212,25 +241,26 @@
   },
   {
    "id": "en-w10-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “pessoas”?",
-   "options": [
-    "money",
-    "people",
-    "father"
-   ],
-   "answer": 1,
    "explanation": "people = pessoas",
-   "why": [
-    "“money” quer dizer “dinheiro”.",
-    "",
-    "“father” quer dizer “pai”."
-   ],
    "example": {
     "text": "There are too many people.",
     "translation": "Há gente demais."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "people",
+   "rate": 0.95,
+   "options": [
+    "dinheiro",
+    "pessoas",
+    "pai"
+   ],
+   "answer": 1,
+   "why": [
+    "“dinheiro” se diz “money”.",
+    "",
+    "“pai” se diz “father”."
+   ]
   },
   {
    "id": "en-w10-a5-d",
@@ -302,6 +332,20 @@
    "translation": "dinheiro",
    "example": "We don't have enough money.",
    "exampleTranslation": "Não temos dinheiro suficiente."
+  },
+  {
+   "id": "en-w10-a5-y1",
+   "term": "as",
+   "translation": "tão, como",
+   "example": "He is as tall as his father.",
+   "exampleTranslation": "Ele é tão alto quanto o pai."
+  },
+  {
+   "id": "en-w10-a5-y2",
+   "term": "drive",
+   "translation": "dirigir",
+   "example": "I'm not old enough to drive.",
+   "exampleTranslation": "Não tenho idade suficiente para dirigir."
   },
   {
    "id": "en-w10-a5-x1",

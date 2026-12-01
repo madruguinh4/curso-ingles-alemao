@@ -1,0 +1,316 @@
+{
+ "id": "de-w19-a7",
+ "weekId": "de-w19",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "halten",
+     "translation": "segurar, parar"
+    },
+    {
+     "term": "Entschuldigen",
+     "translation": "desculpar"
+    },
+    {
+     "term": "versuche",
+     "translation": "(eu) tento"
+    }
+   ]
+  },
+  {
+   "id": "de-w19-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "halten",
+     "translation": "segurar, parar"
+    },
+    {
+     "term": "Entschuldigen",
+     "translation": "desculpar"
+    },
+    {
+     "term": "versuche",
+     "translation": "(eu) tento"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Sinn",
+     "translation": "sentido"
+    },
+    {
+     "term": "unglaublich",
+     "translation": "incrível"
+    },
+    {
+     "term": "meint",
+     "translation": "(ele) acha"
+    },
+    {
+     "term": "unserer",
+     "translation": "nossa (depois de in, mit)"
+    }
+   ]
+  },
+  {
+   "id": "de-w19-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Sinn",
+     "translation": "sentido"
+    },
+    {
+     "term": "unglaublich",
+     "translation": "incrível"
+    },
+    {
+     "term": "meint",
+     "translation": "(ele) acha"
+    },
+    {
+     "term": "unserer",
+     "translation": "nossa (depois de in, mit)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w19-a7-s1",
+   "explanation": "halten = segurar, parar",
+   "example": {
+    "text": "Nicht alle Menschen halten ihre Versprechen.",
+    "translation": "As pessoas nem sempre cumprem o que prometem."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Nicht alle Menschen halten ihre Versprechen.",
+   "rate": 1.05,
+   "options": [
+    "As pessoas nem sempre cumprem o que prometem.",
+    "Com licença, fala português?",
+    "Estou tentando aprender inglês."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Com licença, fala português?” se diz “Entschuldigen Sie, sprechen Sie Portugiesisch?”.",
+    "“Estou tentando aprender inglês.” se diz “Ich versuche Englisch zu lernen.”."
+   ]
+  },
+  {
+   "id": "de-w19-a7-s2",
+   "explanation": "Entschuldigen = desculpar",
+   "example": {
+    "text": "Entschuldigen Sie, sprechen Sie Portugiesisch?",
+    "translation": "Com licença, fala português?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Com licença, fala português?”",
+   "tokens": [
+    "Entschuldigen",
+    "Sie",
+    "sprechen",
+    "Sie",
+    "Portugiesisch"
+   ],
+   "answer": "Entschuldigen Sie sprechen Sie Portugiesisch"
+  },
+  {
+   "id": "de-w19-a7-s3",
+   "explanation": "versuche = (eu) tento",
+   "example": {
+    "text": "Ich versuche Englisch zu lernen.",
+    "translation": "Estou tentando aprender inglês."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ Englisch zu lernen. (Estou tentando aprender inglês.)",
+   "answers": [
+    "versuche"
+   ]
+  },
+  {
+   "id": "de-w19-a7-s4",
+   "explanation": "Sinn = sentido",
+   "example": {
+    "text": "Ich kann den Sinn nicht verstehen.",
+    "translation": "Não estou conseguindo entender o sentido."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich kann den Sinn nicht verstehen.",
+   "rate": 1.05,
+   "options": [
+    "Ela aprendeu inglês incrivelmente rápido.",
+    "Não estou conseguindo entender o sentido.",
+    "Eu não entendo o que ele quer dizer."
+   ],
+   "answer": 1,
+   "why": [
+    "“Ela aprendeu inglês incrivelmente rápido.” se diz “Sie hat unglaublich schnell Englisch gelernt.”.",
+    "",
+    "“Eu não entendo o que ele quer dizer.” se diz “Ich verstehe nicht, was er meint.”."
+   ]
+  },
+  {
+   "id": "de-w19-a7-s5",
+   "explanation": "unglaublich = incrível",
+   "example": {
+    "text": "Sie hat unglaublich schnell Englisch gelernt.",
+    "translation": "Ela aprendeu inglês incrivelmente rápido."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela aprendeu inglês incrivelmente rápido.”",
+   "tokens": [
+    "Sie",
+    "hat",
+    "unglaublich",
+    "schnell",
+    "Englisch",
+    "gelernt"
+   ],
+   "answer": "Sie hat unglaublich schnell Englisch gelernt"
+  },
+  {
+   "id": "de-w19-a7-s6",
+   "explanation": "meint = (ele) acha",
+   "example": {
+    "text": "Ich verstehe nicht, was er meint.",
+    "translation": "Eu não entendo o que ele quer dizer."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich verstehe nicht, was er ___. (Eu não entendo o que ele quer dizer.)",
+   "answers": [
+    "meint"
+   ]
+  },
+  {
+   "id": "de-w19-a7-s7",
+   "explanation": "unserer = nossa (depois de in, mit)",
+   "example": {
+    "text": "Alle Schüler auf unserer Schule lernen Französisch.",
+    "translation": "Todos os alunos da nossa escola estudam francês."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Alle Schüler auf unserer Schule lernen Französisch.",
+   "rate": 1.05,
+   "options": [
+    "As pessoas nem sempre cumprem o que prometem.",
+    "Todos os alunos da nossa escola estudam francês.",
+    "Com licença, fala português?"
+   ],
+   "answer": 1,
+   "why": [
+    "“As pessoas nem sempre cumprem o que prometem.” se diz “Nicht alle Menschen halten ihre Versprechen.”.",
+    "",
+    "“Com licença, fala português?” se diz “Entschuldigen Sie, sprechen Sie Portugiesisch?”."
+   ]
+  },
+  {
+   "id": "de-w19-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Nicht alle Menschen halten ihre Versprechen.",
+   "answers": [
+    "Nicht alle Menschen halten ihre Versprechen."
+   ],
+   "explanation": "As pessoas nem sempre cumprem o que prometem.",
+   "lang": "de",
+   "example": {
+    "text": "Nicht alle Menschen halten ihre Versprechen.",
+    "translation": "As pessoas nem sempre cumprem o que prometem."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w19-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Nicht alle Menschen halten ihre Versprechen.\nEntschuldigen Sie, sprechen Sie Portugiesisch?\nIch versuche Englisch zu lernen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w19-a7-v1",
+   "term": "halten",
+   "translation": "segurar, parar",
+   "example": "Nicht alle Menschen halten ihre Versprechen.",
+   "exampleTranslation": "As pessoas nem sempre cumprem o que prometem."
+  },
+  {
+   "id": "de-w19-a7-v2",
+   "term": "Entschuldigen",
+   "translation": "desculpar",
+   "example": "Entschuldigen Sie, sprechen Sie Portugiesisch?",
+   "exampleTranslation": "Com licença, fala português?"
+  },
+  {
+   "id": "de-w19-a7-v3",
+   "term": "versuche",
+   "translation": "(eu) tento",
+   "example": "Ich versuche Englisch zu lernen.",
+   "exampleTranslation": "Estou tentando aprender inglês."
+  },
+  {
+   "id": "de-w19-a7-v4",
+   "term": "Sinn",
+   "translation": "sentido",
+   "example": "Ich kann den Sinn nicht verstehen.",
+   "exampleTranslation": "Não estou conseguindo entender o sentido."
+  },
+  {
+   "id": "de-w19-a7-v5",
+   "term": "unglaublich",
+   "translation": "incrível",
+   "example": "Sie hat unglaublich schnell Englisch gelernt.",
+   "exampleTranslation": "Ela aprendeu inglês incrivelmente rápido."
+  },
+  {
+   "id": "de-w19-a7-v6",
+   "term": "meint",
+   "translation": "(ele) acha",
+   "example": "Ich verstehe nicht, was er meint.",
+   "exampleTranslation": "Eu não entendo o que ele quer dizer."
+  },
+  {
+   "id": "de-w19-a7-v7",
+   "term": "unserer",
+   "translation": "nossa (depois de in, mit)",
+   "example": "Alle Schüler auf unserer Schule lernen Französisch.",
+   "exampleTranslation": "Todos os alunos da nossa escola estudam francês."
+  }
+ ],
+ "sources": [
+  "13685919",
+  "9591306",
+  "714612",
+  "668252",
+  "10673634",
+  "9942097",
+  "2578039"
+ ]
+}

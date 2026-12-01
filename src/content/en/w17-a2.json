@@ -64,14 +64,18 @@
   },
   {
    "id": "en-w17-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "These phones are made",
-    "These phones is made"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estes celulares são feitos na China.”",
+   "tokens": [
+    "These",
+    "phones",
+    "are",
+    "made",
+    "in",
+    "China"
    ],
-   "answer": 0,
+   "answer": "These phones are made in China",
    "explanation": "Vários: are.",
    "example": {
     "text": "These phones are made in China.",
@@ -144,16 +148,17 @@
   },
   {
    "id": "en-w17-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “How is cheese made?”?",
+   "explanation": "Pergunta: how is… made?",
+   "type": "listen",
+   "skill": "listening",
+   "text": "How is cheese made?",
+   "rate": 1.05,
    "options": [
     "Como se faz queijo?",
     "O café é cultivado no Brasil.",
     "Estes celulares são feitos na China."
    ],
    "answer": 0,
-   "explanation": "Pergunta: how is… made?",
    "why": [
     "",
     "“O café é cultivado no Brasil.” se diz “Coffee is grown in Brazil.”.",
@@ -215,12 +220,13 @@
    }
   },
   {
-   "id": "en-w17-a2-t",
+   "id": "en-w17-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Estes celulares são feitos na China.",
-   "instruction": "Escreva em inglês. Use: made",
+   "prompt": "These phones is made",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "These phones are made",
     "These phones are made in China."
    ],
    "explanation": "Vários: are.",
@@ -231,6 +237,21 @@
    "more": {
     "text": "How is cheese made?",
     "translation": "Como se faz queijo?"
+   }
+  },
+  {
+   "id": "en-w17-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Fala-se inglês aqui.",
+   "instruction": "Escreva em inglês. Use: spoken",
+   "answers": [
+    "English is spoken here."
+   ],
+   "explanation": "Ótimo quando não importa quem faz.",
+   "example": {
+    "text": "English is spoken here.",
+    "translation": "Fala-se inglês aqui."
    }
   },
   {

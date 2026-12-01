@@ -1,0 +1,523 @@
+{
+ "id": "en-w09-a7",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "river",
+     "translation": "rio"
+    },
+    {
+     "term": "June",
+     "translation": "junho"
+    },
+    {
+     "term": "tool",
+     "translation": "ferramenta"
+    },
+    {
+     "term": "judge",
+     "translation": "julgar"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "river",
+     "translation": "rio"
+    },
+    {
+     "term": "June",
+     "translation": "junho"
+    },
+    {
+     "term": "tool",
+     "translation": "ferramenta"
+    },
+    {
+     "term": "judge",
+     "translation": "julgar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "July",
+     "translation": "julho"
+    },
+    {
+     "term": "dish",
+     "translation": "prato"
+    },
+    {
+     "term": "couch",
+     "translation": "sofá (EUA)"
+    },
+    {
+     "term": "grow",
+     "translation": "crescer"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "July",
+     "translation": "julho"
+    },
+    {
+     "term": "dish",
+     "translation": "prato"
+    },
+    {
+     "term": "couch",
+     "translation": "sofá (EUA)"
+    },
+    {
+     "term": "grow",
+     "translation": "crescer"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "code",
+     "translation": "código"
+    },
+    {
+     "term": "knee",
+     "translation": "joelho"
+    },
+    {
+     "term": "came",
+     "translation": "veio"
+    },
+    {
+     "term": "got",
+     "translation": "ficou, conseguiu"
+    },
+    {
+     "term": "sea",
+     "translation": "mar"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "code",
+     "translation": "código"
+    },
+    {
+     "term": "knee",
+     "translation": "joelho"
+    },
+    {
+     "term": "came",
+     "translation": "veio"
+    },
+    {
+     "term": "got",
+     "translation": "ficou, conseguiu"
+    },
+    {
+     "term": "sea",
+     "translation": "mar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w09-a7-s1",
+   "explanation": "river = rio",
+   "example": {
+    "text": "Children can't swim in this river.",
+    "translation": "Crianças não podem nadar neste rio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Children can't swim in this river.",
+   "rate": 0.95,
+   "options": [
+    "Temos muitos dias chuvosos em junho.",
+    "Crianças não podem nadar neste rio.",
+    "Eu tenho uma ferramenta."
+   ],
+   "answer": 1,
+   "why": [
+    "“Temos muitos dias chuvosos em junho.” se diz “We have many rainy days in June.”.",
+    "",
+    "“Eu tenho uma ferramenta.” se diz “I have a tool.”."
+   ]
+  },
+  {
+   "id": "en-w09-a7-s2",
+   "explanation": "June = junho",
+   "example": {
+    "text": "We have many rainy days in June.",
+    "translation": "Temos muitos dias chuvosos em junho."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Temos muitos dias chuvosos em junho.”",
+   "tokens": [
+    "We",
+    "have",
+    "many",
+    "rainy",
+    "days",
+    "in",
+    "June"
+   ],
+   "answer": "We have many rainy days in June"
+  },
+  {
+   "id": "en-w09-a7-s3",
+   "explanation": "tool = ferramenta",
+   "example": {
+    "text": "I have a tool.",
+    "translation": "Eu tenho uma ferramenta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have a ___. (Eu tenho uma ferramenta.)",
+   "answers": [
+    "tool"
+   ]
+  },
+  {
+   "id": "en-w09-a7-s4",
+   "explanation": "judge = julgar",
+   "example": {
+    "text": "I'm not one to judge.",
+    "translation": "Eu não sou ninguém para julgar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm not one to judge.",
+   "rate": 0.95,
+   "options": [
+    "O meu aniversário é em julho.",
+    "É o meu prato favorito!",
+    "Eu não sou ninguém para julgar."
+   ],
+   "answer": 2,
+   "why": [
+    "“O meu aniversário é em julho.” se diz “My birthday is in July.”.",
+    "“É o meu prato favorito!” se diz “It's my favorite dish!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a7-s5",
+   "explanation": "July = julho",
+   "example": {
+    "text": "My birthday is in July.",
+    "translation": "O meu aniversário é em julho."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O meu aniversário é em julho.”",
+   "tokens": [
+    "My",
+    "birthday",
+    "is",
+    "in",
+    "July"
+   ],
+   "answer": "My birthday is in July"
+  },
+  {
+   "id": "en-w09-a7-s6",
+   "explanation": "dish = prato",
+   "example": {
+    "text": "It's my favorite dish!",
+    "translation": "É o meu prato favorito!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's my favorite ___! (É o meu prato favorito!)",
+   "answers": [
+    "dish"
+   ]
+  },
+  {
+   "id": "en-w09-a7-s7",
+   "explanation": "couch = sofá (EUA)",
+   "example": {
+    "text": "I want to buy a couch.",
+    "translation": "Quero comprar um sofá."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I want to buy a couch.",
+   "rate": 0.95,
+   "options": [
+    "Eles cultivam frutos por aqui.",
+    "A linguagem é um código.",
+    "Quero comprar um sofá."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eles cultivam frutos por aqui.” se diz “They grow fruit here.”.",
+    "“A linguagem é um código.” se diz “Language is a code.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a7-s8",
+   "explanation": "grow = crescer",
+   "example": {
+    "text": "They grow fruit here.",
+    "translation": "Eles cultivam frutos por aqui."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles cultivam frutos por aqui.”",
+   "tokens": [
+    "They",
+    "grow",
+    "fruit",
+    "here"
+   ],
+   "answer": "They grow fruit here"
+  },
+  {
+   "id": "en-w09-a7-s9",
+   "explanation": "code = código",
+   "example": {
+    "text": "Language is a code.",
+    "translation": "A linguagem é um código."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Language is a ___. (A linguagem é um código.)",
+   "answers": [
+    "code"
+   ]
+  },
+  {
+   "id": "en-w09-a7-s10",
+   "explanation": "knee = joelho",
+   "example": {
+    "text": "I hurt my knee.",
+    "translation": "Eu machuquei o meu joelho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I hurt my knee.",
+   "rate": 0.95,
+   "options": [
+    "Crianças não podem nadar neste rio.",
+    "Temos muitos dias chuvosos em junho.",
+    "Eu machuquei o meu joelho."
+   ],
+   "answer": 2,
+   "why": [
+    "“Crianças não podem nadar neste rio.” se diz “Children can't swim in this river.”.",
+    "“Temos muitos dias chuvosos em junho.” se diz “We have many rainy days in June.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Children can't swim in this river.",
+   "answers": [
+    "Children can't swim in this river."
+   ],
+   "explanation": "Crianças não podem nadar neste rio.",
+   "lang": "en",
+   "example": {
+    "text": "Children can't swim in this river.",
+    "translation": "Crianças não podem nadar neste rio."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The wrong train",
+   "sentences": [
+    {
+     "text": "Last week I was waiting for the train to London.",
+     "translation": "Na semana passada eu estava esperando o trem para Londres."
+    },
+    {
+     "text": "I was tired and I wasn't listening.",
+     "translation": "Estava cansado e não estava ouvindo."
+    },
+    {
+     "text": "The train came and I got on.",
+     "translation": "O trem veio e eu entrei."
+    },
+    {
+     "text": "An hour ago I had a plan, but now I was at the sea!",
+     "translation": "Uma hora antes eu tinha um plano, mas agora eu estava no mar!"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que aconteceu?",
+   "options": [
+    "Perdeu o trem",
+    "Dormiu em casa",
+    "Pegou o trem errado"
+   ],
+   "answer": 2,
+   "explanation": "Pegou o trem errado.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "An hour ago I had a plan, but now I was at the sea!",
+    "translation": "Uma hora antes eu tinha um plano, mas agora eu estava no mar!"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w09-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Children can't swim in this river.\nWe have many rainy days in June.\nI have a tool.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w09-a7-v1",
+   "term": "river",
+   "translation": "rio",
+   "example": "Children can't swim in this river.",
+   "exampleTranslation": "Crianças não podem nadar neste rio."
+  },
+  {
+   "id": "en-w09-a7-v2",
+   "term": "June",
+   "translation": "junho",
+   "example": "We have many rainy days in June.",
+   "exampleTranslation": "Temos muitos dias chuvosos em junho."
+  },
+  {
+   "id": "en-w09-a7-v3",
+   "term": "tool",
+   "translation": "ferramenta",
+   "example": "I have a tool.",
+   "exampleTranslation": "Eu tenho uma ferramenta."
+  },
+  {
+   "id": "en-w09-a7-v4",
+   "term": "judge",
+   "translation": "julgar",
+   "example": "I'm not one to judge.",
+   "exampleTranslation": "Eu não sou ninguém para julgar."
+  },
+  {
+   "id": "en-w09-a7-v5",
+   "term": "July",
+   "translation": "julho",
+   "example": "My birthday is in July.",
+   "exampleTranslation": "O meu aniversário é em julho."
+  },
+  {
+   "id": "en-w09-a7-v6",
+   "term": "dish",
+   "translation": "prato",
+   "example": "It's my favorite dish!",
+   "exampleTranslation": "É o meu prato favorito!"
+  },
+  {
+   "id": "en-w09-a7-v7",
+   "term": "couch",
+   "translation": "sofá (EUA)",
+   "example": "I want to buy a couch.",
+   "exampleTranslation": "Quero comprar um sofá."
+  },
+  {
+   "id": "en-w09-a7-v8",
+   "term": "grow",
+   "translation": "crescer",
+   "example": "They grow fruit here.",
+   "exampleTranslation": "Eles cultivam frutos por aqui."
+  },
+  {
+   "id": "en-w09-a7-v9",
+   "term": "code",
+   "translation": "código",
+   "example": "Language is a code.",
+   "exampleTranslation": "A linguagem é um código."
+  },
+  {
+   "id": "en-w09-a7-v10",
+   "term": "knee",
+   "translation": "joelho",
+   "example": "I hurt my knee.",
+   "exampleTranslation": "Eu machuquei o meu joelho."
+  },
+  {
+   "id": "en-w09-a7-x1",
+   "term": "came",
+   "translation": "veio",
+   "example": "The train came and I got on.",
+   "exampleTranslation": "O trem veio e eu entrei."
+  },
+  {
+   "id": "en-w09-a7-x2",
+   "term": "got",
+   "translation": "ficou, conseguiu",
+   "example": "The train came and I got on.",
+   "exampleTranslation": "O trem veio e eu entrei."
+  },
+  {
+   "id": "en-w09-a7-x3",
+   "term": "sea",
+   "translation": "mar",
+   "example": "An hour ago I had a plan, but now I was at the sea!",
+   "exampleTranslation": "Uma hora antes eu tinha um plano, mas agora eu estava no mar!"
+  }
+ ],
+ "sources": [
+  "245911",
+  "72447",
+  "1120842",
+  "5099232",
+  "885486",
+  "2633511",
+  "9135962",
+  "61946",
+  "3806507",
+  "3732792"
+ ]
+}

@@ -40,13 +40,19 @@
    "id": "en-w20-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “I'd like to make a complaint.”?",
    "options": [
-    "make a complaint",
-    "do a complaint"
+    "O produto que pedi está danificado.",
+    "Me disseram que chegaria na segunda.",
+    "Gostaria de fazer uma reclamação."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Fazer reclamação = make a complaint.",
+   "why": [
+    "“O produto que pedi está danificado.” se diz “The product I ordered is damaged.”.",
+    "“Me disseram que chegaria na segunda.” se diz “I was told it would arrive on Monday.”.",
+    ""
+   ],
    "example": {
     "text": "I'd like to make a complaint.",
     "translation": "Gostaria de fazer uma reclamação."
@@ -143,16 +149,17 @@
   },
   {
    "id": "en-w20-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “If it isn't solved, I'll speak to the manager.”?",
+   "explanation": "Firme, mas educado.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "If it isn't solved, I'll speak to the manager.",
+   "rate": 1.05,
    "options": [
     "Gostaria de fazer uma reclamação.",
     "O produto que pedi está danificado.",
     "Se não for resolvido, falarei com o gerente."
    ],
    "answer": 2,
-   "explanation": "Firme, mas educado.",
    "why": [
     "“Gostaria de fazer uma reclamação.” se diz “I'd like to make a complaint.”.",
     "“O produto que pedi está danificado.” se diz “The product I ordered is damaged.”.",
@@ -203,6 +210,23 @@
    "example": {
     "text": "If it isn't solved, I'll speak to the manager.",
     "translation": "Se não for resolvido, falarei com o gerente."
+   }
+  },
+  {
+   "id": "en-w20-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "do a complaint",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "make a complaint",
+    "I'd like to make a complaint.",
+    "I would like to make a complaint."
+   ],
+   "explanation": "Fazer reclamação = make a complaint.",
+   "example": {
+    "text": "I'd like to make a complaint.",
+    "translation": "Gostaria de fazer uma reclamação."
    }
   },
   {

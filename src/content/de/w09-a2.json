@@ -38,13 +38,19 @@
    "id": "de-w09-a2-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Ich bin gestern spät aufgestanden.”?",
    "options": [
-    "Ich habe aufgestanden.",
-    "Ich bin aufgestanden."
+    "Ontem eu me levantei tarde.",
+    "Nós fizemos compras.",
+    "Ela ficou em casa."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Mudou de lugar ou de estado? Use sein.",
+   "why": [
+    "",
+    "“Nós fizemos compras.” se diz “Wir haben eingekauft.”.",
+    "“Ela ficou em casa.” se diz “Sie ist zu Hause geblieben.”."
+   ],
    "example": {
     "text": "Ich bin gestern spät aufgestanden.",
     "translation": "Ontem eu me levantei tarde."
@@ -138,16 +144,17 @@
   },
   {
    "id": "de-w09-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Wann bist du angekommen?”?",
+   "explanation": "Ankommen: an-ge-kommen.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wann bist du angekommen?",
+   "rate": 0.95,
    "options": [
     "Quando você chegou?",
     "Ontem eu me levantei tarde.",
     "Nós fizemos compras."
    ],
    "answer": 0,
-   "explanation": "Ankommen: an-ge-kommen.",
    "why": [
     "",
     "“Ontem eu me levantei tarde.” se diz “Ich bin gestern spät aufgestanden.”.",
@@ -198,6 +205,22 @@
    "example": {
     "text": "Wann bist du angekommen?",
     "translation": "Quando você chegou?"
+   }
+  },
+  {
+   "id": "de-w09-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich habe aufgestanden.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Ich bin aufgestanden.",
+    "Ich bin gestern spät aufgestanden."
+   ],
+   "explanation": "Mudou de lugar ou de estado? Use sein.",
+   "example": {
+    "text": "Ich bin gestern spät aufgestanden.",
+    "translation": "Ontem eu me levantei tarde."
    }
   },
   {

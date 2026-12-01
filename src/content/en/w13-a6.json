@@ -93,13 +93,19 @@
    "id": "en-w13-a6-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Maybe he's tired.”?",
    "options": [
-    "Maybe he's tired.",
-    "He maybe is tired."
+    "Você poderia tentar de novo.",
+    "Talvez ele esteja cansado.",
+    "Tenho certeza de que é um engano."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Maybe vem no começo.",
+   "why": [
+    "“Você poderia tentar de novo.” se diz “You could try again.”.",
+    "",
+    "“Tenho certeza de que é um engano.” se diz “I'm sure it's a mistake.”."
+   ],
    "example": {
     "text": "Maybe he's tired.",
     "translation": "Talvez ele esteja cansado."
@@ -137,16 +143,17 @@
   },
   {
    "id": "en-w13-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I'm sure it's a mistake.”?",
+   "explanation": "Certeza: I'm sure.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm sure it's a mistake.",
+   "rate": 0.95,
    "options": [
     "Talvez chova mais tarde.",
     "Talvez ela esteja em casa.",
     "Tenho certeza de que é um engano."
    ],
    "answer": 2,
-   "explanation": "Certeza: I'm sure.",
    "why": [
     "“Talvez chova mais tarde.” se diz “It might rain later.”.",
     "“Talvez ela esteja em casa.” se diz “She may be at home.”.",
@@ -197,6 +204,21 @@
    "example": {
     "text": "I'm sure it's a mistake.",
     "translation": "Tenho certeza de que é um engano."
+   }
+  },
+  {
+   "id": "en-w13-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "He maybe is tired.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Maybe he's tired."
+   ],
+   "explanation": "Maybe vem no começo.",
+   "example": {
+    "text": "Maybe he's tired.",
+    "translation": "Talvez ele esteja cansado."
    }
   },
   {

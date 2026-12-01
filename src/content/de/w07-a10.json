@@ -1,0 +1,416 @@
+{
+ "id": "de-w07-a10",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Stift",
+     "translation": "caneta, lápis"
+    },
+    {
+     "term": "beliebt",
+     "translation": "querido, popular"
+    },
+    {
+     "term": "intelligent",
+     "translation": "inteligente"
+    },
+    {
+     "term": "Telefonnummer",
+     "translation": "número de telefone"
+    },
+    {
+     "term": "Gemüse",
+     "translation": "legumes"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Stift",
+     "translation": "caneta, lápis"
+    },
+    {
+     "term": "beliebt",
+     "translation": "querido, popular"
+    },
+    {
+     "term": "intelligent",
+     "translation": "inteligente"
+    },
+    {
+     "term": "Telefonnummer",
+     "translation": "número de telefone"
+    },
+    {
+     "term": "Gemüse",
+     "translation": "legumes"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Gitarre",
+     "translation": "violão"
+    },
+    {
+     "term": "gefährliche",
+     "translation": "perigosa"
+    },
+    {
+     "term": "Schach",
+     "translation": "xadrez"
+    },
+    {
+     "term": "gelernt",
+     "translation": "aprendido"
+    },
+    {
+     "term": "sprach",
+     "translation": "falava"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Gitarre",
+     "translation": "violão"
+    },
+    {
+     "term": "gefährliche",
+     "translation": "perigosa"
+    },
+    {
+     "term": "Schach",
+     "translation": "xadrez"
+    },
+    {
+     "term": "gelernt",
+     "translation": "aprendido"
+    },
+    {
+     "term": "sprach",
+     "translation": "falava"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w07-a10-s1",
+   "explanation": "Stift = caneta, lápis",
+   "example": {
+    "text": "Hast du einen Stift?",
+    "translation": "Você tem uma caneta?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Hast du einen Stift?",
+   "rate": 0.8,
+   "options": [
+    "Eu sou popular.",
+    "Você tem uma caneta?",
+    "Você é muito inteligente."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu sou popular.” se diz “Ich bin beliebt.”.",
+    "",
+    "“Você é muito inteligente.” se diz “Du bist sehr intelligent.”."
+   ]
+  },
+  {
+   "id": "de-w07-a10-s2",
+   "explanation": "beliebt = querido, popular",
+   "example": {
+    "text": "Ich bin beliebt.",
+    "translation": "Eu sou popular."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sou popular.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "beliebt"
+   ],
+   "answer": "Ich bin beliebt"
+  },
+  {
+   "id": "de-w07-a10-s3",
+   "explanation": "intelligent = inteligente",
+   "example": {
+    "text": "Du bist sehr intelligent.",
+    "translation": "Você é muito inteligente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du bist sehr ___. (Você é muito inteligente.)",
+   "answers": [
+    "intelligent"
+   ]
+  },
+  {
+   "id": "de-w07-a10-s4",
+   "explanation": "Telefonnummer = número de telefone",
+   "example": {
+    "text": "Kennt sie deine Telefonnummer?",
+    "translation": "Ela sabe o seu número de telefone?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Kennt sie deine Telefonnummer?",
+   "rate": 0.8,
+   "options": [
+    "Estou comprando carne e verduras.",
+    "Ela sabe o seu número de telefone?",
+    "Eu gosto de tocar violão."
+   ],
+   "answer": 1,
+   "why": [
+    "“Estou comprando carne e verduras.” se diz “Ich kaufe Fleisch und Gemüse.”.",
+    "",
+    "“Eu gosto de tocar violão.” se diz “Ich spiele gerne Gitarre.”."
+   ]
+  },
+  {
+   "id": "de-w07-a10-s5",
+   "explanation": "Gemüse = legumes",
+   "example": {
+    "text": "Ich kaufe Fleisch und Gemüse.",
+    "translation": "Estou comprando carne e verduras."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou comprando carne e verduras.”",
+   "tokens": [
+    "Ich",
+    "kaufe",
+    "Fleisch",
+    "und",
+    "Gemüse"
+   ],
+   "answer": "Ich kaufe Fleisch und Gemüse"
+  },
+  {
+   "id": "de-w07-a10-s6",
+   "explanation": "Gitarre = violão",
+   "example": {
+    "text": "Ich spiele gerne Gitarre.",
+    "translation": "Eu gosto de tocar violão."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich spiele gerne ___. (Eu gosto de tocar violão.)",
+   "answers": [
+    "Gitarre"
+   ]
+  },
+  {
+   "id": "de-w07-a10-s7",
+   "explanation": "gefährliche = perigosa",
+   "example": {
+    "text": "Pferde sind gefährliche Tiere.",
+    "translation": "Os cavalos são animais perigosos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Pferde sind gefährliche Tiere.",
+   "rate": 0.8,
+   "options": [
+    "Tom não gosta de xadrez.",
+    "Onde aprendeste espanhol?",
+    "Os cavalos são animais perigosos."
+   ],
+   "answer": 2,
+   "why": [
+    "“Tom não gosta de xadrez.” se diz “Tom mag Schach nicht.”.",
+    "“Onde aprendeste espanhol?” se diz “Wo hast du Spanisch gelernt?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w07-a10-s8",
+   "explanation": "Schach = xadrez",
+   "example": {
+    "text": "Tom mag Schach nicht.",
+    "translation": "Tom não gosta de xadrez."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tom não gosta de xadrez.”",
+   "tokens": [
+    "Tom",
+    "mag",
+    "Schach",
+    "nicht"
+   ],
+   "answer": "Tom mag Schach nicht"
+  },
+  {
+   "id": "de-w07-a10-s9",
+   "explanation": "gelernt = aprendido",
+   "example": {
+    "text": "Wo hast du Spanisch gelernt?",
+    "translation": "Onde aprendeste espanhol?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wo hast du Spanisch ___? (Onde aprendeste espanhol?)",
+   "answers": [
+    "gelernt"
+   ]
+  },
+  {
+   "id": "de-w07-a10-s10",
+   "explanation": "sprach = falava",
+   "example": {
+    "text": "Sie sprach mich auf Spanisch an.",
+    "translation": "Falou comigo em espanhol."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie sprach mich auf Spanisch an.",
+   "rate": 0.8,
+   "options": [
+    "Você tem uma caneta?",
+    "Falou comigo em espanhol.",
+    "Eu sou popular."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você tem uma caneta?” se diz “Hast du einen Stift?”.",
+    "",
+    "“Eu sou popular.” se diz “Ich bin beliebt.”."
+   ]
+  },
+  {
+   "id": "de-w07-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Hast du einen Stift?",
+   "answers": [
+    "Hast du einen Stift?"
+   ],
+   "explanation": "Você tem uma caneta?",
+   "lang": "de",
+   "example": {
+    "text": "Hast du einen Stift?",
+    "translation": "Você tem uma caneta?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w07-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Hast du einen Stift?\nIch bin beliebt.\nDu bist sehr intelligent.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w07-a10-v1",
+   "term": "Stift",
+   "translation": "caneta, lápis",
+   "example": "Hast du einen Stift?",
+   "exampleTranslation": "Você tem uma caneta?"
+  },
+  {
+   "id": "de-w07-a10-v2",
+   "term": "beliebt",
+   "translation": "querido, popular",
+   "example": "Ich bin beliebt.",
+   "exampleTranslation": "Eu sou popular."
+  },
+  {
+   "id": "de-w07-a10-v3",
+   "term": "intelligent",
+   "translation": "inteligente",
+   "example": "Du bist sehr intelligent.",
+   "exampleTranslation": "Você é muito inteligente."
+  },
+  {
+   "id": "de-w07-a10-v4",
+   "term": "Telefonnummer",
+   "translation": "número de telefone",
+   "example": "Kennt sie deine Telefonnummer?",
+   "exampleTranslation": "Ela sabe o seu número de telefone?"
+  },
+  {
+   "id": "de-w07-a10-v5",
+   "term": "Gemüse",
+   "translation": "legumes",
+   "example": "Ich kaufe Fleisch und Gemüse.",
+   "exampleTranslation": "Estou comprando carne e verduras."
+  },
+  {
+   "id": "de-w07-a10-v6",
+   "term": "Gitarre",
+   "translation": "violão",
+   "example": "Ich spiele gerne Gitarre.",
+   "exampleTranslation": "Eu gosto de tocar violão."
+  },
+  {
+   "id": "de-w07-a10-v7",
+   "term": "gefährliche",
+   "translation": "perigosa",
+   "example": "Pferde sind gefährliche Tiere.",
+   "exampleTranslation": "Os cavalos são animais perigosos."
+  },
+  {
+   "id": "de-w07-a10-v8",
+   "term": "Schach",
+   "translation": "xadrez",
+   "example": "Tom mag Schach nicht.",
+   "exampleTranslation": "Tom não gosta de xadrez."
+  },
+  {
+   "id": "de-w07-a10-v9",
+   "term": "gelernt",
+   "translation": "aprendido",
+   "example": "Wo hast du Spanisch gelernt?",
+   "exampleTranslation": "Onde aprendeste espanhol?"
+  },
+  {
+   "id": "de-w07-a10-v10",
+   "term": "sprach",
+   "translation": "falava",
+   "example": "Sie sprach mich auf Spanisch an.",
+   "exampleTranslation": "Falou comigo em espanhol."
+  }
+ ],
+ "sources": [
+  "783407",
+  "5294898",
+  "2223345",
+  "526270",
+  "674681",
+  "457951",
+  "2588332",
+  "2106625",
+  "9996836",
+  "966156"
+ ]
+}

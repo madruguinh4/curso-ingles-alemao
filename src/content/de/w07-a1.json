@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w07-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Samstag",
+     "translation": "sábado"
+    },
+    {
+     "term": "Geschmack",
+     "translation": "gosto, sabor"
+    },
+    {
+     "term": "Beweis",
+     "translation": "prova"
+    },
+    {
+     "term": "gibt",
+     "translation": "(es gibt) há, tem"
+    },
+    {
+     "term": "Ring",
+     "translation": "anel"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -228,25 +257,26 @@
   },
   {
    "id": "de-w07-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “para mim”?",
-   "options": [
-    "nehmen",
-    "für mich",
-    "blau"
-   ],
-   "answer": 1,
    "explanation": "für mich = para mim",
-   "why": [
-    "“nehmen” quer dizer “levar, pegar”.",
-    "",
-    "“blau” quer dizer “azul”."
-   ],
    "example": {
     "text": "Das ist zu groß für mich.",
     "translation": "É grande demais para mim."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "für mich",
+   "rate": 0.8,
+   "options": [
+    "levar, pegar",
+    "para mim",
+    "azul"
+   ],
+   "answer": 1,
+   "why": [
+    "“levar, pegar” se diz “nehmen”.",
+    "",
+    "“azul” se diz “blau”."
+   ]
   },
   {
    "id": "de-w07-a1-d",
@@ -342,6 +372,41 @@
    "noun": true,
    "article": "die",
    "plural": "die Jacken"
+  },
+  {
+   "id": "de-w07-a1-y1",
+   "term": "kostet",
+   "translation": "custa",
+   "example": "Was kostet das Hemd?",
+   "exampleTranslation": "Quanto custa a camisa?"
+  },
+  {
+   "id": "de-w07-a1-y2",
+   "term": "nehme",
+   "translation": "(eu) pego, levo",
+   "example": "Ich nehme die blaue Jacke.",
+   "exampleTranslation": "Vou levar a jaqueta azul."
+  },
+  {
+   "id": "de-w07-a1-y3",
+   "term": "blaue",
+   "translation": "azul",
+   "example": "Ich nehme die blaue Jacke.",
+   "exampleTranslation": "Vou levar a jaqueta azul."
+  },
+  {
+   "id": "de-w07-a1-y4",
+   "term": "Euro",
+   "translation": "euro",
+   "example": "Zwanzig Euro.",
+   "exampleTranslation": "Vinte euros."
+  },
+  {
+   "id": "de-w07-a1-y5",
+   "term": "dort",
+   "translation": "lá",
+   "example": "Natürlich, dort bitte.",
+   "exampleTranslation": "Claro, ali, por favor."
   }
  ]
 }

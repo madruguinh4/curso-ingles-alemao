@@ -24,6 +24,23 @@
    }
   },
   {
+   "id": "en-w01-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Brazil",
+     "translation": "Brasil"
+    },
+    {
+     "term": "they",
+     "translation": "eles, elas"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -211,25 +228,26 @@
   },
   {
    "id": "en-w01-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “boa noite (despedida)”?",
-   "options": [
-    "good night",
-    "not",
-    "good morning"
-   ],
-   "answer": 0,
    "explanation": "good night = boa noite (despedida)",
-   "why": [
-    "",
-    "“not” quer dizer “não”.",
-    "“good morning” quer dizer “bom dia”."
-   ],
    "example": {
     "text": "Good night!",
     "translation": "Boa noite, até amanhã!"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "good night",
+   "rate": 0.8,
+   "options": [
+    "boa noite (despedida)",
+    "não",
+    "bom dia"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“não” se diz “not”.",
+    "“bom dia” se diz “good morning”."
+   ]
   },
   {
    "id": "en-w01-a5-d",
@@ -301,6 +319,41 @@
    "translation": "não",
    "example": "I'm not from here.",
    "exampleTranslation": "Eu não sou daqui."
+  },
+  {
+   "id": "en-w01-a5-y1",
+   "term": "here",
+   "translation": "aqui",
+   "example": "I'm not from here.",
+   "exampleTranslation": "Eu não sou daqui."
+  },
+  {
+   "id": "en-w01-a5-y2",
+   "term": "have",
+   "translation": "ter",
+   "example": "Have a nice day!",
+   "exampleTranslation": "Tenha um bom dia!"
+  },
+  {
+   "id": "en-w01-a5-y3",
+   "term": "a",
+   "translation": "um, uma",
+   "example": "Have a nice day!",
+   "exampleTranslation": "Tenha um bom dia!"
+  },
+  {
+   "id": "en-w01-a5-y4",
+   "term": "nice",
+   "translation": "legal, simpático",
+   "example": "Have a nice day!",
+   "exampleTranslation": "Tenha um bom dia!"
+  },
+  {
+   "id": "en-w01-a5-y5",
+   "term": "day",
+   "translation": "dia",
+   "example": "Have a nice day!",
+   "exampleTranslation": "Tenha um bom dia!"
   }
  ]
 }

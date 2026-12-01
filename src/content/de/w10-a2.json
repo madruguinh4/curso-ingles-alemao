@@ -40,13 +40,19 @@
    "id": "de-w10-a2-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Berlin ist größer als München.”?",
    "options": [
-    "größer als München",
-    "größer wie München"
+    "O trem é mais rápido que o ônibus.",
+    "Berlim é maior que Munique.",
+    "Sua ideia é melhor."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Compare com -er e als. Groß ganha trema.",
+   "why": [
+    "“O trem é mais rápido que o ônibus.” se diz “Der Zug ist schneller als der Bus.”.",
+    "",
+    "“Sua ideia é melhor.” se diz “Deine Idee ist besser.”."
+   ],
    "example": {
     "text": "Berlin ist größer als München.",
     "translation": "Berlim é maior que Munique."
@@ -149,16 +155,17 @@
   },
   {
    "id": "de-w10-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ich trinke lieber Tee als Kaffee.”?",
+   "explanation": "Gern vira lieber = preferir.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich trinke lieber Tee als Kaffee.",
+   "rate": 0.95,
    "options": [
     "Berlim é maior que Munique.",
     "Prefiro chá a café.",
     "O trem é mais rápido que o ônibus."
    ],
    "answer": 1,
-   "explanation": "Gern vira lieber = preferir.",
    "why": [
     "“Berlim é maior que Munique.” se diz “Berlin ist größer als München.”.",
     "",
@@ -221,6 +228,22 @@
    "more": {
     "text": "Ich fahre lieber mit dem Zug.",
     "translation": "Prefiro ir de trem."
+   }
+  },
+  {
+   "id": "de-w10-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "größer wie München",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "größer als München",
+    "Berlin ist größer als München."
+   ],
+   "explanation": "Compare com -er e als. Groß ganha trema.",
+   "example": {
+    "text": "Berlin ist größer als München.",
+    "translation": "Berlim é maior que Munique."
    }
   },
   {

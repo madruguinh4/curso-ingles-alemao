@@ -69,14 +69,18 @@
   },
   {
    "id": "en-w09-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "I bought it two days ago.",
-    "I bought it ago two days."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu comprei há dois dias.”",
+   "tokens": [
+    "I",
+    "bought",
+    "it",
+    "two",
+    "days",
+    "ago"
    ],
-   "answer": 0,
+   "answer": "I bought it two days ago",
    "explanation": "Ago vem depois do tempo.",
    "example": {
     "text": "I bought it two days ago.",
@@ -151,16 +155,17 @@
   },
   {
    "id": "en-w09-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “They didn't come to the party.”?",
+   "explanation": "Depois de didn't, a ação fica normal.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "They didn't come to the party.",
+   "rate": 0.95,
    "options": [
     "Quando você chegou?",
     "Eles não vieram à festa.",
     "Eu comprei há dois dias."
    ],
    "answer": 1,
-   "explanation": "Depois de didn't, a ação fica normal.",
    "why": [
     "“Quando você chegou?” se diz “When did you arrive?”.",
     "",
@@ -226,11 +231,11 @@
    }
   },
   {
-   "id": "en-w09-a2-t",
+   "id": "en-w09-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Eu comprei há dois dias.",
-   "instruction": "Escreva em inglês. Use: ago",
+   "prompt": "I bought it ago two days.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "I bought it two days ago."
    ],
@@ -242,6 +247,25 @@
    "more": {
     "text": "She left an hour ago.",
     "translation": "Ela saiu há uma hora."
+   }
+  },
+  {
+   "id": "en-w09-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela saiu há uma hora.",
+   "instruction": "Escreva em inglês. Use: left",
+   "answers": [
+    "She left an hour ago."
+   ],
+   "explanation": "Leave no passado = left.",
+   "example": {
+    "text": "She left an hour ago.",
+    "translation": "Ela saiu há uma hora."
+   },
+   "more": {
+    "text": "No, she left last week.",
+    "translation": "Não, ela viajou na semana passada."
    }
   },
   {

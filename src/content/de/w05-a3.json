@@ -23,6 +23,35 @@
    }
   },
   {
+   "id": "de-w05-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Apfelsaft",
+     "translation": "suco de maçã"
+    },
+    {
+     "term": "alles",
+     "translation": "tudo"
+    },
+    {
+     "term": "angefangen",
+     "translation": "começado"
+    },
+    {
+     "term": "fahre",
+     "translation": "(eu) vou (de veículo)"
+    },
+    {
+     "term": "haben",
+     "translation": "ter"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -226,25 +255,26 @@
   },
   {
    "id": "de-w05-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “arroz”?",
-   "options": [
-    "der Apfel",
-    "der Reis",
-    "der Zucker"
-   ],
-   "answer": 1,
    "explanation": "der Reis = arroz",
-   "why": [
-    "“der Apfel” quer dizer “maçã”.",
-    "",
-    "“der Zucker” quer dizer “açúcar”."
-   ],
    "example": {
     "text": "Wir haben keinen Reis.",
     "translation": "Não temos arroz."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "der Reis",
+   "rate": 0.8,
+   "options": [
+    "maçã",
+    "arroz",
+    "açúcar"
+   ],
+   "answer": 1,
+   "why": [
+    "“maçã” se diz “der Apfel”.",
+    "",
+    "“açúcar” se diz “der Zucker”."
+   ]
   },
   {
    "id": "de-w05-a3-d",
@@ -346,6 +376,41 @@
    "translation": "quantos",
    "example": "Wie viele Äpfel möchten Sie?",
    "exampleTranslation": "Quantas maçãs o senhor quer?"
+  },
+  {
+   "id": "de-w05-a3-y1",
+   "term": "drei",
+   "translation": "três",
+   "example": "Wir brauchen drei Eier.",
+   "exampleTranslation": "Precisamos de três ovos."
+  },
+  {
+   "id": "de-w05-a3-y2",
+   "term": "viel",
+   "translation": "muito",
+   "example": "Wie viel Zucker brauchst du?",
+   "exampleTranslation": "De quanto açúcar você precisa?"
+  },
+  {
+   "id": "de-w05-a3-y3",
+   "term": "brauchst",
+   "translation": "(você) precisa",
+   "example": "Wie viel Zucker brauchst du?",
+   "exampleTranslation": "De quanto açúcar você precisa?"
+  },
+  {
+   "id": "de-w05-a3-y4",
+   "term": "keine",
+   "translation": "nenhuma",
+   "example": "Ja, wir haben keine Eier.",
+   "exampleTranslation": "Sim, não temos ovos."
+  },
+  {
+   "id": "de-w05-a3-y5",
+   "term": "noch",
+   "translation": "ainda",
+   "example": "Es gibt noch Brot.",
+   "exampleTranslation": "Ainda tem pão."
   }
  ]
 }

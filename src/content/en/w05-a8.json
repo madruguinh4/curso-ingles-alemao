@@ -1,0 +1,418 @@
+{
+ "id": "en-w05-a8",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Smile",
+     "translation": "sorriso"
+    },
+    {
+     "term": "toilet",
+     "translation": "vaso sanitário, banheiro"
+    },
+    {
+     "term": "test",
+     "translation": "prova"
+    },
+    {
+     "term": "magazine",
+     "translation": "revista"
+    },
+    {
+     "term": "health",
+     "translation": "saúde"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Smile",
+     "translation": "sorriso"
+    },
+    {
+     "term": "toilet",
+     "translation": "vaso sanitário, banheiro"
+    },
+    {
+     "term": "test",
+     "translation": "prova"
+    },
+    {
+     "term": "magazine",
+     "translation": "revista"
+    },
+    {
+     "term": "health",
+     "translation": "saúde"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "mom",
+     "translation": "mamãe"
+    },
+    {
+     "term": "pig",
+     "translation": "porco"
+    },
+    {
+     "term": "gold",
+     "translation": "ouro"
+    },
+    {
+     "term": "copy",
+     "translation": "cópia"
+    },
+    {
+     "term": "healthy",
+     "translation": "saudável"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "mom",
+     "translation": "mamãe"
+    },
+    {
+     "term": "pig",
+     "translation": "porco"
+    },
+    {
+     "term": "gold",
+     "translation": "ouro"
+    },
+    {
+     "term": "copy",
+     "translation": "cópia"
+    },
+    {
+     "term": "healthy",
+     "translation": "saudável"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w05-a8-s1",
+   "explanation": "Smile = sorriso",
+   "example": {
+    "text": "Smile at me, please.",
+    "translation": "Sorria para mim, por favor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Smile at me, please.",
+   "rate": 0.8,
+   "options": [
+    "Sorria para mim, por favor.",
+    "Não temos papel higiênico.",
+    "Como foi a sua prova?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não temos papel higiênico.” se diz “We don't have toilet paper.”.",
+    "“Como foi a sua prova?” se diz “How was your test?”."
+   ]
+  },
+  {
+   "id": "en-w05-a8-s2",
+   "explanation": "toilet = vaso sanitário, banheiro",
+   "example": {
+    "text": "We don't have toilet paper.",
+    "translation": "Não temos papel higiênico."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não temos papel higiênico.”",
+   "tokens": [
+    "We",
+    "don't",
+    "have",
+    "toilet",
+    "paper"
+   ],
+   "answer": "We don't have toilet paper"
+  },
+  {
+   "id": "en-w05-a8-s3",
+   "explanation": "test = prova",
+   "example": {
+    "text": "How was your test?",
+    "translation": "Como foi a sua prova?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How was your ___? (Como foi a sua prova?)",
+   "answers": [
+    "test"
+   ]
+  },
+  {
+   "id": "en-w05-a8-s4",
+   "explanation": "magazine = revista",
+   "example": {
+    "text": "Give me that magazine, please.",
+    "translation": "Dê-me essa revista, por favor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Give me that magazine, please.",
+   "rate": 0.8,
+   "options": [
+    "Dê-me essa revista, por favor.",
+    "A sua saúde!",
+    "A sua mãe está em casa?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A sua saúde!” se diz “To your health!”.",
+    "“A sua mãe está em casa?” se diz “Is your mom at home?”."
+   ]
+  },
+  {
+   "id": "en-w05-a8-s5",
+   "explanation": "health = saúde",
+   "example": {
+    "text": "To your health!",
+    "translation": "A sua saúde!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A sua saúde!”",
+   "tokens": [
+    "To",
+    "your",
+    "health"
+   ],
+   "answer": "To your health"
+  },
+  {
+   "id": "en-w05-a8-s6",
+   "explanation": "mom = mamãe",
+   "example": {
+    "text": "Is your mom at home?",
+    "translation": "A sua mãe está em casa?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Is your ___ at home? (A sua mãe está em casa?)",
+   "answers": [
+    "mom"
+   ]
+  },
+  {
+   "id": "en-w05-a8-s7",
+   "explanation": "pig = porco",
+   "example": {
+    "text": "Don't eat like a pig.",
+    "translation": "Não coma como um porco."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Don't eat like a pig.",
+   "rate": 0.8,
+   "options": [
+    "Ela tem um coração de ouro.",
+    "Não coma como um porco.",
+    "Você tem uma cópia?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Ela tem um coração de ouro.” se diz “She has a heart of gold.”.",
+    "",
+    "“Você tem uma cópia?” se diz “Do you have a copy?”."
+   ]
+  },
+  {
+   "id": "en-w05-a8-s8",
+   "explanation": "gold = ouro",
+   "example": {
+    "text": "She has a heart of gold.",
+    "translation": "Ela tem um coração de ouro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela tem um coração de ouro.”",
+   "tokens": [
+    "She",
+    "has",
+    "a",
+    "heart",
+    "of",
+    "gold"
+   ],
+   "answer": "She has a heart of gold"
+  },
+  {
+   "id": "en-w05-a8-s9",
+   "explanation": "copy = cópia",
+   "example": {
+    "text": "Do you have a copy?",
+    "translation": "Você tem uma cópia?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you have a ___? (Você tem uma cópia?)",
+   "answers": [
+    "copy"
+   ]
+  },
+  {
+   "id": "en-w05-a8-s10",
+   "explanation": "healthy = saudável",
+   "example": {
+    "text": "I know it's not healthy.",
+    "translation": "Eu sei, isso não é saudável."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I know it's not healthy.",
+   "rate": 0.8,
+   "options": [
+    "Sorria para mim, por favor.",
+    "Eu sei, isso não é saudável.",
+    "Não temos papel higiênico."
+   ],
+   "answer": 1,
+   "why": [
+    "“Sorria para mim, por favor.” se diz “Smile at me, please.”.",
+    "",
+    "“Não temos papel higiênico.” se diz “We don't have toilet paper.”."
+   ]
+  },
+  {
+   "id": "en-w05-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Smile at me, please.",
+   "answers": [
+    "Smile at me, please."
+   ],
+   "explanation": "Sorria para mim, por favor.",
+   "lang": "en",
+   "example": {
+    "text": "Smile at me, please.",
+    "translation": "Sorria para mim, por favor."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w05-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Smile at me, please.\nWe don't have toilet paper.\nHow was your test?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w05-a8-v1",
+   "term": "Smile",
+   "translation": "sorriso",
+   "example": "Smile at me, please.",
+   "exampleTranslation": "Sorria para mim, por favor."
+  },
+  {
+   "id": "en-w05-a8-v2",
+   "term": "toilet",
+   "translation": "vaso sanitário, banheiro",
+   "example": "We don't have toilet paper.",
+   "exampleTranslation": "Não temos papel higiênico."
+  },
+  {
+   "id": "en-w05-a8-v3",
+   "term": "test",
+   "translation": "prova",
+   "example": "How was your test?",
+   "exampleTranslation": "Como foi a sua prova?"
+  },
+  {
+   "id": "en-w05-a8-v4",
+   "term": "magazine",
+   "translation": "revista",
+   "example": "Give me that magazine, please.",
+   "exampleTranslation": "Dê-me essa revista, por favor."
+  },
+  {
+   "id": "en-w05-a8-v5",
+   "term": "health",
+   "translation": "saúde",
+   "example": "To your health!",
+   "exampleTranslation": "A sua saúde!"
+  },
+  {
+   "id": "en-w05-a8-v6",
+   "term": "mom",
+   "translation": "mamãe",
+   "example": "Is your mom at home?",
+   "exampleTranslation": "A sua mãe está em casa?"
+  },
+  {
+   "id": "en-w05-a8-v7",
+   "term": "pig",
+   "translation": "porco",
+   "example": "Don't eat like a pig.",
+   "exampleTranslation": "Não coma como um porco."
+  },
+  {
+   "id": "en-w05-a8-v8",
+   "term": "gold",
+   "translation": "ouro",
+   "example": "She has a heart of gold.",
+   "exampleTranslation": "Ela tem um coração de ouro."
+  },
+  {
+   "id": "en-w05-a8-v9",
+   "term": "copy",
+   "translation": "cópia",
+   "example": "Do you have a copy?",
+   "exampleTranslation": "Você tem uma cópia?"
+  },
+  {
+   "id": "en-w05-a8-v10",
+   "term": "healthy",
+   "translation": "saudável",
+   "example": "I know it's not healthy.",
+   "exampleTranslation": "Eu sei, isso não é saudável."
+  }
+ ],
+ "sources": [
+  "38844",
+  "9931907",
+  "39449",
+  "5786682",
+  "5340402",
+  "2369535",
+  "41548",
+  "2217666",
+  "2130904",
+  "5649475"
+ ]
+}

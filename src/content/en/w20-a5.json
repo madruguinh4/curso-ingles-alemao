@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w20-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "team",
+     "translation": "equipe"
+    },
+    {
+     "term": "improve",
+     "translation": "melhorar"
+    },
+    {
+     "term": "precious",
+     "translation": "precioso"
+    },
+    {
+     "term": "useful",
+     "translation": "útil"
+    },
+    {
+     "term": "wonder",
+     "translation": "perguntar-se"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -282,25 +311,26 @@
   },
   {
    "id": "en-w20-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “resolver”?",
-   "options": [
-    "solve",
-    "manager",
-    "complaint"
-   ],
-   "answer": 0,
    "explanation": "solve = resolver",
-   "why": [
-    "",
-    "“manager” quer dizer “gerente”.",
-    "“complaint” quer dizer “reclamação”."
-   ],
    "example": {
     "text": "If it isn't solved, I'll speak to the manager.",
     "translation": "Se não for resolvido, falarei com o gerente."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "solve",
+   "rate": 1.05,
+   "options": [
+    "resolver",
+    "gerente",
+    "reclamação"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“gerente” se diz “manager”.",
+    "“reclamação” se diz “complaint”."
+   ]
   },
   {
    "id": "en-w20-a5-d",
@@ -370,6 +400,41 @@
    "id": "en-w20-a5-v6",
    "term": "manager",
    "translation": "gerente",
+   "example": "If it isn't solved, I'll speak to the manager.",
+   "exampleTranslation": "Se não for resolvido, falarei com o gerente."
+  },
+  {
+   "id": "en-w20-a5-y1",
+   "term": "make",
+   "translation": "fazer",
+   "example": "I'd like to make a complaint.",
+   "exampleTranslation": "Gostaria de fazer uma reclamação."
+  },
+  {
+   "id": "en-w20-a5-y2",
+   "term": "product",
+   "translation": "produto",
+   "example": "The product I ordered is damaged.",
+   "exampleTranslation": "O produto que pedi está danificado."
+  },
+  {
+   "id": "en-w20-a5-y3",
+   "term": "ordered",
+   "translation": "pediu, encomendou",
+   "example": "The product I ordered is damaged.",
+   "exampleTranslation": "O produto que pedi está danificado."
+  },
+  {
+   "id": "en-w20-a5-y4",
+   "term": "solved",
+   "translation": "resolvido",
+   "example": "If it isn't solved, I'll speak to the manager.",
+   "exampleTranslation": "Se não for resolvido, falarei com o gerente."
+  },
+  {
+   "id": "en-w20-a5-y5",
+   "term": "speak",
+   "translation": "falar",
    "example": "If it isn't solved, I'll speak to the manager.",
    "exampleTranslation": "Se não for resolvido, falarei com o gerente."
   },

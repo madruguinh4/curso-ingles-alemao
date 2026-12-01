@@ -69,14 +69,17 @@
   },
   {
    "id": "en-w16-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "You should told me.",
-    "You should have told me."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você deveria ter me contado.”",
+   "tokens": [
+    "You",
+    "should",
+    "have",
+    "told",
+    "me"
    ],
-   "answer": 1,
+   "answer": "You should have told me",
    "explanation": "Deveria ter = should have.",
    "example": {
     "text": "You should have told me.",
@@ -147,16 +150,17 @@
   },
   {
    "id": "en-w16-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I regret leaving school.”?",
+   "explanation": "Depois de regret, -ing.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I regret leaving school.",
+   "rate": 1.05,
    "options": [
     "Eu me arrependo de ter largado a escola.",
     "Se eu tivesse sabido, teria ligado.",
     "Você deveria ter me contado."
    ],
    "answer": 0,
-   "explanation": "Depois de regret, -ing.",
    "why": [
     "",
     "“Se eu tivesse sabido, teria ligado.” se diz “If I had known, I'd have called.”.",
@@ -214,11 +218,11 @@
    }
   },
   {
-   "id": "en-w16-a6-t",
+   "id": "en-w16-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Você deveria ter me contado.",
-   "instruction": "Escreva em inglês. Use: told",
+   "prompt": "You should told me.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "You should have told me."
    ],
@@ -226,6 +230,25 @@
    "example": {
     "text": "You should have told me.",
     "translation": "Você deveria ter me contado."
+   }
+  },
+  {
+   "id": "en-w16-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu não deveria ter comprado.",
+   "instruction": "Escreva em inglês. Use: bought",
+   "answers": [
+    "I shouldn't have bought it."
+   ],
+   "explanation": "Não deveria ter = shouldn't have.",
+   "example": {
+    "text": "I shouldn't have bought it.",
+    "translation": "Eu não deveria ter comprado."
+   },
+   "more": {
+    "text": "I bought it two days ago.",
+    "translation": "Eu comprei há dois dias."
    }
   },
   {

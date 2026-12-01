@@ -1,0 +1,494 @@
+{
+ "id": "en-w12-a8",
+ "weekId": "en-w12",
+ "language": "en",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "polite",
+     "translation": "educado"
+    },
+    {
+     "term": "less",
+     "translation": "menos"
+    },
+    {
+     "term": "trust",
+     "translation": "confiar"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "polite",
+     "translation": "educado"
+    },
+    {
+     "term": "less",
+     "translation": "menos"
+    },
+    {
+     "term": "trust",
+     "translation": "confiar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "fear",
+     "translation": "medo"
+    },
+    {
+     "term": "menu",
+     "translation": "cardápio"
+    },
+    {
+     "term": "boss",
+     "translation": "chefe"
+    },
+    {
+     "term": "seriously",
+     "translation": "a sério"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "fear",
+     "translation": "medo"
+    },
+    {
+     "term": "menu",
+     "translation": "cardápio"
+    },
+    {
+     "term": "boss",
+     "translation": "chefe"
+    },
+    {
+     "term": "seriously",
+     "translation": "a sério"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "indeed",
+     "translation": "de fato"
+    },
+    {
+     "term": "scene",
+     "translation": "cena"
+    },
+    {
+     "term": "public",
+     "translation": "público"
+    },
+    {
+     "term": "why",
+     "translation": "por que"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "indeed",
+     "translation": "de fato"
+    },
+    {
+     "term": "scene",
+     "translation": "cena"
+    },
+    {
+     "term": "public",
+     "translation": "público"
+    },
+    {
+     "term": "why",
+     "translation": "por que"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w12-a8-s1",
+   "explanation": "polite = educado",
+   "example": {
+    "text": "She wasn't polite to him.",
+    "translation": "Ela não foi educada com ele."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She wasn't polite to him.",
+   "rate": 0.95,
+   "options": [
+    "Beba menos e durma mais.",
+    "Ela não foi educada com ele.",
+    "Você não deveria confiar nele."
+   ],
+   "answer": 1,
+   "why": [
+    "“Beba menos e durma mais.” se diz “Drink less and sleep more.”.",
+    "",
+    "“Você não deveria confiar nele.” se diz “You should not trust him.”."
+   ]
+  },
+  {
+   "id": "en-w12-a8-s2",
+   "explanation": "less = menos",
+   "example": {
+    "text": "Drink less and sleep more.",
+    "translation": "Beba menos e durma mais."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Beba menos e durma mais.”",
+   "tokens": [
+    "Drink",
+    "less",
+    "and",
+    "sleep",
+    "more"
+   ],
+   "answer": "Drink less and sleep more"
+  },
+  {
+   "id": "en-w12-a8-s3",
+   "explanation": "trust = confiar",
+   "example": {
+    "text": "You should not trust him.",
+    "translation": "Você não deveria confiar nele."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You should not ___ him. (Você não deveria confiar nele.)",
+   "answers": [
+    "trust"
+   ]
+  },
+  {
+   "id": "en-w12-a8-s4",
+   "explanation": "fear = medo",
+   "example": {
+    "text": "You have nothing to fear.",
+    "translation": "Você não tem nada a temer."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You have nothing to fear.",
+   "rate": 0.95,
+   "options": [
+    "Poderia ver o menu, por favor?",
+    "Você não tem nada a temer.",
+    "Você gosta do diretor?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Poderia ver o menu, por favor?” se diz “May I see a menu, please?”.",
+    "",
+    "“Você gosta do diretor?” se diz “Do you like your boss?”."
+   ]
+  },
+  {
+   "id": "en-w12-a8-s5",
+   "explanation": "menu = cardápio",
+   "example": {
+    "text": "May I see a menu, please?",
+    "translation": "Poderia ver o menu, por favor?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Poderia ver o menu, por favor?”",
+   "tokens": [
+    "May",
+    "I",
+    "see",
+    "a",
+    "menu",
+    "please"
+   ],
+   "answer": "May I see a menu please"
+  },
+  {
+   "id": "en-w12-a8-s6",
+   "explanation": "boss = chefe",
+   "example": {
+    "text": "Do you like your boss?",
+    "translation": "Você gosta do diretor?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you like your ___? (Você gosta do diretor?)",
+   "answers": [
+    "boss"
+   ]
+  },
+  {
+   "id": "en-w12-a8-s7",
+   "explanation": "seriously = a sério",
+   "example": {
+    "text": "I take my health seriously.",
+    "translation": "Eu levo minha saúde a sério."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I take my health seriously.",
+   "rate": 0.95,
+   "options": [
+    "Na verdade, poderia estar errado.",
+    "Eu levo minha saúde a sério.",
+    "Que cena bonita!"
+   ],
+   "answer": 1,
+   "why": [
+    "“Na verdade, poderia estar errado.” se diz “I may indeed be wrong.”.",
+    "",
+    "“Que cena bonita!” se diz “What a beautiful scene!”."
+   ]
+  },
+  {
+   "id": "en-w12-a8-s8",
+   "explanation": "indeed = de fato",
+   "example": {
+    "text": "I may indeed be wrong.",
+    "translation": "Na verdade, poderia estar errado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Na verdade, poderia estar errado.”",
+   "tokens": [
+    "I",
+    "may",
+    "indeed",
+    "be",
+    "wrong"
+   ],
+   "answer": "I may indeed be wrong"
+  },
+  {
+   "id": "en-w12-a8-s9",
+   "explanation": "scene = cena",
+   "example": {
+    "text": "What a beautiful scene!",
+    "translation": "Que cena bonita!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What a beautiful ___! (Que cena bonita!)",
+   "answers": [
+    "scene"
+   ]
+  },
+  {
+   "id": "en-w12-a8-s10",
+   "explanation": "public = público",
+   "example": {
+    "text": "This is a public place.",
+    "translation": "Isto é um lugar público."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is a public place.",
+   "rate": 0.95,
+   "options": [
+    "Isto é um lugar público.",
+    "Ela não foi educada com ele.",
+    "Beba menos e durma mais."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ela não foi educada com ele.” se diz “She wasn't polite to him.”.",
+    "“Beba menos e durma mais.” se diz “Drink less and sleep more.”."
+   ]
+  },
+  {
+   "id": "en-w12-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She wasn't polite to him.",
+   "answers": [
+    "She wasn't polite to him."
+   ],
+   "explanation": "Ela não foi educada com ele.",
+   "lang": "en",
+   "example": {
+    "text": "She wasn't polite to him.",
+    "translation": "Ela não foi educada com ele."
+   }
+  },
+  {
+   "id": "en-w12-a8-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Have you ever been to London?",
+    "translation": "Você já esteve em Londres?"
+   },
+   "options": [
+    {
+     "text": "Yes, I went there last year.",
+     "translation": "Sim, fui lá no ano passado.",
+     "ok": true,
+     "reply": {
+      "text": "Did you like it?",
+      "translation": "Você gostou?"
+     }
+    },
+    {
+     "text": "No, I've never been there.",
+     "translation": "Não, nunca estive lá.",
+     "ok": true,
+     "reply": {
+      "text": "Why don't we go together?",
+      "translation": "Por que não vamos juntos?"
+     }
+    },
+    {
+     "text": "Yes, I've been there last year.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "When?",
+      "translation": "Quando?"
+     },
+     "why": "Com data (last year), use o passado simples: I went there last year."
+    }
+   ],
+   "example": {
+    "text": "Yes, I went there last year.",
+    "translation": "Sim, fui lá no ano passado."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w12-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "She wasn't polite to him.\nDrink less and sleep more.\nYou should not trust him.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w12-a8-v1",
+   "term": "polite",
+   "translation": "educado",
+   "example": "She wasn't polite to him.",
+   "exampleTranslation": "Ela não foi educada com ele."
+  },
+  {
+   "id": "en-w12-a8-v2",
+   "term": "less",
+   "translation": "menos",
+   "example": "Drink less and sleep more.",
+   "exampleTranslation": "Beba menos e durma mais."
+  },
+  {
+   "id": "en-w12-a8-v3",
+   "term": "trust",
+   "translation": "confiar",
+   "example": "You should not trust him.",
+   "exampleTranslation": "Você não deveria confiar nele."
+  },
+  {
+   "id": "en-w12-a8-v4",
+   "term": "fear",
+   "translation": "medo",
+   "example": "You have nothing to fear.",
+   "exampleTranslation": "Você não tem nada a temer."
+  },
+  {
+   "id": "en-w12-a8-v5",
+   "term": "menu",
+   "translation": "cardápio",
+   "example": "May I see a menu, please?",
+   "exampleTranslation": "Poderia ver o menu, por favor?"
+  },
+  {
+   "id": "en-w12-a8-v6",
+   "term": "boss",
+   "translation": "chefe",
+   "example": "Do you like your boss?",
+   "exampleTranslation": "Você gosta do diretor?"
+  },
+  {
+   "id": "en-w12-a8-v7",
+   "term": "seriously",
+   "translation": "a sério",
+   "example": "I take my health seriously.",
+   "exampleTranslation": "Eu levo minha saúde a sério."
+  },
+  {
+   "id": "en-w12-a8-v8",
+   "term": "indeed",
+   "translation": "de fato",
+   "example": "I may indeed be wrong.",
+   "exampleTranslation": "Na verdade, poderia estar errado."
+  },
+  {
+   "id": "en-w12-a8-v9",
+   "term": "scene",
+   "translation": "cena",
+   "example": "What a beautiful scene!",
+   "exampleTranslation": "Que cena bonita!"
+  },
+  {
+   "id": "en-w12-a8-v10",
+   "term": "public",
+   "translation": "público",
+   "example": "This is a public place.",
+   "exampleTranslation": "Isto é um lugar público."
+  },
+  {
+   "id": "en-w12-a8-x1",
+   "term": "why",
+   "translation": "por que",
+   "example": "Why don't we go together?",
+   "exampleTranslation": "Por que não vamos juntos?"
+  }
+ ],
+ "sources": [
+  "887572",
+  "266120",
+  "307857",
+  "24803",
+  "31787",
+  "1098243",
+  "257225",
+  "36245",
+  "1913095",
+  "3732700"
+ ]
+}

@@ -23,6 +23,35 @@
    }
   },
   {
+   "id": "de-w05-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Ei",
+     "translation": "ovo"
+    },
+    {
+     "term": "der Zucker",
+     "translation": "açúcar"
+    },
+    {
+     "term": "würden",
+     "translation": "(nós, eles) fariam"
+    },
+    {
+     "term": "Fußball",
+     "translation": "futebol"
+    },
+    {
+     "term": "das Haar",
+     "translation": "cabelo"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -184,25 +213,26 @@
   },
   {
    "id": "de-w05-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “conta”?",
-   "options": [
-    "die Rechnung",
-    "die Karte",
-    "zahlen"
-   ],
-   "answer": 0,
    "explanation": "die Rechnung = conta",
-   "why": [
-    "",
-    "“die Karte” quer dizer “cartão”.",
-    "“zahlen” quer dizer “pagar”."
-   ],
    "example": {
     "text": "Die Rechnung, bitte.",
     "translation": "A conta, por favor."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "die Rechnung",
+   "rate": 0.8,
+   "options": [
+    "conta",
+    "cartão",
+    "pagar"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“cartão” se diz “die Karte”.",
+    "“pagar” se diz “zahlen”."
+   ]
   },
   {
    "id": "de-w05-a5-d",
@@ -297,6 +327,20 @@
    "translation": "fique com o troco",
    "example": "Stimmt so.",
    "exampleTranslation": "Fique com o troco."
+  },
+  {
+   "id": "de-w05-a5-y1",
+   "term": "schmeckt",
+   "translation": "tem gosto, está gostoso",
+   "example": "Die Suppe schmeckt sehr gut.",
+   "exampleTranslation": "A sopa está muito gostosa."
+  },
+  {
+   "id": "de-w05-a5-y2",
+   "term": "natürlich",
+   "translation": "claro",
+   "example": "Ja, natürlich.",
+   "exampleTranslation": "Sim, claro."
   }
  ]
 }

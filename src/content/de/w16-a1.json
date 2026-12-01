@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "de-w16-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "komisch",
+     "translation": "engraçado, estranho"
+    },
+    {
+     "term": "Entscheiden",
+     "translation": "decidir"
+    },
+    {
+     "term": "lasen",
+     "translation": "líamos"
+    },
+    {
+     "term": "wusste",
+     "translation": "sabia"
+    },
+    {
+     "term": "Gäste",
+     "translation": "hóspedes"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -279,25 +308,26 @@
   },
   {
    "id": "de-w16-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “fazer”?",
-   "options": [
-    "an deiner Stelle",
-    "reisen",
-    "tun"
-   ],
-   "answer": 2,
    "explanation": "tun = fazer",
-   "why": [
-    "“an deiner Stelle” quer dizer “no seu lugar”.",
-    "“reisen” quer dizer “viajar”.",
-    ""
-   ],
    "example": {
     "text": "Was würdest du tun?",
     "translation": "O que você faria?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "tun",
+   "rate": 1.05,
+   "options": [
+    "no seu lugar",
+    "viajar",
+    "fazer"
+   ],
+   "answer": 2,
+   "why": [
+    "“no seu lugar” se diz “an deiner Stelle”.",
+    "“viajar” se diz “reisen”.",
+    ""
+   ]
   },
   {
    "id": "de-w16-a1-d",
@@ -369,6 +399,48 @@
    "translation": "no seu lugar",
    "example": "An deiner Stelle würde ich warten.",
    "exampleTranslation": "No seu lugar, eu esperaria."
+  },
+  {
+   "id": "de-w16-a1-y1",
+   "term": "würde",
+   "translation": "(eu, ele) faria",
+   "example": "Ich würde gern mehr reisen.",
+   "exampleTranslation": "Eu gostaria de viajar mais."
+  },
+  {
+   "id": "de-w16-a1-y2",
+   "term": "Boot",
+   "translation": "barco",
+   "example": "Wenn ich reich wäre, würde ich ein Boot kaufen.",
+   "exampleTranslation": "Se eu fosse rico, compraria um barco."
+  },
+  {
+   "id": "de-w16-a1-y3",
+   "term": "würdest",
+   "translation": "(você) faria",
+   "example": "Was würdest du tun?",
+   "exampleTranslation": "O que você faria?"
+  },
+  {
+   "id": "de-w16-a1-y4",
+   "term": "wärst",
+   "translation": "(você) fosse",
+   "example": "Was würdest du tun, wenn du reich wärst?",
+   "exampleTranslation": "O que você faria se fosse rico?"
+  },
+  {
+   "id": "de-w16-a1-y5",
+   "term": "echt",
+   "translation": "sério, de verdade",
+   "example": "Echt? Ich würde weiterarbeiten.",
+   "exampleTranslation": "Sério? Eu continuaria trabalhando."
+  },
+  {
+   "id": "de-w16-a1-y6",
+   "term": "weiterarbeiten",
+   "translation": "continuar trabalhando",
+   "example": "Echt? Ich würde weiterarbeiten.",
+   "exampleTranslation": "Sério? Eu continuaria trabalhando."
   },
   {
    "id": "de-w16-a1-x1",

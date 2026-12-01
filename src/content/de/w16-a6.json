@@ -95,13 +95,19 @@
    "id": "de-w16-a6-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Ich wäre gern mitgekommen.”?",
    "options": [
-    "Ich hätte gern mitgekommen.",
-    "Ich wäre gern mitgekommen."
+    "Você deveria ter me dito isso.",
+    "Não me arrependo da minha decisão.",
+    "Eu teria gostado de ir junto."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Com movimento: wäre.",
+   "why": [
+    "“Você deveria ter me dito isso.” se diz “Du hättest mir das sagen sollen.”.",
+    "“Não me arrependo da minha decisão.” se diz “Ich bereue meine Entscheidung nicht.”.",
+    ""
+   ],
    "example": {
     "text": "Ich wäre gern mitgekommen.",
     "translation": "Eu teria gostado de ir junto."
@@ -145,16 +151,17 @@
   },
   {
    "id": "de-w16-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ich bereue meine Entscheidung nicht.”?",
+   "explanation": "Bereuen = arrepender-se de.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bereue meine Entscheidung nicht.",
+   "rate": 1.05,
    "options": [
     "Não me arrependo da minha decisão.",
     "Eu teria te ligado.",
     "Se eu soubesse disso!"
    ],
    "answer": 0,
-   "explanation": "Bereuen = arrepender-se de.",
    "why": [
     "",
     "“Eu teria te ligado.” se diz “Ich hätte dich angerufen.”.",
@@ -205,6 +212,25 @@
    "example": {
     "text": "Ich bereue meine Entscheidung nicht.",
     "translation": "Não me arrependo da minha decisão."
+   }
+  },
+  {
+   "id": "de-w16-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich hätte gern mitgekommen.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Ich wäre gern mitgekommen."
+   ],
+   "explanation": "Com movimento: wäre.",
+   "example": {
+    "text": "Ich wäre gern mitgekommen.",
+    "translation": "Eu teria gostado de ir junto."
+   },
+   "more": {
+    "text": "Es wäre schön, dich zu sehen.",
+    "translation": "Seria bom te ver."
    }
   },
   {

@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w20-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "purse",
+     "translation": "bolsa"
+    },
+    {
+     "term": "confidence",
+     "translation": "confiança"
+    },
+    {
+     "term": "curious",
+     "translation": "curioso"
+    },
+    {
+     "term": "ban",
+     "translation": "proibir"
+    },
+    {
+     "term": "relax",
+     "translation": "relaxar"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -244,25 +273,26 @@
   },
   {
    "id": "en-w20-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “aguardar com interesse”?",
-   "options": [
-    "sincerely",
-    "look forward to",
-    "dear"
-   ],
-   "answer": 1,
    "explanation": "look forward to = aguardar com interesse",
-   "why": [
-    "“sincerely” quer dizer “atenciosamente”.",
-    "",
-    "“dear” quer dizer “prezado(a)”."
-   ],
    "example": {
     "text": "I look forward to hearing from you.",
     "translation": "Aguardo sua resposta."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "look forward to",
+   "rate": 1.05,
+   "options": [
+    "atenciosamente",
+    "aguardar com interesse",
+    "prezado(a)"
+   ],
+   "answer": 1,
+   "why": [
+    "“atenciosamente” se diz “sincerely”.",
+    "",
+    "“prezado(a)” se diz “dear”."
+   ]
   },
   {
    "id": "en-w20-a1-d",
@@ -334,6 +364,48 @@
    "translation": "atenciosamente",
    "example": "Yours sincerely, Ana Lima",
    "exampleTranslation": "Atenciosamente, Ana Lima"
+  },
+  {
+   "id": "en-w20-a1-y1",
+   "term": "Ms",
+   "translation": "Sra. (senhora)",
+   "example": "Dear Ms. Brown, I am writing about the job.",
+   "exampleTranslation": "Prezada Sra. Brown, escrevo a respeito da vaga."
+  },
+  {
+   "id": "en-w20-a1-y2",
+   "term": "writing",
+   "translation": "escrevendo",
+   "example": "Dear Ms. Brown, I am writing about the job.",
+   "exampleTranslation": "Prezada Sra. Brown, escrevo a respeito da vaga."
+  },
+  {
+   "id": "en-w20-a1-y3",
+   "term": "CV",
+   "translation": "currículo",
+   "example": "Please find my CV attached.",
+   "exampleTranslation": "Segue meu currículo em anexo."
+  },
+  {
+   "id": "en-w20-a1-y4",
+   "term": "hearing",
+   "translation": "ouvindo, tendo notícias",
+   "example": "I look forward to hearing from you.",
+   "exampleTranslation": "Aguardo sua resposta."
+  },
+  {
+   "id": "en-w20-a1-y5",
+   "term": "formal",
+   "translation": "formal",
+   "example": "How do I start a formal email?",
+   "exampleTranslation": "Como começo um e-mail formal?"
+  },
+  {
+   "id": "en-w20-a1-y6",
+   "term": "finish",
+   "translation": "terminar",
+   "example": "And how do I finish?",
+   "exampleTranslation": "E como termino?"
   },
   {
    "id": "en-w20-a1-x2",

@@ -24,6 +24,31 @@
    }
   },
   {
+   "id": "en-w02-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "twenty",
+     "translation": "vinte"
+    },
+    {
+     "term": "only",
+     "translation": "só, apenas"
+    },
+    {
+     "term": "clean",
+     "translation": "limpar, limpo"
+    },
+    {
+     "term": "it",
+     "translation": "isso, ele, ela"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -243,25 +268,26 @@
   },
   {
    "id": "en-w02-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “hospital”?",
-   "options": [
-    "they",
-    "student",
-    "hospital"
-   ],
-   "answer": 2,
    "explanation": "hospital = hospital",
-   "why": [
-    "“they” quer dizer “eles, elas”.",
-    "“student” quer dizer “estudante”.",
-    ""
-   ],
    "example": {
     "text": "I work in a hospital.",
     "translation": "Eu trabalho em um hospital."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "hospital",
+   "rate": 0.8,
+   "options": [
+    "eles, elas",
+    "estudante",
+    "hospital"
+   ],
+   "answer": 2,
+   "why": [
+    "“eles, elas” se diz “they”.",
+    "“estudante” se diz “student”.",
+    ""
+   ]
   },
   {
    "id": "en-w02-a3-d",
@@ -347,6 +373,48 @@
    "translation": "em, dentro de",
    "example": "I work in a hospital.",
    "exampleTranslation": "Eu trabalho em um hospital."
+  },
+  {
+   "id": "en-w02-a3-y1",
+   "term": "what",
+   "translation": "o que, qual",
+   "example": "What do you do?",
+   "exampleTranslation": "O que você faz?"
+  },
+  {
+   "id": "en-w02-a3-y2",
+   "term": "an",
+   "translation": "um, uma (antes de vogal)",
+   "example": "He is an actor.",
+   "exampleTranslation": "Ele é ator."
+  },
+  {
+   "id": "en-w02-a3-y3",
+   "term": "students",
+   "translation": "estudantes",
+   "example": "They are students.",
+   "exampleTranslation": "Eles são estudantes."
+  },
+  {
+   "id": "en-w02-a3-y4",
+   "term": "nurse",
+   "translation": "enfermeiro(a)",
+   "example": "I'm a nurse. I work in a hospital.",
+   "exampleTranslation": "Sou enfermeiro. Trabalho em um hospital."
+  },
+  {
+   "id": "en-w02-a3-y5",
+   "term": "great",
+   "translation": "ótimo",
+   "example": "Great! I'm a teacher.",
+   "exampleTranslation": "Que ótimo! Eu sou professora."
+  },
+  {
+   "id": "en-w02-a3-y6",
+   "term": "brothers",
+   "translation": "irmãos",
+   "example": "My brothers are students.",
+   "exampleTranslation": "Meus irmãos são estudantes."
   }
  ]
 }

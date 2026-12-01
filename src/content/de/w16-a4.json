@@ -127,14 +127,16 @@
   },
   {
    "id": "de-w16-a4-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Ich könnte helfen dir.",
-    "Ich könnte dir helfen."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu poderia te ajudar.”",
+   "tokens": [
+    "Ich",
+    "könnte",
+    "dir",
+    "helfen"
    ],
-   "answer": 1,
+   "answer": "Ich könnte dir helfen",
    "explanation": "Poderia = könnte, com trema.",
    "example": {
     "text": "Ich könnte dir helfen.",
@@ -153,16 +155,17 @@
   },
   {
    "id": "de-w16-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ich hoffe, dass du bald gesund wirst.”?",
+   "explanation": "O que é possível: hoffen.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich hoffe, dass du bald gesund wirst.",
+   "rate": 1.05,
    "options": [
     "Espero que você melhore logo.",
     "Quem me dera ter mais tempo!",
     "Eu queria poder voar."
    ],
    "answer": 0,
-   "explanation": "O que é possível: hoffen.",
    "why": [
     "",
     "“Quem me dera ter mais tempo!” se diz “Wenn ich nur mehr Zeit hätte!”.",
@@ -229,6 +232,25 @@
    "more": {
     "text": "Ich hoffe, wir sehen uns bald.",
     "translation": "Espero que a gente se veja em breve."
+   }
+  },
+  {
+   "id": "de-w16-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich könnte helfen dir.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Ich könnte dir helfen."
+   ],
+   "explanation": "Poderia = könnte, com trema.",
+   "example": {
+    "text": "Ich könnte dir helfen.",
+    "translation": "Eu poderia te ajudar."
+   },
+   "more": {
+    "text": "Ich wünschte, ich könnte fliegen.",
+    "translation": "Eu queria poder voar."
    }
   },
   {

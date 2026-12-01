@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w08-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "beach",
+     "translation": "praia"
+    },
+    {
+     "term": "didn't",
+     "translation": "não (passado)"
+    },
+    {
+     "term": "horse",
+     "translation": "cavalo"
+    },
+    {
+     "term": "back",
+     "translation": "costas"
+    },
+    {
+     "term": "hotel",
+     "translation": "hotel"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -178,25 +207,26 @@
   },
   {
    "id": "en-w08-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “estudar”?",
-   "options": [
-    "hope",
-    "study",
-    "see"
-   ],
-   "answer": 1,
    "explanation": "study = estudar",
-   "why": [
-    "“hope” quer dizer “esperar (ter esperança)”.",
-    "",
-    "“see” quer dizer “ver”."
-   ],
    "example": {
     "text": "Are you going to study?",
     "translation": "Você vai estudar?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "study",
+   "rate": 0.8,
+   "options": [
+    "esperar (ter esperança)",
+    "estudar",
+    "ver"
+   ],
+   "answer": 1,
+   "why": [
+    "“esperar (ter esperança)” se diz “hope”.",
+    "",
+    "“ver” se diz “see”."
+   ]
   },
   {
    "id": "en-w08-a5-d",
@@ -282,6 +312,13 @@
    "translation": "em breve",
    "example": "I hope to see you soon.",
    "exampleTranslation": "Espero ver você em breve."
+  },
+  {
+   "id": "en-w08-a5-y1",
+   "term": "she's",
+   "translation": "ela é, está",
+   "example": "She's going to buy a car.",
+   "exampleTranslation": "Ela vai comprar um carro."
   }
  ]
 }

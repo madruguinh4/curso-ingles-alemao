@@ -122,14 +122,16 @@
   },
   {
    "id": "en-w01-a4-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "She is from Japan.",
-    "She are from Japan."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela é do Japão.”",
+   "tokens": [
+    "She",
+    "is",
+    "from",
+    "Japan"
    ],
-   "answer": 0,
+   "answer": "She is from Japan",
    "explanation": "Ela = she; ele = he. Com eles, use is.",
    "example": {
     "text": "She is from Japan.",
@@ -144,16 +146,17 @@
   },
   {
    "id": "en-w01-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Are they from Canada?”?",
+   "explanation": "Na pergunta, are vem primeiro.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Are they from Canada?",
+   "rate": 0.8,
    "options": [
     "Eles são do Canadá?",
     "De onde você é?",
     "Eu sou do Brasil."
    ],
    "answer": 0,
-   "explanation": "Na pergunta, are vem primeiro.",
    "why": [
     "",
     "“De onde você é?” se diz “Where are you from?”.",
@@ -208,6 +211,22 @@
    "example": {
     "text": "Are they from Canada?",
     "translation": "Eles são do Canadá?"
+   }
+  },
+  {
+   "id": "en-w01-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "She are from Japan.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "She is from Japan.",
+    "She's from Japan."
+   ],
+   "explanation": "Ela = she; ele = he. Com eles, use is.",
+   "example": {
+    "text": "She is from Japan.",
+    "translation": "Ela é do Japão."
    }
   },
   {

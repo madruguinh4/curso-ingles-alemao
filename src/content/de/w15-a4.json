@@ -95,13 +95,19 @@
    "id": "de-w15-a4-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Nachdem wir gegessen hatten, gingen wir.”?",
    "options": [
-    "Nachdem wir hatten gegessen",
-    "Nachdem wir gegessen hatten"
+    "Antes de dormir, eu leio.",
+    "Enquanto ele cozinhava, ela lia jornal.",
+    "Depois que tínhamos comido, saímos."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Com nachdem, hatten vai para o fim.",
+   "why": [
+    "“Antes de dormir, eu leio.” se diz “Bevor ich schlafe, lese ich.”.",
+    "“Enquanto ele cozinhava, ela lia jornal.” se diz “Während er kochte, las sie Zeitung.”.",
+    ""
+   ],
    "example": {
     "text": "Nachdem wir gegessen hatten, gingen wir.",
     "translation": "Depois que tínhamos comido, saímos."
@@ -140,16 +146,17 @@
   },
   {
    "id": "de-w15-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Während er kochte, las sie Zeitung.”?",
+   "explanation": "Während = enquanto.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Während er kochte, las sie Zeitung.",
+   "rate": 1.05,
    "options": [
     "O trem já tinha partido.",
     "Eu tinha esquecido meu passaporte.",
     "Enquanto ele cozinhava, ela lia jornal."
    ],
    "answer": 2,
-   "explanation": "Während = enquanto.",
    "why": [
     "“O trem já tinha partido.” se diz “Der Zug war schon abgefahren.”.",
     "“Eu tinha esquecido meu passaporte.” se diz “Ich hatte meinen Pass vergessen.”.",
@@ -200,6 +207,22 @@
    "example": {
     "text": "Während er kochte, las sie Zeitung.",
     "translation": "Enquanto ele cozinhava, ela lia jornal."
+   }
+  },
+  {
+   "id": "de-w15-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Nachdem wir hatten gegessen",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Nachdem wir gegessen hatten",
+    "Nachdem wir gegessen hatten, gingen wir."
+   ],
+   "explanation": "Com nachdem, hatten vai para o fim.",
+   "example": {
+    "text": "Nachdem wir gegessen hatten, gingen wir.",
+    "translation": "Depois que tínhamos comido, saímos."
    }
   },
   {

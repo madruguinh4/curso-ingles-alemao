@@ -193,25 +193,26 @@
   },
   {
    "id": "de-w01-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “você”?",
-   "options": [
-    "bis später",
-    "hallo",
-    "du"
-   ],
-   "answer": 2,
    "explanation": "du = você",
-   "why": [
-    "“bis später” quer dizer “até mais”.",
-    "“hallo” quer dizer “olá”.",
-    ""
-   ],
    "example": {
     "text": "Du bist Leo.",
     "translation": "Você é o Leo."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "du",
+   "rate": 0.8,
+   "options": [
+    "até mais",
+    "olá",
+    "você"
+   ],
+   "answer": 2,
+   "why": [
+    "“até mais” se diz “bis später”.",
+    "“olá” se diz “hallo”.",
+    ""
+   ]
   },
   {
    "id": "de-w01-a1-d",
@@ -283,6 +284,41 @@
    "translation": "até mais",
    "example": "Bis später!",
    "exampleTranslation": "Até mais!"
+  },
+  {
+   "id": "de-w01-a1-y1",
+   "term": "heiße",
+   "translation": "me chamo",
+   "example": "Ich heiße Lukas.",
+   "exampleTranslation": "Eu me chamo Lukas."
+  },
+  {
+   "id": "de-w01-a1-y2",
+   "term": "heißt",
+   "translation": "se chama",
+   "example": "Wie heißt du?",
+   "exampleTranslation": "Como você se chama?"
+  },
+  {
+   "id": "de-w01-a1-y3",
+   "term": "bist",
+   "translation": "(você) é, está",
+   "example": "Du bist Leo.",
+   "exampleTranslation": "Você é o Leo."
+  },
+  {
+   "id": "de-w01-a1-y4",
+   "term": "freut",
+   "translation": "alegra",
+   "example": "Freut mich!",
+   "exampleTranslation": "Prazer!"
+  },
+  {
+   "id": "de-w01-a1-y5",
+   "term": "mich",
+   "translation": "me, mim",
+   "example": "Freut mich!",
+   "exampleTranslation": "Prazer!"
   }
  ]
 }

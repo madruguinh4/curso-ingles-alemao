@@ -1,0 +1,381 @@
+{
+ "id": "de-w10-a7",
+ "weekId": "de-w10",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "doch",
+     "translation": "sim, mas"
+    },
+    {
+     "term": "anderen",
+     "translation": "outros"
+    },
+    {
+     "term": "diesem",
+     "translation": "este (depois de in, mit)"
+    },
+    {
+     "term": "Welt",
+     "translation": "mundo"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "doch",
+     "translation": "sim, mas"
+    },
+    {
+     "term": "anderen",
+     "translation": "outros"
+    },
+    {
+     "term": "diesem",
+     "translation": "este (depois de in, mit)"
+    },
+    {
+     "term": "Welt",
+     "translation": "mundo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "sage",
+     "translation": "(eu) digo"
+    },
+    {
+     "term": "braucht",
+     "translation": "(ele) precisa"
+    },
+    {
+     "term": "bringt",
+     "translation": "(ele) traz"
+    },
+    {
+     "term": "verlassen",
+     "translation": "deixar, abandonar"
+    },
+    {
+     "term": "Doktor",
+     "translation": "doutor"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "sage",
+     "translation": "(eu) digo"
+    },
+    {
+     "term": "braucht",
+     "translation": "(ele) precisa"
+    },
+    {
+     "term": "bringt",
+     "translation": "(ele) traz"
+    },
+    {
+     "term": "verlassen",
+     "translation": "deixar, abandonar"
+    },
+    {
+     "term": "Doktor",
+     "translation": "doutor"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w10-a7-s1",
+   "explanation": "doch = sim, mas",
+   "example": {
+    "text": "Wir sind doch Freunde, oder?",
+    "translation": "Nós somos amigos, não é?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir sind doch Freunde, oder?",
+   "rate": 0.95,
+   "options": [
+    "Ela mora em outra cidade.",
+    "Meu amigo mora nesta casa.",
+    "Nós somos amigos, não é?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Ela mora em outra cidade.” se diz “Sie lebt in einer anderen Stadt.”.",
+    "“Meu amigo mora nesta casa.” se diz “Mein Freund wohnt in diesem Haus.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w10-a7-s2",
+   "explanation": "anderen = outros",
+   "example": {
+    "text": "Sie lebt in einer anderen Stadt.",
+    "translation": "Ela mora em outra cidade."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela mora em outra cidade.”",
+   "tokens": [
+    "Sie",
+    "lebt",
+    "in",
+    "einer",
+    "anderen",
+    "Stadt"
+   ],
+   "answer": "Sie lebt in einer anderen Stadt"
+  },
+  {
+   "id": "de-w10-a7-s3",
+   "explanation": "diesem = este (depois de in, mit)",
+   "example": {
+    "text": "Mein Freund wohnt in diesem Haus.",
+    "translation": "Meu amigo mora nesta casa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein Freund wohnt in ___ Haus. (Meu amigo mora nesta casa.)",
+   "answers": [
+    "diesem"
+   ]
+  },
+  {
+   "id": "de-w10-a7-s4",
+   "explanation": "Welt = mundo",
+   "example": {
+    "text": "Bin ich in dieser Welt allein?",
+    "translation": "Eu estou sozinho neste mundo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Bin ich in dieser Welt allein?",
+   "rate": 0.95,
+   "options": [
+    "Você ouve o que eu digo?",
+    "Vocês não precisam esperar.",
+    "Eu estou sozinho neste mundo?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Você ouve o que eu digo?” se diz “Hörst du, was ich sage?”.",
+    "“Vocês não precisam esperar.” se diz “Ihr braucht nicht zu warten.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w10-a7-s5",
+   "explanation": "sage = (eu) digo",
+   "example": {
+    "text": "Hörst du, was ich sage?",
+    "translation": "Você ouve o que eu digo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você ouve o que eu digo?”",
+   "tokens": [
+    "Hörst",
+    "du",
+    "was",
+    "ich",
+    "sage"
+   ],
+   "answer": "Hörst du was ich sage"
+  },
+  {
+   "id": "de-w10-a7-s6",
+   "explanation": "braucht = (ele) precisa",
+   "example": {
+    "text": "Ihr braucht nicht zu warten.",
+    "translation": "Vocês não precisam esperar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ihr ___ nicht zu warten. (Vocês não precisam esperar.)",
+   "answers": [
+    "braucht"
+   ]
+  },
+  {
+   "id": "de-w10-a7-s7",
+   "explanation": "bringt = (ele) traz",
+   "example": {
+    "text": "Meine Frau bringt mich noch um.",
+    "translation": "Minha mulher vai me matar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Meine Frau bringt mich noch um.",
+   "rate": 0.95,
+   "options": [
+    "Minha mulher vai me matar.",
+    "O Tom deixou sua esposa.",
+    "Olá, doutora!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O Tom deixou sua esposa.” se diz “Tom hat seine Frau verlassen.”.",
+    "“Olá, doutora!” se diz “Hallo, Frau Doktor!”."
+   ]
+  },
+  {
+   "id": "de-w10-a7-s8",
+   "explanation": "verlassen = deixar, abandonar",
+   "example": {
+    "text": "Tom hat seine Frau verlassen.",
+    "translation": "O Tom deixou sua esposa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O Tom deixou sua esposa.”",
+   "tokens": [
+    "Tom",
+    "hat",
+    "seine",
+    "Frau",
+    "verlassen"
+   ],
+   "answer": "Tom hat seine Frau verlassen"
+  },
+  {
+   "id": "de-w10-a7-s9",
+   "explanation": "Doktor = doutor",
+   "example": {
+    "text": "Hallo, Frau Doktor!",
+    "translation": "Olá, doutora!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Hallo, Frau ___! (Olá, doutora!)",
+   "answers": [
+    "Doktor"
+   ]
+  },
+  {
+   "id": "de-w10-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wir sind doch Freunde, oder?",
+   "answers": [
+    "Wir sind doch Freunde, oder?"
+   ],
+   "explanation": "Nós somos amigos, não é?",
+   "lang": "de",
+   "example": {
+    "text": "Wir sind doch Freunde, oder?",
+    "translation": "Nós somos amigos, não é?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w10-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Wir sind doch Freunde, oder?\nSie lebt in einer anderen Stadt.\nMein Freund wohnt in diesem Haus.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w10-a7-v1",
+   "term": "doch",
+   "translation": "sim, mas",
+   "example": "Wir sind doch Freunde, oder?",
+   "exampleTranslation": "Nós somos amigos, não é?"
+  },
+  {
+   "id": "de-w10-a7-v2",
+   "term": "anderen",
+   "translation": "outros",
+   "example": "Sie lebt in einer anderen Stadt.",
+   "exampleTranslation": "Ela mora em outra cidade."
+  },
+  {
+   "id": "de-w10-a7-v3",
+   "term": "diesem",
+   "translation": "este (depois de in, mit)",
+   "example": "Mein Freund wohnt in diesem Haus.",
+   "exampleTranslation": "Meu amigo mora nesta casa."
+  },
+  {
+   "id": "de-w10-a7-v4",
+   "term": "Welt",
+   "translation": "mundo",
+   "example": "Bin ich in dieser Welt allein?",
+   "exampleTranslation": "Eu estou sozinho neste mundo?"
+  },
+  {
+   "id": "de-w10-a7-v5",
+   "term": "sage",
+   "translation": "(eu) digo",
+   "example": "Hörst du, was ich sage?",
+   "exampleTranslation": "Você ouve o que eu digo?"
+  },
+  {
+   "id": "de-w10-a7-v6",
+   "term": "braucht",
+   "translation": "(ele) precisa",
+   "example": "Ihr braucht nicht zu warten.",
+   "exampleTranslation": "Vocês não precisam esperar."
+  },
+  {
+   "id": "de-w10-a7-v7",
+   "term": "bringt",
+   "translation": "(ele) traz",
+   "example": "Meine Frau bringt mich noch um.",
+   "exampleTranslation": "Minha mulher vai me matar."
+  },
+  {
+   "id": "de-w10-a7-v8",
+   "term": "verlassen",
+   "translation": "deixar, abandonar",
+   "example": "Tom hat seine Frau verlassen.",
+   "exampleTranslation": "O Tom deixou sua esposa."
+  },
+  {
+   "id": "de-w10-a7-v9",
+   "term": "Doktor",
+   "translation": "doutor",
+   "example": "Hallo, Frau Doktor!",
+   "exampleTranslation": "Olá, doutora!"
+  }
+ ],
+ "sources": [
+  "8918363",
+  "6314215",
+  "1333159",
+  "13813471",
+  "2515633",
+  "6373370",
+  "1699388",
+  "5698119",
+  "9940887"
+ ]
+}

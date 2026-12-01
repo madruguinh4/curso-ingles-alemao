@@ -64,14 +64,15 @@
   },
   {
    "id": "de-w02-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Ich bin Lehrerin.",
-    "Ich bin eine Lehrerin."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sou professora.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "Lehrerin"
    ],
-   "answer": 0,
+   "answer": "Ich bin Lehrerin",
    "explanation": "Profissão vem sem artigo.",
    "example": {
     "text": "Ich bin Lehrerin.",
@@ -141,16 +142,17 @@
   },
   {
    "id": "de-w02-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Wir sind Studenten.”?",
+   "explanation": "Wir sind = nós somos.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir sind Studenten.",
+   "rate": 0.8,
    "options": [
     "O que você faz profissionalmente?",
     "Eu sou professora.",
     "Nós somos estudantes."
    ],
    "answer": 2,
-   "explanation": "Wir sind = nós somos.",
    "why": [
     "“O que você faz profissionalmente?” se diz “Was machst du beruflich?”.",
     "“Eu sou professora.” se diz “Ich bin Lehrerin.”.",
@@ -208,11 +210,11 @@
    }
   },
   {
-   "id": "de-w02-a4-t",
+   "id": "de-w02-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Eu sou professora.",
-   "instruction": "Escreva em alemão. Use: Lehrerin",
+   "prompt": "Ich bin eine Lehrerin.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Ich bin Lehrerin."
    ],
@@ -220,6 +222,21 @@
    "example": {
     "text": "Ich bin Lehrerin.",
     "translation": "Eu sou professora."
+   }
+  },
+  {
+   "id": "de-w02-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ele trabalha no hospital.",
+   "instruction": "Escreva em alemão. Use: arbeitet",
+   "answers": [
+    "Er arbeitet im Krankenhaus."
+   ],
+   "explanation": "Arbeiten ganha um e: er arbeitet.",
+   "example": {
+    "text": "Er arbeitet im Krankenhaus.",
+    "translation": "Ele trabalha no hospital."
    }
   },
   {

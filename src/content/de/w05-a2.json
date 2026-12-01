@@ -37,13 +37,19 @@
    "id": "de-w05-a2-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Ich möchte einen Kaffee, bitte.”?",
    "options": [
-    "Ich möchte einen Kaffee, bitte.",
-    "Ich will einen Kaffee."
+    "Eu queria um café, por favor.",
+    "Eu gostaria de uma água.",
+    "O senhor gostaria de leite?"
    ],
    "answer": 0,
    "explanation": "Möchte é educado.",
+   "why": [
+    "",
+    "“Eu gostaria de uma água.” se diz “Ich hätte gern ein Wasser.”.",
+    "“O senhor gostaria de leite?” se diz “Möchten Sie Milch?”."
+   ],
    "example": {
     "text": "Ich möchte einen Kaffee, bitte.",
     "translation": "Eu queria um café, por favor."
@@ -140,16 +146,17 @@
   },
   {
    "id": "de-w05-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Das ist alles, danke.”?",
+   "explanation": "Alles = tudo.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das ist alles, danke.",
+   "rate": 0.8,
    "options": [
     "Eu queria um café, por favor.",
     "É só isso, obrigado.",
     "Eu gostaria de uma água."
    ],
    "answer": 1,
-   "explanation": "Alles = tudo.",
    "why": [
     "“Eu queria um café, por favor.” se diz “Ich möchte einen Kaffee, bitte.”.",
     "",
@@ -208,6 +215,21 @@
    "more": {
     "text": "Nein, danke. Das ist alles.",
     "translation": "Não, obrigada. É só isso."
+   }
+  },
+  {
+   "id": "de-w05-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich will einen Kaffee.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Ich möchte einen Kaffee, bitte."
+   ],
+   "explanation": "Möchte é educado.",
+   "example": {
+    "text": "Ich möchte einen Kaffee, bitte.",
+    "translation": "Eu queria um café, por favor."
    }
   },
   {

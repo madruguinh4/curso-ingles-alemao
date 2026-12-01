@@ -1,0 +1,462 @@
+{
+ "id": "en-w02-a8",
+ "weekId": "en-w02",
+ "language": "en",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "fruit",
+     "translation": "fruta"
+    },
+    {
+     "term": "difficult",
+     "translation": "difícil"
+    },
+    {
+     "term": "Write",
+     "translation": "escrever"
+    },
+    {
+     "term": "usually",
+     "translation": "normalmente"
+    },
+    {
+     "term": "dress",
+     "translation": "vestido"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "fruit",
+     "translation": "fruta"
+    },
+    {
+     "term": "difficult",
+     "translation": "difícil"
+    },
+    {
+     "term": "Write",
+     "translation": "escrever"
+    },
+    {
+     "term": "usually",
+     "translation": "normalmente"
+    },
+    {
+     "term": "dress",
+     "translation": "vestido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "give",
+     "translation": "dar"
+    },
+    {
+     "term": "song",
+     "translation": "canção"
+    },
+    {
+     "term": "begin",
+     "translation": "começar"
+    },
+    {
+     "term": "desk",
+     "translation": "escrivaninha"
+    },
+    {
+     "term": "seat",
+     "translation": "assento"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "give",
+     "translation": "dar"
+    },
+    {
+     "term": "song",
+     "translation": "canção"
+    },
+    {
+     "term": "begin",
+     "translation": "começar"
+    },
+    {
+     "term": "desk",
+     "translation": "escrivaninha"
+    },
+    {
+     "term": "seat",
+     "translation": "assento"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w02-a8-s1",
+   "explanation": "fruit = fruta",
+   "example": {
+    "text": "It's a fruit.",
+    "translation": "É uma fruta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's a fruit.",
+   "rate": 0.8,
+   "options": [
+    "Eu sei que é difícil.",
+    "Escreva seu nome completo e endereço.",
+    "É uma fruta."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu sei que é difícil.” se diz “I know that it's difficult.”.",
+    "“Escreva seu nome completo e endereço.” se diz “Write your name and address.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w02-a8-s2",
+   "explanation": "difficult = difícil",
+   "example": {
+    "text": "I know that it's difficult.",
+    "translation": "Eu sei que é difícil."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sei que é difícil.”",
+   "tokens": [
+    "I",
+    "know",
+    "that",
+    "it's",
+    "difficult"
+   ],
+   "answer": "I know that it's difficult"
+  },
+  {
+   "id": "en-w02-a8-s3",
+   "explanation": "Write = escrever",
+   "example": {
+    "text": "Write your name and address.",
+    "translation": "Escreva seu nome completo e endereço."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ your name and address. (Escreva seu nome completo e endereço.)",
+   "answers": [
+    "Write"
+   ]
+  },
+  {
+   "id": "en-w02-a8-s4",
+   "explanation": "usually = normalmente",
+   "example": {
+    "text": "What do you usually do?",
+    "translation": "O que você faz normalmente?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What do you usually do?",
+   "rate": 0.8,
+   "options": [
+    "Eu adoro esse vestido.",
+    "Por favor, me ligue.",
+    "O que você faz normalmente?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu adoro esse vestido.” se diz “I love that dress.”.",
+    "“Por favor, me ligue.” se diz “Please give me a call.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w02-a8-s5",
+   "explanation": "dress = vestido",
+   "example": {
+    "text": "I love that dress.",
+    "translation": "Eu adoro esse vestido."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu adoro esse vestido.”",
+   "tokens": [
+    "I",
+    "love",
+    "that",
+    "dress"
+   ],
+   "answer": "I love that dress"
+  },
+  {
+   "id": "en-w02-a8-s6",
+   "explanation": "give = dar",
+   "example": {
+    "text": "Please give me a call.",
+    "translation": "Por favor, me ligue."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Please ___ me a call. (Por favor, me ligue.)",
+   "answers": [
+    "give"
+   ]
+  },
+  {
+   "id": "en-w02-a8-s7",
+   "explanation": "song = canção",
+   "example": {
+    "text": "Do you know that song?",
+    "translation": "Você conhece essa música?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you know that song?",
+   "rate": 0.8,
+   "options": [
+    "Onde começo?",
+    "Minha mesa é velha.",
+    "Você conhece essa música?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Onde começo?” se diz “Where do I begin?”.",
+    "“Minha mesa é velha.” se diz “My desk is old.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w02-a8-s8",
+   "explanation": "begin = começar",
+   "example": {
+    "text": "Where do I begin?",
+    "translation": "Onde começo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Onde começo?”",
+   "tokens": [
+    "Where",
+    "do",
+    "I",
+    "begin"
+   ],
+   "answer": "Where do I begin"
+  },
+  {
+   "id": "en-w02-a8-s9",
+   "explanation": "desk = escrivaninha",
+   "example": {
+    "text": "My desk is old.",
+    "translation": "Minha mesa é velha."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My ___ is old. (Minha mesa é velha.)",
+   "answers": [
+    "desk"
+   ]
+  },
+  {
+   "id": "en-w02-a8-s10",
+   "explanation": "seat = assento",
+   "example": {
+    "text": "You are in my seat.",
+    "translation": "Você está no meu lugar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You are in my seat.",
+   "rate": 0.8,
+   "options": [
+    "É uma fruta.",
+    "Eu sei que é difícil.",
+    "Você está no meu lugar."
+   ],
+   "answer": 2,
+   "why": [
+    "“É uma fruta.” se diz “It's a fruit.”.",
+    "“Eu sei que é difícil.” se diz “I know that it's difficult.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w02-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "It's a fruit.",
+   "answers": [
+    "It's a fruit."
+   ],
+   "explanation": "É uma fruta.",
+   "lang": "en",
+   "example": {
+    "text": "It's a fruit.",
+    "translation": "É uma fruta."
+   }
+  },
+  {
+   "id": "en-w02-a8-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Hi! What do you do?",
+    "translation": "Oi! O que você faz?"
+   },
+   "options": [
+    {
+     "text": "I'm a teacher.",
+     "translation": "Eu sou professor.",
+     "ok": true,
+     "reply": {
+      "text": "Great! I work in a hospital.",
+      "translation": "Que ótimo! Eu trabalho em um hospital."
+     }
+    },
+    {
+     "text": "I'm a student.",
+     "translation": "Eu sou estudante.",
+     "ok": true,
+     "reply": {
+      "text": "Nice! My brother is a student too.",
+      "translation": "Legal! Meu irmão também é estudante."
+     }
+    },
+    {
+     "text": "I'm twenty years old.",
+     "translation": "Eu tenho vinte anos.",
+     "ok": false,
+     "reply": {
+      "text": "What?",
+      "translation": "O quê?"
+     },
+     "why": "Ele perguntou o que você faz, não a sua idade."
+    }
+   ],
+   "example": {
+    "text": "I'm a teacher.",
+    "translation": "Eu sou professor."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w02-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "It's a fruit.\nI know that it's difficult.\nWrite your name and address.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w02-a8-v1",
+   "term": "fruit",
+   "translation": "fruta",
+   "example": "It's a fruit.",
+   "exampleTranslation": "É uma fruta."
+  },
+  {
+   "id": "en-w02-a8-v2",
+   "term": "difficult",
+   "translation": "difícil",
+   "example": "I know that it's difficult.",
+   "exampleTranslation": "Eu sei que é difícil."
+  },
+  {
+   "id": "en-w02-a8-v3",
+   "term": "Write",
+   "translation": "escrever",
+   "example": "Write your name and address.",
+   "exampleTranslation": "Escreva seu nome completo e endereço."
+  },
+  {
+   "id": "en-w02-a8-v4",
+   "term": "usually",
+   "translation": "normalmente",
+   "example": "What do you usually do?",
+   "exampleTranslation": "O que você faz normalmente?"
+  },
+  {
+   "id": "en-w02-a8-v5",
+   "term": "dress",
+   "translation": "vestido",
+   "example": "I love that dress.",
+   "exampleTranslation": "Eu adoro esse vestido."
+  },
+  {
+   "id": "en-w02-a8-v6",
+   "term": "give",
+   "translation": "dar",
+   "example": "Please give me a call.",
+   "exampleTranslation": "Por favor, me ligue."
+  },
+  {
+   "id": "en-w02-a8-v7",
+   "term": "song",
+   "translation": "canção",
+   "example": "Do you know that song?",
+   "exampleTranslation": "Você conhece essa música?"
+  },
+  {
+   "id": "en-w02-a8-v8",
+   "term": "begin",
+   "translation": "começar",
+   "example": "Where do I begin?",
+   "exampleTranslation": "Onde começo?"
+  },
+  {
+   "id": "en-w02-a8-v9",
+   "term": "desk",
+   "translation": "escrivaninha",
+   "example": "My desk is old.",
+   "exampleTranslation": "Minha mesa é velha."
+  },
+  {
+   "id": "en-w02-a8-v10",
+   "term": "seat",
+   "translation": "assento",
+   "example": "You are in my seat.",
+   "exampleTranslation": "Você está no meu lugar."
+  }
+ ],
+ "sources": [
+  "2167386",
+  "5006856",
+  "70366",
+  "3738323",
+  "1887550",
+  "250165",
+  "2951735",
+  "3826257",
+  "250633",
+  "2548469"
+ ]
+}

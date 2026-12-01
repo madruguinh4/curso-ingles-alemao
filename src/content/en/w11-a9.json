@@ -1,0 +1,419 @@
+{
+ "id": "en-w11-a9",
+ "weekId": "en-w11",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "offer",
+     "translation": "oferecer"
+    },
+    {
+     "term": "novel",
+     "translation": "romance (livro)"
+    },
+    {
+     "term": "friendship",
+     "translation": "amizade"
+    },
+    {
+     "term": "fail",
+     "translation": "falhar"
+    },
+    {
+     "term": "whole",
+     "translation": "inteiro"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "offer",
+     "translation": "oferecer"
+    },
+    {
+     "term": "novel",
+     "translation": "romance (livro)"
+    },
+    {
+     "term": "friendship",
+     "translation": "amizade"
+    },
+    {
+     "term": "fail",
+     "translation": "falhar"
+    },
+    {
+     "term": "whole",
+     "translation": "inteiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "furniture",
+     "translation": "móveis"
+    },
+    {
+     "term": "fix",
+     "translation": "consertar"
+    },
+    {
+     "term": "pass",
+     "translation": "passar"
+    },
+    {
+     "term": "purpose",
+     "translation": "propósito"
+    },
+    {
+     "term": "cause",
+     "translation": "causar"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "furniture",
+     "translation": "móveis"
+    },
+    {
+     "term": "fix",
+     "translation": "consertar"
+    },
+    {
+     "term": "pass",
+     "translation": "passar"
+    },
+    {
+     "term": "purpose",
+     "translation": "propósito"
+    },
+    {
+     "term": "cause",
+     "translation": "causar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w11-a9-s1",
+   "explanation": "offer = oferecer",
+   "example": {
+    "text": "What more can we offer?",
+    "translation": "O que mais nós podemos oferecer?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What more can we offer?",
+   "rate": 0.95,
+   "options": [
+    "O que mais nós podemos oferecer?",
+    "Você devia escrever um romance.",
+    "O que é melhor do que a amizade?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você devia escrever um romance.” se diz “You should write a novel.”.",
+    "“O que é melhor do que a amizade?” se diz “What is better than friendship?”."
+   ]
+  },
+  {
+   "id": "en-w11-a9-s2",
+   "explanation": "novel = romance (livro)",
+   "example": {
+    "text": "You should write a novel.",
+    "translation": "Você devia escrever um romance."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você devia escrever um romance.”",
+   "tokens": [
+    "You",
+    "should",
+    "write",
+    "a",
+    "novel"
+   ],
+   "answer": "You should write a novel"
+  },
+  {
+   "id": "en-w11-a9-s3",
+   "explanation": "friendship = amizade",
+   "example": {
+    "text": "What is better than friendship?",
+    "translation": "O que é melhor do que a amizade?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What is better than ___? (O que é melhor do que a amizade?)",
+   "answers": [
+    "friendship"
+   ]
+  },
+  {
+   "id": "en-w11-a9-s4",
+   "explanation": "fail = falhar",
+   "example": {
+    "text": "What if we should fail?",
+    "translation": "E daí se tivéssemos fracassado?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What if we should fail?",
+   "rate": 0.95,
+   "options": [
+    "E daí se tivéssemos fracassado?",
+    "Onde você estava o tempo todo?",
+    "Não tenho nenhuma mobília."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Onde você estava o tempo todo?” se diz “Where were you that whole time?”.",
+    "“Não tenho nenhuma mobília.” se diz “I don't have any furniture.”."
+   ]
+  },
+  {
+   "id": "en-w11-a9-s5",
+   "explanation": "whole = inteiro",
+   "example": {
+    "text": "Where were you that whole time?",
+    "translation": "Onde você estava o tempo todo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Onde você estava o tempo todo?”",
+   "tokens": [
+    "Where",
+    "were",
+    "you",
+    "that",
+    "whole",
+    "time"
+   ],
+   "answer": "Where were you that whole time"
+  },
+  {
+   "id": "en-w11-a9-s6",
+   "explanation": "furniture = móveis",
+   "example": {
+    "text": "I don't have any furniture.",
+    "translation": "Não tenho nenhuma mobília."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't have any ___. (Não tenho nenhuma mobília.)",
+   "answers": [
+    "furniture"
+   ]
+  },
+  {
+   "id": "en-w11-a9-s7",
+   "explanation": "fix = consertar",
+   "example": {
+    "text": "I have to fix this.",
+    "translation": "Eu tenho de consertar isto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have to fix this.",
+   "rate": 0.95,
+   "options": [
+    "Eu tenho de consertar isto.",
+    "Eles não passarão!",
+    "Todo mundo deveria ter um objetivo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eles não passarão!” se diz “They will not pass!”.",
+    "“Todo mundo deveria ter um objetivo.” se diz “Everybody should have a purpose.”."
+   ]
+  },
+  {
+   "id": "en-w11-a9-s8",
+   "explanation": "pass = passar",
+   "example": {
+    "text": "They will not pass!",
+    "translation": "Eles não passarão!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles não passarão!”",
+   "tokens": [
+    "They",
+    "will",
+    "not",
+    "pass"
+   ],
+   "answer": "They will not pass"
+  },
+  {
+   "id": "en-w11-a9-s9",
+   "explanation": "purpose = propósito",
+   "example": {
+    "text": "Everybody should have a purpose.",
+    "translation": "Todo mundo deveria ter um objetivo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Everybody should have a ___. (Todo mundo deveria ter um objetivo.)",
+   "answers": [
+    "purpose"
+   ]
+  },
+  {
+   "id": "en-w11-a9-s10",
+   "explanation": "cause = causar",
+   "example": {
+    "text": "It does cause a problem, doesn't it?",
+    "translation": "Isso causa um problema mesmo, não é?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It does cause a problem, doesn't it?",
+   "rate": 0.95,
+   "options": [
+    "O que mais nós podemos oferecer?",
+    "Você devia escrever um romance.",
+    "Isso causa um problema mesmo, não é?"
+   ],
+   "answer": 2,
+   "why": [
+    "“O que mais nós podemos oferecer?” se diz “What more can we offer?”.",
+    "“Você devia escrever um romance.” se diz “You should write a novel.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w11-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "What more can we offer?",
+   "answers": [
+    "What more can we offer?"
+   ],
+   "explanation": "O que mais nós podemos oferecer?",
+   "lang": "en",
+   "example": {
+    "text": "What more can we offer?",
+    "translation": "O que mais nós podemos oferecer?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w11-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "What more can we offer?\nYou should write a novel.\nWhat is better than friendship?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w11-a9-v1",
+   "term": "offer",
+   "translation": "oferecer",
+   "example": "What more can we offer?",
+   "exampleTranslation": "O que mais nós podemos oferecer?"
+  },
+  {
+   "id": "en-w11-a9-v2",
+   "term": "novel",
+   "translation": "romance (livro)",
+   "example": "You should write a novel.",
+   "exampleTranslation": "Você devia escrever um romance."
+  },
+  {
+   "id": "en-w11-a9-v3",
+   "term": "friendship",
+   "translation": "amizade",
+   "example": "What is better than friendship?",
+   "exampleTranslation": "O que é melhor do que a amizade?"
+  },
+  {
+   "id": "en-w11-a9-v4",
+   "term": "fail",
+   "translation": "falhar",
+   "example": "What if we should fail?",
+   "exampleTranslation": "E daí se tivéssemos fracassado?"
+  },
+  {
+   "id": "en-w11-a9-v5",
+   "term": "whole",
+   "translation": "inteiro",
+   "example": "Where were you that whole time?",
+   "exampleTranslation": "Onde você estava o tempo todo?"
+  },
+  {
+   "id": "en-w11-a9-v6",
+   "term": "furniture",
+   "translation": "móveis",
+   "example": "I don't have any furniture.",
+   "exampleTranslation": "Não tenho nenhuma mobília."
+  },
+  {
+   "id": "en-w11-a9-v7",
+   "term": "fix",
+   "translation": "consertar",
+   "example": "I have to fix this.",
+   "exampleTranslation": "Eu tenho de consertar isto."
+  },
+  {
+   "id": "en-w11-a9-v8",
+   "term": "pass",
+   "translation": "passar",
+   "example": "They will not pass!",
+   "exampleTranslation": "Eles não passarão!"
+  },
+  {
+   "id": "en-w11-a9-v9",
+   "term": "purpose",
+   "translation": "propósito",
+   "example": "Everybody should have a purpose.",
+   "exampleTranslation": "Todo mundo deveria ter um objetivo."
+  },
+  {
+   "id": "en-w11-a9-v10",
+   "term": "cause",
+   "translation": "causar",
+   "example": "It does cause a problem, doesn't it?",
+   "exampleTranslation": "Isso causa um problema mesmo, não é?"
+  }
+ ],
+ "sources": [
+  "3738389",
+  "4198391",
+  "780852",
+  "23512",
+  "3730555",
+  "2276035",
+  "2360474",
+  "816864",
+  "681826",
+  "2663143"
+ ]
+}

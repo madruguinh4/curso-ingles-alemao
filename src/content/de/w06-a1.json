@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w06-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "versucht",
+     "translation": "tentado"
+    },
+    {
+     "term": "Vermisst",
+     "translation": "sente falta"
+    },
+    {
+     "term": "Wahl",
+     "translation": "escolha"
+    },
+    {
+     "term": "der Apfelsaft",
+     "translation": "suco de maçã"
+    },
+    {
+     "term": "normal",
+     "translation": "normal"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -94,7 +123,7 @@
     },
     {
      "term": "einer",
-     "translation": "uma (depois de in)"
+     "translation": "uma (depois de nach, in)"
     }
    ]
   },
@@ -122,7 +151,7 @@
     },
     {
      "term": "einer",
-     "translation": "uma (depois de in)"
+     "translation": "uma (depois de nach, in)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -235,25 +264,26 @@
   },
   {
    "id": "de-w06-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “mesa”?",
-   "options": [
-    "die Katze",
-    "das Bett",
-    "der Tisch"
-   ],
-   "answer": 2,
    "explanation": "der Tisch = mesa",
-   "why": [
-    "“die Katze” quer dizer “gato”.",
-    "“das Bett” quer dizer “cama”.",
-    ""
-   ],
    "example": {
     "text": "Der Schlüssel liegt auf dem Tisch.",
     "translation": "A chave está em cima da mesa."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "der Tisch",
+   "rate": 0.8,
+   "options": [
+    "gato",
+    "cama",
+    "mesa"
+   ],
+   "answer": 2,
+   "why": [
+    "“gato” se diz “die Katze”.",
+    "“cama” se diz “das Bett”.",
+    ""
+   ]
   },
   {
    "id": "de-w06-a1-d",
@@ -361,6 +391,48 @@
    "noun": true,
    "article": "die",
    "plural": "die Küchen"
+  },
+  {
+   "id": "de-w06-a1-y1",
+   "term": "einer",
+   "translation": "uma (depois de nach, in)",
+   "example": "Ich wohne in einer Wohnung.",
+   "exampleTranslation": "Eu moro em um apartamento."
+  },
+  {
+   "id": "de-w06-a1-y2",
+   "term": "gibt",
+   "translation": "(es gibt) há, tem",
+   "example": "Es gibt zwei Zimmer.",
+   "exampleTranslation": "Há dois cômodos."
+  },
+  {
+   "id": "de-w06-a1-y3",
+   "term": "liegt",
+   "translation": "está (deitado)",
+   "example": "Der Schlüssel liegt auf dem Tisch.",
+   "exampleTranslation": "A chave está em cima da mesa."
+  },
+  {
+   "id": "de-w06-a1-y4",
+   "term": "unter",
+   "translation": "embaixo de",
+   "example": "Die Katze ist unter dem Bett.",
+   "exampleTranslation": "O gato está embaixo da cama."
+  },
+  {
+   "id": "de-w06-a1-y5",
+   "term": "Tasche",
+   "translation": "bolsa",
+   "example": "Meine Tasche ist in der Küche.",
+   "exampleTranslation": "Minha bolsa está na cozinha."
+  },
+  {
+   "id": "de-w06-a1-y6",
+   "term": "da",
+   "translation": "ali",
+   "example": "Da! Er liegt unter dem Bett.",
+   "exampleTranslation": "Ali! Está embaixo da cama."
   }
  ]
 }

@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "de-w20-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gewöhnt",
+     "translation": "acostumado"
+    },
+    {
+     "term": "das Team",
+     "translation": "equipe"
+    },
+    {
+     "term": "Schönheit",
+     "translation": "beleza"
+    },
+    {
+     "term": "meisten",
+     "translation": "a maioria"
+    },
+    {
+     "term": "großen",
+     "translation": "grandes"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -138,10 +167,6 @@
    "type": "words",
    "items": [
     {
-     "term": "Chef",
-     "translation": "chefe"
-    },
-    {
      "term": "geehrte",
      "translation": "prezado, prezada"
     },
@@ -166,10 +191,6 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Chef",
-     "translation": "chefe"
-    },
-    {
      "term": "geehrte",
      "translation": "prezado, prezada"
     },
@@ -186,11 +207,7 @@
      "translation": "cordiais, amigáveis"
     }
    ],
-   "explanation": "Essas palavras aparecem daqui a pouco.",
-   "example": {
-    "text": "Falls es keine Lösung gibt, rufe ich den Chef an.",
-    "translation": "Caso não haja solução, ligo para o chefe."
-   }
+   "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "type": "words",
@@ -292,25 +309,26 @@
   },
   {
    "id": "de-w20-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “caso”?",
-   "options": [
-    "die Lösung",
-    "die Beschwerde",
-    "falls"
-   ],
-   "answer": 2,
    "explanation": "falls = caso",
-   "why": [
-    "“die Lösung” quer dizer “solução”.",
-    "“die Beschwerde” quer dizer “reclamação”.",
-    ""
-   ],
    "example": {
     "text": "Falls es keine Lösung gibt, rufe ich den Chef an.",
     "translation": "Caso não haja solução, ligo para o chefe."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "falls",
+   "rate": 1.05,
+   "options": [
+    "solução",
+    "reclamação",
+    "caso"
+   ],
+   "answer": 2,
+   "why": [
+    "“solução” se diz “die Lösung”.",
+    "“reclamação” se diz “die Beschwerde”.",
+    ""
+   ]
   },
   {
    "id": "de-w20-a5-d",
@@ -388,6 +406,27 @@
    "noun": true,
    "article": "die",
    "plural": "die Lösungen"
+  },
+  {
+   "id": "de-w20-a5-y1",
+   "term": "Produkt",
+   "translation": "produto",
+   "example": "Das Produkt, das ich bestellt habe, ist kaputt.",
+   "exampleTranslation": "O produto que pedi está quebrado."
+  },
+  {
+   "id": "de-w20-a5-y2",
+   "term": "bestellt",
+   "translation": "pedido, encomendado",
+   "example": "Das Produkt, das ich bestellt habe, ist kaputt.",
+   "exampleTranslation": "O produto que pedi está quebrado."
+  },
+  {
+   "id": "de-w20-a5-y3",
+   "term": "Montag",
+   "translation": "segunda-feira",
+   "example": "Mir wurde gesagt, dass es am Montag kommt.",
+   "exampleTranslation": "Me disseram que chegaria na segunda."
   },
   {
    "id": "de-w20-a5-x1",

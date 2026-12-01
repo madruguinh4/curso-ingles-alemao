@@ -1,0 +1,384 @@
+{
+ "id": "de-w11-a9",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Tschüss",
+     "translation": "tchau"
+    },
+    {
+     "term": "nächstes",
+     "translation": "próximo"
+    },
+    {
+     "term": "waschen",
+     "translation": "lavar"
+    },
+    {
+     "term": "Vögel",
+     "translation": "pássaros"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Tschüss",
+     "translation": "tchau"
+    },
+    {
+     "term": "nächstes",
+     "translation": "próximo"
+    },
+    {
+     "term": "waschen",
+     "translation": "lavar"
+    },
+    {
+     "term": "Vögel",
+     "translation": "pássaros"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "hundert",
+     "translation": "cem"
+    },
+    {
+     "term": "hell",
+     "translation": "claro"
+    },
+    {
+     "term": "Blume",
+     "translation": "flor"
+    },
+    {
+     "term": "November",
+     "translation": "novembro"
+    },
+    {
+     "term": "denken",
+     "translation": "pensar"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "hundert",
+     "translation": "cem"
+    },
+    {
+     "term": "hell",
+     "translation": "claro"
+    },
+    {
+     "term": "Blume",
+     "translation": "flor"
+    },
+    {
+     "term": "November",
+     "translation": "novembro"
+    },
+    {
+     "term": "denken",
+     "translation": "pensar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w11-a9-s1",
+   "explanation": "Tschüss = tchau",
+   "example": {
+    "text": "Tschüss, bis morgen!",
+    "translation": "Tchau, até amanhã!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tschüss, bis morgen!",
+   "rate": 0.95,
+   "options": [
+    "O que você vai fazer ano que vem?",
+    "Eu vou lavar meu carro.",
+    "Tchau, até amanhã!"
+   ],
+   "answer": 2,
+   "why": [
+    "“O que você vai fazer ano que vem?” se diz “Was wirst du nächstes Jahr machen?”.",
+    "“Eu vou lavar meu carro.” se diz “Ich werde mein Auto waschen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w11-a9-s2",
+   "explanation": "nächstes = próximo",
+   "example": {
+    "text": "Was wirst du nächstes Jahr machen?",
+    "translation": "O que você vai fazer ano que vem?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que você vai fazer ano que vem?”",
+   "tokens": [
+    "Was",
+    "wirst",
+    "du",
+    "nächstes",
+    "Jahr",
+    "machen"
+   ],
+   "answer": "Was wirst du nächstes Jahr machen"
+  },
+  {
+   "id": "de-w11-a9-s3",
+   "explanation": "waschen = lavar",
+   "example": {
+    "text": "Ich werde mein Auto waschen.",
+    "translation": "Eu vou lavar meu carro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich werde mein Auto ___. (Eu vou lavar meu carro.)",
+   "answers": [
+    "waschen"
+   ]
+  },
+  {
+   "id": "de-w11-a9-s4",
+   "explanation": "Vögel = pássaros",
+   "example": {
+    "text": "Vögel trinken Wasser.",
+    "translation": "Os pássaros bebem água."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Vögel trinken Wasser.",
+   "rate": 0.95,
+   "options": [
+    "Os pássaros bebem água.",
+    "Pretendo viver até os cem anos.",
+    "Logo amanhecerá."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Pretendo viver até os cem anos.” se diz “Ich habe vor, hundert Jahre alt zu werden.”.",
+    "“Logo amanhecerá.” se diz “Es wird bald hell werden.”."
+   ]
+  },
+  {
+   "id": "de-w11-a9-s5",
+   "explanation": "hundert = cem",
+   "example": {
+    "text": "Ich habe vor, hundert Jahre alt zu werden.",
+    "translation": "Pretendo viver até os cem anos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Pretendo viver até os cem anos.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "vor",
+    "hundert",
+    "Jahre",
+    "alt",
+    "zu",
+    "werden"
+   ],
+   "answer": "Ich habe vor hundert Jahre alt zu werden"
+  },
+  {
+   "id": "de-w11-a9-s6",
+   "explanation": "hell = claro",
+   "example": {
+    "text": "Es wird bald hell werden.",
+    "translation": "Logo amanhecerá."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es wird bald ___ werden. (Logo amanhecerá.)",
+   "answers": [
+    "hell"
+   ]
+  },
+  {
+   "id": "de-w11-a9-s7",
+   "explanation": "Blume = flor",
+   "example": {
+    "text": "Weißt du, wie diese Blume heißt?",
+    "translation": "Sabe o nome desta flor?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Weißt du, wie diese Blume heißt?",
+   "rate": 0.95,
+   "options": [
+    "Sabe o nome desta flor?",
+    "Em novembro eu irei me casar.",
+    "Eu vou lembrar de suas palavras."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Em novembro eu irei me casar.” se diz “Im November werde ich heiraten.”.",
+    "“Eu vou lembrar de suas palavras.” se diz “Ich werde an deine Worte denken.”."
+   ]
+  },
+  {
+   "id": "de-w11-a9-s8",
+   "explanation": "November = novembro",
+   "example": {
+    "text": "Im November werde ich heiraten.",
+    "translation": "Em novembro eu irei me casar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Em novembro eu irei me casar.”",
+   "tokens": [
+    "Im",
+    "November",
+    "werde",
+    "ich",
+    "heiraten"
+   ],
+   "answer": "Im November werde ich heiraten"
+  },
+  {
+   "id": "de-w11-a9-s9",
+   "explanation": "denken = pensar",
+   "example": {
+    "text": "Ich werde an deine Worte denken.",
+    "translation": "Eu vou lembrar de suas palavras."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich werde an deine Worte ___. (Eu vou lembrar de suas palavras.)",
+   "answers": [
+    "denken"
+   ]
+  },
+  {
+   "id": "de-w11-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Tschüss, bis morgen!",
+   "answers": [
+    "Tschüss, bis morgen!"
+   ],
+   "explanation": "Tchau, até amanhã!",
+   "lang": "de",
+   "example": {
+    "text": "Tschüss, bis morgen!",
+    "translation": "Tchau, até amanhã!"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w11-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Tschüss, bis morgen!\nWas wirst du nächstes Jahr machen?\nIch werde mein Auto waschen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w11-a9-v1",
+   "term": "Tschüss",
+   "translation": "tchau",
+   "example": "Tschüss, bis morgen!",
+   "exampleTranslation": "Tchau, até amanhã!"
+  },
+  {
+   "id": "de-w11-a9-v2",
+   "term": "nächstes",
+   "translation": "próximo",
+   "example": "Was wirst du nächstes Jahr machen?",
+   "exampleTranslation": "O que você vai fazer ano que vem?"
+  },
+  {
+   "id": "de-w11-a9-v3",
+   "term": "waschen",
+   "translation": "lavar",
+   "example": "Ich werde mein Auto waschen.",
+   "exampleTranslation": "Eu vou lavar meu carro."
+  },
+  {
+   "id": "de-w11-a9-v4",
+   "term": "Vögel",
+   "translation": "pássaros",
+   "example": "Vögel trinken Wasser.",
+   "exampleTranslation": "Os pássaros bebem água."
+  },
+  {
+   "id": "de-w11-a9-v5",
+   "term": "hundert",
+   "translation": "cem",
+   "example": "Ich habe vor, hundert Jahre alt zu werden.",
+   "exampleTranslation": "Pretendo viver até os cem anos."
+  },
+  {
+   "id": "de-w11-a9-v6",
+   "term": "hell",
+   "translation": "claro",
+   "example": "Es wird bald hell werden.",
+   "exampleTranslation": "Logo amanhecerá."
+  },
+  {
+   "id": "de-w11-a9-v7",
+   "term": "Blume",
+   "translation": "flor",
+   "example": "Weißt du, wie diese Blume heißt?",
+   "exampleTranslation": "Sabe o nome desta flor?"
+  },
+  {
+   "id": "de-w11-a9-v8",
+   "term": "November",
+   "translation": "novembro",
+   "example": "Im November werde ich heiraten.",
+   "exampleTranslation": "Em novembro eu irei me casar."
+  },
+  {
+   "id": "de-w11-a9-v9",
+   "term": "denken",
+   "translation": "pensar",
+   "example": "Ich werde an deine Worte denken.",
+   "exampleTranslation": "Eu vou lembrar de suas palavras."
+  }
+ ],
+ "sources": [
+  "573240",
+  "773857",
+  "1306758",
+  "4565988",
+  "5652769",
+  "1772015",
+  "2282872",
+  "5173051",
+  "1097446"
+ ]
+}

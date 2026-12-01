@@ -68,14 +68,15 @@
   },
   {
    "id": "en-w02-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "I'm a teacher.",
-    "I'm teacher."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sou professora.”",
+   "tokens": [
+    "I'm",
+    "a",
+    "teacher"
    ],
-   "answer": 0,
+   "answer": "I'm a teacher",
    "explanation": "Profissão sempre leva a ou an.",
    "example": {
     "text": "I'm a teacher.",
@@ -151,16 +152,17 @@
   },
   {
    "id": "en-w02-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “They are students.”?",
+   "explanation": "Com they, use are.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "They are students.",
+   "rate": 0.8,
    "options": [
     "O que você faz?",
     "Eu sou professora.",
     "Eles são estudantes."
    ],
    "answer": 2,
-   "explanation": "Com they, use are.",
    "why": [
     "“O que você faz?” se diz “What do you do?”.",
     "“Eu sou professora.” se diz “I'm a teacher.”.",
@@ -231,11 +233,11 @@
    }
   },
   {
-   "id": "en-w02-a4-t",
+   "id": "en-w02-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Eu sou professora.",
-   "instruction": "Escreva em inglês. Use: a",
+   "prompt": "I'm teacher.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "I'm a teacher.",
     "I am a teacher."
@@ -248,6 +250,22 @@
    "more": {
     "text": "I work in a hospital.",
     "translation": "Eu trabalho em um hospital."
+   }
+  },
+  {
+   "id": "en-w02-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ele é ator.",
+   "instruction": "Escreva em inglês. Use: an",
+   "answers": [
+    "He is an actor.",
+    "He's an actor."
+   ],
+   "explanation": "Antes de som de vogal, use an.",
+   "example": {
+    "text": "He is an actor.",
+    "translation": "Ele é ator."
    }
   },
   {

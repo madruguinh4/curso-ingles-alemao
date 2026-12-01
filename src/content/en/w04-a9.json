@@ -1,0 +1,419 @@
+{
+ "id": "en-w04-a9",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "glass",
+     "translation": "vidro, copo"
+    },
+    {
+     "term": "cup",
+     "translation": "xícara"
+    },
+    {
+     "term": "white",
+     "translation": "branco"
+    },
+    {
+     "term": "bicycle",
+     "translation": "bicicleta"
+    },
+    {
+     "term": "camera",
+     "translation": "câmera"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "glass",
+     "translation": "vidro, copo"
+    },
+    {
+     "term": "cup",
+     "translation": "xícara"
+    },
+    {
+     "term": "white",
+     "translation": "branco"
+    },
+    {
+     "term": "bicycle",
+     "translation": "bicicleta"
+    },
+    {
+     "term": "camera",
+     "translation": "câmera"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "language",
+     "translation": "língua"
+    },
+    {
+     "term": "dad",
+     "translation": "papai"
+    },
+    {
+     "term": "wonderful",
+     "translation": "maravilhoso"
+    },
+    {
+     "term": "angry",
+     "translation": "bravo"
+    },
+    {
+     "term": "box",
+     "translation": "caixa"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "language",
+     "translation": "língua"
+    },
+    {
+     "term": "dad",
+     "translation": "papai"
+    },
+    {
+     "term": "wonderful",
+     "translation": "maravilhoso"
+    },
+    {
+     "term": "angry",
+     "translation": "bravo"
+    },
+    {
+     "term": "box",
+     "translation": "caixa"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w04-a9-s1",
+   "explanation": "glass = vidro, copo",
+   "example": {
+    "text": "This glass is clean.",
+    "translation": "Este copo está limpo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This glass is clean.",
+   "rate": 0.8,
+   "options": [
+    "Que boa que é esta xícara.",
+    "Meu cachorro é branco.",
+    "Este copo está limpo."
+   ],
+   "answer": 2,
+   "why": [
+    "“Que boa que é esta xícara.” se diz “How nice this cup is!”.",
+    "“Meu cachorro é branco.” se diz “My dog is white.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w04-a9-s2",
+   "explanation": "cup = xícara",
+   "example": {
+    "text": "How nice this cup is!",
+    "translation": "Que boa que é esta xícara."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Que boa que é esta xícara.”",
+   "tokens": [
+    "How",
+    "nice",
+    "this",
+    "cup",
+    "is"
+   ],
+   "answer": "How nice this cup is"
+  },
+  {
+   "id": "en-w04-a9-s3",
+   "explanation": "white = branco",
+   "example": {
+    "text": "My dog is white.",
+    "translation": "Meu cachorro é branco."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My dog is ___. (Meu cachorro é branco.)",
+   "answers": [
+    "white"
+   ]
+  },
+  {
+   "id": "en-w04-a9-s4",
+   "explanation": "bicycle = bicicleta",
+   "example": {
+    "text": "I have an old bicycle.",
+    "translation": "Eu tenho uma bicicleta velha."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have an old bicycle.",
+   "rate": 0.8,
+   "options": [
+    "Eu não gosto dessa câmera.",
+    "Eu não conheço essa língua.",
+    "Eu tenho uma bicicleta velha."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu não gosto dessa câmera.” se diz “I don't like this camera.”.",
+    "“Eu não conheço essa língua.” se diz “I don't know that language.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w04-a9-s5",
+   "explanation": "camera = câmera",
+   "example": {
+    "text": "I don't like this camera.",
+    "translation": "Eu não gosto dessa câmera."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não gosto dessa câmera.”",
+   "tokens": [
+    "I",
+    "don't",
+    "like",
+    "this",
+    "camera"
+   ],
+   "answer": "I don't like this camera"
+  },
+  {
+   "id": "en-w04-a9-s6",
+   "explanation": "language = língua",
+   "example": {
+    "text": "I don't know that language.",
+    "translation": "Eu não conheço essa língua."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't know that ___. (Eu não conheço essa língua.)",
+   "answers": [
+    "language"
+   ]
+  },
+  {
+   "id": "en-w04-a9-s7",
+   "explanation": "dad = papai",
+   "example": {
+    "text": "I don't like your dad.",
+    "translation": "Eu não gosto do seu pai."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't like your dad.",
+   "rate": 0.8,
+   "options": [
+    "Eu não gosto do seu pai.",
+    "Este livro é maravilhoso.",
+    "Seu irmão está muito irritado."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Este livro é maravilhoso.” se diz “This is a wonderful book.”.",
+    "“Seu irmão está muito irritado.” se diz “Your brother is very angry.”."
+   ]
+  },
+  {
+   "id": "en-w04-a9-s8",
+   "explanation": "wonderful = maravilhoso",
+   "example": {
+    "text": "This is a wonderful book.",
+    "translation": "Este livro é maravilhoso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este livro é maravilhoso.”",
+   "tokens": [
+    "This",
+    "is",
+    "a",
+    "wonderful",
+    "book"
+   ],
+   "answer": "This is a wonderful book"
+  },
+  {
+   "id": "en-w04-a9-s9",
+   "explanation": "angry = bravo",
+   "example": {
+    "text": "Your brother is very angry.",
+    "translation": "Seu irmão está muito irritado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Your brother is very ___. (Seu irmão está muito irritado.)",
+   "answers": [
+    "angry"
+   ]
+  },
+  {
+   "id": "en-w04-a9-s10",
+   "explanation": "box = caixa",
+   "example": {
+    "text": "What is in this box?",
+    "translation": "O que há nesta caixa?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What is in this box?",
+   "rate": 0.8,
+   "options": [
+    "O que há nesta caixa?",
+    "Este copo está limpo.",
+    "Que boa que é esta xícara."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Este copo está limpo.” se diz “This glass is clean.”.",
+    "“Que boa que é esta xícara.” se diz “How nice this cup is!”."
+   ]
+  },
+  {
+   "id": "en-w04-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This glass is clean.",
+   "answers": [
+    "This glass is clean."
+   ],
+   "explanation": "Este copo está limpo.",
+   "lang": "en",
+   "example": {
+    "text": "This glass is clean.",
+    "translation": "Este copo está limpo."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w04-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "This glass is clean.\nHow nice this cup is!\nMy dog is white.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w04-a9-v1",
+   "term": "glass",
+   "translation": "vidro, copo",
+   "example": "This glass is clean.",
+   "exampleTranslation": "Este copo está limpo."
+  },
+  {
+   "id": "en-w04-a9-v2",
+   "term": "cup",
+   "translation": "xícara",
+   "example": "How nice this cup is!",
+   "exampleTranslation": "Que boa que é esta xícara."
+  },
+  {
+   "id": "en-w04-a9-v3",
+   "term": "white",
+   "translation": "branco",
+   "example": "My dog is white.",
+   "exampleTranslation": "Meu cachorro é branco."
+  },
+  {
+   "id": "en-w04-a9-v4",
+   "term": "bicycle",
+   "translation": "bicicleta",
+   "example": "I have an old bicycle.",
+   "exampleTranslation": "Eu tenho uma bicicleta velha."
+  },
+  {
+   "id": "en-w04-a9-v5",
+   "term": "camera",
+   "translation": "câmera",
+   "example": "I don't like this camera.",
+   "exampleTranslation": "Eu não gosto dessa câmera."
+  },
+  {
+   "id": "en-w04-a9-v6",
+   "term": "language",
+   "translation": "língua",
+   "example": "I don't know that language.",
+   "exampleTranslation": "Eu não conheço essa língua."
+  },
+  {
+   "id": "en-w04-a9-v7",
+   "term": "dad",
+   "translation": "papai",
+   "example": "I don't like your dad.",
+   "exampleTranslation": "Eu não gosto do seu pai."
+  },
+  {
+   "id": "en-w04-a9-v8",
+   "term": "wonderful",
+   "translation": "maravilhoso",
+   "example": "This is a wonderful book.",
+   "exampleTranslation": "Este livro é maravilhoso."
+  },
+  {
+   "id": "en-w04-a9-v9",
+   "term": "angry",
+   "translation": "bravo",
+   "example": "Your brother is very angry.",
+   "exampleTranslation": "Seu irmão está muito irritado."
+  },
+  {
+   "id": "en-w04-a9-v10",
+   "term": "box",
+   "translation": "caixa",
+   "example": "What is in this box?",
+   "exampleTranslation": "O que há nesta caixa?"
+  }
+ ],
+ "sources": [
+  "9500636",
+  "57889",
+  "250774",
+  "257299",
+  "61218",
+  "6995593",
+  "3804702",
+  "4666428",
+  "934261",
+  "57513"
+ ]
+}

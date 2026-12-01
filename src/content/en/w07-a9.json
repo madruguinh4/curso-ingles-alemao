@@ -1,0 +1,417 @@
+{
+ "id": "en-w07-a9",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "pool",
+     "translation": "piscina"
+    },
+    {
+     "term": "classmate",
+     "translation": "colega de classe"
+    },
+    {
+     "term": "writer",
+     "translation": "escritor"
+    },
+    {
+     "term": "girlfriend",
+     "translation": "namorada"
+    },
+    {
+     "term": "boyfriend",
+     "translation": "namorado"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "pool",
+     "translation": "piscina"
+    },
+    {
+     "term": "classmate",
+     "translation": "colega de classe"
+    },
+    {
+     "term": "writer",
+     "translation": "escritor"
+    },
+    {
+     "term": "girlfriend",
+     "translation": "namorada"
+    },
+    {
+     "term": "boyfriend",
+     "translation": "namorado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "borrow",
+     "translation": "pegar emprestado"
+    },
+    {
+     "term": "excellent",
+     "translation": "excelente"
+    },
+    {
+     "term": "Autumn",
+     "translation": "outono"
+    },
+    {
+     "term": "clever",
+     "translation": "inteligente"
+    },
+    {
+     "term": "history",
+     "translation": "história (matéria)"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "borrow",
+     "translation": "pegar emprestado"
+    },
+    {
+     "term": "excellent",
+     "translation": "excelente"
+    },
+    {
+     "term": "Autumn",
+     "translation": "outono"
+    },
+    {
+     "term": "clever",
+     "translation": "inteligente"
+    },
+    {
+     "term": "history",
+     "translation": "história (matéria)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w07-a9-s1",
+   "explanation": "pool = piscina",
+   "example": {
+    "text": "We don't have a pool.",
+    "translation": "Nós não temos piscina."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We don't have a pool.",
+   "rate": 0.8,
+   "options": [
+    "Nós não temos piscina.",
+    "Ela é minha colega de classe.",
+    "Eu não sou um bom escritor."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ela é minha colega de classe.” se diz “She is my classmate.”.",
+    "“Eu não sou um bom escritor.” se diz “I'm not much of a writer.”."
+   ]
+  },
+  {
+   "id": "en-w07-a9-s2",
+   "explanation": "classmate = colega de classe",
+   "example": {
+    "text": "She is my classmate.",
+    "translation": "Ela é minha colega de classe."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela é minha colega de classe.”",
+   "tokens": [
+    "She",
+    "is",
+    "my",
+    "classmate"
+   ],
+   "answer": "She is my classmate"
+  },
+  {
+   "id": "en-w07-a9-s3",
+   "explanation": "writer = escritor",
+   "example": {
+    "text": "I'm not much of a writer.",
+    "translation": "Eu não sou um bom escritor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm not much of a ___. (Eu não sou um bom escritor.)",
+   "answers": [
+    "writer"
+   ]
+  },
+  {
+   "id": "en-w07-a9-s4",
+   "explanation": "girlfriend = namorada",
+   "example": {
+    "text": "Do you have a girlfriend?",
+    "translation": "Você tem namorada?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you have a girlfriend?",
+   "rate": 0.8,
+   "options": [
+    "Você tem namorado?",
+    "Você tem namorada?",
+    "Posso pegar a sua caneta emprestada?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Você tem namorado?” se diz “Do you have a boyfriend?”.",
+    "",
+    "“Posso pegar a sua caneta emprestada?” se diz “Can I borrow your pen?”."
+   ]
+  },
+  {
+   "id": "en-w07-a9-s5",
+   "explanation": "boyfriend = namorado",
+   "example": {
+    "text": "Do you have a boyfriend?",
+    "translation": "Você tem namorado?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tem namorado?”",
+   "tokens": [
+    "Do",
+    "you",
+    "have",
+    "a",
+    "boyfriend"
+   ],
+   "answer": "Do you have a boyfriend"
+  },
+  {
+   "id": "en-w07-a9-s6",
+   "explanation": "borrow = pegar emprestado",
+   "example": {
+    "text": "Can I borrow your pen?",
+    "translation": "Posso pegar a sua caneta emprestada?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Can I ___ your pen? (Posso pegar a sua caneta emprestada?)",
+   "answers": [
+    "borrow"
+   ]
+  },
+  {
+   "id": "en-w07-a9-s7",
+   "explanation": "excellent = excelente",
+   "example": {
+    "text": "She is an excellent student.",
+    "translation": "Ela é uma excelente estudante."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She is an excellent student.",
+   "rate": 0.8,
+   "options": [
+    "O outono está quase chegando.",
+    "Ela é uma excelente estudante.",
+    "Eu sei que você é inteligente."
+   ],
+   "answer": 1,
+   "why": [
+    "“O outono está quase chegando.” se diz “Autumn is almost here.”.",
+    "",
+    "“Eu sei que você é inteligente.” se diz “I know you are clever.”."
+   ]
+  },
+  {
+   "id": "en-w07-a9-s8",
+   "explanation": "Autumn = outono",
+   "example": {
+    "text": "Autumn is almost here.",
+    "translation": "O outono está quase chegando."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O outono está quase chegando.”",
+   "tokens": [
+    "Autumn",
+    "is",
+    "almost",
+    "here"
+   ],
+   "answer": "Autumn is almost here"
+  },
+  {
+   "id": "en-w07-a9-s9",
+   "explanation": "clever = inteligente",
+   "example": {
+    "text": "I know you are clever.",
+    "translation": "Eu sei que você é inteligente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I know you are ___. (Eu sei que você é inteligente.)",
+   "answers": [
+    "clever"
+   ]
+  },
+  {
+   "id": "en-w07-a9-s10",
+   "explanation": "history = história (matéria)",
+   "example": {
+    "text": "I don't need a history lesson.",
+    "translation": "Não preciso de uma lição de História."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't need a history lesson.",
+   "rate": 0.8,
+   "options": [
+    "Não preciso de uma lição de História.",
+    "Nós não temos piscina.",
+    "Ela é minha colega de classe."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Nós não temos piscina.” se diz “We don't have a pool.”.",
+    "“Ela é minha colega de classe.” se diz “She is my classmate.”."
+   ]
+  },
+  {
+   "id": "en-w07-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "We don't have a pool.",
+   "answers": [
+    "We don't have a pool."
+   ],
+   "explanation": "Nós não temos piscina.",
+   "lang": "en",
+   "example": {
+    "text": "We don't have a pool.",
+    "translation": "Nós não temos piscina."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w07-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "We don't have a pool.\nShe is my classmate.\nI'm not much of a writer.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w07-a9-v1",
+   "term": "pool",
+   "translation": "piscina",
+   "example": "We don't have a pool.",
+   "exampleTranslation": "Nós não temos piscina."
+  },
+  {
+   "id": "en-w07-a9-v2",
+   "term": "classmate",
+   "translation": "colega de classe",
+   "example": "She is my classmate.",
+   "exampleTranslation": "Ela é minha colega de classe."
+  },
+  {
+   "id": "en-w07-a9-v3",
+   "term": "writer",
+   "translation": "escritor",
+   "example": "I'm not much of a writer.",
+   "exampleTranslation": "Eu não sou um bom escritor."
+  },
+  {
+   "id": "en-w07-a9-v4",
+   "term": "girlfriend",
+   "translation": "namorada",
+   "example": "Do you have a girlfriend?",
+   "exampleTranslation": "Você tem namorada?"
+  },
+  {
+   "id": "en-w07-a9-v5",
+   "term": "boyfriend",
+   "translation": "namorado",
+   "example": "Do you have a boyfriend?",
+   "exampleTranslation": "Você tem namorado?"
+  },
+  {
+   "id": "en-w07-a9-v6",
+   "term": "borrow",
+   "translation": "pegar emprestado",
+   "example": "Can I borrow your pen?",
+   "exampleTranslation": "Posso pegar a sua caneta emprestada?"
+  },
+  {
+   "id": "en-w07-a9-v7",
+   "term": "excellent",
+   "translation": "excelente",
+   "example": "She is an excellent student.",
+   "exampleTranslation": "Ela é uma excelente estudante."
+  },
+  {
+   "id": "en-w07-a9-v8",
+   "term": "Autumn",
+   "translation": "outono",
+   "example": "Autumn is almost here.",
+   "exampleTranslation": "O outono está quase chegando."
+  },
+  {
+   "id": "en-w07-a9-v9",
+   "term": "clever",
+   "translation": "inteligente",
+   "example": "I know you are clever.",
+   "exampleTranslation": "Eu sei que você é inteligente."
+  },
+  {
+   "id": "en-w07-a9-v10",
+   "term": "history",
+   "translation": "história (matéria)",
+   "example": "I don't need a history lesson.",
+   "exampleTranslation": "Não preciso de uma lição de História."
+  }
+ ],
+ "sources": [
+  "5205857",
+  "314281",
+  "953840",
+  "1096514",
+  "540088",
+  "33772",
+  "317255",
+  "3638514",
+  "71467",
+  "1669941"
+ ]
+}

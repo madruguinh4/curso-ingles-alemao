@@ -1,0 +1,417 @@
+{
+ "id": "en-w16-a9",
+ "weekId": "en-w16",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "significant",
+     "translation": "significativo"
+    },
+    {
+     "term": "Speed",
+     "translation": "velocidade"
+    },
+    {
+     "term": "south",
+     "translation": "sul"
+    },
+    {
+     "term": "unhappy",
+     "translation": "infeliz"
+    },
+    {
+     "term": "adventure",
+     "translation": "aventura"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "significant",
+     "translation": "significativo"
+    },
+    {
+     "term": "Speed",
+     "translation": "velocidade"
+    },
+    {
+     "term": "south",
+     "translation": "sul"
+    },
+    {
+     "term": "unhappy",
+     "translation": "infeliz"
+    },
+    {
+     "term": "adventure",
+     "translation": "aventura"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "blood",
+     "translation": "sangue"
+    },
+    {
+     "term": "increase",
+     "translation": "aumentar"
+    },
+    {
+     "term": "confused",
+     "translation": "confuso"
+    },
+    {
+     "term": "brilliant",
+     "translation": "brilhante"
+    },
+    {
+     "term": "beauty",
+     "translation": "beleza"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "blood",
+     "translation": "sangue"
+    },
+    {
+     "term": "increase",
+     "translation": "aumentar"
+    },
+    {
+     "term": "confused",
+     "translation": "confuso"
+    },
+    {
+     "term": "brilliant",
+     "translation": "brilhante"
+    },
+    {
+     "term": "beauty",
+     "translation": "beleza"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w16-a9-s1",
+   "explanation": "significant = significativo",
+   "example": {
+    "text": "Do you think that's significant?",
+    "translation": "Você acha que isso é significativo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you think that's significant?",
+   "rate": 1.05,
+   "options": [
+    "Velocidade não é tudo.",
+    "Você acha que isso é significativo?",
+    "Para que lado fica o sul?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Velocidade não é tudo.” se diz “Speed isn't everything.”.",
+    "",
+    "“Para que lado fica o sul?” se diz “Which way is south?”."
+   ]
+  },
+  {
+   "id": "en-w16-a9-s2",
+   "explanation": "Speed = velocidade",
+   "example": {
+    "text": "Speed isn't everything.",
+    "translation": "Velocidade não é tudo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Velocidade não é tudo.”",
+   "tokens": [
+    "Speed",
+    "isn't",
+    "everything"
+   ],
+   "answer": "Speed isn't everything"
+  },
+  {
+   "id": "en-w16-a9-s3",
+   "explanation": "south = sul",
+   "example": {
+    "text": "Which way is south?",
+    "translation": "Para que lado fica o sul?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Which way is ___? (Para que lado fica o sul?)",
+   "answers": [
+    "south"
+   ]
+  },
+  {
+   "id": "en-w16-a9-s4",
+   "explanation": "unhappy = infeliz",
+   "example": {
+    "text": "She lived an unhappy life.",
+    "translation": "Ela vivia uma vida infeliz."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She lived an unhappy life.",
+   "rate": 1.05,
+   "options": [
+    "Cada viagem é uma aventura.",
+    "Eu não vejo sangue.",
+    "Ela vivia uma vida infeliz."
+   ],
+   "answer": 2,
+   "why": [
+    "“Cada viagem é uma aventura.” se diz “Every trip is an adventure.”.",
+    "“Eu não vejo sangue.” se diz “I don't see any blood.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w16-a9-s5",
+   "explanation": "adventure = aventura",
+   "example": {
+    "text": "Every trip is an adventure.",
+    "translation": "Cada viagem é uma aventura."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Cada viagem é uma aventura.”",
+   "tokens": [
+    "Every",
+    "trip",
+    "is",
+    "an",
+    "adventure"
+   ],
+   "answer": "Every trip is an adventure"
+  },
+  {
+   "id": "en-w16-a9-s6",
+   "explanation": "blood = sangue",
+   "example": {
+    "text": "I don't see any blood.",
+    "translation": "Eu não vejo sangue."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't see any ___. (Eu não vejo sangue.)",
+   "answers": [
+    "blood"
+   ]
+  },
+  {
+   "id": "en-w16-a9-s7",
+   "explanation": "increase = aumentar",
+   "example": {
+    "text": "They asked for an increase of salary.",
+    "translation": "Eles solicitaram um aumento de salário."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "They asked for an increase of salary.",
+   "rate": 1.05,
+   "options": [
+    "Eles estão confusos, não estão?",
+    "Ela tem um futuro brilhante.",
+    "Eles solicitaram um aumento de salário."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eles estão confusos, não estão?” se diz “They are confused, aren't they?”.",
+    "“Ela tem um futuro brilhante.” se diz “She has a brilliant future.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w16-a9-s8",
+   "explanation": "confused = confuso",
+   "example": {
+    "text": "They are confused, aren't they?",
+    "translation": "Eles estão confusos, não estão?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles estão confusos, não estão?”",
+   "tokens": [
+    "They",
+    "are",
+    "confused",
+    "aren't",
+    "they"
+   ],
+   "answer": "They are confused aren't they"
+  },
+  {
+   "id": "en-w16-a9-s9",
+   "explanation": "brilliant = brilhante",
+   "example": {
+    "text": "She has a brilliant future.",
+    "translation": "Ela tem um futuro brilhante."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She has a ___ future. (Ela tem um futuro brilhante.)",
+   "answers": [
+    "brilliant"
+   ]
+  },
+  {
+   "id": "en-w16-a9-s10",
+   "explanation": "beauty = beleza",
+   "example": {
+    "text": "Truth is more important than beauty.",
+    "translation": "A verdade é mais importante do que a beleza."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Truth is more important than beauty.",
+   "rate": 1.05,
+   "options": [
+    "A verdade é mais importante do que a beleza.",
+    "Você acha que isso é significativo?",
+    "Velocidade não é tudo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você acha que isso é significativo?” se diz “Do you think that's significant?”.",
+    "“Velocidade não é tudo.” se diz “Speed isn't everything.”."
+   ]
+  },
+  {
+   "id": "en-w16-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Do you think that's significant?",
+   "answers": [
+    "Do you think that's significant?"
+   ],
+   "explanation": "Você acha que isso é significativo?",
+   "lang": "en",
+   "example": {
+    "text": "Do you think that's significant?",
+    "translation": "Você acha que isso é significativo?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w16-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Do you think that's significant?\nSpeed isn't everything.\nWhich way is south?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w16-a9-v1",
+   "term": "significant",
+   "translation": "significativo",
+   "example": "Do you think that's significant?",
+   "exampleTranslation": "Você acha que isso é significativo?"
+  },
+  {
+   "id": "en-w16-a9-v2",
+   "term": "Speed",
+   "translation": "velocidade",
+   "example": "Speed isn't everything.",
+   "exampleTranslation": "Velocidade não é tudo."
+  },
+  {
+   "id": "en-w16-a9-v3",
+   "term": "south",
+   "translation": "sul",
+   "example": "Which way is south?",
+   "exampleTranslation": "Para que lado fica o sul?"
+  },
+  {
+   "id": "en-w16-a9-v4",
+   "term": "unhappy",
+   "translation": "infeliz",
+   "example": "She lived an unhappy life.",
+   "exampleTranslation": "Ela vivia uma vida infeliz."
+  },
+  {
+   "id": "en-w16-a9-v5",
+   "term": "adventure",
+   "translation": "aventura",
+   "example": "Every trip is an adventure.",
+   "exampleTranslation": "Cada viagem é uma aventura."
+  },
+  {
+   "id": "en-w16-a9-v6",
+   "term": "blood",
+   "translation": "sangue",
+   "example": "I don't see any blood.",
+   "exampleTranslation": "Eu não vejo sangue."
+  },
+  {
+   "id": "en-w16-a9-v7",
+   "term": "increase",
+   "translation": "aumentar",
+   "example": "They asked for an increase of salary.",
+   "exampleTranslation": "Eles solicitaram um aumento de salário."
+  },
+  {
+   "id": "en-w16-a9-v8",
+   "term": "confused",
+   "translation": "confuso",
+   "example": "They are confused, aren't they?",
+   "exampleTranslation": "Eles estão confusos, não estão?"
+  },
+  {
+   "id": "en-w16-a9-v9",
+   "term": "brilliant",
+   "translation": "brilhante",
+   "example": "She has a brilliant future.",
+   "exampleTranslation": "Ela tem um futuro brilhante."
+  },
+  {
+   "id": "en-w16-a9-v10",
+   "term": "beauty",
+   "translation": "beleza",
+   "example": "Truth is more important than beauty.",
+   "exampleTranslation": "A verdade é mais importante do que a beleza."
+  }
+ ],
+ "sources": [
+  "1096503",
+  "2249998",
+  "7733767",
+  "316725",
+  "11373246",
+  "2276187",
+  "306355",
+  "306582",
+  "308737",
+  "269571"
+ ]
+}

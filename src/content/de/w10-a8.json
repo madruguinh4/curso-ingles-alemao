@@ -1,0 +1,468 @@
+{
+ "id": "de-w10-a8",
+ "weekId": "de-w10",
+ "language": "de",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "direkt",
+     "translation": "direto"
+    },
+    {
+     "term": "könnt",
+     "translation": "(vocês) podem"
+    },
+    {
+     "term": "erklären",
+     "translation": "explicar"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "direkt",
+     "translation": "direto"
+    },
+    {
+     "term": "könnt",
+     "translation": "(vocês) podem"
+    },
+    {
+     "term": "erklären",
+     "translation": "explicar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "hilft",
+     "translation": "(ele) ajuda"
+    },
+    {
+     "term": "Bild",
+     "translation": "imagem, quadro"
+    },
+    {
+     "term": "welcher",
+     "translation": "qual (palavra der)"
+    },
+    {
+     "term": "geboren",
+     "translation": "nascido"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "hilft",
+     "translation": "(ele) ajuda"
+    },
+    {
+     "term": "Bild",
+     "translation": "imagem, quadro"
+    },
+    {
+     "term": "welcher",
+     "translation": "qual (palavra der)"
+    },
+    {
+     "term": "geboren",
+     "translation": "nascido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Nase",
+     "translation": "nariz"
+    },
+    {
+     "term": "gegenüber",
+     "translation": "em frente"
+    },
+    {
+     "term": "welches",
+     "translation": "qual (palavra das)"
+    },
+    {
+     "term": "Geld",
+     "translation": "dinheiro"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Nase",
+     "translation": "nariz"
+    },
+    {
+     "term": "gegenüber",
+     "translation": "em frente"
+    },
+    {
+     "term": "welches",
+     "translation": "qual (palavra das)"
+    },
+    {
+     "term": "Geld",
+     "translation": "dinheiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w10-a8-s1",
+   "explanation": "direkt = direto",
+   "example": {
+    "text": "Mein Haus liegt direkt am Meer.",
+    "translation": "Minha casa fica de frente para a praia."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mein Haus liegt direkt am Meer.",
+   "rate": 0.95,
+   "options": [
+    "Minha casa fica de frente para a praia.",
+    "Vocês podem ir nadar agora.",
+    "Você pode me explicar esta frase?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Vocês podem ir nadar agora.” se diz “Ihr könnt jetzt schwimmen gehen.”.",
+    "“Você pode me explicar esta frase?” se diz “Kannst du mir diesen Satz erklären?”."
+   ]
+  },
+  {
+   "id": "de-w10-a8-s2",
+   "explanation": "könnt = (vocês) podem",
+   "example": {
+    "text": "Ihr könnt jetzt schwimmen gehen.",
+    "translation": "Vocês podem ir nadar agora."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vocês podem ir nadar agora.”",
+   "tokens": [
+    "Ihr",
+    "könnt",
+    "jetzt",
+    "schwimmen",
+    "gehen"
+   ],
+   "answer": "Ihr könnt jetzt schwimmen gehen"
+  },
+  {
+   "id": "de-w10-a8-s3",
+   "explanation": "erklären = explicar",
+   "example": {
+    "text": "Kannst du mir diesen Satz erklären?",
+    "translation": "Você pode me explicar esta frase?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Kannst du mir diesen Satz ___? (Você pode me explicar esta frase?)",
+   "answers": [
+    "erklären"
+   ]
+  },
+  {
+   "id": "de-w10-a8-s4",
+   "explanation": "hilft = (ele) ajuda",
+   "example": {
+    "text": "Wer hilft ihr?",
+    "translation": "Quem ajuda ela?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wer hilft ihr?",
+   "rate": 0.95,
+   "options": [
+    "O que você está vendo nessa imagem?",
+    "Quem ajuda ela?",
+    "Em qual cidade mora?"
+   ],
+   "answer": 1,
+   "why": [
+    "“O que você está vendo nessa imagem?” se diz “Was siehst du auf diesem Bild?”.",
+    "",
+    "“Em qual cidade mora?” se diz “In welcher Stadt wohnst du?”."
+   ]
+  },
+  {
+   "id": "de-w10-a8-s5",
+   "explanation": "Bild = imagem, quadro",
+   "example": {
+    "text": "Was siehst du auf diesem Bild?",
+    "translation": "O que você está vendo nessa imagem?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que você está vendo nessa imagem?”",
+   "tokens": [
+    "Was",
+    "siehst",
+    "du",
+    "auf",
+    "diesem",
+    "Bild"
+   ],
+   "answer": "Was siehst du auf diesem Bild"
+  },
+  {
+   "id": "de-w10-a8-s6",
+   "explanation": "welcher = qual (palavra der)",
+   "example": {
+    "text": "In welcher Stadt wohnst du?",
+    "translation": "Em qual cidade mora?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "In ___ Stadt wohnst du? (Em qual cidade mora?)",
+   "answers": [
+    "welcher"
+   ]
+  },
+  {
+   "id": "de-w10-a8-s7",
+   "explanation": "geboren = nascido",
+   "example": {
+    "text": "Ich bin im Winter geboren.",
+    "translation": "Eu nasci no inverno."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin im Winter geboren.",
+   "rate": 0.95,
+   "options": [
+    "Seu nariz está escorrendo.",
+    "Eu nasci no inverno.",
+    "Ela mora em frente."
+   ],
+   "answer": 1,
+   "why": [
+    "“Seu nariz está escorrendo.” se diz “Deine Nase läuft.”.",
+    "",
+    "“Ela mora em frente.” se diz “Sie wohnt gegenüber.”."
+   ]
+  },
+  {
+   "id": "de-w10-a8-s8",
+   "explanation": "Nase = nariz",
+   "example": {
+    "text": "Deine Nase läuft.",
+    "translation": "Seu nariz está escorrendo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Seu nariz está escorrendo.”",
+   "tokens": [
+    "Deine",
+    "Nase",
+    "läuft"
+   ],
+   "answer": "Deine Nase läuft"
+  },
+  {
+   "id": "de-w10-a8-s9",
+   "explanation": "gegenüber = em frente",
+   "example": {
+    "text": "Sie wohnt gegenüber.",
+    "translation": "Ela mora em frente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie wohnt ___. (Ela mora em frente.)",
+   "answers": [
+    "gegenüber"
+   ]
+  },
+  {
+   "id": "de-w10-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Mein Haus liegt direkt am Meer.",
+   "answers": [
+    "Mein Haus liegt direkt am Meer."
+   ],
+   "explanation": "Minha casa fica de frente para a praia.",
+   "lang": "de",
+   "example": {
+    "text": "Mein Haus liegt direkt am Meer.",
+    "translation": "Minha casa fica de frente para a praia."
+   }
+  },
+  {
+   "id": "de-w10-a8-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Welches Hotel ist besser?",
+    "translation": "Qual hotel é melhor?"
+   },
+   "options": [
+    {
+     "text": "Das hier ist billiger.",
+     "translation": "Este é mais barato.",
+     "ok": true,
+     "reply": {
+      "text": "Gut, wir nehmen es.",
+      "translation": "Certo, vamos ficar com ele."
+     }
+    },
+    {
+     "text": "Das hier ist schöner, aber teuer.",
+     "translation": "Este é mais bonito, mas caro.",
+     "ok": true,
+     "reply": {
+      "text": "Wir haben nicht viel Geld.",
+      "translation": "Não temos muito dinheiro."
+     }
+    },
+    {
+     "text": "Es geht mir besser, danke.",
+     "translation": "Estou melhor, obrigado.",
+     "ok": false,
+     "reply": {
+      "text": "Nein, das Hotel!",
+      "translation": "Não, o hotel!"
+     },
+     "why": "Ela quer comparar hotéis; essa frase fala da sua saúde."
+    }
+   ],
+   "example": {
+    "text": "Das hier ist billiger.",
+    "translation": "Este é mais barato."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w10-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Mein Haus liegt direkt am Meer.\nIhr könnt jetzt schwimmen gehen.\nKannst du mir diesen Satz erklären?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w10-a8-v1",
+   "term": "direkt",
+   "translation": "direto",
+   "example": "Mein Haus liegt direkt am Meer.",
+   "exampleTranslation": "Minha casa fica de frente para a praia."
+  },
+  {
+   "id": "de-w10-a8-v2",
+   "term": "könnt",
+   "translation": "(vocês) podem",
+   "example": "Ihr könnt jetzt schwimmen gehen.",
+   "exampleTranslation": "Vocês podem ir nadar agora."
+  },
+  {
+   "id": "de-w10-a8-v3",
+   "term": "erklären",
+   "translation": "explicar",
+   "example": "Kannst du mir diesen Satz erklären?",
+   "exampleTranslation": "Você pode me explicar esta frase?"
+  },
+  {
+   "id": "de-w10-a8-v4",
+   "term": "hilft",
+   "translation": "(ele) ajuda",
+   "example": "Wer hilft ihr?",
+   "exampleTranslation": "Quem ajuda ela?"
+  },
+  {
+   "id": "de-w10-a8-v5",
+   "term": "Bild",
+   "translation": "imagem, quadro",
+   "example": "Was siehst du auf diesem Bild?",
+   "exampleTranslation": "O que você está vendo nessa imagem?"
+  },
+  {
+   "id": "de-w10-a8-v6",
+   "term": "welcher",
+   "translation": "qual (palavra der)",
+   "example": "In welcher Stadt wohnst du?",
+   "exampleTranslation": "Em qual cidade mora?"
+  },
+  {
+   "id": "de-w10-a8-v7",
+   "term": "geboren",
+   "translation": "nascido",
+   "example": "Ich bin im Winter geboren.",
+   "exampleTranslation": "Eu nasci no inverno."
+  },
+  {
+   "id": "de-w10-a8-v8",
+   "term": "Nase",
+   "translation": "nariz",
+   "example": "Deine Nase läuft.",
+   "exampleTranslation": "Seu nariz está escorrendo."
+  },
+  {
+   "id": "de-w10-a8-v9",
+   "term": "gegenüber",
+   "translation": "em frente",
+   "example": "Sie wohnt gegenüber.",
+   "exampleTranslation": "Ela mora em frente."
+  },
+  {
+   "id": "de-w10-a8-x1",
+   "term": "welches",
+   "translation": "qual (palavra das)",
+   "example": "Welches Hotel ist besser?",
+   "exampleTranslation": "Qual hotel é melhor?"
+  },
+  {
+   "id": "de-w10-a8-x2",
+   "term": "Geld",
+   "translation": "dinheiro",
+   "example": "Wir haben nicht viel Geld.",
+   "exampleTranslation": "Não temos muito dinheiro."
+  }
+ ],
+ "sources": [
+  "7668658",
+  "943101",
+  "12652457",
+  "1808647",
+  "656749",
+  "2701167",
+  "682971",
+  "331911",
+  "1757813"
+ ]
+}

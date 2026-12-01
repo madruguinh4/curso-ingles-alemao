@@ -1,0 +1,419 @@
+{
+ "id": "en-w05-a9",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "sofa",
+     "translation": "sofá"
+    },
+    {
+     "term": "interesting",
+     "translation": "interessante"
+    },
+    {
+     "term": "cute",
+     "translation": "fofo"
+    },
+    {
+     "term": "building",
+     "translation": "prédio"
+    },
+    {
+     "term": "notebook",
+     "translation": "caderno"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "sofa",
+     "translation": "sofá"
+    },
+    {
+     "term": "interesting",
+     "translation": "interessante"
+    },
+    {
+     "term": "cute",
+     "translation": "fofo"
+    },
+    {
+     "term": "building",
+     "translation": "prédio"
+    },
+    {
+     "term": "notebook",
+     "translation": "caderno"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "club",
+     "translation": "clube"
+    },
+    {
+     "term": "second",
+     "translation": "segundo"
+    },
+    {
+     "term": "cousin",
+     "translation": "primo"
+    },
+    {
+     "term": "bear",
+     "translation": "urso"
+    },
+    {
+     "term": "husband",
+     "translation": "marido"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "club",
+     "translation": "clube"
+    },
+    {
+     "term": "second",
+     "translation": "segundo"
+    },
+    {
+     "term": "cousin",
+     "translation": "primo"
+    },
+    {
+     "term": "bear",
+     "translation": "urso"
+    },
+    {
+     "term": "husband",
+     "translation": "marido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w05-a9-s1",
+   "explanation": "sofa = sofá",
+   "example": {
+    "text": "How much is this sofa?",
+    "translation": "Quanto custa este sofá?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How much is this sofa?",
+   "rate": 0.8,
+   "options": [
+    "Esta é uma história interessante.",
+    "Quanto custa este sofá?",
+    "Que menininho fofo!"
+   ],
+   "answer": 1,
+   "why": [
+    "“Esta é uma história interessante.” se diz “This is an interesting story.”.",
+    "",
+    "“Que menininho fofo!” se diz “What a cute little boy!”."
+   ]
+  },
+  {
+   "id": "en-w05-a9-s2",
+   "explanation": "interesting = interessante",
+   "example": {
+    "text": "This is an interesting story.",
+    "translation": "Esta é uma história interessante."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esta é uma história interessante.”",
+   "tokens": [
+    "This",
+    "is",
+    "an",
+    "interesting",
+    "story"
+   ],
+   "answer": "This is an interesting story"
+  },
+  {
+   "id": "en-w05-a9-s3",
+   "explanation": "cute = fofo",
+   "example": {
+    "text": "What a cute little boy!",
+    "translation": "Que menininho fofo!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What a ___ little boy! (Que menininho fofo!)",
+   "answers": [
+    "cute"
+   ]
+  },
+  {
+   "id": "en-w05-a9-s4",
+   "explanation": "building = prédio",
+   "example": {
+    "text": "How high is that building?",
+    "translation": "Quão alto é aquele imóvel?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How high is that building?",
+   "rate": 0.8,
+   "options": [
+    "Esse é um caderno verde.",
+    "Quão alto é aquele imóvel?",
+    "Tom está em um clube de livro."
+   ],
+   "answer": 1,
+   "why": [
+    "“Esse é um caderno verde.” se diz “This is a green notebook.”.",
+    "",
+    "“Tom está em um clube de livro.” se diz “Tom is in a book club.”."
+   ]
+  },
+  {
+   "id": "en-w05-a9-s5",
+   "explanation": "notebook = caderno",
+   "example": {
+    "text": "This is a green notebook.",
+    "translation": "Esse é um caderno verde."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esse é um caderno verde.”",
+   "tokens": [
+    "This",
+    "is",
+    "a",
+    "green",
+    "notebook"
+   ],
+   "answer": "This is a green notebook"
+  },
+  {
+   "id": "en-w05-a9-s6",
+   "explanation": "club = clube",
+   "example": {
+    "text": "Tom is in a book club.",
+    "translation": "Tom está em um clube de livro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom is in a book ___. (Tom está em um clube de livro.)",
+   "answers": [
+    "club"
+   ]
+  },
+  {
+   "id": "en-w05-a9-s7",
+   "explanation": "second = segundo",
+   "example": {
+    "text": "This is her second son.",
+    "translation": "Este é o segundo filho dela."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is her second son.",
+   "rate": 0.8,
+   "options": [
+    "Você não é o meu primo.",
+    "Isto é um urso-pardo.",
+    "Este é o segundo filho dela."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você não é o meu primo.” se diz “You are not my cousin.”.",
+    "“Isto é um urso-pardo.” se diz “This is a brown bear.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w05-a9-s8",
+   "explanation": "cousin = primo",
+   "example": {
+    "text": "You are not my cousin.",
+    "translation": "Você não é o meu primo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você não é o meu primo.”",
+   "tokens": [
+    "You",
+    "are",
+    "not",
+    "my",
+    "cousin"
+   ],
+   "answer": "You are not my cousin"
+  },
+  {
+   "id": "en-w05-a9-s9",
+   "explanation": "bear = urso",
+   "example": {
+    "text": "This is a brown bear.",
+    "translation": "Isto é um urso-pardo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This is a brown ___. (Isto é um urso-pardo.)",
+   "answers": [
+    "bear"
+   ]
+  },
+  {
+   "id": "en-w05-a9-s10",
+   "explanation": "husband = marido",
+   "example": {
+    "text": "Is your husband at home?",
+    "translation": "O seu marido está em casa?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Is your husband at home?",
+   "rate": 0.8,
+   "options": [
+    "Quanto custa este sofá?",
+    "Esta é uma história interessante.",
+    "O seu marido está em casa?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Quanto custa este sofá?” se diz “How much is this sofa?”.",
+    "“Esta é uma história interessante.” se diz “This is an interesting story.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w05-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "How much is this sofa?",
+   "answers": [
+    "How much is this sofa?"
+   ],
+   "explanation": "Quanto custa este sofá?",
+   "lang": "en",
+   "example": {
+    "text": "How much is this sofa?",
+    "translation": "Quanto custa este sofá?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w05-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "How much is this sofa?\nThis is an interesting story.\nWhat a cute little boy!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w05-a9-v1",
+   "term": "sofa",
+   "translation": "sofá",
+   "example": "How much is this sofa?",
+   "exampleTranslation": "Quanto custa este sofá?"
+  },
+  {
+   "id": "en-w05-a9-v2",
+   "term": "interesting",
+   "translation": "interessante",
+   "example": "This is an interesting story.",
+   "exampleTranslation": "Esta é uma história interessante."
+  },
+  {
+   "id": "en-w05-a9-v3",
+   "term": "cute",
+   "translation": "fofo",
+   "example": "What a cute little boy!",
+   "exampleTranslation": "Que menininho fofo!"
+  },
+  {
+   "id": "en-w05-a9-v4",
+   "term": "building",
+   "translation": "prédio",
+   "example": "How high is that building?",
+   "exampleTranslation": "Quão alto é aquele imóvel?"
+  },
+  {
+   "id": "en-w05-a9-v5",
+   "term": "notebook",
+   "translation": "caderno",
+   "example": "This is a green notebook.",
+   "exampleTranslation": "Esse é um caderno verde."
+  },
+  {
+   "id": "en-w05-a9-v6",
+   "term": "club",
+   "translation": "clube",
+   "example": "Tom is in a book club.",
+   "exampleTranslation": "Tom está em um clube de livro."
+  },
+  {
+   "id": "en-w05-a9-v7",
+   "term": "second",
+   "translation": "segundo",
+   "example": "This is her second son.",
+   "exampleTranslation": "Este é o segundo filho dela."
+  },
+  {
+   "id": "en-w05-a9-v8",
+   "term": "cousin",
+   "translation": "primo",
+   "example": "You are not my cousin.",
+   "exampleTranslation": "Você não é o meu primo."
+  },
+  {
+   "id": "en-w05-a9-v9",
+   "term": "bear",
+   "translation": "urso",
+   "example": "This is a brown bear.",
+   "exampleTranslation": "Isto é um urso-pardo."
+  },
+  {
+   "id": "en-w05-a9-v10",
+   "term": "husband",
+   "translation": "marido",
+   "example": "Is your husband at home?",
+   "exampleTranslation": "O seu marido está em casa?"
+  }
+ ],
+ "sources": [
+  "60927",
+  "55387",
+  "3732151",
+  "68630",
+  "55374",
+  "8645662",
+  "11107256",
+  "4869856",
+  "8349981",
+  "1192252"
+ ]
+}

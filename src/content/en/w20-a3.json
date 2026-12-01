@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "en-w20-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "grateful",
+     "translation": "grato"
+    },
+    {
+     "term": "sincerely",
+     "translation": "atenciosamente"
+    },
+    {
+     "term": "absolutely",
+     "translation": "absolutamente"
+    },
+    {
+     "term": "contact",
+     "translation": "contatar"
+    },
+    {
+     "term": "lost",
+     "translation": "perdido"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -237,25 +266,26 @@
   },
   {
    "id": "en-w20-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “ponto forte, força”?",
-   "options": [
-    "strength",
-    "improve",
-    "experience"
-   ],
-   "answer": 0,
    "explanation": "strength = ponto forte, força",
-   "why": [
-    "",
-    "“improve” quer dizer “melhorar”.",
-    "“experience” quer dizer “experiência”."
-   ],
    "example": {
     "text": "My main strength is organisation.",
     "translation": "Meu ponto forte principal é a organização."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "strength",
+   "rate": 1.05,
+   "options": [
+    "ponto forte, força",
+    "melhorar",
+    "experiência"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“melhorar” se diz “improve”.",
+    "“experiência” se diz “experience”."
+   ]
   },
   {
    "id": "en-w20-a3-d",
@@ -327,6 +357,41 @@
    "translation": "melhorar",
    "example": "I'd like to improve my English.",
    "exampleTranslation": "Gostaria de melhorar meu inglês."
+  },
+  {
+   "id": "en-w20-a3-y1",
+   "term": "main",
+   "translation": "principal",
+   "example": "My main strength is organisation.",
+   "exampleTranslation": "Meu ponto forte principal é a organização."
+  },
+  {
+   "id": "en-w20-a3-y2",
+   "term": "organisation",
+   "translation": "organização",
+   "example": "My main strength is organisation.",
+   "exampleTranslation": "Meu ponto forte principal é a organização."
+  },
+  {
+   "id": "en-w20-a3-y3",
+   "term": "managing",
+   "translation": "gerenciando",
+   "example": "I've been managing a team for three years.",
+   "exampleTranslation": "Gerencio uma equipe há três anos."
+  },
+  {
+   "id": "en-w20-a3-y4",
+   "term": "apply",
+   "translation": "candidatar-se",
+   "example": "Why did you apply for this job?",
+   "exampleTranslation": "Por que se candidatou a esta vaga?"
+  },
+  {
+   "id": "en-w20-a3-y5",
+   "term": "things",
+   "translation": "coisas",
+   "example": "Because I'd like to learn new things.",
+   "exampleTranslation": "Porque gostaria de aprender coisas novas."
   },
   {
    "id": "en-w20-a3-x1",

@@ -71,14 +71,17 @@
   },
   {
    "id": "en-w15-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "I had forgotten",
-    "I had forgot"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tinha esquecido meu passaporte.”",
+   "tokens": [
+    "I",
+    "had",
+    "forgotten",
+    "my",
+    "passport"
    ],
-   "answer": 0,
+   "answer": "I had forgotten my passport",
    "explanation": "Forget vira forgotten.",
    "example": {
     "text": "I had forgotten my passport.",
@@ -155,16 +158,17 @@
   },
   {
    "id": "en-w15-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Had you met him before?”?",
+   "explanation": "Na pergunta, had vem primeiro.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Had you met him before?",
+   "rate": 1.05,
    "options": [
     "Você já o tinha conhecido antes?",
     "O trem já tinha partido quando chegamos.",
     "Eu tinha esquecido meu passaporte."
    ],
    "answer": 0,
-   "explanation": "Na pergunta, had vem primeiro.",
    "why": [
     "",
     "“O trem já tinha partido quando chegamos.” se diz “The train had left when we arrived.”.",
@@ -234,18 +238,38 @@
    }
   },
   {
-   "id": "en-w15-a2-t",
+   "id": "en-w15-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Eu tinha esquecido meu passaporte.",
-   "instruction": "Escreva em inglês. Use: forgotten",
+   "prompt": "I had forgot",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "I had forgotten",
     "I had forgotten my passport."
    ],
    "explanation": "Forget vira forgotten.",
    "example": {
     "text": "I had forgotten my passport.",
     "translation": "Eu tinha esquecido meu passaporte."
+   }
+  },
+  {
+   "id": "en-w15-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela nunca tinha visto neve.",
+   "instruction": "Escreva em inglês. Use: seen",
+   "answers": [
+    "She hadn't seen snow before."
+   ],
+   "explanation": "Não tinha = hadn't.",
+   "example": {
+    "text": "She hadn't seen snow before.",
+    "translation": "Ela nunca tinha visto neve."
+   },
+   "more": {
+    "text": "I haven't seen her for weeks.",
+    "translation": "Não a vejo há semanas."
    }
   },
   {

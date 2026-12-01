@@ -33,7 +33,8 @@ export default defineConfig({
           { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
-      injectManifest: { globPatterns: ['**/*.{js,css,html,svg,png}'] },
+      // O curso inteiro vai no pacote, para funcionar offline: passa do limite padrão de 2 MB.
+        injectManifest: { globPatterns: ['**/*.{js,css,html,svg,png}'], maximumFileSizeToCacheInBytes: 8 * 1024 * 1024 },
     }),
   ],
   test: {

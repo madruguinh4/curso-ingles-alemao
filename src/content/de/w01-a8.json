@@ -1,0 +1,414 @@
+{
+ "id": "de-w01-a8",
+ "weekId": "de-w01",
+ "language": "de",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "witzig",
+     "translation": "engraçado"
+    },
+    {
+     "term": "nervös",
+     "translation": "nervoso"
+    },
+    {
+     "term": "kannte",
+     "translation": "conhecia"
+    },
+    {
+     "term": "arbeitest",
+     "translation": "(você) trabalha"
+    },
+    {
+     "term": "freundlich",
+     "translation": "amável"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "witzig",
+     "translation": "engraçado"
+    },
+    {
+     "term": "nervös",
+     "translation": "nervoso"
+    },
+    {
+     "term": "kannte",
+     "translation": "conhecia"
+    },
+    {
+     "term": "arbeitest",
+     "translation": "(você) trabalha"
+    },
+    {
+     "term": "freundlich",
+     "translation": "amável"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "faul",
+     "translation": "preguiçoso"
+    },
+    {
+     "term": "jetzt",
+     "translation": "agora"
+    },
+    {
+     "term": "wieder",
+     "translation": "de novo"
+    },
+    {
+     "term": "Sitzt",
+     "translation": "(ele) está sentado"
+    },
+    {
+     "term": "erwachsen",
+     "translation": "adulto"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "faul",
+     "translation": "preguiçoso"
+    },
+    {
+     "term": "jetzt",
+     "translation": "agora"
+    },
+    {
+     "term": "wieder",
+     "translation": "de novo"
+    },
+    {
+     "term": "Sitzt",
+     "translation": "(ele) está sentado"
+    },
+    {
+     "term": "erwachsen",
+     "translation": "adulto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w01-a8-s1",
+   "explanation": "witzig = engraçado",
+   "example": {
+    "text": "Du bist witzig.",
+    "translation": "Você é engraçado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du bist witzig.",
+   "rate": 0.8,
+   "options": [
+    "Você é engraçado.",
+    "Você está nervoso.",
+    "Eu conhecia bem o Tom."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você está nervoso.” se diz “Du bist nervös.”.",
+    "“Eu conhecia bem o Tom.” se diz “Ich kannte Tom gut.”."
+   ]
+  },
+  {
+   "id": "de-w01-a8-s2",
+   "explanation": "nervös = nervoso",
+   "example": {
+    "text": "Du bist nervös.",
+    "translation": "Você está nervoso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você está nervoso.”",
+   "tokens": [
+    "Du",
+    "bist",
+    "nervös"
+   ],
+   "answer": "Du bist nervös"
+  },
+  {
+   "id": "de-w01-a8-s3",
+   "explanation": "kannte = conhecia",
+   "example": {
+    "text": "Ich kannte Tom gut.",
+    "translation": "Eu conhecia bem o Tom."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ Tom gut. (Eu conhecia bem o Tom.)",
+   "answers": [
+    "kannte"
+   ]
+  },
+  {
+   "id": "de-w01-a8-s4",
+   "explanation": "arbeitest = (você) trabalha",
+   "example": {
+    "text": "Wo arbeitest du?",
+    "translation": "Onde você trabalha?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wo arbeitest du?",
+   "rate": 0.8,
+   "options": [
+    "Você é gentil?",
+    "Onde você trabalha?",
+    "Como você é preguiçoso!"
+   ],
+   "answer": 1,
+   "why": [
+    "“Você é gentil?” se diz “Bist du freundlich?”.",
+    "",
+    "“Como você é preguiçoso!” se diz “Wie faul du bist!”."
+   ]
+  },
+  {
+   "id": "de-w01-a8-s5",
+   "explanation": "freundlich = amável",
+   "example": {
+    "text": "Bist du freundlich?",
+    "translation": "Você é gentil?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você é gentil?”",
+   "tokens": [
+    "Bist",
+    "du",
+    "freundlich"
+   ],
+   "answer": "Bist du freundlich"
+  },
+  {
+   "id": "de-w01-a8-s6",
+   "explanation": "faul = preguiçoso",
+   "example": {
+    "text": "Wie faul du bist!",
+    "translation": "Como você é preguiçoso!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wie ___ du bist! (Como você é preguiçoso!)",
+   "answers": [
+    "faul"
+   ]
+  },
+  {
+   "id": "de-w01-a8-s7",
+   "explanation": "jetzt = agora",
+   "example": {
+    "text": "Bist du jetzt glücklich?",
+    "translation": "Você está feliz agora?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Bist du jetzt glücklich?",
+   "rate": 0.8,
+   "options": [
+    "Você voltará, tenho certeza.",
+    "Você está feliz agora?",
+    "Você está sentado agora?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Você voltará, tenho certeza.” se diz “Du kommst sicher wieder.”.",
+    "",
+    "“Você está sentado agora?” se diz “Sitzt du jetzt?”."
+   ]
+  },
+  {
+   "id": "de-w01-a8-s8",
+   "explanation": "wieder = de novo",
+   "example": {
+    "text": "Du kommst sicher wieder.",
+    "translation": "Você voltará, tenho certeza."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você voltará, tenho certeza.”",
+   "tokens": [
+    "Du",
+    "kommst",
+    "sicher",
+    "wieder"
+   ],
+   "answer": "Du kommst sicher wieder"
+  },
+  {
+   "id": "de-w01-a8-s9",
+   "explanation": "Sitzt = (ele) está sentado",
+   "example": {
+    "text": "Sitzt du jetzt?",
+    "translation": "Você está sentado agora?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ du jetzt? (Você está sentado agora?)",
+   "answers": [
+    "Sitzt"
+   ]
+  },
+  {
+   "id": "de-w01-a8-s10",
+   "explanation": "erwachsen = adulto",
+   "example": {
+    "text": "Du bist jetzt erwachsen.",
+    "translation": "Agora você é adulto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du bist jetzt erwachsen.",
+   "rate": 0.8,
+   "options": [
+    "Você é engraçado.",
+    "Agora você é adulto.",
+    "Você está nervoso."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você é engraçado.” se diz “Du bist witzig.”.",
+    "",
+    "“Você está nervoso.” se diz “Du bist nervös.”."
+   ]
+  },
+  {
+   "id": "de-w01-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Du bist witzig.",
+   "answers": [
+    "Du bist witzig."
+   ],
+   "explanation": "Você é engraçado.",
+   "lang": "de",
+   "example": {
+    "text": "Du bist witzig.",
+    "translation": "Você é engraçado."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w01-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Du bist witzig.\nDu bist nervös.\nIch kannte Tom gut.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w01-a8-v1",
+   "term": "witzig",
+   "translation": "engraçado",
+   "example": "Du bist witzig.",
+   "exampleTranslation": "Você é engraçado."
+  },
+  {
+   "id": "de-w01-a8-v2",
+   "term": "nervös",
+   "translation": "nervoso",
+   "example": "Du bist nervös.",
+   "exampleTranslation": "Você está nervoso."
+  },
+  {
+   "id": "de-w01-a8-v3",
+   "term": "kannte",
+   "translation": "conhecia",
+   "example": "Ich kannte Tom gut.",
+   "exampleTranslation": "Eu conhecia bem o Tom."
+  },
+  {
+   "id": "de-w01-a8-v4",
+   "term": "arbeitest",
+   "translation": "(você) trabalha",
+   "example": "Wo arbeitest du?",
+   "exampleTranslation": "Onde você trabalha?"
+  },
+  {
+   "id": "de-w01-a8-v5",
+   "term": "freundlich",
+   "translation": "amável",
+   "example": "Bist du freundlich?",
+   "exampleTranslation": "Você é gentil?"
+  },
+  {
+   "id": "de-w01-a8-v6",
+   "term": "faul",
+   "translation": "preguiçoso",
+   "example": "Wie faul du bist!",
+   "exampleTranslation": "Como você é preguiçoso!"
+  },
+  {
+   "id": "de-w01-a8-v7",
+   "term": "jetzt",
+   "translation": "agora",
+   "example": "Bist du jetzt glücklich?",
+   "exampleTranslation": "Você está feliz agora?"
+  },
+  {
+   "id": "de-w01-a8-v8",
+   "term": "wieder",
+   "translation": "de novo",
+   "example": "Du kommst sicher wieder.",
+   "exampleTranslation": "Você voltará, tenho certeza."
+  },
+  {
+   "id": "de-w01-a8-v9",
+   "term": "Sitzt",
+   "translation": "(ele) está sentado",
+   "example": "Sitzt du jetzt?",
+   "exampleTranslation": "Você está sentado agora?"
+  },
+  {
+   "id": "de-w01-a8-v10",
+   "term": "erwachsen",
+   "translation": "adulto",
+   "example": "Du bist jetzt erwachsen.",
+   "exampleTranslation": "Agora você é adulto."
+  }
+ ],
+ "sources": [
+  "7645325",
+  "2927389",
+  "3879286",
+  "410316",
+  "3173445",
+  "766819",
+  "6319493",
+  "6307172",
+  "3453725",
+  "440166"
+ ]
+}

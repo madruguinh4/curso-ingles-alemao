@@ -38,13 +38,19 @@
    "id": "de-w14-a2-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Wissen Sie, wo der Bahnhof ist?”?",
    "options": [
-    "Wissen Sie, wo der Bahnhof ist?",
-    "Wissen Sie, wo ist der Bahnhof?"
+    "O senhor sabe onde fica a estação?",
+    "Não sei se ele vem.",
+    "Pode me dizer quando o trem sai?"
    ],
    "answer": 0,
    "explanation": "Na pergunta indireta, o verbo vai para o fim.",
+   "why": [
+    "",
+    "“Não sei se ele vem.” se diz “Ich weiß nicht, ob er kommt.”.",
+    "“Pode me dizer quando o trem sai?” se diz “Können Sie mir sagen, wann der Zug fährt?”."
+   ],
    "example": {
     "text": "Wissen Sie, wo der Bahnhof ist?",
     "translation": "O senhor sabe onde fica a estação?"
@@ -153,16 +159,17 @@
   },
   {
    "id": "de-w14-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ich frage mich, warum er so müde ist.”?",
+   "explanation": "Sich fragen = perguntar-se.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich frage mich, warum er so müde ist.",
+   "rate": 0.95,
    "options": [
     "O senhor sabe onde fica a estação?",
     "Eu me pergunto por que ele está tão cansado.",
     "Não sei se ele vem."
    ],
    "answer": 1,
-   "explanation": "Sich fragen = perguntar-se.",
    "why": [
     "“O senhor sabe onde fica a estação?” se diz “Wissen Sie, wo der Bahnhof ist?”.",
     "",
@@ -229,6 +236,25 @@
    "more": {
     "text": "Warum lernst du Deutsch?",
     "translation": "Por que você aprende alemão?"
+   }
+  },
+  {
+   "id": "de-w14-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Wissen Sie, wo ist der Bahnhof?",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Wissen Sie, wo der Bahnhof ist?"
+   ],
+   "explanation": "Na pergunta indireta, o verbo vai para o fim.",
+   "example": {
+    "text": "Wissen Sie, wo der Bahnhof ist?",
+    "translation": "O senhor sabe onde fica a estação?"
+   },
+   "more": {
+    "text": "Ich frage mich, warum er so müde ist.",
+    "translation": "Eu me pergunto por que ele está tão cansado."
    }
   },
   {

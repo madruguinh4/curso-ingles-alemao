@@ -17,6 +17,18 @@ cleanupOutdatedCaches()
 const BASE = import.meta.env.BASE_URL
 registerRoute(new NavigationRoute(createHandlerBoundToURL(BASE + 'index.html')))
 
+// Gravações: ficam guardadas depois de ouvidas uma vez (não entram no pacote inicial).
+registerRoute(({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith(BASE + 'audio/'), async ({ request, url }) => {
+  const cache = await caches.open('audio-v1')
+  const hit = await cache.match(url.pathname)
+  if (hit) return hit
+  // Sem Range: o arquivo é pequeno e só resposta inteira pode ser guardada.
+  const res = await fetch(url.pathname)
+  if (res.status === 200 && res.headers.get('content-type')?.startsWith('audio')) await cache.put(url.pathname, res.clone())
+  void request
+  return res
+})
+
 interface NudgePayload { title?: string; body?: string; url?: string; tag?: string; mascot?: string }
 
 // O ícone da notificação é o mascote que "manda" a mensagem (public/mascots/<id>.png).

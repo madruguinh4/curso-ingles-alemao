@@ -55,6 +55,13 @@ export function pendingAssessments(lang: Language, completions: Completion[], do
   return weeksFor(lang).filter((w) => weekComplete(w, completions) && !assessed.has(w.number))
 }
 
+/** Revisão geral a cada 4 unidades concluídas; guardada como verificação 101, 102… */
+export function pendingCheckpoints(lang: Language, completions: Completion[], done: AssessmentResult[]): number[] {
+  const weeks = weeksFor(lang)
+  const made = new Set(done.map((a) => a.weekNumber))
+  return Array.from({ length: Math.floor(weeks.length / 4) }, (_, i) => i + 1).filter((c) => !made.has(100 + c) && weeks.slice(c * 4 - 4, c * 4).every((w) => weekComplete(w, completions)))
+}
+
 /** Todas as aulas existentes antes da semana N (para "começar daqui"). */
 export function lessonsBefore(lang: Language, weekNumber: number): Lesson[] {
   return lessonsFor(lang).filter((l) => Number(l.weekId.slice(-2)) < weekNumber)

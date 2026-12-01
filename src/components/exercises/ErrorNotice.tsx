@@ -11,6 +11,8 @@ import type { SubmitInfo } from './ExerciseRunner'
 export function reasonsFor(ex: Exercise, info: SubmitInfo, lang: Language): string[] {
   const gloss = (f: string) => glossOf(lang, f)
   if (ex.type === 'match') return (info.missed ?? []).map((m) => `“${m.term}” quer dizer “${m.translation}”, e não “${m.picked}”.`)
+  if (ex.type === 'chat') return [ex.options.find((o) => o.text === info.given)?.why ?? ''].filter(Boolean)
+  if (ex.type === 'listen') return [ex.why?.[ex.options.indexOf(info.given)] ?? ''].filter(Boolean)
   if (ex.type === 'choice') {
     const why = ex.why?.[ex.options.indexOf(info.given)]
     if (why) return [why]

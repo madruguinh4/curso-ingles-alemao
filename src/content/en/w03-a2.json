@@ -95,13 +95,19 @@
    "id": "en-w03-a2-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “She has a son.”?",
    "options": [
-    "She has a son.",
-    "She have a son."
+    "O nome dele é Leo.",
+    "Ela tem um filho.",
+    "O nome dela é Julia."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Com she e he, have vira has.",
+   "why": [
+    "“O nome dele é Leo.” se diz “His name is Leo.”.",
+    "",
+    "“O nome dela é Julia.” se diz “Her name is Julia.”."
+   ],
    "example": {
     "text": "She has a son.",
     "translation": "Ela tem um filho."
@@ -143,16 +149,17 @@
   },
   {
    "id": "en-w03-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Her name is Julia.”?",
+   "explanation": "Her = dela.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Her name is Julia.",
+   "rate": 0.8,
    "options": [
     "Esta é a minha mãe.",
     "O nome dela é Julia.",
     "Eu tenho duas irmãs."
    ],
    "answer": 1,
-   "explanation": "Her = dela.",
    "why": [
     "“Esta é a minha mãe.” se diz “This is my mother.”.",
     "",
@@ -219,6 +226,21 @@
    "more": {
     "text": "This is my sister. Her name is Julia.",
     "translation": "Esta é minha irmã. O nome dela é Julia."
+   }
+  },
+  {
+   "id": "en-w03-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "She have a son.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "She has a son."
+   ],
+   "explanation": "Com she e he, have vira has.",
+   "example": {
+    "text": "She has a son.",
+    "translation": "Ela tem um filho."
    }
   },
   {

@@ -1,0 +1,419 @@
+{
+ "id": "en-w13-a10",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "nervous",
+     "translation": "nervoso"
+    },
+    {
+     "term": "sweater",
+     "translation": "suéter"
+    },
+    {
+     "term": "spoon",
+     "translation": "colher"
+    },
+    {
+     "term": "stranger",
+     "translation": "desconhecido"
+    },
+    {
+     "term": "chess",
+     "translation": "xadrez"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "nervous",
+     "translation": "nervoso"
+    },
+    {
+     "term": "sweater",
+     "translation": "suéter"
+    },
+    {
+     "term": "spoon",
+     "translation": "colher"
+    },
+    {
+     "term": "stranger",
+     "translation": "desconhecido"
+    },
+    {
+     "term": "chess",
+     "translation": "xadrez"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "silence",
+     "translation": "silêncio"
+    },
+    {
+     "term": "comfortable",
+     "translation": "confortável"
+    },
+    {
+     "term": "prefer",
+     "translation": "preferir"
+    },
+    {
+     "term": "success",
+     "translation": "sucesso"
+    },
+    {
+     "term": "single",
+     "translation": "solteiro, único"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "silence",
+     "translation": "silêncio"
+    },
+    {
+     "term": "comfortable",
+     "translation": "confortável"
+    },
+    {
+     "term": "prefer",
+     "translation": "preferir"
+    },
+    {
+     "term": "success",
+     "translation": "sucesso"
+    },
+    {
+     "term": "single",
+     "translation": "solteiro, único"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w13-a10-s1",
+   "explanation": "nervous = nervoso",
+   "example": {
+    "text": "I'm not nervous at all.",
+    "translation": "Eu não estou nervoso de forma alguma."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm not nervous at all.",
+   "rate": 0.95,
+   "options": [
+    "Eu não gosto deste suéter.",
+    "Pode nos trazer uma colher?",
+    "Eu não estou nervoso de forma alguma."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu não gosto deste suéter.” se diz “I don't like this sweater.”.",
+    "“Pode nos trazer uma colher?” se diz “Could we have a spoon?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w13-a10-s2",
+   "explanation": "sweater = suéter",
+   "example": {
+    "text": "I don't like this sweater.",
+    "translation": "Eu não gosto deste suéter."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não gosto deste suéter.”",
+   "tokens": [
+    "I",
+    "don't",
+    "like",
+    "this",
+    "sweater"
+   ],
+   "answer": "I don't like this sweater"
+  },
+  {
+   "id": "en-w13-a10-s3",
+   "explanation": "spoon = colher",
+   "example": {
+    "text": "Could we have a spoon?",
+    "translation": "Pode nos trazer uma colher?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Could we have a ___? (Pode nos trazer uma colher?)",
+   "answers": [
+    "spoon"
+   ]
+  },
+  {
+   "id": "en-w13-a10-s4",
+   "explanation": "stranger = desconhecido",
+   "example": {
+    "text": "I am a stranger here.",
+    "translation": "Eu sou um estranho aqui."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I am a stranger here.",
+   "rate": 0.95,
+   "options": [
+    "Joguemos xadrez uma outra vez.",
+    "Observavam-me em silêncio.",
+    "Eu sou um estranho aqui."
+   ],
+   "answer": 2,
+   "why": [
+    "“Joguemos xadrez uma outra vez.” se diz “Let's play chess another time.”.",
+    "“Observavam-me em silêncio.” se diz “They watched me in silence.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w13-a10-s5",
+   "explanation": "chess = xadrez",
+   "example": {
+    "text": "Let's play chess another time.",
+    "translation": "Joguemos xadrez uma outra vez."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Joguemos xadrez uma outra vez.”",
+   "tokens": [
+    "Let's",
+    "play",
+    "chess",
+    "another",
+    "time"
+   ],
+   "answer": "Let's play chess another time"
+  },
+  {
+   "id": "en-w13-a10-s6",
+   "explanation": "silence = silêncio",
+   "example": {
+    "text": "They watched me in silence.",
+    "translation": "Observavam-me em silêncio."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "They watched me in ___. (Observavam-me em silêncio.)",
+   "answers": [
+    "silence"
+   ]
+  },
+  {
+   "id": "en-w13-a10-s7",
+   "explanation": "comfortable = confortável",
+   "example": {
+    "text": "This chair is very comfortable.",
+    "translation": "Essa cadeira é bem confortável."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This chair is very comfortable.",
+   "rate": 0.95,
+   "options": [
+    "Essa cadeira é bem confortável.",
+    "Eu gosto mais de café do que de chá.",
+    "Não há esperança de sucesso."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu gosto mais de café do que de chá.” se diz “I prefer coffee to tea.”.",
+    "“Não há esperança de sucesso.” se diz “There is no hope of success.”."
+   ]
+  },
+  {
+   "id": "en-w13-a10-s8",
+   "explanation": "prefer = preferir",
+   "example": {
+    "text": "I prefer coffee to tea.",
+    "translation": "Eu gosto mais de café do que de chá."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu gosto mais de café do que de chá.”",
+   "tokens": [
+    "I",
+    "prefer",
+    "coffee",
+    "to",
+    "tea"
+   ],
+   "answer": "I prefer coffee to tea"
+  },
+  {
+   "id": "en-w13-a10-s9",
+   "explanation": "success = sucesso",
+   "example": {
+    "text": "There is no hope of success.",
+    "translation": "Não há esperança de sucesso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "There is no hope of ___. (Não há esperança de sucesso.)",
+   "answers": [
+    "success"
+   ]
+  },
+  {
+   "id": "en-w13-a10-s10",
+   "explanation": "single = solteiro, único",
+   "example": {
+    "text": "Is she single or married?",
+    "translation": "Ela é solteira ou casada?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Is she single or married?",
+   "rate": 0.95,
+   "options": [
+    "Ela é solteira ou casada?",
+    "Eu não estou nervoso de forma alguma.",
+    "Eu não gosto deste suéter."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu não estou nervoso de forma alguma.” se diz “I'm not nervous at all.”.",
+    "“Eu não gosto deste suéter.” se diz “I don't like this sweater.”."
+   ]
+  },
+  {
+   "id": "en-w13-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I'm not nervous at all.",
+   "answers": [
+    "I'm not nervous at all."
+   ],
+   "explanation": "Eu não estou nervoso de forma alguma.",
+   "lang": "en",
+   "example": {
+    "text": "I'm not nervous at all.",
+    "translation": "Eu não estou nervoso de forma alguma."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w13-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I'm not nervous at all.\nI don't like this sweater.\nCould we have a spoon?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w13-a10-v1",
+   "term": "nervous",
+   "translation": "nervoso",
+   "example": "I'm not nervous at all.",
+   "exampleTranslation": "Eu não estou nervoso de forma alguma."
+  },
+  {
+   "id": "en-w13-a10-v2",
+   "term": "sweater",
+   "translation": "suéter",
+   "example": "I don't like this sweater.",
+   "exampleTranslation": "Eu não gosto deste suéter."
+  },
+  {
+   "id": "en-w13-a10-v3",
+   "term": "spoon",
+   "translation": "colher",
+   "example": "Could we have a spoon?",
+   "exampleTranslation": "Pode nos trazer uma colher?"
+  },
+  {
+   "id": "en-w13-a10-v4",
+   "term": "stranger",
+   "translation": "desconhecido",
+   "example": "I am a stranger here.",
+   "exampleTranslation": "Eu sou um estranho aqui."
+  },
+  {
+   "id": "en-w13-a10-v5",
+   "term": "chess",
+   "translation": "xadrez",
+   "example": "Let's play chess another time.",
+   "exampleTranslation": "Joguemos xadrez uma outra vez."
+  },
+  {
+   "id": "en-w13-a10-v6",
+   "term": "silence",
+   "translation": "silêncio",
+   "example": "They watched me in silence.",
+   "exampleTranslation": "Observavam-me em silêncio."
+  },
+  {
+   "id": "en-w13-a10-v7",
+   "term": "comfortable",
+   "translation": "confortável",
+   "example": "This chair is very comfortable.",
+   "exampleTranslation": "Essa cadeira é bem confortável."
+  },
+  {
+   "id": "en-w13-a10-v8",
+   "term": "prefer",
+   "translation": "preferir",
+   "example": "I prefer coffee to tea.",
+   "exampleTranslation": "Eu gosto mais de café do que de chá."
+  },
+  {
+   "id": "en-w13-a10-v9",
+   "term": "success",
+   "translation": "sucesso",
+   "example": "There is no hope of success.",
+   "exampleTranslation": "Não há esperança de sucesso."
+  },
+  {
+   "id": "en-w13-a10-v10",
+   "term": "single",
+   "translation": "solteiro, único",
+   "example": "Is she single or married?",
+   "exampleTranslation": "Ela é solteira ou casada?"
+  }
+ ],
+ "sources": [
+  "2546547",
+  "60946",
+  "51817",
+  "253493",
+  "32568",
+  "703305",
+  "61330",
+  "29020",
+  "271314",
+  "1343992"
+ ]
+}

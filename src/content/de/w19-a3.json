@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w19-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "anders",
+     "translation": "de outro jeito"
+    },
+    {
+     "term": "stimme",
+     "translation": "(stimme zu) concordo"
+    },
+    {
+     "term": "Großmutter",
+     "translation": "avó"
+    },
+    {
+     "term": "Seele",
+     "translation": "alma"
+    },
+    {
+     "term": "bot",
+     "translation": "(bot an) ofereceu"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -148,8 +177,8 @@
      "translation": "barato"
     },
     {
-     "term": "je",
-     "translation": "quanto (mais)"
+     "term": "lehrer",
+     "translation": "professor(es)"
     }
    ]
   },
@@ -172,8 +201,8 @@
      "translation": "barato"
     },
     {
-     "term": "je",
-     "translation": "quanto (mais)"
+     "term": "lehrer",
+     "translation": "professor(es)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -186,6 +215,10 @@
    "type": "words",
    "items": [
     {
+     "term": "je",
+     "translation": "quanto (mais)"
+    },
+    {
      "term": "seltener",
      "translation": "mais raramente"
     },
@@ -200,10 +233,6 @@
     {
      "term": "miteinander",
      "translation": "uns com os outros"
-    },
-    {
-     "term": "ihre",
-     "translation": "seus, deles"
     }
    ]
   },
@@ -214,6 +243,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "je",
+     "translation": "quanto (mais)"
+    },
+    {
      "term": "seltener",
      "translation": "mais raramente"
     },
@@ -228,10 +261,6 @@
     {
      "term": "miteinander",
      "translation": "uns com os outros"
-    },
-    {
-     "term": "ihre",
-     "translation": "seus, deles"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -282,25 +311,26 @@
   },
   {
    "id": "de-w19-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “apesar de”?",
-   "options": [
-    "andererseits",
-    "obwohl",
-    "trotz"
-   ],
-   "answer": 2,
    "explanation": "trotz = apesar de",
-   "why": [
-    "“andererseits” quer dizer “por outro lado”.",
-    "“obwohl” quer dizer “embora”.",
-    ""
-   ],
    "example": {
     "text": "Trotz der Kälte war es schön.",
     "translation": "Apesar do frio, foi bom."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "trotz",
+   "rate": 1.05,
+   "options": [
+    "por outro lado",
+    "embora",
+    "apesar de"
+   ],
+   "answer": 2,
+   "why": [
+    "“por outro lado” se diz “andererseits”.",
+    "“embora” se diz “obwohl”.",
+    ""
+   ]
   },
   {
    "id": "de-w19-a3-d",
@@ -377,46 +407,88 @@
    "exampleTranslation": "Por um lado é barato, por outro é longe."
   },
   {
+   "id": "de-w19-a3-y1",
+   "term": "spazieren",
+   "translation": "passear",
+   "example": "Es regnet, trotzdem gehe ich spazieren.",
+   "exampleTranslation": "Está chovendo, mesmo assim vou passear."
+  },
+  {
+   "id": "de-w19-a3-y2",
+   "term": "des",
+   "translation": "do (posse)",
+   "example": "Wegen des Regens bleiben wir hier.",
+   "exampleTranslation": "Por causa da chuva ficamos aqui."
+  },
+  {
+   "id": "de-w19-a3-y3",
+   "term": "Regens",
+   "translation": "da chuva",
+   "example": "Wegen des Regens bleiben wir hier.",
+   "exampleTranslation": "Por causa da chuva ficamos aqui."
+  },
+  {
+   "id": "de-w19-a3-y4",
+   "term": "Kälte",
+   "translation": "frio (o)",
+   "example": "Trotz der Kälte war es schön.",
+   "exampleTranslation": "Apesar do frio, foi bom."
+  },
+  {
+   "id": "de-w19-a3-y5",
+   "term": "einerseits",
+   "translation": "por um lado",
+   "example": "Einerseits ist es billig, andererseits ist es weit.",
+   "exampleTranslation": "Por um lado é barato, por outro é longe."
+  },
+  {
+   "id": "de-w19-a3-y6",
+   "term": "billig",
+   "translation": "barato",
+   "example": "Einerseits ist es billig, andererseits ist es weit.",
+   "exampleTranslation": "Por um lado é barato, por outro é longe."
+  },
+  {
    "id": "de-w19-a3-x1",
+   "term": "lehrer",
+   "translation": "professor(es)",
+   "example": "Lehrer sagen: Je seltener das Handy da ist, desto mehr sprechen die Kinder miteinander.",
+   "exampleTranslation": "Os professores dizem: quanto menos o celular está presente, mais as crianças conversam."
+  },
+  {
+   "id": "de-w19-a3-x2",
    "term": "je",
    "translation": "quanto (mais)",
    "example": "Lehrer sagen: Je seltener das Handy da ist, desto mehr sprechen die Kinder miteinander.",
    "exampleTranslation": "Os professores dizem: quanto menos o celular está presente, mais as crianças conversam."
   },
   {
-   "id": "de-w19-a3-x2",
+   "id": "de-w19-a3-x3",
    "term": "seltener",
    "translation": "mais raramente",
    "example": "Lehrer sagen: Je seltener das Handy da ist, desto mehr sprechen die Kinder miteinander.",
    "exampleTranslation": "Os professores dizem: quanto menos o celular está presente, mais as crianças conversam."
   },
   {
-   "id": "de-w19-a3-x3",
+   "id": "de-w19-a3-x4",
    "term": "desto",
    "translation": "tanto (mais)",
    "example": "Lehrer sagen: Je seltener das Handy da ist, desto mehr sprechen die Kinder miteinander.",
    "exampleTranslation": "Os professores dizem: quanto menos o celular está presente, mais as crianças conversam."
   },
   {
-   "id": "de-w19-a3-x4",
+   "id": "de-w19-a3-x5",
    "term": "sprechen",
    "translation": "falar",
    "example": "Lehrer sagen: Je seltener das Handy da ist, desto mehr sprechen die Kinder miteinander.",
    "exampleTranslation": "Os professores dizem: quanto menos o celular está presente, mais as crianças conversam."
   },
   {
-   "id": "de-w19-a3-x5",
+   "id": "de-w19-a3-x6",
    "term": "miteinander",
    "translation": "uns com os outros",
    "example": "Lehrer sagen: Je seltener das Handy da ist, desto mehr sprechen die Kinder miteinander.",
    "exampleTranslation": "Os professores dizem: quanto menos o celular está presente, mais as crianças conversam."
-  },
-  {
-   "id": "de-w19-a3-x6",
-   "term": "ihre",
-   "translation": "seus, deles",
-   "example": "Einige Eltern sehen das anders, weil sie ihre Kinder erreichen wollen.",
-   "exampleTranslation": "Alguns pais veem de outro jeito, porque querem falar com os filhos."
   }
  ]
 }

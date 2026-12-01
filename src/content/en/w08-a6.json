@@ -68,14 +68,18 @@
   },
   {
    "id": "en-w08-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "She's going buy a car.",
-    "She's going to buy a car."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela vai comprar um carro.”",
+   "tokens": [
+    "She's",
+    "going",
+    "to",
+    "buy",
+    "a",
+    "car"
    ],
-   "answer": 1,
+   "answer": "She's going to buy a car",
    "explanation": "Não esqueça o to.",
    "example": {
     "text": "She's going to buy a car.",
@@ -151,16 +155,17 @@
   },
   {
    "id": "en-w08-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I hope to see you soon.”?",
+   "explanation": "Soon = em breve.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I hope to see you soon.",
+   "rate": 0.8,
    "options": [
     "Eu vou viajar amanhã.",
     "Espero ver você em breve.",
     "Ela vai comprar um carro."
    ],
    "answer": 1,
-   "explanation": "Soon = em breve.",
    "why": [
     "“Eu vou viajar amanhã.” se diz “I'm going to travel tomorrow.”.",
     "",
@@ -230,11 +235,11 @@
    }
   },
   {
-   "id": "en-w08-a6-t",
+   "id": "en-w08-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Ela vai comprar um carro.",
-   "instruction": "Escreva em inglês. Use: to",
+   "prompt": "She's going buy a car.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "She's going to buy a car.",
     "She is going to buy a car."
@@ -247,6 +252,24 @@
    "more": {
     "text": "I'm going to travel tomorrow.",
     "translation": "Eu vou viajar amanhã."
+   }
+  },
+  {
+   "id": "en-w08-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Nós não vamos trabalhar.",
+   "instruction": "Escreva em inglês. Use: aren't",
+   "answers": [
+    "We aren't going to work.",
+    "We are not going to work.",
+    "We'ren't going to work.",
+    "We're not going to work."
+   ],
+   "explanation": "Negue com aren't.",
+   "example": {
+    "text": "We aren't going to work.",
+    "translation": "Nós não vamos trabalhar."
    }
   },
   {

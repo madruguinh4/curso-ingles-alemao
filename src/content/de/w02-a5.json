@@ -23,6 +23,31 @@
    }
   },
   {
+   "id": "de-w02-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "arbeiten",
+     "translation": "trabalhar"
+    },
+    {
+     "term": "Deutsch",
+     "translation": "alemão (língua)"
+    },
+    {
+     "term": "Sitzt",
+     "translation": "(ele) está sentado"
+    },
+    {
+     "term": "wie",
+     "translation": "como"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -40,6 +65,10 @@
     {
      "term": "die Adresse, die Adressen",
      "translation": "endereço"
+    },
+    {
+     "term": "können",
+     "translation": "poder"
     }
    ]
   },
@@ -64,6 +93,10 @@
     {
      "term": "die Adresse",
      "translation": "endereço"
+    },
+    {
+     "term": "können",
+     "translation": "poder"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -76,10 +109,6 @@
    "type": "words",
    "items": [
     {
-     "term": "können",
-     "translation": "poder"
-    },
-    {
      "term": "wiederholen",
      "translation": "repetir"
     },
@@ -90,6 +119,14 @@
     {
      "term": "anrufen",
      "translation": "ligar"
+    },
+    {
+     "term": "fünf",
+     "translation": "cinco"
+    },
+    {
+     "term": "neun",
+     "translation": "nove"
     }
    ]
   },
@@ -100,10 +137,6 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "können",
-     "translation": "poder"
-    },
-    {
      "term": "wiederholen",
      "translation": "repetir"
     },
@@ -114,56 +147,14 @@
     {
      "term": "anrufen",
      "translation": "ligar"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco.",
-   "example": {
-    "text": "Kannst du das wiederholen?",
-    "translation": "Você pode repetir isso?"
-   }
-  },
-  {
-   "type": "words",
-   "items": [
+    },
     {
      "term": "fünf",
      "translation": "cinco"
     },
     {
-     "term": "zwei",
-     "translation": "dois"
-    },
-    {
      "term": "neun",
      "translation": "nove"
-    },
-    {
-     "term": "kannst",
-     "translation": "(você) pode"
-    }
-   ]
-  },
-  {
-   "id": "de-w02-a5-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "fünf",
-     "translation": "cinco"
-    },
-    {
-     "term": "zwei",
-     "translation": "dois"
-    },
-    {
-     "term": "neun",
-     "translation": "nove"
-    },
-    {
-     "term": "kannst",
-     "translation": "(você) pode"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -176,8 +167,8 @@
    "type": "words",
    "items": [
     {
-     "term": "das",
-     "translation": "o, a, isso"
+     "term": "kannst",
+     "translation": "(você) pode"
     },
     {
      "term": "ruf",
@@ -198,14 +189,14 @@
    ]
   },
   {
-   "id": "de-w02-a5-m4",
+   "id": "de-w02-a5-m3",
    "type": "match",
    "skill": "reading",
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "das",
-     "translation": "o, a, isso"
+     "term": "kannst",
+     "translation": "(você) pode"
     },
     {
      "term": "ruf",
@@ -226,8 +217,8 @@
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "Ruf mich bitte an.",
-    "translation": "Me ligue, por favor."
+    "text": "Kannst du das wiederholen?",
+    "translation": "Você pode repetir isso?"
    }
   },
   {
@@ -276,25 +267,26 @@
   },
   {
    "id": "de-w02-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “poder”?",
-   "options": [
-    "wiederholen",
-    "können",
-    "bitte"
-   ],
-   "answer": 1,
    "explanation": "können = poder",
-   "why": [
-    "“wiederholen” quer dizer “repetir”.",
-    "",
-    "“bitte” quer dizer “por favor”."
-   ],
    "example": {
     "text": "Kannst du das wiederholen?",
     "translation": "Você pode repetir isso?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "können",
+   "rate": 0.8,
+   "options": [
+    "repetir",
+    "poder",
+    "por favor"
+   ],
+   "answer": 1,
+   "why": [
+    "“repetir” se diz “wiederholen”.",
+    "",
+    "“por favor” se diz “bitte”."
+   ]
   },
   {
    "id": "de-w02-a5-d",
@@ -386,6 +378,55 @@
    "translation": "ligar",
    "example": "Ruf mich bitte an.",
    "exampleTranslation": "Me ligue, por favor."
+  },
+  {
+   "id": "de-w02-a5-y1",
+   "term": "fünf",
+   "translation": "cinco",
+   "example": "Meine Nummer ist fünf, zwei, neun.",
+   "exampleTranslation": "Meu número é cinco, dois, nove."
+  },
+  {
+   "id": "de-w02-a5-y2",
+   "term": "neun",
+   "translation": "nove",
+   "example": "Meine Nummer ist fünf, zwei, neun.",
+   "exampleTranslation": "Meu número é cinco, dois, nove."
+  },
+  {
+   "id": "de-w02-a5-y3",
+   "term": "kannst",
+   "translation": "(você) pode",
+   "example": "Kannst du das wiederholen?",
+   "exampleTranslation": "Você pode repetir isso?"
+  },
+  {
+   "id": "de-w02-a5-y4",
+   "term": "ruf",
+   "translation": "ligue, chame",
+   "example": "Ruf mich bitte an.",
+   "exampleTranslation": "Me ligue, por favor."
+  },
+  {
+   "id": "de-w02-a5-y5",
+   "term": "an",
+   "translation": "(parte de anrufen)",
+   "example": "Ruf mich bitte an.",
+   "exampleTranslation": "Me ligue, por favor."
+  },
+  {
+   "id": "de-w02-a5-y6",
+   "term": "vier",
+   "translation": "quatro",
+   "example": "Fünf, zwei, neun, vier.",
+   "exampleTranslation": "Cinco, dois, nove, quatro."
+  },
+  {
+   "id": "de-w02-a5-y7",
+   "term": "klar",
+   "translation": "claro",
+   "example": "Klar! Fünf, zwei, neun, vier.",
+   "exampleTranslation": "Claro! Cinco, dois, nove, quatro."
   }
  ]
 }

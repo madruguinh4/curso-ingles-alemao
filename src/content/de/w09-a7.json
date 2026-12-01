@@ -1,0 +1,523 @@
+{
+ "id": "de-w09-a7",
+ "weekId": "de-w09",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Unsere",
+     "translation": "nossa, nossos"
+    },
+    {
+     "term": "raus",
+     "translation": "para fora"
+    },
+    {
+     "term": "Nacht",
+     "translation": "noite"
+    },
+    {
+     "term": "geh",
+     "translation": "vá"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Unsere",
+     "translation": "nossa, nossos"
+    },
+    {
+     "term": "raus",
+     "translation": "para fora"
+    },
+    {
+     "term": "Nacht",
+     "translation": "noite"
+    },
+    {
+     "term": "geh",
+     "translation": "vá"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "andere",
+     "translation": "outros, outra"
+    },
+    {
+     "term": "gefunden",
+     "translation": "encontrado"
+    },
+    {
+     "term": "verloren",
+     "translation": "perdido"
+    },
+    {
+     "term": "bleibt",
+     "translation": "(ele) fica"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "andere",
+     "translation": "outros, outra"
+    },
+    {
+     "term": "gefunden",
+     "translation": "encontrado"
+    },
+    {
+     "term": "verloren",
+     "translation": "perdido"
+    },
+    {
+     "term": "bleibt",
+     "translation": "(ele) fica"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "möglich",
+     "translation": "possível"
+    },
+    {
+     "term": "Papa",
+     "translation": "papai"
+    },
+    {
+     "term": "falsche",
+     "translation": "errado, errada"
+    },
+    {
+     "term": "gewartet",
+     "translation": "esperado"
+    },
+    {
+     "term": "eingestiegen",
+     "translation": "entrado (no trem)"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "möglich",
+     "translation": "possível"
+    },
+    {
+     "term": "Papa",
+     "translation": "papai"
+    },
+    {
+     "term": "falsche",
+     "translation": "errado, errada"
+    },
+    {
+     "term": "gewartet",
+     "translation": "esperado"
+    },
+    {
+     "term": "eingestiegen",
+     "translation": "entrado (no trem)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w09-a7-s1",
+   "explanation": "Unsere = nossa, nossos",
+   "example": {
+    "text": "Unsere Arbeit hört nie auf.",
+    "translation": "Nosso trabalho nunca acaba."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Unsere Arbeit hört nie auf.",
+   "rate": 0.95,
+   "options": [
+    "Tenho que sair daqui.",
+    "Nosso trabalho nunca acaba.",
+    "Ontem à noite cheguei tarde."
+   ],
+   "answer": 1,
+   "why": [
+    "“Tenho que sair daqui.” se diz “Ich muss hier raus.”.",
+    "",
+    "“Ontem à noite cheguei tarde.” se diz “Gestern Nacht bin ich spät angekommen.”."
+   ]
+  },
+  {
+   "id": "de-w09-a7-s2",
+   "explanation": "raus = para fora",
+   "example": {
+    "text": "Ich muss hier raus.",
+    "translation": "Tenho que sair daqui."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenho que sair daqui.”",
+   "tokens": [
+    "Ich",
+    "muss",
+    "hier",
+    "raus"
+   ],
+   "answer": "Ich muss hier raus"
+  },
+  {
+   "id": "de-w09-a7-s3",
+   "explanation": "Nacht = noite",
+   "example": {
+    "text": "Gestern Nacht bin ich spät angekommen.",
+    "translation": "Ontem à noite cheguei tarde."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Gestern ___ bin ich spät angekommen. (Ontem à noite cheguei tarde.)",
+   "answers": [
+    "Nacht"
+   ]
+  },
+  {
+   "id": "de-w09-a7-s4",
+   "explanation": "geh = vá",
+   "example": {
+    "text": "Ich geh ins Kino.",
+    "translation": "Vou ao cinema."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich geh ins Kino.",
+   "rate": 0.95,
+   "options": [
+    "Outra chance nós não teremos.",
+    "Vou ao cinema.",
+    "Tom ainda não encontrou um emprego."
+   ],
+   "answer": 1,
+   "why": [
+    "“Outra chance nós não teremos.” se diz “Eine andere Chance werden wir nicht bekommen.”.",
+    "",
+    "“Tom ainda não encontrou um emprego.” se diz “Tom hat noch keine Arbeit gefunden.”."
+   ]
+  },
+  {
+   "id": "de-w09-a7-s5",
+   "explanation": "andere = outros, outra",
+   "example": {
+    "text": "Eine andere Chance werden wir nicht bekommen.",
+    "translation": "Outra chance nós não teremos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Outra chance nós não teremos.”",
+   "tokens": [
+    "Eine",
+    "andere",
+    "Chance",
+    "werden",
+    "wir",
+    "nicht",
+    "bekommen"
+   ],
+   "answer": "Eine andere Chance werden wir nicht bekommen"
+  },
+  {
+   "id": "de-w09-a7-s6",
+   "explanation": "gefunden = encontrado",
+   "example": {
+    "text": "Tom hat noch keine Arbeit gefunden.",
+    "translation": "Tom ainda não encontrou um emprego."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom hat noch keine Arbeit ___. (Tom ainda não encontrou um emprego.)",
+   "answers": [
+    "gefunden"
+   ]
+  },
+  {
+   "id": "de-w09-a7-s7",
+   "explanation": "verloren = perdido",
+   "example": {
+    "text": "Du hast nichts verloren.",
+    "translation": "Você não perdeu nada."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du hast nichts verloren.",
+   "rate": 0.95,
+   "options": [
+    "Espero que continue assim.",
+    "Eles devem começar assim que possível.",
+    "Você não perdeu nada."
+   ],
+   "answer": 2,
+   "why": [
+    "“Espero que continue assim.” se diz “Ich hoffe, es bleibt so.”.",
+    "“Eles devem começar assim que possível.” se diz “Sie müssen so bald wie möglich anfangen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w09-a7-s8",
+   "explanation": "bleibt = (ele) fica",
+   "example": {
+    "text": "Ich hoffe, es bleibt so.",
+    "translation": "Espero que continue assim."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Espero que continue assim.”",
+   "tokens": [
+    "Ich",
+    "hoffe",
+    "es",
+    "bleibt",
+    "so"
+   ],
+   "answer": "Ich hoffe es bleibt so"
+  },
+  {
+   "id": "de-w09-a7-s9",
+   "explanation": "möglich = possível",
+   "example": {
+    "text": "Sie müssen so bald wie möglich anfangen.",
+    "translation": "Eles devem começar assim que possível."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie müssen so bald wie ___ anfangen. (Eles devem começar assim que possível.)",
+   "answers": [
+    "möglich"
+   ]
+  },
+  {
+   "id": "de-w09-a7-s10",
+   "explanation": "Papa = papai",
+   "example": {
+    "text": "Was muss ich jetzt machen, Papa?",
+    "translation": "O que devo fazer agora, pai?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Was muss ich jetzt machen, Papa?",
+   "rate": 0.95,
+   "options": [
+    "Nosso trabalho nunca acaba.",
+    "O que devo fazer agora, pai?",
+    "Tenho que sair daqui."
+   ],
+   "answer": 1,
+   "why": [
+    "“Nosso trabalho nunca acaba.” se diz “Unsere Arbeit hört nie auf.”.",
+    "",
+    "“Tenho que sair daqui.” se diz “Ich muss hier raus.”."
+   ]
+  },
+  {
+   "id": "de-w09-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Unsere Arbeit hört nie auf.",
+   "answers": [
+    "Unsere Arbeit hört nie auf."
+   ],
+   "explanation": "Nosso trabalho nunca acaba.",
+   "lang": "de",
+   "example": {
+    "text": "Unsere Arbeit hört nie auf.",
+    "translation": "Nosso trabalho nunca acaba."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Der falsche Zug",
+   "sentences": [
+    {
+     "text": "Gestern habe ich lange auf den Zug gewartet.",
+     "translation": "Ontem esperei muito pelo trem."
+    },
+    {
+     "text": "Ich war müde und habe nichts gehört.",
+     "translation": "Estava cansado e não ouvi nada."
+    },
+    {
+     "text": "Der Zug ist gekommen und ich bin eingestiegen.",
+     "translation": "O trem veio e eu entrei."
+    },
+    {
+     "text": "Nach einer Stunde war ich am Meer, weil es der falsche Zug war!",
+     "translation": "Depois de uma hora eu estava no mar, porque era o trem errado!"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que aconteceu?",
+   "options": [
+    "Perdeu o trem",
+    "Dormiu em casa",
+    "Pegou o trem errado"
+   ],
+   "answer": 2,
+   "explanation": "Pegou o trem errado.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Nach einer Stunde war ich am Meer, weil es der falsche Zug war!",
+    "translation": "Depois de uma hora eu estava no mar, porque era o trem errado!"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w09-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Unsere Arbeit hört nie auf.\nIch muss hier raus.\nGestern Nacht bin ich spät angekommen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w09-a7-v1",
+   "term": "Unsere",
+   "translation": "nossa, nossos",
+   "example": "Unsere Arbeit hört nie auf.",
+   "exampleTranslation": "Nosso trabalho nunca acaba."
+  },
+  {
+   "id": "de-w09-a7-v2",
+   "term": "raus",
+   "translation": "para fora",
+   "example": "Ich muss hier raus.",
+   "exampleTranslation": "Tenho que sair daqui."
+  },
+  {
+   "id": "de-w09-a7-v3",
+   "term": "Nacht",
+   "translation": "noite",
+   "example": "Gestern Nacht bin ich spät angekommen.",
+   "exampleTranslation": "Ontem à noite cheguei tarde."
+  },
+  {
+   "id": "de-w09-a7-v4",
+   "term": "geh",
+   "translation": "vá",
+   "example": "Ich geh ins Kino.",
+   "exampleTranslation": "Vou ao cinema."
+  },
+  {
+   "id": "de-w09-a7-v5",
+   "term": "andere",
+   "translation": "outros, outra",
+   "example": "Eine andere Chance werden wir nicht bekommen.",
+   "exampleTranslation": "Outra chance nós não teremos."
+  },
+  {
+   "id": "de-w09-a7-v6",
+   "term": "gefunden",
+   "translation": "encontrado",
+   "example": "Tom hat noch keine Arbeit gefunden.",
+   "exampleTranslation": "Tom ainda não encontrou um emprego."
+  },
+  {
+   "id": "de-w09-a7-v7",
+   "term": "verloren",
+   "translation": "perdido",
+   "example": "Du hast nichts verloren.",
+   "exampleTranslation": "Você não perdeu nada."
+  },
+  {
+   "id": "de-w09-a7-v8",
+   "term": "bleibt",
+   "translation": "(ele) fica",
+   "example": "Ich hoffe, es bleibt so.",
+   "exampleTranslation": "Espero que continue assim."
+  },
+  {
+   "id": "de-w09-a7-v9",
+   "term": "möglich",
+   "translation": "possível",
+   "example": "Sie müssen so bald wie möglich anfangen.",
+   "exampleTranslation": "Eles devem começar assim que possível."
+  },
+  {
+   "id": "de-w09-a7-v10",
+   "term": "Papa",
+   "translation": "papai",
+   "example": "Was muss ich jetzt machen, Papa?",
+   "exampleTranslation": "O que devo fazer agora, pai?"
+  },
+  {
+   "id": "de-w09-a7-x1",
+   "term": "falsche",
+   "translation": "errado, errada",
+   "example": "Nach einer Stunde war ich am Meer, weil es der falsche Zug war!",
+   "exampleTranslation": "Depois de uma hora eu estava no mar, porque era o trem errado!"
+  },
+  {
+   "id": "de-w09-a7-x2",
+   "term": "gewartet",
+   "translation": "esperado",
+   "example": "Gestern habe ich lange auf den Zug gewartet.",
+   "exampleTranslation": "Ontem esperei muito pelo trem."
+  },
+  {
+   "id": "de-w09-a7-x3",
+   "term": "eingestiegen",
+   "translation": "entrado (no trem)",
+   "example": "Der Zug ist gekommen und ich bin eingestiegen.",
+   "exampleTranslation": "O trem veio e eu entrei."
+  }
+ ],
+ "sources": [
+  "712491",
+  "797880",
+  "1289128",
+  "1055870",
+  "6175932",
+  "12454055",
+  "6171288",
+  "3383373",
+  "1032525",
+  "10155221"
+ ]
+}

@@ -18,6 +18,7 @@
 //   p speaking|writing | enunciado | modelo | item; item; item
 
 import { readFileSync, writeFileSync } from 'node:fs'
+import { extraLesson, listen, parseMore } from './build-more.mjs'
 
 const NAMES = { en: 'inglês', de: 'alemão' }
 const cut = (s, sep) => s.split(sep).map((x) => x.trim())
@@ -83,7 +84,8 @@ function choice(id, prompt, right, wrongs, explanation, whys) {
 // Primeira rodada: só reconhecer (sentido, forma ou montar com as palavras dadas).
 function exercise(id, p, i, all) {
   const explanation = p.rule
-  if (p.avoid) return choice(id, 'Qual é a melhor forma?', p.avoid.right, [p.avoid.wrong], explanation)
+  // Só áudio na última: o sentido, sem ver a frase escrita.
+  if (i === 4) return listen({ id, explanation }, p, others(all, i), rateOf(Number(id.slice(4, 6))), choice)
   if (i % 2 === 0) return choice(id, `O que quer dizer “${p.text}”?`, p.translation, others(all, i).map((x) => x.translation), explanation, others(all, i).map((x) => `“${x.translation}” se diz “${x.text}”.`))
   return { id, type: 'order', skill: 'writing', prompt: `Monte: “${p.translation}”`, tokens: tokens(p.text), answer: tokens(p.text).join(' '), explanation }
 }
@@ -93,7 +95,7 @@ const gapAnswers = (p) => [p.gap, ...(/^(I|They|We) ___/.test(p.gapped) && ['am'
 // ── Palavras: nada pode ser usado antes de ser ensinado ──────────────────────
 // Toda forma que aparece numa aula precisa já ter sido ensinada: por uma linha "w" ou pelo
 // glossário (scripts/course/glossary-*.txt). Se faltar alguma, o gerador para com erro.
-const NAMES_OK = new Set('tom ana julia leo lukas weber mark amy sam lucy emma paul reed reiter sara lena maria lima brown braun london paris rome rio bristol lisbon brazil spain canada japan china dutch são paulo bonn berlin münchen wien hamburg wolfsburg lissabon olinda minas brasilien deutschland'.split(' '))
+const NAMES_OK = new Set('mary tom ana julia leo lukas weber mark amy sam lucy emma paul reed reiter sara lena maria lima brown braun london paris rome rio bristol lisbon brazil spain canada japan china dutch são paulo bonn berlin münchen wien hamburg wolfsburg lissabon olinda minas brasilien deutschland'.split(' '))
 const forms = (s) => (s.replace(/’/g, "'").match(/\p{L}+(?:'\p{L}+)*(?:-\p{L}+)*/gu) ?? []).map((w) => w.toLowerCase())
 function glossary(lang) {
   const g = new Map()
@@ -152,12 +154,19 @@ function written(form, texts) {
 const missing = []
 const files = []
 const all = {}
+// Áudio mais rápido a cada nível.
+const rateOf = (n) => (n <= 8 ? 0.8 : n <= 14 ? 0.95 : 1.05)
+const escapeGap = (w) => new RegExp(`(?<![\\p{L}'])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}'])`, 'u')
 for (const lang of ['en', 'de']) {
   const units = parse(lang)
   const meta = []
   // Aulas já vistas, na ordem: cada aula nova começa recuperando a anterior e uma mais antiga.
   const seen = []
   const known = new Set()
+  // Palavras já ensinadas, lição a lição (só as que valem sozinhas).
+  const taught = []
+  const packs = JSON.parse(readFileSync(`scripts/course/packs-${lang}.json`, 'utf8'))
+  const more = parseMore(lang, sentences)
   const gloss = glossary(lang)
   for (const u of units) {
     const teach = plan(u, lang, known, gloss)
@@ -177,6 +186,9 @@ for (const lang of ['en', 'de']) {
       }))
       const steps = recall.slice(0, 1)
       const wordSteps = recall.slice(1).map((r) => ({ ...r, id: `${idW}-r1` }))
+      // Palavras de aulas anteriores, em distâncias crescentes (1, 3, 7 e 15 lições atrás).
+      const old = [...new Map([1, 1, 3, 7, 15].map((back, i) => taught[taught.length - back]?.[(i * 3 + k) % Math.max(1, taught[taught.length - back]?.length)]).filter(Boolean).map((w) => [w.translation, w])).values()]
+      if (old.length >= 2) wordSteps.push({ id: `${idW}-r2`, type: 'match', skill: 'reading', prompt: 'Você lembra destas? Ligue os pares.', pairs: old, explanation: 'Palavras de aulas anteriores.' })
       const texts = [...l.phrases.map((p) => p.text), ...l.lines.map((x) => x.text), l.prod.model, ...l.real.map((r) => r.text), ...unitReading.map((s) => s.text)]
       const items = [
         ...l.words.map((w) => ({ term: w.term, translation: w.translation })),
@@ -194,6 +206,7 @@ for (const lang of ['en', 'de']) {
       const sampleOf = (w) => ({ text: l.phrases[w.n].text, translation: l.phrases[w.n].translation })
       for (const i of [0, 2, 4]) {
         const opts = others(main, i)
+        if (i === 4) { wordSteps.push(listen({ id: `${idW}-k${i + 1}`, explanation: `${main[i].short} = ${main[i].translation}`, example: sampleOf(main[i]) }, { text: main[i].short, translation: main[i].translation }, opts.map((o) => ({ text: o.short, translation: o.translation })), rateOf(u.number), choice)); continue }
         wordSteps.push({ ...choice(`${idW}-k${i + 1}`, `Como se diz “${main[i].translation}”?`, main[i].short, opts.map((o) => o.short), `${main[i].short} = ${main[i].translation}`, opts.map((o) => `“${o.short}” quer dizer “${o.translation}”.`)), example: sampleOf(main[i]) })
       }
       const say = main[1]
@@ -210,7 +223,10 @@ for (const lang of ['en', 'de']) {
       }
       // Segunda rodada: produzir, fora de ordem, depois de ter visto todas.
       for (const i of [3, 0, 4]) steps.push({ ...gapOf(`${id}-f${i + 1}`, l.phrases[i]), ...extras(l.phrases[i]) })
-      const write = l.phrases[1]
+      // O erro comum, para consertar escrevendo (com duas opções, metade dos acertos seria chute).
+      const fix = l.phrases.find((p) => p.avoid)
+      if (fix) steps.push({ id: `${id}-c`, type: 'transform', skill: 'writing', prompt: fix.avoid.wrong, instruction: 'Está errado. Escreva do jeito certo.', answers: [...new Set([...variants(fix.avoid.right, lang), ...(fix.avoid.right.length > 12 ? variants(fix.text, lang) : [])])], explanation: fix.rule, ...extras(fix) })
+      const write = l.phrases.find((p, i) => i > 0 && !p.avoid) ?? l.phrases[1]
       steps.push({ id: `${id}-t`, type: 'transform', skill: 'writing', prompt: write.translation, instruction: `Escreva em ${NAMES[lang]}. Use: ${write.gap}`, answers: variants(write.text, lang), explanation: write.rule, ...extras(write) })
       const heard = l.real[0] ?? l.phrases[2]
       steps.push({ id: `${id}-d`, type: 'dictation', skill: 'listening', text: heard.text, answers: variants(heard.text, lang), explanation: heard.translation, lang, example: { text: heard.text, translation: heard.translation } })
@@ -220,13 +236,19 @@ for (const lang of ['en', 'de']) {
       for (const s of [...steps, ...wordSteps]) {
         const g = s.id?.match(/-g(\d)$/)
         if (g) Object.assign(s, extras(l.phrases[g[1] - 1]))
-        if (/-r\d$/.test(s.id ?? '')) s.example = recallOf(s)
+        if (/-r\d$/.test(s.id ?? '') && s.type === 'order') s.example = recallOf(s)
       }
       const vocabulary = l.words.map((w, i) => {
         const ex = l.phrases[w.n]
         const noun = lang === 'de' && w.term.match(/^(der|die|das) (\S+?)(?:, (die .+))?$/)
         const base = { id: `${idW}-v${i + 1}`, term: noun ? noun[2] : w.term, translation: w.translation, example: ex.text, exampleTranslation: ex.translation }
         return noun ? { ...base, noun: true, article: noun[1], plural: noun[3] ?? 'sem plural' } : base
+      })
+      // As demais palavras novas também viram cartão, com a frase da aula em que aparecem.
+      const spots = [...l.phrases, ...l.real, ...l.lines]
+      teach[k].items.forEach((x, i) => {
+        const s = spots.find((r) => forms(r.text).includes(x.form))
+        if (s) vocabulary.push({ id: `${idW}-y${i + 1}`, term: written(x.form, texts), translation: x.translation, example: s.text, exampleTranslation: s.translation })
       })
       // Palavras do texto também vão para a revisão, com a frase do texto de exemplo.
       teach[k].reading.forEach((x, i) => {
@@ -241,10 +263,35 @@ for (const lang of ['en', 'de']) {
       }
       for (const x of [outW, out]) files.push([`src/content/${lang}/${x.id.slice(3)}.json`, JSON.stringify(x, null, 1) + '\n'])
       seen.push(l.phrases)
+      taught.push(items.filter((x) => forms(x.term.split(', die ')[0].replace(/^(der|die|das) /, '')).length === 1).map((x) => ({ term: x.term.split(', die ')[0], translation: x.translation })))
+    })
+    // Aulas extras: vocabulário com frases reais, leitura (A1) e conversa.
+    const weekId = `${lang}-w${String(u.number).padStart(2, '0')}`
+    const pack = (packs[u.number - 1] ?? []).filter((w) => !known.has(w.term.toLowerCase()) || true)
+    const m = more.get(u.number) ?? {}
+    // Até 10 palavras por aula; a leitura vai na primeira e a conversa na segunda.
+    const count = Math.max(1, Math.ceil(pack.length / 10))
+    const extrasOf = [m.reading && { reading: m.reading, question: m.question }, m.chat && { chat: m.chat }]
+    if (count === 1 && (m.reading || m.chat)) extrasOf[0] = { ...extrasOf[0], ...extrasOf[1] }
+    Array.from({ length: count }, (_, i) => [pack.slice(Math.floor((i * pack.length) / count), Math.floor(((i + 1) * pack.length) / count)), extrasOf[i]]).forEach(([words, extra], i) => {
+      if (words.length < 4 && !extra) return
+      words.forEach((w) => known.add(w.term.toLowerCase()))
+      const needed = extra ? [...(extra.reading ? [extra.reading.title, ...extra.reading.sentences.map((s) => s.text)] : []), ...(extra.chat ? [extra.chat.line.text, ...extra.chat.options.flatMap((o) => [o.ok ? o.text : '', o.reply.text])] : [])].flatMap(forms) : []
+      const spots = extra ? [...(extra.reading?.sentences ?? []), ...(extra.chat ? [extra.chat.line, ...extra.chat.options, ...extra.chat.options.map((o) => o.reply)] : [])].map((x) => x.text) : []
+      const newForms = []
+      for (const f of new Set(needed)) {
+        if (known.has(f) || NAMES_OK.has(f) || f === 'anas' || f === "ana's") continue
+        if (!gloss.has(f)) { missing.push(`${lang} U${u.number} extra: ${f}`); continue }
+        known.add(f)
+        newForms.push({ term: written(f, spots), translation: gloss.get(f) })
+      }
+      const x = extraLesson({ id: `${weekId}-a${7 + i}`, weekId, lang, words, more: extra, title: i === 0 ? 'Mais palavras, frases reais' : extra?.chat ? 'Mais palavras e conversa' : `Mais palavras, frases reais ${i + 1}`, tools: { choice, groups, tokens, forms, escapeGap }, rate: rateOf(u.number), newForms })
+      taught.push(words.map((w) => ({ term: w.term, translation: w.translation })))
+      files.push([`src/content/${lang}/${x.id.slice(3)}.json`, JSON.stringify(x, null, 1) + '\n'])
     })
   }
   all[lang] = meta
-  console.log(lang, units.length, 'unidades,', seen.length * 2, 'aulas')
+  console.log(lang, units.length, 'unidades')
 }
 if (missing.length) { console.error(`${missing.length} palavra(s) usadas sem serem ensinadas (inclua em "w" ou no glossário):\n${missing.join('\n')}`); process.exit(1) }
 // Só grava se estiver tudo certo.

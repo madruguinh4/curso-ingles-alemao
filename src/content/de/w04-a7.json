@@ -1,0 +1,572 @@
+{
+ "id": "de-w04-a7",
+ "weekId": "de-w04",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "einfach",
+     "translation": "simples"
+    },
+    {
+     "term": "Leben",
+     "translation": "viver"
+    },
+    {
+     "term": "Nun",
+     "translation": "agora, então"
+    },
+    {
+     "term": "Musst",
+     "translation": "(você) tem que"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "einfach",
+     "translation": "simples"
+    },
+    {
+     "term": "Leben",
+     "translation": "viver"
+    },
+    {
+     "term": "Nun",
+     "translation": "agora, então"
+    },
+    {
+     "term": "Musst",
+     "translation": "(você) tem que"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "selbst",
+     "translation": "mesmo, próprio"
+    },
+    {
+     "term": "gehört",
+     "translation": "pertence, ouvido"
+    },
+    {
+     "term": "Sag",
+     "translation": "diga"
+    },
+    {
+     "term": "meinem",
+     "translation": "meu (depois de mit, in)"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "selbst",
+     "translation": "mesmo, próprio"
+    },
+    {
+     "term": "gehört",
+     "translation": "pertence, ouvido"
+    },
+    {
+     "term": "Sag",
+     "translation": "diga"
+    },
+    {
+     "term": "meinem",
+     "translation": "meu (depois de mit, in)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "gar",
+     "translation": "(gar nicht) de jeito nenhum"
+    },
+    {
+     "term": "Fall",
+     "translation": "caso"
+    },
+    {
+     "term": "tag",
+     "translation": "dia"
+    },
+    {
+     "term": "steht",
+     "translation": "está (em pé), fica"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gar",
+     "translation": "(gar nicht) de jeito nenhum"
+    },
+    {
+     "term": "Fall",
+     "translation": "caso"
+    },
+    {
+     "term": "tag",
+     "translation": "dia"
+    },
+    {
+     "term": "steht",
+     "translation": "está (em pé), fica"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "frühstückt",
+     "translation": "(ele) toma café da manhã"
+    },
+    {
+     "term": "fährt",
+     "translation": "(ele) vai, parte"
+    },
+    {
+     "term": "trinkt",
+     "translation": "(ele) bebe"
+    },
+    {
+     "term": "kocht",
+     "translation": "(ele) cozinha"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a7-m4",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "frühstückt",
+     "translation": "(ele) toma café da manhã"
+    },
+    {
+     "term": "fährt",
+     "translation": "(ele) vai, parte"
+    },
+    {
+     "term": "trinkt",
+     "translation": "(ele) bebe"
+    },
+    {
+     "term": "kocht",
+     "translation": "(ele) cozinha"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w04-a7-s1",
+   "explanation": "einfach = simples",
+   "example": {
+    "text": "Ich mag Fußball einfach nicht.",
+    "translation": "Eu simplesmente não gosto de futebol."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich mag Fußball einfach nicht.",
+   "rate": 0.8,
+   "options": [
+    "Ambos estão vivos.",
+    "No momento, estou só; podemos conversar.",
+    "Eu simplesmente não gosto de futebol."
+   ],
+   "answer": 2,
+   "why": [
+    "“Ambos estão vivos.” se diz “Beide sind am Leben.”.",
+    "“No momento, estou só; podemos conversar.” se diz “Nun bin ich alleine; wir können reden.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w04-a7-s2",
+   "explanation": "Leben = viver",
+   "example": {
+    "text": "Beide sind am Leben.",
+    "translation": "Ambos estão vivos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ambos estão vivos.”",
+   "tokens": [
+    "Beide",
+    "sind",
+    "am",
+    "Leben"
+   ],
+   "answer": "Beide sind am Leben"
+  },
+  {
+   "id": "de-w04-a7-s3",
+   "explanation": "Nun = agora, então",
+   "example": {
+    "text": "Nun bin ich alleine; wir können reden.",
+    "translation": "No momento, estou só; podemos conversar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ bin ich alleine; wir können reden. (No momento, estou só; podemos conversar.)",
+   "answers": [
+    "Nun"
+   ]
+  },
+  {
+   "id": "de-w04-a7-s4",
+   "explanation": "Musst = (você) tem que",
+   "example": {
+    "text": "Musst du jetzt gehen?",
+    "translation": "Você precisa ir agora?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Musst du jetzt gehen?",
+   "rate": 0.8,
+   "options": [
+    "Você precisa ir agora?",
+    "Eu consigo fazer sozinho!",
+    "O que você ouviu?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu consigo fazer sozinho!” se diz “Ich kann es selbst machen!”.",
+    "“O que você ouviu?” se diz “Was hast du gehört?”."
+   ]
+  },
+  {
+   "id": "de-w04-a7-s5",
+   "explanation": "selbst = mesmo, próprio",
+   "example": {
+    "text": "Ich kann es selbst machen!",
+    "translation": "Eu consigo fazer sozinho!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu consigo fazer sozinho!”",
+   "tokens": [
+    "Ich",
+    "kann",
+    "es",
+    "selbst",
+    "machen"
+   ],
+   "answer": "Ich kann es selbst machen"
+  },
+  {
+   "id": "de-w04-a7-s6",
+   "explanation": "gehört = pertence, ouvido",
+   "example": {
+    "text": "Was hast du gehört?",
+    "translation": "O que você ouviu?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Was hast du ___? (O que você ouviu?)",
+   "answers": [
+    "gehört"
+   ]
+  },
+  {
+   "id": "de-w04-a7-s7",
+   "explanation": "Sag = diga",
+   "example": {
+    "text": "Sag es mir.",
+    "translation": "Diga-me."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sag es mir.",
+   "rate": 0.8,
+   "options": [
+    "Diga-me.",
+    "Esse é de meu irmão.",
+    "Ele não vem quase nunca."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Esse é de meu irmão.” se diz “Es gehört meinem Bruder.”.",
+    "“Ele não vem quase nunca.” se diz “Er kommt fast gar nicht.”."
+   ]
+  },
+  {
+   "id": "de-w04-a7-s8",
+   "explanation": "meinem = meu (depois de mit, in)",
+   "example": {
+    "text": "Es gehört meinem Bruder.",
+    "translation": "Esse é de meu irmão."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esse é de meu irmão.”",
+   "tokens": [
+    "Es",
+    "gehört",
+    "meinem",
+    "Bruder"
+   ],
+   "answer": "Es gehört meinem Bruder"
+  },
+  {
+   "id": "de-w04-a7-s9",
+   "explanation": "gar = (gar nicht) de jeito nenhum",
+   "example": {
+    "text": "Er kommt fast gar nicht.",
+    "translation": "Ele não vem quase nunca."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er kommt fast ___ nicht. (Ele não vem quase nunca.)",
+   "answers": [
+    "gar"
+   ]
+  },
+  {
+   "id": "de-w04-a7-s10",
+   "explanation": "Fall = caso",
+   "example": {
+    "text": "Nein, auf keinen Fall.",
+    "translation": "Não, de jeito nenhum."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Nein, auf keinen Fall.",
+   "rate": 0.8,
+   "options": [
+    "Eu simplesmente não gosto de futebol.",
+    "Ambos estão vivos.",
+    "Não, de jeito nenhum."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu simplesmente não gosto de futebol.” se diz “Ich mag Fußball einfach nicht.”.",
+    "“Ambos estão vivos.” se diz “Beide sind am Leben.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w04-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich mag Fußball einfach nicht.",
+   "answers": [
+    "Ich mag Fußball einfach nicht."
+   ],
+   "explanation": "Eu simplesmente não gosto de futebol.",
+   "lang": "de",
+   "example": {
+    "text": "Ich mag Fußball einfach nicht.",
+    "translation": "Eu simplesmente não gosto de futebol."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Anas Tag",
+   "sentences": [
+    {
+     "text": "Ana steht um sechs auf.",
+     "translation": "Ana se levanta às seis."
+    },
+    {
+     "text": "Sie frühstückt um sieben und fährt mit dem Bus.",
+     "translation": "Ela toma café da manhã às sete e vai de ônibus."
+    },
+    {
+     "text": "Sie trinkt immer Tee.",
+     "translation": "Ela sempre toma chá."
+    },
+    {
+     "text": "Am Sonntag kocht sie mit Tom.",
+     "translation": "No domingo ela cozinha com o Tom."
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Ana faz no domingo?",
+   "options": [
+    "Trabalha",
+    "Toma o ônibus",
+    "Cozinha com o Tom"
+   ],
+   "answer": 2,
+   "explanation": "Cozinha com o Tom.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Am Sonntag kocht sie mit Tom.",
+    "translation": "No domingo ela cozinha com o Tom."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w04-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich mag Fußball einfach nicht.\nBeide sind am Leben.\nNun bin ich alleine; wir können reden.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w04-a7-v1",
+   "term": "einfach",
+   "translation": "simples",
+   "example": "Ich mag Fußball einfach nicht.",
+   "exampleTranslation": "Eu simplesmente não gosto de futebol."
+  },
+  {
+   "id": "de-w04-a7-v2",
+   "term": "Leben",
+   "translation": "viver",
+   "example": "Beide sind am Leben.",
+   "exampleTranslation": "Ambos estão vivos."
+  },
+  {
+   "id": "de-w04-a7-v3",
+   "term": "Nun",
+   "translation": "agora, então",
+   "example": "Nun bin ich alleine; wir können reden.",
+   "exampleTranslation": "No momento, estou só; podemos conversar."
+  },
+  {
+   "id": "de-w04-a7-v4",
+   "term": "Musst",
+   "translation": "(você) tem que",
+   "example": "Musst du jetzt gehen?",
+   "exampleTranslation": "Você precisa ir agora?"
+  },
+  {
+   "id": "de-w04-a7-v5",
+   "term": "selbst",
+   "translation": "mesmo, próprio",
+   "example": "Ich kann es selbst machen!",
+   "exampleTranslation": "Eu consigo fazer sozinho!"
+  },
+  {
+   "id": "de-w04-a7-v6",
+   "term": "gehört",
+   "translation": "pertence, ouvido",
+   "example": "Was hast du gehört?",
+   "exampleTranslation": "O que você ouviu?"
+  },
+  {
+   "id": "de-w04-a7-v7",
+   "term": "Sag",
+   "translation": "diga",
+   "example": "Sag es mir.",
+   "exampleTranslation": "Diga-me."
+  },
+  {
+   "id": "de-w04-a7-v8",
+   "term": "meinem",
+   "translation": "meu (depois de mit, in)",
+   "example": "Es gehört meinem Bruder.",
+   "exampleTranslation": "Esse é de meu irmão."
+  },
+  {
+   "id": "de-w04-a7-v9",
+   "term": "gar",
+   "translation": "(gar nicht) de jeito nenhum",
+   "example": "Er kommt fast gar nicht.",
+   "exampleTranslation": "Ele não vem quase nunca."
+  },
+  {
+   "id": "de-w04-a7-v10",
+   "term": "Fall",
+   "translation": "caso",
+   "example": "Nein, auf keinen Fall.",
+   "exampleTranslation": "Não, de jeito nenhum."
+  },
+  {
+   "id": "de-w04-a7-x2",
+   "term": "steht",
+   "translation": "está (em pé), fica",
+   "example": "Ana steht um sechs auf.",
+   "exampleTranslation": "Ana se levanta às seis."
+  },
+  {
+   "id": "de-w04-a7-x3",
+   "term": "frühstückt",
+   "translation": "(ele) toma café da manhã",
+   "example": "Sie frühstückt um sieben und fährt mit dem Bus.",
+   "exampleTranslation": "Ela toma café da manhã às sete e vai de ônibus."
+  },
+  {
+   "id": "de-w04-a7-x4",
+   "term": "fährt",
+   "translation": "(ele) vai, parte",
+   "example": "Sie frühstückt um sieben und fährt mit dem Bus.",
+   "exampleTranslation": "Ela toma café da manhã às sete e vai de ônibus."
+  },
+  {
+   "id": "de-w04-a7-x5",
+   "term": "trinkt",
+   "translation": "(ele) bebe",
+   "example": "Sie trinkt immer Tee.",
+   "exampleTranslation": "Ela sempre toma chá."
+  },
+  {
+   "id": "de-w04-a7-x6",
+   "term": "kocht",
+   "translation": "(ele) cozinha",
+   "example": "Am Sonntag kocht sie mit Tom.",
+   "exampleTranslation": "No domingo ela cozinha com o Tom."
+  }
+ ],
+ "sources": [
+  "3776432",
+  "353654",
+  "10272213",
+  "2062025",
+  "423258",
+  "6013774",
+  "625795",
+  "338534",
+  "1606399",
+  "8537772"
+ ]
+}

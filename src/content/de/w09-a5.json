@@ -23,6 +23,35 @@
    }
   },
   {
+   "id": "de-w09-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "warten",
+     "translation": "esperar"
+    },
+    {
+     "term": "das Kind",
+     "translation": "criança"
+    },
+    {
+     "term": "Grund",
+     "translation": "motivo"
+    },
+    {
+     "term": "gegessen",
+     "translation": "comido"
+    },
+    {
+     "term": "der Schuh",
+     "translation": "sapato"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -90,10 +119,6 @@
     {
      "term": "muss",
      "translation": "(eu, ele) tem que"
-    },
-    {
-     "term": "regnet",
-     "translation": "chove"
     }
    ]
   },
@@ -118,10 +143,6 @@
     {
      "term": "muss",
      "translation": "(eu, ele) tem que"
-    },
-    {
-     "term": "regnet",
-     "translation": "chove"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -134,20 +155,16 @@
    "type": "words",
    "items": [
     {
+     "term": "regnet",
+     "translation": "chove"
+    },
+    {
      "term": "den",
      "translation": "o (palavra der, depois do verbo)"
     },
     {
-     "term": "lernst",
-     "translation": "(você) aprende"
-    },
-    {
      "term": "ins",
      "translation": "para o"
-    },
-    {
-     "term": "aber",
-     "translation": "mas"
     },
     {
      "term": "gelesen",
@@ -162,20 +179,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "regnet",
+     "translation": "chove"
+    },
+    {
      "term": "den",
      "translation": "o (palavra der, depois do verbo)"
     },
     {
-     "term": "lernst",
-     "translation": "(você) aprende"
-    },
-    {
      "term": "ins",
      "translation": "para o"
-    },
-    {
-     "term": "aber",
-     "translation": "mas"
     },
     {
      "term": "gelesen",
@@ -234,25 +247,26 @@
   },
   {
    "id": "de-w09-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “por isso”?",
-   "options": [
-    "warum",
-    "weil",
-    "deshalb"
-   ],
-   "answer": 2,
    "explanation": "deshalb = por isso",
-   "why": [
-    "“warum” quer dizer “por que”.",
-    "“weil” quer dizer “porque”.",
-    ""
-   ],
    "example": {
     "text": "Es regnet, deshalb nehme ich den Bus.",
     "translation": "Está chovendo, por isso pego o ônibus."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "deshalb",
+   "rate": 0.95,
+   "options": [
+    "por que",
+    "porque",
+    "por isso"
+   ],
+   "answer": 2,
+   "why": [
+    "“por que” se diz “warum”.",
+    "“porque” se diz “weil”.",
+    ""
+   ]
   },
   {
    "id": "de-w09-a5-d",
@@ -330,6 +344,34 @@
    "exampleTranslation": "Por que você aprende alemão?"
   },
   {
+   "id": "de-w09-a5-y1",
+   "term": "bleibe",
+   "translation": "(eu) fico",
+   "example": "Ich bleibe hier, weil ich müde bin.",
+   "exampleTranslation": "Fico aqui porque estou cansado."
+  },
+  {
+   "id": "de-w09-a5-y2",
+   "term": "muss",
+   "translation": "(eu, ele) tem que",
+   "example": "Er kommt nicht, weil er arbeiten muss.",
+   "exampleTranslation": "Ele não vem porque tem que trabalhar."
+  },
+  {
+   "id": "de-w09-a5-y3",
+   "term": "regnet",
+   "translation": "chove",
+   "example": "Es regnet, deshalb nehme ich den Bus.",
+   "exampleTranslation": "Está chovendo, por isso pego o ônibus."
+  },
+  {
+   "id": "de-w09-a5-y4",
+   "term": "den",
+   "translation": "o (palavra der, depois do verbo)",
+   "example": "Es regnet, deshalb nehme ich den Bus.",
+   "exampleTranslation": "Está chovendo, por isso pego o ônibus."
+  },
+  {
    "id": "de-w09-a5-x1",
    "term": "ins",
    "translation": "para o",
@@ -338,13 +380,6 @@
   },
   {
    "id": "de-w09-a5-x2",
-   "term": "aber",
-   "translation": "mas",
-   "example": "Am Abend wollte ich ins Kino gehen, aber ich war zu müde.",
-   "exampleTranslation": "À noite eu queria ir ao cinema, mas estava cansado demais."
-  },
-  {
-   "id": "de-w09-a5-x3",
    "term": "gelesen",
    "translation": "lido",
    "example": "Deshalb bin ich zu Hause geblieben und habe ein Buch gelesen.",

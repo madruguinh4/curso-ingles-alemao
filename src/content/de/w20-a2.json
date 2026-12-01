@@ -98,13 +98,19 @@
    "id": "de-w20-a2-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Ich würde mich über eine Antwort freuen.”?",
    "options": [
-    "Ich würde mich über eine Antwort freuen",
-    "Ich würde mich für eine Antwort freuen"
+    "Eu ficaria feliz com uma resposta.",
+    "Em anexo segue meu currículo.",
+    "Atenciosamente"
    ],
    "answer": 0,
    "explanation": "Freuen über. Formal: würde.",
+   "why": [
+    "",
+    "“Em anexo segue meu currículo.” se diz “Im Anhang finden Sie meinen Lebenslauf.”.",
+    "“Atenciosamente” se diz “Mit freundlichen Grüßen”."
+   ],
    "example": {
     "text": "Ich würde mich über eine Antwort freuen.",
     "translation": "Eu ficaria feliz com uma resposta."
@@ -144,16 +150,17 @@
   },
   {
    "id": "de-w20-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Mit freundlichen Grüßen”?",
+   "explanation": "Fecha todo e-mail formal, sem vírgula depois.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mit freundlichen Grüßen",
+   "rate": 1.05,
    "options": [
     "Prezada Sra. Braun,",
     "Atenciosamente",
     "Tenho interesse na vaga."
    ],
    "answer": 1,
-   "explanation": "Fecha todo e-mail formal, sem vírgula depois.",
    "why": [
     "“Prezada Sra. Braun,” se diz “Sehr geehrte Frau Braun,”.",
     "",
@@ -216,6 +223,22 @@
    "more": {
     "text": "Mit freundlichen Grüßen.",
     "translation": "Com \"Mit freundlichen Grüßen\"."
+   }
+  },
+  {
+   "id": "de-w20-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich würde mich für eine Antwort freuen",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Ich würde mich über eine Antwort freuen",
+    "Ich würde mich über eine Antwort freuen."
+   ],
+   "explanation": "Freuen über. Formal: würde.",
+   "example": {
+    "text": "Ich würde mich über eine Antwort freuen.",
+    "translation": "Eu ficaria feliz com uma resposta."
    }
   },
   {

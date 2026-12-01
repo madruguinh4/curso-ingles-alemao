@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w12-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "liegen",
+     "translation": "estar (deitado)"
+    },
+    {
+     "term": "leg",
+     "translation": "ponha"
+    },
+    {
+     "term": "denken",
+     "translation": "pensar"
+    },
+    {
+     "term": "Pflanze",
+     "translation": "planta"
+    },
+    {
+     "term": "Frau",
+     "translation": "senhora, mulher"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -186,25 +215,26 @@
   },
   {
    "id": "de-w12-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “pacote”?",
-   "options": [
-    "von",
-    "das Paket",
-    "mit"
-   ],
-   "answer": 1,
    "explanation": "das Paket = pacote",
-   "why": [
-    "“von” quer dizer “de”.",
-    "",
-    "“mit” quer dizer “com, de (transporte)”."
-   ],
    "example": {
     "text": "Das Paket ist von meiner Schwester.",
     "translation": "O pacote é da minha irmã."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "das Paket",
+   "rate": 0.95,
+   "options": [
+    "de",
+    "pacote",
+    "com, de (transporte)"
+   ],
+   "answer": 1,
+   "why": [
+    "“de” se diz “von”.",
+    "",
+    "“com, de (transporte)” se diz “mit”."
+   ]
   },
   {
    "id": "de-w12-a5-d",
@@ -282,6 +312,13 @@
    "translation": "de",
    "example": "Das Paket ist von meiner Schwester.",
    "exampleTranslation": "O pacote é da minha irmã."
+  },
+  {
+   "id": "de-w12-a5-y1",
+   "term": "ihren",
+   "translation": "dela, deles",
+   "example": "Sie wohnt bei ihren Eltern.",
+   "exampleTranslation": "Ela mora com os pais."
   },
   {
    "id": "de-w12-a5-x1",

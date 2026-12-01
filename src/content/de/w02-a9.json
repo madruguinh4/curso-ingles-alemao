@@ -1,0 +1,414 @@
+{
+ "id": "de-w02-a9",
+ "weekId": "de-w02",
+ "language": "de",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wach",
+     "translation": "acordado"
+    },
+    {
+     "term": "arm",
+     "translation": "pobre, braço"
+    },
+    {
+     "term": "zuhause",
+     "translation": "em casa"
+    },
+    {
+     "term": "London",
+     "translation": "Londres"
+    },
+    {
+     "term": "verzeihen",
+     "translation": "perdoar"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wach",
+     "translation": "acordado"
+    },
+    {
+     "term": "arm",
+     "translation": "pobre, braço"
+    },
+    {
+     "term": "zuhause",
+     "translation": "em casa"
+    },
+    {
+     "term": "London",
+     "translation": "Londres"
+    },
+    {
+     "term": "verzeihen",
+     "translation": "perdoar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "zufrieden",
+     "translation": "satisfeito"
+    },
+    {
+     "term": "nachts",
+     "translation": "de noite"
+    },
+    {
+     "term": "schläft",
+     "translation": "(ele) dorme"
+    },
+    {
+     "term": "Tiere",
+     "translation": "animais"
+    },
+    {
+     "term": "gerade",
+     "translation": "agora mesmo"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "zufrieden",
+     "translation": "satisfeito"
+    },
+    {
+     "term": "nachts",
+     "translation": "de noite"
+    },
+    {
+     "term": "schläft",
+     "translation": "(ele) dorme"
+    },
+    {
+     "term": "Tiere",
+     "translation": "animais"
+    },
+    {
+     "term": "gerade",
+     "translation": "agora mesmo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w02-a9-s1",
+   "explanation": "wach = acordado",
+   "example": {
+    "text": "Ich bin wach.",
+    "translation": "Estou acordado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin wach.",
+   "rate": 0.8,
+   "options": [
+    "Sou pobre.",
+    "Queira ligar para casa, senhor!",
+    "Estou acordado."
+   ],
+   "answer": 2,
+   "why": [
+    "“Sou pobre.” se diz “Ich bin arm.”.",
+    "“Queira ligar para casa, senhor!” se diz “Rufen Sie zuhause an!”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w02-a9-s2",
+   "explanation": "arm = pobre, braço",
+   "example": {
+    "text": "Ich bin arm.",
+    "translation": "Sou pobre."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sou pobre.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "arm"
+   ],
+   "answer": "Ich bin arm"
+  },
+  {
+   "id": "de-w02-a9-s3",
+   "explanation": "zuhause = em casa",
+   "example": {
+    "text": "Rufen Sie zuhause an!",
+    "translation": "Queira ligar para casa, senhor!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Rufen Sie ___ an! (Queira ligar para casa, senhor!)",
+   "answers": [
+    "zuhause"
+   ]
+  },
+  {
+   "id": "de-w02-a9-s4",
+   "explanation": "London = Londres",
+   "example": {
+    "text": "Ich bin in London.",
+    "translation": "Estou em Londres."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin in London.",
+   "rate": 0.8,
+   "options": [
+    "Estou em Londres.",
+    "Você pode me perdoar?",
+    "Estou satisfeito."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você pode me perdoar?” se diz “Kannst du mir verzeihen?”.",
+    "“Estou satisfeito.” se diz “Ich bin zufrieden.”."
+   ]
+  },
+  {
+   "id": "de-w02-a9-s5",
+   "explanation": "verzeihen = perdoar",
+   "example": {
+    "text": "Kannst du mir verzeihen?",
+    "translation": "Você pode me perdoar?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode me perdoar?”",
+   "tokens": [
+    "Kannst",
+    "du",
+    "mir",
+    "verzeihen"
+   ],
+   "answer": "Kannst du mir verzeihen"
+  },
+  {
+   "id": "de-w02-a9-s6",
+   "explanation": "zufrieden = satisfeito",
+   "example": {
+    "text": "Ich bin zufrieden.",
+    "translation": "Estou satisfeito."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich bin ___. (Estou satisfeito.)",
+   "answers": [
+    "zufrieden"
+   ]
+  },
+  {
+   "id": "de-w02-a9-s7",
+   "explanation": "nachts = de noite",
+   "example": {
+    "text": "Ich arbeite nachts.",
+    "translation": "Trabalho de noite."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich arbeite nachts.",
+   "rate": 0.8,
+   "options": [
+    "Trabalho de noite.",
+    "Ele gosta de dormir.",
+    "Humanos são animais."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ele gosta de dormir.” se diz “Er schläft gerne.”.",
+    "“Humanos são animais.” se diz “Menschen sind Tiere.”."
+   ]
+  },
+  {
+   "id": "de-w02-a9-s8",
+   "explanation": "schläft = (ele) dorme",
+   "example": {
+    "text": "Er schläft gerne.",
+    "translation": "Ele gosta de dormir."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele gosta de dormir.”",
+   "tokens": [
+    "Er",
+    "schläft",
+    "gerne"
+   ],
+   "answer": "Er schläft gerne"
+  },
+  {
+   "id": "de-w02-a9-s9",
+   "explanation": "Tiere = animais",
+   "example": {
+    "text": "Menschen sind Tiere.",
+    "translation": "Humanos são animais."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Menschen sind ___. (Humanos são animais.)",
+   "answers": [
+    "Tiere"
+   ]
+  },
+  {
+   "id": "de-w02-a9-s10",
+   "explanation": "gerade = agora mesmo",
+   "example": {
+    "text": "Ich arbeite gerade.",
+    "translation": "Estou trabalhando agora."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich arbeite gerade.",
+   "rate": 0.8,
+   "options": [
+    "Estou acordado.",
+    "Estou trabalhando agora.",
+    "Sou pobre."
+   ],
+   "answer": 1,
+   "why": [
+    "“Estou acordado.” se diz “Ich bin wach.”.",
+    "",
+    "“Sou pobre.” se diz “Ich bin arm.”."
+   ]
+  },
+  {
+   "id": "de-w02-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich bin wach.",
+   "answers": [
+    "Ich bin wach."
+   ],
+   "explanation": "Estou acordado.",
+   "lang": "de",
+   "example": {
+    "text": "Ich bin wach.",
+    "translation": "Estou acordado."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w02-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich bin wach.\nIch bin arm.\nRufen Sie zuhause an!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w02-a9-v1",
+   "term": "wach",
+   "translation": "acordado",
+   "example": "Ich bin wach.",
+   "exampleTranslation": "Estou acordado."
+  },
+  {
+   "id": "de-w02-a9-v2",
+   "term": "arm",
+   "translation": "pobre, braço",
+   "example": "Ich bin arm.",
+   "exampleTranslation": "Sou pobre."
+  },
+  {
+   "id": "de-w02-a9-v3",
+   "term": "zuhause",
+   "translation": "em casa",
+   "example": "Rufen Sie zuhause an!",
+   "exampleTranslation": "Queira ligar para casa, senhor!"
+  },
+  {
+   "id": "de-w02-a9-v4",
+   "term": "London",
+   "translation": "Londres",
+   "example": "Ich bin in London.",
+   "exampleTranslation": "Estou em Londres."
+  },
+  {
+   "id": "de-w02-a9-v5",
+   "term": "verzeihen",
+   "translation": "perdoar",
+   "example": "Kannst du mir verzeihen?",
+   "exampleTranslation": "Você pode me perdoar?"
+  },
+  {
+   "id": "de-w02-a9-v6",
+   "term": "zufrieden",
+   "translation": "satisfeito",
+   "example": "Ich bin zufrieden.",
+   "exampleTranslation": "Estou satisfeito."
+  },
+  {
+   "id": "de-w02-a9-v7",
+   "term": "nachts",
+   "translation": "de noite",
+   "example": "Ich arbeite nachts.",
+   "exampleTranslation": "Trabalho de noite."
+  },
+  {
+   "id": "de-w02-a9-v8",
+   "term": "schläft",
+   "translation": "(ele) dorme",
+   "example": "Er schläft gerne.",
+   "exampleTranslation": "Ele gosta de dormir."
+  },
+  {
+   "id": "de-w02-a9-v9",
+   "term": "Tiere",
+   "translation": "animais",
+   "example": "Menschen sind Tiere.",
+   "exampleTranslation": "Humanos são animais."
+  },
+  {
+   "id": "de-w02-a9-v10",
+   "term": "gerade",
+   "translation": "agora mesmo",
+   "example": "Ich arbeite gerade.",
+   "exampleTranslation": "Estou trabalhando agora."
+  }
+ ],
+ "sources": [
+  "1313714",
+  "435635",
+  "1958630",
+  "632958",
+  "737330",
+  "924669",
+  "1341582",
+  "1678703",
+  "10357203",
+  "9735239"
+ ]
+}

@@ -8,7 +8,7 @@ const raw = import.meta.glob('../content/{en,de}/*.json', { eager: true, import:
 
 export const LESSONS: Lesson[] = Object.entries(raw)
   .map(([file, json]) => validateLesson(json, file.replace('../content/', '')))
-  .sort((a, b) => a.id.localeCompare(b.id))
+  .sort((a, b) => a.id.localeCompare(b.id, 'en', { numeric: true }))
 
 const lessonById = new Map(LESSONS.map((l) => [l.id, l]))
 const weekById = new Map(CURRICULUM.map((w) => [w.id, w]))

@@ -23,6 +23,35 @@
    }
   },
   {
+   "id": "en-w09-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bought",
+     "translation": "comprou (passado de buy)"
+    },
+    {
+     "term": "met",
+     "translation": "conheceu (passado de meet)"
+    },
+    {
+     "term": "slow",
+     "translation": "lento"
+    },
+    {
+     "term": "beach",
+     "translation": "praia"
+    },
+    {
+     "term": "shirt",
+     "translation": "camisa"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -272,25 +301,26 @@
   },
   {
    "id": "en-w09-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “quando”?",
-   "options": [
-    "when",
-    "listen",
-    "cook"
-   ],
-   "answer": 0,
    "explanation": "when = quando",
-   "why": [
-    "",
-    "“listen” quer dizer “ouvir, escutar”.",
-    "“cook” quer dizer “cozinhar”."
-   ],
    "example": {
     "text": "It was raining when I left.",
     "translation": "Estava chovendo quando eu saí."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "when",
+   "rate": 0.95,
+   "options": [
+    "quando",
+    "ouvir, escutar",
+    "cozinhar"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“ouvir, escutar” se diz “listen”.",
+    "“cozinhar” se diz “cook”."
+   ]
   },
   {
    "id": "en-w09-a3-d",
@@ -362,6 +392,48 @@
    "translation": "ouvir, escutar",
    "example": "I wasn't listening.",
    "exampleTranslation": "Eu não estava ouvindo."
+  },
+  {
+   "id": "en-w09-a3-y1",
+   "term": "cooking",
+   "translation": "cozinhando",
+   "example": "I was cooking at seven.",
+   "exampleTranslation": "Eu estava cozinhando às sete."
+  },
+  {
+   "id": "en-w09-a3-y2",
+   "term": "waiting",
+   "translation": "esperando",
+   "example": "They were waiting for the bus.",
+   "exampleTranslation": "Eles estavam esperando o ônibus."
+  },
+  {
+   "id": "en-w09-a3-y3",
+   "term": "raining",
+   "translation": "chovendo",
+   "example": "It was raining when I left.",
+   "exampleTranslation": "Estava chovendo quando eu saí."
+  },
+  {
+   "id": "en-w09-a3-y4",
+   "term": "listening",
+   "translation": "ouvindo",
+   "example": "I wasn't listening.",
+   "exampleTranslation": "Eu não estava ouvindo."
+  },
+  {
+   "id": "en-w09-a3-y5",
+   "term": "called",
+   "translation": "ligou, chamou",
+   "example": "I called you at seven.",
+   "exampleTranslation": "Eu te liguei às sete."
+  },
+  {
+   "id": "en-w09-a3-y6",
+   "term": "sleeping",
+   "translation": "dormindo",
+   "example": "I was sleeping!",
+   "exampleTranslation": "Eu estava dormindo!"
   },
   {
    "id": "en-w09-a3-x1",

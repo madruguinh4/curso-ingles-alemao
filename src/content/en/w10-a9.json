@@ -1,0 +1,419 @@
+{
+ "id": "en-w10-a9",
+ "weekId": "en-w10",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "truck",
+     "translation": "caminhão"
+    },
+    {
+     "term": "impossible",
+     "translation": "impossível"
+    },
+    {
+     "term": "quite",
+     "translation": "bastante"
+    },
+    {
+     "term": "lawyer",
+     "translation": "advogado"
+    },
+    {
+     "term": "similar",
+     "translation": "parecido"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "truck",
+     "translation": "caminhão"
+    },
+    {
+     "term": "impossible",
+     "translation": "impossível"
+    },
+    {
+     "term": "quite",
+     "translation": "bastante"
+    },
+    {
+     "term": "lawyer",
+     "translation": "advogado"
+    },
+    {
+     "term": "similar",
+     "translation": "parecido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "helpful",
+     "translation": "prestativo"
+    },
+    {
+     "term": "lend",
+     "translation": "emprestar"
+    },
+    {
+     "term": "perfect",
+     "translation": "perfeito"
+    },
+    {
+     "term": "report",
+     "translation": "relatório"
+    },
+    {
+     "term": "worried",
+     "translation": "preocupado"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "helpful",
+     "translation": "prestativo"
+    },
+    {
+     "term": "lend",
+     "translation": "emprestar"
+    },
+    {
+     "term": "perfect",
+     "translation": "perfeito"
+    },
+    {
+     "term": "report",
+     "translation": "relatório"
+    },
+    {
+     "term": "worried",
+     "translation": "preocupado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w10-a9-s1",
+   "explanation": "truck = caminhão",
+   "example": {
+    "text": "I have a truck.",
+    "translation": "Eu tenho um caminhão."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have a truck.",
+   "rate": 0.95,
+   "options": [
+    "Eu sei que não é impossível.",
+    "Esta casa é bem pequena.",
+    "Eu tenho um caminhão."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu sei que não é impossível.” se diz “I know it's not impossible.”.",
+    "“Esta casa é bem pequena.” se diz “This house is quite small.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w10-a9-s2",
+   "explanation": "impossible = impossível",
+   "example": {
+    "text": "I know it's not impossible.",
+    "translation": "Eu sei que não é impossível."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sei que não é impossível.”",
+   "tokens": [
+    "I",
+    "know",
+    "it's",
+    "not",
+    "impossible"
+   ],
+   "answer": "I know it's not impossible"
+  },
+  {
+   "id": "en-w10-a9-s3",
+   "explanation": "quite = bastante",
+   "example": {
+    "text": "This house is quite small.",
+    "translation": "Esta casa é bem pequena."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This house is ___ small. (Esta casa é bem pequena.)",
+   "answers": [
+    "quite"
+   ]
+  },
+  {
+   "id": "en-w10-a9-s4",
+   "explanation": "lawyer = advogado",
+   "example": {
+    "text": "My mother is a lawyer.",
+    "translation": "A minha mãe é advogada."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My mother is a lawyer.",
+   "rate": 0.95,
+   "options": [
+    "Não é nada parecido.",
+    "Como isso é útil?",
+    "A minha mãe é advogada."
+   ],
+   "answer": 2,
+   "why": [
+    "“Não é nada parecido.” se diz “It's not similar at all.”.",
+    "“Como isso é útil?” se diz “How is that helpful?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w10-a9-s5",
+   "explanation": "similar = parecido",
+   "example": {
+    "text": "It's not similar at all.",
+    "translation": "Não é nada parecido."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não é nada parecido.”",
+   "tokens": [
+    "It's",
+    "not",
+    "similar",
+    "at",
+    "all"
+   ],
+   "answer": "It's not similar at all"
+  },
+  {
+   "id": "en-w10-a9-s6",
+   "explanation": "helpful = prestativo",
+   "example": {
+    "text": "How is that helpful?",
+    "translation": "Como isso é útil?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How is that ___? (Como isso é útil?)",
+   "answers": [
+    "helpful"
+   ]
+  },
+  {
+   "id": "en-w10-a9-s7",
+   "explanation": "lend = emprestar",
+   "example": {
+    "text": "Please lend me your car.",
+    "translation": "Por favor, me empresta seu carro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Please lend me your car.",
+   "rate": 0.95,
+   "options": [
+    "Eu sei que não sou perfeito.",
+    "Está tudo em meu relatório.",
+    "Por favor, me empresta seu carro."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu sei que não sou perfeito.” se diz “I know I'm not perfect.”.",
+    "“Está tudo em meu relatório.” se diz “It's all in my report.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w10-a9-s8",
+   "explanation": "perfect = perfeito",
+   "example": {
+    "text": "I know I'm not perfect.",
+    "translation": "Eu sei que não sou perfeito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sei que não sou perfeito.”",
+   "tokens": [
+    "I",
+    "know",
+    "I'm",
+    "not",
+    "perfect"
+   ],
+   "answer": "I know I'm not perfect"
+  },
+  {
+   "id": "en-w10-a9-s9",
+   "explanation": "report = relatório",
+   "example": {
+    "text": "It's all in my report.",
+    "translation": "Está tudo em meu relatório."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's all in my ___. (Está tudo em meu relatório.)",
+   "answers": [
+    "report"
+   ]
+  },
+  {
+   "id": "en-w10-a9-s10",
+   "explanation": "worried = preocupado",
+   "example": {
+    "text": "I was worried for nothing.",
+    "translation": "Preocupei-me por nada."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I was worried for nothing.",
+   "rate": 0.95,
+   "options": [
+    "Preocupei-me por nada.",
+    "Eu tenho um caminhão.",
+    "Eu sei que não é impossível."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu tenho um caminhão.” se diz “I have a truck.”.",
+    "“Eu sei que não é impossível.” se diz “I know it's not impossible.”."
+   ]
+  },
+  {
+   "id": "en-w10-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I have a truck.",
+   "answers": [
+    "I have a truck."
+   ],
+   "explanation": "Eu tenho um caminhão.",
+   "lang": "en",
+   "example": {
+    "text": "I have a truck.",
+    "translation": "Eu tenho um caminhão."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w10-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I have a truck.\nI know it's not impossible.\nThis house is quite small.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w10-a9-v1",
+   "term": "truck",
+   "translation": "caminhão",
+   "example": "I have a truck.",
+   "exampleTranslation": "Eu tenho um caminhão."
+  },
+  {
+   "id": "en-w10-a9-v2",
+   "term": "impossible",
+   "translation": "impossível",
+   "example": "I know it's not impossible.",
+   "exampleTranslation": "Eu sei que não é impossível."
+  },
+  {
+   "id": "en-w10-a9-v3",
+   "term": "quite",
+   "translation": "bastante",
+   "example": "This house is quite small.",
+   "exampleTranslation": "Esta casa é bem pequena."
+  },
+  {
+   "id": "en-w10-a9-v4",
+   "term": "lawyer",
+   "translation": "advogado",
+   "example": "My mother is a lawyer.",
+   "exampleTranslation": "A minha mãe é advogada."
+  },
+  {
+   "id": "en-w10-a9-v5",
+   "term": "similar",
+   "translation": "parecido",
+   "example": "It's not similar at all.",
+   "exampleTranslation": "Não é nada parecido."
+  },
+  {
+   "id": "en-w10-a9-v6",
+   "term": "helpful",
+   "translation": "prestativo",
+   "example": "How is that helpful?",
+   "exampleTranslation": "Como isso é útil?"
+  },
+  {
+   "id": "en-w10-a9-v7",
+   "term": "lend",
+   "translation": "emprestar",
+   "example": "Please lend me your car.",
+   "exampleTranslation": "Por favor, me empresta seu carro."
+  },
+  {
+   "id": "en-w10-a9-v8",
+   "term": "perfect",
+   "translation": "perfeito",
+   "example": "I know I'm not perfect.",
+   "exampleTranslation": "Eu sei que não sou perfeito."
+  },
+  {
+   "id": "en-w10-a9-v9",
+   "term": "report",
+   "translation": "relatório",
+   "example": "It's all in my report.",
+   "exampleTranslation": "Está tudo em meu relatório."
+  },
+  {
+   "id": "en-w10-a9-v10",
+   "term": "worried",
+   "translation": "preocupado",
+   "example": "I was worried for nothing.",
+   "exampleTranslation": "Preocupei-me por nada."
+  }
+ ],
+ "sources": [
+  "1495907",
+  "2376070",
+  "1438804",
+  "1771641",
+  "2153294",
+  "2647684",
+  "17078",
+  "5823436",
+  "2870199",
+  "1690633"
+ ]
+}

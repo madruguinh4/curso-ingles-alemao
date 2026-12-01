@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "en-w12-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "missing",
+     "translation": "faltando"
+    },
+    {
+     "term": "hero",
+     "translation": "herói"
+    },
+    {
+     "term": "error",
+     "translation": "erro"
+    },
+    {
+     "term": "she'll",
+     "translation": "ela vai"
+    },
+    {
+     "term": "bored",
+     "translation": "entediado"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -221,25 +250,26 @@
   },
   {
    "id": "en-w12-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “duas vezes”?",
-   "options": [
-    "last year",
-    "ever",
-    "twice"
-   ],
-   "answer": 2,
    "explanation": "twice = duas vezes",
-   "why": [
-    "“last year” quer dizer “ano passado”.",
-    "“ever” quer dizer “alguma vez, já”.",
-    ""
-   ],
    "example": {
     "text": "I've been there twice.",
     "translation": "Estive lá duas vezes."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "twice",
+   "rate": 0.95,
+   "options": [
+    "ano passado",
+    "alguma vez, já",
+    "duas vezes"
+   ],
+   "answer": 2,
+   "why": [
+    "“ano passado” se diz “last year”.",
+    "“alguma vez, já” se diz “ever”.",
+    ""
+   ]
   },
   {
    "id": "en-w12-a1-d",
@@ -311,6 +341,27 @@
    "translation": "ano passado",
    "example": "I went there last year.",
    "exampleTranslation": "Fui lá no ano passado."
+  },
+  {
+   "id": "en-w12-a1-y1",
+   "term": "been",
+   "translation": "sido, estado",
+   "example": "Have you ever been to Paris?",
+   "exampleTranslation": "Você já esteve em Paris?"
+  },
+  {
+   "id": "en-w12-a1-y2",
+   "term": "I've",
+   "translation": "eu (tenho feito)",
+   "example": "I've never eaten sushi.",
+   "exampleTranslation": "Nunca comi sushi."
+  },
+  {
+   "id": "en-w12-a1-y3",
+   "term": "sushi",
+   "translation": "sushi",
+   "example": "I've never eaten sushi.",
+   "exampleTranslation": "Nunca comi sushi."
   },
   {
    "id": "en-w12-a1-x1",

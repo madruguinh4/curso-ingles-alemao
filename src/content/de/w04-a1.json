@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w04-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "perfekt",
+     "translation": "perfeito"
+    },
+    {
+     "term": "Pferd",
+     "translation": "cavalo"
+    },
+    {
+     "term": "wahrscheinlich",
+     "translation": "provavelmente"
+    },
+    {
+     "term": "einen",
+     "translation": "um (palavra der)"
+    },
+    {
+     "term": "kannte",
+     "translation": "conhecia"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -285,25 +314,26 @@
   },
   {
    "id": "de-w04-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “curso”?",
-   "options": [
-    "beginnen",
-    "das Geschäft",
-    "der Kurs"
-   ],
-   "answer": 2,
    "explanation": "der Kurs = curso",
-   "why": [
-    "“beginnen” quer dizer “começar”.",
-    "“das Geschäft” quer dizer “loja”.",
-    ""
-   ],
    "example": {
     "text": "Der Kurs beginnt um neun.",
     "translation": "O curso começa às nove."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "der Kurs",
+   "rate": 0.8,
+   "options": [
+    "começar",
+    "loja",
+    "curso"
+   ],
+   "answer": 2,
+   "why": [
+    "“começar” se diz “beginnen”.",
+    "“loja” se diz “das Geschäft”.",
+    ""
+   ]
   },
   {
    "id": "de-w04-a1-d",
@@ -399,6 +429,76 @@
    "translation": "abrir",
    "example": "Das Geschäft öffnet um zehn.",
    "exampleTranslation": "A loja abre às dez."
+  },
+  {
+   "id": "de-w04-a1-y1",
+   "term": "es",
+   "translation": "isso, ele, ela (neutro)",
+   "example": "Wie spät ist es?",
+   "exampleTranslation": "Que horas são?"
+  },
+  {
+   "id": "de-w04-a1-y2",
+   "term": "beginnt",
+   "translation": "começa",
+   "example": "Der Kurs beginnt um neun.",
+   "exampleTranslation": "O curso começa às nove."
+  },
+  {
+   "id": "de-w04-a1-y3",
+   "term": "um",
+   "translation": "às (horas)",
+   "example": "Der Kurs beginnt um neun.",
+   "exampleTranslation": "O curso começa às nove."
+  },
+  {
+   "id": "de-w04-a1-y4",
+   "term": "öffnet",
+   "translation": "abre",
+   "example": "Das Geschäft öffnet um zehn.",
+   "exampleTranslation": "A loja abre às dez."
+  },
+  {
+   "id": "de-w04-a1-y5",
+   "term": "entschuldigung",
+   "translation": "com licença, desculpe",
+   "example": "Entschuldigung, wie spät ist es?",
+   "exampleTranslation": "Com licença, que horas são?"
+  },
+  {
+   "id": "de-w04-a1-y6",
+   "term": "oh",
+   "translation": "ah",
+   "example": "Oh nein! Mein Kurs beginnt um neun.",
+   "exampleTranslation": "Ah, não! Meu curso começa às nove."
+  },
+  {
+   "id": "de-w04-a1-y7",
+   "term": "kein",
+   "translation": "nenhum",
+   "example": "Kein Problem, du hast Zeit.",
+   "exampleTranslation": "Sem problema, você tem tempo."
+  },
+  {
+   "id": "de-w04-a1-y8",
+   "term": "Problem",
+   "translation": "problema",
+   "example": "Kein Problem, du hast Zeit.",
+   "exampleTranslation": "Sem problema, você tem tempo."
+  },
+  {
+   "id": "de-w04-a1-y9",
+   "term": "hast",
+   "translation": "(você) tem",
+   "example": "Kein Problem, du hast Zeit.",
+   "exampleTranslation": "Sem problema, você tem tempo."
+  },
+  {
+   "id": "de-w04-a1-y10",
+   "term": "Zeit",
+   "translation": "tempo",
+   "example": "Kein Problem, du hast Zeit.",
+   "exampleTranslation": "Sem problema, você tem tempo."
   }
  ]
 }

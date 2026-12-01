@@ -38,13 +38,19 @@
    "id": "en-w04-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “I always drink water.”?",
    "options": [
-    "I always drink water.",
-    "I drink always water."
+    "Eu sempre bebo água.",
+    "Ela nunca come carne.",
+    "Às vezes cozinhamos juntos."
    ],
    "answer": 0,
    "explanation": "Always vem antes da ação.",
+   "why": [
+    "",
+    "“Ela nunca come carne.” se diz “She never eats meat.”.",
+    "“Às vezes cozinhamos juntos.” se diz “We sometimes cook together.”."
+   ],
    "example": {
     "text": "I always drink water.",
     "translation": "Eu sempre bebo água."
@@ -146,16 +152,17 @@
   },
   {
    "id": "en-w04-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I play football on Sundays.”?",
+   "explanation": "Dia da semana usa on.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I play football on Sundays.",
+   "rate": 0.8,
    "options": [
     "Eu sempre bebo água.",
     "Eu jogo futebol aos domingos.",
     "Ela nunca come carne."
    ],
    "answer": 1,
-   "explanation": "Dia da semana usa on.",
    "why": [
     "“Eu sempre bebo água.” se diz “I always drink water.”.",
     "",
@@ -218,6 +225,25 @@
    "example": {
     "text": "I play football on Sundays.",
     "translation": "Eu jogo futebol aos domingos."
+   },
+   "more": {
+    "text": "I always cook on Sundays.",
+    "translation": "Eu sempre cozinho aos domingos."
+   }
+  },
+  {
+   "id": "en-w04-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "I drink always water.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "I always drink water."
+   ],
+   "explanation": "Always vem antes da ação.",
+   "example": {
+    "text": "I always drink water.",
+    "translation": "Eu sempre bebo água."
    },
    "more": {
     "text": "I always cook on Sundays.",

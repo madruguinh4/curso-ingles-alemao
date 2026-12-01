@@ -6,6 +6,7 @@ import { currentCompletions } from '../lib/course'
 import { skillScores, demonstratedObjectives, needsReview, completedCount, skippedCount } from '../lib/progress'
 import { lessonsFor, lessonsForWeek, contentStats } from '../lib/content'
 import { weeksFor, TOTAL_WEEKS } from '../content/curriculum'
+import { retention, MIN_SAMPLE } from '../lib/retention'
 import { studyStats } from '../lib/study'
 import { todayISO } from '../lib/dates'
 import { LANGUAGE_NAMES, SKILL_NAMES, type Skill } from '../lib/types'
@@ -22,8 +23,9 @@ export function Progress() {
   const attempts = useLiveQuery(() => db.attempts.where('enrollmentId').equals(eid).toArray(), [eid])
   const completions = useLiveQuery(() => currentCompletions(eid), [eid])
   const errors = useLiveQuery(() => db.errors.where('enrollmentId').equals(eid).toArray(), [eid])
+  const reviews = useLiveQuery(() => db.reviews.where('enrollmentId').equals(eid).toArray(), [eid])
   const days = useLiveQuery(() => db.studyDays.where('enrollmentId').equals(eid).toArray(), [eid])
-  if (loading || !e || !attempts || !completions || !errors || !days) return <Spinner />
+  if (loading || !e || !attempts || !completions || !errors || !days || !reviews) return <Spinner />
 
   const lang = e.language
   const lessons = lessonsFor(lang)
@@ -36,6 +38,12 @@ export function Progress() {
   return (
     <Screen title="Progresso" subtitle={LANGUAGE_NAMES[lang]}>
       <div className="grid gap-4">
+        <Card>
+          <h2 className="font-bold mb-2">O que fica na memória</h2>
+          <ul className="grid gap-1">
+            {retention(reviews).map((r) => <li key={r.days}>Depois de {r.days} dias: {r.total >= MIN_SAMPLE ? <b>{Math.round((100 * r.kept) / r.total)}% lembradas</b> : <span className="muted">ainda medindo ({r.total} de {MIN_SAMPLE} revisões)</span>}</li>)}
+          </ul>
+        </Card>
         <Card>
           <h2 className="font-bold mb-2">Conteúdo concluído</h2>
           <ProgressBar value={stats.lessons ? done / stats.lessons : 0} label={`${done} de ${stats.lessons} aulas existentes`} />

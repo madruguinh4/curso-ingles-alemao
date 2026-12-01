@@ -1,0 +1,420 @@
+{
+ "id": "en-w15-a8",
+ "weekId": "en-w15",
+ "language": "en",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "style",
+     "translation": "estilo"
+    },
+    {
+     "term": "task",
+     "translation": "tarefa"
+    },
+    {
+     "term": "instead",
+     "translation": "em vez disso"
+    },
+    {
+     "term": "especially",
+     "translation": "especialmente"
+    },
+    {
+     "term": "effort",
+     "translation": "esforço"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "style",
+     "translation": "estilo"
+    },
+    {
+     "term": "task",
+     "translation": "tarefa"
+    },
+    {
+     "term": "instead",
+     "translation": "em vez disso"
+    },
+    {
+     "term": "especially",
+     "translation": "especialmente"
+    },
+    {
+     "term": "effort",
+     "translation": "esforço"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "admit",
+     "translation": "admitir"
+    },
+    {
+     "term": "soft",
+     "translation": "macio"
+    },
+    {
+     "term": "assistant",
+     "translation": "assistente"
+    },
+    {
+     "term": "escape",
+     "translation": "escapar"
+    },
+    {
+     "term": "society",
+     "translation": "sociedade"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "admit",
+     "translation": "admitir"
+    },
+    {
+     "term": "soft",
+     "translation": "macio"
+    },
+    {
+     "term": "assistant",
+     "translation": "assistente"
+    },
+    {
+     "term": "escape",
+     "translation": "escapar"
+    },
+    {
+     "term": "society",
+     "translation": "sociedade"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w15-a8-s1",
+   "explanation": "style = estilo",
+   "example": {
+    "text": "What's your favorite hair style?",
+    "translation": "Qual é o seu penteado favorito?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What's your favorite hair style?",
+   "rate": 1.05,
+   "options": [
+    "Esta é uma tarefa impossível.",
+    "O que você quer em vez disso?",
+    "Qual é o seu penteado favorito?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Esta é uma tarefa impossível.” se diz “This is an impossible task.”.",
+    "“O que você quer em vez disso?” se diz “What do you want instead?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w15-a8-s2",
+   "explanation": "task = tarefa",
+   "example": {
+    "text": "This is an impossible task.",
+    "translation": "Esta é uma tarefa impossível."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esta é uma tarefa impossível.”",
+   "tokens": [
+    "This",
+    "is",
+    "an",
+    "impossible",
+    "task"
+   ],
+   "answer": "This is an impossible task"
+  },
+  {
+   "id": "en-w15-a8-s3",
+   "explanation": "instead = em vez disso",
+   "example": {
+    "text": "What do you want instead?",
+    "translation": "O que você quer em vez disso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What do you want ___? (O que você quer em vez disso?)",
+   "answers": [
+    "instead"
+   ]
+  },
+  {
+   "id": "en-w15-a8-s4",
+   "explanation": "especially = especialmente",
+   "example": {
+    "text": "I love music, especially rock.",
+    "translation": "Eu gosto de música, especialmente de rock."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I love music, especially rock.",
+   "rate": 1.05,
+   "options": [
+    "Foi um trabalho de equipe.",
+    "Eu admito ter ficado surpreso.",
+    "Eu gosto de música, especialmente de rock."
+   ],
+   "answer": 2,
+   "why": [
+    "“Foi um trabalho de equipe.” se diz “It was a group effort.”.",
+    "“Eu admito ter ficado surpreso.” se diz “I admit I was surprised.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w15-a8-s5",
+   "explanation": "effort = esforço",
+   "example": {
+    "text": "It was a group effort.",
+    "translation": "Foi um trabalho de equipe."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Foi um trabalho de equipe.”",
+   "tokens": [
+    "It",
+    "was",
+    "a",
+    "group",
+    "effort"
+   ],
+   "answer": "It was a group effort"
+  },
+  {
+   "id": "en-w15-a8-s6",
+   "explanation": "admit = admitir",
+   "example": {
+    "text": "I admit I was surprised.",
+    "translation": "Eu admito ter ficado surpreso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ I was surprised. (Eu admito ter ficado surpreso.)",
+   "answers": [
+    "admit"
+   ]
+  },
+  {
+   "id": "en-w15-a8-s7",
+   "explanation": "soft = macio",
+   "example": {
+    "text": "I only buy soft toilet paper.",
+    "translation": "Eu só compro papel higiênico macio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I only buy soft toilet paper.",
+   "rate": 1.05,
+   "options": [
+    "Eu só compro papel higiênico macio.",
+    "Estou procurando um assistente.",
+    "Eu não o ajudei a fugir."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Estou procurando um assistente.” se diz “I am looking for an assistant.”.",
+    "“Eu não o ajudei a fugir.” se diz “I didn't help him escape.”."
+   ]
+  },
+  {
+   "id": "en-w15-a8-s8",
+   "explanation": "assistant = assistente",
+   "example": {
+    "text": "I am looking for an assistant.",
+    "translation": "Estou procurando um assistente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou procurando um assistente.”",
+   "tokens": [
+    "I",
+    "am",
+    "looking",
+    "for",
+    "an",
+    "assistant"
+   ],
+   "answer": "I am looking for an assistant"
+  },
+  {
+   "id": "en-w15-a8-s9",
+   "explanation": "escape = escapar",
+   "example": {
+    "text": "I didn't help him escape.",
+    "translation": "Eu não o ajudei a fugir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I didn't help him ___. (Eu não o ajudei a fugir.)",
+   "answers": [
+    "escape"
+   ]
+  },
+  {
+   "id": "en-w15-a8-s10",
+   "explanation": "society = sociedade",
+   "example": {
+    "text": "We live in a society.",
+    "translation": "Vivemos em uma sociedade."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We live in a society.",
+   "rate": 1.05,
+   "options": [
+    "Vivemos em uma sociedade.",
+    "Qual é o seu penteado favorito?",
+    "Esta é uma tarefa impossível."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Qual é o seu penteado favorito?” se diz “What's your favorite hair style?”.",
+    "“Esta é uma tarefa impossível.” se diz “This is an impossible task.”."
+   ]
+  },
+  {
+   "id": "en-w15-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "What's your favorite hair style?",
+   "answers": [
+    "What's your favorite hair style?"
+   ],
+   "explanation": "Qual é o seu penteado favorito?",
+   "lang": "en",
+   "example": {
+    "text": "What's your favorite hair style?",
+    "translation": "Qual é o seu penteado favorito?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w15-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "What's your favorite hair style?\nThis is an impossible task.\nWhat do you want instead?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w15-a8-v1",
+   "term": "style",
+   "translation": "estilo",
+   "example": "What's your favorite hair style?",
+   "exampleTranslation": "Qual é o seu penteado favorito?"
+  },
+  {
+   "id": "en-w15-a8-v2",
+   "term": "task",
+   "translation": "tarefa",
+   "example": "This is an impossible task.",
+   "exampleTranslation": "Esta é uma tarefa impossível."
+  },
+  {
+   "id": "en-w15-a8-v3",
+   "term": "instead",
+   "translation": "em vez disso",
+   "example": "What do you want instead?",
+   "exampleTranslation": "O que você quer em vez disso?"
+  },
+  {
+   "id": "en-w15-a8-v4",
+   "term": "especially",
+   "translation": "especialmente",
+   "example": "I love music, especially rock.",
+   "exampleTranslation": "Eu gosto de música, especialmente de rock."
+  },
+  {
+   "id": "en-w15-a8-v5",
+   "term": "effort",
+   "translation": "esforço",
+   "example": "It was a group effort.",
+   "exampleTranslation": "Foi um trabalho de equipe."
+  },
+  {
+   "id": "en-w15-a8-v6",
+   "term": "admit",
+   "translation": "admitir",
+   "example": "I admit I was surprised.",
+   "exampleTranslation": "Eu admito ter ficado surpreso."
+  },
+  {
+   "id": "en-w15-a8-v7",
+   "term": "soft",
+   "translation": "macio",
+   "example": "I only buy soft toilet paper.",
+   "exampleTranslation": "Eu só compro papel higiênico macio."
+  },
+  {
+   "id": "en-w15-a8-v8",
+   "term": "assistant",
+   "translation": "assistente",
+   "example": "I am looking for an assistant.",
+   "exampleTranslation": "Estou procurando um assistente."
+  },
+  {
+   "id": "en-w15-a8-v9",
+   "term": "escape",
+   "translation": "escapar",
+   "example": "I didn't help him escape.",
+   "exampleTranslation": "Eu não o ajudei a fugir."
+  },
+  {
+   "id": "en-w15-a8-v10",
+   "term": "society",
+   "translation": "sociedade",
+   "example": "We live in a society.",
+   "exampleTranslation": "Vivemos em uma sociedade."
+  }
+ ],
+ "sources": [
+  "906771",
+  "2630557",
+  "2731668",
+  "256344",
+  "3518551",
+  "2291589",
+  "2468916",
+  "258601",
+  "3915284",
+  "7958052"
+ ]
+}

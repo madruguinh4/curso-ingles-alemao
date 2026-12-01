@@ -68,14 +68,18 @@
   },
   {
    "id": "de-w17-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Die Autos wird gebaut.",
-    "Die Autos werden gebaut."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Os carros são feitos em Wolfsburg.”",
+   "tokens": [
+    "Die",
+    "Autos",
+    "werden",
+    "in",
+    "Wolfsburg",
+    "gebaut"
    ],
-   "answer": 1,
+   "answer": "Die Autos werden in Wolfsburg gebaut",
    "explanation": "Vários: werden.",
    "example": {
     "text": "Die Autos werden in Wolfsburg gebaut.",
@@ -155,16 +159,17 @@
   },
   {
    "id": "de-w17-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Wie wird das geschrieben?”?",
+   "explanation": "Pergunta com wie wird…",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wie wird das geschrieben?",
+   "rate": 1.05,
    "options": [
     "Aqui se fala alemão.",
     "Os carros são feitos em Wolfsburg.",
     "Como se escreve isso?"
    ],
    "answer": 2,
-   "explanation": "Pergunta com wie wird…",
    "why": [
     "“Aqui se fala alemão.” se diz “Hier wird Deutsch gesprochen.”.",
     "“Os carros são feitos em Wolfsburg.” se diz “Die Autos werden in Wolfsburg gebaut.”.",
@@ -226,12 +231,13 @@
    }
   },
   {
-   "id": "de-w17-a2-t",
+   "id": "de-w17-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Os carros são feitos em Wolfsburg.",
-   "instruction": "Escreva em alemão. Use: werden",
+   "prompt": "Die Autos wird gebaut.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "Die Autos werden gebaut.",
     "Die Autos werden in Wolfsburg gebaut."
    ],
    "explanation": "Vários: werden.",
@@ -242,6 +248,25 @@
    "more": {
     "text": "Sie werden bald heiraten.",
     "translation": "Eles vão se casar em breve."
+   }
+  },
+  {
+   "id": "de-w17-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Queijo é feito de leite.",
+   "instruction": "Escreva em alemão. Use: gemacht",
+   "answers": [
+    "Käse wird aus Milch gemacht."
+   ],
+   "explanation": "Feito de = aus.",
+   "example": {
+    "text": "Käse wird aus Milch gemacht.",
+    "translation": "Queijo é feito de leite."
+   },
+   "more": {
+    "text": "Wo wird dieser Käse gemacht?",
+    "translation": "Onde este queijo é feito?"
    }
   },
   {

@@ -37,13 +37,19 @@
    "id": "de-w09-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Ich bleibe hier, weil ich müde bin.”?",
    "options": [
-    "weil ich bin müde",
-    "weil ich müde bin"
+    "Ele não vem porque tem que trabalhar.",
+    "Fico aqui porque estou cansado.",
+    "Estou com fome, pois não comi nada."
    ],
    "answer": 1,
    "explanation": "Depois de weil, o verbo vai para o fim.",
+   "why": [
+    "“Ele não vem porque tem que trabalhar.” se diz “Er kommt nicht, weil er arbeiten muss.”.",
+    "",
+    "“Estou com fome, pois não comi nada.” se diz “Ich habe Hunger, denn ich habe nichts gegessen.”."
+   ],
    "example": {
     "text": "Ich bleibe hier, weil ich müde bin.",
     "translation": "Fico aqui porque estou cansado."
@@ -143,16 +149,17 @@
   },
   {
    "id": "de-w09-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Warum lernst du Deutsch?”?",
+   "explanation": "Warum = por quê.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Warum lernst du Deutsch?",
+   "rate": 0.95,
    "options": [
     "Fico aqui porque estou cansado.",
     "Ele não vem porque tem que trabalhar.",
     "Por que você aprende alemão?"
    ],
    "answer": 2,
-   "explanation": "Warum = por quê.",
    "why": [
     "“Fico aqui porque estou cansado.” se diz “Ich bleibe hier, weil ich müde bin.”.",
     "“Ele não vem porque tem que trabalhar.” se diz “Er kommt nicht, weil er arbeiten muss.”.",
@@ -207,6 +214,26 @@
    "example": {
     "text": "Warum lernst du Deutsch?",
     "translation": "Por que você aprende alemão?"
+   }
+  },
+  {
+   "id": "de-w09-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "weil ich bin müde",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "weil ich müde bin",
+    "Ich bleibe hier, weil ich müde bin."
+   ],
+   "explanation": "Depois de weil, o verbo vai para o fim.",
+   "example": {
+    "text": "Ich bleibe hier, weil ich müde bin.",
+    "translation": "Fico aqui porque estou cansado."
+   },
+   "more": {
+    "text": "Ich bin gestern spät aufgestanden.",
+    "translation": "Ontem eu me levantei tarde."
    }
   },
   {

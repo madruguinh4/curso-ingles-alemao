@@ -1,0 +1,507 @@
+{
+ "id": "en-w04-a8",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "map",
+     "translation": "mapa"
+    },
+    {
+     "term": "list",
+     "translation": "lista"
+    },
+    {
+     "term": "radio",
+     "translation": "rádio"
+    },
+    {
+     "term": "machine",
+     "translation": "máquina"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "map",
+     "translation": "mapa"
+    },
+    {
+     "term": "list",
+     "translation": "lista"
+    },
+    {
+     "term": "radio",
+     "translation": "rádio"
+    },
+    {
+     "term": "machine",
+     "translation": "máquina"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "memory",
+     "translation": "memória"
+    },
+    {
+     "term": "beef",
+     "translation": "carne bovina"
+    },
+    {
+     "term": "high",
+     "translation": "alto"
+    },
+    {
+     "term": "spring",
+     "translation": "primavera"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "memory",
+     "translation": "memória"
+    },
+    {
+     "term": "beef",
+     "translation": "carne bovina"
+    },
+    {
+     "term": "high",
+     "translation": "alto"
+    },
+    {
+     "term": "spring",
+     "translation": "primavera"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "program",
+     "translation": "programa"
+    },
+    {
+     "term": "warm",
+     "translation": "quente, morno"
+    },
+    {
+     "term": "wake",
+     "translation": "(wake up) acordar"
+    },
+    {
+     "term": "ok",
+     "translation": "bem, certo"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "program",
+     "translation": "programa"
+    },
+    {
+     "term": "warm",
+     "translation": "quente, morno"
+    },
+    {
+     "term": "wake",
+     "translation": "(wake up) acordar"
+    },
+    {
+     "term": "ok",
+     "translation": "bem, certo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w04-a8-s1",
+   "explanation": "map = mapa",
+   "example": {
+    "text": "This is a map.",
+    "translation": "Este é um mapa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is a map.",
+   "rate": 0.8,
+   "options": [
+    "Eu estou nessa lista?",
+    "Este é um mapa.",
+    "Isso é um rádio?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu estou nessa lista?” se diz “Am I on that list?”.",
+    "",
+    "“Isso é um rádio?” se diz “Is this a radio?”."
+   ]
+  },
+  {
+   "id": "en-w04-a8-s2",
+   "explanation": "list = lista",
+   "example": {
+    "text": "Am I on that list?",
+    "translation": "Eu estou nessa lista?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu estou nessa lista?”",
+   "tokens": [
+    "Am",
+    "I",
+    "on",
+    "that",
+    "list"
+   ],
+   "answer": "Am I on that list"
+  },
+  {
+   "id": "en-w04-a8-s3",
+   "explanation": "radio = rádio",
+   "example": {
+    "text": "Is this a radio?",
+    "translation": "Isso é um rádio?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Is this a ___? (Isso é um rádio?)",
+   "answers": [
+    "radio"
+   ]
+  },
+  {
+   "id": "en-w04-a8-s4",
+   "explanation": "machine = máquina",
+   "example": {
+    "text": "You're like a machine.",
+    "translation": "Você é tipo uma máquina."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You're like a machine.",
+   "rate": 0.8,
+   "options": [
+    "Você tem uma memória ótima!",
+    "Você é tipo uma máquina.",
+    "Eu não como carne de boi quase nunca."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você tem uma memória ótima!” se diz “You have a great memory!”.",
+    "",
+    "“Eu não como carne de boi quase nunca.” se diz “I almost never eat beef.”."
+   ]
+  },
+  {
+   "id": "en-w04-a8-s5",
+   "explanation": "memory = memória",
+   "example": {
+    "text": "You have a great memory!",
+    "translation": "Você tem uma memória ótima!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tem uma memória ótima!”",
+   "tokens": [
+    "You",
+    "have",
+    "a",
+    "great",
+    "memory"
+   ],
+   "answer": "You have a great memory"
+  },
+  {
+   "id": "en-w04-a8-s6",
+   "explanation": "beef = carne bovina",
+   "example": {
+    "text": "I almost never eat beef.",
+    "translation": "Eu não como carne de boi quase nunca."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I almost never eat ___. (Eu não como carne de boi quase nunca.)",
+   "answers": [
+    "beef"
+   ]
+  },
+  {
+   "id": "en-w04-a8-s7",
+   "explanation": "high = alto",
+   "example": {
+    "text": "How high is that tower?",
+    "translation": "Qual é a altura daquela torre?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How high is that tower?",
+   "rate": 0.8,
+   "options": [
+    "Eu não gosto de primavera.",
+    "Eu adoro aquele programa.",
+    "Qual é a altura daquela torre?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu não gosto de primavera.” se diz “I don't like spring.”.",
+    "“Eu adoro aquele programa.” se diz “I love that program.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w04-a8-s8",
+   "explanation": "spring = primavera",
+   "example": {
+    "text": "I don't like spring.",
+    "translation": "Eu não gosto de primavera."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não gosto de primavera.”",
+   "tokens": [
+    "I",
+    "don't",
+    "like",
+    "spring"
+   ],
+   "answer": "I don't like spring"
+  },
+  {
+   "id": "en-w04-a8-s9",
+   "explanation": "program = programa",
+   "example": {
+    "text": "I love that program.",
+    "translation": "Eu adoro aquele programa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I love that ___. (Eu adoro aquele programa.)",
+   "answers": [
+    "program"
+   ]
+  },
+  {
+   "id": "en-w04-a8-s10",
+   "explanation": "warm = quente, morno",
+   "example": {
+    "text": "My hand is in warm water.",
+    "translation": "Minha mão está em água quente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My hand is in warm water.",
+   "rate": 0.8,
+   "options": [
+    "Este é um mapa.",
+    "Eu estou nessa lista?",
+    "Minha mão está em água quente."
+   ],
+   "answer": 2,
+   "why": [
+    "“Este é um mapa.” se diz “This is a map.”.",
+    "“Eu estou nessa lista?” se diz “Am I on that list?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w04-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This is a map.",
+   "answers": [
+    "This is a map."
+   ],
+   "explanation": "Este é um mapa.",
+   "lang": "en",
+   "example": {
+    "text": "This is a map.",
+    "translation": "Este é um mapa."
+   }
+  },
+  {
+   "id": "en-w04-a8-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "What time do you wake up?",
+    "translation": "A que horas você acorda?"
+   },
+   "options": [
+    {
+     "text": "I wake up at six.",
+     "translation": "Eu acordo às seis.",
+     "ok": true,
+     "reply": {
+      "text": "Me too! I have breakfast at seven.",
+      "translation": "Eu também! Tomo café da manhã às sete."
+     }
+    },
+    {
+     "text": "I always sleep at eleven.",
+     "translation": "Eu sempre durmo às onze.",
+     "ok": false,
+     "reply": {
+      "text": "OK, but what time do you wake up?",
+      "translation": "Tudo bem, mas a que horas você acorda?"
+     },
+     "why": "Ela perguntou a hora de acordar (wake up), não de dormir."
+    },
+    {
+     "text": "On Sundays, at eleven!",
+     "translation": "Aos domingos, às onze!",
+     "ok": true,
+     "reply": {
+      "text": "Eleven? You're lucky!",
+      "translation": "Onze? Que sorte!"
+     }
+    }
+   ],
+   "example": {
+    "text": "I wake up at six.",
+    "translation": "Eu acordo às seis."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w04-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "This is a map.\nAm I on that list?\nIs this a radio?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w04-a8-v1",
+   "term": "map",
+   "translation": "mapa",
+   "example": "This is a map.",
+   "exampleTranslation": "Este é um mapa."
+  },
+  {
+   "id": "en-w04-a8-v2",
+   "term": "list",
+   "translation": "lista",
+   "example": "Am I on that list?",
+   "exampleTranslation": "Eu estou nessa lista?"
+  },
+  {
+   "id": "en-w04-a8-v3",
+   "term": "radio",
+   "translation": "rádio",
+   "example": "Is this a radio?",
+   "exampleTranslation": "Isso é um rádio?"
+  },
+  {
+   "id": "en-w04-a8-v4",
+   "term": "machine",
+   "translation": "máquina",
+   "example": "You're like a machine.",
+   "exampleTranslation": "Você é tipo uma máquina."
+  },
+  {
+   "id": "en-w04-a8-v5",
+   "term": "memory",
+   "translation": "memória",
+   "example": "You have a great memory!",
+   "exampleTranslation": "Você tem uma memória ótima!"
+  },
+  {
+   "id": "en-w04-a8-v6",
+   "term": "beef",
+   "translation": "carne bovina",
+   "example": "I almost never eat beef.",
+   "exampleTranslation": "Eu não como carne de boi quase nunca."
+  },
+  {
+   "id": "en-w04-a8-v7",
+   "term": "high",
+   "translation": "alto",
+   "example": "How high is that tower?",
+   "exampleTranslation": "Qual é a altura daquela torre?"
+  },
+  {
+   "id": "en-w04-a8-v8",
+   "term": "spring",
+   "translation": "primavera",
+   "example": "I don't like spring.",
+   "exampleTranslation": "Eu não gosto de primavera."
+  },
+  {
+   "id": "en-w04-a8-v9",
+   "term": "program",
+   "translation": "programa",
+   "example": "I love that program.",
+   "exampleTranslation": "Eu adoro aquele programa."
+  },
+  {
+   "id": "en-w04-a8-v10",
+   "term": "warm",
+   "translation": "quente, morno",
+   "example": "My hand is in warm water.",
+   "exampleTranslation": "Minha mão está em água quente."
+  },
+  {
+   "id": "en-w04-a8-x1",
+   "term": "wake",
+   "translation": "(wake up) acordar",
+   "example": "What time do you wake up?",
+   "exampleTranslation": "A que horas você acorda?"
+  },
+  {
+   "id": "en-w04-a8-x2",
+   "term": "ok",
+   "translation": "bem, certo",
+   "example": "OK, but what time do you wake up?",
+   "exampleTranslation": "Tudo bem, mas a que horas você acorda?"
+  }
+ ],
+ "sources": [
+  "55509",
+  "3393033",
+  "55816",
+  "2099244",
+  "3631196",
+  "6666588",
+  "67893",
+  "786821",
+  "3821349",
+  "660695"
+ ]
+}

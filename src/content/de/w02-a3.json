@@ -23,6 +23,27 @@
    }
   },
   {
+   "id": "de-w02-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "zwanzig",
+     "translation": "vinte"
+    },
+    {
+     "term": "erst",
+     "translation": "só, ainda"
+    },
+    {
+     "term": "froh",
+     "translation": "contente"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -284,25 +305,26 @@
   },
   {
    "id": "de-w02-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “aprender, estudar”?",
-   "options": [
-    "Deutsch",
-    "wir",
-    "lernen"
-   ],
-   "answer": 2,
    "explanation": "lernen = aprender, estudar",
-   "why": [
-    "“Deutsch” quer dizer “alemão (língua)”.",
-    "“wir” quer dizer “nós”.",
-    ""
-   ],
    "example": {
     "text": "Ich lerne Deutsch.",
     "translation": "Eu aprendo alemão."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "lernen",
+   "rate": 0.8,
+   "options": [
+    "alemão (língua)",
+    "nós",
+    "aprender, estudar"
+   ],
+   "answer": 2,
+   "why": [
+    "“alemão (língua)” se diz “Deutsch”.",
+    "“nós” se diz “wir”.",
+    ""
+   ]
   },
   {
    "id": "de-w02-a3-d",
@@ -398,6 +420,76 @@
    "noun": true,
    "article": "der",
    "plural": "die Studenten"
+  },
+  {
+   "id": "de-w02-a3-y1",
+   "term": "was",
+   "translation": "o que",
+   "example": "Was machst du beruflich?",
+   "exampleTranslation": "O que você faz profissionalmente?"
+  },
+  {
+   "id": "de-w02-a3-y2",
+   "term": "machst",
+   "translation": "(você) faz",
+   "example": "Was machst du beruflich?",
+   "exampleTranslation": "O que você faz profissionalmente?"
+  },
+  {
+   "id": "de-w02-a3-y3",
+   "term": "beruflich",
+   "translation": "profissionalmente",
+   "example": "Was machst du beruflich?",
+   "exampleTranslation": "O que você faz profissionalmente?"
+  },
+  {
+   "id": "de-w02-a3-y4",
+   "term": "arbeitet",
+   "translation": "(ele) trabalha",
+   "example": "Er arbeitet im Krankenhaus.",
+   "exampleTranslation": "Ele trabalha no hospital."
+  },
+  {
+   "id": "de-w02-a3-y5",
+   "term": "im",
+   "translation": "no, na",
+   "example": "Er arbeitet im Krankenhaus.",
+   "exampleTranslation": "Ele trabalha no hospital."
+  },
+  {
+   "id": "de-w02-a3-y6",
+   "term": "lerne",
+   "translation": "(eu) aprendo",
+   "example": "Ich lerne Deutsch.",
+   "exampleTranslation": "Eu aprendo alemão."
+  },
+  {
+   "id": "de-w02-a3-y7",
+   "term": "sind",
+   "translation": "são, somos",
+   "example": "Wir sind Studenten.",
+   "exampleTranslation": "Nós somos estudantes."
+  },
+  {
+   "id": "de-w02-a3-y8",
+   "term": "arbeite",
+   "translation": "(eu) trabalho",
+   "example": "Ich arbeite im Krankenhaus. Und du?",
+   "exampleTranslation": "Trabalho no hospital. E você?"
+  },
+  {
+   "id": "de-w02-a3-y9",
+   "term": "toll",
+   "translation": "ótimo, legal",
+   "example": "Toll! Ich lerne Portugiesisch.",
+   "exampleTranslation": "Legal! Eu aprendo português."
+  },
+  {
+   "id": "de-w02-a3-y10",
+   "term": "Portugiesisch",
+   "translation": "português",
+   "example": "Toll! Ich lerne Portugiesisch.",
+   "exampleTranslation": "Legal! Eu aprendo português."
   }
  ]
 }

@@ -23,6 +23,31 @@
    }
   },
   {
+   "id": "de-w03-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Professor",
+     "translation": "professor (universidade)"
+    },
+    {
+     "term": "Deutsche",
+     "translation": "alemã, alemães"
+    },
+    {
+     "term": "hart",
+     "translation": "duro"
+    },
+    {
+     "term": "sie",
+     "translation": "ela, eles, o senhor"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -210,25 +235,26 @@
   },
   {
    "id": "de-w03-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “tem (ele, ela)”?",
-   "options": [
-    "der Sohn",
-    "hat",
-    "sein"
-   ],
-   "answer": 1,
    "explanation": "hat = tem (ele, ela)",
-   "why": [
-    "“der Sohn” quer dizer “filho”.",
-    "",
-    "“sein” quer dizer “dele”."
-   ],
    "example": {
     "text": "Sie hat einen Sohn.",
     "translation": "Ela tem um filho."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "hat",
+   "rate": 0.8,
+   "options": [
+    "filho",
+    "tem (ele, ela)",
+    "dele"
+   ],
+   "answer": 1,
+   "why": [
+    "“filho” se diz “der Sohn”.",
+    "",
+    "“dele” se diz “sein”."
+   ]
   },
   {
    "id": "de-w03-a1-d",
@@ -330,6 +356,27 @@
    "noun": true,
    "article": "der",
    "plural": "die Namen"
+  },
+  {
+   "id": "de-w03-a1-y1",
+   "term": "habe",
+   "translation": "(eu) tenho",
+   "example": "Ich habe zwei Schwestern.",
+   "exampleTranslation": "Eu tenho duas irmãs."
+  },
+  {
+   "id": "de-w03-a1-y2",
+   "term": "einen",
+   "translation": "um (palavra der)",
+   "example": "Sie hat einen Sohn.",
+   "exampleTranslation": "Ela tem um filho."
+  },
+  {
+   "id": "de-w03-a1-y3",
+   "term": "ja",
+   "translation": "sim",
+   "example": "Ja, sein Name ist Leo.",
+   "exampleTranslation": "Sim, o nome dele é Leo."
   }
  ]
 }

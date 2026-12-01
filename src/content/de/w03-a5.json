@@ -24,6 +24,31 @@
    }
   },
   {
+   "id": "de-w03-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Haar",
+     "translation": "cabelo"
+    },
+    {
+     "term": "sehr",
+     "translation": "muito"
+    },
+    {
+     "term": "enttäuscht",
+     "translation": "decepcionado"
+    },
+    {
+     "term": "ruf",
+     "translation": "ligue, chame"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -243,25 +268,26 @@
   },
   {
    "id": "de-w03-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “cachorro”?",
-   "options": [
-    "der Hund",
-    "der Kaffee",
-    "lesen"
-   ],
-   "answer": 0,
    "explanation": "der Hund = cachorro",
-   "why": [
-    "",
-    "“der Kaffee” quer dizer “café”.",
-    "“lesen” quer dizer “ler”."
-   ],
    "example": {
     "text": "Magst du Hunde?",
     "translation": "Você gosta de cachorros?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "der Hund",
+   "rate": 0.8,
+   "options": [
+    "cachorro",
+    "café",
+    "ler"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“café” se diz “der Kaffee”.",
+    "“ler” se diz “lesen”."
+   ]
   },
   {
    "id": "de-w03-a5-d",
@@ -363,6 +389,55 @@
    "noun": true,
    "article": "das",
    "plural": "die Bücher"
+  },
+  {
+   "id": "de-w03-a5-y1",
+   "term": "mag",
+   "translation": "(eu, ele) gosta de",
+   "example": "Ich mag Musik.",
+   "exampleTranslation": "Eu gosto de música."
+  },
+  {
+   "id": "de-w03-a5-y2",
+   "term": "trinke",
+   "translation": "(eu) bebo",
+   "example": "Ich trinke gern Tee.",
+   "exampleTranslation": "Eu gosto de beber chá."
+  },
+  {
+   "id": "de-w03-a5-y3",
+   "term": "magst",
+   "translation": "(você) gosta de",
+   "example": "Magst du Hunde?",
+   "exampleTranslation": "Você gosta de cachorros?"
+  },
+  {
+   "id": "de-w03-a5-y4",
+   "term": "keinen",
+   "translation": "nenhum (palavra der)",
+   "example": "Ich mag keinen Kaffee.",
+   "exampleTranslation": "Eu não gosto de café."
+  },
+  {
+   "id": "de-w03-a5-y5",
+   "term": "liest",
+   "translation": "(ele) lê",
+   "example": "Sie liest gern Bücher.",
+   "exampleTranslation": "Ela gosta de ler livros."
+  },
+  {
+   "id": "de-w03-a5-y6",
+   "term": "lese",
+   "translation": "(eu) leio",
+   "example": "Ja, und ich lese gern.",
+   "exampleTranslation": "Sim, e gosto de ler."
+  },
+  {
+   "id": "de-w03-a5-y7",
+   "term": "trinkst",
+   "translation": "(você) bebe",
+   "example": "Trinkst du gern Kaffee?",
+   "exampleTranslation": "Você gosta de tomar café?"
   }
  ]
 }

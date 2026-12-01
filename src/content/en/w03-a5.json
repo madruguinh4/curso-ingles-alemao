@@ -23,6 +23,35 @@
    }
   },
   {
+   "id": "en-w03-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "hair",
+     "translation": "cabelo"
+    },
+    {
+     "term": "very",
+     "translation": "muito"
+    },
+    {
+     "term": "trip",
+     "translation": "viagem"
+    },
+    {
+     "term": "email",
+     "translation": "e-mail"
+    },
+    {
+     "term": "from",
+     "translation": "de (origem)"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -242,25 +271,26 @@
   },
   {
    "id": "en-w03-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “livro”?",
-   "options": [
-    "book",
-    "fish",
-    "don't"
-   ],
-   "answer": 0,
    "explanation": "book = livro",
-   "why": [
-    "",
-    "“fish” quer dizer “peixe”.",
-    "“don't” quer dizer “não (eu, você, eles)”."
-   ],
    "example": {
     "text": "She likes books.",
     "translation": "Ela gosta de livros."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "book",
+   "rate": 0.8,
+   "options": [
+    "livro",
+    "peixe",
+    "não (eu, você, eles)"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“peixe” se diz “fish”.",
+    "“não (eu, você, eles)” se diz “don't”."
+   ]
   },
   {
    "id": "en-w03-a5-d",
@@ -346,6 +376,55 @@
    "translation": "não (ele, ela)",
    "example": "He doesn't like fish.",
    "exampleTranslation": "Ele não gosta de peixe."
+  },
+  {
+   "id": "en-w03-a5-y1",
+   "term": "dogs",
+   "translation": "cachorros",
+   "example": "Do you like dogs?",
+   "exampleTranslation": "Você gosta de cachorros?"
+  },
+  {
+   "id": "en-w03-a5-y2",
+   "term": "likes",
+   "translation": "gosta de",
+   "example": "She likes books.",
+   "exampleTranslation": "Ela gosta de livros."
+  },
+  {
+   "id": "en-w03-a5-y3",
+   "term": "books",
+   "translation": "livros",
+   "example": "She likes books.",
+   "exampleTranslation": "Ela gosta de livros."
+  },
+  {
+   "id": "en-w03-a5-y4",
+   "term": "but",
+   "translation": "mas",
+   "example": "Yes, I do. But I don't like rock.",
+   "exampleTranslation": "Gosto. Mas não gosto de rock."
+  },
+  {
+   "id": "en-w03-a5-y5",
+   "term": "rock",
+   "translation": "rock",
+   "example": "Yes, I do. But I don't like rock.",
+   "exampleTranslation": "Gosto. Mas não gosto de rock."
+  },
+  {
+   "id": "en-w03-a5-y6",
+   "term": "does",
+   "translation": "(pergunta com ele, ela)",
+   "example": "Does she like jazz?",
+   "exampleTranslation": "Ela gosta de jazz?"
+  },
+  {
+   "id": "en-w03-a5-y7",
+   "term": "jazz",
+   "translation": "jazz",
+   "example": "Does she like jazz?",
+   "exampleTranslation": "Ela gosta de jazz?"
   }
  ]
 }

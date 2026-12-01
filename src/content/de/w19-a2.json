@@ -70,14 +70,17 @@
   },
   {
    "id": "de-w19-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Da stimme ich dich zu.",
-    "Da stimme ich dir zu."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nisso concordo com você.”",
+   "tokens": [
+    "Da",
+    "stimme",
+    "ich",
+    "dir",
+    "zu"
    ],
-   "answer": 1,
+   "answer": "Da stimme ich dir zu",
    "explanation": "Concordar = zustimmen, com dir.",
    "example": {
     "text": "Da stimme ich dir zu.",
@@ -154,16 +157,17 @@
   },
   {
    "id": "de-w19-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Du hast recht.”?",
+   "explanation": "Ter razão = recht haben.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du hast recht.",
+   "rate": 1.05,
    "options": [
     "Você tem razão.",
     "Sou da opinião de que isso está certo.",
     "Nisso concordo com você."
    ],
    "answer": 0,
-   "explanation": "Ter razão = recht haben.",
    "why": [
     "",
     "“Sou da opinião de que isso está certo.” se diz “Ich bin der Meinung, dass das stimmt.”.",
@@ -233,11 +237,11 @@
    }
   },
   {
-   "id": "de-w19-a2-t",
+   "id": "de-w19-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Nisso concordo com você.",
-   "instruction": "Escreva em alemão. Use: stimme",
+   "prompt": "Da stimme ich dich zu.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Da stimme ich dir zu."
    ],
@@ -245,6 +249,25 @@
    "example": {
     "text": "Da stimme ich dir zu.",
     "translation": "Nisso concordo com você."
+   }
+  },
+  {
+   "id": "de-w19-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Vejo isso de outro jeito.",
+   "instruction": "Escreva em alemão. Use: anders",
+   "answers": [
+    "Das sehe ich anders."
+   ],
+   "explanation": "Discorda com educação.",
+   "example": {
+    "text": "Das sehe ich anders.",
+    "translation": "Vejo isso de outro jeito."
+   },
+   "more": {
+    "text": "Das sehe ich anders. Ich mag das Büro.",
+    "translation": "Vejo diferente. Gosto do escritório."
    }
   },
   {

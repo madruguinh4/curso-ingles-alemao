@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w10-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "schnell",
+     "translation": "rápido"
+    },
+    {
+     "term": "lieber",
+     "translation": "de preferência"
+    },
+    {
+     "term": "ewig",
+     "translation": "eterno"
+    },
+    {
+     "term": "fernsehen",
+     "translation": "ver TV"
+    },
+    {
+     "term": "Telefonnummer",
+     "translation": "número de telefone"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -42,10 +71,6 @@
     {
      "term": "am liebsten",
      "translation": "de preferência, acima de tudo"
-    },
-    {
-     "term": "wer",
-     "translation": "quem"
     }
    ]
   },
@@ -70,10 +95,6 @@
     {
      "term": "am liebsten",
      "translation": "de preferência, acima de tudo"
-    },
-    {
-     "term": "wer",
-     "translation": "quem"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -85,6 +106,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "wer",
+     "translation": "quem"
+    },
     {
      "term": "die Stadt, die Städte",
      "translation": "cidade"
@@ -100,10 +125,6 @@
     {
      "term": "läuft",
      "translation": "(ele) corre"
-    },
-    {
-     "term": "schnellsten",
-     "translation": "o mais rápido"
     }
    ]
   },
@@ -113,6 +134,10 @@
    "skill": "reading",
    "prompt": "Ligue os pares.",
    "pairs": [
+    {
+     "term": "wer",
+     "translation": "quem"
+    },
     {
      "term": "die Stadt",
      "translation": "cidade"
@@ -128,10 +153,6 @@
     {
      "term": "läuft",
      "translation": "(ele) corre"
-    },
-    {
-     "term": "schnellsten",
-     "translation": "o mais rápido"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -144,6 +165,10 @@
    "type": "words",
    "items": [
     {
+     "term": "schnellsten",
+     "translation": "o mais rápido"
+    },
+    {
      "term": "älteste",
      "translation": "a mais velha"
     },
@@ -158,10 +183,6 @@
     {
      "term": "besten",
      "translation": "o melhor"
-    },
-    {
-     "term": "Restaurant",
-     "translation": "restaurante"
     }
    ]
   },
@@ -172,6 +193,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "schnellsten",
+     "translation": "o mais rápido"
+    },
+    {
      "term": "älteste",
      "translation": "a mais velha"
     },
@@ -186,21 +211,21 @@
     {
      "term": "besten",
      "translation": "o melhor"
-    },
-    {
-     "term": "Restaurant",
-     "translation": "restaurante"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "Das ist die älteste Stadt im Land.",
-    "translation": "É a cidade mais antiga do país."
+    "text": "Wer läuft am schnellsten?",
+    "translation": "Quem corre mais rápido?"
    }
   },
   {
    "type": "words",
    "items": [
+    {
+     "term": "Restaurant",
+     "translation": "restaurante"
+    },
     {
      "term": "Kirche",
      "translation": "igreja"
@@ -212,10 +237,6 @@
     {
      "term": "gehe",
      "translation": "(eu) vou"
-    },
-    {
-     "term": "die",
-     "translation": "a, as, os"
     },
     {
      "term": "netteste",
@@ -230,6 +251,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "Restaurant",
+     "translation": "restaurante"
+    },
+    {
      "term": "Kirche",
      "translation": "igreja"
     },
@@ -240,10 +265,6 @@
     {
      "term": "gehe",
      "translation": "(eu) vou"
-    },
-    {
-     "term": "die",
-     "translation": "a, as, os"
     },
     {
      "term": "netteste",
@@ -352,25 +373,26 @@
   },
   {
    "id": "de-w10-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “quem”?",
-   "options": [
-    "die Stadt",
-    "wer",
-    "der Berg"
-   ],
-   "answer": 1,
    "explanation": "wer = quem",
-   "why": [
-    "“die Stadt” quer dizer “cidade”.",
-    "",
-    "“der Berg” quer dizer “montanha”."
-   ],
    "example": {
     "text": "Wer läuft am schnellsten?",
     "translation": "Quem corre mais rápido?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "wer",
+   "rate": 0.95,
+   "options": [
+    "cidade",
+    "quem",
+    "montanha"
+   ],
+   "answer": 1,
+   "why": [
+    "“cidade” se diz “die Stadt”.",
+    "",
+    "“montanha” se diz “der Berg”."
+   ]
   },
   {
    "id": "de-w10-a3-d",
@@ -450,49 +472,98 @@
    "plural": "die Städte"
   },
   {
-   "id": "de-w10-a3-x1",
-   "term": "die",
-   "translation": "a, as, os",
-   "example": "Sie ist die netteste Person im Haus.",
-   "exampleTranslation": "Ela é a pessoa mais simpática do prédio."
+   "id": "de-w10-a3-y1",
+   "term": "dieser",
+   "translation": "este",
+   "example": "Dieser Berg ist am höchsten.",
+   "exampleTranslation": "Esta montanha é a mais alta."
   },
   {
-   "id": "de-w10-a3-x2",
+   "id": "de-w10-a3-y2",
+   "term": "höchsten",
+   "translation": "o mais alto",
+   "example": "Dieser Berg ist am höchsten.",
+   "exampleTranslation": "Esta montanha é a mais alta."
+  },
+  {
+   "id": "de-w10-a3-y3",
+   "term": "läuft",
+   "translation": "(ele) corre",
+   "example": "Wer läuft am schnellsten?",
+   "exampleTranslation": "Quem corre mais rápido?"
+  },
+  {
+   "id": "de-w10-a3-y4",
+   "term": "schnellsten",
+   "translation": "o mais rápido",
+   "example": "Wer läuft am schnellsten?",
+   "exampleTranslation": "Quem corre mais rápido?"
+  },
+  {
+   "id": "de-w10-a3-y5",
+   "term": "älteste",
+   "translation": "a mais velha",
+   "example": "Das ist die älteste Stadt im Land.",
+   "exampleTranslation": "É a cidade mais antiga do país."
+  },
+  {
+   "id": "de-w10-a3-y6",
+   "term": "Land",
+   "translation": "país",
+   "example": "Das ist die älteste Stadt im Land.",
+   "exampleTranslation": "É a cidade mais antiga do país."
+  },
+  {
+   "id": "de-w10-a3-y7",
+   "term": "billigsten",
+   "translation": "o mais barato",
+   "example": "Ist sie auch am billigsten?",
+   "exampleTranslation": "É também a mais barata?"
+  },
+  {
+   "id": "de-w10-a3-y8",
+   "term": "besten",
+   "translation": "o melhor",
+   "example": "Nein, aber sie schmeckt am besten.",
+   "exampleTranslation": "Não, mas é a mais gostosa."
+  },
+  {
+   "id": "de-w10-a3-x1",
    "term": "netteste",
    "translation": "a mais simpática",
    "example": "Sie ist die netteste Person im Haus.",
    "exampleTranslation": "Ela é a pessoa mais simpática do prédio."
   },
   {
-   "id": "de-w10-a3-x3",
+   "id": "de-w10-a3-x2",
    "term": "Person",
    "translation": "pessoa",
    "example": "Sie ist die netteste Person im Haus.",
    "exampleTranslation": "Ela é a pessoa mais simpática do prédio."
   },
   {
-   "id": "de-w10-a3-x4",
+   "id": "de-w10-a3-x3",
    "term": "Haus",
    "translation": "casa, prédio",
    "example": "Sie ist die netteste Person im Haus.",
    "exampleTranslation": "Ela é a pessoa mais simpática do prédio."
   },
   {
-   "id": "de-w10-a3-x5",
+   "id": "de-w10-a3-x4",
    "term": "ihr",
    "translation": "a ela, vocês",
    "example": "Neben ihr wohnt ein junger Mann.",
    "exampleTranslation": "Ao lado dela mora um rapaz."
   },
   {
-   "id": "de-w10-a3-x6",
+   "id": "de-w10-a3-x5",
    "term": "junger",
    "translation": "jovem",
    "example": "Neben ihr wohnt ein junger Mann.",
    "exampleTranslation": "Ao lado dela mora um rapaz."
   },
   {
-   "id": "de-w10-a3-x7",
+   "id": "de-w10-a3-x6",
    "term": "Mann",
    "translation": "homem",
    "example": "Neben ihr wohnt ein junger Mann.",

@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w12-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Tschüss",
+     "translation": "tchau"
+    },
+    {
+     "term": "Vögel",
+     "translation": "pássaros"
+    },
+    {
+     "term": "denkt",
+     "translation": "(ele) pensa"
+    },
+    {
+     "term": "seiner",
+     "translation": "dele (depois de mit, in)"
+    },
+    {
+     "term": "eingeladen",
+     "translation": "convidado"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -266,25 +295,26 @@
   },
   {
    "id": "de-w12-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “servir”?",
-   "options": [
-    "dir",
-    "gefallen",
-    "passen"
-   ],
-   "answer": 2,
    "explanation": "passen = servir",
-   "why": [
-    "“dir” quer dizer “a você, te”.",
-    "“gefallen” quer dizer “agradar”.",
-    ""
-   ],
    "example": {
     "text": "Die Schuhe passen mir nicht.",
     "translation": "Os sapatos não me servem."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "passen",
+   "rate": 0.95,
+   "options": [
+    "a você, te",
+    "agradar",
+    "servir"
+   ],
+   "answer": 2,
+   "why": [
+    "“a você, te” se diz “dir”.",
+    "“agradar” se diz “gefallen”.",
+    ""
+   ]
   },
   {
    "id": "de-w12-a1-d",
@@ -356,6 +386,48 @@
    "translation": "a você, te",
    "example": "Ich gebe dir meine Nummer.",
    "exampleTranslation": "Eu te dou meu número."
+  },
+  {
+   "id": "de-w12-a1-y1",
+   "term": "gefällt",
+   "translation": "agrada",
+   "example": "Das Buch gefällt mir.",
+   "exampleTranslation": "Eu gosto do livro."
+  },
+  {
+   "id": "de-w12-a1-y2",
+   "term": "gebe",
+   "translation": "(eu) dou",
+   "example": "Ich gebe dir meine Nummer.",
+   "exampleTranslation": "Eu te dou meu número."
+  },
+  {
+   "id": "de-w12-a1-y3",
+   "term": "passt",
+   "translation": "serve",
+   "example": "Ja, aber sie passt mir nicht.",
+   "exampleTranslation": "Sim, mas não me serve."
+  },
+  {
+   "id": "de-w12-a1-y4",
+   "term": "gib",
+   "translation": "dê",
+   "example": "Gern. Gib mir bitte Größe M.",
+   "exampleTranslation": "Por favor. Me dê o tamanho M."
+  },
+  {
+   "id": "de-w12-a1-y5",
+   "term": "Größe",
+   "translation": "tamanho",
+   "example": "Gern. Gib mir bitte Größe M.",
+   "exampleTranslation": "Por favor. Me dê o tamanho M."
+  },
+  {
+   "id": "de-w12-a1-y6",
+   "term": "M",
+   "translation": "M (tamanho)",
+   "example": "Gern. Gib mir bitte Größe M.",
+   "exampleTranslation": "Por favor. Me dê o tamanho M."
   },
   {
    "id": "de-w12-a1-x2",

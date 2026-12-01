@@ -68,14 +68,18 @@
   },
   {
    "id": "de-w19-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "trotzdem ich gehe",
-    "trotzdem gehe ich"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Está chovendo, mesmo assim vou passear.”",
+   "tokens": [
+    "Es",
+    "regnet",
+    "trotzdem",
+    "gehe",
+    "ich",
+    "spazieren"
    ],
-   "answer": 1,
+   "answer": "Es regnet trotzdem gehe ich spazieren",
    "explanation": "Depois de trotzdem vem logo o verbo.",
    "example": {
     "text": "Es regnet, trotzdem gehe ich spazieren.",
@@ -148,16 +152,17 @@
   },
   {
    "id": "de-w19-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Einerseits ist es billig, andererseits ist es weit.”?",
+   "explanation": "Um par pronto para comparar.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Einerseits ist es billig, andererseits ist es weit.",
+   "rate": 1.05,
    "options": [
     "Embora fosse tarde, saímos.",
     "Está chovendo, mesmo assim vou passear.",
     "Por um lado é barato, por outro é longe."
    ],
    "answer": 2,
-   "explanation": "Um par pronto para comparar.",
    "why": [
     "“Embora fosse tarde, saímos.” se diz “Obwohl es spät war, gingen wir aus.”.",
     "“Está chovendo, mesmo assim vou passear.” se diz “Es regnet, trotzdem gehe ich spazieren.”.",
@@ -215,12 +220,13 @@
    }
   },
   {
-   "id": "de-w19-a4-t",
+   "id": "de-w19-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Está chovendo, mesmo assim vou passear.",
-   "instruction": "Escreva em alemão. Use: trotzdem",
+   "prompt": "trotzdem ich gehe",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "trotzdem gehe ich",
     "Es regnet, trotzdem gehe ich spazieren."
    ],
    "explanation": "Depois de trotzdem vem logo o verbo.",
@@ -231,6 +237,21 @@
    "more": {
     "text": "Ja, trotzdem nehme ich sie.",
     "translation": "É, mesmo assim vou ficar com ele."
+   }
+  },
+  {
+   "id": "de-w19-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Por causa da chuva ficamos aqui.",
+   "instruction": "Escreva em alemão. Use: Wegen",
+   "answers": [
+    "Wegen des Regens bleiben wir hier."
+   ],
+   "explanation": "Wegen: der e das viram des, com -s no fim.",
+   "example": {
+    "text": "Wegen des Regens bleiben wir hier.",
+    "translation": "Por causa da chuva ficamos aqui."
    }
   },
   {

@@ -1,0 +1,78 @@
+# Leitura (A1) e conversas com escolha. Formato: ver scripts/build-more.mjs
+@ 1
+t Zwei Freunde | Hallo! Ich heiße Ana. Ich komme aus Brasilien und wohne in São Paulo. Das ist Leo. Er kommt aus Japan. | Olá! Eu me chamo Ana. Venho do Brasil e moro em São Paulo. Este é o Leo. Ele vem do Japão.
+q De onde vem Leo? | Do Japão | Do Brasil | De São Paulo # 5
+@ 2
+t Im Krankenhaus | Ich heiße Julia. Ich bin dreißig Jahre alt. Ich arbeite im Krankenhaus. Mein Bruder ist Student und lernt Deutsch. | Eu me chamo Julia. Tenho trinta anos. Trabalho no hospital. Meu irmão é estudante e aprende alemão.
+q O que o irmão faz? | Estuda | Trabalha no hospital | É professor # 4
+c Tom | Was machst du beruflich? = O que você faz profissionalmente?
+o Ich bin Lehrerin. = Eu sou professora. | ok | Toll! Ich arbeite im Krankenhaus. = Que legal! Eu trabalho no hospital.
+o Ich bin Student. = Eu sou estudante. | ok | Was lernst du? = O que você estuda?
+o Ich bin zwanzig Jahre alt. = Eu tenho vinte anos. | não | Und was machst du? = E o que você faz? | Ele perguntou o que você faz, não a sua idade.
+@ 3
+t Meine Familie | Das ist meine Familie. Ich habe zwei Schwestern und einen Bruder. Mein Bruder ist groß und lustig. Meine Mutter mag Musik, aber sie mag keinen Kaffee. | Esta é a minha família. Eu tenho duas irmãs e um irmão. Meu irmão é alto e engraçado. Minha mãe gosta de música, mas não gosta de café.
+q De que a mãe não gosta? | De café | De música | De livros # 4
+@ 4
+t Anas Tag | Ana steht um sechs auf. Sie frühstückt um sieben und fährt mit dem Bus. Sie trinkt immer Tee. Am Sonntag kocht sie mit Tom. | Ana se levanta às seis. Ela toma café da manhã às sete e vai de ônibus. Ela sempre toma chá. No domingo ela cozinha com o Tom.
+q O que Ana faz no domingo? | Cozinha com o Tom | Trabalha | Toma o ônibus # 4
+c Ana | Wann stehst du auf? = Quando você se levanta?
+o Ich stehe um sechs auf. = Eu me levanto às seis. | ok | Ich auch! = Eu também!
+o Am Sonntag um elf. = No domingo, às onze. | ok | Um elf? Du hast Glück! = Às onze? Que sorte!
+o Ich schlafe um elf. = Eu durmo às onze. | não | Und wann stehst du auf? = E quando você se levanta? | Ela perguntou a hora de se levantar (aufstehen), não de dormir.
+@ 5
+t Im Café | Tom ist im Café mit Ana. Tom möchte einen Kaffee und ein Brötchen. Ana trinkt keinen Kaffee. Sie möchte einen Apfelsaft, bitte. | Tom está no café com a Ana. Tom gostaria de um café e um pãozinho. Ana não toma café. Ela gostaria de um suco de maçã, por favor.
+q O que Ana quer beber? | Suco de maçã | Café | Leite # 4
+@ 6
+t Meine Wohnung | Ich wohne in einer Wohnung neben dem Park. Es gibt zwei Zimmer und eine Küche. Meine Katze schläft immer unter dem Bett. Der Bahnhof ist weit, aber es gibt einen Bus. | Moro em um apartamento ao lado do parque. Há dois cômodos e uma cozinha. Meu gato sempre dorme embaixo da cama. A estação é longe, mas tem um ônibus.
+q Onde o gato dorme? | Embaixo da cama | Na cozinha | No parque # 3
+c Mann | Entschuldigung, wo ist der Bahnhof? = Com licença, onde fica a estação?
+o Gehen Sie geradeaus und dann nach links. = Siga em frente e depois à esquerda. | ok | Danke sehr! = Muito obrigado!
+o Der Bahnhof ist neben dem Park. = A estação fica ao lado do parque. | ok | Ist es weit? = É longe?
+o Eine Fahrkarte nach Berlin, bitte. = Uma passagem para Berlim, por favor. | não | Wie bitte? = Como? | Ele está pedindo informação. Essa frase serve para comprar passagem.
+@ 7
+t Im Geschäft | Julia ist in einem Geschäft. Das Hemd ist schön, aber zu groß. Sie nimmt die blaue Jacke. Leider hat sie keine Zeit für die Schuhe. | Julia está em uma loja. A camisa é bonita, mas grande demais. Ela leva a jaqueta azul. Infelizmente não tem tempo para os sapatos.
+q O que Julia leva? | A jaqueta azul | A camisa | Os sapatos # 3
+@ 8
+t Gestern und morgen | Gestern war ich am Meer. Ich habe mit Tom eine Pizza gegessen. Wir haben auch einen Film gesehen. Morgen fahre ich nach Berlin. | Ontem eu estava no mar. Comi uma pizza com o Tom. Também vimos um filme. Amanhã vou para Berlim.
+q O que a pessoa vai fazer amanhã? | Ir a Berlim | Ver um filme | Comer pizza # 4
+c Tom | Was hast du gestern gemacht? = O que você fez ontem?
+o Ich bin ans Meer gefahren. = Eu fui ao mar. | ok | Toll! War es kalt? = Que legal! Estava frio?
+o Ich war zu Hause. Ich war müde. = Eu estava em casa. Estava cansado. | ok | Ich auch. Ich habe einen Film gesehen. = Eu também. Vi um filme.
+o Morgen fahre ich nach Berlin. = Amanhã vou para Berlim. | não | Und gestern? = E ontem? | Ele perguntou sobre ontem (gestern); essa frase fala de amanhã.
+@ 10
+c Ana | Welches Hotel ist besser? = Qual hotel é melhor?
+o Das hier ist billiger. = Este é mais barato. | ok | Gut, wir nehmen es. = Certo, vamos ficar com ele.
+o Das hier ist schöner, aber teuer. = Este é mais bonito, mas caro. | ok | Wir haben nicht viel Geld. = Não temos muito dinheiro.
+o Es geht mir besser, danke. = Estou melhor, obrigado. | não | Nein, das Hotel! = Não, o hotel! | Ela quer comparar hotéis; essa frase fala da sua saúde.
+@ 12
+c Tom | Gefällt dir die Jacke? = Você gosta da jaqueta?
+o Ja, sie gefällt mir sehr. = Sim, gosto muito dela. | ok | Dann nimm sie! = Então leve!
+o Ja, aber sie passt mir nicht. = Sim, mas não me serve. | ok | Ich suche eine andere. = Vou procurar outra.
+o Ja, ich gefalle die Jacke. = (frase com erro) | não | Wie bitte? = Como? | É a jaqueta que agrada a mim: Die Jacke gefällt mir.
+@ 14
+c Mann | Guten Abend. Wie kann ich Ihnen helfen? = Boa noite. Como posso ajudar?
+o Die Heizung funktioniert nicht. = O aquecimento não funciona. | ok | Ich gebe Ihnen ein anderes Zimmer. = Vou lhe dar outro quarto.
+o Ich möchte ein Zimmer reservieren. = Eu gostaria de reservar um quarto. | ok | Gern. Für wie viele Tage? = Claro. Para quantos dias?
+o Gib mir ein Zimmer! = Me dá um quarto! | não | Wie bitte? = Como é? | Com desconhecidos, use a forma respeitosa: Ich möchte… ou Könnten Sie…
+@ 16
+c Ana | Ich bin immer müde. Was würdest du tun? = Estou sempre cansada. O que você faria?
+o An deiner Stelle würde ich mehr schlafen. = No seu lugar, eu dormiria mais. | ok | Ja, du hast recht. = Sim, você tem razão.
+o Ich würde zum Arzt gehen. = Eu iria ao médico. | ok | Gut, ich rufe morgen an. = Certo, ligo amanhã.
+o Wenn ich würde schlafen. = (frase com erro) | não | Wie bitte? = Como? | Com wenn, o verbo vai para o fim: Wenn ich schlafen würde…
+@ 18
+c Tom | Was hat der Arzt gesagt? = O que o médico disse?
+o Er hat gesagt, ich soll mehr schlafen. = Ele disse para eu dormir mais. | ok | Dann geh nach Hause! = Então vá para casa!
+o Er hat gesagt, dass alles gut ist. = Ele disse que está tudo bem. | ok | Zum Glück! = Que sorte!
+o Er hat gesagt, dass ist alles gut. = (frase com erro) | não | Wie bitte? = Como? | Depois de dass, o verbo vai para o fim: dass alles gut ist.
+@ 9
+t Der falsche Zug | Gestern habe ich lange auf den Zug gewartet. Ich war müde und habe nichts gehört. Der Zug ist gekommen und ich bin eingestiegen. Nach einer Stunde war ich am Meer, weil es der falsche Zug war! | Ontem esperei muito pelo trem. Estava cansado e não ouvi nada. O trem veio e eu entrei. Depois de uma hora eu estava no mar, porque era o trem errado!
+q O que aconteceu? | Pegou o trem errado | Perdeu o trem | Dormiu em casa # 4
+@ 11
+t Pläne für Samstag | Julia trifft Ana im Kino. Wenn es regnet, bleiben sie zu Hause und kochen. Tom kommt nicht, weil er arbeiten muss. Julia glaubt, dass er sehr müde ist. | Julia vai encontrar a Ana no cinema. Se chover, elas ficam em casa e cozinham. Tom não vai porque tem que trabalhar. Julia acha que ele está muito cansado.
+q Por que Tom não vai? | Tem que trabalhar | Está doente | Não gosta de cinema # 3
+@ 13
+t Die neue Arbeit | Tom hat eine neue Arbeit. Er muss früh aufstehen, aber er muss keine Uniform tragen. Sein Chef sagt, dass er Fragen stellen darf. Tom freut sich auf den ersten Tag. | Tom tem um novo trabalho. Ele tem que levantar cedo, mas não precisa usar uniforme. O chefe diz que ele pode fazer perguntas. Tom está ansioso pelo primeiro dia.
+q O que Tom não precisa fazer? | Usar uniforme | Levantar cedo | Fazer perguntas # 2
+@ 15
+t Der verlorene Schlüssel | Als Ana nach Hause kam, sah sie, dass sie ihren Schlüssel vergessen hatte. Sie hatte den ganzen Tag gearbeitet und war müde. Plötzlich hörte sie etwas im Haus. Zum Glück war es nur ihre Schwester. | Quando Ana chegou em casa, viu que tinha esquecido a chave. Ela tinha trabalhado o dia todo e estava cansada. De repente ouviu algo na casa. Por sorte, era só a irmã dela.
+q Quem estava na casa? | A irmã | O gato | O vizinho # 4

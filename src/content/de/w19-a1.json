@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w19-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gegen",
+     "translation": "contra"
+    },
+    {
+     "term": "Erklärt",
+     "translation": "explicado"
+    },
+    {
+     "term": "reise",
+     "translation": "(eu) viajo"
+    },
+    {
+     "term": "zuerst",
+     "translation": "primeiro"
+    },
+    {
+     "term": "Weihnachten",
+     "translation": "Natal"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -91,10 +120,6 @@
     {
      "term": "stimme",
      "translation": "(stimme zu) concordo"
-    },
-    {
-     "term": "sehe",
-     "translation": "(eu) vejo"
     }
    ]
   },
@@ -119,10 +144,6 @@
     {
      "term": "stimme",
      "translation": "(stimme zu) concordo"
-    },
-    {
-     "term": "sehe",
-     "translation": "(eu) vejo"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -135,6 +156,10 @@
    "type": "words",
    "items": [
     {
+     "term": "sehe",
+     "translation": "(eu) vejo"
+    },
+    {
      "term": "sollten",
      "translation": "deveríamos"
     },
@@ -145,10 +170,6 @@
     {
      "term": "richtig",
      "translation": "certo"
-    },
-    {
-     "term": "beim",
-     "translation": "ao, durante"
     }
    ]
   },
@@ -159,6 +180,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "sehe",
+     "translation": "(eu) vejo"
+    },
+    {
      "term": "sollten",
      "translation": "deveríamos"
     },
@@ -169,21 +194,21 @@
     {
      "term": "richtig",
      "translation": "certo"
-    },
-    {
-     "term": "beim",
-     "translation": "ao, durante"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "Ich finde, wir sollten von zu Hause arbeiten.",
-    "translation": "Acho que deveríamos trabalhar de casa."
+    "text": "Das sehe ich anders.",
+    "translation": "Vejo isso de outro jeito."
    }
   },
   {
    "type": "words",
    "items": [
+    {
+     "term": "beim",
+     "translation": "ao, durante"
+    },
     {
      "term": "benutzen",
      "translation": "usar"
@@ -199,10 +224,6 @@
     {
      "term": "Spielen",
      "translation": "jogar, brincar"
-    },
-    {
-     "term": "lehrer",
-     "translation": "professor(es)"
     }
    ]
   },
@@ -213,6 +234,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "beim",
+     "translation": "ao, durante"
+    },
+    {
      "term": "benutzen",
      "translation": "usar"
     },
@@ -227,10 +252,6 @@
     {
      "term": "Spielen",
      "translation": "jogar, brincar"
-    },
-    {
-     "term": "lehrer",
-     "translation": "professor(es)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -281,25 +302,26 @@
   },
   {
    "id": "de-w19-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “preço”?",
-   "options": [
-    "der Preis",
-    "recht haben",
-    "der Meinung sein"
-   ],
-   "answer": 0,
    "explanation": "der Preis = preço",
-   "why": [
-    "",
-    "“recht haben” quer dizer “ter razão”.",
-    "“der Meinung sein” quer dizer “ser da opinião”."
-   ],
    "example": {
     "text": "Es kommt auf den Preis an.",
     "translation": "Depende do preço."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "der Preis",
+   "rate": 1.05,
+   "options": [
+    "preço",
+    "ter razão",
+    "ser da opinião"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“ter razão” se diz “recht haben”.",
+    "“ser da opinião” se diz “der Meinung sein”."
+   ]
   },
   {
    "id": "de-w19-a1-d",
@@ -376,6 +398,41 @@
    "exampleTranslation": "Você tem razão."
   },
   {
+   "id": "de-w19-a1-y1",
+   "term": "stimmt",
+   "translation": "está certo",
+   "example": "Ich bin der Meinung, dass das stimmt.",
+   "exampleTranslation": "Sou da opinião de que isso está certo."
+  },
+  {
+   "id": "de-w19-a1-y2",
+   "term": "stimme",
+   "translation": "(stimme zu) concordo",
+   "example": "Da stimme ich dir zu.",
+   "exampleTranslation": "Nisso concordo com você."
+  },
+  {
+   "id": "de-w19-a1-y3",
+   "term": "sehe",
+   "translation": "(eu) vejo",
+   "example": "Das sehe ich anders.",
+   "exampleTranslation": "Vejo isso de outro jeito."
+  },
+  {
+   "id": "de-w19-a1-y4",
+   "term": "sollten",
+   "translation": "deveríamos",
+   "example": "Ich finde, wir sollten von zu Hause arbeiten.",
+   "exampleTranslation": "Acho que deveríamos trabalhar de casa."
+  },
+  {
+   "id": "de-w19-a1-y5",
+   "term": "verlieren",
+   "translation": "perder",
+   "example": "Aber wir verlieren viel Zeit.",
+   "exampleTranslation": "Mas perdemos muito tempo."
+  },
+  {
    "id": "de-w19-a1-x1",
    "term": "richtig",
    "translation": "certo",
@@ -416,13 +473,6 @@
    "translation": "jogar, brincar",
    "example": "Obwohl Handys beim Lernen helfen können, benutzen die meisten Schüler sie zum Spielen.",
    "exampleTranslation": "Embora celulares possam ajudar a aprender, a maioria dos alunos os usa para jogar."
-  },
-  {
-   "id": "de-w19-a1-x7",
-   "term": "lehrer",
-   "translation": "professor(es)",
-   "example": "Lehrer sagen: Je seltener das Handy da ist, desto mehr sprechen die Kinder miteinander.",
-   "exampleTranslation": "Os professores dizem: quanto menos o celular está presente, mais as crianças conversam."
   }
  ]
 }

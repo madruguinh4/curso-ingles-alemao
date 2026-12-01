@@ -41,13 +41,19 @@
    "id": "en-w16-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “I wish I spoke German.”?",
    "options": [
-    "I wish I spoke German.",
-    "I wish I speak German."
+    "Quem me dera falar alemão.",
+    "Queria que não estivesse tão frio.",
+    "Ele queria ter um jardim."
    ],
    "answer": 0,
    "explanation": "Desejo de agora: wish + passado.",
+   "why": [
+    "",
+    "“Queria que não estivesse tão frio.” se diz “I wish it weren't so cold.”.",
+    "“Ele queria ter um jardim.” se diz “He wishes he had a garden.”."
+   ],
    "example": {
     "text": "I wish I spoke German.",
     "translation": "Quem me dera falar alemão."
@@ -149,16 +155,17 @@
   },
   {
    "id": "en-w16-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I'd rather stay at home.”?",
+   "explanation": "I'd rather, sem to.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'd rather stay at home.",
+   "rate": 1.05,
    "options": [
     "Quem me dera falar alemão.",
     "Prefiro ficar em casa.",
     "Queria que não estivesse tão frio."
    ],
    "answer": 1,
-   "explanation": "I'd rather, sem to.",
    "why": [
     "“Quem me dera falar alemão.” se diz “I wish I spoke German.”.",
     "",
@@ -221,6 +228,21 @@
    "more": {
     "text": "I'd rather sleep!",
     "translation": "Eu prefiro dormir!"
+   }
+  },
+  {
+   "id": "en-w16-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "I wish I speak German.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "I wish I spoke German."
+   ],
+   "explanation": "Desejo de agora: wish + passado.",
+   "example": {
+    "text": "I wish I spoke German.",
+    "translation": "Quem me dera falar alemão."
    }
   },
   {

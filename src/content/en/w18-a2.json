@@ -68,14 +68,18 @@
   },
   {
    "id": "en-w18-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "He told me he would come.",
-    "He said me he would come."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele me disse que viria.”",
+   "tokens": [
+    "He",
+    "told",
+    "me",
+    "he",
+    "would",
+    "come"
    ],
-   "answer": 0,
+   "answer": "He told me he would come",
    "explanation": "Will vira would. Told sempre diz a quem.",
    "example": {
     "text": "He told me he would come.",
@@ -151,16 +155,17 @@
   },
   {
    "id": "en-w18-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “She promised to help.”?",
+   "explanation": "Promised to = prometeu fazer.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "She promised to help.",
+   "rate": 1.05,
    "options": [
     "Ela disse que estava cansada.",
     "Ela prometeu ajudar.",
     "Ele me disse que viria."
    ],
    "answer": 1,
-   "explanation": "Promised to = prometeu fazer.",
    "why": [
     "“Ela disse que estava cansada.” se diz “She said she was tired.”.",
     "",
@@ -222,11 +227,11 @@
    }
   },
   {
-   "id": "en-w18-a2-t",
+   "id": "en-w18-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Ele me disse que viria.",
-   "instruction": "Escreva em inglês. Use: would",
+   "prompt": "He said me he would come.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "He told me he would come."
    ],
@@ -238,6 +243,21 @@
    "more": {
     "text": "But he told me he would come!",
     "translation": "Mas ele me disse que viria!"
+   }
+  },
+  {
+   "id": "en-w18-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Disseram que tinham perdido a chave.",
+   "instruction": "Escreva em inglês. Use: lost",
+   "answers": [
+    "They said they had lost the key."
+   ],
+   "explanation": "Lost vira had lost.",
+   "example": {
+    "text": "They said they had lost the key.",
+    "translation": "Disseram que tinham perdido a chave."
    }
   },
   {

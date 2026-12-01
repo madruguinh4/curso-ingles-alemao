@@ -13,6 +13,8 @@ export interface Profile {
   theme: 'system' | 'light' | 'dark'
   textScale: 1 | 1.15 | 1.3
   micAllowed: boolean
+  /** sons de acerto e de fim de lição; ausente = ligados */
+  sounds?: boolean
   /** voz escolhida por idioma (voiceURI); vazio = automática */
   voices?: Partial<Record<Language, string>>
   createdAt: string
@@ -56,6 +58,19 @@ export interface CardRow extends Card {
   vocabId: string
 }
 
+/** Cada resposta da revisão. Não dá para reconstruir depois: é o que permite medir e ajustar a memória. */
+export interface ReviewLog {
+  id?: number
+  enrollmentId: number
+  vocabId: string
+  /** 1 errei · 2 difícil · 3 bom · 4 fácil */
+  rating: number
+  /** dias desde a revisão anterior; null na primeira */
+  elapsedDays: number | null
+  stability: number
+  at: string
+}
+
 export interface Completion {
   id?: number
   enrollmentId: number
@@ -90,6 +105,7 @@ export class AppDB extends Dexie {
   completions!: EntityTable<Completion, 'id'>
   studyDays!: EntityTable<StudyDay, 'id'>
   assessments!: EntityTable<AssessmentResult, 'id'>
+  reviews!: EntityTable<ReviewLog, 'id'>
 
   constructor() {
     super('curso-idiomas')
@@ -107,6 +123,7 @@ export class AppDB extends Dexie {
       studyDays: '++id, enrollmentId, [enrollmentId+date]',
       assessments: '++id, enrollmentId, [enrollmentId+weekNumber]',
     })
+    this.version(3).stores({ reviews: '++id, enrollmentId, vocabId, at' })
   }
 }
 

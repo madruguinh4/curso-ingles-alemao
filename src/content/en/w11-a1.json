@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w11-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "private",
+     "translation": "particular"
+    },
+    {
+     "term": "allow",
+     "translation": "permitir"
+    },
+    {
+     "term": "pink",
+     "translation": "rosa (cor)"
+    },
+    {
+     "term": "trains",
+     "translation": "trens"
+    },
+    {
+     "term": "body",
+     "translation": "corpo"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -235,25 +264,26 @@
   },
   {
    "id": "en-w11-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “ganhar”?",
-   "options": [
-    "win",
-    "marry",
-    "tell"
-   ],
-   "answer": 0,
    "explanation": "win = ganhar",
-   "why": [
-    "",
-    "“marry” quer dizer “casar com”.",
-    "“tell” quer dizer “contar, dizer”."
-   ],
    "example": {
     "text": "I think she'll win.",
     "translation": "Acho que ela vai ganhar."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "win",
+   "rate": 0.95,
+   "options": [
+    "ganhar",
+    "casar com",
+    "contar, dizer"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“casar com” se diz “marry”.",
+    "“contar, dizer” se diz “tell”."
+   ]
   },
   {
    "id": "en-w11-a1-d",
@@ -325,6 +355,48 @@
    "translation": "casar com",
    "example": "Will you marry me?",
    "exampleTranslation": "Você quer casar comigo?"
+  },
+  {
+   "id": "en-w11-a1-y1",
+   "term": "won't",
+   "translation": "não vou, não vai",
+   "example": "I won't tell anyone.",
+   "exampleTranslation": "Não vou contar a ninguém."
+  },
+  {
+   "id": "en-w11-a1-y2",
+   "term": "will",
+   "translation": "(futuro)",
+   "example": "It will be sunny tomorrow.",
+   "exampleTranslation": "Vai fazer sol amanhã."
+  },
+  {
+   "id": "en-w11-a1-y3",
+   "term": "be",
+   "translation": "ser, estar",
+   "example": "It will be sunny tomorrow.",
+   "exampleTranslation": "Vai fazer sol amanhã."
+  },
+  {
+   "id": "en-w11-a1-y4",
+   "term": "she'll",
+   "translation": "ela vai",
+   "example": "I think she'll win.",
+   "exampleTranslation": "Acho que ela vai ganhar."
+  },
+  {
+   "id": "en-w11-a1-y5",
+   "term": "heavy",
+   "translation": "pesado",
+   "example": "This bag is heavy!",
+   "exampleTranslation": "Esta mala está pesada!"
+  },
+  {
+   "id": "en-w11-a1-y6",
+   "term": "so",
+   "translation": "tão, então",
+   "example": "I don't think so.",
+   "exampleTranslation": "Acho que não."
   },
   {
    "id": "en-w11-a1-x2",

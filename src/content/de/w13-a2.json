@@ -65,14 +65,17 @@
   },
   {
    "id": "de-w13-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Er wäscht sich die Hände.",
-    "Er wäscht seine Hände sich."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele lava as mãos.”",
+   "tokens": [
+    "Er",
+    "wäscht",
+    "sich",
+    "die",
+    "Hände"
    ],
-   "answer": 0,
+   "answer": "Er wäscht sich die Hände",
    "explanation": "Mãos não são \"suas\": sich die Hände.",
    "example": {
     "text": "Er wäscht sich die Hände.",
@@ -148,16 +151,17 @@
   },
   {
    "id": "de-w13-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ich fühle mich schlecht.”?",
+   "explanation": "Sentir-se = sich fühlen.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich fühle mich schlecht.",
+   "rate": 0.95,
    "options": [
     "Estou me sentindo mal.",
     "Estou ansioso pelas férias.",
     "Ele lava as mãos."
    ],
    "answer": 0,
-   "explanation": "Sentir-se = sich fühlen.",
    "why": [
     "",
     "“Estou ansioso pelas férias.” se diz “Ich freue mich auf den Urlaub.”.",
@@ -223,11 +227,11 @@
    }
   },
   {
-   "id": "de-w13-a2-t",
+   "id": "de-w13-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Ele lava as mãos.",
-   "instruction": "Escreva em alemão. Use: wäscht",
+   "prompt": "Er wäscht seine Hände sich.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Er wäscht sich die Hände."
    ],
@@ -235,6 +239,25 @@
    "example": {
     "text": "Er wäscht sich die Hände.",
     "translation": "Ele lava as mãos."
+   }
+  },
+  {
+   "id": "de-w13-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Nós nos encontramos às oito.",
+   "instruction": "Escreva em alemão. Use: treffen",
+   "answers": [
+    "Wir treffen uns um acht."
+   ],
+   "explanation": "Nós nos = wir… uns.",
+   "example": {
+    "text": "Wir treffen uns um acht.",
+    "translation": "Nós nos encontramos às oito."
+   },
+   "more": {
+    "text": "Wann treffen wir uns?",
+    "translation": "Quando nos encontramos?"
    }
   },
   {

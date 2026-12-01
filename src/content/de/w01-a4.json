@@ -92,13 +92,19 @@
    "id": "de-w01-a4-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Ich wohne in São Paulo.”?",
    "options": [
-    "Ich wohne in São Paulo.",
-    "Ich wohnen in São Paulo."
+    "Eu moro em São Paulo.",
+    "Ele vem do Japão.",
+    "Onde você mora?"
    ],
    "answer": 0,
    "explanation": "Com ich, o verbo termina em -e.",
+   "why": [
+    "",
+    "“Ele vem do Japão.” se diz “Er kommt aus Japan.”.",
+    "“Onde você mora?” se diz “Wo wohnst du?”."
+   ],
    "example": {
     "text": "Ich wohne in São Paulo.",
     "translation": "Eu moro em São Paulo."
@@ -136,16 +142,17 @@
   },
   {
    "id": "de-w01-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Wo wohnst du?”?",
+   "explanation": "Wo = onde; woher = de onde.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wo wohnst du?",
+   "rate": 0.8,
    "options": [
     "De onde você vem?",
     "Onde você mora?",
     "Eu venho do Brasil."
    ],
    "answer": 1,
-   "explanation": "Wo = onde; woher = de onde.",
    "why": [
     "“De onde você vem?” se diz “Woher kommst du?”.",
     "",
@@ -196,6 +203,21 @@
    "example": {
     "text": "Wo wohnst du?",
     "translation": "Onde você mora?"
+   }
+  },
+  {
+   "id": "de-w01-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich wohnen in São Paulo.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Ich wohne in São Paulo."
+   ],
+   "explanation": "Com ich, o verbo termina em -e.",
+   "example": {
+    "text": "Ich wohne in São Paulo.",
+    "translation": "Eu moro em São Paulo."
    }
   },
   {

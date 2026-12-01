@@ -69,14 +69,17 @@
   },
   {
    "id": "en-w07-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "How much are these shoes?",
-    "How much is these shoes?"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quanto custam estes sapatos?”",
+   "tokens": [
+    "How",
+    "much",
+    "are",
+    "these",
+    "shoes"
    ],
-   "answer": 0,
+   "answer": "How much are these shoes",
    "explanation": "Vários: How much are.",
    "example": {
     "text": "How much are these shoes?",
@@ -148,16 +151,17 @@
   },
   {
    "id": "en-w07-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I'll take the blue one.”?",
+   "explanation": "One evita repetir a palavra.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'll take the blue one.",
+   "rate": 0.8,
    "options": [
     "Vou levar o azul.",
     "Quanto custa esta camisa?",
     "Quanto custam estes sapatos?"
    ],
    "answer": 0,
-   "explanation": "One evita repetir a palavra.",
    "why": [
     "",
     "“Quanto custa esta camisa?” se diz “How much is this shirt?”.",
@@ -215,11 +219,11 @@
    }
   },
   {
-   "id": "en-w07-a2-t",
+   "id": "en-w07-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Quanto custam estes sapatos?",
-   "instruction": "Escreva em inglês. Use: are",
+   "prompt": "How much is these shoes?",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "How much are these shoes?"
    ],
@@ -231,6 +235,21 @@
    "more": {
     "text": "The keys are on the table.",
     "translation": "As chaves estão na mesa."
+   }
+  },
+  {
+   "id": "en-w07-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Posso experimentar?",
+   "instruction": "Escreva em inglês. Use: try",
+   "answers": [
+    "Can I try it on?"
+   ],
+   "explanation": "Try on = experimentar roupa.",
+   "example": {
+    "text": "Can I try it on?",
+    "translation": "Posso experimentar?"
    }
   },
   {

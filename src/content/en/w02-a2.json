@@ -66,14 +66,17 @@
   },
   {
    "id": "en-w02-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "I have twenty years.",
-    "I am twenty years old."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tenho vinte anos.”",
+   "tokens": [
+    "I",
+    "am",
+    "twenty",
+    "years",
+    "old"
    ],
-   "answer": 1,
+   "answer": "I am twenty years old",
    "explanation": "Idade usa am, não have.",
    "example": {
     "text": "I am twenty years old.",
@@ -148,16 +151,17 @@
   },
   {
    "id": "en-w02-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “My brother is eighteen.”?",
+   "explanation": "De 13 a 19, o número termina em -teen.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "My brother is eighteen.",
+   "rate": 0.8,
    "options": [
     "Meu irmão tem dezoito anos.",
     "Quantos anos você tem?",
     "Eu tenho vinte anos."
    ],
    "answer": 0,
-   "explanation": "De 13 a 19, o número termina em -teen.",
    "why": [
     "",
     "“Quantos anos você tem?” se diz “How old are you?”.",
@@ -215,11 +219,11 @@
    }
   },
   {
-   "id": "en-w02-a2-t",
+   "id": "en-w02-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Eu tenho vinte anos.",
-   "instruction": "Escreva em inglês. Use: am",
+   "prompt": "I have twenty years.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "I am twenty years old.",
     "I'm twenty years old."
@@ -232,6 +236,26 @@
    "more": {
     "text": "I am Brazilian.",
     "translation": "Eu sou brasileira."
+   }
+  },
+  {
+   "id": "en-w02-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela tem trinta anos.",
+   "instruction": "Escreva em inglês. Use: is",
+   "answers": [
+    "She is thirty.",
+    "She's thirty."
+   ],
+   "explanation": "Com she, use is.",
+   "example": {
+    "text": "She is thirty.",
+    "translation": "Ela tem trinta anos."
+   },
+   "more": {
+    "text": "He is only ten.",
+    "translation": "Ele só tem dez anos."
    }
   },
   {

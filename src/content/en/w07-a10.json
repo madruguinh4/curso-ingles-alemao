@@ -1,0 +1,417 @@
+{
+ "id": "en-w07-a10",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "grass",
+     "translation": "grama"
+    },
+    {
+     "term": "animal",
+     "translation": "animal"
+    },
+    {
+     "term": "ice",
+     "translation": "gelo"
+    },
+    {
+     "term": "star",
+     "translation": "estrela"
+    },
+    {
+     "term": "player",
+     "translation": "jogador"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "grass",
+     "translation": "grama"
+    },
+    {
+     "term": "animal",
+     "translation": "animal"
+    },
+    {
+     "term": "ice",
+     "translation": "gelo"
+    },
+    {
+     "term": "star",
+     "translation": "estrela"
+    },
+    {
+     "term": "player",
+     "translation": "jogador"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "excited",
+     "translation": "animado"
+    },
+    {
+     "term": "February",
+     "translation": "fevereiro"
+    },
+    {
+     "term": "brain",
+     "translation": "cérebro"
+    },
+    {
+     "term": "horse",
+     "translation": "cavalo"
+    },
+    {
+     "term": "king",
+     "translation": "rei"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "excited",
+     "translation": "animado"
+    },
+    {
+     "term": "February",
+     "translation": "fevereiro"
+    },
+    {
+     "term": "brain",
+     "translation": "cérebro"
+    },
+    {
+     "term": "horse",
+     "translation": "cavalo"
+    },
+    {
+     "term": "king",
+     "translation": "rei"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w07-a10-s1",
+   "explanation": "grass = grama",
+   "example": {
+    "text": "My dog sometimes eats grass.",
+    "translation": "Meu cachorro às vezes come mato."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My dog sometimes eats grass.",
+   "rate": 0.8,
+   "options": [
+    "Este animal é muito inteligente.",
+    "Tenho uma bolsa de gelo.",
+    "Meu cachorro às vezes come mato."
+   ],
+   "answer": 2,
+   "why": [
+    "“Este animal é muito inteligente.” se diz “This animal is very clever.”.",
+    "“Tenho uma bolsa de gelo.” se diz “I have an ice bag.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w07-a10-s2",
+   "explanation": "animal = animal",
+   "example": {
+    "text": "This animal is very clever.",
+    "translation": "Este animal é muito inteligente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este animal é muito inteligente.”",
+   "tokens": [
+    "This",
+    "animal",
+    "is",
+    "very",
+    "clever"
+   ],
+   "answer": "This animal is very clever"
+  },
+  {
+   "id": "en-w07-a10-s3",
+   "explanation": "ice = gelo",
+   "example": {
+    "text": "I have an ice bag.",
+    "translation": "Tenho uma bolsa de gelo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have an ___ bag. (Tenho uma bolsa de gelo.)",
+   "answers": [
+    "ice"
+   ]
+  },
+  {
+   "id": "en-w07-a10-s4",
+   "explanation": "star = estrela",
+   "example": {
+    "text": "Do you see that star?",
+    "translation": "Está vendo aquela estrela?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you see that star?",
+   "rate": 0.8,
+   "options": [
+    "Está vendo aquela estrela?",
+    "Você é jogador de tênis.",
+    "Estou muito animado para dormir."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você é jogador de tênis.” se diz “You are a tennis player.”.",
+    "“Estou muito animado para dormir.” se diz “I'm too excited to sleep.”."
+   ]
+  },
+  {
+   "id": "en-w07-a10-s5",
+   "explanation": "player = jogador",
+   "example": {
+    "text": "You are a tennis player.",
+    "translation": "Você é jogador de tênis."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você é jogador de tênis.”",
+   "tokens": [
+    "You",
+    "are",
+    "a",
+    "tennis",
+    "player"
+   ],
+   "answer": "You are a tennis player"
+  },
+  {
+   "id": "en-w07-a10-s6",
+   "explanation": "excited = animado",
+   "example": {
+    "text": "I'm too excited to sleep.",
+    "translation": "Estou muito animado para dormir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm too ___ to sleep. (Estou muito animado para dormir.)",
+   "answers": [
+    "excited"
+   ]
+  },
+  {
+   "id": "en-w07-a10-s7",
+   "explanation": "February = fevereiro",
+   "example": {
+    "text": "It's very cold here in February.",
+    "translation": "Faz muito frio aqui em fevereiro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's very cold here in February.",
+   "rate": 0.8,
+   "options": [
+    "Faz muito frio aqui em fevereiro.",
+    "Meu cérebro dói.",
+    "Um cavalo é um animal."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Meu cérebro dói.” se diz “My brain hurts.”.",
+    "“Um cavalo é um animal.” se diz “A horse is an animal.”."
+   ]
+  },
+  {
+   "id": "en-w07-a10-s8",
+   "explanation": "brain = cérebro",
+   "example": {
+    "text": "My brain hurts.",
+    "translation": "Meu cérebro dói."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu cérebro dói.”",
+   "tokens": [
+    "My",
+    "brain",
+    "hurts"
+   ],
+   "answer": "My brain hurts"
+  },
+  {
+   "id": "en-w07-a10-s9",
+   "explanation": "horse = cavalo",
+   "example": {
+    "text": "A horse is an animal.",
+    "translation": "Um cavalo é um animal."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "A ___ is an animal. (Um cavalo é um animal.)",
+   "answers": [
+    "horse"
+   ]
+  },
+  {
+   "id": "en-w07-a10-s10",
+   "explanation": "king = rei",
+   "example": {
+    "text": "Do you need a king?",
+    "translation": "Você precisa de um rei?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you need a king?",
+   "rate": 0.8,
+   "options": [
+    "Meu cachorro às vezes come mato.",
+    "Este animal é muito inteligente.",
+    "Você precisa de um rei?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Meu cachorro às vezes come mato.” se diz “My dog sometimes eats grass.”.",
+    "“Este animal é muito inteligente.” se diz “This animal is very clever.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w07-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "My dog sometimes eats grass.",
+   "answers": [
+    "My dog sometimes eats grass."
+   ],
+   "explanation": "Meu cachorro às vezes come mato.",
+   "lang": "en",
+   "example": {
+    "text": "My dog sometimes eats grass.",
+    "translation": "Meu cachorro às vezes come mato."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w07-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "My dog sometimes eats grass.\nThis animal is very clever.\nI have an ice bag.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w07-a10-v1",
+   "term": "grass",
+   "translation": "grama",
+   "example": "My dog sometimes eats grass.",
+   "exampleTranslation": "Meu cachorro às vezes come mato."
+  },
+  {
+   "id": "en-w07-a10-v2",
+   "term": "animal",
+   "translation": "animal",
+   "example": "This animal is very clever.",
+   "exampleTranslation": "Este animal é muito inteligente."
+  },
+  {
+   "id": "en-w07-a10-v3",
+   "term": "ice",
+   "translation": "gelo",
+   "example": "I have an ice bag.",
+   "exampleTranslation": "Tenho uma bolsa de gelo."
+  },
+  {
+   "id": "en-w07-a10-v4",
+   "term": "star",
+   "translation": "estrela",
+   "example": "Do you see that star?",
+   "exampleTranslation": "Está vendo aquela estrela?"
+  },
+  {
+   "id": "en-w07-a10-v5",
+   "term": "player",
+   "translation": "jogador",
+   "example": "You are a tennis player.",
+   "exampleTranslation": "Você é jogador de tênis."
+  },
+  {
+   "id": "en-w07-a10-v6",
+   "term": "excited",
+   "translation": "animado",
+   "example": "I'm too excited to sleep.",
+   "exampleTranslation": "Estou muito animado para dormir."
+  },
+  {
+   "id": "en-w07-a10-v7",
+   "term": "February",
+   "translation": "fevereiro",
+   "example": "It's very cold here in February.",
+   "exampleTranslation": "Faz muito frio aqui em fevereiro."
+  },
+  {
+   "id": "en-w07-a10-v8",
+   "term": "brain",
+   "translation": "cérebro",
+   "example": "My brain hurts.",
+   "exampleTranslation": "Meu cérebro dói."
+  },
+  {
+   "id": "en-w07-a10-v9",
+   "term": "horse",
+   "translation": "cavalo",
+   "example": "A horse is an animal.",
+   "exampleTranslation": "Um cavalo é um animal."
+  },
+  {
+   "id": "en-w07-a10-v10",
+   "term": "king",
+   "translation": "rei",
+   "example": "Do you need a king?",
+   "exampleTranslation": "Você precisa de um rei?"
+  }
+ ],
+ "sources": [
+  "954186",
+  "57637",
+  "436659",
+  "12058703",
+  "20127",
+  "2545268",
+  "280013",
+  "813322",
+  "282388",
+  "3395810"
+ ]
+}

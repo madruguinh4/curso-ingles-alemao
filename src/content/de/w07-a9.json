@@ -1,0 +1,379 @@
+{
+ "id": "de-w07-a9",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Fische",
+     "translation": "peixes"
+    },
+    {
+     "term": "Schokolade",
+     "translation": "chocolate"
+    },
+    {
+     "term": "Steine",
+     "translation": "pedras"
+    },
+    {
+     "term": "nass",
+     "translation": "molhado"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Fische",
+     "translation": "peixes"
+    },
+    {
+     "term": "Schokolade",
+     "translation": "chocolate"
+    },
+    {
+     "term": "Steine",
+     "translation": "pedras"
+    },
+    {
+     "term": "nass",
+     "translation": "molhado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Spanisch",
+     "translation": "espanhol"
+    },
+    {
+     "term": "erwachsene",
+     "translation": "adultos"
+    },
+    {
+     "term": "Wohnzimmer",
+     "translation": "sala"
+    },
+    {
+     "term": "Spielzeug",
+     "translation": "brinquedo"
+    },
+    {
+     "term": "Führerschein",
+     "translation": "carteira de motorista"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Spanisch",
+     "translation": "espanhol"
+    },
+    {
+     "term": "erwachsene",
+     "translation": "adultos"
+    },
+    {
+     "term": "Wohnzimmer",
+     "translation": "sala"
+    },
+    {
+     "term": "Spielzeug",
+     "translation": "brinquedo"
+    },
+    {
+     "term": "Führerschein",
+     "translation": "carteira de motorista"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w07-a9-s1",
+   "explanation": "Fische = peixes",
+   "example": {
+    "text": "Es gibt Fische.",
+    "translation": "Há peixes."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Es gibt Fische.",
+   "rate": 0.8,
+   "options": [
+    "Há peixes.",
+    "Você gosta de chocolate branco?",
+    "Pedras não nadam."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você gosta de chocolate branco?” se diz “Mögen Sie weiße Schokolade?”.",
+    "“Pedras não nadam.” se diz “Steine können nicht schwimmen.”."
+   ]
+  },
+  {
+   "id": "de-w07-a9-s2",
+   "explanation": "Schokolade = chocolate",
+   "example": {
+    "text": "Mögen Sie weiße Schokolade?",
+    "translation": "Você gosta de chocolate branco?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você gosta de chocolate branco?”",
+   "tokens": [
+    "Mögen",
+    "Sie",
+    "weiße",
+    "Schokolade"
+   ],
+   "answer": "Mögen Sie weiße Schokolade"
+  },
+  {
+   "id": "de-w07-a9-s3",
+   "explanation": "Steine = pedras",
+   "example": {
+    "text": "Steine können nicht schwimmen.",
+    "translation": "Pedras não nadam."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ können nicht schwimmen. (Pedras não nadam.)",
+   "answers": [
+    "Steine"
+   ]
+  },
+  {
+   "id": "de-w07-a9-s4",
+   "explanation": "nass = molhado",
+   "example": {
+    "text": "Bist du nass geworden?",
+    "translation": "Você se molhou?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Bist du nass geworden?",
+   "rate": 0.8,
+   "options": [
+    "Você se molhou?",
+    "Falo um pouco de espanhol.",
+    "O Tom tem uma filha adulta."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Falo um pouco de espanhol.” se diz “Ich spreche ein bisschen Spanisch.”.",
+    "“O Tom tem uma filha adulta.” se diz “Tom hat eine erwachsene Tochter.”."
+   ]
+  },
+  {
+   "id": "de-w07-a9-s5",
+   "explanation": "Spanisch = espanhol",
+   "example": {
+    "text": "Ich spreche ein bisschen Spanisch.",
+    "translation": "Falo um pouco de espanhol."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Falo um pouco de espanhol.”",
+   "tokens": [
+    "Ich",
+    "spreche",
+    "ein",
+    "bisschen",
+    "Spanisch"
+   ],
+   "answer": "Ich spreche ein bisschen Spanisch"
+  },
+  {
+   "id": "de-w07-a9-s6",
+   "explanation": "erwachsene = adultos",
+   "example": {
+    "text": "Tom hat eine erwachsene Tochter.",
+    "translation": "O Tom tem uma filha adulta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom hat eine ___ Tochter. (O Tom tem uma filha adulta.)",
+   "answers": [
+    "erwachsene"
+   ]
+  },
+  {
+   "id": "de-w07-a9-s7",
+   "explanation": "Wohnzimmer = sala",
+   "example": {
+    "text": "Wir haben ein Wohnzimmer.",
+    "translation": "Temos uma sala de estar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir haben ein Wohnzimmer.",
+   "rate": 0.8,
+   "options": [
+    "Não sou seu brinquedo.",
+    "Temos uma sala de estar.",
+    "Eu ainda não tenho uma carteira de habilitação."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não sou seu brinquedo.” se diz “Ich bin nicht dein Spielzeug!”.",
+    "",
+    "“Eu ainda não tenho uma carteira de habilitação.” se diz “Ich habe noch keinen Führerschein.”."
+   ]
+  },
+  {
+   "id": "de-w07-a9-s8",
+   "explanation": "Spielzeug = brinquedo",
+   "example": {
+    "text": "Ich bin nicht dein Spielzeug!",
+    "translation": "Não sou seu brinquedo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não sou seu brinquedo.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "nicht",
+    "dein",
+    "Spielzeug"
+   ],
+   "answer": "Ich bin nicht dein Spielzeug"
+  },
+  {
+   "id": "de-w07-a9-s9",
+   "explanation": "Führerschein = carteira de motorista",
+   "example": {
+    "text": "Ich habe noch keinen Führerschein.",
+    "translation": "Eu ainda não tenho uma carteira de habilitação."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe noch keinen ___. (Eu ainda não tenho uma carteira de habilitação.)",
+   "answers": [
+    "Führerschein"
+   ]
+  },
+  {
+   "id": "de-w07-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Es gibt Fische.",
+   "answers": [
+    "Es gibt Fische."
+   ],
+   "explanation": "Há peixes.",
+   "lang": "de",
+   "example": {
+    "text": "Es gibt Fische.",
+    "translation": "Há peixes."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w07-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Es gibt Fische.\nMögen Sie weiße Schokolade?\nSteine können nicht schwimmen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w07-a9-v1",
+   "term": "Fische",
+   "translation": "peixes",
+   "example": "Es gibt Fische.",
+   "exampleTranslation": "Há peixes."
+  },
+  {
+   "id": "de-w07-a9-v2",
+   "term": "Schokolade",
+   "translation": "chocolate",
+   "example": "Mögen Sie weiße Schokolade?",
+   "exampleTranslation": "Você gosta de chocolate branco?"
+  },
+  {
+   "id": "de-w07-a9-v3",
+   "term": "Steine",
+   "translation": "pedras",
+   "example": "Steine können nicht schwimmen.",
+   "exampleTranslation": "Pedras não nadam."
+  },
+  {
+   "id": "de-w07-a9-v4",
+   "term": "nass",
+   "translation": "molhado",
+   "example": "Bist du nass geworden?",
+   "exampleTranslation": "Você se molhou?"
+  },
+  {
+   "id": "de-w07-a9-v5",
+   "term": "Spanisch",
+   "translation": "espanhol",
+   "example": "Ich spreche ein bisschen Spanisch.",
+   "exampleTranslation": "Falo um pouco de espanhol."
+  },
+  {
+   "id": "de-w07-a9-v6",
+   "term": "erwachsene",
+   "translation": "adultos",
+   "example": "Tom hat eine erwachsene Tochter.",
+   "exampleTranslation": "O Tom tem uma filha adulta."
+  },
+  {
+   "id": "de-w07-a9-v7",
+   "term": "Wohnzimmer",
+   "translation": "sala",
+   "example": "Wir haben ein Wohnzimmer.",
+   "exampleTranslation": "Temos uma sala de estar."
+  },
+  {
+   "id": "de-w07-a9-v8",
+   "term": "Spielzeug",
+   "translation": "brinquedo",
+   "example": "Ich bin nicht dein Spielzeug!",
+   "exampleTranslation": "Não sou seu brinquedo."
+  },
+  {
+   "id": "de-w07-a9-v9",
+   "term": "Führerschein",
+   "translation": "carteira de motorista",
+   "example": "Ich habe noch keinen Führerschein.",
+   "exampleTranslation": "Eu ainda não tenho uma carteira de habilitação."
+  }
+ ],
+ "sources": [
+  "9940863",
+  "383807",
+  "659535",
+  "5853321",
+  "352794",
+  "3086543",
+  "6284458",
+  "7127892",
+  "11680638"
+ ]
+}

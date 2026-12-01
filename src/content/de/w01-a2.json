@@ -104,14 +104,15 @@
   },
   {
    "id": "de-w01-a2-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Du bist Leo.",
-    "Du bin Leo."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você é o Leo.”",
+   "tokens": [
+    "Du",
+    "bist",
+    "Leo"
    ],
-   "answer": 0,
+   "answer": "Du bist Leo",
    "explanation": "Com du, use bist.",
    "example": {
     "text": "Du bist Leo.",
@@ -126,16 +127,17 @@
   },
   {
    "id": "de-w01-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Bis später!”?",
+   "explanation": "Para se despedir.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Bis später!",
+   "rate": 0.8,
    "options": [
     "Olá! Eu sou a Ana.",
     "Até mais!",
     "Eu me chamo Lukas."
    ],
    "answer": 1,
-   "explanation": "Para se despedir.",
    "why": [
     "“Olá! Eu sou a Ana.” se diz “Hallo! Ich bin Ana.”.",
     "",
@@ -190,6 +192,21 @@
    "example": {
     "text": "Bis später!",
     "translation": "Até mais!"
+   }
+  },
+  {
+   "id": "de-w01-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Du bin Leo.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Du bist Leo."
+   ],
+   "explanation": "Com du, use bist.",
+   "example": {
+    "text": "Du bist Leo.",
+    "translation": "Você é o Leo."
    }
   },
   {

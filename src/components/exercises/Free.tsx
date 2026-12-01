@@ -5,6 +5,7 @@ import { Say } from '../Say'
 import { Button, Card } from '../ui'
 import { Md } from '../Md'
 import { Coach } from '../mascots/Coach'
+import { Speak } from '../Speak'
 
 type Ex = Extract<Exercise, { type: 'free' }>
 
@@ -29,7 +30,7 @@ export function FreeEx({ ex, lang, disabled, onSubmit }: { ex: Ex; lang: Languag
       </div>
 
       {speaking ? (
-        <p className="text-sm muted">O app não ouve: você mesmo confere.</p>
+        <div className="grid gap-2"><p className="text-sm muted">Fale do seu jeito. Para treinar, leia o exemplo e compare:</p><Speak text={ex.model} lang={lang} /></div>
       ) : (
         <textarea className="input min-h-28" value={text} onChange={(e) => setText(e.target.value)} disabled={disabled} aria-label="Seu texto" placeholder="Escreva aqui…" />
       )}

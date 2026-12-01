@@ -1,0 +1,415 @@
+{
+ "id": "en-w01-a10",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "dictionary",
+     "translation": "dicionário"
+    },
+    {
+     "term": "wrong",
+     "translation": "errado"
+    },
+    {
+     "term": "plan",
+     "translation": "plano"
+    },
+    {
+     "term": "homework",
+     "translation": "dever de casa"
+    },
+    {
+     "term": "black",
+     "translation": "preto"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dictionary",
+     "translation": "dicionário"
+    },
+    {
+     "term": "wrong",
+     "translation": "errado"
+    },
+    {
+     "term": "plan",
+     "translation": "plano"
+    },
+    {
+     "term": "homework",
+     "translation": "dever de casa"
+    },
+    {
+     "term": "black",
+     "translation": "preto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "game",
+     "translation": "jogo"
+    },
+    {
+     "term": "hear",
+     "translation": "ouvir"
+    },
+    {
+     "term": "sing",
+     "translation": "cantar"
+    },
+    {
+     "term": "correct",
+     "translation": "correto"
+    },
+    {
+     "term": "birthday",
+     "translation": "aniversário"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "game",
+     "translation": "jogo"
+    },
+    {
+     "term": "hear",
+     "translation": "ouvir"
+    },
+    {
+     "term": "sing",
+     "translation": "cantar"
+    },
+    {
+     "term": "correct",
+     "translation": "correto"
+    },
+    {
+     "term": "birthday",
+     "translation": "aniversário"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w01-a10-s1",
+   "explanation": "dictionary = dicionário",
+   "example": {
+    "text": "I have a dictionary.",
+    "translation": "Eu tenho um dicionário."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have a dictionary.",
+   "rate": 0.8,
+   "options": [
+    "Eu tenho um dicionário.",
+    "Há algo de errado?",
+    "Eu tenho um plano."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Há algo de errado?” se diz “Is there something wrong?”.",
+    "“Eu tenho um plano.” se diz “I have a plan.”."
+   ]
+  },
+  {
+   "id": "en-w01-a10-s2",
+   "explanation": "wrong = errado",
+   "example": {
+    "text": "Is there something wrong?",
+    "translation": "Há algo de errado?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Há algo de errado?”",
+   "tokens": [
+    "Is",
+    "there",
+    "something",
+    "wrong"
+   ],
+   "answer": "Is there something wrong"
+  },
+  {
+   "id": "en-w01-a10-s3",
+   "explanation": "plan = plano",
+   "example": {
+    "text": "I have a plan.",
+    "translation": "Eu tenho um plano."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have a ___. (Eu tenho um plano.)",
+   "answers": [
+    "plan"
+   ]
+  },
+  {
+   "id": "en-w01-a10-s4",
+   "explanation": "homework = dever de casa",
+   "example": {
+    "text": "I have homework.",
+    "translation": "Eu tenho dever de casa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have homework.",
+   "rate": 0.8,
+   "options": [
+    "Eu tenho dever de casa.",
+    "Não é preto?",
+    "Não é um jogo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não é preto?” se diz “Is it not black?”.",
+    "“Não é um jogo.” se diz “It is not a game.”."
+   ]
+  },
+  {
+   "id": "en-w01-a10-s5",
+   "explanation": "black = preto",
+   "example": {
+    "text": "Is it not black?",
+    "translation": "Não é preto?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não é preto?”",
+   "tokens": [
+    "Is",
+    "it",
+    "not",
+    "black"
+   ],
+   "answer": "Is it not black"
+  },
+  {
+   "id": "en-w01-a10-s6",
+   "explanation": "game = jogo",
+   "example": {
+    "text": "It is not a game.",
+    "translation": "Não é um jogo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It is not a ___. (Não é um jogo.)",
+   "answers": [
+    "game"
+   ]
+  },
+  {
+   "id": "en-w01-a10-s7",
+   "explanation": "hear = ouvir",
+   "example": {
+    "text": "I hear something.",
+    "translation": "Escuto algo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I hear something.",
+   "rate": 0.8,
+   "options": [
+    "Escuto algo.",
+    "Eu canto bem.",
+    "Como é correto?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu canto bem.” se diz “I sing well.”.",
+    "“Como é correto?” se diz “How is it correct?”."
+   ]
+  },
+  {
+   "id": "en-w01-a10-s8",
+   "explanation": "sing = cantar",
+   "example": {
+    "text": "I sing well.",
+    "translation": "Eu canto bem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu canto bem.”",
+   "tokens": [
+    "I",
+    "sing",
+    "well"
+   ],
+   "answer": "I sing well"
+  },
+  {
+   "id": "en-w01-a10-s9",
+   "explanation": "correct = correto",
+   "example": {
+    "text": "How is it correct?",
+    "translation": "Como é correto?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How is it ___? (Como é correto?)",
+   "answers": [
+    "correct"
+   ]
+  },
+  {
+   "id": "en-w01-a10-s10",
+   "explanation": "birthday = aniversário",
+   "example": {
+    "text": "Happy birthday, Tom.",
+    "translation": "Feliz aniversário, Tom!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Happy birthday, Tom.",
+   "rate": 0.8,
+   "options": [
+    "Eu tenho um dicionário.",
+    "Há algo de errado?",
+    "Feliz aniversário, Tom!"
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu tenho um dicionário.” se diz “I have a dictionary.”.",
+    "“Há algo de errado?” se diz “Is there something wrong?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w01-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I have a dictionary.",
+   "answers": [
+    "I have a dictionary."
+   ],
+   "explanation": "Eu tenho um dicionário.",
+   "lang": "en",
+   "example": {
+    "text": "I have a dictionary.",
+    "translation": "Eu tenho um dicionário."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w01-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I have a dictionary.\nIs there something wrong?\nI have a plan.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w01-a10-v1",
+   "term": "dictionary",
+   "translation": "dicionário",
+   "example": "I have a dictionary.",
+   "exampleTranslation": "Eu tenho um dicionário."
+  },
+  {
+   "id": "en-w01-a10-v2",
+   "term": "wrong",
+   "translation": "errado",
+   "example": "Is there something wrong?",
+   "exampleTranslation": "Há algo de errado?"
+  },
+  {
+   "id": "en-w01-a10-v3",
+   "term": "plan",
+   "translation": "plano",
+   "example": "I have a plan.",
+   "exampleTranslation": "Eu tenho um plano."
+  },
+  {
+   "id": "en-w01-a10-v4",
+   "term": "homework",
+   "translation": "dever de casa",
+   "example": "I have homework.",
+   "exampleTranslation": "Eu tenho dever de casa."
+  },
+  {
+   "id": "en-w01-a10-v5",
+   "term": "black",
+   "translation": "preto",
+   "example": "Is it not black?",
+   "exampleTranslation": "Não é preto?"
+  },
+  {
+   "id": "en-w01-a10-v6",
+   "term": "game",
+   "translation": "jogo",
+   "example": "It is not a game.",
+   "exampleTranslation": "Não é um jogo."
+  },
+  {
+   "id": "en-w01-a10-v7",
+   "term": "hear",
+   "translation": "ouvir",
+   "example": "I hear something.",
+   "exampleTranslation": "Escuto algo."
+  },
+  {
+   "id": "en-w01-a10-v8",
+   "term": "sing",
+   "translation": "cantar",
+   "example": "I sing well.",
+   "exampleTranslation": "Eu canto bem."
+  },
+  {
+   "id": "en-w01-a10-v9",
+   "term": "correct",
+   "translation": "correto",
+   "example": "How is it correct?",
+   "exampleTranslation": "Como é correto?"
+  },
+  {
+   "id": "en-w01-a10-v10",
+   "term": "birthday",
+   "translation": "aniversário",
+   "example": "Happy birthday, Tom.",
+   "exampleTranslation": "Feliz aniversário, Tom!"
+  }
+ ],
+ "sources": [
+  "321846",
+  "2064684",
+  "2358779",
+  "2245886",
+  "42445",
+  "9419410",
+  "481844",
+  "3685178",
+  "9152281",
+  "6662978"
+ ]
+}

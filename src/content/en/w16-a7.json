@@ -1,0 +1,422 @@
+{
+ "id": "en-w16-a7",
+ "weekId": "en-w16",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "loudly",
+     "translation": "alto (som)"
+    },
+    {
+     "term": "Knowledge",
+     "translation": "conhecimento"
+    },
+    {
+     "term": "disappointed",
+     "translation": "decepcionado"
+    },
+    {
+     "term": "record",
+     "translation": "registro"
+    },
+    {
+     "term": "passage",
+     "translation": "trecho"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "loudly",
+     "translation": "alto (som)"
+    },
+    {
+     "term": "Knowledge",
+     "translation": "conhecimento"
+    },
+    {
+     "term": "disappointed",
+     "translation": "decepcionado"
+    },
+    {
+     "term": "record",
+     "translation": "registro"
+    },
+    {
+     "term": "passage",
+     "translation": "trecho"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "regular",
+     "translation": "regular"
+    },
+    {
+     "term": "double",
+     "translation": "duplo"
+    },
+    {
+     "term": "achieve",
+     "translation": "alcançar"
+    },
+    {
+     "term": "steal",
+     "translation": "roubar"
+    },
+    {
+     "term": "sudden",
+     "translation": "repentino"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "regular",
+     "translation": "regular"
+    },
+    {
+     "term": "double",
+     "translation": "duplo"
+    },
+    {
+     "term": "achieve",
+     "translation": "alcançar"
+    },
+    {
+     "term": "steal",
+     "translation": "roubar"
+    },
+    {
+     "term": "sudden",
+     "translation": "repentino"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w16-a7-s1",
+   "explanation": "loudly = alto (som)",
+   "example": {
+    "text": "She spoke loudly.",
+    "translation": "Ela falou em voz alta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She spoke loudly.",
+   "rate": 1.05,
+   "options": [
+    "Conhecimento é tudo para mim.",
+    "Eu não poderia estar mais decepcionado.",
+    "Ela falou em voz alta."
+   ],
+   "answer": 2,
+   "why": [
+    "“Conhecimento é tudo para mim.” se diz “Knowledge is everything to me.”.",
+    "“Eu não poderia estar mais decepcionado.” se diz “I couldn't be more disappointed.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w16-a7-s2",
+   "explanation": "Knowledge = conhecimento",
+   "example": {
+    "text": "Knowledge is everything to me.",
+    "translation": "Conhecimento é tudo para mim."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Conhecimento é tudo para mim.”",
+   "tokens": [
+    "Knowledge",
+    "is",
+    "everything",
+    "to",
+    "me"
+   ],
+   "answer": "Knowledge is everything to me"
+  },
+  {
+   "id": "en-w16-a7-s3",
+   "explanation": "disappointed = decepcionado",
+   "example": {
+    "text": "I couldn't be more disappointed.",
+    "translation": "Eu não poderia estar mais decepcionado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I couldn't be more ___. (Eu não poderia estar mais decepcionado.)",
+   "answers": [
+    "disappointed"
+   ]
+  },
+  {
+   "id": "en-w16-a7-s4",
+   "explanation": "record = registro",
+   "example": {
+    "text": "Did you record that concert?",
+    "translation": "Você gravou esse show?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Did you record that concert?",
+   "rate": 1.05,
+   "options": [
+    "Você sabia que havia uma passagem secreta?",
+    "Estou procurando um trabalho fixo.",
+    "Você gravou esse show?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Você sabia que havia uma passagem secreta?” se diz “Did you know there was a secret passage?”.",
+    "“Estou procurando um trabalho fixo.” se diz “I'm looking for some regular work.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w16-a7-s5",
+   "explanation": "passage = trecho",
+   "example": {
+    "text": "Did you know there was a secret passage?",
+    "translation": "Você sabia que havia uma passagem secreta?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você sabia que havia uma passagem secreta?”",
+   "tokens": [
+    "Did",
+    "you",
+    "know",
+    "there",
+    "was",
+    "a",
+    "secret",
+    "passage"
+   ],
+   "answer": "Did you know there was a secret passage"
+  },
+  {
+   "id": "en-w16-a7-s6",
+   "explanation": "regular = regular",
+   "example": {
+    "text": "I'm looking for some regular work.",
+    "translation": "Estou procurando um trabalho fixo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm looking for some ___ work. (Estou procurando um trabalho fixo.)",
+   "answers": [
+    "regular"
+   ]
+  },
+  {
+   "id": "en-w16-a7-s7",
+   "explanation": "double = duplo",
+   "example": {
+    "text": "I see double.",
+    "translation": "Estou vendo dobrado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I see double.",
+   "rate": 1.05,
+   "options": [
+    "Estou vendo dobrado.",
+    "Como você conseguiu?",
+    "É errado roubar."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Como você conseguiu?” se diz “How did you achieve that?”.",
+    "“É errado roubar.” se diz “It is wrong to steal.”."
+   ]
+  },
+  {
+   "id": "en-w16-a7-s8",
+   "explanation": "achieve = alcançar",
+   "example": {
+    "text": "How did you achieve that?",
+    "translation": "Como você conseguiu?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Como você conseguiu?”",
+   "tokens": [
+    "How",
+    "did",
+    "you",
+    "achieve",
+    "that"
+   ],
+   "answer": "How did you achieve that"
+  },
+  {
+   "id": "en-w16-a7-s9",
+   "explanation": "steal = roubar",
+   "example": {
+    "text": "It is wrong to steal.",
+    "translation": "É errado roubar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It is wrong to ___. (É errado roubar.)",
+   "answers": [
+    "steal"
+   ]
+  },
+  {
+   "id": "en-w16-a7-s10",
+   "explanation": "sudden = repentino",
+   "example": {
+    "text": "It was a little sudden.",
+    "translation": "Foi um pouco repentino."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It was a little sudden.",
+   "rate": 1.05,
+   "options": [
+    "Ela falou em voz alta.",
+    "Foi um pouco repentino.",
+    "Conhecimento é tudo para mim."
+   ],
+   "answer": 1,
+   "why": [
+    "“Ela falou em voz alta.” se diz “She spoke loudly.”.",
+    "",
+    "“Conhecimento é tudo para mim.” se diz “Knowledge is everything to me.”."
+   ]
+  },
+  {
+   "id": "en-w16-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She spoke loudly.",
+   "answers": [
+    "She spoke loudly."
+   ],
+   "explanation": "Ela falou em voz alta.",
+   "lang": "en",
+   "example": {
+    "text": "She spoke loudly.",
+    "translation": "Ela falou em voz alta."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w16-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "She spoke loudly.\nKnowledge is everything to me.\nI couldn't be more disappointed.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w16-a7-v1",
+   "term": "loudly",
+   "translation": "alto (som)",
+   "example": "She spoke loudly.",
+   "exampleTranslation": "Ela falou em voz alta."
+  },
+  {
+   "id": "en-w16-a7-v2",
+   "term": "Knowledge",
+   "translation": "conhecimento",
+   "example": "Knowledge is everything to me.",
+   "exampleTranslation": "Conhecimento é tudo para mim."
+  },
+  {
+   "id": "en-w16-a7-v3",
+   "term": "disappointed",
+   "translation": "decepcionado",
+   "example": "I couldn't be more disappointed.",
+   "exampleTranslation": "Eu não poderia estar mais decepcionado."
+  },
+  {
+   "id": "en-w16-a7-v4",
+   "term": "record",
+   "translation": "registro",
+   "example": "Did you record that concert?",
+   "exampleTranslation": "Você gravou esse show?"
+  },
+  {
+   "id": "en-w16-a7-v5",
+   "term": "passage",
+   "translation": "trecho",
+   "example": "Did you know there was a secret passage?",
+   "exampleTranslation": "Você sabia que havia uma passagem secreta?"
+  },
+  {
+   "id": "en-w16-a7-v6",
+   "term": "regular",
+   "translation": "regular",
+   "example": "I'm looking for some regular work.",
+   "exampleTranslation": "Estou procurando um trabalho fixo."
+  },
+  {
+   "id": "en-w16-a7-v7",
+   "term": "double",
+   "translation": "duplo",
+   "example": "I see double.",
+   "exampleTranslation": "Estou vendo dobrado."
+  },
+  {
+   "id": "en-w16-a7-v8",
+   "term": "achieve",
+   "translation": "alcançar",
+   "example": "How did you achieve that?",
+   "exampleTranslation": "Como você conseguiu?"
+  },
+  {
+   "id": "en-w16-a7-v9",
+   "term": "steal",
+   "translation": "roubar",
+   "example": "It is wrong to steal.",
+   "exampleTranslation": "É errado roubar."
+  },
+  {
+   "id": "en-w16-a7-v10",
+   "term": "sudden",
+   "translation": "repentino",
+   "example": "It was a little sudden.",
+   "exampleTranslation": "Foi um pouco repentino."
+  }
+ ],
+ "sources": [
+  "5273827",
+  "8205586",
+  "4664871",
+  "8244241",
+  "5885803",
+  "278459",
+  "319882",
+  "4781054",
+  "279853",
+  "3725433"
+ ]
+}

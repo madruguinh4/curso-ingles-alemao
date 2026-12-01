@@ -1,0 +1,420 @@
+{
+ "id": "de-w09-a10",
+ "weekId": "de-w09",
+ "language": "de",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Theater",
+     "translation": "teatro"
+    },
+    {
+     "term": "älter",
+     "translation": "mais velho"
+    },
+    {
+     "term": "Winter",
+     "translation": "inverno"
+    },
+    {
+     "term": "Markt",
+     "translation": "mercado"
+    },
+    {
+     "term": "üben",
+     "translation": "praticar"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Theater",
+     "translation": "teatro"
+    },
+    {
+     "term": "älter",
+     "translation": "mais velho"
+    },
+    {
+     "term": "Winter",
+     "translation": "inverno"
+    },
+    {
+     "term": "Markt",
+     "translation": "mercado"
+    },
+    {
+     "term": "üben",
+     "translation": "praticar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Kühlschrank",
+     "translation": "geladeira"
+    },
+    {
+     "term": "Feier",
+     "translation": "festa"
+    },
+    {
+     "term": "Satz",
+     "translation": "frase"
+    },
+    {
+     "term": "überraschen",
+     "translation": "surpreender"
+    },
+    {
+     "term": "jünger",
+     "translation": "mais jovem"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Kühlschrank",
+     "translation": "geladeira"
+    },
+    {
+     "term": "Feier",
+     "translation": "festa"
+    },
+    {
+     "term": "Satz",
+     "translation": "frase"
+    },
+    {
+     "term": "überraschen",
+     "translation": "surpreender"
+    },
+    {
+     "term": "jünger",
+     "translation": "mais jovem"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w09-a10-s1",
+   "explanation": "Theater = teatro",
+   "example": {
+    "text": "Gehen wir ins Theater!",
+    "translation": "Vamos ao teatro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Gehen wir ins Theater!",
+   "rate": 0.95,
+   "options": [
+    "Eu sou mais velho do que você pensa.",
+    "Tom não gosta do inverno.",
+    "Vamos ao teatro."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu sou mais velho do que você pensa.” se diz “Ich bin älter, als du denkst.”.",
+    "“Tom não gosta do inverno.” se diz “Tom mag den Winter nicht.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w09-a10-s2",
+   "explanation": "älter = mais velho",
+   "example": {
+    "text": "Ich bin älter, als du denkst.",
+    "translation": "Eu sou mais velho do que você pensa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sou mais velho do que você pensa.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "älter",
+    "als",
+    "du",
+    "denkst"
+   ],
+   "answer": "Ich bin älter als du denkst"
+  },
+  {
+   "id": "de-w09-a10-s3",
+   "explanation": "Winter = inverno",
+   "example": {
+    "text": "Tom mag den Winter nicht.",
+    "translation": "Tom não gosta do inverno."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom mag den ___ nicht. (Tom não gosta do inverno.)",
+   "answers": [
+    "Winter"
+   ]
+  },
+  {
+   "id": "de-w09-a10-s4",
+   "explanation": "Markt = mercado",
+   "example": {
+    "text": "Wir gehen auf den Markt.",
+    "translation": "Estamos indo ao mercado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir gehen auf den Markt.",
+   "rate": 0.95,
+   "options": [
+    "Estamos indo ao mercado.",
+    "Eu preciso praticar o meu alemão.",
+    "Eu não tenho nada na geladeira."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu preciso praticar o meu alemão.” se diz “Ich muss mein Deutsch üben.”.",
+    "“Eu não tenho nada na geladeira.” se diz “Ich habe nichts in meinem Kühlschrank.”."
+   ]
+  },
+  {
+   "id": "de-w09-a10-s5",
+   "explanation": "üben = praticar",
+   "example": {
+    "text": "Ich muss mein Deutsch üben.",
+    "translation": "Eu preciso praticar o meu alemão."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu preciso praticar o meu alemão.”",
+   "tokens": [
+    "Ich",
+    "muss",
+    "mein",
+    "Deutsch",
+    "üben"
+   ],
+   "answer": "Ich muss mein Deutsch üben"
+  },
+  {
+   "id": "de-w09-a10-s6",
+   "explanation": "Kühlschrank = geladeira",
+   "example": {
+    "text": "Ich habe nichts in meinem Kühlschrank.",
+    "translation": "Eu não tenho nada na geladeira."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe nichts in meinem ___. (Eu não tenho nada na geladeira.)",
+   "answers": [
+    "Kühlschrank"
+   ]
+  },
+  {
+   "id": "de-w09-a10-s7",
+   "explanation": "Feier = festa",
+   "example": {
+    "text": "Du kommst spät zur Feier.",
+    "translation": "Você está atrasado para a festa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du kommst spät zur Feier.",
+   "rate": 0.95,
+   "options": [
+    "Você está atrasado para a festa.",
+    "Por favor, mude a frase.",
+    "Eu quis surpreendê-la."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Por favor, mude a frase.” se diz “Bitte ändern Sie den Satz.”.",
+    "“Eu quis surpreendê-la.” se diz “Ich wollte sie überraschen.”."
+   ]
+  },
+  {
+   "id": "de-w09-a10-s8",
+   "explanation": "Satz = frase",
+   "example": {
+    "text": "Bitte ändern Sie den Satz.",
+    "translation": "Por favor, mude a frase."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Por favor, mude a frase.”",
+   "tokens": [
+    "Bitte",
+    "ändern",
+    "Sie",
+    "den",
+    "Satz"
+   ],
+   "answer": "Bitte ändern Sie den Satz"
+  },
+  {
+   "id": "de-w09-a10-s9",
+   "explanation": "überraschen = surpreender",
+   "example": {
+    "text": "Ich wollte sie überraschen.",
+    "translation": "Eu quis surpreendê-la."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich wollte sie ___. (Eu quis surpreendê-la.)",
+   "answers": [
+    "überraschen"
+   ]
+  },
+  {
+   "id": "de-w09-a10-s10",
+   "explanation": "jünger = mais jovem",
+   "example": {
+    "text": "Bist du jünger als er?",
+    "translation": "Você é mais novo que ele?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Bist du jünger als er?",
+   "rate": 0.95,
+   "options": [
+    "Vamos ao teatro.",
+    "Você é mais novo que ele?",
+    "Eu sou mais velho do que você pensa."
+   ],
+   "answer": 1,
+   "why": [
+    "“Vamos ao teatro.” se diz “Gehen wir ins Theater!”.",
+    "",
+    "“Eu sou mais velho do que você pensa.” se diz “Ich bin älter, als du denkst.”."
+   ]
+  },
+  {
+   "id": "de-w09-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Gehen wir ins Theater!",
+   "answers": [
+    "Gehen wir ins Theater!"
+   ],
+   "explanation": "Vamos ao teatro.",
+   "lang": "de",
+   "example": {
+    "text": "Gehen wir ins Theater!",
+    "translation": "Vamos ao teatro."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w09-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Gehen wir ins Theater!\nIch bin älter, als du denkst.\nTom mag den Winter nicht.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w09-a10-v1",
+   "term": "Theater",
+   "translation": "teatro",
+   "example": "Gehen wir ins Theater!",
+   "exampleTranslation": "Vamos ao teatro."
+  },
+  {
+   "id": "de-w09-a10-v2",
+   "term": "älter",
+   "translation": "mais velho",
+   "example": "Ich bin älter, als du denkst.",
+   "exampleTranslation": "Eu sou mais velho do que você pensa."
+  },
+  {
+   "id": "de-w09-a10-v3",
+   "term": "Winter",
+   "translation": "inverno",
+   "example": "Tom mag den Winter nicht.",
+   "exampleTranslation": "Tom não gosta do inverno."
+  },
+  {
+   "id": "de-w09-a10-v4",
+   "term": "Markt",
+   "translation": "mercado",
+   "example": "Wir gehen auf den Markt.",
+   "exampleTranslation": "Estamos indo ao mercado."
+  },
+  {
+   "id": "de-w09-a10-v5",
+   "term": "üben",
+   "translation": "praticar",
+   "example": "Ich muss mein Deutsch üben.",
+   "exampleTranslation": "Eu preciso praticar o meu alemão."
+  },
+  {
+   "id": "de-w09-a10-v6",
+   "term": "Kühlschrank",
+   "translation": "geladeira",
+   "example": "Ich habe nichts in meinem Kühlschrank.",
+   "exampleTranslation": "Eu não tenho nada na geladeira."
+  },
+  {
+   "id": "de-w09-a10-v7",
+   "term": "Feier",
+   "translation": "festa",
+   "example": "Du kommst spät zur Feier.",
+   "exampleTranslation": "Você está atrasado para a festa."
+  },
+  {
+   "id": "de-w09-a10-v8",
+   "term": "Satz",
+   "translation": "frase",
+   "example": "Bitte ändern Sie den Satz.",
+   "exampleTranslation": "Por favor, mude a frase."
+  },
+  {
+   "id": "de-w09-a10-v9",
+   "term": "überraschen",
+   "translation": "surpreender",
+   "example": "Ich wollte sie überraschen.",
+   "exampleTranslation": "Eu quis surpreendê-la."
+  },
+  {
+   "id": "de-w09-a10-v10",
+   "term": "jünger",
+   "translation": "mais jovem",
+   "example": "Bist du jünger als er?",
+   "exampleTranslation": "Você é mais novo que ele?"
+  }
+ ],
+ "sources": [
+  "13249082",
+  "7645673",
+  "6314122",
+  "1490967",
+  "8762701",
+  "4567635",
+  "1712920",
+  "1426622",
+  "360926",
+  "679386"
+ ]
+}

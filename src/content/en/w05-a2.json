@@ -37,13 +37,19 @@
    "id": "en-w05-a2-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “I'd like a coffee, please.”?",
    "options": [
-    "I'd like a coffee, please.",
-    "I want a coffee."
+    "Pode me dar um pouco de água?",
+    "Eu queria um café, por favor.",
+    "Você gostaria de leite?"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "I'd like é mais educado que I want.",
+   "why": [
+    "“Pode me dar um pouco de água?” se diz “Can I have some water?”.",
+    "",
+    "“Você gostaria de leite?” se diz “Would you like milk?”."
+   ],
    "example": {
     "text": "I'd like a coffee, please.",
     "translation": "Eu queria um café, por favor."
@@ -149,16 +155,17 @@
   },
   {
    "id": "en-w05-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “That's all, thank you.”?",
+   "explanation": "That's all = é só isso.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "That's all, thank you.",
+   "rate": 0.8,
    "options": [
     "Eu queria um café, por favor.",
     "É só isso, obrigado.",
     "Pode me dar um pouco de água?"
    ],
    "answer": 1,
-   "explanation": "That's all = é só isso.",
    "why": [
     "“Eu queria um café, por favor.” se diz “I'd like a coffee, please.”.",
     "",
@@ -221,6 +228,26 @@
    "more": {
     "text": "No, thank you. That's all.",
     "translation": "Não, obrigada. É só isso."
+   }
+  },
+  {
+   "id": "en-w05-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "I want a coffee.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "I'd like a coffee, please.",
+    "I would like a coffee, please."
+   ],
+   "explanation": "I'd like é mais educado que I want.",
+   "example": {
+    "text": "I'd like a coffee, please.",
+    "translation": "Eu queria um café, por favor."
+   },
+   "more": {
+    "text": "Would you like milk?",
+    "translation": "Você gostaria de leite?"
    }
   },
   {

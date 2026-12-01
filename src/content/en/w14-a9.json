@@ -1,0 +1,419 @@
+{
+ "id": "en-w14-a9",
+ "weekId": "en-w14",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "quality",
+     "translation": "qualidade"
+    },
+    {
+     "term": "heat",
+     "translation": "calor"
+    },
+    {
+     "term": "reply",
+     "translation": "responder"
+    },
+    {
+     "term": "elevator",
+     "translation": "elevador"
+    },
+    {
+     "term": "certain",
+     "translation": "certo"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "quality",
+     "translation": "qualidade"
+    },
+    {
+     "term": "heat",
+     "translation": "calor"
+    },
+    {
+     "term": "reply",
+     "translation": "responder"
+    },
+    {
+     "term": "elevator",
+     "translation": "elevador"
+    },
+    {
+     "term": "certain",
+     "translation": "certo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "journey",
+     "translation": "viagem"
+    },
+    {
+     "term": "apartment",
+     "translation": "apartamento"
+    },
+    {
+     "term": "nearly",
+     "translation": "quase"
+    },
+    {
+     "term": "remind",
+     "translation": "lembrar (alguém)"
+    },
+    {
+     "term": "admire",
+     "translation": "admirar"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "journey",
+     "translation": "viagem"
+    },
+    {
+     "term": "apartment",
+     "translation": "apartamento"
+    },
+    {
+     "term": "nearly",
+     "translation": "quase"
+    },
+    {
+     "term": "remind",
+     "translation": "lembrar (alguém)"
+    },
+    {
+     "term": "admire",
+     "translation": "admirar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w14-a9-s1",
+   "explanation": "quality = qualidade",
+   "example": {
+    "text": "We want a better quality of life.",
+    "translation": "Queremos uma melhor qualidade de vida."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We want a better quality of life.",
+   "rate": 0.95,
+   "options": [
+    "Eu não suporto este calor.",
+    "Queremos uma melhor qualidade de vida.",
+    "Como você respondeu?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu não suporto este calor.” se diz “I can't stand this heat.”.",
+    "",
+    "“Como você respondeu?” se diz “How did you reply?”."
+   ]
+  },
+  {
+   "id": "en-w14-a9-s2",
+   "explanation": "heat = calor",
+   "example": {
+    "text": "I can't stand this heat.",
+    "translation": "Eu não suporto este calor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não suporto este calor.”",
+   "tokens": [
+    "I",
+    "can't",
+    "stand",
+    "this",
+    "heat"
+   ],
+   "answer": "I can't stand this heat"
+  },
+  {
+   "id": "en-w14-a9-s3",
+   "explanation": "reply = responder",
+   "example": {
+    "text": "How did you reply?",
+    "translation": "Como você respondeu?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How did you ___? (Como você respondeu?)",
+   "answers": [
+    "reply"
+   ]
+  },
+  {
+   "id": "en-w14-a9-s4",
+   "explanation": "elevator = elevador",
+   "example": {
+    "text": "I went down by elevator.",
+    "translation": "Eu desci de elevador."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I went down by elevator.",
+   "rate": 0.95,
+   "options": [
+    "Eu não sei ao certo.",
+    "Eu desci de elevador.",
+    "Que viagem agradável nós tivemos!"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu não sei ao certo.” se diz “I don't know for certain.”.",
+    "",
+    "“Que viagem agradável nós tivemos!” se diz “What a pleasant journey we had!”."
+   ]
+  },
+  {
+   "id": "en-w14-a9-s5",
+   "explanation": "certain = certo",
+   "example": {
+    "text": "I don't know for certain.",
+    "translation": "Eu não sei ao certo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não sei ao certo.”",
+   "tokens": [
+    "I",
+    "don't",
+    "know",
+    "for",
+    "certain"
+   ],
+   "answer": "I don't know for certain"
+  },
+  {
+   "id": "en-w14-a9-s6",
+   "explanation": "journey = viagem",
+   "example": {
+    "text": "What a pleasant journey we had!",
+    "translation": "Que viagem agradável nós tivemos!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What a pleasant ___ we had! (Que viagem agradável nós tivemos!)",
+   "answers": [
+    "journey"
+   ]
+  },
+  {
+   "id": "en-w14-a9-s7",
+   "explanation": "apartment = apartamento",
+   "example": {
+    "text": "This is a great apartment.",
+    "translation": "Esse é um grande apartamento."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is a great apartment.",
+   "rate": 0.95,
+   "options": [
+    "Minha tarefa está quase pronta.",
+    "Você me lembra alguém.",
+    "Esse é um grande apartamento."
+   ],
+   "answer": 2,
+   "why": [
+    "“Minha tarefa está quase pronta.” se diz “My homework is nearly complete.”.",
+    "“Você me lembra alguém.” se diz “You remind me of someone.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w14-a9-s8",
+   "explanation": "nearly = quase",
+   "example": {
+    "text": "My homework is nearly complete.",
+    "translation": "Minha tarefa está quase pronta."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Minha tarefa está quase pronta.”",
+   "tokens": [
+    "My",
+    "homework",
+    "is",
+    "nearly",
+    "complete"
+   ],
+   "answer": "My homework is nearly complete"
+  },
+  {
+   "id": "en-w14-a9-s9",
+   "explanation": "remind = lembrar (alguém)",
+   "example": {
+    "text": "You remind me of someone.",
+    "translation": "Você me lembra alguém."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You ___ me of someone. (Você me lembra alguém.)",
+   "answers": [
+    "remind"
+   ]
+  },
+  {
+   "id": "en-w14-a9-s10",
+   "explanation": "admire = admirar",
+   "example": {
+    "text": "It's just that I admire you.",
+    "translation": "É só que eu admiro você."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's just that I admire you.",
+   "rate": 0.95,
+   "options": [
+    "Queremos uma melhor qualidade de vida.",
+    "Eu não suporto este calor.",
+    "É só que eu admiro você."
+   ],
+   "answer": 2,
+   "why": [
+    "“Queremos uma melhor qualidade de vida.” se diz “We want a better quality of life.”.",
+    "“Eu não suporto este calor.” se diz “I can't stand this heat.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w14-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "We want a better quality of life.",
+   "answers": [
+    "We want a better quality of life."
+   ],
+   "explanation": "Queremos uma melhor qualidade de vida.",
+   "lang": "en",
+   "example": {
+    "text": "We want a better quality of life.",
+    "translation": "Queremos uma melhor qualidade de vida."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w14-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "We want a better quality of life.\nI can't stand this heat.\nHow did you reply?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w14-a9-v1",
+   "term": "quality",
+   "translation": "qualidade",
+   "example": "We want a better quality of life.",
+   "exampleTranslation": "Queremos uma melhor qualidade de vida."
+  },
+  {
+   "id": "en-w14-a9-v2",
+   "term": "heat",
+   "translation": "calor",
+   "example": "I can't stand this heat.",
+   "exampleTranslation": "Eu não suporto este calor."
+  },
+  {
+   "id": "en-w14-a9-v3",
+   "term": "reply",
+   "translation": "responder",
+   "example": "How did you reply?",
+   "exampleTranslation": "Como você respondeu?"
+  },
+  {
+   "id": "en-w14-a9-v4",
+   "term": "elevator",
+   "translation": "elevador",
+   "example": "I went down by elevator.",
+   "exampleTranslation": "Eu desci de elevador."
+  },
+  {
+   "id": "en-w14-a9-v5",
+   "term": "certain",
+   "translation": "certo",
+   "example": "I don't know for certain.",
+   "exampleTranslation": "Eu não sei ao certo."
+  },
+  {
+   "id": "en-w14-a9-v6",
+   "term": "journey",
+   "translation": "viagem",
+   "example": "What a pleasant journey we had!",
+   "exampleTranslation": "Que viagem agradável nós tivemos!"
+  },
+  {
+   "id": "en-w14-a9-v7",
+   "term": "apartment",
+   "translation": "apartamento",
+   "example": "This is a great apartment.",
+   "exampleTranslation": "Esse é um grande apartamento."
+  },
+  {
+   "id": "en-w14-a9-v8",
+   "term": "nearly",
+   "translation": "quase",
+   "example": "My homework is nearly complete.",
+   "exampleTranslation": "Minha tarefa está quase pronta."
+  },
+  {
+   "id": "en-w14-a9-v9",
+   "term": "remind",
+   "translation": "lembrar (alguém)",
+   "example": "You remind me of someone.",
+   "exampleTranslation": "Você me lembra alguém."
+  },
+  {
+   "id": "en-w14-a9-v10",
+   "term": "admire",
+   "translation": "admirar",
+   "example": "It's just that I admire you.",
+   "exampleTranslation": "É só que eu admiro você."
+  }
+ ],
+ "sources": [
+  "8594527",
+  "433760",
+  "416890",
+  "253211",
+  "35179",
+  "36096",
+  "66822",
+  "251195",
+  "1060106",
+  "414942"
+ ]
+}

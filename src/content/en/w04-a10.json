@@ -1,0 +1,419 @@
+{
+ "id": "en-w04-a10",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "strong",
+     "translation": "forte"
+    },
+    {
+     "term": "paper",
+     "translation": "papel"
+    },
+    {
+     "term": "fever",
+     "translation": "febre"
+    },
+    {
+     "term": "favorite",
+     "translation": "favorito"
+    },
+    {
+     "term": "sport",
+     "translation": "esporte"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "strong",
+     "translation": "forte"
+    },
+    {
+     "term": "paper",
+     "translation": "papel"
+    },
+    {
+     "term": "fever",
+     "translation": "febre"
+    },
+    {
+     "term": "favorite",
+     "translation": "favorito"
+    },
+    {
+     "term": "sport",
+     "translation": "esporte"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "skirt",
+     "translation": "saia"
+    },
+    {
+     "term": "guitar",
+     "translation": "violão"
+    },
+    {
+     "term": "subway",
+     "translation": "metrô"
+    },
+    {
+     "term": "practice",
+     "translation": "praticar"
+    },
+    {
+     "term": "hat",
+     "translation": "chapéu"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "skirt",
+     "translation": "saia"
+    },
+    {
+     "term": "guitar",
+     "translation": "violão"
+    },
+    {
+     "term": "subway",
+     "translation": "metrô"
+    },
+    {
+     "term": "practice",
+     "translation": "praticar"
+    },
+    {
+     "term": "hat",
+     "translation": "chapéu"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w04-a10-s1",
+   "explanation": "strong = forte",
+   "example": {
+    "text": "They have a strong program.",
+    "translation": "Eles têm um programa forte."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "They have a strong program.",
+   "rate": 0.8,
+   "options": [
+    "Você tem papel?",
+    "Tenho uma febre alta.",
+    "Eles têm um programa forte."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você tem papel?” se diz “Do you have paper?”.",
+    "“Tenho uma febre alta.” se diz “I have a high fever.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w04-a10-s2",
+   "explanation": "paper = papel",
+   "example": {
+    "text": "Do you have paper?",
+    "translation": "Você tem papel?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tem papel?”",
+   "tokens": [
+    "Do",
+    "you",
+    "have",
+    "paper"
+   ],
+   "answer": "Do you have paper"
+  },
+  {
+   "id": "en-w04-a10-s3",
+   "explanation": "fever = febre",
+   "example": {
+    "text": "I have a high fever.",
+    "translation": "Tenho uma febre alta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have a high ___. (Tenho uma febre alta.)",
+   "answers": [
+    "fever"
+   ]
+  },
+  {
+   "id": "en-w04-a10-s4",
+   "explanation": "favorite = favorito",
+   "example": {
+    "text": "What's your favorite fast food?",
+    "translation": "Qual é a sua comida pronta favorita?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What's your favorite fast food?",
+   "rate": 0.8,
+   "options": [
+    "O tênis é meu esporte preferido.",
+    "Essa saia não é muito curta?",
+    "Qual é a sua comida pronta favorita?"
+   ],
+   "answer": 2,
+   "why": [
+    "“O tênis é meu esporte preferido.” se diz “Tennis is my favorite sport.”.",
+    "“Essa saia não é muito curta?” se diz “Isn't that skirt too short?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w04-a10-s5",
+   "explanation": "sport = esporte",
+   "example": {
+    "text": "Tennis is my favorite sport.",
+    "translation": "O tênis é meu esporte preferido."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O tênis é meu esporte preferido.”",
+   "tokens": [
+    "Tennis",
+    "is",
+    "my",
+    "favorite",
+    "sport"
+   ],
+   "answer": "Tennis is my favorite sport"
+  },
+  {
+   "id": "en-w04-a10-s6",
+   "explanation": "skirt = saia",
+   "example": {
+    "text": "Isn't that skirt too short?",
+    "translation": "Essa saia não é muito curta?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Isn't that ___ too short? (Essa saia não é muito curta?)",
+   "answers": [
+    "skirt"
+   ]
+  },
+  {
+   "id": "en-w04-a10-s7",
+   "explanation": "guitar = violão",
+   "example": {
+    "text": "I play a little guitar.",
+    "translation": "Eu também toco um pouco de violão."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I play a little guitar.",
+   "rate": 0.8,
+   "options": [
+    "Eu também toco um pouco de violão.",
+    "Eu vou para a escola de metrô.",
+    "Deixe-me praticar."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu vou para a escola de metrô.” se diz “I go to school by subway.”.",
+    "“Deixe-me praticar.” se diz “Let me practice.”."
+   ]
+  },
+  {
+   "id": "en-w04-a10-s8",
+   "explanation": "subway = metrô",
+   "example": {
+    "text": "I go to school by subway.",
+    "translation": "Eu vou para a escola de metrô."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu vou para a escola de metrô.”",
+   "tokens": [
+    "I",
+    "go",
+    "to",
+    "school",
+    "by",
+    "subway"
+   ],
+   "answer": "I go to school by subway"
+  },
+  {
+   "id": "en-w04-a10-s9",
+   "explanation": "practice = praticar",
+   "example": {
+    "text": "Let me practice.",
+    "translation": "Deixe-me praticar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Let me ___. (Deixe-me praticar.)",
+   "answers": [
+    "practice"
+   ]
+  },
+  {
+   "id": "en-w04-a10-s10",
+   "explanation": "hat = chapéu",
+   "example": {
+    "text": "I don't like his hat.",
+    "translation": "Não gosto do chapéu dele."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't like his hat.",
+   "rate": 0.8,
+   "options": [
+    "Não gosto do chapéu dele.",
+    "Eles têm um programa forte.",
+    "Você tem papel?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eles têm um programa forte.” se diz “They have a strong program.”.",
+    "“Você tem papel?” se diz “Do you have paper?”."
+   ]
+  },
+  {
+   "id": "en-w04-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "They have a strong program.",
+   "answers": [
+    "They have a strong program."
+   ],
+   "explanation": "Eles têm um programa forte.",
+   "lang": "en",
+   "example": {
+    "text": "They have a strong program.",
+    "translation": "Eles têm um programa forte."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w04-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "They have a strong program.\nDo you have paper?\nI have a high fever.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w04-a10-v1",
+   "term": "strong",
+   "translation": "forte",
+   "example": "They have a strong program.",
+   "exampleTranslation": "Eles têm um programa forte."
+  },
+  {
+   "id": "en-w04-a10-v2",
+   "term": "paper",
+   "translation": "papel",
+   "example": "Do you have paper?",
+   "exampleTranslation": "Você tem papel?"
+  },
+  {
+   "id": "en-w04-a10-v3",
+   "term": "fever",
+   "translation": "febre",
+   "example": "I have a high fever.",
+   "exampleTranslation": "Tenho uma febre alta."
+  },
+  {
+   "id": "en-w04-a10-v4",
+   "term": "favorite",
+   "translation": "favorito",
+   "example": "What's your favorite fast food?",
+   "exampleTranslation": "Qual é a sua comida pronta favorita?"
+  },
+  {
+   "id": "en-w04-a10-v5",
+   "term": "sport",
+   "translation": "esporte",
+   "example": "Tennis is my favorite sport.",
+   "exampleTranslation": "O tênis é meu esporte preferido."
+  },
+  {
+   "id": "en-w04-a10-v6",
+   "term": "skirt",
+   "translation": "saia",
+   "example": "Isn't that skirt too short?",
+   "exampleTranslation": "Essa saia não é muito curta?"
+  },
+  {
+   "id": "en-w04-a10-v7",
+   "term": "guitar",
+   "translation": "violão",
+   "example": "I play a little guitar.",
+   "exampleTranslation": "Eu também toco um pouco de violão."
+  },
+  {
+   "id": "en-w04-a10-v8",
+   "term": "subway",
+   "translation": "metrô",
+   "example": "I go to school by subway.",
+   "exampleTranslation": "Eu vou para a escola de metrô."
+  },
+  {
+   "id": "en-w04-a10-v9",
+   "term": "practice",
+   "translation": "praticar",
+   "example": "Let me practice.",
+   "exampleTranslation": "Deixe-me praticar."
+  },
+  {
+   "id": "en-w04-a10-v10",
+   "term": "hat",
+   "translation": "chapéu",
+   "example": "I don't like his hat.",
+   "exampleTranslation": "Não gosto do chapéu dele."
+  }
+ ],
+ "sources": [
+  "5737815",
+  "430161",
+  "387437",
+  "906757",
+  "39403",
+  "889780",
+  "2389869",
+  "259409",
+  "2249523",
+  "3282630"
+ ]
+}

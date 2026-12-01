@@ -122,14 +122,16 @@
   },
   {
    "id": "en-w06-a4-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "on the right",
-    "in the right"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Fica à direita.”",
+   "tokens": [
+    "It's",
+    "on",
+    "the",
+    "right"
    ],
-   "answer": 0,
+   "answer": "It's on the right",
    "explanation": "À direita = on the right.",
    "example": {
     "text": "It's on the right.",
@@ -144,16 +146,17 @@
   },
   {
    "id": "en-w06-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “The hotel is next to the park.”?",
+   "explanation": "Next to = ao lado de.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "The hotel is next to the park.",
+   "rate": 0.8,
    "options": [
     "Com licença, onde fica a estação?",
     "Siga em frente.",
     "O hotel fica ao lado do parque."
    ],
    "answer": 2,
-   "explanation": "Next to = ao lado de.",
    "why": [
     "“Com licença, onde fica a estação?” se diz “Excuse me, where is the station?”.",
     "“Siga em frente.” se diz “Go straight ahead.”.",
@@ -212,6 +215,21 @@
    "more": {
     "text": "No, it's next to the park.",
     "translation": "Não, fica ao lado do parque."
+   }
+  },
+  {
+   "id": "en-w06-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "in the right",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "on the right"
+   ],
+   "explanation": "À direita = on the right.",
+   "example": {
+    "text": "It's on the right.",
+    "translation": "Fica à direita."
    }
   },
   {

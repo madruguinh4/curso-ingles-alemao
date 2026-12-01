@@ -1,0 +1,507 @@
+{
+ "id": "en-w07-a7",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "concert",
+     "translation": "show, concerto"
+    },
+    {
+     "term": "carefully",
+     "translation": "com cuidado"
+    },
+    {
+     "term": "picnic",
+     "translation": "piquenique"
+    },
+    {
+     "term": "climb",
+     "translation": "escalar"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "concert",
+     "translation": "show, concerto"
+    },
+    {
+     "term": "carefully",
+     "translation": "com cuidado"
+    },
+    {
+     "term": "picnic",
+     "translation": "piquenique"
+    },
+    {
+     "term": "climb",
+     "translation": "escalar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "dollar",
+     "translation": "dólar"
+    },
+    {
+     "term": "leg",
+     "translation": "perna"
+    },
+    {
+     "term": "Throw",
+     "translation": "jogar"
+    },
+    {
+     "term": "lion",
+     "translation": "leão"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dollar",
+     "translation": "dólar"
+    },
+    {
+     "term": "leg",
+     "translation": "perna"
+    },
+    {
+     "term": "Throw",
+     "translation": "jogar"
+    },
+    {
+     "term": "lion",
+     "translation": "leão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wind",
+     "translation": "vento"
+    },
+    {
+     "term": "Saturday",
+     "translation": "sábado"
+    },
+    {
+     "term": "try",
+     "translation": "tentar"
+    },
+    {
+     "term": "them",
+     "translation": "eles, os"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wind",
+     "translation": "vento"
+    },
+    {
+     "term": "Saturday",
+     "translation": "sábado"
+    },
+    {
+     "term": "try",
+     "translation": "tentar"
+    },
+    {
+     "term": "them",
+     "translation": "eles, os"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w07-a7-s1",
+   "explanation": "concert = show, concerto",
+   "example": {
+    "text": "I'm going to a concert.",
+    "translation": "Eu vou a um show."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm going to a concert.",
+   "rate": 0.8,
+   "options": [
+    "Vamos fazer isso cuidadosamente.",
+    "Eu vou a um show.",
+    "É um ótimo dia para um piquenique."
+   ],
+   "answer": 1,
+   "why": [
+    "“Vamos fazer isso cuidadosamente.” se diz “Let's do this carefully.”.",
+    "",
+    "“É um ótimo dia para um piquenique.” se diz “It's a great day for a picnic.”."
+   ]
+  },
+  {
+   "id": "en-w07-a7-s2",
+   "explanation": "carefully = com cuidado",
+   "example": {
+    "text": "Let's do this carefully.",
+    "translation": "Vamos fazer isso cuidadosamente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vamos fazer isso cuidadosamente.”",
+   "tokens": [
+    "Let's",
+    "do",
+    "this",
+    "carefully"
+   ],
+   "answer": "Let's do this carefully"
+  },
+  {
+   "id": "en-w07-a7-s3",
+   "explanation": "picnic = piquenique",
+   "example": {
+    "text": "It's a great day for a picnic.",
+    "translation": "É um ótimo dia para um piquenique."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's a great day for a ___. (É um ótimo dia para um piquenique.)",
+   "answers": [
+    "picnic"
+   ]
+  },
+  {
+   "id": "en-w07-a7-s4",
+   "explanation": "climb = escalar",
+   "example": {
+    "text": "This mountain is difficult to climb.",
+    "translation": "Esta montanha é difícil de escalar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This mountain is difficult to climb.",
+   "rate": 0.8,
+   "options": [
+    "Você tem troco para um dólar?",
+    "Esta montanha é difícil de escalar.",
+    "A minha perna direita está doendo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você tem troco para um dólar?” se diz “Do you have change for a dollar?”.",
+    "",
+    "“A minha perna direita está doendo.” se diz “My right leg hurts.”."
+   ]
+  },
+  {
+   "id": "en-w07-a7-s5",
+   "explanation": "dollar = dólar",
+   "example": {
+    "text": "Do you have change for a dollar?",
+    "translation": "Você tem troco para um dólar?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tem troco para um dólar?”",
+   "tokens": [
+    "Do",
+    "you",
+    "have",
+    "change",
+    "for",
+    "a",
+    "dollar"
+   ],
+   "answer": "Do you have change for a dollar"
+  },
+  {
+   "id": "en-w07-a7-s6",
+   "explanation": "leg = perna",
+   "example": {
+    "text": "My right leg hurts.",
+    "translation": "A minha perna direita está doendo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My right ___ hurts. (A minha perna direita está doendo.)",
+   "answers": [
+    "leg"
+   ]
+  },
+  {
+   "id": "en-w07-a7-s7",
+   "explanation": "Throw = jogar",
+   "example": {
+    "text": "Throw it to me.",
+    "translation": "Jogue-o para mim."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Throw it to me.",
+   "rate": 0.8,
+   "options": [
+    "Vejo um leão.",
+    "De onde vem o vento?",
+    "Jogue-o para mim."
+   ],
+   "answer": 2,
+   "why": [
+    "“Vejo um leão.” se diz “I see a lion.”.",
+    "“De onde vem o vento?” se diz “Where does wind come from?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w07-a7-s8",
+   "explanation": "lion = leão",
+   "example": {
+    "text": "I see a lion.",
+    "translation": "Vejo um leão."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vejo um leão.”",
+   "tokens": [
+    "I",
+    "see",
+    "a",
+    "lion"
+   ],
+   "answer": "I see a lion"
+  },
+  {
+   "id": "en-w07-a7-s9",
+   "explanation": "wind = vento",
+   "example": {
+    "text": "Where does wind come from?",
+    "translation": "De onde vem o vento?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Where does ___ come from? (De onde vem o vento?)",
+   "answers": [
+    "wind"
+   ]
+  },
+  {
+   "id": "en-w07-a7-s10",
+   "explanation": "Saturday = sábado",
+   "example": {
+    "text": "I can't go on Saturday.",
+    "translation": "Eu não poderei ir no sábado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I can't go on Saturday.",
+   "rate": 0.8,
+   "options": [
+    "Eu vou a um show.",
+    "Eu não poderei ir no sábado.",
+    "Vamos fazer isso cuidadosamente."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu vou a um show.” se diz “I'm going to a concert.”.",
+    "",
+    "“Vamos fazer isso cuidadosamente.” se diz “Let's do this carefully.”."
+   ]
+  },
+  {
+   "id": "en-w07-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I'm going to a concert.",
+   "answers": [
+    "I'm going to a concert."
+   ],
+   "explanation": "Eu vou a um show.",
+   "lang": "en",
+   "example": {
+    "text": "I'm going to a concert.",
+    "translation": "Eu vou a um show."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "In the shop",
+   "sentences": [
+    {
+     "text": "Julia is in a shop.",
+     "translation": "Julia está em uma loja."
+    },
+    {
+     "text": "She likes the blue shirt, but it's too big.",
+     "translation": "Ela gosta da camisa azul, mas é grande demais."
+    },
+    {
+     "text": "The shoes are nice.",
+     "translation": "Os sapatos são bonitos."
+    },
+    {
+     "text": "She can try them on, but she is busy.",
+     "translation": "Ela pode experimentá-los, mas está ocupada."
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é o problema da camisa?",
+   "options": [
+    "É grande demais",
+    "É cara",
+    "É velha"
+   ],
+   "answer": 0,
+   "explanation": "É grande demais.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "She likes the blue shirt, but it's too big.",
+    "translation": "Ela gosta da camisa azul, mas é grande demais."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w07-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I'm going to a concert.\nLet's do this carefully.\nIt's a great day for a picnic.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w07-a7-v1",
+   "term": "concert",
+   "translation": "show, concerto",
+   "example": "I'm going to a concert.",
+   "exampleTranslation": "Eu vou a um show."
+  },
+  {
+   "id": "en-w07-a7-v2",
+   "term": "carefully",
+   "translation": "com cuidado",
+   "example": "Let's do this carefully.",
+   "exampleTranslation": "Vamos fazer isso cuidadosamente."
+  },
+  {
+   "id": "en-w07-a7-v3",
+   "term": "picnic",
+   "translation": "piquenique",
+   "example": "It's a great day for a picnic.",
+   "exampleTranslation": "É um ótimo dia para um piquenique."
+  },
+  {
+   "id": "en-w07-a7-v4",
+   "term": "climb",
+   "translation": "escalar",
+   "example": "This mountain is difficult to climb.",
+   "exampleTranslation": "Esta montanha é difícil de escalar."
+  },
+  {
+   "id": "en-w07-a7-v5",
+   "term": "dollar",
+   "translation": "dólar",
+   "example": "Do you have change for a dollar?",
+   "exampleTranslation": "Você tem troco para um dólar?"
+  },
+  {
+   "id": "en-w07-a7-v6",
+   "term": "leg",
+   "translation": "perna",
+   "example": "My right leg hurts.",
+   "exampleTranslation": "A minha perna direita está doendo."
+  },
+  {
+   "id": "en-w07-a7-v7",
+   "term": "Throw",
+   "translation": "jogar",
+   "example": "Throw it to me.",
+   "exampleTranslation": "Jogue-o para mim."
+  },
+  {
+   "id": "en-w07-a7-v8",
+   "term": "lion",
+   "translation": "leão",
+   "example": "I see a lion.",
+   "exampleTranslation": "Vejo um leão."
+  },
+  {
+   "id": "en-w07-a7-v9",
+   "term": "wind",
+   "translation": "vento",
+   "example": "Where does wind come from?",
+   "exampleTranslation": "De onde vem o vento?"
+  },
+  {
+   "id": "en-w07-a7-v10",
+   "term": "Saturday",
+   "translation": "sábado",
+   "example": "I can't go on Saturday.",
+   "exampleTranslation": "Eu não poderei ir no sábado."
+  },
+  {
+   "id": "en-w07-a7-x1",
+   "term": "try",
+   "translation": "tentar",
+   "example": "She can try them on, but she is busy.",
+   "exampleTranslation": "Ela pode experimentá-los, mas está ocupada."
+  },
+  {
+   "id": "en-w07-a7-x2",
+   "term": "them",
+   "translation": "eles, os",
+   "example": "She can try them on, but she is busy.",
+   "exampleTranslation": "Ela pode experimentá-los, mas está ocupada."
+  }
+ ],
+ "sources": [
+  "10729300",
+  "2007603",
+  "2643026",
+  "59176",
+  "502621",
+  "2343173",
+  "2649113",
+  "586830",
+  "10547865",
+  "1951722"
+ ]
+}

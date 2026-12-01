@@ -38,13 +38,19 @@
    "id": "en-w15-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “I've been learning English for a year.”?",
    "options": [
-    "I've been learning English for a year.",
-    "I'm learning English for a year."
+    "Está chovendo o dia todo.",
+    "Há quanto tempo você está esperando?",
+    "Estou aprendendo inglês há um ano."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Começou antes e continua: have been + -ing.",
+   "why": [
+    "“Está chovendo o dia todo.” se diz “It's been raining all day.”.",
+    "“Há quanto tempo você está esperando?” se diz “How long have you been waiting?”.",
+    ""
+   ],
    "example": {
     "text": "I've been learning English for a year.",
     "translation": "Estou aprendendo inglês há um ano."
@@ -146,16 +152,17 @@
   },
   {
    "id": "en-w15-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I've written three emails today.”?",
+   "explanation": "Quantidade pronta: sem -ing.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I've written three emails today.",
+   "rate": 1.05,
    "options": [
     "Escrevi três e-mails hoje.",
     "Estou aprendendo inglês há um ano.",
     "Está chovendo o dia todo."
    ],
    "answer": 0,
-   "explanation": "Quantidade pronta: sem -ing.",
    "why": [
     "",
     "“Estou aprendendo inglês há um ano.” se diz “I've been learning English for a year.”.",
@@ -206,6 +213,21 @@
    "example": {
     "text": "I've written three emails today.",
     "translation": "Escrevi três e-mails hoje."
+   }
+  },
+  {
+   "id": "en-w15-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "I'm learning English for a year.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "I've been learning English for a year."
+   ],
+   "explanation": "Começou antes e continua: have been + -ing.",
+   "example": {
+    "text": "I've been learning English for a year.",
+    "translation": "Estou aprendendo inglês há um ano."
    }
   },
   {

@@ -94,13 +94,19 @@
    "id": "de-w14-a6-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Könnten Sie das reparieren?”?",
    "options": [
-    "Können Sie das zu reparieren?",
-    "Könnten Sie das reparieren?"
+    "O café da manhã não está incluído.",
+    "Quero fazer uma reclamação.",
+    "O senhor poderia consertar isso?"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Poderia = könnten Sie.",
+   "why": [
+    "“O café da manhã não está incluído.” se diz “Das Frühstück ist nicht inklusive.”.",
+    "“Quero fazer uma reclamação.” se diz “Ich möchte mich beschweren.”.",
+    ""
+   ],
    "example": {
     "text": "Könnten Sie das reparieren?",
     "translation": "O senhor poderia consertar isso?"
@@ -139,16 +145,17 @@
   },
   {
    "id": "de-w14-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ich möchte mich beschweren.”?",
+   "explanation": "Reclamar = sich beschweren.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich möchte mich beschweren.",
+   "rate": 0.95,
    "options": [
     "O aquecimento não funciona.",
     "Eu gostaria de outro quarto.",
     "Quero fazer uma reclamação."
    ],
    "answer": 2,
-   "explanation": "Reclamar = sich beschweren.",
    "why": [
     "“O aquecimento não funciona.” se diz “Die Heizung funktioniert nicht.”.",
     "“Eu gostaria de outro quarto.” se diz “Ich hätte gern ein anderes Zimmer.”.",
@@ -199,6 +206,21 @@
    "example": {
     "text": "Ich möchte mich beschweren.",
     "translation": "Quero fazer uma reclamação."
+   }
+  },
+  {
+   "id": "de-w14-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Können Sie das zu reparieren?",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Könnten Sie das reparieren?"
+   ],
+   "explanation": "Poderia = könnten Sie.",
+   "example": {
+    "text": "Könnten Sie das reparieren?",
+    "translation": "O senhor poderia consertar isso?"
    }
   },
   {

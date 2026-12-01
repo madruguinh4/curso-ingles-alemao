@@ -119,14 +119,17 @@
   },
   {
    "id": "en-w14-a2-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Could you change the towels?",
-    "You could change?"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Poderia trocar as toalhas?”",
+   "tokens": [
+    "Could",
+    "you",
+    "change",
+    "the",
+    "towels"
    ],
-   "answer": 0,
+   "answer": "Could you change the towels",
    "explanation": "Could you é mais gentil que can you.",
    "example": {
     "text": "Could you change the towels?",
@@ -145,16 +148,17 @@
   },
   {
    "id": "en-w14-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “We're leaving tomorrow morning.”?",
+   "explanation": "Já marcado: -ing.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "We're leaving tomorrow morning.",
+   "rate": 0.95,
    "options": [
     "Eu gostaria de reservar um quarto.",
     "Vamos embora amanhã de manhã.",
     "O café da manhã está incluído?"
    ],
    "answer": 1,
-   "explanation": "Já marcado: -ing.",
    "why": [
     "“Eu gostaria de reservar um quarto.” se diz “I'd like to book a room.”.",
     "",
@@ -209,6 +213,25 @@
    "example": {
     "text": "We're leaving tomorrow morning.",
     "translation": "Vamos embora amanhã de manhã."
+   }
+  },
+  {
+   "id": "en-w14-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "You could change?",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Could you change the towels?"
+   ],
+   "explanation": "Could you é mais gentil que can you.",
+   "example": {
+    "text": "Could you change the towels?",
+    "translation": "Poderia trocar as toalhas?"
+   },
+   "more": {
+    "text": "Could you change our room?",
+    "translation": "Poderia trocar nosso quarto?"
    }
   },
   {

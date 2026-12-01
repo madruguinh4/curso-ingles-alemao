@@ -1,0 +1,376 @@
+{
+ "id": "de-w08-a8",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Damals",
+     "translation": "naquela época"
+    },
+    {
+     "term": "anfangen",
+     "translation": "começar"
+    },
+    {
+     "term": "niemanden",
+     "translation": "ninguém (depois do verbo)"
+    },
+    {
+     "term": "Foto",
+     "translation": "foto"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Damals",
+     "translation": "naquela época"
+    },
+    {
+     "term": "anfangen",
+     "translation": "começar"
+    },
+    {
+     "term": "niemanden",
+     "translation": "ninguém (depois do verbo)"
+    },
+    {
+     "term": "Foto",
+     "translation": "foto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "zweite",
+     "translation": "segunda"
+    },
+    {
+     "term": "gespielt",
+     "translation": "jogado, brincado"
+    },
+    {
+     "term": "Erfolg",
+     "translation": "sucesso"
+    },
+    {
+     "term": "Hause",
+     "translation": "(nach Hause) casa"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "zweite",
+     "translation": "segunda"
+    },
+    {
+     "term": "gespielt",
+     "translation": "jogado, brincado"
+    },
+    {
+     "term": "Erfolg",
+     "translation": "sucesso"
+    },
+    {
+     "term": "Hause",
+     "translation": "(nach Hause) casa"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w08-a8-s1",
+   "explanation": "Damals = naquela época",
+   "example": {
+    "text": "Damals hatte ich keine Wahl.",
+    "translation": "Na época, eu não tive escolha."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Damals hatte ich keine Wahl.",
+   "rate": 0.8,
+   "options": [
+    "Você precisa começar logo.",
+    "Na época, eu não tive escolha.",
+    "Não viu ninguém."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você precisa começar logo.” se diz “Du musst bald anfangen.”.",
+    "",
+    "“Não viu ninguém.” se diz “Er hat niemanden gesehen.”."
+   ]
+  },
+  {
+   "id": "de-w08-a8-s2",
+   "explanation": "anfangen = começar",
+   "example": {
+    "text": "Du musst bald anfangen.",
+    "translation": "Você precisa começar logo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você precisa começar logo.”",
+   "tokens": [
+    "Du",
+    "musst",
+    "bald",
+    "anfangen"
+   ],
+   "answer": "Du musst bald anfangen"
+  },
+  {
+   "id": "de-w08-a8-s3",
+   "explanation": "niemanden = ninguém (depois do verbo)",
+   "example": {
+    "text": "Er hat niemanden gesehen.",
+    "translation": "Não viu ninguém."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er hat ___ gesehen. (Não viu ninguém.)",
+   "answers": [
+    "niemanden"
+   ]
+  },
+  {
+   "id": "de-w08-a8-s4",
+   "explanation": "Foto = foto",
+   "example": {
+    "text": "Willst du mein Foto?",
+    "translation": "Você quer minha foto?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Willst du mein Foto?",
+   "rate": 0.8,
+   "options": [
+    "Não quero ser a sua segunda opção.",
+    "Você quer minha foto?",
+    "Nós jogamos futebol ontem."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não quero ser a sua segunda opção.” se diz “Ich will nicht eure zweite Wahl sein.”.",
+    "",
+    "“Nós jogamos futebol ontem.” se diz “Wir haben gestern Fußball gespielt.”."
+   ]
+  },
+  {
+   "id": "de-w08-a8-s5",
+   "explanation": "zweite = segunda",
+   "example": {
+    "text": "Ich will nicht eure zweite Wahl sein.",
+    "translation": "Não quero ser a sua segunda opção."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não quero ser a sua segunda opção.”",
+   "tokens": [
+    "Ich",
+    "will",
+    "nicht",
+    "eure",
+    "zweite",
+    "Wahl",
+    "sein"
+   ],
+   "answer": "Ich will nicht eure zweite Wahl sein"
+  },
+  {
+   "id": "de-w08-a8-s6",
+   "explanation": "gespielt = jogado, brincado",
+   "example": {
+    "text": "Wir haben gestern Fußball gespielt.",
+    "translation": "Nós jogamos futebol ontem."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir haben gestern Fußball ___. (Nós jogamos futebol ontem.)",
+   "answers": [
+    "gespielt"
+   ]
+  },
+  {
+   "id": "de-w08-a8-s7",
+   "explanation": "Erfolg = sucesso",
+   "example": {
+    "text": "Er hatte Erfolg.",
+    "translation": "Ele teve sucesso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er hatte Erfolg.",
+   "rate": 0.8,
+   "options": [
+    "Na época, eu não tive escolha.",
+    "Você precisa começar logo.",
+    "Ele teve sucesso."
+   ],
+   "answer": 2,
+   "why": [
+    "“Na época, eu não tive escolha.” se diz “Damals hatte ich keine Wahl.”.",
+    "“Você precisa começar logo.” se diz “Du musst bald anfangen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w08-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Damals hatte ich keine Wahl.",
+   "answers": [
+    "Damals hatte ich keine Wahl."
+   ],
+   "explanation": "Na época, eu não tive escolha.",
+   "lang": "de",
+   "example": {
+    "text": "Damals hatte ich keine Wahl.",
+    "translation": "Na época, eu não tive escolha."
+   }
+  },
+  {
+   "id": "de-w08-a8-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Was hast du gestern gemacht?",
+    "translation": "O que você fez ontem?"
+   },
+   "options": [
+    {
+     "text": "Ich bin ans Meer gefahren.",
+     "translation": "Eu fui ao mar.",
+     "ok": true,
+     "reply": {
+      "text": "Toll! War es kalt?",
+      "translation": "Que legal! Estava frio?"
+     }
+    },
+    {
+     "text": "Ich war zu Hause. Ich war müde.",
+     "translation": "Eu estava em casa. Estava cansado.",
+     "ok": true,
+     "reply": {
+      "text": "Ich auch. Ich habe einen Film gesehen.",
+      "translation": "Eu também. Vi um filme."
+     }
+    },
+    {
+     "text": "Morgen fahre ich nach Berlin.",
+     "translation": "Amanhã vou para Berlim.",
+     "ok": false,
+     "reply": {
+      "text": "Und gestern?",
+      "translation": "E ontem?"
+     },
+     "why": "Ele perguntou sobre ontem (gestern); essa frase fala de amanhã."
+    }
+   ],
+   "example": {
+    "text": "Ich bin ans Meer gefahren.",
+    "translation": "Eu fui ao mar."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w08-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Damals hatte ich keine Wahl.\nDu musst bald anfangen.\nEr hat niemanden gesehen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w08-a8-v1",
+   "term": "Damals",
+   "translation": "naquela época",
+   "example": "Damals hatte ich keine Wahl.",
+   "exampleTranslation": "Na época, eu não tive escolha."
+  },
+  {
+   "id": "de-w08-a8-v2",
+   "term": "anfangen",
+   "translation": "começar",
+   "example": "Du musst bald anfangen.",
+   "exampleTranslation": "Você precisa começar logo."
+  },
+  {
+   "id": "de-w08-a8-v3",
+   "term": "niemanden",
+   "translation": "ninguém (depois do verbo)",
+   "example": "Er hat niemanden gesehen.",
+   "exampleTranslation": "Não viu ninguém."
+  },
+  {
+   "id": "de-w08-a8-v4",
+   "term": "Foto",
+   "translation": "foto",
+   "example": "Willst du mein Foto?",
+   "exampleTranslation": "Você quer minha foto?"
+  },
+  {
+   "id": "de-w08-a8-v5",
+   "term": "zweite",
+   "translation": "segunda",
+   "example": "Ich will nicht eure zweite Wahl sein.",
+   "exampleTranslation": "Não quero ser a sua segunda opção."
+  },
+  {
+   "id": "de-w08-a8-v6",
+   "term": "gespielt",
+   "translation": "jogado, brincado",
+   "example": "Wir haben gestern Fußball gespielt.",
+   "exampleTranslation": "Nós jogamos futebol ontem."
+  },
+  {
+   "id": "de-w08-a8-v7",
+   "term": "Erfolg",
+   "translation": "sucesso",
+   "example": "Er hatte Erfolg.",
+   "exampleTranslation": "Ele teve sucesso."
+  },
+  {
+   "id": "de-w08-a8-x1",
+   "term": "Hause",
+   "translation": "(nach Hause) casa",
+   "example": "Ich war zu Hause. Ich war müde.",
+   "exampleTranslation": "Eu estava em casa. Estava cansado."
+  }
+ ],
+ "sources": [
+  "5103407",
+  "678869",
+  "359068",
+  "9960395",
+  "13479407",
+  "424699",
+  "401087"
+ ]
+}

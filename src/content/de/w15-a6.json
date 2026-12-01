@@ -38,13 +38,19 @@
    "id": "de-w15-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Als ich klein war, wohnte ich in Bonn.”?",
    "options": [
-    "Wenn ich klein war",
-    "Als ich klein war"
+    "Sempre que chovia, nós líamos.",
+    "Quando eu era pequeno, morava em Bonn.",
+    "De repente a luz apagou."
    ],
    "answer": 1,
    "explanation": "Uma vez ou uma época no passado: als.",
+   "why": [
+    "“Sempre que chovia, nós líamos.” se diz “Immer wenn es regnete, lasen wir.”.",
+    "",
+    "“De repente a luz apagou.” se diz “Plötzlich ging das Licht aus.”."
+   ],
    "example": {
     "text": "Als ich klein war, wohnte ich in Bonn.",
     "translation": "Quando eu era pequeno, morava em Bonn."
@@ -147,16 +153,17 @@
   },
   {
    "id": "de-w15-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Zum Glück ist nichts passiert.”?",
+   "explanation": "Zum Glück = por sorte.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Zum Glück ist nichts passiert.",
+   "rate": 1.05,
    "options": [
     "Quando eu era pequeno, morava em Bonn.",
     "Sempre que chovia, nós líamos.",
     "Por sorte, nada aconteceu."
    ],
    "answer": 2,
-   "explanation": "Zum Glück = por sorte.",
    "why": [
     "“Quando eu era pequeno, morava em Bonn.” se diz “Als ich klein war, wohnte ich in Bonn.”.",
     "“Sempre que chovia, nós líamos.” se diz “Immer wenn es regnete, lasen wir.”.",
@@ -211,6 +218,26 @@
    "example": {
     "text": "Zum Glück ist nichts passiert.",
     "translation": "Por sorte, nada aconteceu."
+   }
+  },
+  {
+   "id": "de-w15-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Wenn ich klein war",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Als ich klein war",
+    "Als ich klein war, wohnte ich in Bonn."
+   ],
+   "explanation": "Uma vez ou uma época no passado: als.",
+   "example": {
+    "text": "Als ich klein war, wohnte ich in Bonn.",
+    "translation": "Quando eu era pequeno, morava em Bonn."
+   },
+   "more": {
+    "text": "Ich trinke lieber Tee als Kaffee.",
+    "translation": "Prefiro chá a café."
    }
   },
   {

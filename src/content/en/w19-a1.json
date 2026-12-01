@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w19-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "attempt",
+     "translation": "tentativa"
+    },
+    {
+     "term": "advantage",
+     "translation": "vantagem"
+    },
+    {
+     "term": "illegal",
+     "translation": "ilegal"
+    },
+    {
+     "term": "terrible",
+     "translation": "péssimo"
+    },
+    {
+     "term": "request",
+     "translation": "pedido"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -240,25 +269,26 @@
   },
   {
    "id": "en-w19-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “depender de”?",
-   "options": [
-    "depend on",
-    "price",
-    "opinion"
-   ],
-   "answer": 0,
    "explanation": "depend on = depender de",
-   "why": [
-    "",
-    "“price” quer dizer “preço”.",
-    "“opinion” quer dizer “opinião”."
-   ],
    "example": {
     "text": "It depends on the price.",
     "translation": "Depende do preço."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "depend on",
+   "rate": 1.05,
+   "options": [
+    "depender de",
+    "preço",
+    "opinião"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“preço” se diz “price”.",
+    "“opinião” se diz “opinion”."
+   ]
   },
   {
    "id": "en-w19-a1-d",
@@ -330,6 +360,20 @@
    "translation": "preço",
    "example": "It depends on the price.",
    "exampleTranslation": "Depende do preço."
+  },
+  {
+   "id": "en-w19-a1-y1",
+   "term": "depends",
+   "translation": "depende",
+   "example": "It depends on the price.",
+   "exampleTranslation": "Depende do preço."
+  },
+  {
+   "id": "en-w19-a1-y2",
+   "term": "office",
+   "translation": "escritório",
+   "example": "I see your point, but I like the office.",
+   "exampleTranslation": "Entendo, mas gosto do escritório."
   },
   {
    "id": "en-w19-a1-x1",

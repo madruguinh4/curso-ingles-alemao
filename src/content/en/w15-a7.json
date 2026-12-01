@@ -1,0 +1,493 @@
+{
+ "id": "en-w15-a7",
+ "weekId": "en-w15",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "corn",
+     "translation": "milho"
+    },
+    {
+     "term": "activity",
+     "translation": "atividade"
+    },
+    {
+     "term": "bench",
+     "translation": "banco (de praça)"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "corn",
+     "translation": "milho"
+    },
+    {
+     "term": "activity",
+     "translation": "atividade"
+    },
+    {
+     "term": "bench",
+     "translation": "banco (de praça)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "fashion",
+     "translation": "moda"
+    },
+    {
+     "term": "childhood",
+     "translation": "infância"
+    },
+    {
+     "term": "shoot",
+     "translation": "atirar, filmar"
+    },
+    {
+     "term": "express",
+     "translation": "expressar"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "fashion",
+     "translation": "moda"
+    },
+    {
+     "term": "childhood",
+     "translation": "infância"
+    },
+    {
+     "term": "shoot",
+     "translation": "atirar, filmar"
+    },
+    {
+     "term": "express",
+     "translation": "expressar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "law",
+     "translation": "lei"
+    },
+    {
+     "term": "suitcase",
+     "translation": "mala"
+    },
+    {
+     "term": "send",
+     "translation": "enviar"
+    },
+    {
+     "term": "lost",
+     "translation": "perdeu, perdido"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "law",
+     "translation": "lei"
+    },
+    {
+     "term": "suitcase",
+     "translation": "mala"
+    },
+    {
+     "term": "send",
+     "translation": "enviar"
+    },
+    {
+     "term": "lost",
+     "translation": "perdeu, perdido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w15-a7-s1",
+   "explanation": "corn = milho",
+   "example": {
+    "text": "This corn is fresh.",
+    "translation": "Este milho está fresco."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This corn is fresh.",
+   "rate": 1.05,
+   "options": [
+    "Esta atividade é muito perigosa para você.",
+    "Este milho está fresco.",
+    "Não sente naquele banco."
+   ],
+   "answer": 1,
+   "why": [
+    "“Esta atividade é muito perigosa para você.” se diz “This activity is too dangerous for you.”.",
+    "",
+    "“Não sente naquele banco.” se diz “Don't sit on that bench.”."
+   ]
+  },
+  {
+   "id": "en-w15-a7-s2",
+   "explanation": "activity = atividade",
+   "example": {
+    "text": "This activity is too dangerous for you.",
+    "translation": "Esta atividade é muito perigosa para você."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esta atividade é muito perigosa para você.”",
+   "tokens": [
+    "This",
+    "activity",
+    "is",
+    "too",
+    "dangerous",
+    "for",
+    "you"
+   ],
+   "answer": "This activity is too dangerous for you"
+  },
+  {
+   "id": "en-w15-a7-s3",
+   "explanation": "bench = banco (de praça)",
+   "example": {
+    "text": "Don't sit on that bench.",
+    "translation": "Não sente naquele banco."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Don't sit on that ___. (Não sente naquele banco.)",
+   "answers": [
+    "bench"
+   ]
+  },
+  {
+   "id": "en-w15-a7-s4",
+   "explanation": "fashion = moda",
+   "example": {
+    "text": "It's already out of fashion.",
+    "translation": "Já está fora de moda."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's already out of fashion.",
+   "rate": 1.05,
+   "options": [
+    "Eu tive uma infância feliz.",
+    "Já está fora de moda.",
+    "Não atirei em ninguém."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu tive uma infância feliz.” se diz “I had a happy childhood.”.",
+    "",
+    "“Não atirei em ninguém.” se diz “I didn't shoot anyone.”."
+   ]
+  },
+  {
+   "id": "en-w15-a7-s5",
+   "explanation": "childhood = infância",
+   "example": {
+    "text": "I had a happy childhood.",
+    "translation": "Eu tive uma infância feliz."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tive uma infância feliz.”",
+   "tokens": [
+    "I",
+    "had",
+    "a",
+    "happy",
+    "childhood"
+   ],
+   "answer": "I had a happy childhood"
+  },
+  {
+   "id": "en-w15-a7-s6",
+   "explanation": "shoot = atirar, filmar",
+   "example": {
+    "text": "I didn't shoot anyone.",
+    "translation": "Não atirei em ninguém."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I didn't ___ anyone. (Não atirei em ninguém.)",
+   "answers": [
+    "shoot"
+   ]
+  },
+  {
+   "id": "en-w15-a7-s7",
+   "explanation": "express = expressar",
+   "example": {
+    "text": "I didn't express myself well.",
+    "translation": "Não me expressei bem."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I didn't express myself well.",
+   "rate": 1.05,
+   "options": [
+    "Isto é uma lei.",
+    "Deixe-me carregar sua mala.",
+    "Não me expressei bem."
+   ],
+   "answer": 2,
+   "why": [
+    "“Isto é uma lei.” se diz “This is a law.”.",
+    "“Deixe-me carregar sua mala.” se diz “Let me carry your suitcase.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w15-a7-s8",
+   "explanation": "law = lei",
+   "example": {
+    "text": "This is a law.",
+    "translation": "Isto é uma lei."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isto é uma lei.”",
+   "tokens": [
+    "This",
+    "is",
+    "a",
+    "law"
+   ],
+   "answer": "This is a law"
+  },
+  {
+   "id": "en-w15-a7-s9",
+   "explanation": "suitcase = mala",
+   "example": {
+    "text": "Let me carry your suitcase.",
+    "translation": "Deixe-me carregar sua mala."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Let me carry your ___. (Deixe-me carregar sua mala.)",
+   "answers": [
+    "suitcase"
+   ]
+  },
+  {
+   "id": "en-w15-a7-s10",
+   "explanation": "send = enviar",
+   "example": {
+    "text": "I'll send it to you.",
+    "translation": "Eu os enviarei para você."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'll send it to you.",
+   "rate": 1.05,
+   "options": [
+    "Este milho está fresco.",
+    "Esta atividade é muito perigosa para você.",
+    "Eu os enviarei para você."
+   ],
+   "answer": 2,
+   "why": [
+    "“Este milho está fresco.” se diz “This corn is fresh.”.",
+    "“Esta atividade é muito perigosa para você.” se diz “This activity is too dangerous for you.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w15-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This corn is fresh.",
+   "answers": [
+    "This corn is fresh."
+   ],
+   "explanation": "Este milho está fresco.",
+   "lang": "en",
+   "example": {
+    "text": "This corn is fresh.",
+    "translation": "Este milho está fresco."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The lost key",
+   "sentences": [
+    {
+     "text": "When Ana arrived home, she saw that she had lost her key.",
+     "translation": "Quando Ana chegou em casa, viu que tinha perdido a chave."
+    },
+    {
+     "text": "She had been working all day and she was tired.",
+     "translation": "Ela tinha trabalhado o dia todo e estava cansada."
+    },
+    {
+     "text": "Suddenly she heard a noise inside the house.",
+     "translation": "De repente ouviu um barulho dentro da casa."
+    },
+    {
+     "text": "Luckily, it was only her sister.",
+     "translation": "Por sorte, era só a irmã dela."
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quem fez o barulho?",
+   "options": [
+    "O gato",
+    "O vizinho",
+    "A irmã"
+   ],
+   "answer": 2,
+   "explanation": "A irmã.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Luckily, it was only her sister.",
+    "translation": "Por sorte, era só a irmã dela."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w15-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "This corn is fresh.\nThis activity is too dangerous for you.\nDon't sit on that bench.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w15-a7-v1",
+   "term": "corn",
+   "translation": "milho",
+   "example": "This corn is fresh.",
+   "exampleTranslation": "Este milho está fresco."
+  },
+  {
+   "id": "en-w15-a7-v2",
+   "term": "activity",
+   "translation": "atividade",
+   "example": "This activity is too dangerous for you.",
+   "exampleTranslation": "Esta atividade é muito perigosa para você."
+  },
+  {
+   "id": "en-w15-a7-v3",
+   "term": "bench",
+   "translation": "banco (de praça)",
+   "example": "Don't sit on that bench.",
+   "exampleTranslation": "Não sente naquele banco."
+  },
+  {
+   "id": "en-w15-a7-v4",
+   "term": "fashion",
+   "translation": "moda",
+   "example": "It's already out of fashion.",
+   "exampleTranslation": "Já está fora de moda."
+  },
+  {
+   "id": "en-w15-a7-v5",
+   "term": "childhood",
+   "translation": "infância",
+   "example": "I had a happy childhood.",
+   "exampleTranslation": "Eu tive uma infância feliz."
+  },
+  {
+   "id": "en-w15-a7-v6",
+   "term": "shoot",
+   "translation": "atirar, filmar",
+   "example": "I didn't shoot anyone.",
+   "exampleTranslation": "Não atirei em ninguém."
+  },
+  {
+   "id": "en-w15-a7-v7",
+   "term": "express",
+   "translation": "expressar",
+   "example": "I didn't express myself well.",
+   "exampleTranslation": "Não me expressei bem."
+  },
+  {
+   "id": "en-w15-a7-v8",
+   "term": "law",
+   "translation": "lei",
+   "example": "This is a law.",
+   "exampleTranslation": "Isto é uma lei."
+  },
+  {
+   "id": "en-w15-a7-v9",
+   "term": "suitcase",
+   "translation": "mala",
+   "example": "Let me carry your suitcase.",
+   "exampleTranslation": "Deixe-me carregar sua mala."
+  },
+  {
+   "id": "en-w15-a7-v10",
+   "term": "send",
+   "translation": "enviar",
+   "example": "I'll send it to you.",
+   "exampleTranslation": "Eu os enviarei para você."
+  },
+  {
+   "id": "en-w15-a7-x1",
+   "term": "lost",
+   "translation": "perdeu, perdido",
+   "example": "When Ana arrived home, she saw that she had lost her key.",
+   "exampleTranslation": "Quando Ana chegou em casa, viu que tinha perdido a chave."
+  }
+ ],
+ "sources": [
+  "2548628",
+  "10682725",
+  "68619",
+  "42611",
+  "257385",
+  "2091224",
+  "8554515",
+  "971761",
+  "249690",
+  "2548294"
+ ]
+}

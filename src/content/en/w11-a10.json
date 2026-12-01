@@ -1,0 +1,419 @@
+{
+ "id": "en-w11-a10",
+ "weekId": "en-w11",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "missing",
+     "translation": "faltando"
+    },
+    {
+     "term": "solution",
+     "translation": "solução"
+    },
+    {
+     "term": "notice",
+     "translation": "notar"
+    },
+    {
+     "term": "hero",
+     "translation": "herói"
+    },
+    {
+     "term": "Salt",
+     "translation": "sal"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "missing",
+     "translation": "faltando"
+    },
+    {
+     "term": "solution",
+     "translation": "solução"
+    },
+    {
+     "term": "notice",
+     "translation": "notar"
+    },
+    {
+     "term": "hero",
+     "translation": "herói"
+    },
+    {
+     "term": "Salt",
+     "translation": "sal"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "forever",
+     "translation": "para sempre"
+    },
+    {
+     "term": "Lie",
+     "translation": "mentir"
+    },
+    {
+     "term": "around",
+     "translation": "ao redor"
+    },
+    {
+     "term": "earth",
+     "translation": "terra"
+    },
+    {
+     "term": "dislike",
+     "translation": "não gostar"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "forever",
+     "translation": "para sempre"
+    },
+    {
+     "term": "Lie",
+     "translation": "mentir"
+    },
+    {
+     "term": "around",
+     "translation": "ao redor"
+    },
+    {
+     "term": "earth",
+     "translation": "terra"
+    },
+    {
+     "term": "dislike",
+     "translation": "não gostar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w11-a10-s1",
+   "explanation": "missing = faltando",
+   "example": {
+    "text": "There is a knife missing.",
+    "translation": "Está faltando uma faca."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There is a knife missing.",
+   "rate": 0.95,
+   "options": [
+    "Você tem uma solução?",
+    "Está faltando uma faca.",
+    "Você percebeu alguma mudança?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Você tem uma solução?” se diz “Do you have a solution?”.",
+    "",
+    "“Você percebeu alguma mudança?” se diz “Did you notice any change?”."
+   ]
+  },
+  {
+   "id": "en-w11-a10-s2",
+   "explanation": "solution = solução",
+   "example": {
+    "text": "Do you have a solution?",
+    "translation": "Você tem uma solução?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tem uma solução?”",
+   "tokens": [
+    "Do",
+    "you",
+    "have",
+    "a",
+    "solution"
+   ],
+   "answer": "Do you have a solution"
+  },
+  {
+   "id": "en-w11-a10-s3",
+   "explanation": "notice = notar",
+   "example": {
+    "text": "Did you notice any change?",
+    "translation": "Você percebeu alguma mudança?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Did you ___ any change? (Você percebeu alguma mudança?)",
+   "answers": [
+    "notice"
+   ]
+  },
+  {
+   "id": "en-w11-a10-s4",
+   "explanation": "hero = herói",
+   "example": {
+    "text": "My grandfather was a hero.",
+    "translation": "Meu avô foi um herói."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My grandfather was a hero.",
+   "rate": 0.95,
+   "options": [
+    "O sal é necessário para cozinhar.",
+    "Meu avô foi um herói.",
+    "Ficaremos juntos para sempre."
+   ],
+   "answer": 1,
+   "why": [
+    "“O sal é necessário para cozinhar.” se diz “Salt is necessary for cooking.”.",
+    "",
+    "“Ficaremos juntos para sempre.” se diz “We will be together forever.”."
+   ]
+  },
+  {
+   "id": "en-w11-a10-s5",
+   "explanation": "Salt = sal",
+   "example": {
+    "text": "Salt is necessary for cooking.",
+    "translation": "O sal é necessário para cozinhar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O sal é necessário para cozinhar.”",
+   "tokens": [
+    "Salt",
+    "is",
+    "necessary",
+    "for",
+    "cooking"
+   ],
+   "answer": "Salt is necessary for cooking"
+  },
+  {
+   "id": "en-w11-a10-s6",
+   "explanation": "forever = para sempre",
+   "example": {
+    "text": "We will be together forever.",
+    "translation": "Ficaremos juntos para sempre."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We will be together ___. (Ficaremos juntos para sempre.)",
+   "answers": [
+    "forever"
+   ]
+  },
+  {
+   "id": "en-w11-a10-s7",
+   "explanation": "Lie = mentir",
+   "example": {
+    "text": "Lie on your right side.",
+    "translation": "Deite-se do lado direito."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Lie on your right side.",
+   "rate": 0.95,
+   "options": [
+    "O trânsito é pesado por aqui.",
+    "Deite-se do lado direito.",
+    "O que diabo é isso?"
+   ],
+   "answer": 1,
+   "why": [
+    "“O trânsito é pesado por aqui.” se diz “Traffic is heavy around here.”.",
+    "",
+    "“O que diabo é isso?” se diz “What on earth is this?”."
+   ]
+  },
+  {
+   "id": "en-w11-a10-s8",
+   "explanation": "around = ao redor",
+   "example": {
+    "text": "Traffic is heavy around here.",
+    "translation": "O trânsito é pesado por aqui."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O trânsito é pesado por aqui.”",
+   "tokens": [
+    "Traffic",
+    "is",
+    "heavy",
+    "around",
+    "here"
+   ],
+   "answer": "Traffic is heavy around here"
+  },
+  {
+   "id": "en-w11-a10-s9",
+   "explanation": "earth = terra",
+   "example": {
+    "text": "What on earth is this?",
+    "translation": "O que diabo é isso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What on ___ is this? (O que diabo é isso?)",
+   "answers": [
+    "earth"
+   ]
+  },
+  {
+   "id": "en-w11-a10-s10",
+   "explanation": "dislike = não gostar",
+   "example": {
+    "text": "I dislike doing this.",
+    "translation": "Eu não gosto de fazer isso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I dislike doing this.",
+   "rate": 0.95,
+   "options": [
+    "Eu não gosto de fazer isso.",
+    "Está faltando uma faca.",
+    "Você tem uma solução?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Está faltando uma faca.” se diz “There is a knife missing.”.",
+    "“Você tem uma solução?” se diz “Do you have a solution?”."
+   ]
+  },
+  {
+   "id": "en-w11-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "There is a knife missing.",
+   "answers": [
+    "There is a knife missing."
+   ],
+   "explanation": "Está faltando uma faca.",
+   "lang": "en",
+   "example": {
+    "text": "There is a knife missing.",
+    "translation": "Está faltando uma faca."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w11-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "There is a knife missing.\nDo you have a solution?\nDid you notice any change?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w11-a10-v1",
+   "term": "missing",
+   "translation": "faltando",
+   "example": "There is a knife missing.",
+   "exampleTranslation": "Está faltando uma faca."
+  },
+  {
+   "id": "en-w11-a10-v2",
+   "term": "solution",
+   "translation": "solução",
+   "example": "Do you have a solution?",
+   "exampleTranslation": "Você tem uma solução?"
+  },
+  {
+   "id": "en-w11-a10-v3",
+   "term": "notice",
+   "translation": "notar",
+   "example": "Did you notice any change?",
+   "exampleTranslation": "Você percebeu alguma mudança?"
+  },
+  {
+   "id": "en-w11-a10-v4",
+   "term": "hero",
+   "translation": "herói",
+   "example": "My grandfather was a hero.",
+   "exampleTranslation": "Meu avô foi um herói."
+  },
+  {
+   "id": "en-w11-a10-v5",
+   "term": "Salt",
+   "translation": "sal",
+   "example": "Salt is necessary for cooking.",
+   "exampleTranslation": "O sal é necessário para cozinhar."
+  },
+  {
+   "id": "en-w11-a10-v6",
+   "term": "forever",
+   "translation": "para sempre",
+   "example": "We will be together forever.",
+   "exampleTranslation": "Ficaremos juntos para sempre."
+  },
+  {
+   "id": "en-w11-a10-v7",
+   "term": "Lie",
+   "translation": "mentir",
+   "example": "Lie on your right side.",
+   "exampleTranslation": "Deite-se do lado direito."
+  },
+  {
+   "id": "en-w11-a10-v8",
+   "term": "around",
+   "translation": "ao redor",
+   "example": "Traffic is heavy around here.",
+   "exampleTranslation": "O trânsito é pesado por aqui."
+  },
+  {
+   "id": "en-w11-a10-v9",
+   "term": "earth",
+   "translation": "terra",
+   "example": "What on earth is this?",
+   "exampleTranslation": "O que diabo é isso?"
+  },
+  {
+   "id": "en-w11-a10-v10",
+   "term": "dislike",
+   "translation": "não gostar",
+   "example": "I dislike doing this.",
+   "exampleTranslation": "Eu não gosto de fazer isso."
+  }
+ ],
+ "sources": [
+  "36555",
+  "631018",
+  "25314",
+  "3831267",
+  "25747",
+  "247889",
+  "27068",
+  "57183",
+  "1904244",
+  "8921464"
+ ]
+}

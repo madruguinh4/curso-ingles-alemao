@@ -1,0 +1,420 @@
+{
+ "id": "en-w10-a7",
+ "weekId": "en-w10",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "vegetable",
+     "translation": "legume"
+    },
+    {
+     "term": "island",
+     "translation": "ilha"
+    },
+    {
+     "term": "officer",
+     "translation": "policial, oficial"
+    },
+    {
+     "term": "professional",
+     "translation": "profissional"
+    },
+    {
+     "term": "tip",
+     "translation": "gorjeta, dica"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "vegetable",
+     "translation": "legume"
+    },
+    {
+     "term": "island",
+     "translation": "ilha"
+    },
+    {
+     "term": "officer",
+     "translation": "policial, oficial"
+    },
+    {
+     "term": "professional",
+     "translation": "profissional"
+    },
+    {
+     "term": "tip",
+     "translation": "gorjeta, dica"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "truth",
+     "translation": "verdade"
+    },
+    {
+     "term": "even",
+     "translation": "até, mesmo"
+    },
+    {
+     "term": "secret",
+     "translation": "segredo"
+    },
+    {
+     "term": "attention",
+     "translation": "atenção"
+    },
+    {
+     "term": "diary",
+     "translation": "diário"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "truth",
+     "translation": "verdade"
+    },
+    {
+     "term": "even",
+     "translation": "até, mesmo"
+    },
+    {
+     "term": "secret",
+     "translation": "segredo"
+    },
+    {
+     "term": "attention",
+     "translation": "atenção"
+    },
+    {
+     "term": "diary",
+     "translation": "diário"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w10-a7-s1",
+   "explanation": "vegetable = legume",
+   "example": {
+    "text": "Is a tomato a fruit or a vegetable?",
+    "translation": "O tomate é uma fruta ou um legume?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Is a tomato a fruit or a vegetable?",
+   "rate": 0.95,
+   "options": [
+    "Tom mora em uma pequena ilha.",
+    "Você é policial?",
+    "O tomate é uma fruta ou um legume?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Tom mora em uma pequena ilha.” se diz “Tom lives on a small island.”.",
+    "“Você é policial?” se diz “Are you a police officer?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w10-a7-s2",
+   "explanation": "island = ilha",
+   "example": {
+    "text": "Tom lives on a small island.",
+    "translation": "Tom mora em uma pequena ilha."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tom mora em uma pequena ilha.”",
+   "tokens": [
+    "Tom",
+    "lives",
+    "on",
+    "a",
+    "small",
+    "island"
+   ],
+   "answer": "Tom lives on a small island"
+  },
+  {
+   "id": "en-w10-a7-s3",
+   "explanation": "officer = policial, oficial",
+   "example": {
+    "text": "Are you a police officer?",
+    "translation": "Você é policial?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Are you a police ___? (Você é policial?)",
+   "answers": [
+    "officer"
+   ]
+  },
+  {
+   "id": "en-w10-a7-s4",
+   "explanation": "professional = profissional",
+   "example": {
+    "text": "Tom is a professional baseball player.",
+    "translation": "Tom é um jogador de beisebol profissional."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom is a professional baseball player.",
+   "rate": 0.95,
+   "options": [
+    "Tom é um jogador de beisebol profissional.",
+    "Você deixou gorjeta?",
+    "Existe apenas uma verdade!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você deixou gorjeta?” se diz “Did you leave a tip?”.",
+    "“Existe apenas uma verdade!” se diz “There is only one truth!”."
+   ]
+  },
+  {
+   "id": "en-w10-a7-s5",
+   "explanation": "tip = gorjeta, dica",
+   "example": {
+    "text": "Did you leave a tip?",
+    "translation": "Você deixou gorjeta?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você deixou gorjeta?”",
+   "tokens": [
+    "Did",
+    "you",
+    "leave",
+    "a",
+    "tip"
+   ],
+   "answer": "Did you leave a tip"
+  },
+  {
+   "id": "en-w10-a7-s6",
+   "explanation": "truth = verdade",
+   "example": {
+    "text": "There is only one truth!",
+    "translation": "Existe apenas uma verdade!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "There is only one ___! (Existe apenas uma verdade!)",
+   "answers": [
+    "truth"
+   ]
+  },
+  {
+   "id": "en-w10-a7-s7",
+   "explanation": "even = até, mesmo",
+   "example": {
+    "text": "I work even on Sunday.",
+    "translation": "Eu trabalho até no domingo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I work even on Sunday.",
+   "rate": 0.95,
+   "options": [
+    "Eu trabalho até no domingo.",
+    "Vamos manter isso em segredo.",
+    "Não prestem atenção ao que ela diz."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Vamos manter isso em segredo.” se diz “Let's keep this a secret.”.",
+    "“Não prestem atenção ao que ela diz.” se diz “Don't pay attention to her.”."
+   ]
+  },
+  {
+   "id": "en-w10-a7-s8",
+   "explanation": "secret = segredo",
+   "example": {
+    "text": "Let's keep this a secret.",
+    "translation": "Vamos manter isso em segredo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vamos manter isso em segredo.”",
+   "tokens": [
+    "Let's",
+    "keep",
+    "this",
+    "a",
+    "secret"
+   ],
+   "answer": "Let's keep this a secret"
+  },
+  {
+   "id": "en-w10-a7-s9",
+   "explanation": "attention = atenção",
+   "example": {
+    "text": "Don't pay attention to her.",
+    "translation": "Não prestem atenção ao que ela diz."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Don't pay ___ to her. (Não prestem atenção ao que ela diz.)",
+   "answers": [
+    "attention"
+   ]
+  },
+  {
+   "id": "en-w10-a7-s10",
+   "explanation": "diary = diário",
+   "example": {
+    "text": "Do you keep a diary?",
+    "translation": "Você mantém um diário?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you keep a diary?",
+   "rate": 0.95,
+   "options": [
+    "Você mantém um diário?",
+    "O tomate é uma fruta ou um legume?",
+    "Tom mora em uma pequena ilha."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O tomate é uma fruta ou um legume?” se diz “Is a tomato a fruit or a vegetable?”.",
+    "“Tom mora em uma pequena ilha.” se diz “Tom lives on a small island.”."
+   ]
+  },
+  {
+   "id": "en-w10-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Is a tomato a fruit or a vegetable?",
+   "answers": [
+    "Is a tomato a fruit or a vegetable?"
+   ],
+   "explanation": "O tomate é uma fruta ou um legume?",
+   "lang": "en",
+   "example": {
+    "text": "Is a tomato a fruit or a vegetable?",
+    "translation": "O tomate é uma fruta ou um legume?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w10-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Is a tomato a fruit or a vegetable?\nTom lives on a small island.\nAre you a police officer?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w10-a7-v1",
+   "term": "vegetable",
+   "translation": "legume",
+   "example": "Is a tomato a fruit or a vegetable?",
+   "exampleTranslation": "O tomate é uma fruta ou um legume?"
+  },
+  {
+   "id": "en-w10-a7-v2",
+   "term": "island",
+   "translation": "ilha",
+   "example": "Tom lives on a small island.",
+   "exampleTranslation": "Tom mora em uma pequena ilha."
+  },
+  {
+   "id": "en-w10-a7-v3",
+   "term": "officer",
+   "translation": "policial, oficial",
+   "example": "Are you a police officer?",
+   "exampleTranslation": "Você é policial?"
+  },
+  {
+   "id": "en-w10-a7-v4",
+   "term": "professional",
+   "translation": "profissional",
+   "example": "Tom is a professional baseball player.",
+   "exampleTranslation": "Tom é um jogador de beisebol profissional."
+  },
+  {
+   "id": "en-w10-a7-v5",
+   "term": "tip",
+   "translation": "gorjeta, dica",
+   "example": "Did you leave a tip?",
+   "exampleTranslation": "Você deixou gorjeta?"
+  },
+  {
+   "id": "en-w10-a7-v6",
+   "term": "truth",
+   "translation": "verdade",
+   "example": "There is only one truth!",
+   "exampleTranslation": "Existe apenas uma verdade!"
+  },
+  {
+   "id": "en-w10-a7-v7",
+   "term": "even",
+   "translation": "até, mesmo",
+   "example": "I work even on Sunday.",
+   "exampleTranslation": "Eu trabalho até no domingo."
+  },
+  {
+   "id": "en-w10-a7-v8",
+   "term": "secret",
+   "translation": "segredo",
+   "example": "Let's keep this a secret.",
+   "exampleTranslation": "Vamos manter isso em segredo."
+  },
+  {
+   "id": "en-w10-a7-v9",
+   "term": "attention",
+   "translation": "atenção",
+   "example": "Don't pay attention to her.",
+   "exampleTranslation": "Não prestem atenção ao que ela diz."
+  },
+  {
+   "id": "en-w10-a7-v10",
+   "term": "diary",
+   "translation": "diário",
+   "example": "Do you keep a diary?",
+   "exampleTranslation": "Você mantém um diário?"
+  }
+ ],
+ "sources": [
+  "37444",
+  "8233347",
+  "2784510",
+  "1494227",
+  "2423",
+  "182211",
+  "6019",
+  "55421",
+  "1533764",
+  "15872"
+ ]
+}

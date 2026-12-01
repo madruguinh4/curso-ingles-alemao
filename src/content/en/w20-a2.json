@@ -63,14 +63,19 @@
   },
   {
    "id": "en-w20-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "informations",
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ficaria grato por mais informações.”",
+   "tokens": [
+    "I",
+    "would",
+    "be",
+    "grateful",
+    "for",
+    "more",
     "information"
    ],
-   "answer": 1,
+   "answer": "I would be grateful for more information",
    "explanation": "Pedido formal. Information não tem plural.",
    "example": {
     "text": "I would be grateful for more information.",
@@ -140,16 +145,17 @@
   },
   {
    "id": "en-w20-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Yours sincerely, Ana Lima”?",
+   "explanation": "Fecha o e-mail quando você sabe o nome.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Yours sincerely, Ana Lima",
+   "rate": 1.05,
    "options": [
     "Prezada Sra. Brown, escrevo a respeito da vaga.",
     "Atenciosamente, Ana Lima",
     "Ficaria grato por mais informações."
    ],
    "answer": 1,
-   "explanation": "Fecha o e-mail quando você sabe o nome.",
    "why": [
     "“Prezada Sra. Brown, escrevo a respeito da vaga.” se diz “Dear Ms. Brown, I am writing about the job.”.",
     "",
@@ -211,19 +217,33 @@
    }
   },
   {
-   "id": "en-w20-a2-t",
+   "id": "en-w20-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Ficaria grato por mais informações.",
-   "instruction": "Escreva em inglês. Use: grateful",
+   "prompt": "informations",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
-    "I would be grateful for more information.",
-    "I'd be grateful for more information."
+    "information"
    ],
    "explanation": "Pedido formal. Information não tem plural.",
    "example": {
     "text": "I would be grateful for more information.",
     "translation": "Ficaria grato por mais informações."
+   }
+  },
+  {
+   "id": "en-w20-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Segue meu currículo em anexo.",
+   "instruction": "Escreva em inglês. Use: attached",
+   "answers": [
+    "Please find my CV attached."
+   ],
+   "explanation": "Attached = em anexo.",
+   "example": {
+    "text": "Please find my CV attached.",
+    "translation": "Segue meu currículo em anexo."
    }
   },
   {

@@ -6,6 +6,23 @@
  "objective": "Aprender as palavras da próxima aula.",
  "steps": [
   {
+   "id": "de-w01-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "heißen",
+     "translation": "chamar-se"
+    },
+    {
+     "term": "heiße",
+     "translation": "me chamo"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -217,25 +234,26 @@
   },
   {
    "id": "de-w01-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “ele”?",
-   "options": [
-    "wo",
-    "er",
-    "woher"
-   ],
-   "answer": 1,
    "explanation": "er = ele",
-   "why": [
-    "“wo” quer dizer “onde”.",
-    "",
-    "“woher” quer dizer “de onde”."
-   ],
    "example": {
     "text": "Er kommt aus Japan.",
     "translation": "Ele vem do Japão."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "er",
+   "rate": 0.8,
+   "options": [
+    "onde",
+    "ele",
+    "de onde"
+   ],
+   "answer": 1,
+   "why": [
+    "“onde” se diz “wo”.",
+    "",
+    "“de onde” se diz “woher”."
+   ]
   },
   {
    "id": "de-w01-a3-d",
@@ -307,6 +325,62 @@
    "translation": "onde",
    "example": "Wo wohnst du?",
    "exampleTranslation": "Onde você mora?"
+  },
+  {
+   "id": "de-w01-a3-y1",
+   "term": "kommst",
+   "translation": "(você) vem",
+   "example": "Woher kommst du?",
+   "exampleTranslation": "De onde você vem?"
+  },
+  {
+   "id": "de-w01-a3-y2",
+   "term": "ich",
+   "translation": "eu",
+   "example": "Ich komme aus Brasilien.",
+   "exampleTranslation": "Eu venho do Brasil."
+  },
+  {
+   "id": "de-w01-a3-y3",
+   "term": "komme",
+   "translation": "(eu) venho",
+   "example": "Ich komme aus Brasilien.",
+   "exampleTranslation": "Eu venho do Brasil."
+  },
+  {
+   "id": "de-w01-a3-y4",
+   "term": "wohne",
+   "translation": "(eu) moro",
+   "example": "Ich wohne in São Paulo.",
+   "exampleTranslation": "Eu moro em São Paulo."
+  },
+  {
+   "id": "de-w01-a3-y5",
+   "term": "in",
+   "translation": "em",
+   "example": "Ich wohne in São Paulo.",
+   "exampleTranslation": "Eu moro em São Paulo."
+  },
+  {
+   "id": "de-w01-a3-y6",
+   "term": "kommt",
+   "translation": "(ele) vem",
+   "example": "Er kommt aus Japan.",
+   "exampleTranslation": "Ele vem do Japão."
+  },
+  {
+   "id": "de-w01-a3-y7",
+   "term": "wohnst",
+   "translation": "(você) mora",
+   "example": "Wo wohnst du?",
+   "exampleTranslation": "Onde você mora?"
+  },
+  {
+   "id": "de-w01-a3-y8",
+   "term": "und",
+   "translation": "e",
+   "example": "Ich komme aus Brasilien. Und du?",
+   "exampleTranslation": "Venho do Brasil. E você?"
   }
  ]
 }

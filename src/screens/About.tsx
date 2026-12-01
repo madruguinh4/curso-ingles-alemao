@@ -9,7 +9,7 @@ export function About() {
         <Card>
           <h2 className="font-bold mb-2">O que este curso é</h2>
           <ul className="list-disc pl-5 grid gap-1 text-sm">
-            <li>{TOTAL_WEEKS} unidades de 6 aulas curtas (uma de palavras, outra de uso), cada unidade com um objetivo prático (“pedir comida”, “comprar uma passagem”).</li>
+            <li>{TOTAL_WEEKS} unidades de aulas curtas: palavras, uso e mais vocabulário com frases reais. Cada unidade com um objetivo prático (“pedir comida”, “comprar uma passagem”).</li>
             <li>Aulas curtas, uma ideia por tela: uma frase com áudio, a regra em uma linha e logo um exercício.</li>
             <li>Gramática sem jargão: padrões simples como “Eu sou = I'm”.</li>
             <li>Nenhuma palavra é usada antes de ser ensinada: primeiro vem a aula de palavras, depois a de uso.</li>
@@ -37,7 +37,7 @@ export function About() {
             <li>Não promete fluência. As metas seguem o seu nível inicial e o tempo que você dedica.</li>
             <li>Percorre os temas e estruturas centrais de A1, A2 e B1. Chegar ao nível também pede ouvir, ler e conversar fora do app. As verificações internas não são certificações.</li>
             <li>Não tem vidas, castigos por faltar nem bloqueios.</li>
-            <li>Nesta versão não há tutor de IA nem reconhecimento de voz — o app avisa onde isso faria diferença.</li>
+            <li>Não há tutor de IA nem nota de pronúncia. O app pode mostrar o que o navegador entendeu da sua fala, se você pedir.</li>
           </ul>
         </Card>
         <Card>
@@ -48,7 +48,8 @@ export function About() {
       <Card className="mt-4">
         <h2 className="font-bold mb-2">Fontes</h2>
         <ul className="list-disc pl-5 grid gap-1 text-sm">
-          <li>Frases reais dos ditados: <a className="underline" href="https://tatoeba.org">Tatoeba</a>, CC BY 2.0 FR, por seus colaboradores. Algumas traduções foram adaptadas. O link da frase aparece no fim da aula.</li>
+          <li>Frases reais dos ditados e das aulas de vocabulário: <a className="underline" href="https://tatoeba.org">Tatoeba</a>, CC BY 2.0 FR, por seus colaboradores. Algumas traduções foram adaptadas. O link da frase aparece no fim da aula.</li>
+          <li>Voz em inglês: Kokoro-82M, Apache 2.0. Voz em alemão: Thorsten (CC0), com Piper. São vozes sintéticas.</li>
           <li>Vocabulário de inglês conferido com: The CEFR-J Wordlist Version 1.5, Yukio Tono, Tokyo University of Foreign Studies.</li>
           <li>Vocabulário de alemão conferido com: <a className="underline" href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a>, Hermit Dave, CC BY-SA 4.0.</li>
         </ul>

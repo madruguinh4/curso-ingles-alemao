@@ -39,13 +39,19 @@
    "id": "en-w19-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “I enjoy cooking.”?",
    "options": [
-    "I enjoy to cook.",
-    "I enjoy cooking."
+    "Ela decidiu ir embora.",
+    "Eu gosto de cozinhar.",
+    "Ele evita dirigir à noite."
    ],
    "answer": 1,
    "explanation": "Depois de enjoy, -ing.",
+   "why": [
+    "“Ela decidiu ir embora.” se diz “She decided to leave.”.",
+    "",
+    "“Ele evita dirigir à noite.” se diz “He avoids driving at night.”."
+   ],
    "example": {
     "text": "I enjoy cooking.",
     "translation": "Eu gosto de cozinhar."
@@ -143,16 +149,17 @@
   },
   {
    "id": "en-w19-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I stopped smoking last year.”?",
+   "explanation": "Stop + -ing = parar de fazer.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I stopped smoking last year.",
+   "rate": 1.05,
    "options": [
     "Eu gosto de cozinhar.",
     "Parei de fumar no ano passado.",
     "Ela decidiu ir embora."
    ],
    "answer": 1,
-   "explanation": "Stop + -ing = parar de fazer.",
    "why": [
     "“Eu gosto de cozinhar.” se diz “I enjoy cooking.”.",
     "",
@@ -207,6 +214,25 @@
    "example": {
     "text": "I stopped smoking last year.",
     "translation": "Parei de fumar no ano passado."
+   }
+  },
+  {
+   "id": "en-w19-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "I enjoy to cook.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "I enjoy cooking."
+   ],
+   "explanation": "Depois de enjoy, -ing.",
+   "example": {
+    "text": "I enjoy cooking.",
+    "translation": "Eu gosto de cozinhar."
+   },
+   "more": {
+    "text": "I was cooking at seven.",
+    "translation": "Eu estava cozinhando às sete."
    }
   },
   {

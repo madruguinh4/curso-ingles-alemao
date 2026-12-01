@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w07-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "pocket",
+     "translation": "bolso"
+    },
+    {
+     "term": "ring",
+     "translation": "anel"
+    },
+    {
+     "term": "jacket",
+     "translation": "jaqueta"
+    },
+    {
+     "term": "keys",
+     "translation": "chaves"
+    },
+    {
+     "term": "fever",
+     "translation": "febre"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -157,7 +186,7 @@
     },
     {
      "term": "over",
-     "translation": "sobre, acima"
+     "translation": "por cima, por todo"
     },
     {
      "term": "going",
@@ -185,7 +214,7 @@
     },
     {
      "term": "over",
-     "translation": "sobre, acima"
+     "translation": "por cima, por todo"
     },
     {
      "term": "going",
@@ -244,25 +273,26 @@
   },
   {
    "id": "en-w07-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “experimentar”?",
-   "options": [
-    "big",
-    "try on",
-    "take"
-   ],
-   "answer": 1,
    "explanation": "try on = experimentar",
-   "why": [
-    "“big” quer dizer “grande”.",
-    "",
-    "“take” quer dizer “levar, pegar”."
-   ],
    "example": {
     "text": "Can I try it on?",
     "translation": "Posso experimentar?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "try on",
+   "rate": 0.8,
+   "options": [
+    "grande",
+    "experimentar",
+    "levar, pegar"
+   ],
+   "answer": 1,
+   "why": [
+    "“grande” se diz “big”.",
+    "",
+    "“levar, pegar” se diz “take”."
+   ]
   },
   {
    "id": "en-w07-a1-d",
@@ -348,6 +378,55 @@
    "translation": "azul",
    "example": "I'll take the blue one.",
    "exampleTranslation": "Vou levar o azul."
+  },
+  {
+   "id": "en-w07-a1-y1",
+   "term": "shoes",
+   "translation": "sapatos",
+   "example": "How much are these shoes?",
+   "exampleTranslation": "Quanto custam estes sapatos?"
+  },
+  {
+   "id": "en-w07-a1-y2",
+   "term": "for",
+   "translation": "para, por",
+   "example": "It's too big for me.",
+   "exampleTranslation": "É grande demais para mim."
+  },
+  {
+   "id": "en-w07-a1-y3",
+   "term": "I'll",
+   "translation": "eu vou (decisão)",
+   "example": "I'll take the blue one.",
+   "exampleTranslation": "Vou levar o azul."
+  },
+  {
+   "id": "en-w07-a1-y4",
+   "term": "one",
+   "translation": "um",
+   "example": "I'll take the blue one.",
+   "exampleTranslation": "Vou levar o azul."
+  },
+  {
+   "id": "en-w07-a1-y5",
+   "term": "pounds",
+   "translation": "libras",
+   "example": "It's twenty pounds.",
+   "exampleTranslation": "Custa vinte libras."
+  },
+  {
+   "id": "en-w07-a1-y6",
+   "term": "over",
+   "translation": "por cima, por todo",
+   "example": "Of course, over there.",
+   "exampleTranslation": "Claro, ali."
+  },
+  {
+   "id": "en-w07-a1-y7",
+   "term": "going",
+   "translation": "indo",
+   "example": "I'm going to change my shirt.",
+   "exampleTranslation": "Vou trocar minha camisa."
   }
  ]
 }

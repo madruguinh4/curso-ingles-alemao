@@ -68,14 +68,17 @@
   },
   {
    "id": "de-w12-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Ich bin in die Schule.",
-    "Ich bin in der Schule."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu estou na escola.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "in",
+    "der",
+    "Schule"
    ],
-   "answer": 1,
+   "answer": "Ich bin in der Schule",
    "explanation": "Onde? die vira der.",
    "example": {
     "text": "Ich bin in der Schule.",
@@ -156,16 +159,17 @@
   },
   {
    "id": "de-w12-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Wir fahren ans Meer.”?",
+   "explanation": "Ans = an das, para onde.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir fahren ans Meer.",
+   "rate": 0.95,
    "options": [
     "Eu vou à escola.",
     "Nós vamos ao mar.",
     "Eu estou na escola."
    ],
    "answer": 1,
-   "explanation": "Ans = an das, para onde.",
    "why": [
     "“Eu vou à escola.” se diz “Ich gehe in die Schule.”.",
     "",
@@ -235,11 +239,11 @@
    }
   },
   {
-   "id": "de-w12-a4-t",
+   "id": "de-w12-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Eu estou na escola.",
-   "instruction": "Escreva em alemão. Use: der",
+   "prompt": "Ich bin in die Schule.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Ich bin in der Schule."
    ],
@@ -251,6 +255,25 @@
    "more": {
     "text": "Was machst du, wenn der Bus nicht kommt?",
     "translation": "O que você faz se o ônibus não vier?"
+   }
+  },
+  {
+   "id": "de-w12-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ponha o livro na mesa.",
+   "instruction": "Escreva em alemão. Use: den",
+   "answers": [
+    "Leg das Buch auf den Tisch."
+   ],
+   "explanation": "Para onde? der vira den.",
+   "example": {
+    "text": "Leg das Buch auf den Tisch.",
+    "translation": "Ponha o livro na mesa."
+   },
+   "more": {
+    "text": "Ich finde den Film langweilig.",
+    "translation": "Acho o filme chato."
    }
   },
   {

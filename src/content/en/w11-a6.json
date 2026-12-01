@@ -39,13 +39,19 @@
    "id": "en-w11-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “If it rains, we'll stay home.”?",
    "options": [
-    "If it rains",
-    "If it will rain"
+    "Eu te ligo se precisar de ajuda.",
+    "Se chover, ficaremos em casa.",
+    "Se não se apressar, vai se atrasar."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Depois de if, presente; na outra parte, will.",
+   "why": [
+    "“Eu te ligo se precisar de ajuda.” se diz “I'll call you if I need help.”.",
+    "",
+    "“Se não se apressar, vai se atrasar.” se diz “If you don't hurry, you'll be late.”."
+   ],
    "example": {
     "text": "If it rains, we'll stay home.",
     "translation": "Se chover, ficaremos em casa."
@@ -146,16 +152,17 @@
   },
   {
    "id": "en-w11-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Wait here until I come back.”?",
+   "explanation": "Until = até; depois dele, presente.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wait here until I come back.",
+   "rate": 0.95,
    "options": [
     "Se chover, ficaremos em casa.",
     "Espere aqui até eu voltar.",
     "Eu te ligo se precisar de ajuda."
    ],
    "answer": 1,
-   "explanation": "Until = até; depois dele, presente.",
    "why": [
     "“Se chover, ficaremos em casa.” se diz “If it rains, we'll stay home.”.",
     "",
@@ -206,6 +213,21 @@
    "example": {
     "text": "Wait here until I come back.",
     "translation": "Espere aqui até eu voltar."
+   }
+  },
+  {
+   "id": "en-w11-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "If it will rain",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "If it rains"
+   ],
+   "explanation": "Depois de if, presente; na outra parte, will.",
+   "example": {
+    "text": "If it rains, we'll stay home.",
+    "translation": "Se chover, ficaremos em casa."
    }
   },
   {

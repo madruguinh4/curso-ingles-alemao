@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w15-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "run",
+     "translation": "correr"
+    },
+    {
+     "term": "English",
+     "translation": "inglês"
+    },
+    {
+     "term": "wet",
+     "translation": "molhado"
+    },
+    {
+     "term": "man",
+     "translation": "homem"
+    },
+    {
+     "term": "quiet",
+     "translation": "silencioso"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -41,6 +70,10 @@
     {
      "term": "as soon as",
      "translation": "assim que"
+    },
+    {
+     "term": "in the end",
+     "translation": "no fim"
     }
    ]
   },
@@ -65,6 +98,10 @@
     {
      "term": "as soon as",
      "translation": "assim que"
+    },
+    {
+     "term": "in the end",
+     "translation": "no fim"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -77,10 +114,6 @@
    "type": "words",
    "items": [
     {
-     "term": "in the end",
-     "translation": "no fim"
-    },
-    {
      "term": "luckily",
      "translation": "por sorte"
     },
@@ -91,6 +124,14 @@
     {
      "term": "heard",
      "translation": "ouviu"
+    },
+    {
+     "term": "lights",
+     "translation": "luzes"
+    },
+    {
+     "term": "out",
+     "translation": "fora"
     }
    ]
   },
@@ -101,10 +142,6 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "in the end",
-     "translation": "no fim"
-    },
-    {
      "term": "luckily",
      "translation": "por sorte"
     },
@@ -115,6 +152,14 @@
     {
      "term": "heard",
      "translation": "ouviu"
+    },
+    {
+     "term": "lights",
+     "translation": "luzes"
+    },
+    {
+     "term": "out",
+     "translation": "fora"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -127,20 +172,24 @@
    "type": "words",
    "items": [
     {
-     "term": "lights",
-     "translation": "luzes"
-    },
-    {
-     "term": "out",
-     "translation": "fora"
-    },
-    {
      "term": "ran",
      "translation": "correu"
     },
     {
      "term": "scared",
      "translation": "assustado"
+    },
+    {
+     "term": "neighbour's",
+     "translation": "do vizinho"
+    },
+    {
+     "term": "farmer",
+     "translation": "fazendeiro"
+    },
+    {
+     "term": "nearby",
+     "translation": "perto"
     }
    ]
   },
@@ -151,73 +200,31 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "lights",
-     "translation": "luzes"
-    },
-    {
-     "term": "out",
-     "translation": "fora"
-    },
-    {
      "term": "ran",
      "translation": "correu"
     },
     {
      "term": "scared",
      "translation": "assustado"
+    },
+    {
+     "term": "neighbour's",
+     "translation": "do vizinho"
+    },
+    {
+     "term": "farmer",
+     "translation": "fazendeiro"
+    },
+    {
+     "term": "nearby",
+     "translation": "perto"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "Suddenly, the lights went out.",
-    "translation": "De repente, as luzes se apagaram."
+    "text": "As soon as he saw me, he ran.",
+    "translation": "Assim que me viu, ele correu."
    }
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "neighbour's",
-     "translation": "do vizinho"
-    },
-    {
-     "term": "nearby",
-     "translation": "perto"
-    },
-    {
-     "term": "came",
-     "translation": "veio"
-    },
-    {
-     "term": "with",
-     "translation": "com"
-    }
-   ]
-  },
-  {
-   "id": "en-w15-a5-m4",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "neighbour's",
-     "translation": "do vizinho"
-    },
-    {
-     "term": "nearby",
-     "translation": "perto"
-    },
-    {
-     "term": "came",
-     "translation": "veio"
-    },
-    {
-     "term": "with",
-     "translation": "com"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "type": "words",
@@ -245,7 +252,7 @@
    ]
   },
   {
-   "id": "en-w15-a5-m5",
+   "id": "en-w15-a5-m4",
    "type": "match",
    "skill": "reading",
    "prompt": "Ligue os pares.",
@@ -319,25 +326,26 @@
   },
   {
    "id": "en-w15-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “no fim”?",
-   "options": [
-    "luckily",
-    "while",
-    "in the end"
-   ],
-   "answer": 2,
    "explanation": "in the end = no fim",
-   "why": [
-    "“luckily” quer dizer “por sorte”.",
-    "“while” quer dizer “enquanto”.",
-    ""
-   ],
    "example": {
     "text": "In the end, it was only a cat.",
     "translation": "No fim, era só um gato."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "in the end",
+   "rate": 1.05,
+   "options": [
+    "por sorte",
+    "enquanto",
+    "no fim"
+   ],
+   "answer": 2,
+   "why": [
+    "“por sorte” se diz “luckily”.",
+    "“enquanto” se diz “while”.",
+    ""
+   ]
   },
   {
    "id": "en-w15-a5-d",
@@ -411,56 +419,84 @@
    "exampleTranslation": "Por sorte, ninguém se feriu."
   },
   {
+   "id": "en-w15-a5-y1",
+   "term": "walking",
+   "translation": "andando",
+   "example": "While I was walking, I heard a noise.",
+   "exampleTranslation": "Enquanto eu andava, ouvi um barulho."
+  },
+  {
+   "id": "en-w15-a5-y2",
+   "term": "heard",
+   "translation": "ouviu",
+   "example": "While I was walking, I heard a noise.",
+   "exampleTranslation": "Enquanto eu andava, ouvi um barulho."
+  },
+  {
+   "id": "en-w15-a5-y3",
+   "term": "lights",
+   "translation": "luzes",
+   "example": "Suddenly, the lights went out.",
+   "exampleTranslation": "De repente, as luzes se apagaram."
+  },
+  {
+   "id": "en-w15-a5-y4",
+   "term": "out",
+   "translation": "fora",
+   "example": "Suddenly, the lights went out.",
+   "exampleTranslation": "De repente, as luzes se apagaram."
+  },
+  {
+   "id": "en-w15-a5-y5",
+   "term": "ran",
+   "translation": "correu",
+   "example": "As soon as he saw me, he ran.",
+   "exampleTranslation": "Assim que me viu, ele correu."
+  },
+  {
    "id": "en-w15-a5-x1",
+   "term": "farmer",
+   "translation": "fazendeiro",
+   "example": "In the end, a farmer who lived nearby came with his tractor.",
+   "exampleTranslation": "No fim, um fazendeiro que morava perto veio com seu trator."
+  },
+  {
+   "id": "en-w15-a5-x2",
    "term": "nearby",
    "translation": "perto",
    "example": "In the end, a farmer who lived nearby came with his tractor.",
    "exampleTranslation": "No fim, um fazendeiro que morava perto veio com seu trator."
   },
   {
-   "id": "en-w15-a5-x2",
-   "term": "came",
-   "translation": "veio",
-   "example": "In the end, a farmer who lived nearby came with his tractor.",
-   "exampleTranslation": "No fim, um fazendeiro que morava perto veio com seu trator."
-  },
-  {
    "id": "en-w15-a5-x3",
-   "term": "with",
-   "translation": "com",
-   "example": "In the end, a farmer who lived nearby came with his tractor.",
-   "exampleTranslation": "No fim, um fazendeiro que morava perto veio com seu trator."
-  },
-  {
-   "id": "en-w15-a5-x4",
    "term": "tractor",
    "translation": "trator",
    "example": "In the end, a farmer who lived nearby came with his tractor.",
    "exampleTranslation": "No fim, um fazendeiro que morava perto veio com seu trator."
   },
   {
-   "id": "en-w15-a5-x5",
+   "id": "en-w15-a5-x4",
    "term": "clear",
    "translation": "livre, claro",
    "example": "As soon as the road was clear, we all clapped.",
    "exampleTranslation": "Assim que a estrada ficou livre, todos aplaudimos."
   },
   {
-   "id": "en-w15-a5-x6",
+   "id": "en-w15-a5-x5",
    "term": "clapped",
    "translation": "aplaudiu",
    "example": "As soon as the road was clear, we all clapped.",
    "exampleTranslation": "Assim que a estrada ficou livre, todos aplaudimos."
   },
   {
-   "id": "en-w15-a5-x7",
+   "id": "en-w15-a5-x6",
    "term": "complained",
    "translation": "reclamou",
    "example": "Nobody complained about the delay.",
    "exampleTranslation": "Ninguém reclamou do atraso."
   },
   {
-   "id": "en-w15-a5-x8",
+   "id": "en-w15-a5-x7",
    "term": "delay",
    "translation": "atraso",
    "example": "Nobody complained about the delay.",

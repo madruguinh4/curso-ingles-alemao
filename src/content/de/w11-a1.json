@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w11-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "spielte",
+     "translation": "jogava"
+    },
+    {
+     "term": "Universität",
+     "translation": "universidade"
+    },
+    {
+     "term": "geboren",
+     "translation": "nascido"
+    },
+    {
+     "term": "nachbarn",
+     "translation": "vizinhos"
+    },
+    {
+     "term": "erfolgreich",
+     "translation": "bem-sucedido"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -92,10 +121,6 @@
     {
      "term": "dass",
      "translation": "que"
-    },
-    {
-     "term": "weiß",
-     "translation": "(eu) sei"
     }
    ]
   },
@@ -120,10 +145,6 @@
     {
      "term": "dass",
      "translation": "que"
-    },
-    {
-     "term": "weiß",
-     "translation": "(eu) sei"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -136,6 +157,10 @@
    "type": "words",
    "items": [
     {
+     "term": "weiß",
+     "translation": "(eu) sei"
+    },
+    {
      "term": "spricht",
      "translation": "(ele) fala"
     },
@@ -146,10 +171,6 @@
     {
      "term": "meiner",
      "translation": "minha (depois de von)"
-    },
-    {
-     "term": "weißt",
-     "translation": "(você) sabe"
     }
    ]
   },
@@ -160,6 +181,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "weiß",
+     "translation": "(eu) sei"
+    },
+    {
      "term": "spricht",
      "translation": "(ele) fala"
     },
@@ -170,10 +195,6 @@
     {
      "term": "meiner",
      "translation": "minha (depois de von)"
-    },
-    {
-     "term": "weißt",
-     "translation": "(você) sabe"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -186,12 +207,12 @@
    "type": "words",
    "items": [
     {
-     "term": "Geburtstag",
-     "translation": "aniversário"
+     "term": "weißt",
+     "translation": "(você) sabe"
     },
     {
-     "term": "schön",
-     "translation": "bonito"
+     "term": "Geburtstag",
+     "translation": "aniversário"
     },
     {
      "term": "nachricht",
@@ -214,12 +235,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Geburtstag",
-     "translation": "aniversário"
+     "term": "weißt",
+     "translation": "(você) sabe"
     },
     {
-     "term": "schön",
-     "translation": "bonito"
+     "term": "Geburtstag",
+     "translation": "aniversário"
     },
     {
      "term": "nachricht",
@@ -286,25 +307,26 @@
   },
   {
    "id": "de-w11-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “opinião”?",
-   "options": [
-    "die Meinung",
-    "falsch",
-    "glauben"
-   ],
-   "answer": 0,
    "explanation": "die Meinung = opinião",
-   "why": [
-    "",
-    "“falsch” quer dizer “errado”.",
-    "“glauben” quer dizer “achar, acreditar”."
-   ],
    "example": {
     "text": "Meiner Meinung nach ist das falsch.",
     "translation": "Na minha opinião, isso está errado."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "die Meinung",
+   "rate": 0.95,
+   "options": [
+    "opinião",
+    "errado",
+    "achar, acreditar"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“errado” se diz “falsch”.",
+    "“achar, acreditar” se diz “glauben”."
+   ]
   },
   {
    "id": "de-w11-a1-d",
@@ -379,6 +401,62 @@
    "translation": "errado",
    "example": "Meiner Meinung nach ist das falsch.",
    "exampleTranslation": "Na minha opinião, isso está errado."
+  },
+  {
+   "id": "de-w11-a1-y1",
+   "term": "glaube",
+   "translation": "(eu) acho",
+   "example": "Ich glaube, dass er krank ist.",
+   "exampleTranslation": "Acho que ele está doente."
+  },
+  {
+   "id": "de-w11-a1-y2",
+   "term": "dass",
+   "translation": "que",
+   "example": "Ich glaube, dass er krank ist.",
+   "exampleTranslation": "Acho que ele está doente."
+  },
+  {
+   "id": "de-w11-a1-y3",
+   "term": "weiß",
+   "translation": "(eu) sei",
+   "example": "Ich weiß, dass er Deutsch spricht.",
+   "exampleTranslation": "Sei que ele fala alemão."
+  },
+  {
+   "id": "de-w11-a1-y4",
+   "term": "spricht",
+   "translation": "(ele) fala",
+   "example": "Ich weiß, dass er Deutsch spricht.",
+   "exampleTranslation": "Sei que ele fala alemão."
+  },
+  {
+   "id": "de-w11-a1-y5",
+   "term": "finde",
+   "translation": "(eu) acho",
+   "example": "Ich finde den Film langweilig.",
+   "exampleTranslation": "Acho o filme chato."
+  },
+  {
+   "id": "de-w11-a1-y6",
+   "term": "meiner",
+   "translation": "minha (depois de von)",
+   "example": "Meiner Meinung nach ist das falsch.",
+   "exampleTranslation": "Na minha opinião, isso está errado."
+  },
+  {
+   "id": "de-w11-a1-y7",
+   "term": "weißt",
+   "translation": "(você) sabe",
+   "example": "Weißt du, dass er heute Geburtstag hat?",
+   "exampleTranslation": "Você sabe que hoje é aniversário dele?"
+  },
+  {
+   "id": "de-w11-a1-y8",
+   "term": "Geburtstag",
+   "translation": "aniversário",
+   "example": "Weißt du, dass er heute Geburtstag hat?",
+   "exampleTranslation": "Você sabe que hoje é aniversário dele?"
   },
   {
    "id": "de-w11-a1-x2",

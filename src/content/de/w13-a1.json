@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "de-w13-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "vielen",
+     "translation": "muitos (depois de von, mit)"
+    },
+    {
+     "term": "gaben",
+     "translation": "deram"
+    },
+    {
+     "term": "ihren",
+     "translation": "dela, deles"
+    },
+    {
+     "term": "verkaufen",
+     "translation": "vender"
+    },
+    {
+     "term": "Welt",
+     "translation": "mundo"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -93,10 +122,6 @@
     {
      "term": "wäscht",
      "translation": "(ele) lava"
-    },
-    {
-     "term": "interessierst",
-     "translation": "(te) interessas"
     }
    ]
   },
@@ -121,10 +146,6 @@
     {
      "term": "wäscht",
      "translation": "(ele) lava"
-    },
-    {
-     "term": "interessierst",
-     "translation": "(te) interessas"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -137,12 +158,12 @@
    "type": "words",
    "items": [
     {
-     "term": "dich",
-     "translation": "te, você"
+     "term": "interessierst",
+     "translation": "(te) interessas"
     },
     {
-     "term": "für",
-     "translation": "para, por"
+     "term": "dich",
+     "translation": "te, você"
     },
     {
      "term": "fühle",
@@ -161,12 +182,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "dich",
-     "translation": "te, você"
+     "term": "interessierst",
+     "translation": "(te) interessas"
     },
     {
-     "term": "für",
-     "translation": "para, por"
+     "term": "dich",
+     "translation": "te, você"
     },
     {
      "term": "fühle",
@@ -283,25 +304,26 @@
   },
   {
    "id": "de-w13-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “arte”?",
-   "options": [
-    "die Kunst",
-    "schlecht",
-    "sich freuen auf"
-   ],
-   "answer": 0,
    "explanation": "die Kunst = arte",
-   "why": [
-    "",
-    "“schlecht” quer dizer “mal, ruim”.",
-    "“sich freuen auf” quer dizer “esperar com alegria”."
-   ],
    "example": {
     "text": "Interessierst du dich für Kunst?",
     "translation": "Você se interessa por arte?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "die Kunst",
+   "rate": 0.95,
+   "options": [
+    "arte",
+    "mal, ruim",
+    "esperar com alegria"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“mal, ruim” se diz “schlecht”.",
+    "“esperar com alegria” se diz “sich freuen auf”."
+   ]
   },
   {
    "id": "de-w13-a1-d",
@@ -383,6 +405,48 @@
    "translation": "mal, ruim",
    "example": "Ich fühle mich schlecht.",
    "exampleTranslation": "Estou me sentindo mal."
+  },
+  {
+   "id": "de-w13-a1-y1",
+   "term": "freue",
+   "translation": "(me) alegro",
+   "example": "Ich freue mich auf den Urlaub.",
+   "exampleTranslation": "Estou ansioso pelas férias."
+  },
+  {
+   "id": "de-w13-a1-y2",
+   "term": "wäscht",
+   "translation": "(ele) lava",
+   "example": "Er wäscht sich die Hände.",
+   "exampleTranslation": "Ele lava as mãos."
+  },
+  {
+   "id": "de-w13-a1-y3",
+   "term": "interessierst",
+   "translation": "(te) interessas",
+   "example": "Interessierst du dich für Kunst?",
+   "exampleTranslation": "Você se interessa por arte?"
+  },
+  {
+   "id": "de-w13-a1-y4",
+   "term": "dich",
+   "translation": "te, você",
+   "example": "Interessierst du dich für Kunst?",
+   "exampleTranslation": "Você se interessa por arte?"
+  },
+  {
+   "id": "de-w13-a1-y5",
+   "term": "fühle",
+   "translation": "(me) sinto",
+   "example": "Ich fühle mich schlecht.",
+   "exampleTranslation": "Estou me sentindo mal."
+  },
+  {
+   "id": "de-w13-a1-y6",
+   "term": "freust",
+   "translation": "(te) alegras",
+   "example": "Um acht. Freust du dich?",
+   "exampleTranslation": "Às oito. Está animada?"
   },
   {
    "id": "de-w13-a1-x2",

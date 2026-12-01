@@ -1,0 +1,419 @@
+{
+ "id": "en-w10-a10",
+ "weekId": "en-w10",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "private",
+     "translation": "particular"
+    },
+    {
+     "term": "surprised",
+     "translation": "surpreso"
+    },
+    {
+     "term": "blame",
+     "translation": "culpar"
+    },
+    {
+     "term": "allow",
+     "translation": "permitir"
+    },
+    {
+     "term": "accident",
+     "translation": "acidente"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "private",
+     "translation": "particular"
+    },
+    {
+     "term": "surprised",
+     "translation": "surpreso"
+    },
+    {
+     "term": "blame",
+     "translation": "culpar"
+    },
+    {
+     "term": "allow",
+     "translation": "permitir"
+    },
+    {
+     "term": "accident",
+     "translation": "acidente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "chance",
+     "translation": "chance"
+    },
+    {
+     "term": "air",
+     "translation": "ar"
+    },
+    {
+     "term": "happiness",
+     "translation": "felicidade"
+    },
+    {
+     "term": "recently",
+     "translation": "recentemente"
+    },
+    {
+     "term": "mirror",
+     "translation": "espelho"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "chance",
+     "translation": "chance"
+    },
+    {
+     "term": "air",
+     "translation": "ar"
+    },
+    {
+     "term": "happiness",
+     "translation": "felicidade"
+    },
+    {
+     "term": "recently",
+     "translation": "recentemente"
+    },
+    {
+     "term": "mirror",
+     "translation": "espelho"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w10-a10-s1",
+   "explanation": "private = particular",
+   "example": {
+    "text": "I have a private teacher.",
+    "translation": "Eu tenho um professor particular."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have a private teacher.",
+   "rate": 0.95,
+   "options": [
+    "Estava um pouco surpresa.",
+    "Não me culpe por isso.",
+    "Eu tenho um professor particular."
+   ],
+   "answer": 2,
+   "why": [
+    "“Estava um pouco surpresa.” se diz “I was a little surprised.”.",
+    "“Não me culpe por isso.” se diz “Don't blame me for this.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w10-a10-s2",
+   "explanation": "surprised = surpreso",
+   "example": {
+    "text": "I was a little surprised.",
+    "translation": "Estava um pouco surpresa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estava um pouco surpresa.”",
+   "tokens": [
+    "I",
+    "was",
+    "a",
+    "little",
+    "surprised"
+   ],
+   "answer": "I was a little surprised"
+  },
+  {
+   "id": "en-w10-a10-s3",
+   "explanation": "blame = culpar",
+   "example": {
+    "text": "Don't blame me for this.",
+    "translation": "Não me culpe por isso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Don't ___ me for this. (Não me culpe por isso.)",
+   "answers": [
+    "blame"
+   ]
+  },
+  {
+   "id": "en-w10-a10-s4",
+   "explanation": "allow = permitir",
+   "example": {
+    "text": "I'll allow you to go.",
+    "translation": "Eu vou deixar você ir."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'll allow you to go.",
+   "rate": 0.95,
+   "options": [
+    "Você esteve em um acidente?",
+    "Dê-me uma segunda chance.",
+    "Eu vou deixar você ir."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você esteve em um acidente?” se diz “Were you in an accident?”.",
+    "“Dê-me uma segunda chance.” se diz “Give me a second chance.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w10-a10-s5",
+   "explanation": "accident = acidente",
+   "example": {
+    "text": "Were you in an accident?",
+    "translation": "Você esteve em um acidente?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você esteve em um acidente?”",
+   "tokens": [
+    "Were",
+    "you",
+    "in",
+    "an",
+    "accident"
+   ],
+   "answer": "Were you in an accident"
+  },
+  {
+   "id": "en-w10-a10-s6",
+   "explanation": "chance = chance",
+   "example": {
+    "text": "Give me a second chance.",
+    "translation": "Dê-me uma segunda chance."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Give me a second ___. (Dê-me uma segunda chance.)",
+   "answers": [
+    "chance"
+   ]
+  },
+  {
+   "id": "en-w10-a10-s7",
+   "explanation": "air = ar",
+   "example": {
+    "text": "All people breathe air.",
+    "translation": "Todas as pessoas respiram ar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "All people breathe air.",
+   "rate": 0.95,
+   "options": [
+    "A felicidade não se compra.",
+    "Fui lá recentemente.",
+    "Todas as pessoas respiram ar."
+   ],
+   "answer": 2,
+   "why": [
+    "“A felicidade não se compra.” se diz “One does not buy happiness.”.",
+    "“Fui lá recentemente.” se diz “I went there recently.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w10-a10-s8",
+   "explanation": "happiness = felicidade",
+   "example": {
+    "text": "One does not buy happiness.",
+    "translation": "A felicidade não se compra."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A felicidade não se compra.”",
+   "tokens": [
+    "One",
+    "does",
+    "not",
+    "buy",
+    "happiness"
+   ],
+   "answer": "One does not buy happiness"
+  },
+  {
+   "id": "en-w10-a10-s9",
+   "explanation": "recently = recentemente",
+   "example": {
+    "text": "I went there recently.",
+    "translation": "Fui lá recentemente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I went there ___. (Fui lá recentemente.)",
+   "answers": [
+    "recently"
+   ]
+  },
+  {
+   "id": "en-w10-a10-s10",
+   "explanation": "mirror = espelho",
+   "example": {
+    "text": "Doesn't it look like a mirror?",
+    "translation": "Não parece um espelho?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Doesn't it look like a mirror?",
+   "rate": 0.95,
+   "options": [
+    "Eu tenho um professor particular.",
+    "Não parece um espelho?",
+    "Estava um pouco surpresa."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu tenho um professor particular.” se diz “I have a private teacher.”.",
+    "",
+    "“Estava um pouco surpresa.” se diz “I was a little surprised.”."
+   ]
+  },
+  {
+   "id": "en-w10-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I have a private teacher.",
+   "answers": [
+    "I have a private teacher."
+   ],
+   "explanation": "Eu tenho um professor particular.",
+   "lang": "en",
+   "example": {
+    "text": "I have a private teacher.",
+    "translation": "Eu tenho um professor particular."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w10-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I have a private teacher.\nI was a little surprised.\nDon't blame me for this.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w10-a10-v1",
+   "term": "private",
+   "translation": "particular",
+   "example": "I have a private teacher.",
+   "exampleTranslation": "Eu tenho um professor particular."
+  },
+  {
+   "id": "en-w10-a10-v2",
+   "term": "surprised",
+   "translation": "surpreso",
+   "example": "I was a little surprised.",
+   "exampleTranslation": "Estava um pouco surpresa."
+  },
+  {
+   "id": "en-w10-a10-v3",
+   "term": "blame",
+   "translation": "culpar",
+   "example": "Don't blame me for this.",
+   "exampleTranslation": "Não me culpe por isso."
+  },
+  {
+   "id": "en-w10-a10-v4",
+   "term": "allow",
+   "translation": "permitir",
+   "example": "I'll allow you to go.",
+   "exampleTranslation": "Eu vou deixar você ir."
+  },
+  {
+   "id": "en-w10-a10-v5",
+   "term": "accident",
+   "translation": "acidente",
+   "example": "Were you in an accident?",
+   "exampleTranslation": "Você esteve em um acidente?"
+  },
+  {
+   "id": "en-w10-a10-v6",
+   "term": "chance",
+   "translation": "chance",
+   "example": "Give me a second chance.",
+   "exampleTranslation": "Dê-me uma segunda chance."
+  },
+  {
+   "id": "en-w10-a10-v7",
+   "term": "air",
+   "translation": "ar",
+   "example": "All people breathe air.",
+   "exampleTranslation": "Todas as pessoas respiram ar."
+  },
+  {
+   "id": "en-w10-a10-v8",
+   "term": "happiness",
+   "translation": "felicidade",
+   "example": "One does not buy happiness.",
+   "exampleTranslation": "A felicidade não se compra."
+  },
+  {
+   "id": "en-w10-a10-v9",
+   "term": "recently",
+   "translation": "recentemente",
+   "example": "I went there recently.",
+   "exampleTranslation": "Fui lá recentemente."
+  },
+  {
+   "id": "en-w10-a10-v10",
+   "term": "mirror",
+   "translation": "espelho",
+   "example": "Doesn't it look like a mirror?",
+   "exampleTranslation": "Não parece um espelho?"
+  }
+ ],
+ "sources": [
+  "2915019",
+  "258665",
+  "2057786",
+  "1851350",
+  "2645207",
+  "31490",
+  "51725",
+  "454068",
+  "808715",
+  "713226"
+ ]
+}

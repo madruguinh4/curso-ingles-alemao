@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w09-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "rain",
+     "translation": "chover"
+    },
+    {
+     "term": "cooking",
+     "translation": "cozinhando"
+    },
+    {
+     "term": "Wednesday",
+     "translation": "quarta-feira"
+    },
+    {
+     "term": "buy",
+     "translation": "comprar"
+    },
+    {
+     "term": "free",
+     "translation": "livre"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -215,25 +244,26 @@
   },
   {
    "id": "en-w09-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “vida”?",
-   "options": [
-    "life",
-    "different",
-    "village"
-   ],
-   "answer": 0,
    "explanation": "life = vida",
-   "why": [
-    "",
-    "“different” quer dizer “diferente”.",
-    "“village” quer dizer “vilarejo”."
-   ],
    "example": {
     "text": "Life is different now.",
     "translation": "A vida é diferente agora."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "life",
+   "rate": 0.95,
+   "options": [
+    "vida",
+    "diferente",
+    "vilarejo"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“diferente” se diz “different”.",
+    "“vilarejo” se diz “village”."
+   ]
   },
   {
    "id": "en-w09-a5-d",
@@ -303,6 +333,20 @@
    "id": "en-w09-a5-v6",
    "term": "different",
    "translation": "diferente",
+   "example": "Life is different now.",
+   "exampleTranslation": "A vida é diferente agora."
+  },
+  {
+   "id": "en-w09-a5-y1",
+   "term": "use",
+   "translation": "usar",
+   "example": "We didn't use to have a car.",
+   "exampleTranslation": "Nós não tínhamos carro."
+  },
+  {
+   "id": "en-w09-a5-y2",
+   "term": "now",
+   "translation": "agora",
    "example": "Life is different now.",
    "exampleTranslation": "A vida é diferente agora."
   },

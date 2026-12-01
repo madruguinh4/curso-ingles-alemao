@@ -1,0 +1,417 @@
+{
+ "id": "en-w08-a9",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "yellow",
+     "translation": "amarelo"
+    },
+    {
+     "term": "handsome",
+     "translation": "bonito (homem)"
+    },
+    {
+     "term": "tooth",
+     "translation": "dente"
+    },
+    {
+     "term": "leader",
+     "translation": "líder"
+    },
+    {
+     "term": "real",
+     "translation": "real"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "yellow",
+     "translation": "amarelo"
+    },
+    {
+     "term": "handsome",
+     "translation": "bonito (homem)"
+    },
+    {
+     "term": "tooth",
+     "translation": "dente"
+    },
+    {
+     "term": "leader",
+     "translation": "líder"
+    },
+    {
+     "term": "real",
+     "translation": "real"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "kiss",
+     "translation": "beijo"
+    },
+    {
+     "term": "article",
+     "translation": "artigo"
+    },
+    {
+     "term": "slow",
+     "translation": "lento"
+    },
+    {
+     "term": "monkey",
+     "translation": "macaco"
+    },
+    {
+     "term": "banana",
+     "translation": "banana"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "kiss",
+     "translation": "beijo"
+    },
+    {
+     "term": "article",
+     "translation": "artigo"
+    },
+    {
+     "term": "slow",
+     "translation": "lento"
+    },
+    {
+     "term": "monkey",
+     "translation": "macaco"
+    },
+    {
+     "term": "banana",
+     "translation": "banana"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w08-a9-s1",
+   "explanation": "yellow = amarelo",
+   "example": {
+    "text": "My heart is green and yellow.",
+    "translation": "Meu coração é verde e amarelo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My heart is green and yellow.",
+   "rate": 0.8,
+   "options": [
+    "Você não é tão bonito assim.",
+    "Isto é um dente de leite.",
+    "Meu coração é verde e amarelo."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você não é tão bonito assim.” se diz “You're not that handsome.”.",
+    "“Isto é um dente de leite.” se diz “This is a baby tooth.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w08-a9-s2",
+   "explanation": "handsome = bonito (homem)",
+   "example": {
+    "text": "You're not that handsome.",
+    "translation": "Você não é tão bonito assim."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você não é tão bonito assim.”",
+   "tokens": [
+    "You're",
+    "not",
+    "that",
+    "handsome"
+   ],
+   "answer": "You're not that handsome"
+  },
+  {
+   "id": "en-w08-a9-s3",
+   "explanation": "tooth = dente",
+   "example": {
+    "text": "This is a baby tooth.",
+    "translation": "Isto é um dente de leite."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This is a baby ___. (Isto é um dente de leite.)",
+   "answers": [
+    "tooth"
+   ]
+  },
+  {
+   "id": "en-w08-a9-s4",
+   "explanation": "leader = líder",
+   "example": {
+    "text": "Take me to your leader.",
+    "translation": "Leve me ao seu líder."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Take me to your leader.",
+   "rate": 0.8,
+   "options": [
+    "Leve me ao seu líder.",
+    "É tudo de verdade?",
+    "Apenas nos beijamos."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“É tudo de verdade?” se diz “Is this all for real?”.",
+    "“Apenas nos beijamos.” se diz “All we did was kiss.”."
+   ]
+  },
+  {
+   "id": "en-w08-a9-s5",
+   "explanation": "real = real",
+   "example": {
+    "text": "Is this all for real?",
+    "translation": "É tudo de verdade?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É tudo de verdade?”",
+   "tokens": [
+    "Is",
+    "this",
+    "all",
+    "for",
+    "real"
+   ],
+   "answer": "Is this all for real"
+  },
+  {
+   "id": "en-w08-a9-s6",
+   "explanation": "kiss = beijo",
+   "example": {
+    "text": "All we did was kiss.",
+    "translation": "Apenas nos beijamos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "All we did was ___. (Apenas nos beijamos.)",
+   "answers": [
+    "kiss"
+   ]
+  },
+  {
+   "id": "en-w08-a9-s7",
+   "explanation": "article = artigo",
+   "example": {
+    "text": "I’ll give you that article.",
+    "translation": "Eu vou lhe passar aquele artigo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I’ll give you that article.",
+   "rate": 0.8,
+   "options": [
+    "Eu vou lhe passar aquele artigo.",
+    "Aquele relógio está lento.",
+    "Você parece um macaco."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Aquele relógio está lento.” se diz “That clock is slow.”.",
+    "“Você parece um macaco.” se diz “You look like a monkey.”."
+   ]
+  },
+  {
+   "id": "en-w08-a9-s8",
+   "explanation": "slow = lento",
+   "example": {
+    "text": "That clock is slow.",
+    "translation": "Aquele relógio está lento."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Aquele relógio está lento.”",
+   "tokens": [
+    "That",
+    "clock",
+    "is",
+    "slow"
+   ],
+   "answer": "That clock is slow"
+  },
+  {
+   "id": "en-w08-a9-s9",
+   "explanation": "monkey = macaco",
+   "example": {
+    "text": "You look like a monkey.",
+    "translation": "Você parece um macaco."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You look like a ___. (Você parece um macaco.)",
+   "answers": [
+    "monkey"
+   ]
+  },
+  {
+   "id": "en-w08-a9-s10",
+   "explanation": "banana = banana",
+   "example": {
+    "text": "Do you want a banana?",
+    "translation": "Você quer banana?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you want a banana?",
+   "rate": 0.8,
+   "options": [
+    "Meu coração é verde e amarelo.",
+    "Você não é tão bonito assim.",
+    "Você quer banana?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Meu coração é verde e amarelo.” se diz “My heart is green and yellow.”.",
+    "“Você não é tão bonito assim.” se diz “You're not that handsome.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w08-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "My heart is green and yellow.",
+   "answers": [
+    "My heart is green and yellow."
+   ],
+   "explanation": "Meu coração é verde e amarelo.",
+   "lang": "en",
+   "example": {
+    "text": "My heart is green and yellow.",
+    "translation": "Meu coração é verde e amarelo."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w08-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "My heart is green and yellow.\nYou're not that handsome.\nThis is a baby tooth.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w08-a9-v1",
+   "term": "yellow",
+   "translation": "amarelo",
+   "example": "My heart is green and yellow.",
+   "exampleTranslation": "Meu coração é verde e amarelo."
+  },
+  {
+   "id": "en-w08-a9-v2",
+   "term": "handsome",
+   "translation": "bonito (homem)",
+   "example": "You're not that handsome.",
+   "exampleTranslation": "Você não é tão bonito assim."
+  },
+  {
+   "id": "en-w08-a9-v3",
+   "term": "tooth",
+   "translation": "dente",
+   "example": "This is a baby tooth.",
+   "exampleTranslation": "Isto é um dente de leite."
+  },
+  {
+   "id": "en-w08-a9-v4",
+   "term": "leader",
+   "translation": "líder",
+   "example": "Take me to your leader.",
+   "exampleTranslation": "Leve me ao seu líder."
+  },
+  {
+   "id": "en-w08-a9-v5",
+   "term": "real",
+   "translation": "real",
+   "example": "Is this all for real?",
+   "exampleTranslation": "É tudo de verdade?"
+  },
+  {
+   "id": "en-w08-a9-v6",
+   "term": "kiss",
+   "translation": "beijo",
+   "example": "All we did was kiss.",
+   "exampleTranslation": "Apenas nos beijamos."
+  },
+  {
+   "id": "en-w08-a9-v7",
+   "term": "article",
+   "translation": "artigo",
+   "example": "I’ll give you that article.",
+   "exampleTranslation": "Eu vou lhe passar aquele artigo."
+  },
+  {
+   "id": "en-w08-a9-v8",
+   "term": "slow",
+   "translation": "lento",
+   "example": "That clock is slow.",
+   "exampleTranslation": "Aquele relógio está lento."
+  },
+  {
+   "id": "en-w08-a9-v9",
+   "term": "monkey",
+   "translation": "macaco",
+   "example": "You look like a monkey.",
+   "exampleTranslation": "Você parece um macaco."
+  },
+  {
+   "id": "en-w08-a9-v10",
+   "term": "banana",
+   "translation": "banana",
+   "example": "Do you want a banana?",
+   "exampleTranslation": "Você quer banana?"
+  }
+ ],
+ "sources": [
+  "1065000",
+  "11540846",
+  "9133557",
+  "426003",
+  "1886891",
+  "6458117",
+  "871608",
+  "3409229",
+  "3348067",
+  "5147541"
+ ]
+}

@@ -1,0 +1,418 @@
+{
+ "id": "en-w14-a7",
+ "weekId": "en-w14",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "bone",
+     "translation": "osso"
+    },
+    {
+     "term": "basket",
+     "translation": "cesta"
+    },
+    {
+     "term": "method",
+     "translation": "método"
+    },
+    {
+     "term": "daily",
+     "translation": "diário"
+    },
+    {
+     "term": "discussion",
+     "translation": "discussão"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bone",
+     "translation": "osso"
+    },
+    {
+     "term": "basket",
+     "translation": "cesta"
+    },
+    {
+     "term": "method",
+     "translation": "método"
+    },
+    {
+     "term": "daily",
+     "translation": "diário"
+    },
+    {
+     "term": "discussion",
+     "translation": "discussão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "fresh",
+     "translation": "fresco"
+    },
+    {
+     "term": "popular",
+     "translation": "popular"
+    },
+    {
+     "term": "battery",
+     "translation": "bateria"
+    },
+    {
+     "term": "value",
+     "translation": "valor"
+    },
+    {
+     "term": "opportunity",
+     "translation": "oportunidade"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "fresh",
+     "translation": "fresco"
+    },
+    {
+     "term": "popular",
+     "translation": "popular"
+    },
+    {
+     "term": "battery",
+     "translation": "bateria"
+    },
+    {
+     "term": "value",
+     "translation": "valor"
+    },
+    {
+     "term": "opportunity",
+     "translation": "oportunidade"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w14-a7-s1",
+   "explanation": "bone = osso",
+   "example": {
+    "text": "Have you ever broken a bone?",
+    "translation": "Você já quebrou algum osso?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Have you ever broken a bone?",
+   "rate": 0.95,
+   "options": [
+    "Ponha tudo na minha cesta.",
+    "Este método funcionou para mim.",
+    "Você já quebrou algum osso?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Ponha tudo na minha cesta.” se diz “Put everything in my basket.”.",
+    "“Este método funcionou para mim.” se diz “This method worked for me.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w14-a7-s2",
+   "explanation": "basket = cesta",
+   "example": {
+    "text": "Put everything in my basket.",
+    "translation": "Ponha tudo na minha cesta."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ponha tudo na minha cesta.”",
+   "tokens": [
+    "Put",
+    "everything",
+    "in",
+    "my",
+    "basket"
+   ],
+   "answer": "Put everything in my basket"
+  },
+  {
+   "id": "en-w14-a7-s3",
+   "explanation": "method = método",
+   "example": {
+    "text": "This method worked for me.",
+    "translation": "Este método funcionou para mim."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This ___ worked for me. (Este método funcionou para mim.)",
+   "answers": [
+    "method"
+   ]
+  },
+  {
+   "id": "en-w14-a7-s4",
+   "explanation": "daily = diário",
+   "example": {
+    "text": "This is still in daily use.",
+    "translation": "Isso continua a ser usado ainda hoje."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is still in daily use.",
+   "rate": 0.95,
+   "options": [
+    "Esta é uma discussão importante.",
+    "Essas maçãs parecem muito frescas.",
+    "Isso continua a ser usado ainda hoje."
+   ],
+   "answer": 2,
+   "why": [
+    "“Esta é uma discussão importante.” se diz “This is an important discussion.”.",
+    "“Essas maçãs parecem muito frescas.” se diz “These apples look very fresh.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w14-a7-s5",
+   "explanation": "discussion = discussão",
+   "example": {
+    "text": "This is an important discussion.",
+    "translation": "Esta é uma discussão importante."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esta é uma discussão importante.”",
+   "tokens": [
+    "This",
+    "is",
+    "an",
+    "important",
+    "discussion"
+   ],
+   "answer": "This is an important discussion"
+  },
+  {
+   "id": "en-w14-a7-s6",
+   "explanation": "fresh = fresco",
+   "example": {
+    "text": "These apples look very fresh.",
+    "translation": "Essas maçãs parecem muito frescas."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "These apples look very ___. (Essas maçãs parecem muito frescas.)",
+   "answers": [
+    "fresh"
+   ]
+  },
+  {
+   "id": "en-w14-a7-s7",
+   "explanation": "popular = popular",
+   "example": {
+    "text": "Soccer is more popular than baseball.",
+    "translation": "O futebol é mais popular do que o beisebol."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Soccer is more popular than baseball.",
+   "rate": 0.95,
+   "options": [
+    "O futebol é mais popular do que o beisebol.",
+    "Isto é uma bateria.",
+    "Este relógio é de grande valor."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Isto é uma bateria.” se diz “This is a battery.”.",
+    "“Este relógio é de grande valor.” se diz “This watch is of great value.”."
+   ]
+  },
+  {
+   "id": "en-w14-a7-s8",
+   "explanation": "battery = bateria",
+   "example": {
+    "text": "This is a battery.",
+    "translation": "Isto é uma bateria."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isto é uma bateria.”",
+   "tokens": [
+    "This",
+    "is",
+    "a",
+    "battery"
+   ],
+   "answer": "This is a battery"
+  },
+  {
+   "id": "en-w14-a7-s9",
+   "explanation": "value = valor",
+   "example": {
+    "text": "This watch is of great value.",
+    "translation": "Este relógio é de grande valor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This watch is of great ___. (Este relógio é de grande valor.)",
+   "answers": [
+    "value"
+   ]
+  },
+  {
+   "id": "en-w14-a7-s10",
+   "explanation": "opportunity = oportunidade",
+   "example": {
+    "text": "It was a good opportunity.",
+    "translation": "Era uma boa oportunidade."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It was a good opportunity.",
+   "rate": 0.95,
+   "options": [
+    "Era uma boa oportunidade.",
+    "Você já quebrou algum osso?",
+    "Ponha tudo na minha cesta."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você já quebrou algum osso?” se diz “Have you ever broken a bone?”.",
+    "“Ponha tudo na minha cesta.” se diz “Put everything in my basket.”."
+   ]
+  },
+  {
+   "id": "en-w14-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Have you ever broken a bone?",
+   "answers": [
+    "Have you ever broken a bone?"
+   ],
+   "explanation": "Você já quebrou algum osso?",
+   "lang": "en",
+   "example": {
+    "text": "Have you ever broken a bone?",
+    "translation": "Você já quebrou algum osso?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w14-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Have you ever broken a bone?\nPut everything in my basket.\nThis method worked for me.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w14-a7-v1",
+   "term": "bone",
+   "translation": "osso",
+   "example": "Have you ever broken a bone?",
+   "exampleTranslation": "Você já quebrou algum osso?"
+  },
+  {
+   "id": "en-w14-a7-v2",
+   "term": "basket",
+   "translation": "cesta",
+   "example": "Put everything in my basket.",
+   "exampleTranslation": "Ponha tudo na minha cesta."
+  },
+  {
+   "id": "en-w14-a7-v3",
+   "term": "method",
+   "translation": "método",
+   "example": "This method worked for me.",
+   "exampleTranslation": "Este método funcionou para mim."
+  },
+  {
+   "id": "en-w14-a7-v4",
+   "term": "daily",
+   "translation": "diário",
+   "example": "This is still in daily use.",
+   "exampleTranslation": "Isso continua a ser usado ainda hoje."
+  },
+  {
+   "id": "en-w14-a7-v5",
+   "term": "discussion",
+   "translation": "discussão",
+   "example": "This is an important discussion.",
+   "exampleTranslation": "Esta é uma discussão importante."
+  },
+  {
+   "id": "en-w14-a7-v6",
+   "term": "fresh",
+   "translation": "fresco",
+   "example": "These apples look very fresh.",
+   "exampleTranslation": "Essas maçãs parecem muito frescas."
+  },
+  {
+   "id": "en-w14-a7-v7",
+   "term": "popular",
+   "translation": "popular",
+   "example": "Soccer is more popular than baseball.",
+   "exampleTranslation": "O futebol é mais popular do que o beisebol."
+  },
+  {
+   "id": "en-w14-a7-v8",
+   "term": "battery",
+   "translation": "bateria",
+   "example": "This is a battery.",
+   "exampleTranslation": "Isto é uma bateria."
+  },
+  {
+   "id": "en-w14-a7-v9",
+   "term": "value",
+   "translation": "valor",
+   "example": "This watch is of great value.",
+   "exampleTranslation": "Este relógio é de grande valor."
+  },
+  {
+   "id": "en-w14-a7-v10",
+   "term": "opportunity",
+   "translation": "oportunidade",
+   "example": "It was a good opportunity.",
+   "exampleTranslation": "Era uma boa oportunidade."
+  }
+ ],
+ "sources": [
+  "953291",
+  "273825",
+  "9256826",
+  "55722",
+  "8338625",
+  "682172",
+  "54109",
+  "11867334",
+  "58911",
+  "2258962"
+ ]
+}

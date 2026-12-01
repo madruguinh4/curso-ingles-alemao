@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w05-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "strong",
+     "translation": "forte"
+    },
+    {
+     "term": "favorite",
+     "translation": "favorito"
+    },
+    {
+     "term": "high",
+     "translation": "alto"
+    },
+    {
+     "term": "eight",
+     "translation": "oito"
+    },
+    {
+     "term": "ready",
+     "translation": "pronto"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -177,25 +206,26 @@
   },
   {
    "id": "en-w05-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “sanduíche”?",
-   "options": [
-    "juice",
-    "orange",
-    "sandwich"
-   ],
-   "answer": 2,
    "explanation": "sandwich = sanduíche",
-   "why": [
-    "“juice” quer dizer “suco”.",
-    "“orange” quer dizer “laranja”.",
-    ""
-   ],
    "example": {
     "text": "A sandwich and an orange juice, please.",
     "translation": "Um sanduíche e um suco de laranja, por favor."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "sandwich",
+   "rate": 0.8,
+   "options": [
+    "suco",
+    "laranja",
+    "sanduíche"
+   ],
+   "answer": 2,
+   "why": [
+    "“suco” se diz “juice”.",
+    "“laranja” se diz “orange”.",
+    ""
+   ]
   },
   {
    "id": "en-w05-a1-d",
@@ -279,6 +309,13 @@
    "id": "en-w05-a1-v8",
    "term": "that's all",
    "translation": "é só isso",
+   "example": "That's all, thank you.",
+   "exampleTranslation": "É só isso, obrigado."
+  },
+  {
+   "id": "en-w05-a1-y1",
+   "term": "thank",
+   "translation": "agradecer",
    "example": "That's all, thank you.",
    "exampleTranslation": "É só isso, obrigado."
   }

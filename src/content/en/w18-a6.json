@@ -39,13 +39,19 @@
    "id": "en-w18-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “She asked me to wait.”?",
    "options": [
-    "She asked me that I wait.",
-    "She asked me to wait."
+    "Ele nos disse para não nos preocuparmos.",
+    "O médico me aconselhou a descansar.",
+    "Ela me pediu para esperar."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Pedir a alguém para fazer = ask + pessoa + to.",
+   "why": [
+    "“Ele nos disse para não nos preocuparmos.” se diz “He told us not to worry.”.",
+    "“O médico me aconselhou a descansar.” se diz “The doctor advised me to rest.”.",
+    ""
+   ],
    "example": {
     "text": "She asked me to wait.",
     "translation": "Ela me pediu para esperar."
@@ -147,16 +153,17 @@
   },
   {
    "id": "en-w18-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I want you to listen.”?",
+   "explanation": "Quero que você faça = I want you to.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I want you to listen.",
+   "rate": 1.05,
    "options": [
     "Ela me pediu para esperar.",
     "Ele nos disse para não nos preocuparmos.",
     "Quero que você escute."
    ],
    "answer": 2,
-   "explanation": "Quero que você faça = I want you to.",
    "why": [
     "“Ela me pediu para esperar.” se diz “She asked me to wait.”.",
     "“Ele nos disse para não nos preocuparmos.” se diz “He told us not to worry.”.",
@@ -219,6 +226,25 @@
    "more": {
     "text": "How much sugar do you want?",
     "translation": "Quanto açúcar você quer?"
+   }
+  },
+  {
+   "id": "en-w18-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "She asked me that I wait.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "She asked me to wait."
+   ],
+   "explanation": "Pedir a alguém para fazer = ask + pessoa + to.",
+   "example": {
+    "text": "She asked me to wait.",
+    "translation": "Ela me pediu para esperar."
+   },
+   "more": {
+    "text": "He told us not to worry.",
+    "translation": "Ele nos disse para não nos preocuparmos."
    }
   },
   {

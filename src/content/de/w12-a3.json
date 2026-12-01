@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w12-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "geben",
+     "translation": "dar"
+    },
+    {
+     "term": "passen",
+     "translation": "servir"
+    },
+    {
+     "term": "Freude",
+     "translation": "alegria"
+    },
+    {
+     "term": "finde",
+     "translation": "(eu) acho"
+    },
+    {
+     "term": "Markt",
+     "translation": "mercado"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -220,25 +249,26 @@
   },
   {
    "id": "de-w12-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “ao mar, à praia”?",
-   "options": [
-    "gehen",
-    "ans Meer",
-    "die Schule"
-   ],
-   "answer": 1,
    "explanation": "ans Meer = ao mar, à praia",
-   "why": [
-    "“gehen” quer dizer “ir”.",
-    "",
-    "“die Schule” quer dizer “escola”."
-   ],
    "example": {
     "text": "Wir fahren ans Meer.",
     "translation": "Nós vamos ao mar."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "ans Meer",
+   "rate": 0.95,
+   "options": [
+    "ir",
+    "ao mar, à praia",
+    "escola"
+   ],
+   "answer": 1,
+   "why": [
+    "“ir” se diz “gehen”.",
+    "",
+    "“escola” se diz “die Schule”."
+   ]
   },
   {
    "id": "de-w12-a3-d",
@@ -316,6 +346,27 @@
    "translation": "ir",
    "example": "Ich gehe in die Schule.",
    "exampleTranslation": "Eu vou à escola."
+  },
+  {
+   "id": "de-w12-a3-y1",
+   "term": "leg",
+   "translation": "ponha",
+   "example": "Leg das Buch auf den Tisch.",
+   "exampleTranslation": "Ponha o livro na mesa."
+  },
+  {
+   "id": "de-w12-a3-y2",
+   "term": "Handy",
+   "translation": "celular",
+   "example": "Wo ist mein Handy?",
+   "exampleTranslation": "Onde está meu celular?"
+  },
+  {
+   "id": "de-w12-a3-y3",
+   "term": "gelegt",
+   "translation": "posto",
+   "example": "Du hast es in die Tasche gelegt!",
+   "exampleTranslation": "Você pôs na bolsa!"
   },
   {
    "id": "de-w12-a3-x1",

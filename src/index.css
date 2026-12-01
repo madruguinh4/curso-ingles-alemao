@@ -93,3 +93,50 @@ body {
   .heat.on { background: var(--accent); }
   .heat.future { opacity: .35; }
 }
+
+/* Leitura: cada palavra é tocável, sem parecer um botão. */
+.word { display: inline; padding: 0 1px; border-radius: 4px; text-align: left; border-bottom: 1px dotted var(--border); }
+.word-on { background: var(--accent-soft); }
+
+/* ── Comemoração ─────────────────────────────────────────────────────── */
+.hit-sheet {
+  position: fixed; inset: auto 0 0; z-index: 30; overflow: hidden;
+  padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom));
+  background: color-mix(in srgb, var(--ok) 16%, var(--card)); border-top: 2px solid var(--ok);
+  border-radius: 1.5rem 1.5rem 0 0; box-shadow: 0 -10px 30px -14px rgba(15, 23, 42, .35);
+}
+.hit-big { background: color-mix(in srgb, var(--ok) 26%, var(--card)); }
+.hit-check { flex: none; display: grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: 999px; background: #15803d; color: #fff; }
+
+.confetti { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.confetti i { position: absolute; top: -1rem; left: var(--x); width: .55rem; height: .9rem; border-radius: 2px; background: var(--c); opacity: 0; }
+
+.finale {
+  position: fixed; inset: 0; z-index: 50; overflow-y: auto; display: grid; place-items: center; text-align: center;
+  padding: 1.5rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom)); color: #fff; outline: none;
+  background: radial-gradient(circle at 50% 28%, #4f46e5, #1e1b4b 78%);
+}
+.finale-in { position: relative; width: 100%; max-width: 26rem; display: grid; gap: 1rem; justify-items: center; }
+.finale-crew { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: .15rem; max-width: 22rem; }
+.finale-crew span { display: block; filter: drop-shadow(0 6px 8px rgba(0, 0, 0, .35)); }
+.finale-title { font-size: clamp(2.4rem, 11vw, 3.4rem); font-weight: 900; line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+.finale-facts { display: grid; gap: .35rem; font-size: 1.05rem; }
+.finale .btn-primary { background: #facc15; color: #1e1b4b; box-shadow: none; min-height: 3.5rem; font-size: 1.1rem; }
+.finale .btn-secondary { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .55); }
+.finale :focus-visible { outline-color: #fff; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hit-sheet { animation: sheet-up .38s cubic-bezier(.16, 1, .3, 1) both; }
+  .hit-check { animation: check-pop .45s cubic-bezier(.16, 1, .3, 1) .12s both; }
+  .confetti i { animation: confetti var(--t) cubic-bezier(.25, .6, .5, 1) var(--d) both; }
+  .finale { animation: finale-bg .35s ease-out both; }
+  .finale-crew span { animation: crew-in .7s cubic-bezier(.16, 1, .3, 1) calc(.08s * var(--i)) both, crew-hop .55s ease-in-out calc(.9s + .07s * var(--i)) 3; }
+  .finale-title { animation: title-in .6s cubic-bezier(.16, 1, .3, 1) .35s both; }
+}
+@keyframes sheet-up { from { transform: translateY(60%); } }
+@keyframes check-pop { from { transform: scale(.2) rotate(-40deg); } }
+@keyframes confetti { 0% { opacity: 1; transform: none; } 85% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--sway), 105vh) rotate(var(--r)); } }
+@keyframes finale-bg { from { clip-path: circle(0 at 50% 85%); } to { clip-path: circle(150% at 50% 85%); } }
+@keyframes crew-in { from { transform: translateY(70vh) scale(.6); } }
+@keyframes crew-hop { 50% { transform: translateY(-14%); } }
+@keyframes title-in { from { transform: scale(.7); filter: blur(6px); } }

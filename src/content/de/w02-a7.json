@@ -1,0 +1,488 @@
+{
+ "id": "de-w02-a7",
+ "weekId": "de-w02",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "vielleicht",
+     "translation": "talvez"
+    },
+    {
+     "term": "reden",
+     "translation": "conversar"
+    },
+    {
+     "term": "sieht",
+     "translation": "(ele) vê"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "vielleicht",
+     "translation": "talvez"
+    },
+    {
+     "term": "reden",
+     "translation": "conversar"
+    },
+    {
+     "term": "sieht",
+     "translation": "(ele) vê"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Menschen",
+     "translation": "pessoas"
+    },
+    {
+     "term": "essen",
+     "translation": "comer, comida"
+    },
+    {
+     "term": "brauche",
+     "translation": "(eu) preciso"
+    },
+    {
+     "term": "beide",
+     "translation": "ambos"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Menschen",
+     "translation": "pessoas"
+    },
+    {
+     "term": "essen",
+     "translation": "comer, comida"
+    },
+    {
+     "term": "brauche",
+     "translation": "(eu) preciso"
+    },
+    {
+     "term": "beide",
+     "translation": "ambos"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "darüber",
+     "translation": "sobre isso"
+    },
+    {
+     "term": "eigentlich",
+     "translation": "na verdade"
+    },
+    {
+     "term": "meinst",
+     "translation": "(você) acha"
+    },
+    {
+     "term": "lernt",
+     "translation": "aprende"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "darüber",
+     "translation": "sobre isso"
+    },
+    {
+     "term": "eigentlich",
+     "translation": "na verdade"
+    },
+    {
+     "term": "meinst",
+     "translation": "(você) acha"
+    },
+    {
+     "term": "lernt",
+     "translation": "aprende"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w02-a7-s1",
+   "explanation": "vielleicht = talvez",
+   "example": {
+    "text": "Sie kommt vielleicht morgen.",
+    "translation": "Talvez ela venha amanhã."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie kommt vielleicht morgen.",
+   "rate": 0.8,
+   "options": [
+    "Talvez ela venha amanhã.",
+    "Você pode falar.",
+    "Ela parece amistosa."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você pode falar.” se diz “Du kannst reden.”.",
+    "“Ela parece amistosa.” se diz “Sie sieht freundlich aus.”."
+   ]
+  },
+  {
+   "id": "de-w02-a7-s2",
+   "explanation": "reden = conversar",
+   "example": {
+    "text": "Du kannst reden.",
+    "translation": "Você pode falar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode falar.”",
+   "tokens": [
+    "Du",
+    "kannst",
+    "reden"
+   ],
+   "answer": "Du kannst reden"
+  },
+  {
+   "id": "de-w02-a7-s3",
+   "explanation": "sieht = (ele) vê",
+   "example": {
+    "text": "Sie sieht freundlich aus.",
+    "translation": "Ela parece amistosa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie ___ freundlich aus. (Ela parece amistosa.)",
+   "answers": [
+    "sieht"
+   ]
+  },
+  {
+   "id": "de-w02-a7-s4",
+   "explanation": "Menschen = pessoas",
+   "example": {
+    "text": "Menschen sind Menschen.",
+    "translation": "Pessoas são pessoas."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Menschen sind Menschen.",
+   "rate": 0.8,
+   "options": [
+    "Onde podemos comer?",
+    "Pessoas são pessoas.",
+    "Do que eu preciso?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Onde podemos comer?” se diz “Wo können wir essen?”.",
+    "",
+    "“Do que eu preciso?” se diz “Was brauche ich?”."
+   ]
+  },
+  {
+   "id": "de-w02-a7-s5",
+   "explanation": "essen = comer, comida",
+   "example": {
+    "text": "Wo können wir essen?",
+    "translation": "Onde podemos comer?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Onde podemos comer?”",
+   "tokens": [
+    "Wo",
+    "können",
+    "wir",
+    "essen"
+   ],
+   "answer": "Wo können wir essen"
+  },
+  {
+   "id": "de-w02-a7-s6",
+   "explanation": "brauche = (eu) preciso",
+   "example": {
+    "text": "Was brauche ich?",
+    "translation": "Do que eu preciso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Was ___ ich? (Do que eu preciso?)",
+   "answers": [
+    "brauche"
+   ]
+  },
+  {
+   "id": "de-w02-a7-s7",
+   "explanation": "beide = ambos",
+   "example": {
+    "text": "Ich kenne sie beide.",
+    "translation": "Conheço ambos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich kenne sie beide.",
+   "rate": 0.8,
+   "options": [
+    "Podemos falar a respeito?",
+    "Conheço ambos.",
+    "A propósito, quantos anos você tem?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Podemos falar a respeito?” se diz “Können wir darüber reden?”.",
+    "",
+    "“A propósito, quantos anos você tem?” se diz “Wie alt bist du eigentlich?”."
+   ]
+  },
+  {
+   "id": "de-w02-a7-s8",
+   "explanation": "darüber = sobre isso",
+   "example": {
+    "text": "Können wir darüber reden?",
+    "translation": "Podemos falar a respeito?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Podemos falar a respeito?”",
+   "tokens": [
+    "Können",
+    "wir",
+    "darüber",
+    "reden"
+   ],
+   "answer": "Können wir darüber reden"
+  },
+  {
+   "id": "de-w02-a7-s9",
+   "explanation": "eigentlich = na verdade",
+   "example": {
+    "text": "Wie alt bist du eigentlich?",
+    "translation": "A propósito, quantos anos você tem?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wie alt bist du ___? (A propósito, quantos anos você tem?)",
+   "answers": [
+    "eigentlich"
+   ]
+  },
+  {
+   "id": "de-w02-a7-s10",
+   "explanation": "meinst = (você) acha",
+   "example": {
+    "text": "Was meinst du?",
+    "translation": "O que você quer dizer?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Was meinst du?",
+   "rate": 0.8,
+   "options": [
+    "Talvez ela venha amanhã.",
+    "Você pode falar.",
+    "O que você quer dizer?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Talvez ela venha amanhã.” se diz “Sie kommt vielleicht morgen.”.",
+    "“Você pode falar.” se diz “Du kannst reden.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w02-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sie kommt vielleicht morgen.",
+   "answers": [
+    "Sie kommt vielleicht morgen."
+   ],
+   "explanation": "Talvez ela venha amanhã.",
+   "lang": "de",
+   "example": {
+    "text": "Sie kommt vielleicht morgen.",
+    "translation": "Talvez ela venha amanhã."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Im Krankenhaus",
+   "sentences": [
+    {
+     "text": "Ich heiße Julia.",
+     "translation": "Eu me chamo Julia."
+    },
+    {
+     "text": "Ich bin dreißig Jahre alt.",
+     "translation": "Tenho trinta anos."
+    },
+    {
+     "text": "Ich arbeite im Krankenhaus.",
+     "translation": "Trabalho no hospital."
+    },
+    {
+     "text": "Mein Bruder ist Student und lernt Deutsch.",
+     "translation": "Meu irmão é estudante e aprende alemão."
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que o irmão faz?",
+   "options": [
+    "Estuda",
+    "Trabalha no hospital",
+    "É professor"
+   ],
+   "answer": 0,
+   "explanation": "Estuda.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Mein Bruder ist Student und lernt Deutsch.",
+    "translation": "Meu irmão é estudante e aprende alemão."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w02-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Sie kommt vielleicht morgen.\nDu kannst reden.\nSie sieht freundlich aus.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w02-a7-v1",
+   "term": "vielleicht",
+   "translation": "talvez",
+   "example": "Sie kommt vielleicht morgen.",
+   "exampleTranslation": "Talvez ela venha amanhã."
+  },
+  {
+   "id": "de-w02-a7-v2",
+   "term": "reden",
+   "translation": "conversar",
+   "example": "Du kannst reden.",
+   "exampleTranslation": "Você pode falar."
+  },
+  {
+   "id": "de-w02-a7-v3",
+   "term": "sieht",
+   "translation": "(ele) vê",
+   "example": "Sie sieht freundlich aus.",
+   "exampleTranslation": "Ela parece amistosa."
+  },
+  {
+   "id": "de-w02-a7-v4",
+   "term": "Menschen",
+   "translation": "pessoas",
+   "example": "Menschen sind Menschen.",
+   "exampleTranslation": "Pessoas são pessoas."
+  },
+  {
+   "id": "de-w02-a7-v5",
+   "term": "essen",
+   "translation": "comer, comida",
+   "example": "Wo können wir essen?",
+   "exampleTranslation": "Onde podemos comer?"
+  },
+  {
+   "id": "de-w02-a7-v6",
+   "term": "brauche",
+   "translation": "(eu) preciso",
+   "example": "Was brauche ich?",
+   "exampleTranslation": "Do que eu preciso?"
+  },
+  {
+   "id": "de-w02-a7-v7",
+   "term": "beide",
+   "translation": "ambos",
+   "example": "Ich kenne sie beide.",
+   "exampleTranslation": "Conheço ambos."
+  },
+  {
+   "id": "de-w02-a7-v8",
+   "term": "darüber",
+   "translation": "sobre isso",
+   "example": "Können wir darüber reden?",
+   "exampleTranslation": "Podemos falar a respeito?"
+  },
+  {
+   "id": "de-w02-a7-v9",
+   "term": "eigentlich",
+   "translation": "na verdade",
+   "example": "Wie alt bist du eigentlich?",
+   "exampleTranslation": "A propósito, quantos anos você tem?"
+  },
+  {
+   "id": "de-w02-a7-v10",
+   "term": "meinst",
+   "translation": "(você) acha",
+   "example": "Was meinst du?",
+   "exampleTranslation": "O que você quer dizer?"
+  },
+  {
+   "id": "de-w02-a7-x1",
+   "term": "lernt",
+   "translation": "aprende",
+   "example": "Mein Bruder ist Student und lernt Deutsch.",
+   "exampleTranslation": "Meu irmão é estudante e aprende alemão."
+  }
+ ],
+ "sources": [
+  "511891",
+  "7798695",
+  "636111",
+  "13713983",
+  "8483494",
+  "1166218",
+  "476105",
+  "2506143",
+  "561014",
+  "642273"
+ ]
+}

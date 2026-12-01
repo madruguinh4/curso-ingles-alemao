@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w04-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "o'clock",
+     "translation": "em ponto (hora cheia)"
+    },
+    {
+     "term": "class",
+     "translation": "aula"
+    },
+    {
+     "term": "sad",
+     "translation": "triste"
+    },
+    {
+     "term": "no",
+     "translation": "não"
+    },
+    {
+     "term": "only",
+     "translation": "só, apenas"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -235,25 +264,26 @@
   },
   {
    "id": "en-w04-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “casa, lar”?",
-   "options": [
-    "five",
-    "sleep",
-    "home"
-   ],
-   "answer": 2,
    "explanation": "home = casa, lar",
-   "why": [
-    "“five” quer dizer “cinco”.",
-    "“sleep” quer dizer “dormir”.",
-    ""
-   ],
    "example": {
     "text": "She goes home at five.",
     "translation": "Ela vai para casa às cinco."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "home",
+   "rate": 0.8,
+   "options": [
+    "cinco",
+    "dormir",
+    "casa, lar"
+   ],
+   "answer": 2,
+   "why": [
+    "“cinco” se diz “five”.",
+    "“dormir” se diz “sleep”.",
+    ""
+   ]
   },
   {
    "id": "en-w04-a3-d",
@@ -339,6 +369,48 @@
    "translation": "onze",
    "example": "We sleep at eleven.",
    "exampleTranslation": "Nós dormimos às onze."
+  },
+  {
+   "id": "en-w04-a3-y1",
+   "term": "six",
+   "translation": "seis",
+   "example": "I wake up at six.",
+   "exampleTranslation": "Eu acordo às seis."
+  },
+  {
+   "id": "en-w04-a3-y2",
+   "term": "by",
+   "translation": "de, por",
+   "example": "I go to work by bus.",
+   "exampleTranslation": "Eu vou para o trabalho de ônibus."
+  },
+  {
+   "id": "en-w04-a3-y3",
+   "term": "goes",
+   "translation": "vai",
+   "example": "She goes home at five.",
+   "exampleTranslation": "Ela vai para casa às cinco."
+  },
+  {
+   "id": "en-w04-a3-y4",
+   "term": "we",
+   "translation": "nós",
+   "example": "We sleep at eleven.",
+   "exampleTranslation": "Nós dormimos às onze."
+  },
+  {
+   "id": "en-w04-a3-y5",
+   "term": "you're",
+   "translation": "você é",
+   "example": "You're lucky!",
+   "exampleTranslation": "Que sorte!"
+  },
+  {
+   "id": "en-w04-a3-y6",
+   "term": "lucky",
+   "translation": "sortudo",
+   "example": "You're lucky!",
+   "exampleTranslation": "Que sorte!"
   }
  ]
 }

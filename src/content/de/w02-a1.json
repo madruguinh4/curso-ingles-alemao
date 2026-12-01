@@ -23,6 +23,27 @@
    }
   },
   {
+   "id": "de-w02-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "witzig",
+     "translation": "engraçado"
+    },
+    {
+     "term": "arbeitest",
+     "translation": "(você) trabalha"
+    },
+    {
+     "term": "auch",
+     "translation": "também"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -36,10 +57,6 @@
     {
      "term": "das Jahr, die Jahre",
      "translation": "ano"
-    },
-    {
-     "term": "dreißig",
-     "translation": "trinta"
     }
    ]
   },
@@ -60,10 +77,6 @@
     {
      "term": "das Jahr",
      "translation": "ano"
-    },
-    {
-     "term": "dreißig",
-     "translation": "trinta"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -76,6 +89,10 @@
    "type": "words",
    "items": [
     {
+     "term": "dreißig",
+     "translation": "trinta"
+    },
+    {
      "term": "erst",
      "translation": "só, ainda"
     },
@@ -86,10 +103,6 @@
     {
      "term": "der Bruder, die Brüder",
      "translation": "irmão"
-    },
-    {
-     "term": "achtzehn",
-     "translation": "dezoito"
     }
    ]
   },
@@ -99,6 +112,10 @@
    "skill": "reading",
    "prompt": "Ligue os pares.",
    "pairs": [
+    {
+     "term": "dreißig",
+     "translation": "trinta"
+    },
     {
      "term": "erst",
      "translation": "só, ainda"
@@ -110,21 +127,21 @@
     {
      "term": "der Bruder",
      "translation": "irmão"
-    },
-    {
-     "term": "achtzehn",
-     "translation": "dezoito"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "Er ist erst zehn.",
-    "translation": "Ele só tem dez anos."
+    "text": "Sie ist dreißig.",
+    "translation": "Ela tem trinta anos."
    }
   },
   {
    "type": "words",
    "items": [
+    {
+     "term": "achtzehn",
+     "translation": "dezoito"
+    },
     {
      "term": "bin",
      "translation": "sou, estou"
@@ -132,10 +149,6 @@
     {
      "term": "sie",
      "translation": "ela, eles, o senhor"
-    },
-    {
-     "term": "ist",
-     "translation": "é, está"
     },
     {
      "term": "mein",
@@ -150,16 +163,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "achtzehn",
+     "translation": "dezoito"
+    },
+    {
      "term": "bin",
      "translation": "sou, estou"
     },
     {
      "term": "sie",
      "translation": "ela, eles, o senhor"
-    },
-    {
-     "term": "ist",
-     "translation": "é, está"
     },
     {
      "term": "mein",
@@ -218,25 +231,26 @@
   },
   {
    "id": "de-w02-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “só, ainda”?",
-   "options": [
-    "erst",
-    "zehn",
-    "der Bruder"
-   ],
-   "answer": 0,
    "explanation": "erst = só, ainda",
-   "why": [
-    "",
-    "“zehn” quer dizer “dez”.",
-    "“der Bruder” quer dizer “irmão”."
-   ],
    "example": {
     "text": "Er ist erst zehn.",
     "translation": "Ele só tem dez anos."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "erst",
+   "rate": 0.8,
+   "options": [
+    "só, ainda",
+    "dez",
+    "irmão"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“dez” se diz “zehn”.",
+    "“irmão” se diz “der Bruder”."
+   ]
   },
   {
    "id": "de-w02-a1-d",
@@ -326,6 +340,27 @@
    "id": "de-w02-a1-v8",
    "term": "achtzehn",
    "translation": "dezoito",
+   "example": "Mein Bruder ist achtzehn.",
+   "exampleTranslation": "Meu irmão tem dezoito anos."
+  },
+  {
+   "id": "de-w02-a1-y1",
+   "term": "bin",
+   "translation": "sou, estou",
+   "example": "Ich bin zwanzig Jahre alt.",
+   "exampleTranslation": "Eu tenho vinte anos."
+  },
+  {
+   "id": "de-w02-a1-y2",
+   "term": "sie",
+   "translation": "ela, eles, o senhor",
+   "example": "Sie ist dreißig.",
+   "exampleTranslation": "Ela tem trinta anos."
+  },
+  {
+   "id": "de-w02-a1-y3",
+   "term": "mein",
+   "translation": "meu",
    "example": "Mein Bruder ist achtzehn.",
    "exampleTranslation": "Meu irmão tem dezoito anos."
   }

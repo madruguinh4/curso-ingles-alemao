@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "en-w18-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "third",
+     "translation": "terceiro"
+    },
+    {
+     "term": "lemon",
+     "translation": "limão"
+    },
+    {
+     "term": "voice",
+     "translation": "voz"
+    },
+    {
+     "term": "sold",
+     "translation": "vendido"
+    },
+    {
+     "term": "fall",
+     "translation": "cair"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -40,6 +69,14 @@
     {
      "term": "would",
      "translation": "faria (futuro do passado)"
+    },
+    {
+     "term": "lost",
+     "translation": "perdido"
+    },
+    {
+     "term": "couldn't",
+     "translation": "não podia, não sabia"
     }
    ]
   },
@@ -60,6 +97,14 @@
     {
      "term": "would",
      "translation": "faria (futuro do passado)"
+    },
+    {
+     "term": "lost",
+     "translation": "perdido"
+    },
+    {
+     "term": "couldn't",
+     "translation": "não podia, não sabia"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -72,20 +117,24 @@
    "type": "words",
    "items": [
     {
-     "term": "lost",
-     "translation": "perdido"
-    },
-    {
-     "term": "couldn't",
-     "translation": "não podia, não sabia"
-    },
-    {
      "term": "promise",
      "translation": "prometer"
     },
     {
      "term": "promised",
      "translation": "prometeu"
+    },
+    {
+     "term": "advice",
+     "translation": "conselho"
+    },
+    {
+     "term": "opinion",
+     "translation": "opinião"
+    },
+    {
+     "term": "terrible",
+     "translation": "péssimo"
     }
    ]
   },
@@ -96,73 +145,31 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "lost",
-     "translation": "perdido"
-    },
-    {
-     "term": "couldn't",
-     "translation": "não podia, não sabia"
-    },
-    {
      "term": "promise",
      "translation": "prometer"
     },
     {
      "term": "promised",
      "translation": "prometeu"
+    },
+    {
+     "term": "advice",
+     "translation": "conselho"
+    },
+    {
+     "term": "opinion",
+     "translation": "opinião"
+    },
+    {
+     "term": "terrible",
+     "translation": "péssimo"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "They said they had lost the key.",
-    "translation": "Disseram que tinham perdido a chave."
+    "text": "She promised to help.",
+    "translation": "Ela prometeu ajudar."
    }
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "advice",
-     "translation": "conselho"
-    },
-    {
-     "term": "family",
-     "translation": "família"
-    },
-    {
-     "term": "café",
-     "translation": "café (lugar)"
-    },
-    {
-     "term": "opinion",
-     "translation": "opinião"
-    }
-   ]
-  },
-  {
-   "id": "en-w18-a1-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "advice",
-     "translation": "conselho"
-    },
-    {
-     "term": "family",
-     "translation": "família"
-    },
-    {
-     "term": "café",
-     "translation": "café (lugar)"
-    },
-    {
-     "term": "opinion",
-     "translation": "opinião"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w18-a1-k1",
@@ -210,25 +217,26 @@
   },
   {
    "id": "en-w18-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “não podia, não sabia”?",
-   "options": [
-    "promise",
-    "couldn't",
-    "said"
-   ],
-   "answer": 1,
    "explanation": "couldn't = não podia, não sabia",
-   "why": [
-    "“promise” quer dizer “prometer”.",
-    "",
-    "“said” quer dizer “disse”."
-   ],
    "example": {
     "text": "He said he couldn't swim.",
     "translation": "Ele disse que não sabia nadar."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "couldn't",
+   "rate": 1.05,
+   "options": [
+    "prometer",
+    "não podia, não sabia",
+    "disse"
+   ],
+   "answer": 1,
+   "why": [
+    "“prometer” se diz “promise”.",
+    "",
+    "“disse” se diz “said”."
+   ]
   },
   {
    "id": "en-w18-a1-d",
@@ -302,25 +310,25 @@
    "exampleTranslation": "Ela prometeu ajudar."
   },
   {
+   "id": "en-w18-a1-y1",
+   "term": "promised",
+   "translation": "prometeu",
+   "example": "She promised to help.",
+   "exampleTranslation": "Ela prometeu ajudar."
+  },
+  {
    "id": "en-w18-a1-x2",
-   "term": "family",
-   "translation": "família",
+   "term": "opinion",
+   "translation": "opinião",
    "example": "When I told my family that I wanted to open a café, everyone had an opinion.",
    "exampleTranslation": "Quando contei à minha família que queria abrir um café, todos tinham uma opinião."
   },
   {
    "id": "en-w18-a1-x3",
-   "term": "café",
-   "translation": "café (lugar)",
-   "example": "When I told my family that I wanted to open a café, everyone had an opinion.",
-   "exampleTranslation": "Quando contei à minha família que queria abrir um café, todos tinham uma opinião."
-  },
-  {
-   "id": "en-w18-a1-x4",
-   "term": "opinion",
-   "translation": "opinião",
-   "example": "When I told my family that I wanted to open a café, everyone had an opinion.",
-   "exampleTranslation": "Quando contei à minha família que queria abrir um café, todos tinham uma opinião."
+   "term": "terrible",
+   "translation": "péssimo",
+   "example": "My father said it was a terrible idea and advised me to keep my job.",
+   "exampleTranslation": "Meu pai disse que era uma péssima ideia e me aconselhou a manter o emprego."
   }
  ]
 }

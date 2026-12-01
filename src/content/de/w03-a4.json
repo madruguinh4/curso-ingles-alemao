@@ -67,14 +67,16 @@
   },
   {
    "id": "de-w03-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Er ist kurze Haare.",
-    "Er hat kurze Haare."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele tem cabelo curto.”",
+   "tokens": [
+    "Er",
+    "hat",
+    "kurze",
+    "Haare"
    ],
-   "answer": 1,
+   "answer": "Er hat kurze Haare",
    "explanation": "Cabelo em alemão vai no plural: Haare.",
    "example": {
     "text": "Er hat kurze Haare.",
@@ -153,16 +155,17 @@
   },
   {
    "id": "de-w03-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Er ist nicht schüchtern.”?",
+   "explanation": "Nicht nega a característica.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er ist nicht schüchtern.",
+   "rate": 0.8,
    "options": [
     "Ele não é tímido.",
     "Ela é alta.",
     "Ele tem cabelo curto."
    ],
    "answer": 0,
-   "explanation": "Nicht nega a característica.",
    "why": [
     "",
     "“Ela é alta.” se diz “Sie ist groß.”.",
@@ -224,11 +227,11 @@
    }
   },
   {
-   "id": "de-w03-a4-t",
+   "id": "de-w03-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Ele tem cabelo curto.",
-   "instruction": "Escreva em alemão. Use: kurze",
+   "prompt": "Er ist kurze Haare.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Er hat kurze Haare."
    ],
@@ -240,6 +243,25 @@
    "more": {
     "text": "Ja, und er hat kurze Haare.",
     "translation": "Sim, e ele tem cabelo curto."
+   }
+  },
+  {
+   "id": "de-w03-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Meu amigo é engraçado.",
+   "instruction": "Escreva em alemão. Use: lustig",
+   "answers": [
+    "Mein Freund ist lustig."
+   ],
+   "explanation": "Lustig = engraçado.",
+   "example": {
+    "text": "Mein Freund ist lustig.",
+    "translation": "Meu amigo é engraçado."
+   },
+   "more": {
+    "text": "Nein, er ist sehr lustig!",
+    "translation": "Não, ele é muito engraçado!"
    }
   },
   {

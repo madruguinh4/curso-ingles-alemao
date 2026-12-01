@@ -67,14 +67,16 @@
   },
   {
    "id": "de-w04-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Es ist sieben Uhr.",
-    "Es ist sieben Stunden."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “São sete horas.”",
+   "tokens": [
+    "Es",
+    "ist",
+    "sieben",
+    "Uhr"
    ],
-   "answer": 0,
+   "answer": "Es ist sieben Uhr",
    "explanation": "Hora cheia: número + Uhr.",
    "example": {
     "text": "Es ist sieben Uhr.",
@@ -146,16 +148,17 @@
   },
   {
    "id": "de-w04-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Das Geschäft öffnet um zehn.”?",
+   "explanation": "Com er, sie ou es, o verbo termina em -t.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das Geschäft öffnet um zehn.",
+   "rate": 0.8,
    "options": [
     "Que horas são?",
     "São sete horas.",
     "A loja abre às dez."
    ],
    "answer": 2,
-   "explanation": "Com er, sie ou es, o verbo termina em -t.",
    "why": [
     "“Que horas são?” se diz “Wie spät ist es?”.",
     "“São sete horas.” se diz “Es ist sieben Uhr.”.",
@@ -217,11 +220,11 @@
    }
   },
   {
-   "id": "de-w04-a2-t",
+   "id": "de-w04-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "São sete horas.",
-   "instruction": "Escreva em alemão. Use: Uhr",
+   "prompt": "Es ist sieben Stunden.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Es ist sieben Uhr."
    ],
@@ -229,6 +232,21 @@
    "example": {
     "text": "Es ist sieben Uhr.",
     "translation": "São sete horas."
+   }
+  },
+  {
+   "id": "de-w04-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "São oito e meia.",
+   "instruction": "Escreva em alemão. Use: halb",
+   "answers": [
+    "Es ist halb neun."
+   ],
+   "explanation": "Cuidado: halb neun é meia hora antes das nove.",
+   "example": {
+    "text": "Es ist halb neun.",
+    "translation": "São oito e meia."
    }
   },
   {

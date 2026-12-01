@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w17-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bauen",
+     "translation": "construir, fabricar"
+    },
+    {
+     "term": "liefern",
+     "translation": "entregar"
+    },
+    {
+     "term": "Taxi",
+     "translation": "táxi"
+    },
+    {
+     "term": "komisch",
+     "translation": "engraçado, estranho"
+    },
+    {
+     "term": "ob",
+     "translation": "se (dúvida)"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -290,25 +319,26 @@
   },
   {
    "id": "de-w17-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “rua”?",
-   "options": [
-    "gesperrt",
-    "die Brücke",
-    "die Straße"
-   ],
-   "answer": 2,
    "explanation": "die Straße = rua",
-   "why": [
-    "“gesperrt” quer dizer “interditado”.",
-    "“die Brücke” quer dizer “ponte”.",
-    ""
-   ],
    "example": {
     "text": "Die Straße ist gesperrt worden.",
     "translation": "A rua foi interditada."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "die Straße",
+   "rate": 1.05,
+   "options": [
+    "interditado",
+    "ponte",
+    "rua"
+   ],
+   "answer": 2,
+   "why": [
+    "“interditado” se diz “gesperrt”.",
+    "“ponte” se diz “die Brücke”.",
+    ""
+   ]
   },
   {
    "id": "de-w17-a3-d",
@@ -390,6 +420,41 @@
    "translation": "interditado",
    "example": "Die Straße ist gesperrt worden.",
    "exampleTranslation": "A rua foi interditada."
+  },
+  {
+   "id": "de-w17-a3-y1",
+   "term": "wurde",
+   "translation": "foi (feito)",
+   "example": "Die Brücke wurde 1890 gebaut.",
+   "exampleTranslation": "A ponte foi construída em 1890."
+  },
+  {
+   "id": "de-w17-a3-y2",
+   "term": "Personen",
+   "translation": "pessoas",
+   "example": "Zwei Personen wurden verletzt.",
+   "exampleTranslation": "Duas pessoas ficaram feridas."
+  },
+  {
+   "id": "de-w17-a3-y3",
+   "term": "wurden",
+   "translation": "foram (feitos)",
+   "example": "Zwei Personen wurden verletzt.",
+   "exampleTranslation": "Duas pessoas ficaram feridas."
+  },
+  {
+   "id": "de-w17-a3-y4",
+   "term": "worden",
+   "translation": "sido",
+   "example": "Die Straße ist gesperrt worden.",
+   "exampleTranslation": "A rua foi interditada."
+  },
+  {
+   "id": "de-w17-a3-y5",
+   "term": "geschlafen",
+   "translation": "dormido",
+   "example": "Im Zug. Ich habe geschlafen.",
+   "exampleTranslation": "No trem. Eu estava dormindo."
   },
   {
    "id": "de-w17-a3-x1",

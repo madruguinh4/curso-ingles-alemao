@@ -37,13 +37,19 @@
    "id": "de-w12-a2-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Das Buch gefällt mir.”?",
    "options": [
-    "Das Buch gefällt mir.",
-    "Ich gefalle das Buch."
+    "Eu te dou meu número.",
+    "Eu gosto do livro.",
+    "Você pode ajudá-lo?"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Gefallen: a coisa agrada a mim.",
+   "why": [
+    "“Eu te dou meu número.” se diz “Ich gebe dir meine Nummer.”.",
+    "",
+    "“Você pode ajudá-lo?” se diz “Kannst du ihm helfen?”."
+   ],
    "example": {
     "text": "Das Buch gefällt mir.",
     "translation": "Eu gosto do livro."
@@ -142,16 +148,17 @@
   },
   {
    "id": "de-w12-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Die Schuhe passen mir nicht.”?",
+   "explanation": "Passen = servir.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Schuhe passen mir nicht.",
+   "rate": 0.95,
    "options": [
     "Eu gosto do livro.",
     "Eu te dou meu número.",
     "Os sapatos não me servem."
    ],
    "answer": 2,
-   "explanation": "Passen = servir.",
    "why": [
     "“Eu gosto do livro.” se diz “Das Buch gefällt mir.”.",
     "“Eu te dou meu número.” se diz “Ich gebe dir meine Nummer.”.",
@@ -214,6 +221,25 @@
    "more": {
     "text": "Das Buch gefällt mir.",
     "translation": "Eu gosto do livro."
+   }
+  },
+  {
+   "id": "de-w12-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich gefalle das Buch.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Das Buch gefällt mir."
+   ],
+   "explanation": "Gefallen: a coisa agrada a mim.",
+   "example": {
+    "text": "Das Buch gefällt mir.",
+    "translation": "Eu gosto do livro."
+   },
+   "more": {
+    "text": "Gefällt dir die Jacke?",
+    "translation": "Você gosta da jaqueta?"
    }
   },
   {

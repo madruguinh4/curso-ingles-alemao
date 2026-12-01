@@ -1,0 +1,506 @@
+{
+ "id": "en-w17-a7",
+ "weekId": "en-w17",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "parent",
+     "translation": "pai ou mãe"
+    },
+    {
+     "term": "chain",
+     "translation": "corrente"
+    },
+    {
+     "term": "wood",
+     "translation": "madeira"
+    },
+    {
+     "term": "romantic",
+     "translation": "romântico"
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "parent",
+     "translation": "pai ou mãe"
+    },
+    {
+     "term": "chain",
+     "translation": "corrente"
+    },
+    {
+     "term": "wood",
+     "translation": "madeira"
+    },
+    {
+     "term": "romantic",
+     "translation": "romântico"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "actually",
+     "translation": "na verdade"
+    },
+    {
+     "term": "force",
+     "translation": "força"
+    },
+    {
+     "term": "license",
+     "translation": "licença"
+    },
+    {
+     "term": "Honey",
+     "translation": "mel"
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "actually",
+     "translation": "na verdade"
+    },
+    {
+     "term": "force",
+     "translation": "força"
+    },
+    {
+     "term": "license",
+     "translation": "licença"
+    },
+    {
+     "term": "Honey",
+     "translation": "mel"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "magic",
+     "translation": "mágica"
+    },
+    {
+     "term": "pepper",
+     "translation": "pimenta"
+    },
+    {
+     "term": "world",
+     "translation": "mundo"
+    },
+    {
+     "term": "near",
+     "translation": "perto"
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "magic",
+     "translation": "mágica"
+    },
+    {
+     "term": "pepper",
+     "translation": "pimenta"
+    },
+    {
+     "term": "world",
+     "translation": "mundo"
+    },
+    {
+     "term": "near",
+     "translation": "perto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w17-a7-s1",
+   "explanation": "parent = pai ou mãe",
+   "example": {
+    "text": "It's not easy being a parent, is it?",
+    "translation": "Não é fácil ser mãe, é?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's not easy being a parent, is it?",
+   "rate": 1.05,
+   "options": [
+    "Não é fácil ser mãe, é?",
+    "Eles formaram uma corrente humana.",
+    "Eu fiz uma mesa de madeira."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eles formaram uma corrente humana.” se diz “They formed a human chain.”.",
+    "“Eu fiz uma mesa de madeira.” se diz “I made a wood table.”."
+   ]
+  },
+  {
+   "id": "en-w17-a7-s2",
+   "explanation": "chain = corrente",
+   "example": {
+    "text": "They formed a human chain.",
+    "translation": "Eles formaram uma corrente humana."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles formaram uma corrente humana.”",
+   "tokens": [
+    "They",
+    "formed",
+    "a",
+    "human",
+    "chain"
+   ],
+   "answer": "They formed a human chain"
+  },
+  {
+   "id": "en-w17-a7-s3",
+   "explanation": "wood = madeira",
+   "example": {
+    "text": "I made a wood table.",
+    "translation": "Eu fiz uma mesa de madeira."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I made a ___ table. (Eu fiz uma mesa de madeira.)",
+   "answers": [
+    "wood"
+   ]
+  },
+  {
+   "id": "en-w17-a7-s4",
+   "explanation": "romantic = romântico",
+   "example": {
+    "text": "It's pretty romantic, isn't it?",
+    "translation": "É bem romântico, não é?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's pretty romantic, isn't it?",
+   "rate": 1.05,
+   "options": [
+    "Na verdade, eu sou professor universitário.",
+    "É bem romântico, não é?",
+    "Você não pode me obrigar a nada."
+   ],
+   "answer": 1,
+   "why": [
+    "“Na verdade, eu sou professor universitário.” se diz “I'm actually a university teacher.”.",
+    "",
+    "“Você não pode me obrigar a nada.” se diz “You can't force me to do anything.”."
+   ]
+  },
+  {
+   "id": "en-w17-a7-s5",
+   "explanation": "actually = na verdade",
+   "example": {
+    "text": "I'm actually a university teacher.",
+    "translation": "Na verdade, eu sou professor universitário."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Na verdade, eu sou professor universitário.”",
+   "tokens": [
+    "I'm",
+    "actually",
+    "a",
+    "university",
+    "teacher"
+   ],
+   "answer": "I'm actually a university teacher"
+  },
+  {
+   "id": "en-w17-a7-s6",
+   "explanation": "force = força",
+   "example": {
+    "text": "You can't force me to do anything.",
+    "translation": "Você não pode me obrigar a nada."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You can't ___ me to do anything. (Você não pode me obrigar a nada.)",
+   "answers": [
+    "force"
+   ]
+  },
+  {
+   "id": "en-w17-a7-s7",
+   "explanation": "license = licença",
+   "example": {
+    "text": "Show me your driving license, please.",
+    "translation": "Mostre-me a sua carteira de habilitação, por favor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Show me your driving license, please.",
+   "rate": 1.05,
+   "options": [
+    "Carinho, posso explicar.",
+    "Mostre-me a sua carteira de habilitação, por favor.",
+    "Você acredita em magia?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Carinho, posso explicar.” se diz “Honey, I can explain.”.",
+    "",
+    "“Você acredita em magia?” se diz “Do you believe in magic?”."
+   ]
+  },
+  {
+   "id": "en-w17-a7-s8",
+   "explanation": "Honey = mel",
+   "example": {
+    "text": "Honey, I can explain.",
+    "translation": "Carinho, posso explicar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Carinho, posso explicar.”",
+   "tokens": [
+    "Honey",
+    "I",
+    "can",
+    "explain"
+   ],
+   "answer": "Honey I can explain"
+  },
+  {
+   "id": "en-w17-a7-s9",
+   "explanation": "magic = mágica",
+   "example": {
+    "text": "Do you believe in magic?",
+    "translation": "Você acredita em magia?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you believe in ___? (Você acredita em magia?)",
+   "answers": [
+    "magic"
+   ]
+  },
+  {
+   "id": "en-w17-a7-s10",
+   "explanation": "pepper = pimenta",
+   "example": {
+    "text": "You put in too much pepper.",
+    "translation": "Você põe muita pimenta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You put in too much pepper.",
+   "rate": 1.05,
+   "options": [
+    "Você põe muita pimenta.",
+    "Não é fácil ser mãe, é?",
+    "Eles formaram uma corrente humana."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não é fácil ser mãe, é?” se diz “It's not easy being a parent, is it?”.",
+    "“Eles formaram uma corrente humana.” se diz “They formed a human chain.”."
+   ]
+  },
+  {
+   "id": "en-w17-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "It's not easy being a parent, is it?",
+   "answers": [
+    "It's not easy being a parent, is it?"
+   ],
+   "explanation": "Não é fácil ser mãe, é?",
+   "lang": "en",
+   "example": {
+    "text": "It's not easy being a parent, is it?",
+    "translation": "Não é fácil ser mãe, é?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Coffee",
+   "sentences": [
+    {
+     "text": "Coffee is grown in Brazil and it is sold all over the world.",
+     "translation": "O café é cultivado no Brasil e é vendido no mundo todo."
+    },
+    {
+     "text": "First, the fruit is collected by hand or by machine.",
+     "translation": "Primeiro, o fruto é coletado à mão ou por máquina."
+    },
+    {
+     "text": "Then it is dried in the sun and cleaned.",
+     "translation": "Depois é seco ao sol e limpo."
+    },
+    {
+     "text": "Finally, it can be bought in a shop near you.",
+     "translation": "Por fim, pode ser comprado em uma loja perto de você."
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que acontece depois da coleta?",
+   "options": [
+    "É vendido",
+    "O café é seco ao sol",
+    "É cultivado"
+   ],
+   "answer": 1,
+   "explanation": "O café é seco ao sol.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Then it is dried in the sun and cleaned.",
+    "translation": "Depois é seco ao sol e limpo."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w17-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "It's not easy being a parent, is it?\nThey formed a human chain.\nI made a wood table.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w17-a7-v1",
+   "term": "parent",
+   "translation": "pai ou mãe",
+   "example": "It's not easy being a parent, is it?",
+   "exampleTranslation": "Não é fácil ser mãe, é?"
+  },
+  {
+   "id": "en-w17-a7-v2",
+   "term": "chain",
+   "translation": "corrente",
+   "example": "They formed a human chain.",
+   "exampleTranslation": "Eles formaram uma corrente humana."
+  },
+  {
+   "id": "en-w17-a7-v3",
+   "term": "wood",
+   "translation": "madeira",
+   "example": "I made a wood table.",
+   "exampleTranslation": "Eu fiz uma mesa de madeira."
+  },
+  {
+   "id": "en-w17-a7-v4",
+   "term": "romantic",
+   "translation": "romântico",
+   "example": "It's pretty romantic, isn't it?",
+   "exampleTranslation": "É bem romântico, não é?"
+  },
+  {
+   "id": "en-w17-a7-v5",
+   "term": "actually",
+   "translation": "na verdade",
+   "example": "I'm actually a university teacher.",
+   "exampleTranslation": "Na verdade, eu sou professor universitário."
+  },
+  {
+   "id": "en-w17-a7-v6",
+   "term": "force",
+   "translation": "força",
+   "example": "You can't force me to do anything.",
+   "exampleTranslation": "Você não pode me obrigar a nada."
+  },
+  {
+   "id": "en-w17-a7-v7",
+   "term": "license",
+   "translation": "licença",
+   "example": "Show me your driving license, please.",
+   "exampleTranslation": "Mostre-me a sua carteira de habilitação, por favor."
+  },
+  {
+   "id": "en-w17-a7-v8",
+   "term": "Honey",
+   "translation": "mel",
+   "example": "Honey, I can explain.",
+   "exampleTranslation": "Carinho, posso explicar."
+  },
+  {
+   "id": "en-w17-a7-v9",
+   "term": "magic",
+   "translation": "mágica",
+   "example": "Do you believe in magic?",
+   "exampleTranslation": "Você acredita em magia?"
+  },
+  {
+   "id": "en-w17-a7-v10",
+   "term": "pepper",
+   "translation": "pimenta",
+   "example": "You put in too much pepper.",
+   "exampleTranslation": "Você põe muita pimenta."
+  },
+  {
+   "id": "en-w17-a7-x1",
+   "term": "world",
+   "translation": "mundo",
+   "example": "Coffee is grown in Brazil and it is sold all over the world.",
+   "exampleTranslation": "O café é cultivado no Brasil e é vendido no mundo todo."
+  },
+  {
+   "id": "en-w17-a7-x2",
+   "term": "near",
+   "translation": "perto",
+   "example": "Finally, it can be bought in a shop near you.",
+   "exampleTranslation": "Por fim, pode ser comprado em uma loja perto de você."
+  }
+ ],
+ "sources": [
+  "4015004",
+  "1516154",
+  "5083513",
+  "4015000",
+  "496113",
+  "1951633",
+  "854428",
+  "1358653",
+  "1648612",
+  "986432"
+ ]
+}

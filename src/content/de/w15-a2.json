@@ -96,13 +96,19 @@
    "id": "de-w15-a2-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Wir sahen ein altes Haus.”?",
    "options": [
-    "Wir sehten ein Haus.",
-    "Wir sahen ein Haus."
+    "Nós vimos uma casa antiga.",
+    "Era uma vez um rei.",
+    "Ninguém sabia a resposta."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Sehen vira sah; com wir, sahen.",
+   "why": [
+    "",
+    "“Era uma vez um rei.” se diz “Es war einmal ein König.”.",
+    "“Ninguém sabia a resposta.” se diz “Niemand wusste die Antwort.”."
+   ],
    "example": {
     "text": "Wir sahen ein altes Haus.",
     "translation": "Nós vimos uma casa antiga."
@@ -145,16 +151,17 @@
   },
   {
    "id": "de-w15-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Niemand wusste die Antwort.”?",
+   "explanation": "Wissen vira wusste.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Niemand wusste die Antwort.",
+   "rate": 1.05,
    "options": [
     "Ninguém sabia a resposta.",
     "Ele foi devagar para casa.",
     "Ela perguntou o caminho."
    ],
    "answer": 0,
-   "explanation": "Wissen vira wusste.",
    "why": [
     "",
     "“Ele foi devagar para casa.” se diz “Er ging langsam nach Hause.”.",
@@ -213,6 +220,22 @@
    "example": {
     "text": "Niemand wusste die Antwort.",
     "translation": "Ninguém sabia a resposta."
+   }
+  },
+  {
+   "id": "de-w15-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Wir sehten ein Haus.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Wir sahen ein Haus.",
+    "Wir sahen ein altes Haus."
+   ],
+   "explanation": "Sehen vira sah; com wir, sahen.",
+   "example": {
+    "text": "Wir sahen ein altes Haus.",
+    "translation": "Nós vimos uma casa antiga."
    }
   },
   {

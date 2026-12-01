@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w04-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "business",
+     "translation": "negócio"
+    },
+    {
+     "term": "band",
+     "translation": "banda"
+    },
+    {
+     "term": "evening",
+     "translation": "noite (começo)"
+    },
+    {
+     "term": "sisters",
+     "translation": "irmãs"
+    },
+    {
+     "term": "plan",
+     "translation": "plano"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -41,10 +70,6 @@
     {
      "term": "past",
      "translation": "depois de (horas)"
-    },
-    {
-     "term": "class",
-     "translation": "aula"
     }
    ]
   },
@@ -69,10 +94,6 @@
     {
      "term": "past",
      "translation": "depois de (horas)"
-    },
-    {
-     "term": "class",
-     "translation": "aula"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -85,6 +106,10 @@
    "type": "words",
    "items": [
     {
+     "term": "class",
+     "translation": "aula"
+    },
+    {
      "term": "shop",
      "translation": "loja"
     },
@@ -99,10 +124,6 @@
     {
      "term": "seven",
      "translation": "sete"
-    },
-    {
-     "term": "eight",
-     "translation": "oito"
     }
    ]
   },
@@ -113,6 +134,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "class",
+     "translation": "aula"
+    },
+    {
      "term": "shop",
      "translation": "loja"
     },
@@ -127,10 +152,6 @@
     {
      "term": "seven",
      "translation": "sete"
-    },
-    {
-     "term": "eight",
-     "translation": "oito"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -143,8 +164,8 @@
    "type": "words",
    "items": [
     {
-     "term": "the",
-     "translation": "o, a, os, as"
+     "term": "eight",
+     "translation": "oito"
     },
     {
      "term": "opens",
@@ -171,8 +192,8 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "the",
-     "translation": "o, a, os, as"
+     "term": "eight",
+     "translation": "oito"
     },
     {
      "term": "opens",
@@ -193,8 +214,8 @@
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "The class is at nine.",
-    "translation": "A aula é às nove."
+    "text": "It's half past eight.",
+    "translation": "São oito e meia."
    }
   },
   {
@@ -243,25 +264,26 @@
   },
   {
    "id": "en-w04-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “aula”?",
-   "options": [
-    "shop",
-    "open",
-    "class"
-   ],
-   "answer": 2,
    "explanation": "class = aula",
-   "why": [
-    "“shop” quer dizer “loja”.",
-    "“open” quer dizer “abrir”.",
-    ""
-   ],
    "example": {
     "text": "The class is at nine.",
     "translation": "A aula é às nove."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "class",
+   "rate": 0.8,
+   "options": [
+    "loja",
+    "abrir",
+    "aula"
+   ],
+   "answer": 2,
+   "why": [
+    "“loja” se diz “shop”.",
+    "“abrir” se diz “open”.",
+    ""
+   ]
   },
   {
    "id": "en-w04-a1-d",
@@ -347,6 +369,48 @@
    "translation": "às (horas)",
    "example": "The class is at nine.",
    "exampleTranslation": "A aula é às nove."
+  },
+  {
+   "id": "en-w04-a1-y1",
+   "term": "seven",
+   "translation": "sete",
+   "example": "It's seven o'clock.",
+   "exampleTranslation": "São sete horas."
+  },
+  {
+   "id": "en-w04-a1-y2",
+   "term": "eight",
+   "translation": "oito",
+   "example": "It's half past eight.",
+   "exampleTranslation": "São oito e meia."
+  },
+  {
+   "id": "en-w04-a1-y3",
+   "term": "opens",
+   "translation": "abre",
+   "example": "The shop opens at ten.",
+   "exampleTranslation": "A loja abre às dez."
+  },
+  {
+   "id": "en-w04-a1-y4",
+   "term": "excuse",
+   "translation": "desculpar",
+   "example": "Excuse me, what time is it?",
+   "exampleTranslation": "Com licença, que horas são?"
+  },
+  {
+   "id": "en-w04-a1-y5",
+   "term": "oh",
+   "translation": "ah",
+   "example": "Oh no! My class is at nine.",
+   "exampleTranslation": "Ah, não! Minha aula é às nove."
+  },
+  {
+   "id": "en-w04-a1-y6",
+   "term": "worry",
+   "translation": "preocupar-se",
+   "example": "Don't worry. You have time.",
+   "exampleTranslation": "Não se preocupe. Você tem tempo."
   }
  ]
 }

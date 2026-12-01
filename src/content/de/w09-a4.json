@@ -88,13 +88,19 @@
    "id": "de-w09-a4-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Wir mussten lange warten.”?",
    "options": [
-    "Wir mussten warten lange.",
-    "Wir mussten lange warten."
+    "Quando criança, eu não podia ver TV.",
+    "Não havia mais café.",
+    "Tivemos que esperar muito."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Müssen no passado perde o trema.",
+   "why": [
+    "“Quando criança, eu não podia ver TV.” se diz “Als Kind durfte ich nicht fernsehen.”.",
+    "“Não havia mais café.” se diz “Es gab keinen Kaffee mehr.”.",
+    ""
+   ],
    "example": {
     "text": "Wir mussten lange warten.",
     "translation": "Tivemos que esperar muito."
@@ -134,16 +140,17 @@
   },
   {
    "id": "de-w09-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Es gab keinen Kaffee mehr.”?",
+   "explanation": "Es gibt no passado = es gab.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Es gab keinen Kaffee mehr.",
+   "rate": 0.95,
    "options": [
     "Não havia mais café.",
     "Eu não conseguia dormir.",
     "Ela queria ser médica."
    ],
    "answer": 0,
-   "explanation": "Es gibt no passado = es gab.",
    "why": [
     "",
     "“Eu não conseguia dormir.” se diz “Ich konnte nicht schlafen.”.",
@@ -202,6 +209,21 @@
    "more": {
     "text": "Ja, leider. Und es gab keinen Kaffee!",
     "translation": "Sim, infelizmente. E não havia café!"
+   }
+  },
+  {
+   "id": "de-w09-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Wir mussten warten lange.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Wir mussten lange warten."
+   ],
+   "explanation": "Müssen no passado perde o trema.",
+   "example": {
+    "text": "Wir mussten lange warten.",
+    "translation": "Tivemos que esperar muito."
    }
   },
   {

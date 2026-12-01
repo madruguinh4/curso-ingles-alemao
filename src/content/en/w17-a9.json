@@ -1,0 +1,419 @@
+{
+ "id": "en-w17-a9",
+ "weekId": "en-w17",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "negative",
+     "translation": "negativo"
+    },
+    {
+     "term": "weak",
+     "translation": "fraco"
+    },
+    {
+     "term": "path",
+     "translation": "caminho"
+    },
+    {
+     "term": "land",
+     "translation": "terra"
+    },
+    {
+     "term": "government",
+     "translation": "governo"
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "negative",
+     "translation": "negativo"
+    },
+    {
+     "term": "weak",
+     "translation": "fraco"
+    },
+    {
+     "term": "path",
+     "translation": "caminho"
+    },
+    {
+     "term": "land",
+     "translation": "terra"
+    },
+    {
+     "term": "government",
+     "translation": "governo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "exist",
+     "translation": "existir"
+    },
+    {
+     "term": "awful",
+     "translation": "horrível"
+    },
+    {
+     "term": "familiar",
+     "translation": "familiar"
+    },
+    {
+     "term": "trap",
+     "translation": "armadilha"
+    },
+    {
+     "term": "ancient",
+     "translation": "antigo"
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "exist",
+     "translation": "existir"
+    },
+    {
+     "term": "awful",
+     "translation": "horrível"
+    },
+    {
+     "term": "familiar",
+     "translation": "familiar"
+    },
+    {
+     "term": "trap",
+     "translation": "armadilha"
+    },
+    {
+     "term": "ancient",
+     "translation": "antigo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w17-a9-s1",
+   "explanation": "negative = negativo",
+   "example": {
+    "text": "My reply was negative.",
+    "translation": "Minha resposta foi negativa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My reply was negative.",
+   "rate": 1.05,
+   "options": [
+    "Eu gosto de café fraco.",
+    "Siga seu caminho.",
+    "Minha resposta foi negativa."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu gosto de café fraco.” se diz “I like my coffee weak.”.",
+    "“Siga seu caminho.” se diz “Follow your path.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w17-a9-s2",
+   "explanation": "weak = fraco",
+   "example": {
+    "text": "I like my coffee weak.",
+    "translation": "Eu gosto de café fraco."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu gosto de café fraco.”",
+   "tokens": [
+    "I",
+    "like",
+    "my",
+    "coffee",
+    "weak"
+   ],
+   "answer": "I like my coffee weak"
+  },
+  {
+   "id": "en-w17-a9-s3",
+   "explanation": "path = caminho",
+   "example": {
+    "text": "Follow your path.",
+    "translation": "Siga seu caminho."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Follow your ___. (Siga seu caminho.)",
+   "answers": [
+    "path"
+   ]
+  },
+  {
+   "id": "en-w17-a9-s4",
+   "explanation": "land = terra",
+   "example": {
+    "text": "I don't work your land.",
+    "translation": "Não trabalho na sua terra."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't work your land.",
+   "rate": 1.05,
+   "options": [
+    "Não trabalho na sua terra.",
+    "Cada estado tem seu governo.",
+    "Amizade verdadeira não existe."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Cada estado tem seu governo.” se diz “Every state has a government.”.",
+    "“Amizade verdadeira não existe.” se diz “True friendship does not exist.”."
+   ]
+  },
+  {
+   "id": "en-w17-a9-s5",
+   "explanation": "government = governo",
+   "example": {
+    "text": "Every state has a government.",
+    "translation": "Cada estado tem seu governo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Cada estado tem seu governo.”",
+   "tokens": [
+    "Every",
+    "state",
+    "has",
+    "a",
+    "government"
+   ],
+   "answer": "Every state has a government"
+  },
+  {
+   "id": "en-w17-a9-s6",
+   "explanation": "exist = existir",
+   "example": {
+    "text": "True friendship does not exist.",
+    "translation": "Amizade verdadeira não existe."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "True friendship does not ___. (Amizade verdadeira não existe.)",
+   "answers": [
+    "exist"
+   ]
+  },
+  {
+   "id": "en-w17-a9-s7",
+   "explanation": "awful = horrível",
+   "example": {
+    "text": "I had an awful day.",
+    "translation": "Passei por um péssimo dia."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I had an awful day.",
+   "rate": 1.05,
+   "options": [
+    "Passei por um péssimo dia.",
+    "Aquele carro não parece familiar?",
+    "Poderia ser armadilha."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Aquele carro não parece familiar?” se diz “Doesn't that car look familiar?”.",
+    "“Poderia ser armadilha.” se diz “It might be a trap.”."
+   ]
+  },
+  {
+   "id": "en-w17-a9-s8",
+   "explanation": "familiar = familiar",
+   "example": {
+    "text": "Doesn't that car look familiar?",
+    "translation": "Aquele carro não parece familiar?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Aquele carro não parece familiar?”",
+   "tokens": [
+    "Doesn't",
+    "that",
+    "car",
+    "look",
+    "familiar"
+   ],
+   "answer": "Doesn't that car look familiar"
+  },
+  {
+   "id": "en-w17-a9-s9",
+   "explanation": "trap = armadilha",
+   "example": {
+    "text": "It might be a trap.",
+    "translation": "Poderia ser armadilha."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It might be a ___. (Poderia ser armadilha.)",
+   "answers": [
+    "trap"
+   ]
+  },
+  {
+   "id": "en-w17-a9-s10",
+   "explanation": "ancient = antigo",
+   "example": {
+    "text": "This joke is ancient!",
+    "translation": "Essa piada é velha!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This joke is ancient!",
+   "rate": 1.05,
+   "options": [
+    "Minha resposta foi negativa.",
+    "Eu gosto de café fraco.",
+    "Essa piada é velha!"
+   ],
+   "answer": 2,
+   "why": [
+    "“Minha resposta foi negativa.” se diz “My reply was negative.”.",
+    "“Eu gosto de café fraco.” se diz “I like my coffee weak.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w17-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "My reply was negative.",
+   "answers": [
+    "My reply was negative."
+   ],
+   "explanation": "Minha resposta foi negativa.",
+   "lang": "en",
+   "example": {
+    "text": "My reply was negative.",
+    "translation": "Minha resposta foi negativa."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w17-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "My reply was negative.\nI like my coffee weak.\nFollow your path.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w17-a9-v1",
+   "term": "negative",
+   "translation": "negativo",
+   "example": "My reply was negative.",
+   "exampleTranslation": "Minha resposta foi negativa."
+  },
+  {
+   "id": "en-w17-a9-v2",
+   "term": "weak",
+   "translation": "fraco",
+   "example": "I like my coffee weak.",
+   "exampleTranslation": "Eu gosto de café fraco."
+  },
+  {
+   "id": "en-w17-a9-v3",
+   "term": "path",
+   "translation": "caminho",
+   "example": "Follow your path.",
+   "exampleTranslation": "Siga seu caminho."
+  },
+  {
+   "id": "en-w17-a9-v4",
+   "term": "land",
+   "translation": "terra",
+   "example": "I don't work your land.",
+   "exampleTranslation": "Não trabalho na sua terra."
+  },
+  {
+   "id": "en-w17-a9-v5",
+   "term": "government",
+   "translation": "governo",
+   "example": "Every state has a government.",
+   "exampleTranslation": "Cada estado tem seu governo."
+  },
+  {
+   "id": "en-w17-a9-v6",
+   "term": "exist",
+   "translation": "existir",
+   "example": "True friendship does not exist.",
+   "exampleTranslation": "Amizade verdadeira não existe."
+  },
+  {
+   "id": "en-w17-a9-v7",
+   "term": "awful",
+   "translation": "horrível",
+   "example": "I had an awful day.",
+   "exampleTranslation": "Passei por um péssimo dia."
+  },
+  {
+   "id": "en-w17-a9-v8",
+   "term": "familiar",
+   "translation": "familiar",
+   "example": "Doesn't that car look familiar?",
+   "exampleTranslation": "Aquele carro não parece familiar?"
+  },
+  {
+   "id": "en-w17-a9-v9",
+   "term": "trap",
+   "translation": "armadilha",
+   "example": "It might be a trap.",
+   "exampleTranslation": "Poderia ser armadilha."
+  },
+  {
+   "id": "en-w17-a9-v10",
+   "term": "ancient",
+   "translation": "antigo",
+   "example": "This joke is ancient!",
+   "exampleTranslation": "Essa piada é velha!"
+  }
+ ],
+ "sources": [
+  "251803",
+  "2229624",
+  "8192123",
+  "3888095",
+  "11517721",
+  "6017304",
+  "2331644",
+  "2395973",
+  "1556021",
+  "4275805"
+ ]
+}

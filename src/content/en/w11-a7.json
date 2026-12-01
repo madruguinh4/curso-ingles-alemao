@@ -1,0 +1,546 @@
+{
+ "id": "en-w11-a7",
+ "weekId": "en-w11",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ear",
+     "translation": "orelha"
+    },
+    {
+     "term": "April",
+     "translation": "abril"
+    },
+    {
+     "term": "review",
+     "translation": "revisão"
+    },
+    {
+     "term": "August",
+     "translation": "agosto"
+    },
+    {
+     "term": "cafe",
+     "translation": "café (lugar)"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ear",
+     "translation": "orelha"
+    },
+    {
+     "term": "April",
+     "translation": "abril"
+    },
+    {
+     "term": "review",
+     "translation": "revisão"
+    },
+    {
+     "term": "August",
+     "translation": "agosto"
+    },
+    {
+     "term": "cafe",
+     "translation": "café (lugar)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "September",
+     "translation": "setembro"
+    },
+    {
+     "term": "traffic",
+     "translation": "trânsito"
+    },
+    {
+     "term": "alive",
+     "translation": "vivo"
+    },
+    {
+     "term": "pleasant",
+     "translation": "agradável"
+    },
+    {
+     "term": "doubt",
+     "translation": "dúvida"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "September",
+     "translation": "setembro"
+    },
+    {
+     "term": "traffic",
+     "translation": "trânsito"
+    },
+    {
+     "term": "alive",
+     "translation": "vivo"
+    },
+    {
+     "term": "pleasant",
+     "translation": "agradável"
+    },
+    {
+     "term": "doubt",
+     "translation": "dúvida"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "plans",
+     "translation": "planos"
+    },
+    {
+     "term": "they'll",
+     "translation": "eles vão (futuro)"
+    },
+    {
+     "term": "because",
+     "translation": "porque"
+    },
+    {
+     "term": "thinks",
+     "translation": "acha, pensa"
+    },
+    {
+     "term": "he'll",
+     "translation": "ele vai (futuro)"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "plans",
+     "translation": "planos"
+    },
+    {
+     "term": "they'll",
+     "translation": "eles vão (futuro)"
+    },
+    {
+     "term": "because",
+     "translation": "porque"
+    },
+    {
+     "term": "thinks",
+     "translation": "acha, pensa"
+    },
+    {
+     "term": "he'll",
+     "translation": "ele vai (futuro)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w11-a7-s1",
+   "explanation": "ear = orelha",
+   "example": {
+    "text": "We'll play it by ear.",
+    "translation": "Vamos ver como ficam as coisas."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We'll play it by ear.",
+   "rate": 0.95,
+   "options": [
+    "Vamos ver como ficam as coisas.",
+    "Eles virão em abril.",
+    "Escreverei uma crítica para esse livro."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eles virão em abril.” se diz “They will come in April.”.",
+    "“Escreverei uma crítica para esse livro.” se diz “I will write a review of that book.”."
+   ]
+  },
+  {
+   "id": "en-w11-a7-s2",
+   "explanation": "April = abril",
+   "example": {
+    "text": "They will come in April.",
+    "translation": "Eles virão em abril."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles virão em abril.”",
+   "tokens": [
+    "They",
+    "will",
+    "come",
+    "in",
+    "April"
+   ],
+   "answer": "They will come in April"
+  },
+  {
+   "id": "en-w11-a7-s3",
+   "explanation": "review = revisão",
+   "example": {
+    "text": "I will write a review of that book.",
+    "translation": "Escreverei uma crítica para esse livro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I will write a ___ of that book. (Escreverei uma crítica para esse livro.)",
+   "answers": [
+    "review"
+   ]
+  },
+  {
+   "id": "en-w11-a7-s4",
+   "explanation": "August = agosto",
+   "example": {
+    "text": "If you like July, you'll love August.",
+    "translation": "Se você gosta de julho, vai adorar agosto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "If you like July, you'll love August.",
+   "rate": 0.95,
+   "options": [
+    "Aqui era um café.",
+    "Se você gosta de julho, vai adorar agosto.",
+    "Já estamos em setembro."
+   ],
+   "answer": 1,
+   "why": [
+    "“Aqui era um café.” se diz “This used to be a cafe.”.",
+    "",
+    "“Já estamos em setembro.” se diz “We're now in September.”."
+   ]
+  },
+  {
+   "id": "en-w11-a7-s5",
+   "explanation": "cafe = café (lugar)",
+   "example": {
+    "text": "This used to be a cafe.",
+    "translation": "Aqui era um café."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Aqui era um café.”",
+   "tokens": [
+    "This",
+    "used",
+    "to",
+    "be",
+    "a",
+    "cafe"
+   ],
+   "answer": "This used to be a cafe"
+  },
+  {
+   "id": "en-w11-a7-s6",
+   "explanation": "September = setembro",
+   "example": {
+    "text": "We're now in September.",
+    "translation": "Já estamos em setembro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We're now in ___. (Já estamos em setembro.)",
+   "answers": [
+    "September"
+   ]
+  },
+  {
+   "id": "en-w11-a7-s7",
+   "explanation": "traffic = trânsito",
+   "example": {
+    "text": "There was plenty of traffic.",
+    "translation": "Houve bastante tráfego."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There was plenty of traffic.",
+   "rate": 0.95,
+   "options": [
+    "Você nunca me pegará com vida!",
+    "Houve bastante tráfego.",
+    "Ela é uma pessoa agradável."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você nunca me pegará com vida!” se diz “You'll never take me alive!”.",
+    "",
+    "“Ela é uma pessoa agradável.” se diz “She is a pleasant person.”."
+   ]
+  },
+  {
+   "id": "en-w11-a7-s8",
+   "explanation": "alive = vivo",
+   "example": {
+    "text": "You'll never take me alive!",
+    "translation": "Você nunca me pegará com vida!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você nunca me pegará com vida!”",
+   "tokens": [
+    "You'll",
+    "never",
+    "take",
+    "me",
+    "alive"
+   ],
+   "answer": "You'll never take me alive"
+  },
+  {
+   "id": "en-w11-a7-s9",
+   "explanation": "pleasant = agradável",
+   "example": {
+    "text": "She is a pleasant person.",
+    "translation": "Ela é uma pessoa agradável."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She is a ___ person. (Ela é uma pessoa agradável.)",
+   "answers": [
+    "pleasant"
+   ]
+  },
+  {
+   "id": "en-w11-a7-s10",
+   "explanation": "doubt = dúvida",
+   "example": {
+    "text": "There is no doubt.",
+    "translation": "Não há dúvidas."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There is no doubt.",
+   "rate": 0.95,
+   "options": [
+    "Vamos ver como ficam as coisas.",
+    "Eles virão em abril.",
+    "Não há dúvidas."
+   ],
+   "answer": 2,
+   "why": [
+    "“Vamos ver como ficam as coisas.” se diz “We'll play it by ear.”.",
+    "“Eles virão em abril.” se diz “They will come in April.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w11-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "We'll play it by ear.",
+   "answers": [
+    "We'll play it by ear."
+   ],
+   "explanation": "Vamos ver como ficam as coisas.",
+   "lang": "en",
+   "example": {
+    "text": "We'll play it by ear.",
+    "translation": "Vamos ver como ficam as coisas."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Plans for Saturday",
+   "sentences": [
+    {
+     "text": "Julia is meeting Ana at the cinema.",
+     "translation": "Julia vai encontrar a Ana no cinema."
+    },
+    {
+     "text": "If it rains, they'll stay home and cook.",
+     "translation": "Se chover, elas vão ficar em casa e cozinhar."
+    },
+    {
+     "text": "Tom won't come because he's working.",
+     "translation": "Tom não vai porque está trabalhando."
+    },
+    {
+     "text": "Julia thinks he'll be very tired.",
+     "translation": "Julia acha que ele vai estar muito cansado."
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Por que Tom não vai?",
+   "options": [
+    "Está trabalhando",
+    "Está doente",
+    "Não gosta de cinema"
+   ],
+   "answer": 0,
+   "explanation": "Está trabalhando.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Tom won't come because he's working.",
+    "translation": "Tom não vai porque está trabalhando."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w11-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "We'll play it by ear.\nThey will come in April.\nI will write a review of that book.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w11-a7-v1",
+   "term": "ear",
+   "translation": "orelha",
+   "example": "We'll play it by ear.",
+   "exampleTranslation": "Vamos ver como ficam as coisas."
+  },
+  {
+   "id": "en-w11-a7-v2",
+   "term": "April",
+   "translation": "abril",
+   "example": "They will come in April.",
+   "exampleTranslation": "Eles virão em abril."
+  },
+  {
+   "id": "en-w11-a7-v3",
+   "term": "review",
+   "translation": "revisão",
+   "example": "I will write a review of that book.",
+   "exampleTranslation": "Escreverei uma crítica para esse livro."
+  },
+  {
+   "id": "en-w11-a7-v4",
+   "term": "August",
+   "translation": "agosto",
+   "example": "If you like July, you'll love August.",
+   "exampleTranslation": "Se você gosta de julho, vai adorar agosto."
+  },
+  {
+   "id": "en-w11-a7-v5",
+   "term": "cafe",
+   "translation": "café (lugar)",
+   "example": "This used to be a cafe.",
+   "exampleTranslation": "Aqui era um café."
+  },
+  {
+   "id": "en-w11-a7-v6",
+   "term": "September",
+   "translation": "setembro",
+   "example": "We're now in September.",
+   "exampleTranslation": "Já estamos em setembro."
+  },
+  {
+   "id": "en-w11-a7-v7",
+   "term": "traffic",
+   "translation": "trânsito",
+   "example": "There was plenty of traffic.",
+   "exampleTranslation": "Houve bastante tráfego."
+  },
+  {
+   "id": "en-w11-a7-v8",
+   "term": "alive",
+   "translation": "vivo",
+   "example": "You'll never take me alive!",
+   "exampleTranslation": "Você nunca me pegará com vida!"
+  },
+  {
+   "id": "en-w11-a7-v9",
+   "term": "pleasant",
+   "translation": "agradável",
+   "example": "She is a pleasant person.",
+   "exampleTranslation": "Ela é uma pessoa agradável."
+  },
+  {
+   "id": "en-w11-a7-v10",
+   "term": "doubt",
+   "translation": "dúvida",
+   "example": "There is no doubt.",
+   "exampleTranslation": "Não há dúvidas."
+  },
+  {
+   "id": "en-w11-a7-x2",
+   "term": "they'll",
+   "translation": "eles vão (futuro)",
+   "example": "If it rains, they'll stay home and cook.",
+   "exampleTranslation": "Se chover, elas vão ficar em casa e cozinhar."
+  },
+  {
+   "id": "en-w11-a7-x3",
+   "term": "because",
+   "translation": "porque",
+   "example": "Tom won't come because he's working.",
+   "exampleTranslation": "Tom não vai porque está trabalhando."
+  },
+  {
+   "id": "en-w11-a7-x4",
+   "term": "thinks",
+   "translation": "acha, pensa",
+   "example": "Julia thinks he'll be very tired.",
+   "exampleTranslation": "Julia acha que ele vai estar muito cansado."
+  },
+  {
+   "id": "en-w11-a7-x5",
+   "term": "he'll",
+   "translation": "ele vai (futuro)",
+   "example": "Julia thinks he'll be very tired.",
+   "exampleTranslation": "Julia acha que ele vai estar muito cansado."
+  }
+ ],
+ "sources": [
+  "869506",
+  "8305562",
+  "4314108",
+  "6992303",
+  "5906406",
+  "10191222",
+  "5090005",
+  "693507",
+  "707466",
+  "272636"
+ ]
+}

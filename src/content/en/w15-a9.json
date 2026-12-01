@@ -1,0 +1,420 @@
+{
+ "id": "en-w15-a9",
+ "weekId": "en-w15",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "remain",
+     "translation": "permanecer"
+    },
+    {
+     "term": "prepare",
+     "translation": "preparar"
+    },
+    {
+     "term": "leisure",
+     "translation": "lazer"
+    },
+    {
+     "term": "interest",
+     "translation": "interesse"
+    },
+    {
+     "term": "Somebody",
+     "translation": "alguém"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "remain",
+     "translation": "permanecer"
+    },
+    {
+     "term": "prepare",
+     "translation": "preparar"
+    },
+    {
+     "term": "leisure",
+     "translation": "lazer"
+    },
+    {
+     "term": "interest",
+     "translation": "interesse"
+    },
+    {
+     "term": "Somebody",
+     "translation": "alguém"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "international",
+     "translation": "internacional"
+    },
+    {
+     "term": "exam",
+     "translation": "prova"
+    },
+    {
+     "term": "truly",
+     "translation": "verdadeiramente"
+    },
+    {
+     "term": "century",
+     "translation": "século"
+    },
+    {
+     "term": "fact",
+     "translation": "fato"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "international",
+     "translation": "internacional"
+    },
+    {
+     "term": "exam",
+     "translation": "prova"
+    },
+    {
+     "term": "truly",
+     "translation": "verdadeiramente"
+    },
+    {
+     "term": "century",
+     "translation": "século"
+    },
+    {
+     "term": "fact",
+     "translation": "fato"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w15-a9-s1",
+   "explanation": "remain = permanecer",
+   "example": {
+    "text": "I will remain at home.",
+    "translation": "Ficarei em casa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I will remain at home.",
+   "rate": 1.05,
+   "options": [
+    "Ficarei em casa.",
+    "Precisamos preparar o almoço.",
+    "Não tenho tempo livre para estudar."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Precisamos preparar o almoço.” se diz “We need to prepare lunch.”.",
+    "“Não tenho tempo livre para estudar.” se diz “I have no leisure to study.”."
+   ]
+  },
+  {
+   "id": "en-w15-a9-s2",
+   "explanation": "prepare = preparar",
+   "example": {
+    "text": "We need to prepare lunch.",
+    "translation": "Precisamos preparar o almoço."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Precisamos preparar o almoço.”",
+   "tokens": [
+    "We",
+    "need",
+    "to",
+    "prepare",
+    "lunch"
+   ],
+   "answer": "We need to prepare lunch"
+  },
+  {
+   "id": "en-w15-a9-s3",
+   "explanation": "leisure = lazer",
+   "example": {
+    "text": "I have no leisure to study.",
+    "translation": "Não tenho tempo livre para estudar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have no ___ to study. (Não tenho tempo livre para estudar.)",
+   "answers": [
+    "leisure"
+   ]
+  },
+  {
+   "id": "en-w15-a9-s4",
+   "explanation": "interest = interesse",
+   "example": {
+    "text": "This problem doesn't interest me.",
+    "translation": "Este problema não me interessa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This problem doesn't interest me.",
+   "rate": 1.05,
+   "options": [
+    "Alguém quebrou este prato.",
+    "Este problema não me interessa.",
+    "Inglês é um idioma universal."
+   ],
+   "answer": 1,
+   "why": [
+    "“Alguém quebrou este prato.” se diz “Somebody has broken this dish.”.",
+    "",
+    "“Inglês é um idioma universal.” se diz “English is an international language.”."
+   ]
+  },
+  {
+   "id": "en-w15-a9-s5",
+   "explanation": "Somebody = alguém",
+   "example": {
+    "text": "Somebody has broken this dish.",
+    "translation": "Alguém quebrou este prato."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Alguém quebrou este prato.”",
+   "tokens": [
+    "Somebody",
+    "has",
+    "broken",
+    "this",
+    "dish"
+   ],
+   "answer": "Somebody has broken this dish"
+  },
+  {
+   "id": "en-w15-a9-s6",
+   "explanation": "international = internacional",
+   "example": {
+    "text": "English is an international language.",
+    "translation": "Inglês é um idioma universal."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "English is an ___ language. (Inglês é um idioma universal.)",
+   "answers": [
+    "international"
+   ]
+  },
+  {
+   "id": "en-w15-a9-s7",
+   "explanation": "exam = prova",
+   "example": {
+    "text": "I have to pass this exam.",
+    "translation": "Preciso passar nesta prova."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have to pass this exam.",
+   "rate": 1.05,
+   "options": [
+    "Eu estou feliz por você, de verdade.",
+    "Preciso passar nesta prova.",
+    "Eu tenho meio século de idade."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu estou feliz por você, de verdade.” se diz “I am truly happy for you.”.",
+    "",
+    "“Eu tenho meio século de idade.” se diz “I'm over a half century old.”."
+   ]
+  },
+  {
+   "id": "en-w15-a9-s8",
+   "explanation": "truly = verdadeiramente",
+   "example": {
+    "text": "I am truly happy for you.",
+    "translation": "Eu estou feliz por você, de verdade."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu estou feliz por você, de verdade.”",
+   "tokens": [
+    "I",
+    "am",
+    "truly",
+    "happy",
+    "for",
+    "you"
+   ],
+   "answer": "I am truly happy for you"
+  },
+  {
+   "id": "en-w15-a9-s9",
+   "explanation": "century = século",
+   "example": {
+    "text": "I'm over a half century old.",
+    "translation": "Eu tenho meio século de idade."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm over a half ___ old. (Eu tenho meio século de idade.)",
+   "answers": [
+    "century"
+   ]
+  },
+  {
+   "id": "en-w15-a9-s10",
+   "explanation": "fact = fato",
+   "example": {
+    "text": "I know it for a fact.",
+    "translation": "Eu não tenho nenhuma dúvida."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I know it for a fact.",
+   "rate": 1.05,
+   "options": [
+    "Ficarei em casa.",
+    "Eu não tenho nenhuma dúvida.",
+    "Precisamos preparar o almoço."
+   ],
+   "answer": 1,
+   "why": [
+    "“Ficarei em casa.” se diz “I will remain at home.”.",
+    "",
+    "“Precisamos preparar o almoço.” se diz “We need to prepare lunch.”."
+   ]
+  },
+  {
+   "id": "en-w15-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I will remain at home.",
+   "answers": [
+    "I will remain at home."
+   ],
+   "explanation": "Ficarei em casa.",
+   "lang": "en",
+   "example": {
+    "text": "I will remain at home.",
+    "translation": "Ficarei em casa."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w15-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I will remain at home.\nWe need to prepare lunch.\nI have no leisure to study.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w15-a9-v1",
+   "term": "remain",
+   "translation": "permanecer",
+   "example": "I will remain at home.",
+   "exampleTranslation": "Ficarei em casa."
+  },
+  {
+   "id": "en-w15-a9-v2",
+   "term": "prepare",
+   "translation": "preparar",
+   "example": "We need to prepare lunch.",
+   "exampleTranslation": "Precisamos preparar o almoço."
+  },
+  {
+   "id": "en-w15-a9-v3",
+   "term": "leisure",
+   "translation": "lazer",
+   "example": "I have no leisure to study.",
+   "exampleTranslation": "Não tenho tempo livre para estudar."
+  },
+  {
+   "id": "en-w15-a9-v4",
+   "term": "interest",
+   "translation": "interesse",
+   "example": "This problem doesn't interest me.",
+   "exampleTranslation": "Este problema não me interessa."
+  },
+  {
+   "id": "en-w15-a9-v5",
+   "term": "Somebody",
+   "translation": "alguém",
+   "example": "Somebody has broken this dish.",
+   "exampleTranslation": "Alguém quebrou este prato."
+  },
+  {
+   "id": "en-w15-a9-v6",
+   "term": "international",
+   "translation": "internacional",
+   "example": "English is an international language.",
+   "exampleTranslation": "Inglês é um idioma universal."
+  },
+  {
+   "id": "en-w15-a9-v7",
+   "term": "exam",
+   "translation": "prova",
+   "example": "I have to pass this exam.",
+   "exampleTranslation": "Preciso passar nesta prova."
+  },
+  {
+   "id": "en-w15-a9-v8",
+   "term": "truly",
+   "translation": "verdadeiramente",
+   "example": "I am truly happy for you.",
+   "exampleTranslation": "Eu estou feliz por você, de verdade."
+  },
+  {
+   "id": "en-w15-a9-v9",
+   "term": "century",
+   "translation": "século",
+   "example": "I'm over a half century old.",
+   "exampleTranslation": "Eu tenho meio século de idade."
+  },
+  {
+   "id": "en-w15-a9-v10",
+   "term": "fact",
+   "translation": "fato",
+   "example": "I know it for a fact.",
+   "exampleTranslation": "Eu não tenho nenhuma dúvida."
+  }
+ ],
+ "sources": [
+  "1207351",
+  "10708696",
+  "261653",
+  "5350466",
+  "276117",
+  "26277",
+  "1744984",
+  "2483589",
+  "5737062",
+  "258102"
+ ]
+}

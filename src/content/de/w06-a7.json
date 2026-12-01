@@ -1,0 +1,494 @@
+{
+ "id": "de-w06-a7",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "genau",
+     "translation": "exato"
+    },
+    {
+     "term": "bekommen",
+     "translation": "receber"
+    },
+    {
+     "term": "Augen",
+     "translation": "olhos"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "genau",
+     "translation": "exato"
+    },
+    {
+     "term": "bekommen",
+     "translation": "receber"
+    },
+    {
+     "term": "Augen",
+     "translation": "olhos"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "sagst",
+     "translation": "(você) diz"
+    },
+    {
+     "term": "Chance",
+     "translation": "chance"
+    },
+    {
+     "term": "Probleme",
+     "translation": "problemas"
+    },
+    {
+     "term": "sitzen",
+     "translation": "estar sentado"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "sagst",
+     "translation": "(você) diz"
+    },
+    {
+     "term": "Chance",
+     "translation": "chance"
+    },
+    {
+     "term": "Probleme",
+     "translation": "problemas"
+    },
+    {
+     "term": "sitzen",
+     "translation": "estar sentado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "großes",
+     "translation": "grande"
+    },
+    {
+     "term": "Fotos",
+     "translation": "fotos"
+    },
+    {
+     "term": "sauber",
+     "translation": "limpo"
+    },
+    {
+     "term": "der",
+     "translation": "o (palavra masculina)"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "großes",
+     "translation": "grande"
+    },
+    {
+     "term": "Fotos",
+     "translation": "fotos"
+    },
+    {
+     "term": "sauber",
+     "translation": "limpo"
+    },
+    {
+     "term": "der",
+     "translation": "o (palavra masculina)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w06-a7-s1",
+   "explanation": "genau = exato",
+   "example": {
+    "text": "Ich erinnere mich nicht genau.",
+    "translation": "Eu não recordo com precisão."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich erinnere mich nicht genau.",
+   "rate": 0.8,
+   "options": [
+    "Eu não recordo com precisão.",
+    "De mim ele ganhou um livro.",
+    "Abram os olhos."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“De mim ele ganhou um livro.” se diz “Von mir hat er ein Buch bekommen.”.",
+    "“Abram os olhos.” se diz “Öffnet eure Augen.”."
+   ]
+  },
+  {
+   "id": "de-w06-a7-s2",
+   "explanation": "bekommen = receber",
+   "example": {
+    "text": "Von mir hat er ein Buch bekommen.",
+    "translation": "De mim ele ganhou um livro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “De mim ele ganhou um livro.”",
+   "tokens": [
+    "Von",
+    "mir",
+    "hat",
+    "er",
+    "ein",
+    "Buch",
+    "bekommen"
+   ],
+   "answer": "Von mir hat er ein Buch bekommen"
+  },
+  {
+   "id": "de-w06-a7-s3",
+   "explanation": "Augen = olhos",
+   "example": {
+    "text": "Öffnet eure Augen.",
+    "translation": "Abram os olhos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Öffnet eure ___. (Abram os olhos.)",
+   "answers": [
+    "Augen"
+   ]
+  },
+  {
+   "id": "de-w06-a7-s4",
+   "explanation": "sagst = (você) diz",
+   "example": {
+    "text": "Was sagst du da?",
+    "translation": "O que é que você está dizendo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Was sagst du da?",
+   "rate": 0.8,
+   "options": [
+    "O que é que você está dizendo?",
+    "Não há chances.",
+    "Não tem problema."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não há chances.” se diz “Es gibt keine Chance.”.",
+    "“Não tem problema.” se diz “Es gibt keine Probleme.”."
+   ]
+  },
+  {
+   "id": "de-w06-a7-s5",
+   "explanation": "Chance = chance",
+   "example": {
+    "text": "Es gibt keine Chance.",
+    "translation": "Não há chances."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não há chances.”",
+   "tokens": [
+    "Es",
+    "gibt",
+    "keine",
+    "Chance"
+   ],
+   "answer": "Es gibt keine Chance"
+  },
+  {
+   "id": "de-w06-a7-s6",
+   "explanation": "Probleme = problemas",
+   "example": {
+    "text": "Es gibt keine Probleme.",
+    "translation": "Não tem problema."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es gibt keine ___. (Não tem problema.)",
+   "answers": [
+    "Probleme"
+   ]
+  },
+  {
+   "id": "de-w06-a7-s7",
+   "explanation": "sitzen = estar sentado",
+   "example": {
+    "text": "Kann ich hier sitzen?",
+    "translation": "Posso me sentar aqui?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Kann ich hier sitzen?",
+   "rate": 0.8,
+   "options": [
+    "Posso me sentar aqui?",
+    "Há um grande problema.",
+    "Por favor, não tirem fotos aqui."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Há um grande problema.” se diz “Es gibt da ein großes Problem.”.",
+    "“Por favor, não tirem fotos aqui.” se diz “Bitte machen Sie hier keine Fotos.”."
+   ]
+  },
+  {
+   "id": "de-w06-a7-s8",
+   "explanation": "großes = grande",
+   "example": {
+    "text": "Es gibt da ein großes Problem.",
+    "translation": "Há um grande problema."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Há um grande problema.”",
+   "tokens": [
+    "Es",
+    "gibt",
+    "da",
+    "ein",
+    "großes",
+    "Problem"
+   ],
+   "answer": "Es gibt da ein großes Problem"
+  },
+  {
+   "id": "de-w06-a7-s9",
+   "explanation": "Fotos = fotos",
+   "example": {
+    "text": "Bitte machen Sie hier keine Fotos.",
+    "translation": "Por favor, não tirem fotos aqui."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Bitte machen Sie hier keine ___. (Por favor, não tirem fotos aqui.)",
+   "answers": [
+    "Fotos"
+   ]
+  },
+  {
+   "id": "de-w06-a7-s10",
+   "explanation": "sauber = limpo",
+   "example": {
+    "text": "Du musst dein Zimmer sauber machen.",
+    "translation": "Você tem que limpar seu quarto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du musst dein Zimmer sauber machen.",
+   "rate": 0.8,
+   "options": [
+    "Eu não recordo com precisão.",
+    "Você tem que limpar seu quarto.",
+    "De mim ele ganhou um livro."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu não recordo com precisão.” se diz “Ich erinnere mich nicht genau.”.",
+    "",
+    "“De mim ele ganhou um livro.” se diz “Von mir hat er ein Buch bekommen.”."
+   ]
+  },
+  {
+   "id": "de-w06-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich erinnere mich nicht genau.",
+   "answers": [
+    "Ich erinnere mich nicht genau."
+   ],
+   "explanation": "Eu não recordo com precisão.",
+   "lang": "de",
+   "example": {
+    "text": "Ich erinnere mich nicht genau.",
+    "translation": "Eu não recordo com precisão."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Meine Wohnung",
+   "sentences": [
+    {
+     "text": "Ich wohne in einer Wohnung neben dem Park.",
+     "translation": "Moro em um apartamento ao lado do parque."
+    },
+    {
+     "text": "Es gibt zwei Zimmer und eine Küche.",
+     "translation": "Há dois cômodos e uma cozinha."
+    },
+    {
+     "text": "Meine Katze schläft immer unter dem Bett.",
+     "translation": "Meu gato sempre dorme embaixo da cama."
+    },
+    {
+     "text": "Der Bahnhof ist weit, aber es gibt einen Bus.",
+     "translation": "A estação é longe, mas tem um ônibus."
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde o gato dorme?",
+   "options": [
+    "Na cozinha",
+    "Embaixo da cama",
+    "No parque"
+   ],
+   "answer": 1,
+   "explanation": "Embaixo da cama.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Meine Katze schläft immer unter dem Bett.",
+    "translation": "Meu gato sempre dorme embaixo da cama."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w06-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich erinnere mich nicht genau.\nVon mir hat er ein Buch bekommen.\nÖffnet eure Augen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w06-a7-v1",
+   "term": "genau",
+   "translation": "exato",
+   "example": "Ich erinnere mich nicht genau.",
+   "exampleTranslation": "Eu não recordo com precisão."
+  },
+  {
+   "id": "de-w06-a7-v2",
+   "term": "bekommen",
+   "translation": "receber",
+   "example": "Von mir hat er ein Buch bekommen.",
+   "exampleTranslation": "De mim ele ganhou um livro."
+  },
+  {
+   "id": "de-w06-a7-v3",
+   "term": "Augen",
+   "translation": "olhos",
+   "example": "Öffnet eure Augen.",
+   "exampleTranslation": "Abram os olhos."
+  },
+  {
+   "id": "de-w06-a7-v4",
+   "term": "sagst",
+   "translation": "(você) diz",
+   "example": "Was sagst du da?",
+   "exampleTranslation": "O que é que você está dizendo?"
+  },
+  {
+   "id": "de-w06-a7-v5",
+   "term": "Chance",
+   "translation": "chance",
+   "example": "Es gibt keine Chance.",
+   "exampleTranslation": "Não há chances."
+  },
+  {
+   "id": "de-w06-a7-v6",
+   "term": "Probleme",
+   "translation": "problemas",
+   "example": "Es gibt keine Probleme.",
+   "exampleTranslation": "Não tem problema."
+  },
+  {
+   "id": "de-w06-a7-v7",
+   "term": "sitzen",
+   "translation": "estar sentado",
+   "example": "Kann ich hier sitzen?",
+   "exampleTranslation": "Posso me sentar aqui?"
+  },
+  {
+   "id": "de-w06-a7-v8",
+   "term": "großes",
+   "translation": "grande",
+   "example": "Es gibt da ein großes Problem.",
+   "exampleTranslation": "Há um grande problema."
+  },
+  {
+   "id": "de-w06-a7-v9",
+   "term": "Fotos",
+   "translation": "fotos",
+   "example": "Bitte machen Sie hier keine Fotos.",
+   "exampleTranslation": "Por favor, não tirem fotos aqui."
+  },
+  {
+   "id": "de-w06-a7-v10",
+   "term": "sauber",
+   "translation": "limpo",
+   "example": "Du musst dein Zimmer sauber machen.",
+   "exampleTranslation": "Você tem que limpar seu quarto."
+  },
+  {
+   "id": "de-w06-a7-x1",
+   "term": "der",
+   "translation": "o (palavra masculina)",
+   "example": "Der Bahnhof ist weit, aber es gibt einen Bus.",
+   "exampleTranslation": "A estação é longe, mas tem um ônibus."
+  }
+ ],
+ "sources": [
+  "557307",
+  "566221",
+  "359620",
+  "952423",
+  "769462",
+  "957477",
+  "804487",
+  "3386821",
+  "6084",
+  "483205"
+ ]
+}

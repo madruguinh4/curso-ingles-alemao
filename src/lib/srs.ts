@@ -3,9 +3,10 @@ import { createEmptyCard, fsrs, generatorParameters, Rating, type Card, type Gra
 import { db, type CardRow } from './db'
 
 // Revisão espaçada com FSRS (mesmo algoritmo do Anki moderno).
+// O vencimento varia um pouco (fuzz) para cartões da mesma aula não caírem juntos.
 // `review` é pura; as demais funções falam com o banco.
 
-const scheduler = fsrs(generatorParameters({ enable_fuzz: false }))
+const scheduler = fsrs(generatorParameters({ enable_fuzz: true }))
 
 export type Grade = 'again' | 'hard' | 'good' | 'easy'
 const RATING: Record<Grade, FsrsGrade> = { again: Rating.Again, hard: Rating.Hard, good: Rating.Good, easy: Rating.Easy }
@@ -28,11 +29,19 @@ export async function ensureCards(enrollmentId: number, vocabIds: string[]): Pro
   if (missing.length) await db.cards.bulkAdd(missing)
 }
 
+/** Palavras novas por dia: o resto espera, para a revisão não virar uma avalanche. */
+export const NEW_PER_DAY = 15
+
+/** Vencidos primeiro; depois os novos que ainda cabem no dia. */
 export async function dueCards(enrollmentId: number, now = new Date()): Promise<CardRow[]> {
-  return db.cards
+  const all = await db.cards
     .where('[enrollmentId+due]')
     .between([enrollmentId, Dexie.minKey], [enrollmentId, now], true, true)
     .toArray()
+  const start = new Date(now)
+  start.setHours(0, 0, 0, 0)
+  const startedToday = await db.reviews.where('enrollmentId').equals(enrollmentId).filter((r) => r.elapsedDays === null && r.at >= start.toISOString() && r.at <= now.toISOString()).count()
+  return [...all.filter((c) => c.reps > 0), ...all.filter((c) => c.reps === 0).slice(0, Math.max(0, NEW_PER_DAY - startedToday))]
 }
 
 export async function nextDue(enrollmentId: number): Promise<Date | null> {
@@ -42,6 +51,10 @@ export async function nextDue(enrollmentId: number): Promise<Date | null> {
 
 export async function gradeCard(card: CardRow, grade: Grade, now = new Date()): Promise<CardRow> {
   const next = review(card, grade, now)
-  await db.cards.put(next)
+  const last = card.last_review ? new Date(card.last_review) : null
+  await db.transaction('rw', db.cards, db.reviews, async () => {
+    await db.cards.put(next)
+    await db.reviews.add({ enrollmentId: card.enrollmentId, vocabId: card.vocabId, rating: RATING[grade], elapsedDays: last ? (now.getTime() - last.getTime()) / 86_400_000 : null, stability: next.stability, at: now.toISOString() })
+  })
   return next
 }

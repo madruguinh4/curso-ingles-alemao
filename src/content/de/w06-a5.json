@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w06-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "geradeaus",
+     "translation": "em frente"
+    },
+    {
+     "term": "das Hotel",
+     "translation": "hotel"
+    },
+    {
+     "term": "Engel",
+     "translation": "anjo"
+    },
+    {
+     "term": "zu",
+     "translation": "demais"
+    },
+    {
+     "term": "elf",
+     "translation": "onze"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -131,10 +160,6 @@
      "translation": "uma"
     },
     {
-     "term": "fährt",
-     "translation": "(ele) vai, parte"
-    },
-    {
      "term": "ab",
      "translation": "(parte de abfahren)"
     },
@@ -157,10 +182,6 @@
     {
      "term": "eine",
      "translation": "uma"
-    },
-    {
-     "term": "fährt",
-     "translation": "(ele) vai, parte"
     },
     {
      "term": "ab",
@@ -227,25 +248,26 @@
   },
   {
    "id": "de-w06-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “plataforma”?",
-   "options": [
-    "die Verspätung",
-    "das Gleis",
-    "müssen"
-   ],
-   "answer": 1,
    "explanation": "das Gleis = plataforma",
-   "why": [
-    "“die Verspätung” quer dizer “atraso”.",
-    "",
-    "“müssen” quer dizer “ter que”."
-   ],
    "example": {
     "text": "Der Zug fährt von Gleis zwei.",
     "translation": "O trem sai da plataforma dois."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "das Gleis",
+   "rate": 0.8,
+   "options": [
+    "atraso",
+    "plataforma",
+    "ter que"
+   ],
+   "answer": 1,
+   "why": [
+    "“atraso” se diz “die Verspätung”.",
+    "",
+    "“ter que” se diz “müssen”."
+   ]
   },
   {
    "id": "de-w06-a5-d",
@@ -343,6 +365,34 @@
    "translation": "fazer baldeação",
    "example": "Wir müssen umsteigen.",
    "exampleTranslation": "Temos que fazer baldeação."
+  },
+  {
+   "id": "de-w06-a5-y1",
+   "term": "eine",
+   "translation": "uma",
+   "example": "Eine Fahrkarte nach Berlin, bitte.",
+   "exampleTranslation": "Uma passagem para Berlim, por favor."
+  },
+  {
+   "id": "de-w06-a5-y2",
+   "term": "ab",
+   "translation": "(parte de abfahren)",
+   "example": "Wann fährt der Zug ab?",
+   "exampleTranslation": "Quando o trem parte?"
+  },
+  {
+   "id": "de-w06-a5-y3",
+   "term": "von",
+   "translation": "de",
+   "example": "Der Zug fährt von Gleis zwei.",
+   "exampleTranslation": "O trem sai da plataforma dois."
+  },
+  {
+   "id": "de-w06-a5-y4",
+   "term": "hier",
+   "translation": "aqui",
+   "example": "Hier ist meine Fahrkarte.",
+   "exampleTranslation": "Aqui está minha passagem."
   }
  ]
 }

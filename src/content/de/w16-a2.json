@@ -69,14 +69,19 @@
   },
   {
    "id": "de-w16-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Wenn ich Zeit würde haben",
-    "Wenn ich Zeit hätte"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Se eu tivesse tempo, viajaria.”",
+   "tokens": [
+    "Wenn",
+    "ich",
+    "Zeit",
+    "hätte",
+    "würde",
+    "ich",
+    "reisen"
    ],
-   "answer": 1,
+   "answer": "Wenn ich Zeit hätte würde ich reisen",
    "explanation": "Se eu tivesse = wenn ich… hätte.",
    "example": {
     "text": "Wenn ich Zeit hätte, würde ich reisen.",
@@ -151,16 +156,17 @@
   },
   {
    "id": "de-w16-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “An deiner Stelle würde ich warten.”?",
+   "explanation": "Ótimo para aconselhar.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "An deiner Stelle würde ich warten.",
+   "rate": 1.05,
    "options": [
     "Eu gostaria de viajar mais.",
     "No seu lugar, eu esperaria.",
     "Se eu tivesse tempo, viajaria."
    ],
    "answer": 1,
-   "explanation": "Ótimo para aconselhar.",
    "why": [
     "“Eu gostaria de viajar mais.” se diz “Ich würde gern mehr reisen.”.",
     "",
@@ -230,12 +236,13 @@
    }
   },
   {
-   "id": "de-w16-a2-t",
+   "id": "de-w16-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Se eu tivesse tempo, viajaria.",
-   "instruction": "Escreva em alemão. Use: hätte",
+   "prompt": "Wenn ich Zeit würde haben",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "Wenn ich Zeit hätte",
     "Wenn ich Zeit hätte, würde ich reisen."
    ],
    "explanation": "Se eu tivesse = wenn ich… hätte.",
@@ -246,6 +253,21 @@
    "more": {
     "text": "Ich hätte gern ein anderes Zimmer.",
     "translation": "Eu gostaria de outro quarto."
+   }
+  },
+  {
+   "id": "de-w16-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Se eu fosse rico, compraria um barco.",
+   "instruction": "Escreva em alemão. Use: wäre",
+   "answers": [
+    "Wenn ich reich wäre, würde ich ein Boot kaufen."
+   ],
+   "explanation": "Se eu fosse = wenn ich… wäre.",
+   "example": {
+    "text": "Wenn ich reich wäre, würde ich ein Boot kaufen.",
+    "translation": "Se eu fosse rico, compraria um barco."
    }
   },
   {

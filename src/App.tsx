@@ -14,6 +14,7 @@ import { Progress } from './screens/Progress'
 import { Library } from './screens/Library'
 import { Talk } from './screens/Talk'
 import { Finish } from './screens/Finish'
+import { SkipTest } from './screens/SkipTest'
 import { Settings } from './screens/Settings'
 import { More } from './screens/More'
 import { About } from './screens/About'
@@ -42,6 +43,7 @@ export default function App() {
         <Route path="/lesson/:enrollmentId/:lessonId" element={<LessonScreen />} />
         <Route path="/review/:enrollmentId?" element={<Review />} />
         <Route path="/assessment/:enrollmentId/:weekNumber" element={<Assessment />} />
+        <Route path="/skip/:enrollmentId/:target" element={<SkipTest />} />
         <Route path="/progress/:enrollmentId?" element={<Progress />} />
         <Route path="/library/:enrollmentId?" element={<Library />} />
         <Route path="/talk/:enrollmentId?" element={<Talk />} />

@@ -1,0 +1,420 @@
+{
+ "id": "en-w09-a8",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "partner",
+     "translation": "parceiro"
+    },
+    {
+     "term": "celebrate",
+     "translation": "comemorar"
+    },
+    {
+     "term": "character",
+     "translation": "personagem"
+    },
+    {
+     "term": "cow",
+     "translation": "vaca"
+    },
+    {
+     "term": "middle",
+     "translation": "meio"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "partner",
+     "translation": "parceiro"
+    },
+    {
+     "term": "celebrate",
+     "translation": "comemorar"
+    },
+    {
+     "term": "character",
+     "translation": "personagem"
+    },
+    {
+     "term": "cow",
+     "translation": "vaca"
+    },
+    {
+     "term": "middle",
+     "translation": "meio"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "event",
+     "translation": "evento"
+    },
+    {
+     "term": "potato",
+     "translation": "batata"
+    },
+    {
+     "term": "neighbor",
+     "translation": "vizinho"
+    },
+    {
+     "term": "social",
+     "translation": "social"
+    },
+    {
+     "term": "group",
+     "translation": "grupo"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "event",
+     "translation": "evento"
+    },
+    {
+     "term": "potato",
+     "translation": "batata"
+    },
+    {
+     "term": "neighbor",
+     "translation": "vizinho"
+    },
+    {
+     "term": "social",
+     "translation": "social"
+    },
+    {
+     "term": "group",
+     "translation": "grupo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w09-a8-s1",
+   "explanation": "partner = parceiro",
+   "example": {
+    "text": "I have a business partner.",
+    "translation": "Eu tenho um parceiro de negócios."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have a business partner.",
+   "rate": 0.95,
+   "options": [
+    "Como você celebrou o seu aniversário?",
+    "Por favor, escolha o seu personagem.",
+    "Eu tenho um parceiro de negócios."
+   ],
+   "answer": 2,
+   "why": [
+    "“Como você celebrou o seu aniversário?” se diz “How did you celebrate your birthday?”.",
+    "“Por favor, escolha o seu personagem.” se diz “Please choose your character.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a8-s2",
+   "explanation": "celebrate = comemorar",
+   "example": {
+    "text": "How did you celebrate your birthday?",
+    "translation": "Como você celebrou o seu aniversário?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Como você celebrou o seu aniversário?”",
+   "tokens": [
+    "How",
+    "did",
+    "you",
+    "celebrate",
+    "your",
+    "birthday"
+   ],
+   "answer": "How did you celebrate your birthday"
+  },
+  {
+   "id": "en-w09-a8-s3",
+   "explanation": "character = personagem",
+   "example": {
+    "text": "Please choose your character.",
+    "translation": "Por favor, escolha o seu personagem."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Please choose your ___. (Por favor, escolha o seu personagem.)",
+   "answers": [
+    "character"
+   ]
+  },
+  {
+   "id": "en-w09-a8-s4",
+   "explanation": "cow = vaca",
+   "example": {
+    "text": "This is my cow.",
+    "translation": "Esta é a minha vaca."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is my cow.",
+   "rate": 0.95,
+   "options": [
+    "Esta é a minha vaca.",
+    "Eu não tenho um nome do meio.",
+    "Este é um evento importante."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu não tenho um nome do meio.” se diz “I don't have a middle name.”.",
+    "“Este é um evento importante.” se diz “This is an important event.”."
+   ]
+  },
+  {
+   "id": "en-w09-a8-s5",
+   "explanation": "middle = meio",
+   "example": {
+    "text": "I don't have a middle name.",
+    "translation": "Eu não tenho um nome do meio."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não tenho um nome do meio.”",
+   "tokens": [
+    "I",
+    "don't",
+    "have",
+    "a",
+    "middle",
+    "name"
+   ],
+   "answer": "I don't have a middle name"
+  },
+  {
+   "id": "en-w09-a8-s6",
+   "explanation": "event = evento",
+   "example": {
+    "text": "This is an important event.",
+    "translation": "Este é um evento importante."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This is an important ___. (Este é um evento importante.)",
+   "answers": [
+    "event"
+   ]
+  },
+  {
+   "id": "en-w09-a8-s7",
+   "explanation": "potato = batata",
+   "example": {
+    "text": "I like potato salad.",
+    "translation": "Eu gosto de salada de batatas."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I like potato salad.",
+   "rate": 0.95,
+   "options": [
+    "Eu gosto de salada de batatas.",
+    "O meu vizinho é bacana.",
+    "Isso é um problema social?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O meu vizinho é bacana.” se diz “My neighbor is nice.”.",
+    "“Isso é um problema social?” se diz “Is it a social problem?”."
+   ]
+  },
+  {
+   "id": "en-w09-a8-s8",
+   "explanation": "neighbor = vizinho",
+   "example": {
+    "text": "My neighbor is nice.",
+    "translation": "O meu vizinho é bacana."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O meu vizinho é bacana.”",
+   "tokens": [
+    "My",
+    "neighbor",
+    "is",
+    "nice"
+   ],
+   "answer": "My neighbor is nice"
+  },
+  {
+   "id": "en-w09-a8-s9",
+   "explanation": "social = social",
+   "example": {
+    "text": "Is it a social problem?",
+    "translation": "Isso é um problema social?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Is it a ___ problem? (Isso é um problema social?)",
+   "answers": [
+    "social"
+   ]
+  },
+  {
+   "id": "en-w09-a8-s10",
+   "explanation": "group = grupo",
+   "example": {
+    "text": "I love this group.",
+    "translation": "Eu adoro este grupo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I love this group.",
+   "rate": 0.95,
+   "options": [
+    "Eu adoro este grupo.",
+    "Eu tenho um parceiro de negócios.",
+    "Como você celebrou o seu aniversário?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu tenho um parceiro de negócios.” se diz “I have a business partner.”.",
+    "“Como você celebrou o seu aniversário?” se diz “How did you celebrate your birthday?”."
+   ]
+  },
+  {
+   "id": "en-w09-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I have a business partner.",
+   "answers": [
+    "I have a business partner."
+   ],
+   "explanation": "Eu tenho um parceiro de negócios.",
+   "lang": "en",
+   "example": {
+    "text": "I have a business partner.",
+    "translation": "Eu tenho um parceiro de negócios."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w09-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I have a business partner.\nHow did you celebrate your birthday?\nPlease choose your character.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w09-a8-v1",
+   "term": "partner",
+   "translation": "parceiro",
+   "example": "I have a business partner.",
+   "exampleTranslation": "Eu tenho um parceiro de negócios."
+  },
+  {
+   "id": "en-w09-a8-v2",
+   "term": "celebrate",
+   "translation": "comemorar",
+   "example": "How did you celebrate your birthday?",
+   "exampleTranslation": "Como você celebrou o seu aniversário?"
+  },
+  {
+   "id": "en-w09-a8-v3",
+   "term": "character",
+   "translation": "personagem",
+   "example": "Please choose your character.",
+   "exampleTranslation": "Por favor, escolha o seu personagem."
+  },
+  {
+   "id": "en-w09-a8-v4",
+   "term": "cow",
+   "translation": "vaca",
+   "example": "This is my cow.",
+   "exampleTranslation": "Esta é a minha vaca."
+  },
+  {
+   "id": "en-w09-a8-v5",
+   "term": "middle",
+   "translation": "meio",
+   "example": "I don't have a middle name.",
+   "exampleTranslation": "Eu não tenho um nome do meio."
+  },
+  {
+   "id": "en-w09-a8-v6",
+   "term": "event",
+   "translation": "evento",
+   "example": "This is an important event.",
+   "exampleTranslation": "Este é um evento importante."
+  },
+  {
+   "id": "en-w09-a8-v7",
+   "term": "potato",
+   "translation": "batata",
+   "example": "I like potato salad.",
+   "exampleTranslation": "Eu gosto de salada de batatas."
+  },
+  {
+   "id": "en-w09-a8-v8",
+   "term": "neighbor",
+   "translation": "vizinho",
+   "example": "My neighbor is nice.",
+   "exampleTranslation": "O meu vizinho é bacana."
+  },
+  {
+   "id": "en-w09-a8-v9",
+   "term": "social",
+   "translation": "social",
+   "example": "Is it a social problem?",
+   "exampleTranslation": "Isso é um problema social?"
+  },
+  {
+   "id": "en-w09-a8-v10",
+   "term": "group",
+   "translation": "grupo",
+   "example": "I love this group.",
+   "exampleTranslation": "Eu adoro este grupo."
+  }
+ ],
+ "sources": [
+  "2358671",
+  "276751",
+  "5172607",
+  "2626687",
+  "2891379",
+  "55578",
+  "1721095",
+  "4132623",
+  "3214500",
+  "5157789"
+ ]
+}

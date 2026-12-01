@@ -28,6 +28,35 @@
    }
   },
   {
+   "id": "de-w17-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gestohlen",
+     "translation": "roubado"
+    },
+    {
+     "term": "gesperrt",
+     "translation": "interditado"
+    },
+    {
+     "term": "Europa",
+     "translation": "Europa"
+    },
+    {
+     "term": "Stelle",
+     "translation": "vaga, emprego"
+    },
+    {
+     "term": "sparen",
+     "translation": "economizar"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -335,25 +364,26 @@
   },
   {
    "id": "de-w17-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “separar”?",
-   "options": [
-    "geraucht",
-    "trennen",
-    "heute"
-   ],
-   "answer": 1,
    "explanation": "trennen = separar",
-   "why": [
-    "“geraucht” quer dizer “fumado”.",
-    "",
-    "“heute” quer dizer “hoje”."
-   ],
    "example": {
     "text": "Der Müll muss getrennt werden.",
     "translation": "O lixo tem que ser separado."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "trennen",
+   "rate": 1.05,
+   "options": [
+    "fumado",
+    "separar",
+    "hoje"
+   ],
+   "answer": 1,
+   "why": [
+    "“fumado” se diz “geraucht”.",
+    "",
+    "“hoje” se diz “heute”."
+   ]
   },
   {
    "id": "de-w17-a5-d",
@@ -428,6 +458,27 @@
    "translation": "fumado",
    "example": "Hier darf nicht geraucht werden.",
    "exampleTranslation": "Aqui não é permitido fumar."
+  },
+  {
+   "id": "de-w17-a5-y1",
+   "term": "online",
+   "translation": "online",
+   "example": "Die Karten können online gekauft werden.",
+   "exampleTranslation": "Os ingressos podem ser comprados online."
+  },
+  {
+   "id": "de-w17-a5-y2",
+   "term": "lasse",
+   "translation": "(eu) mando, deixo",
+   "example": "Ich lasse mein Auto reparieren.",
+   "exampleTranslation": "Mando consertar meu carro."
+  },
+  {
+   "id": "de-w17-a5-y3",
+   "term": "getrennt",
+   "translation": "separado",
+   "example": "Der Müll muss getrennt werden.",
+   "exampleTranslation": "O lixo tem que ser separado."
   },
   {
    "id": "de-w17-a5-x1",

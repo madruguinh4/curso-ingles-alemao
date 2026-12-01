@@ -28,6 +28,35 @@
    }
   },
   {
+   "id": "en-w17-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "stolen",
+     "translation": "roubado"
+    },
+    {
+     "term": "closed",
+     "translation": "fechado"
+    },
+    {
+     "term": "Mix",
+     "translation": "misturar"
+    },
+    {
+     "term": "known",
+     "translation": "sabido"
+    },
+    {
+     "term": "passengers",
+     "translation": "passageiros"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -95,10 +124,6 @@
     {
      "term": "tickets",
      "translation": "passagens, ingressos"
-    },
-    {
-     "term": "repaired",
-     "translation": "consertado"
     }
    ]
   },
@@ -123,10 +148,6 @@
     {
      "term": "tickets",
      "translation": "passagens, ingressos"
-    },
-    {
-     "term": "repaired",
-     "translation": "consertado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -139,8 +160,8 @@
    "type": "words",
    "items": [
     {
-     "term": "first",
-     "translation": "primeiro"
+     "term": "repaired",
+     "translation": "consertado"
     },
     {
      "term": "collected",
@@ -163,8 +184,8 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "first",
-     "translation": "primeiro"
+     "term": "repaired",
+     "translation": "consertado"
     },
     {
      "term": "collected",
@@ -179,7 +200,11 @@
      "translation": "seco"
     }
    ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "It needs to be repaired.",
+    "translation": "Isso precisa ser consertado."
+   }
   },
   {
    "type": "words",
@@ -191,10 +216,6 @@
     {
      "term": "drunk",
      "translation": "bebido"
-    },
-    {
-     "term": "toy",
-     "translation": "brinquedo"
     },
     {
      "term": "kind",
@@ -219,10 +240,6 @@
     {
      "term": "drunk",
      "translation": "bebido"
-    },
-    {
-     "term": "toy",
-     "translation": "brinquedo"
     },
     {
      "term": "kind",
@@ -335,25 +352,26 @@
   },
   {
    "id": "en-w17-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “consertar”?",
-   "options": [
-    "needs to be",
-    "repair",
-    "online"
-   ],
-   "answer": 1,
    "explanation": "repair = consertar",
-   "why": [
-    "“needs to be” quer dizer “precisa ser”.",
-    "",
-    "“online” quer dizer “pela internet”."
-   ],
    "example": {
     "text": "It needs to be repaired.",
     "translation": "Isso precisa ser consertado."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "repair",
+   "rate": 1.05,
+   "options": [
+    "precisa ser",
+    "consertar",
+    "pela internet"
+   ],
+   "answer": 1,
+   "why": [
+    "“precisa ser” se diz “needs to be”.",
+    "",
+    "“pela internet” se diz “online”."
+   ]
   },
   {
    "id": "en-w17-a5-d",
@@ -427,56 +445,70 @@
    "exampleTranslation": "Isso precisa ser consertado."
   },
   {
-   "id": "en-w17-a5-x1",
-   "term": "toy",
-   "translation": "brinquedo",
-   "example": "Then it is melted and formed into large blocks, which can be put together like a toy.",
-   "exampleTranslation": "Depois é derretido e moldado em grandes blocos, que podem ser montados como um brinquedo."
+   "id": "en-w17-a5-y1",
+   "term": "must",
+   "translation": "dever, ter que",
+   "example": "It must be finished today.",
+   "exampleTranslation": "Isto precisa ser terminado hoje."
   },
   {
-   "id": "en-w17-a5-x2",
+   "id": "en-w17-a5-y2",
+   "term": "tickets",
+   "translation": "passagens, ingressos",
+   "example": "Tickets can be bought online.",
+   "exampleTranslation": "As passagens podem ser compradas pela internet."
+  },
+  {
+   "id": "en-w17-a5-y3",
+   "term": "repaired",
+   "translation": "consertado",
+   "example": "It needs to be repaired.",
+   "exampleTranslation": "Isso precisa ser consertado."
+  },
+  {
+   "id": "en-w17-a5-x1",
    "term": "kind",
    "translation": "tipo",
    "example": "The first road of this kind was opened in 2018 and it was built in a few days.",
    "exampleTranslation": "A primeira via desse tipo foi aberta em 2018 e foi construída em poucos dias."
   },
   {
-   "id": "en-w17-a5-x3",
+   "id": "en-w17-a5-x2",
    "term": "opened",
    "translation": "aberto",
    "example": "The first road of this kind was opened in 2018 and it was built in a few days.",
    "exampleTranslation": "A primeira via desse tipo foi aberta em 2018 e foi construída em poucos dias."
   },
   {
-   "id": "en-w17-a5-x4",
+   "id": "en-w17-a5-x3",
    "term": "few",
    "translation": "poucos",
    "example": "The first road of this kind was opened in 2018 and it was built in a few days.",
    "exampleTranslation": "A primeira via desse tipo foi aberta em 2018 e foi construída em poucos dias."
   },
   {
-   "id": "en-w17-a5-x5",
+   "id": "en-w17-a5-x4",
    "term": "block",
    "translation": "bloco",
    "example": "If a block is damaged, only that piece has to be replaced.",
    "exampleTranslation": "Se um bloco é danificado, só aquela peça precisa ser trocada."
   },
   {
-   "id": "en-w17-a5-x6",
+   "id": "en-w17-a5-x5",
    "term": "damaged",
    "translation": "danificado",
    "example": "If a block is damaged, only that piece has to be replaced.",
    "exampleTranslation": "Se um bloco é danificado, só aquela peça precisa ser trocada."
   },
   {
-   "id": "en-w17-a5-x7",
+   "id": "en-w17-a5-x6",
    "term": "piece",
    "translation": "peça",
    "example": "If a block is damaged, only that piece has to be replaced.",
    "exampleTranslation": "Se um bloco é danificado, só aquela peça precisa ser trocada."
   },
   {
-   "id": "en-w17-a5-x8",
+   "id": "en-w17-a5-x7",
    "term": "replaced",
    "translation": "trocado, substituído",
    "example": "If a block is damaged, only that piece has to be replaced.",

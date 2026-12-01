@@ -67,14 +67,17 @@
   },
   {
    "id": "en-w17-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "can be buy",
-    "can be bought"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “As passagens podem ser compradas pela internet.”",
+   "tokens": [
+    "Tickets",
+    "can",
+    "be",
+    "bought",
+    "online"
    ],
-   "answer": 1,
+   "answer": "Tickets can be bought online",
    "explanation": "Can be bought = pode ser comprado.",
    "example": {
     "text": "Tickets can be bought online.",
@@ -150,16 +153,17 @@
   },
   {
    "id": "en-w17-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “It needs to be repaired.”?",
+   "explanation": "Needs to be = precisa ser.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "It needs to be repaired.",
+   "rate": 1.05,
    "options": [
     "Isto precisa ser terminado hoje.",
     "Isso precisa ser consertado.",
     "As passagens podem ser compradas pela internet."
    ],
    "answer": 1,
-   "explanation": "Needs to be = precisa ser.",
    "why": [
     "“Isto precisa ser terminado hoje.” se diz “It must be finished today.”.",
     "",
@@ -217,12 +221,13 @@
    }
   },
   {
-   "id": "en-w17-a6-t",
+   "id": "en-w17-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "As passagens podem ser compradas pela internet.",
-   "instruction": "Escreva em inglês. Use: bought",
+   "prompt": "can be buy",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "can be bought",
     "Tickets can be bought online."
    ],
    "explanation": "Can be bought = pode ser comprado.",
@@ -233,6 +238,25 @@
    "more": {
     "text": "I shouldn't have bought it.",
     "translation": "Eu não deveria ter comprado."
+   }
+  },
+  {
+   "id": "en-w17-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Você vai receber na sexta.",
+   "instruction": "Escreva em inglês. Use: paid",
+   "answers": [
+    "You will be paid on Friday."
+   ],
+   "explanation": "Literalmente: você será pago.",
+   "example": {
+    "text": "You will be paid on Friday.",
+    "translation": "Você vai receber na sexta."
+   },
+   "more": {
+    "text": "She has already paid.",
+    "translation": "Ela já pagou."
    }
   },
   {

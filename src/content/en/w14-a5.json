@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "en-w14-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "coat",
+     "translation": "casaco"
+    },
+    {
+     "term": "put",
+     "translation": "pôr"
+    },
+    {
+     "term": "success",
+     "translation": "sucesso"
+    },
+    {
+     "term": "maybe",
+     "translation": "talvez"
+    },
+    {
+     "term": "already",
+     "translation": "já"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -283,25 +312,26 @@
   },
   {
    "id": "en-w14-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “usar”?",
-   "options": [
-    "use",
-    "bottle",
-    "woman"
-   ],
-   "answer": 0,
    "explanation": "use = usar",
-   "why": [
-    "",
-    "“bottle” quer dizer “garrafa”.",
-    "“woman” quer dizer “mulher”."
-   ],
    "example": {
     "text": "It's a thing you use to open bottles.",
     "translation": "É uma coisa que se usa para abrir garrafas."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "use",
+   "rate": 0.95,
+   "options": [
+    "usar",
+    "garrafa",
+    "mulher"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“garrafa” se diz “bottle”.",
+    "“mulher” se diz “woman”."
+   ]
   },
   {
    "id": "en-w14-a5-d",
@@ -371,6 +401,48 @@
    "id": "en-w14-a5-v6",
    "term": "bottle",
    "translation": "garrafa",
+   "example": "It's a thing you use to open bottles.",
+   "exampleTranslation": "É uma coisa que se usa para abrir garrafas."
+  },
+  {
+   "id": "en-w14-a5-y1",
+   "term": "who",
+   "translation": "quem, que",
+   "example": "She's the woman who lives next door.",
+   "exampleTranslation": "Ela é a mulher que mora ao lado."
+  },
+  {
+   "id": "en-w14-a5-y2",
+   "term": "that's",
+   "translation": "isso é",
+   "example": "That's the school where I studied.",
+   "exampleTranslation": "Essa é a escola onde estudei."
+  },
+  {
+   "id": "en-w14-a5-y3",
+   "term": "studied",
+   "translation": "estudou",
+   "example": "That's the school where I studied.",
+   "exampleTranslation": "Essa é a escola onde estudei."
+  },
+  {
+   "id": "en-w14-a5-y4",
+   "term": "saw",
+   "translation": "viu",
+   "example": "The film we saw was great.",
+   "exampleTranslation": "O filme que vimos foi ótimo."
+  },
+  {
+   "id": "en-w14-a5-y5",
+   "term": "thing",
+   "translation": "coisa",
+   "example": "It's a thing you use to open bottles.",
+   "exampleTranslation": "É uma coisa que se usa para abrir garrafas."
+  },
+  {
+   "id": "en-w14-a5-y6",
+   "term": "bottles",
+   "translation": "garrafas",
    "example": "It's a thing you use to open bottles.",
    "exampleTranslation": "É uma coisa que se usa para abrir garrafas."
   },

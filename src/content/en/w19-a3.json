@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "en-w19-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "agree",
+     "translation": "concordar"
+    },
+    {
+     "term": "price",
+     "translation": "preço"
+    },
+    {
+     "term": "blonde",
+     "translation": "loiro"
+    },
+    {
+     "term": "asked",
+     "translation": "perguntou"
+    },
+    {
+     "term": "millions",
+     "translation": "milhões"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -217,25 +246,26 @@
   },
   {
    "id": "en-w19-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “tranquilo, silencioso”?",
-   "options": [
-    "full",
-    "although",
-    "quiet"
-   ],
-   "answer": 2,
    "explanation": "quiet = tranquilo, silencioso",
-   "why": [
-    "“full” quer dizer “cheio”.",
-    "“although” quer dizer “embora”.",
-    ""
-   ],
    "example": {
     "text": "I like it because it's quiet.",
     "translation": "Gosto porque é tranquilo."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "quiet",
+   "rate": 1.05,
+   "options": [
+    "cheio",
+    "embora",
+    "tranquilo, silencioso"
+   ],
+   "answer": 2,
+   "why": [
+    "“cheio” se diz “full”.",
+    "“embora” se diz “although”.",
+    ""
+   ]
   },
   {
    "id": "en-w19-a3-d",
@@ -307,6 +337,13 @@
    "translation": "cheio",
    "example": "It was full, so we left.",
    "exampleTranslation": "Estava cheio, então saímos."
+  },
+  {
+   "id": "en-w19-a3-y1",
+   "term": "bit",
+   "translation": "(a bit) um pouco",
+   "example": "Yes, although it's a bit small.",
+   "exampleTranslation": "Sim, embora seja um pouco pequeno."
   },
   {
    "id": "en-w19-a3-x1",

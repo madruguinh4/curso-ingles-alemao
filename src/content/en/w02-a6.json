@@ -66,14 +66,18 @@
   },
   {
    "id": "en-w02-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "My number",
-    "Mine number"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu número é cinco, dois, nove.”",
+   "tokens": [
+    "My",
+    "number",
+    "is",
+    "five",
+    "two",
+    "nine"
    ],
-   "answer": 0,
+   "answer": "My number is five two nine",
    "explanation": "My = meu, minha.",
    "example": {
     "text": "My number is five, two, nine.",
@@ -149,16 +153,17 @@
   },
   {
    "id": "en-w02-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Please call me tomorrow.”?",
+   "explanation": "Please = por favor.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Please call me tomorrow.",
+   "rate": 0.8,
    "options": [
     "Qual é o número do seu telefone?",
     "Por favor, me ligue amanhã.",
     "Meu número é cinco, dois, nove."
    ],
    "answer": 1,
-   "explanation": "Please = por favor.",
    "why": [
     "“Qual é o número do seu telefone?” se diz “What's your phone number?”.",
     "",
@@ -224,13 +229,13 @@
    }
   },
   {
-   "id": "en-w02-a6-t",
+   "id": "en-w02-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Meu número é cinco, dois, nove.",
-   "instruction": "Escreva em inglês. Use: My",
+   "prompt": "Mine number",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
-    "My number is five, two, nine."
+    "My number"
    ],
    "explanation": "My = meu, minha.",
    "example": {
@@ -240,6 +245,26 @@
    "more": {
     "text": "My brother is eighteen.",
     "translation": "Meu irmão tem dezoito anos."
+   }
+  },
+  {
+   "id": "en-w02-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Qual é o seu endereço de e-mail?",
+   "instruction": "Escreva em inglês. Use: your",
+   "answers": [
+    "What's your email address?",
+    "What is your email address?"
+   ],
+   "explanation": "Your = seu, sua.",
+   "example": {
+    "text": "What's your email address?",
+    "translation": "Qual é o seu endereço de e-mail?"
+   },
+   "more": {
+    "text": "What's your phone number?",
+    "translation": "Qual é o número do seu telefone?"
    }
   },
   {

@@ -67,14 +67,18 @@
   },
   {
    "id": "en-w11-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "We're flying to Rome",
-    "We flying to Rome"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vamos voar para Roma na segunda.”",
+   "tokens": [
+    "We're",
+    "flying",
+    "to",
+    "Rome",
+    "on",
+    "Monday"
    ],
-   "answer": 0,
+   "answer": "We're flying to Rome on Monday",
    "explanation": "Vale para o futuro quando tem data.",
    "example": {
     "text": "We're flying to Rome on Monday.",
@@ -146,16 +150,17 @@
   },
   {
    "id": "en-w11-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Let's meet outside the cinema.”?",
+   "explanation": "Outside = do lado de fora.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Let's meet outside the cinema.",
+   "rate": 0.95,
    "options": [
     "Vou encontrar a Ana às seis.",
     "Vamos voar para Roma na segunda.",
     "Vamos nos encontrar em frente ao cinema."
    ],
    "answer": 2,
-   "explanation": "Outside = do lado de fora.",
    "why": [
     "“Vou encontrar a Ana às seis.” se diz “I'm meeting Ana at six.”.",
     "“Vamos voar para Roma na segunda.” se diz “We're flying to Rome on Monday.”.",
@@ -217,12 +222,14 @@
    }
   },
   {
-   "id": "en-w11-a4-t",
+   "id": "en-w11-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Vamos voar para Roma na segunda.",
-   "instruction": "Escreva em inglês. Use: flying",
+   "prompt": "We flying to Rome",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "We're flying to Rome",
+    "We are flying to Rome",
     "We're flying to Rome on Monday.",
     "We are flying to Rome on Monday."
    ],
@@ -230,6 +237,21 @@
    "example": {
     "text": "We're flying to Rome on Monday.",
     "translation": "Vamos voar para Roma na segunda."
+   }
+  },
+  {
+   "id": "en-w11-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Você vai fazer alguma coisa hoje à noite?",
+   "instruction": "Escreva em inglês. Use: anything",
+   "answers": [
+    "Are you doing anything tonight?"
+   ],
+   "explanation": "Em pergunta, anything.",
+   "example": {
+    "text": "Are you doing anything tonight?",
+    "translation": "Você vai fazer alguma coisa hoje à noite?"
    }
   },
   {

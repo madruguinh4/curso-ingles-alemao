@@ -1,0 +1,238 @@
+{
+ "id": "de-w16-a7",
+ "weekId": "de-w16",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "gewesen",
+     "translation": "sido, estado"
+    },
+    {
+     "term": "Ziel",
+     "translation": "objetivo"
+    },
+    {
+     "term": "Taxi",
+     "translation": "táxi"
+    },
+    {
+     "term": "Bein",
+     "translation": "perna"
+    },
+    {
+     "term": "bisher",
+     "translation": "até agora"
+    }
+   ]
+  },
+  {
+   "id": "de-w16-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gewesen",
+     "translation": "sido, estado"
+    },
+    {
+     "term": "Ziel",
+     "translation": "objetivo"
+    },
+    {
+     "term": "Taxi",
+     "translation": "táxi"
+    },
+    {
+     "term": "Bein",
+     "translation": "perna"
+    },
+    {
+     "term": "bisher",
+     "translation": "até agora"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w16-a7-s1",
+   "explanation": "gewesen = sido, estado",
+   "example": {
+    "text": "Ich wäre gern neben dir gewesen.",
+    "translation": "Eu gostaria de ter estado ao seu lado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich wäre gern neben dir gewesen.",
+   "rate": 1.05,
+   "options": [
+    "Só quem sabe qual é o seu objetivo encontra o caminho.",
+    "Tom provavelmente pegou um táxi.",
+    "Eu gostaria de ter estado ao seu lado."
+   ],
+   "answer": 2,
+   "why": [
+    "“Só quem sabe qual é o seu objetivo encontra o caminho.” se diz “Nur wer sein Ziel kennt, findet den Weg.”.",
+    "“Tom provavelmente pegou um táxi.” se diz “Tom hat wahrscheinlich ein Taxi genommen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w16-a7-s2",
+   "explanation": "Ziel = objetivo",
+   "example": {
+    "text": "Nur wer sein Ziel kennt, findet den Weg.",
+    "translation": "Só quem sabe qual é o seu objetivo encontra o caminho."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Só quem sabe qual é o seu objetivo encontra o caminho.”",
+   "tokens": [
+    "Nur",
+    "wer",
+    "sein",
+    "Ziel",
+    "kennt",
+    "findet",
+    "den",
+    "Weg"
+   ],
+   "answer": "Nur wer sein Ziel kennt findet den Weg"
+  },
+  {
+   "id": "de-w16-a7-s3",
+   "explanation": "Taxi = táxi",
+   "example": {
+    "text": "Tom hat wahrscheinlich ein Taxi genommen.",
+    "translation": "Tom provavelmente pegou um táxi."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom hat wahrscheinlich ein ___ genommen. (Tom provavelmente pegou um táxi.)",
+   "answers": [
+    "Taxi"
+   ]
+  },
+  {
+   "id": "de-w16-a7-s4",
+   "explanation": "Bein = perna",
+   "example": {
+    "text": "Er hat nur ein Bein.",
+    "translation": "Ele só tem uma perna."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er hat nur ein Bein.",
+   "rate": 1.05,
+   "options": [
+    "Você nunca me disse isso antes.",
+    "Eu gostaria de ter estado ao seu lado.",
+    "Ele só tem uma perna."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você nunca me disse isso antes.” se diz “Du hast es mir bisher noch nie gesagt.”.",
+    "“Eu gostaria de ter estado ao seu lado.” se diz “Ich wäre gern neben dir gewesen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w16-a7-s5",
+   "explanation": "bisher = até agora",
+   "example": {
+    "text": "Du hast es mir bisher noch nie gesagt.",
+    "translation": "Você nunca me disse isso antes."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você nunca me disse isso antes.”",
+   "tokens": [
+    "Du",
+    "hast",
+    "es",
+    "mir",
+    "bisher",
+    "noch",
+    "nie",
+    "gesagt"
+   ],
+   "answer": "Du hast es mir bisher noch nie gesagt"
+  },
+  {
+   "id": "de-w16-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich wäre gern neben dir gewesen.",
+   "answers": [
+    "Ich wäre gern neben dir gewesen."
+   ],
+   "explanation": "Eu gostaria de ter estado ao seu lado.",
+   "lang": "de",
+   "example": {
+    "text": "Ich wäre gern neben dir gewesen.",
+    "translation": "Eu gostaria de ter estado ao seu lado."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w16-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich wäre gern neben dir gewesen.\nNur wer sein Ziel kennt, findet den Weg.\nTom hat wahrscheinlich ein Taxi genommen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w16-a7-v1",
+   "term": "gewesen",
+   "translation": "sido, estado",
+   "example": "Ich wäre gern neben dir gewesen.",
+   "exampleTranslation": "Eu gostaria de ter estado ao seu lado."
+  },
+  {
+   "id": "de-w16-a7-v2",
+   "term": "Ziel",
+   "translation": "objetivo",
+   "example": "Nur wer sein Ziel kennt, findet den Weg.",
+   "exampleTranslation": "Só quem sabe qual é o seu objetivo encontra o caminho."
+  },
+  {
+   "id": "de-w16-a7-v3",
+   "term": "Taxi",
+   "translation": "táxi",
+   "example": "Tom hat wahrscheinlich ein Taxi genommen.",
+   "exampleTranslation": "Tom provavelmente pegou um táxi."
+  },
+  {
+   "id": "de-w16-a7-v4",
+   "term": "Bein",
+   "translation": "perna",
+   "example": "Er hat nur ein Bein.",
+   "exampleTranslation": "Ele só tem uma perna."
+  },
+  {
+   "id": "de-w16-a7-v5",
+   "term": "bisher",
+   "translation": "até agora",
+   "example": "Du hast es mir bisher noch nie gesagt.",
+   "exampleTranslation": "Você nunca me disse isso antes."
+  }
+ ],
+ "sources": [
+  "14032121",
+  "2298315",
+  "12910260",
+  "8859586",
+  "6171442"
+ ]
+}

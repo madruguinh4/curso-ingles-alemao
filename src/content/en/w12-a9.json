@@ -1,0 +1,419 @@
+{
+ "id": "en-w12-a9",
+ "weekId": "en-w12",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "return",
+     "translation": "voltar"
+    },
+    {
+     "term": "usual",
+     "translation": "habitual"
+    },
+    {
+     "term": "Perhaps",
+     "translation": "talvez"
+    },
+    {
+     "term": "appreciate",
+     "translation": "apreciar"
+    },
+    {
+     "term": "scissors",
+     "translation": "tesoura"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "return",
+     "translation": "voltar"
+    },
+    {
+     "term": "usual",
+     "translation": "habitual"
+    },
+    {
+     "term": "Perhaps",
+     "translation": "talvez"
+    },
+    {
+     "term": "appreciate",
+     "translation": "apreciar"
+    },
+    {
+     "term": "scissors",
+     "translation": "tesoura"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "sleepy",
+     "translation": "com sono"
+    },
+    {
+     "term": "beginning",
+     "translation": "começo"
+    },
+    {
+     "term": "thirsty",
+     "translation": "com sede"
+    },
+    {
+     "term": "sound",
+     "translation": "som"
+    },
+    {
+     "term": "view",
+     "translation": "vista"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "sleepy",
+     "translation": "com sono"
+    },
+    {
+     "term": "beginning",
+     "translation": "começo"
+    },
+    {
+     "term": "thirsty",
+     "translation": "com sede"
+    },
+    {
+     "term": "sound",
+     "translation": "som"
+    },
+    {
+     "term": "view",
+     "translation": "vista"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w12-a9-s1",
+   "explanation": "return = voltar",
+   "example": {
+    "text": "Please return to your seat.",
+    "translation": "Por favor, volte ao seu lugar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Please return to your seat.",
+   "rate": 0.95,
+   "options": [
+    "Você estava certo, como sempre.",
+    "Talvez ela não se lembre do meu aniversário.",
+    "Por favor, volte ao seu lugar."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você estava certo, como sempre.” se diz “You were right as usual.”.",
+    "“Talvez ela não se lembre do meu aniversário.” se diz “Perhaps she doesn't remember my birthday.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w12-a9-s2",
+   "explanation": "usual = habitual",
+   "example": {
+    "text": "You were right as usual.",
+    "translation": "Você estava certo, como sempre."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você estava certo, como sempre.”",
+   "tokens": [
+    "You",
+    "were",
+    "right",
+    "as",
+    "usual"
+   ],
+   "answer": "You were right as usual"
+  },
+  {
+   "id": "en-w12-a9-s3",
+   "explanation": "Perhaps = talvez",
+   "example": {
+    "text": "Perhaps she doesn't remember my birthday.",
+    "translation": "Talvez ela não se lembre do meu aniversário."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ she doesn't remember my birthday. (Talvez ela não se lembre do meu aniversário.)",
+   "answers": [
+    "Perhaps"
+   ]
+  },
+  {
+   "id": "en-w12-a9-s4",
+   "explanation": "appreciate = apreciar",
+   "example": {
+    "text": "I appreciate you coming here.",
+    "translation": "Muito obrigado por ter vindo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I appreciate you coming here.",
+   "rate": 0.95,
+   "options": [
+    "Posso pegar sua tesoura emprestada?",
+    "Estou muito sonolento para dirigir.",
+    "Muito obrigado por ter vindo."
+   ],
+   "answer": 2,
+   "why": [
+    "“Posso pegar sua tesoura emprestada?” se diz “Can I borrow your scissors?”.",
+    "“Estou muito sonolento para dirigir.” se diz “I'm too sleepy to drive.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w12-a9-s5",
+   "explanation": "scissors = tesoura",
+   "example": {
+    "text": "Can I borrow your scissors?",
+    "translation": "Posso pegar sua tesoura emprestada?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Posso pegar sua tesoura emprestada?”",
+   "tokens": [
+    "Can",
+    "I",
+    "borrow",
+    "your",
+    "scissors"
+   ],
+   "answer": "Can I borrow your scissors"
+  },
+  {
+   "id": "en-w12-a9-s6",
+   "explanation": "sleepy = com sono",
+   "example": {
+    "text": "I'm too sleepy to drive.",
+    "translation": "Estou muito sonolento para dirigir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm too ___ to drive. (Estou muito sonolento para dirigir.)",
+   "answers": [
+    "sleepy"
+   ]
+  },
+  {
+   "id": "en-w12-a9-s7",
+   "explanation": "beginning = começo",
+   "example": {
+    "text": "My work is just beginning.",
+    "translation": "Meu trabalho está só começando."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My work is just beginning.",
+   "rate": 0.95,
+   "options": [
+    "Meu trabalho está só começando.",
+    "Estava com fome e sede.",
+    "Você não parece muito surpreso."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Estava com fome e sede.” se diz “I was hungry and thirsty.”.",
+    "“Você não parece muito surpreso.” se diz “You don't sound very surprised.”."
+   ]
+  },
+  {
+   "id": "en-w12-a9-s8",
+   "explanation": "thirsty = com sede",
+   "example": {
+    "text": "I was hungry and thirsty.",
+    "translation": "Estava com fome e sede."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estava com fome e sede.”",
+   "tokens": [
+    "I",
+    "was",
+    "hungry",
+    "and",
+    "thirsty"
+   ],
+   "answer": "I was hungry and thirsty"
+  },
+  {
+   "id": "en-w12-a9-s9",
+   "explanation": "sound = som",
+   "example": {
+    "text": "You don't sound very surprised.",
+    "translation": "Você não parece muito surpreso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You don't ___ very surprised. (Você não parece muito surpreso.)",
+   "answers": [
+    "sound"
+   ]
+  },
+  {
+   "id": "en-w12-a9-s10",
+   "explanation": "view = vista",
+   "example": {
+    "text": "A wonderful view, isn't it?",
+    "translation": "Uma vista incrível, não é?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "A wonderful view, isn't it?",
+   "rate": 0.95,
+   "options": [
+    "Por favor, volte ao seu lugar.",
+    "Uma vista incrível, não é?",
+    "Você estava certo, como sempre."
+   ],
+   "answer": 1,
+   "why": [
+    "“Por favor, volte ao seu lugar.” se diz “Please return to your seat.”.",
+    "",
+    "“Você estava certo, como sempre.” se diz “You were right as usual.”."
+   ]
+  },
+  {
+   "id": "en-w12-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Please return to your seat.",
+   "answers": [
+    "Please return to your seat."
+   ],
+   "explanation": "Por favor, volte ao seu lugar.",
+   "lang": "en",
+   "example": {
+    "text": "Please return to your seat.",
+    "translation": "Por favor, volte ao seu lugar."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w12-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Please return to your seat.\nYou were right as usual.\nPerhaps she doesn't remember my birthday.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w12-a9-v1",
+   "term": "return",
+   "translation": "voltar",
+   "example": "Please return to your seat.",
+   "exampleTranslation": "Por favor, volte ao seu lugar."
+  },
+  {
+   "id": "en-w12-a9-v2",
+   "term": "usual",
+   "translation": "habitual",
+   "example": "You were right as usual.",
+   "exampleTranslation": "Você estava certo, como sempre."
+  },
+  {
+   "id": "en-w12-a9-v3",
+   "term": "Perhaps",
+   "translation": "talvez",
+   "example": "Perhaps she doesn't remember my birthday.",
+   "exampleTranslation": "Talvez ela não se lembre do meu aniversário."
+  },
+  {
+   "id": "en-w12-a9-v4",
+   "term": "appreciate",
+   "translation": "apreciar",
+   "example": "I appreciate you coming here.",
+   "exampleTranslation": "Muito obrigado por ter vindo."
+  },
+  {
+   "id": "en-w12-a9-v5",
+   "term": "scissors",
+   "translation": "tesoura",
+   "example": "Can I borrow your scissors?",
+   "exampleTranslation": "Posso pegar sua tesoura emprestada?"
+  },
+  {
+   "id": "en-w12-a9-v6",
+   "term": "sleepy",
+   "translation": "com sono",
+   "example": "I'm too sleepy to drive.",
+   "exampleTranslation": "Estou muito sonolento para dirigir."
+  },
+  {
+   "id": "en-w12-a9-v7",
+   "term": "beginning",
+   "translation": "começo",
+   "example": "My work is just beginning.",
+   "exampleTranslation": "Meu trabalho está só começando."
+  },
+  {
+   "id": "en-w12-a9-v8",
+   "term": "thirsty",
+   "translation": "com sede",
+   "example": "I was hungry and thirsty.",
+   "exampleTranslation": "Estava com fome e sede."
+  },
+  {
+   "id": "en-w12-a9-v9",
+   "term": "sound",
+   "translation": "som",
+   "example": "You don't sound very surprised.",
+   "exampleTranslation": "Você não parece muito surpreso."
+  },
+  {
+   "id": "en-w12-a9-v10",
+   "term": "view",
+   "translation": "vista",
+   "example": "A wonderful view, isn't it?",
+   "exampleTranslation": "Uma vista incrível, não é?"
+  }
+ ],
+ "sources": [
+  "1898261",
+  "3356295",
+  "40565",
+  "1933601",
+  "35466",
+  "1091984",
+  "3831265",
+  "475748",
+  "2283687",
+  "4629008"
+ ]
+}

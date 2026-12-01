@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w08-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gestern",
+     "translation": "ontem"
+    },
+    {
+     "term": "die Party",
+     "translation": "festa"
+    },
+    {
+     "term": "Spielzeug",
+     "translation": "brinquedo"
+    },
+    {
+     "term": "das Kino",
+     "translation": "cinema"
+    },
+    {
+     "term": "da",
+     "translation": "ali"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -178,25 +207,26 @@
   },
   {
    "id": "de-w08-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “comido”?",
-   "options": [
-    "die Pizza",
-    "gearbeitet",
-    "gegessen"
-   ],
-   "answer": 2,
    "explanation": "gegessen = comido",
-   "why": [
-    "“die Pizza” quer dizer “pizza”.",
-    "“gearbeitet” quer dizer “trabalhado”.",
-    ""
-   ],
    "example": {
     "text": "Sie hat eine Pizza gegessen.",
     "translation": "Ela comeu uma pizza."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "gegessen",
+   "rate": 0.8,
+   "options": [
+    "pizza",
+    "trabalhado",
+    "comido"
+   ],
+   "answer": 2,
+   "why": [
+    "“pizza” se diz “die Pizza”.",
+    "“trabalhado” se diz “gearbeitet”.",
+    ""
+   ]
   },
   {
    "id": "de-w08-a3-d",
@@ -288,6 +318,13 @@
    "translation": "feito",
    "example": "Was hast du gestern gemacht?",
    "exampleTranslation": "O que você fez ontem?"
+  },
+  {
+   "id": "de-w08-a3-y1",
+   "term": "ans",
+   "translation": "ao",
+   "example": "Wir sind ans Meer gefahren.",
+   "exampleTranslation": "Nós fomos ao mar."
   }
  ]
 }

@@ -69,14 +69,18 @@
   },
   {
    "id": "en-w09-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "They were waiting the bus.",
-    "They were waiting for the bus."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles estavam esperando o ônibus.”",
+   "tokens": [
+    "They",
+    "were",
+    "waiting",
+    "for",
+    "the",
+    "bus"
    ],
-   "answer": 1,
+   "answer": "They were waiting for the bus",
    "explanation": "Esperar alguém = wait for.",
    "example": {
     "text": "They were waiting for the bus.",
@@ -145,16 +149,17 @@
   },
   {
    "id": "en-w09-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I wasn't listening.”?",
+   "explanation": "Negue com wasn't ou weren't.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I wasn't listening.",
+   "rate": 0.95,
    "options": [
     "Eu não estava ouvindo.",
     "Eu estava cozinhando às sete.",
     "Eles estavam esperando o ônibus."
    ],
    "answer": 0,
-   "explanation": "Negue com wasn't ou weren't.",
    "why": [
     "",
     "“Eu estava cozinhando às sete.” se diz “I was cooking at seven.”.",
@@ -212,11 +217,11 @@
    }
   },
   {
-   "id": "en-w09-a4-t",
+   "id": "en-w09-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Eles estavam esperando o ônibus.",
-   "instruction": "Escreva em inglês. Use: waiting",
+   "prompt": "They were waiting the bus.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "They were waiting for the bus."
    ],
@@ -224,6 +229,21 @@
    "example": {
     "text": "They were waiting for the bus.",
     "translation": "Eles estavam esperando o ônibus."
+   }
+  },
+  {
+   "id": "en-w09-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "O que você estava fazendo?",
+   "instruction": "Escreva em inglês. Use: doing",
+   "answers": [
+    "What were you doing?"
+   ],
+   "explanation": "Na pergunta, were vem antes de you.",
+   "example": {
+    "text": "What were you doing?",
+    "translation": "O que você estava fazendo?"
    }
   },
   {

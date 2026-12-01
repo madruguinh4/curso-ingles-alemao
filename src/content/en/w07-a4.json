@@ -124,14 +124,17 @@
   },
   {
    "id": "en-w07-a4-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "free in Friday",
-    "free on Friday"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você está livre na sexta?”",
+   "tokens": [
+    "Are",
+    "you",
+    "free",
+    "on",
+    "Friday"
    ],
-   "answer": 1,
+   "answer": "Are you free on Friday",
    "explanation": "Dia da semana usa on.",
    "example": {
     "text": "Are you free on Friday?",
@@ -146,16 +149,17 @@
   },
   {
    "id": "en-w07-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Sorry, I'm busy.”?",
+   "explanation": "Busy = ocupado.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sorry, I'm busy.",
+   "rate": 0.8,
    "options": [
     "Desculpe, estou ocupado.",
     "Você sabe nadar?",
     "Não posso ir hoje à noite."
    ],
    "answer": 0,
-   "explanation": "Busy = ocupado.",
    "why": [
     "",
     "“Você sabe nadar?” se diz “Can you swim?”.",
@@ -210,6 +214,22 @@
    "example": {
     "text": "Sorry, I'm busy.",
     "translation": "Desculpe, estou ocupado."
+   }
+  },
+  {
+   "id": "en-w07-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "free in Friday",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "free on Friday",
+    "Are you free on Friday?"
+   ],
+   "explanation": "Dia da semana usa on.",
+   "example": {
+    "text": "Are you free on Friday?",
+    "translation": "Você está livre na sexta?"
    }
   },
   {

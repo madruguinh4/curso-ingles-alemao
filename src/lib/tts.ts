@@ -1,3 +1,4 @@
+import { hasAnyClip, playClip, stopClip } from './clips'
 import type { Language } from './types'
 
 // Síntese de fala com a Web Speech API. A qualidade depende das vozes que o
@@ -83,7 +84,27 @@ export function isNeural(v: SpeechSynthesisVoice | null): boolean {
   return !!v && /natural|neural|google|premium|enhanced|siri/i.test(v.name)
 }
 
+/** Gravação primeiro; sem ela (ou sem rede), a voz do aparelho. */
 export async function speak(text: string, lang: Language, rate = 1): Promise<SpeakResult> {
+  stop()
+  const turn = ++turns
+  if (await playClip(text, lang, rate)) return 'ok'
+  if (turn !== turns) return 'ok'
+  return speakDevice(text, lang, rate)
+}
+
+let turns = 0
+
+/** Várias falas em sequência; qualquer outro áudio interrompe. */
+export async function speakAll(texts: string[], lang: Language, rate = 1): Promise<void> {
+  for (const t of texts) {
+    const mine = turns + 2
+    await speak(t, lang, rate)
+    if (turns !== mine) return
+  }
+}
+
+async function speakDevice(text: string, lang: Language, rate: number): Promise<SpeakResult> {
   if (!ttsSupported()) return 'unsupported'
   const voice = await voiceFor(lang)
   if (!voice) return 'no-voice'
@@ -102,7 +123,12 @@ export async function speak(text: string, lang: Language, rate = 1): Promise<Spe
 }
 
 export function stop(): void {
+  turns++
+  stopClip()
   if (ttsSupported()) globalThis.speechSynthesis.cancel()
 }
 
 export const cachedVoices = () => cache
+
+/** Há como ouvir este idioma: gravação ou voz do aparelho. */
+export const canHear = async (lang: Language): Promise<boolean> => hasAnyClip(lang) || !!(await voiceFor(lang))

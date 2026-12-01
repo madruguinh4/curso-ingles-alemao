@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "de-w11-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Zeit",
+     "translation": "tempo"
+    },
+    {
+     "term": "bleiben",
+     "translation": "ficar"
+    },
+    {
+     "term": "deinem",
+     "translation": "seu (depois de mit, in)"
+    },
+    {
+     "term": "schwarzen",
+     "translation": "preto"
+    },
+    {
+     "term": "so",
+     "translation": "tão, assim"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -222,25 +251,26 @@
   },
   {
    "id": "de-w11-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “pretender”?",
-   "options": [
-    "bald",
-    "vorhaben",
-    "warm"
-   ],
-   "answer": 1,
    "explanation": "vorhaben = pretender",
-   "why": [
-    "“bald” quer dizer “em breve”.",
-    "",
-    "“warm” quer dizer “quente”."
-   ],
    "example": {
     "text": "Ich habe vor, nach Wien zu fahren.",
     "translation": "Pretendo ir a Viena."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "vorhaben",
+   "rate": 0.95,
+   "options": [
+    "em breve",
+    "pretender",
+    "quente"
+   ],
+   "answer": 1,
+   "why": [
+    "“em breve” se diz “bald”.",
+    "",
+    "“quente” se diz “warm”."
+   ]
   },
   {
    "id": "de-w11-a5-d",
@@ -312,6 +342,34 @@
    "translation": "em breve",
    "example": "Sie werden bald heiraten.",
    "exampleTranslation": "Eles vão se casar em breve."
+  },
+  {
+   "id": "de-w11-a5-y1",
+   "term": "wird",
+   "translation": "vai, torna-se",
+   "example": "Morgen wird es warm.",
+   "exampleTranslation": "Amanhã vai esquentar."
+  },
+  {
+   "id": "de-w11-a5-y2",
+   "term": "dir",
+   "translation": "te, a você",
+   "example": "Ich werde dir helfen.",
+   "exampleTranslation": "Vou te ajudar."
+  },
+  {
+   "id": "de-w11-a5-y3",
+   "term": "wirst",
+   "translation": "(você) vai",
+   "example": "Wirst du mich anrufen?",
+   "exampleTranslation": "Você vai me ligar?"
+  },
+  {
+   "id": "de-w11-a5-y4",
+   "term": "vor",
+   "translation": "antes, diante",
+   "example": "Ich habe vor, nach Wien zu fahren.",
+   "exampleTranslation": "Pretendo ir a Viena."
   },
   {
    "id": "de-w11-a5-x1",

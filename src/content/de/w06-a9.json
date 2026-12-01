@@ -1,0 +1,417 @@
+{
+ "id": "de-w06-a9",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "küssen",
+     "translation": "beijar"
+    },
+    {
+     "term": "Termin",
+     "translation": "compromisso"
+    },
+    {
+     "term": "Radio",
+     "translation": "rádio"
+    },
+    {
+     "term": "Zweifel",
+     "translation": "dúvida"
+    },
+    {
+     "term": "Erklärung",
+     "translation": "explicação"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "küssen",
+     "translation": "beijar"
+    },
+    {
+     "term": "Termin",
+     "translation": "compromisso"
+    },
+    {
+     "term": "Radio",
+     "translation": "rádio"
+    },
+    {
+     "term": "Zweifel",
+     "translation": "dúvida"
+    },
+    {
+     "term": "Erklärung",
+     "translation": "explicação"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Opa",
+     "translation": "vovô"
+    },
+    {
+     "term": "schwach",
+     "translation": "fraco"
+    },
+    {
+     "term": "Flughafen",
+     "translation": "aeroporto"
+    },
+    {
+     "term": "frisch",
+     "translation": "fresco"
+    },
+    {
+     "term": "einsam",
+     "translation": "solitário"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Opa",
+     "translation": "vovô"
+    },
+    {
+     "term": "schwach",
+     "translation": "fraco"
+    },
+    {
+     "term": "Flughafen",
+     "translation": "aeroporto"
+    },
+    {
+     "term": "frisch",
+     "translation": "fresco"
+    },
+    {
+     "term": "einsam",
+     "translation": "solitário"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w06-a9-s1",
+   "explanation": "küssen = beijar",
+   "example": {
+    "text": "Möchtest du mich küssen?",
+    "translation": "Você me dá um beijo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Möchtest du mich küssen?",
+   "rate": 0.8,
+   "options": [
+    "O senhor tem hora marcada?",
+    "Ouvi pelo rádio.",
+    "Você me dá um beijo?"
+   ],
+   "answer": 2,
+   "why": [
+    "“O senhor tem hora marcada?” se diz “Haben Sie einen Termin?”.",
+    "“Ouvi pelo rádio.” se diz “Ich habe es im Radio gehört.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w06-a9-s2",
+   "explanation": "Termin = compromisso",
+   "example": {
+    "text": "Haben Sie einen Termin?",
+    "translation": "O senhor tem hora marcada?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O senhor tem hora marcada?”",
+   "tokens": [
+    "Haben",
+    "Sie",
+    "einen",
+    "Termin"
+   ],
+   "answer": "Haben Sie einen Termin"
+  },
+  {
+   "id": "de-w06-a9-s3",
+   "explanation": "Radio = rádio",
+   "example": {
+    "text": "Ich habe es im Radio gehört.",
+    "translation": "Ouvi pelo rádio."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe es im ___ gehört. (Ouvi pelo rádio.)",
+   "answers": [
+    "Radio"
+   ]
+  },
+  {
+   "id": "de-w06-a9-s4",
+   "explanation": "Zweifel = dúvida",
+   "example": {
+    "text": "Es gibt keinen Zweifel.",
+    "translation": "Não há dúvidas."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Es gibt keinen Zweifel.",
+   "rate": 0.8,
+   "options": [
+    "Você tem uma explicação para isso?",
+    "Onde vive o seu avô?",
+    "Não há dúvidas."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você tem uma explicação para isso?” se diz “Hast du eine Erklärung dafür?”.",
+    "“Onde vive o seu avô?” se diz “Wo lebt dein Opa?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w06-a9-s5",
+   "explanation": "Erklärung = explicação",
+   "example": {
+    "text": "Hast du eine Erklärung dafür?",
+    "translation": "Você tem uma explicação para isso?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tem uma explicação para isso?”",
+   "tokens": [
+    "Hast",
+    "du",
+    "eine",
+    "Erklärung",
+    "dafür"
+   ],
+   "answer": "Hast du eine Erklärung dafür"
+  },
+  {
+   "id": "de-w06-a9-s6",
+   "explanation": "Opa = vovô",
+   "example": {
+    "text": "Wo lebt dein Opa?",
+    "translation": "Onde vive o seu avô?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wo lebt dein ___? (Onde vive o seu avô?)",
+   "answers": [
+    "Opa"
+   ]
+  },
+  {
+   "id": "de-w06-a9-s7",
+   "explanation": "schwach = fraco",
+   "example": {
+    "text": "Ich bin noch sehr schwach.",
+    "translation": "Ainda estou muito fraco."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin noch sehr schwach.",
+   "rate": 0.8,
+   "options": [
+    "Ainda estou muito fraco.",
+    "Eu trabalho no aeroporto.",
+    "Esses ovos estão frescos?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu trabalho no aeroporto.” se diz “Ich arbeite am Flughafen.”.",
+    "“Esses ovos estão frescos?” se diz “Sind diese Eier frisch?”."
+   ]
+  },
+  {
+   "id": "de-w06-a9-s8",
+   "explanation": "Flughafen = aeroporto",
+   "example": {
+    "text": "Ich arbeite am Flughafen.",
+    "translation": "Eu trabalho no aeroporto."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu trabalho no aeroporto.”",
+   "tokens": [
+    "Ich",
+    "arbeite",
+    "am",
+    "Flughafen"
+   ],
+   "answer": "Ich arbeite am Flughafen"
+  },
+  {
+   "id": "de-w06-a9-s9",
+   "explanation": "frisch = fresco",
+   "example": {
+    "text": "Sind diese Eier frisch?",
+    "translation": "Esses ovos estão frescos?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sind diese Eier ___? (Esses ovos estão frescos?)",
+   "answers": [
+    "frisch"
+   ]
+  },
+  {
+   "id": "de-w06-a9-s10",
+   "explanation": "einsam = solitário",
+   "example": {
+    "text": "Ich bin sehr einsam.",
+    "translation": "Eu estou muito sozinho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin sehr einsam.",
+   "rate": 0.8,
+   "options": [
+    "Eu estou muito sozinho.",
+    "Você me dá um beijo?",
+    "O senhor tem hora marcada?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você me dá um beijo?” se diz “Möchtest du mich küssen?”.",
+    "“O senhor tem hora marcada?” se diz “Haben Sie einen Termin?”."
+   ]
+  },
+  {
+   "id": "de-w06-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Möchtest du mich küssen?",
+   "answers": [
+    "Möchtest du mich küssen?"
+   ],
+   "explanation": "Você me dá um beijo?",
+   "lang": "de",
+   "example": {
+    "text": "Möchtest du mich küssen?",
+    "translation": "Você me dá um beijo?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w06-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Möchtest du mich küssen?\nHaben Sie einen Termin?\nIch habe es im Radio gehört.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w06-a9-v1",
+   "term": "küssen",
+   "translation": "beijar",
+   "example": "Möchtest du mich küssen?",
+   "exampleTranslation": "Você me dá um beijo?"
+  },
+  {
+   "id": "de-w06-a9-v2",
+   "term": "Termin",
+   "translation": "compromisso",
+   "example": "Haben Sie einen Termin?",
+   "exampleTranslation": "O senhor tem hora marcada?"
+  },
+  {
+   "id": "de-w06-a9-v3",
+   "term": "Radio",
+   "translation": "rádio",
+   "example": "Ich habe es im Radio gehört.",
+   "exampleTranslation": "Ouvi pelo rádio."
+  },
+  {
+   "id": "de-w06-a9-v4",
+   "term": "Zweifel",
+   "translation": "dúvida",
+   "example": "Es gibt keinen Zweifel.",
+   "exampleTranslation": "Não há dúvidas."
+  },
+  {
+   "id": "de-w06-a9-v5",
+   "term": "Erklärung",
+   "translation": "explicação",
+   "example": "Hast du eine Erklärung dafür?",
+   "exampleTranslation": "Você tem uma explicação para isso?"
+  },
+  {
+   "id": "de-w06-a9-v6",
+   "term": "Opa",
+   "translation": "vovô",
+   "example": "Wo lebt dein Opa?",
+   "exampleTranslation": "Onde vive o seu avô?"
+  },
+  {
+   "id": "de-w06-a9-v7",
+   "term": "schwach",
+   "translation": "fraco",
+   "example": "Ich bin noch sehr schwach.",
+   "exampleTranslation": "Ainda estou muito fraco."
+  },
+  {
+   "id": "de-w06-a9-v8",
+   "term": "Flughafen",
+   "translation": "aeroporto",
+   "example": "Ich arbeite am Flughafen.",
+   "exampleTranslation": "Eu trabalho no aeroporto."
+  },
+  {
+   "id": "de-w06-a9-v9",
+   "term": "frisch",
+   "translation": "fresco",
+   "example": "Sind diese Eier frisch?",
+   "exampleTranslation": "Esses ovos estão frescos?"
+  },
+  {
+   "id": "de-w06-a9-v10",
+   "term": "einsam",
+   "translation": "solitário",
+   "example": "Ich bin sehr einsam.",
+   "exampleTranslation": "Eu estou muito sozinho."
+  }
+ ],
+ "sources": [
+  "6298867",
+  "404141",
+  "1103480",
+  "452129",
+  "8639287",
+  "1096738",
+  "12293330",
+  "4254402",
+  "2219138",
+  "6388919"
+ ]
+}

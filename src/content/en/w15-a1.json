@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "en-w15-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "attitude",
+     "translation": "atitude"
+    },
+    {
+     "term": "pretend",
+     "translation": "fingir"
+    },
+    {
+     "term": "dangerous",
+     "translation": "perigoso"
+    },
+    {
+     "term": "bad",
+     "translation": "ruim"
+    },
+    {
+     "term": "Anyway",
+     "translation": "de qualquer modo"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -189,10 +218,6 @@
     {
      "term": "driving",
      "translation": "dirigindo"
-    },
-    {
-     "term": "hours",
-     "translation": "horas"
     }
    ]
   },
@@ -217,10 +242,6 @@
     {
      "term": "driving",
      "translation": "dirigindo"
-    },
-    {
-     "term": "hours",
-     "translation": "horas"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -271,25 +292,26 @@
   },
   {
    "id": "en-w15-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “depois”?",
-   "options": [
-    "left",
-    "after",
-    "forgotten"
-   ],
-   "answer": 1,
    "explanation": "after = depois",
-   "why": [
-    "“left” quer dizer “partido, saído”.",
-    "",
-    "“forgotten” quer dizer “esquecido”."
-   ],
    "example": {
     "text": "After we had eaten, we left.",
     "translation": "Depois que tínhamos comido, saímos."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "after",
+   "rate": 1.05,
+   "options": [
+    "partido, saído",
+    "depois",
+    "esquecido"
+   ],
+   "answer": 1,
+   "why": [
+    "“partido, saído” se diz “left”.",
+    "",
+    "“esquecido” se diz “forgotten”."
+   ]
   },
   {
    "id": "en-w15-a1-d",
@@ -363,6 +385,20 @@
    "exampleTranslation": "O trem já tinha partido quando chegamos."
   },
   {
+   "id": "en-w15-a1-y1",
+   "term": "hadn't",
+   "translation": "não tinha",
+   "example": "She hadn't seen snow before.",
+   "exampleTranslation": "Ela nunca tinha visto neve."
+  },
+  {
+   "id": "en-w15-a1-y2",
+   "term": "plane",
+   "translation": "avião",
+   "example": "And the plane?",
+   "exampleTranslation": "E o avião?"
+  },
+  {
    "id": "en-w15-a1-x1",
    "term": "travelling",
    "translation": "viajando",
@@ -415,13 +451,6 @@
    "id": "en-w15-a1-x8",
    "term": "driving",
    "translation": "dirigindo",
-   "example": "We had been driving for five hours and everyone was tired.",
-   "exampleTranslation": "Estávamos viajando havia cinco horas e todos estavam cansados."
-  },
-  {
-   "id": "en-w15-a1-x9",
-   "term": "hours",
-   "translation": "horas",
    "example": "We had been driving for five hours and everyone was tired.",
    "exampleTranslation": "Estávamos viajando havia cinco horas e todos estavam cansados."
   }

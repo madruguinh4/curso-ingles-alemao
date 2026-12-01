@@ -1,0 +1,361 @@
+{
+ "id": "de-w08-a7",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "weiter",
+     "translation": "adiante, mais"
+    },
+    {
+     "term": "habt",
+     "translation": "(vocês) têm"
+    },
+    {
+     "term": "Keiner",
+     "translation": "ninguém"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "weiter",
+     "translation": "adiante, mais"
+    },
+    {
+     "term": "habt",
+     "translation": "(vocês) têm"
+    },
+    {
+     "term": "Keiner",
+     "translation": "ninguém"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "neuen",
+     "translation": "novos"
+    },
+    {
+     "term": "Fehler",
+     "translation": "erro"
+    },
+    {
+     "term": "bereits",
+     "translation": "já"
+    },
+    {
+     "term": "nennen",
+     "translation": "chamar (dar nome)"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "neuen",
+     "translation": "novos"
+    },
+    {
+     "term": "Fehler",
+     "translation": "erro"
+    },
+    {
+     "term": "bereits",
+     "translation": "já"
+    },
+    {
+     "term": "nennen",
+     "translation": "chamar (dar nome)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w08-a7-s1",
+   "explanation": "weiter = adiante, mais",
+   "example": {
+    "text": "Machen wir nach dem Film weiter.",
+    "translation": "Continuaremos depois do filme."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Machen wir nach dem Film weiter.",
+   "rate": 0.8,
+   "options": [
+    "Continuaremos depois do filme.",
+    "O que Tom e você fizeram ontem?",
+    "Nenhum de nós tem irmãos."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O que Tom e você fizeram ontem?” se diz “Was habt Tom und du gestern getan?”.",
+    "“Nenhum de nós tem irmãos.” se diz “Keiner von uns hat Brüder.”."
+   ]
+  },
+  {
+   "id": "de-w08-a7-s2",
+   "explanation": "habt = (vocês) têm",
+   "example": {
+    "text": "Was habt Tom und du gestern getan?",
+    "translation": "O que Tom e você fizeram ontem?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que Tom e você fizeram ontem?”",
+   "tokens": [
+    "Was",
+    "habt",
+    "Tom",
+    "und",
+    "du",
+    "gestern",
+    "getan"
+   ],
+   "answer": "Was habt Tom und du gestern getan"
+  },
+  {
+   "id": "de-w08-a7-s3",
+   "explanation": "Keiner = ninguém",
+   "example": {
+    "text": "Keiner von uns hat Brüder.",
+    "translation": "Nenhum de nós tem irmãos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ von uns hat Brüder. (Nenhum de nós tem irmãos.)",
+   "answers": [
+    "Keiner"
+   ]
+  },
+  {
+   "id": "de-w08-a7-s4",
+   "explanation": "neuen = novos",
+   "example": {
+    "text": "Sie will einen neuen Hund.",
+    "translation": "Ela quer um cachorro novo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie will einen neuen Hund.",
+   "rate": 0.8,
+   "options": [
+    "Ela quer um cachorro novo.",
+    "Você cometeu um erro.",
+    "Eles já comeram."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você cometeu um erro.” se diz “Du hast einen Fehler gemacht.”.",
+    "“Eles já comeram.” se diz “Sie haben bereits gegessen.”."
+   ]
+  },
+  {
+   "id": "de-w08-a7-s5",
+   "explanation": "Fehler = erro",
+   "example": {
+    "text": "Du hast einen Fehler gemacht.",
+    "translation": "Você cometeu um erro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você cometeu um erro.”",
+   "tokens": [
+    "Du",
+    "hast",
+    "einen",
+    "Fehler",
+    "gemacht"
+   ],
+   "answer": "Du hast einen Fehler gemacht"
+  },
+  {
+   "id": "de-w08-a7-s6",
+   "explanation": "bereits = já",
+   "example": {
+    "text": "Sie haben bereits gegessen.",
+    "translation": "Eles já comeram."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie haben ___ gegessen. (Eles já comeram.)",
+   "answers": [
+    "bereits"
+   ]
+  },
+  {
+   "id": "de-w08-a7-s7",
+   "explanation": "nennen = chamar (dar nome)",
+   "example": {
+    "text": "Ich will keine Namen nennen.",
+    "translation": "Eu não quero citar nomes."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich will keine Namen nennen.",
+   "rate": 0.8,
+   "options": [
+    "Continuaremos depois do filme.",
+    "Eu não quero citar nomes.",
+    "O que Tom e você fizeram ontem?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Continuaremos depois do filme.” se diz “Machen wir nach dem Film weiter.”.",
+    "",
+    "“O que Tom e você fizeram ontem?” se diz “Was habt Tom und du gestern getan?”."
+   ]
+  },
+  {
+   "id": "de-w08-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Machen wir nach dem Film weiter.",
+   "answers": [
+    "Machen wir nach dem Film weiter."
+   ],
+   "explanation": "Continuaremos depois do filme.",
+   "lang": "de",
+   "example": {
+    "text": "Machen wir nach dem Film weiter.",
+    "translation": "Continuaremos depois do filme."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Gestern und morgen",
+   "sentences": [
+    {
+     "text": "Gestern war ich am Meer.",
+     "translation": "Ontem eu estava no mar."
+    },
+    {
+     "text": "Ich habe mit Tom eine Pizza gegessen.",
+     "translation": "Comi uma pizza com o Tom."
+    },
+    {
+     "text": "Wir haben auch einen Film gesehen.",
+     "translation": "Também vimos um filme."
+    },
+    {
+     "text": "Morgen fahre ich nach Berlin.",
+     "translation": "Amanhã vou para Berlim."
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que a pessoa vai fazer amanhã?",
+   "options": [
+    "Ver um filme",
+    "Ir a Berlim",
+    "Comer pizza"
+   ],
+   "answer": 1,
+   "explanation": "Ir a Berlim.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Morgen fahre ich nach Berlin.",
+    "translation": "Amanhã vou para Berlim."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w08-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Machen wir nach dem Film weiter.\nWas habt Tom und du gestern getan?\nKeiner von uns hat Brüder.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w08-a7-v1",
+   "term": "weiter",
+   "translation": "adiante, mais",
+   "example": "Machen wir nach dem Film weiter.",
+   "exampleTranslation": "Continuaremos depois do filme."
+  },
+  {
+   "id": "de-w08-a7-v2",
+   "term": "habt",
+   "translation": "(vocês) têm",
+   "example": "Was habt Tom und du gestern getan?",
+   "exampleTranslation": "O que Tom e você fizeram ontem?"
+  },
+  {
+   "id": "de-w08-a7-v3",
+   "term": "Keiner",
+   "translation": "ninguém",
+   "example": "Keiner von uns hat Brüder.",
+   "exampleTranslation": "Nenhum de nós tem irmãos."
+  },
+  {
+   "id": "de-w08-a7-v4",
+   "term": "neuen",
+   "translation": "novos",
+   "example": "Sie will einen neuen Hund.",
+   "exampleTranslation": "Ela quer um cachorro novo."
+  },
+  {
+   "id": "de-w08-a7-v5",
+   "term": "Fehler",
+   "translation": "erro",
+   "example": "Du hast einen Fehler gemacht.",
+   "exampleTranslation": "Você cometeu um erro."
+  },
+  {
+   "id": "de-w08-a7-v6",
+   "term": "bereits",
+   "translation": "já",
+   "example": "Sie haben bereits gegessen.",
+   "exampleTranslation": "Eles já comeram."
+  },
+  {
+   "id": "de-w08-a7-v7",
+   "term": "nennen",
+   "translation": "chamar (dar nome)",
+   "example": "Ich will keine Namen nennen.",
+   "exampleTranslation": "Eu não quero citar nomes."
+  }
+ ],
+ "sources": [
+  "14014929",
+  "3402850",
+  "6167252",
+  "12459357",
+  "353009",
+  "6311823",
+  "2886421"
+ ]
+}

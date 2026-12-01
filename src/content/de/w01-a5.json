@@ -23,6 +23,23 @@
    }
   },
   {
+   "id": "de-w01-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "aus",
+     "translation": "de (origem)"
+    },
+    {
+     "term": "wo",
+     "translation": "onde"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -176,25 +193,26 @@
   },
   {
    "id": "de-w01-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “obrigado(a)”?",
-   "options": [
-    "danke",
-    "auf Wiedersehen",
-    "der Morgen"
-   ],
-   "answer": 0,
    "explanation": "danke = obrigado(a)",
-   "why": [
-    "",
-    "“auf Wiedersehen” quer dizer “até logo”.",
-    "“der Morgen” quer dizer “manhã”."
-   ],
    "example": {
     "text": "Es geht mir gut, danke.",
     "translation": "Estou bem, obrigado."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "danke",
+   "rate": 0.8,
+   "options": [
+    "obrigado(a)",
+    "até logo",
+    "manhã"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“até logo” se diz “auf Wiedersehen”.",
+    "“manhã” se diz “der Morgen”."
+   ]
   },
   {
    "id": "de-w01-a5-d",
@@ -269,6 +287,27 @@
    "translation": "até logo",
    "example": "Auf Wiedersehen!",
    "exampleTranslation": "Até logo!"
+  },
+  {
+   "id": "de-w01-a5-y1",
+   "term": "guten",
+   "translation": "bom",
+   "example": "Guten Morgen!",
+   "exampleTranslation": "Bom dia!"
+  },
+  {
+   "id": "de-w01-a5-y2",
+   "term": "mir",
+   "translation": "me, a mim",
+   "example": "Es geht mir gut, danke.",
+   "exampleTranslation": "Estou bem, obrigado."
+  },
+  {
+   "id": "de-w01-a5-y3",
+   "term": "auch",
+   "translation": "também",
+   "example": "Auch gut, danke.",
+   "exampleTranslation": "Bem também, obrigada."
   }
  ]
 }

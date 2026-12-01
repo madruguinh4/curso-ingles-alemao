@@ -1,0 +1,447 @@
+{
+ "id": "de-w11-a7",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "dachte",
+     "translation": "pensei, pensava"
+    },
+    {
+     "term": "hinter",
+     "translation": "atrás"
+    },
+    {
+     "term": "Ruhe",
+     "translation": "silêncio, calma"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dachte",
+     "translation": "pensei, pensava"
+    },
+    {
+     "term": "hinter",
+     "translation": "atrás"
+    },
+    {
+     "term": "Ruhe",
+     "translation": "silêncio, calma"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "niemals",
+     "translation": "nunca, jamais"
+    },
+    {
+     "term": "beiden",
+     "translation": "ambos (depois de die)"
+    },
+    {
+     "term": "ehrlich",
+     "translation": "honesto"
+    },
+    {
+     "term": "denkt",
+     "translation": "(ele) pensa"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "niemals",
+     "translation": "nunca, jamais"
+    },
+    {
+     "term": "beiden",
+     "translation": "ambos (depois de die)"
+    },
+    {
+     "term": "ehrlich",
+     "translation": "honesto"
+    },
+    {
+     "term": "denkt",
+     "translation": "(ele) pensa"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "leicht",
+     "translation": "fácil, leve"
+    },
+    {
+     "term": "pläne",
+     "translation": "planos"
+    },
+    {
+     "term": "trifft",
+     "translation": "(ele) encontra"
+    },
+    {
+     "term": "glaubt",
+     "translation": "(ele) acha, acredita"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "leicht",
+     "translation": "fácil, leve"
+    },
+    {
+     "term": "pläne",
+     "translation": "planos"
+    },
+    {
+     "term": "trifft",
+     "translation": "(ele) encontra"
+    },
+    {
+     "term": "glaubt",
+     "translation": "(ele) acha, acredita"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w11-a7-s1",
+   "explanation": "dachte = pensei, pensava",
+   "example": {
+    "text": "Tom dachte, dass Maria schläft.",
+    "translation": "Tom pensou que Mary estivesse dormindo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom dachte, dass Maria schläft.",
+   "rate": 0.95,
+   "options": [
+    "Tom pensou que Mary estivesse dormindo.",
+    "Estou atrás de você.",
+    "Eu creio que você precisa de mais tranquilidade."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Estou atrás de você.” se diz “Ich bin hinter dir.”.",
+    "“Eu creio que você precisa de mais tranquilidade.” se diz “Ich glaube du brauchst mehr Ruhe.”."
+   ]
+  },
+  {
+   "id": "de-w11-a7-s2",
+   "explanation": "hinter = atrás",
+   "example": {
+    "text": "Ich bin hinter dir.",
+    "translation": "Estou atrás de você."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou atrás de você.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "hinter",
+    "dir"
+   ],
+   "answer": "Ich bin hinter dir"
+  },
+  {
+   "id": "de-w11-a7-s3",
+   "explanation": "Ruhe = silêncio, calma",
+   "example": {
+    "text": "Ich glaube du brauchst mehr Ruhe.",
+    "translation": "Eu creio que você precisa de mais tranquilidade."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich glaube du brauchst mehr ___. (Eu creio que você precisa de mais tranquilidade.)",
+   "answers": [
+    "Ruhe"
+   ]
+  },
+  {
+   "id": "de-w11-a7-s4",
+   "explanation": "niemals = nunca, jamais",
+   "example": {
+    "text": "Du wirst niemals allein sein.",
+    "translation": "Você nunca vai estar sozinho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du wirst niemals allein sein.",
+   "rate": 0.95,
+   "options": [
+    "Quem de vocês dois virá comigo?",
+    "Você nunca vai estar sozinho.",
+    "Para ser honesto, não sei."
+   ],
+   "answer": 1,
+   "why": [
+    "“Quem de vocês dois virá comigo?” se diz “Wer von Ihnen beiden wird mit mir kommen?”.",
+    "",
+    "“Para ser honesto, não sei.” se diz “Um ehrlich zu sein, ich weiß es nicht.”."
+   ]
+  },
+  {
+   "id": "de-w11-a7-s5",
+   "explanation": "beiden = ambos (depois de die)",
+   "example": {
+    "text": "Wer von Ihnen beiden wird mit mir kommen?",
+    "translation": "Quem de vocês dois virá comigo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quem de vocês dois virá comigo?”",
+   "tokens": [
+    "Wer",
+    "von",
+    "Ihnen",
+    "beiden",
+    "wird",
+    "mit",
+    "mir",
+    "kommen"
+   ],
+   "answer": "Wer von Ihnen beiden wird mit mir kommen"
+  },
+  {
+   "id": "de-w11-a7-s6",
+   "explanation": "ehrlich = honesto",
+   "example": {
+    "text": "Um ehrlich zu sein, ich weiß es nicht.",
+    "translation": "Para ser honesto, não sei."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Um ___ zu sein, ich weiß es nicht. (Para ser honesto, não sei.)",
+   "answers": [
+    "ehrlich"
+   ]
+  },
+  {
+   "id": "de-w11-a7-s7",
+   "explanation": "denkt = (ele) pensa",
+   "example": {
+    "text": "Ich weiß nicht, was sie denkt.",
+    "translation": "Eu não sei o que ela está pensando."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich weiß nicht, was sie denkt.",
+   "rate": 0.95,
+   "options": [
+    "O leite azeda facilmente.",
+    "Eu não sei o que ela está pensando.",
+    "Tom pensou que Mary estivesse dormindo."
+   ],
+   "answer": 1,
+   "why": [
+    "“O leite azeda facilmente.” se diz “Milch wird leicht sauer.”.",
+    "",
+    "“Tom pensou que Mary estivesse dormindo.” se diz “Tom dachte, dass Maria schläft.”."
+   ]
+  },
+  {
+   "id": "de-w11-a7-s8",
+   "explanation": "leicht = fácil, leve",
+   "example": {
+    "text": "Milch wird leicht sauer.",
+    "translation": "O leite azeda facilmente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O leite azeda facilmente.”",
+   "tokens": [
+    "Milch",
+    "wird",
+    "leicht",
+    "sauer"
+   ],
+   "answer": "Milch wird leicht sauer"
+  },
+  {
+   "id": "de-w11-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Tom dachte, dass Maria schläft.",
+   "answers": [
+    "Tom dachte, dass Maria schläft."
+   ],
+   "explanation": "Tom pensou que Mary estivesse dormindo.",
+   "lang": "de",
+   "example": {
+    "text": "Tom dachte, dass Maria schläft.",
+    "translation": "Tom pensou que Mary estivesse dormindo."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Pläne für Samstag",
+   "sentences": [
+    {
+     "text": "Julia trifft Ana im Kino.",
+     "translation": "Julia vai encontrar a Ana no cinema."
+    },
+    {
+     "text": "Wenn es regnet, bleiben sie zu Hause und kochen.",
+     "translation": "Se chover, elas ficam em casa e cozinham."
+    },
+    {
+     "text": "Tom kommt nicht, weil er arbeiten muss.",
+     "translation": "Tom não vai porque tem que trabalhar."
+    },
+    {
+     "text": "Julia glaubt, dass er sehr müde ist.",
+     "translation": "Julia acha que ele está muito cansado."
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Por que Tom não vai?",
+   "options": [
+    "Está doente",
+    "Tem que trabalhar",
+    "Não gosta de cinema"
+   ],
+   "answer": 1,
+   "explanation": "Tem que trabalhar.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Tom kommt nicht, weil er arbeiten muss.",
+    "translation": "Tom não vai porque tem que trabalhar."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w11-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Tom dachte, dass Maria schläft.\nIch bin hinter dir.\nIch glaube du brauchst mehr Ruhe.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w11-a7-v1",
+   "term": "dachte",
+   "translation": "pensei, pensava",
+   "example": "Tom dachte, dass Maria schläft.",
+   "exampleTranslation": "Tom pensou que Mary estivesse dormindo."
+  },
+  {
+   "id": "de-w11-a7-v2",
+   "term": "hinter",
+   "translation": "atrás",
+   "example": "Ich bin hinter dir.",
+   "exampleTranslation": "Estou atrás de você."
+  },
+  {
+   "id": "de-w11-a7-v3",
+   "term": "Ruhe",
+   "translation": "silêncio, calma",
+   "example": "Ich glaube du brauchst mehr Ruhe.",
+   "exampleTranslation": "Eu creio que você precisa de mais tranquilidade."
+  },
+  {
+   "id": "de-w11-a7-v4",
+   "term": "niemals",
+   "translation": "nunca, jamais",
+   "example": "Du wirst niemals allein sein.",
+   "exampleTranslation": "Você nunca vai estar sozinho."
+  },
+  {
+   "id": "de-w11-a7-v5",
+   "term": "beiden",
+   "translation": "ambos (depois de die)",
+   "example": "Wer von Ihnen beiden wird mit mir kommen?",
+   "exampleTranslation": "Quem de vocês dois virá comigo?"
+  },
+  {
+   "id": "de-w11-a7-v6",
+   "term": "ehrlich",
+   "translation": "honesto",
+   "example": "Um ehrlich zu sein, ich weiß es nicht.",
+   "exampleTranslation": "Para ser honesto, não sei."
+  },
+  {
+   "id": "de-w11-a7-v7",
+   "term": "denkt",
+   "translation": "(ele) pensa",
+   "example": "Ich weiß nicht, was sie denkt.",
+   "exampleTranslation": "Eu não sei o que ela está pensando."
+  },
+  {
+   "id": "de-w11-a7-v8",
+   "term": "leicht",
+   "translation": "fácil, leve",
+   "example": "Milch wird leicht sauer.",
+   "exampleTranslation": "O leite azeda facilmente."
+  },
+  {
+   "id": "de-w11-a7-x2",
+   "term": "trifft",
+   "translation": "(ele) encontra",
+   "example": "Julia trifft Ana im Kino.",
+   "exampleTranslation": "Julia vai encontrar a Ana no cinema."
+  },
+  {
+   "id": "de-w11-a7-x3",
+   "term": "glaubt",
+   "translation": "(ele) acha, acredita",
+   "example": "Julia glaubt, dass er sehr müde ist.",
+   "exampleTranslation": "Julia acha que ele está muito cansado."
+  }
+ ],
+ "sources": [
+  "3982020",
+  "3670395",
+  "362254",
+  "672286",
+  "2896717",
+  "12163064",
+  "14010916",
+  "820297"
+ ]
+}

@@ -65,14 +65,16 @@
   },
   {
    "id": "en-w17-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "My bike was stolen.",
-    "My bike was stole."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Minha bicicleta foi roubada.”",
+   "tokens": [
+    "My",
+    "bike",
+    "was",
+    "stolen"
    ],
-   "answer": 0,
+   "answer": "My bike was stolen",
    "explanation": "Steal vira stolen.",
    "example": {
     "text": "My bike was stolen.",
@@ -147,16 +149,17 @@
   },
   {
    "id": "en-w17-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “The road has been closed.”?",
+   "explanation": "Com efeito agora: has been.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "The road has been closed.",
+   "rate": 1.05,
    "options": [
     "A ponte foi construída em 1890.",
     "Minha bicicleta foi roubada.",
     "A estrada foi fechada."
    ],
    "answer": 2,
-   "explanation": "Com efeito agora: has been.",
    "why": [
     "“A ponte foi construída em 1890.” se diz “The bridge was built in 1890.”.",
     "“Minha bicicleta foi roubada.” se diz “My bike was stolen.”.",
@@ -210,11 +213,11 @@
    }
   },
   {
-   "id": "en-w17-a4-t",
+   "id": "en-w17-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Minha bicicleta foi roubada.",
-   "instruction": "Escreva em inglês. Use: stolen",
+   "prompt": "My bike was stole.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "My bike was stolen."
    ],
@@ -226,6 +229,25 @@
    "more": {
     "text": "My bag was stolen!",
     "translation": "Minha bolsa foi roubada!"
+   }
+  },
+  {
+   "id": "en-w17-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "O livro foi escrito por um médico.",
+   "instruction": "Escreva em inglês. Use: by",
+   "answers": [
+    "The book was written by a doctor."
+   ],
+   "explanation": "Por = by.",
+   "example": {
+    "text": "The book was written by a doctor.",
+    "translation": "O livro foi escrito por um médico."
+   },
+   "more": {
+    "text": "Can I pay by card?",
+    "translation": "Posso pagar com cartão?"
    }
   },
   {

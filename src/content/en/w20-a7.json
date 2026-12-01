@@ -1,0 +1,421 @@
+{
+ "id": "en-w20-a7",
+ "weekId": "en-w20",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "item",
+     "translation": "item"
+    },
+    {
+     "term": "reflect",
+     "translation": "refletir"
+    },
+    {
+     "term": "equal",
+     "translation": "igual"
+    },
+    {
+     "term": "breath",
+     "translation": "fôlego"
+    },
+    {
+     "term": "climate",
+     "translation": "clima"
+    }
+   ]
+  },
+  {
+   "id": "en-w20-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "item",
+     "translation": "item"
+    },
+    {
+     "term": "reflect",
+     "translation": "refletir"
+    },
+    {
+     "term": "equal",
+     "translation": "igual"
+    },
+    {
+     "term": "breath",
+     "translation": "fôlego"
+    },
+    {
+     "term": "climate",
+     "translation": "clima"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "artist",
+     "translation": "artista"
+    },
+    {
+     "term": "risk",
+     "translation": "risco"
+    },
+    {
+     "term": "pain",
+     "translation": "dor"
+    },
+    {
+     "term": "service",
+     "translation": "serviço"
+    },
+    {
+     "term": "season",
+     "translation": "estação do ano"
+    }
+   ]
+  },
+  {
+   "id": "en-w20-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "artist",
+     "translation": "artista"
+    },
+    {
+     "term": "risk",
+     "translation": "risco"
+    },
+    {
+     "term": "pain",
+     "translation": "dor"
+    },
+    {
+     "term": "service",
+     "translation": "serviço"
+    },
+    {
+     "term": "season",
+     "translation": "estação do ano"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w20-a7-s1",
+   "explanation": "item = item",
+   "example": {
+    "text": "I received an item that I didn't order.",
+    "translation": "Eu recebi um item que não encomendei."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I received an item that I didn't order.",
+   "rate": 1.05,
+   "options": [
+    "Essa decisão se refletirá na sua carreira futura.",
+    "Eu recebi um item que não encomendei.",
+    "Quatro e cinco são nove."
+   ],
+   "answer": 1,
+   "why": [
+    "“Essa decisão se refletirá na sua carreira futura.” se diz “This decision will reflect on his future career.”.",
+    "",
+    "“Quatro e cinco são nove.” se diz “Four and five equal nine.”."
+   ]
+  },
+  {
+   "id": "en-w20-a7-s2",
+   "explanation": "reflect = refletir",
+   "example": {
+    "text": "This decision will reflect on his future career.",
+    "translation": "Essa decisão se refletirá na sua carreira futura."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Essa decisão se refletirá na sua carreira futura.”",
+   "tokens": [
+    "This",
+    "decision",
+    "will",
+    "reflect",
+    "on",
+    "his",
+    "future",
+    "career"
+   ],
+   "answer": "This decision will reflect on his future career"
+  },
+  {
+   "id": "en-w20-a7-s3",
+   "explanation": "equal = igual",
+   "example": {
+    "text": "Four and five equal nine.",
+    "translation": "Quatro e cinco são nove."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Four and five ___ nine. (Quatro e cinco são nove.)",
+   "answers": [
+    "equal"
+   ]
+  },
+  {
+   "id": "en-w20-a7-s4",
+   "explanation": "breath = fôlego",
+   "example": {
+    "text": "I ran out of breath.",
+    "translation": "Eu fiquei sem ar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I ran out of breath.",
+   "rate": 1.05,
+   "options": [
+    "É um clima terrível.",
+    "O Brasil perdeu uma grande artista.",
+    "Eu fiquei sem ar."
+   ],
+   "answer": 2,
+   "why": [
+    "“É um clima terrível.” se diz “It's a terrible climate.”.",
+    "“O Brasil perdeu uma grande artista.” se diz “Brazil lost a great artist.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w20-a7-s5",
+   "explanation": "climate = clima",
+   "example": {
+    "text": "It's a terrible climate.",
+    "translation": "É um clima terrível."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É um clima terrível.”",
+   "tokens": [
+    "It's",
+    "a",
+    "terrible",
+    "climate"
+   ],
+   "answer": "It's a terrible climate"
+  },
+  {
+   "id": "en-w20-a7-s6",
+   "explanation": "artist = artista",
+   "example": {
+    "text": "Brazil lost a great artist.",
+    "translation": "O Brasil perdeu uma grande artista."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Brazil lost a great ___. (O Brasil perdeu uma grande artista.)",
+   "answers": [
+    "artist"
+   ]
+  },
+  {
+   "id": "en-w20-a7-s7",
+   "explanation": "risk = risco",
+   "example": {
+    "text": "I've taken a big risk.",
+    "translation": "Eu corri um grande risco."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I've taken a big risk.",
+   "rate": 1.05,
+   "options": [
+    "Não aguento esta dor.",
+    "O atendimento a clientes deles é ruim.",
+    "Eu corri um grande risco."
+   ],
+   "answer": 2,
+   "why": [
+    "“Não aguento esta dor.” se diz “I can't bear this pain.”.",
+    "“O atendimento a clientes deles é ruim.” se diz “Their customer service is poor.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w20-a7-s8",
+   "explanation": "pain = dor",
+   "example": {
+    "text": "I can't bear this pain.",
+    "translation": "Não aguento esta dor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não aguento esta dor.”",
+   "tokens": [
+    "I",
+    "can't",
+    "bear",
+    "this",
+    "pain"
+   ],
+   "answer": "I can't bear this pain"
+  },
+  {
+   "id": "en-w20-a7-s9",
+   "explanation": "service = serviço",
+   "example": {
+    "text": "Their customer service is poor.",
+    "translation": "O atendimento a clientes deles é ruim."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Their customer ___ is poor. (O atendimento a clientes deles é ruim.)",
+   "answers": [
+    "service"
+   ]
+  },
+  {
+   "id": "en-w20-a7-s10",
+   "explanation": "season = estação do ano",
+   "example": {
+    "text": "Winter is my favorite season.",
+    "translation": "O inverno é a minha estação favorita."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Winter is my favorite season.",
+   "rate": 1.05,
+   "options": [
+    "Eu recebi um item que não encomendei.",
+    "Essa decisão se refletirá na sua carreira futura.",
+    "O inverno é a minha estação favorita."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu recebi um item que não encomendei.” se diz “I received an item that I didn't order.”.",
+    "“Essa decisão se refletirá na sua carreira futura.” se diz “This decision will reflect on his future career.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w20-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I received an item that I didn't order.",
+   "answers": [
+    "I received an item that I didn't order."
+   ],
+   "explanation": "Eu recebi um item que não encomendei.",
+   "lang": "en",
+   "example": {
+    "text": "I received an item that I didn't order.",
+    "translation": "Eu recebi um item que não encomendei."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w20-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I received an item that I didn't order.\nThis decision will reflect on his future career.\nFour and five equal nine.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w20-a7-v1",
+   "term": "item",
+   "translation": "item",
+   "example": "I received an item that I didn't order.",
+   "exampleTranslation": "Eu recebi um item que não encomendei."
+  },
+  {
+   "id": "en-w20-a7-v2",
+   "term": "reflect",
+   "translation": "refletir",
+   "example": "This decision will reflect on his future career.",
+   "exampleTranslation": "Essa decisão se refletirá na sua carreira futura."
+  },
+  {
+   "id": "en-w20-a7-v3",
+   "term": "equal",
+   "translation": "igual",
+   "example": "Four and five equal nine.",
+   "exampleTranslation": "Quatro e cinco são nove."
+  },
+  {
+   "id": "en-w20-a7-v4",
+   "term": "breath",
+   "translation": "fôlego",
+   "example": "I ran out of breath.",
+   "exampleTranslation": "Eu fiquei sem ar."
+  },
+  {
+   "id": "en-w20-a7-v5",
+   "term": "climate",
+   "translation": "clima",
+   "example": "It's a terrible climate.",
+   "exampleTranslation": "É um clima terrível."
+  },
+  {
+   "id": "en-w20-a7-v6",
+   "term": "artist",
+   "translation": "artista",
+   "example": "Brazil lost a great artist.",
+   "exampleTranslation": "O Brasil perdeu uma grande artista."
+  },
+  {
+   "id": "en-w20-a7-v7",
+   "term": "risk",
+   "translation": "risco",
+   "example": "I've taken a big risk.",
+   "exampleTranslation": "Eu corri um grande risco."
+  },
+  {
+   "id": "en-w20-a7-v8",
+   "term": "pain",
+   "translation": "dor",
+   "example": "I can't bear this pain.",
+   "exampleTranslation": "Não aguento esta dor."
+  },
+  {
+   "id": "en-w20-a7-v9",
+   "term": "service",
+   "translation": "serviço",
+   "example": "Their customer service is poor.",
+   "exampleTranslation": "O atendimento a clientes deles é ruim."
+  },
+  {
+   "id": "en-w20-a7-v10",
+   "term": "season",
+   "translation": "estação do ano",
+   "example": "Winter is my favorite season.",
+   "exampleTranslation": "O inverno é a minha estação favorita."
+  }
+ ],
+ "sources": [
+  "10533412",
+  "59499",
+  "11161413",
+  "259206",
+  "1190442",
+  "3064304",
+  "8400339",
+  "57812",
+  "5729827",
+  "2079"
+ ]
+}

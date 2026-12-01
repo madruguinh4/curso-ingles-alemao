@@ -121,14 +121,20 @@
   },
   {
    "id": "en-w15-a6-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "At the end, it was only a cat.",
-    "In the end, it was only a cat."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “No fim, era só um gato.”",
+   "tokens": [
+    "In",
+    "the",
+    "end",
+    "it",
+    "was",
+    "only",
+    "a",
+    "cat"
    ],
-   "answer": 1,
+   "answer": "In the end it was only a cat",
    "explanation": "No fim da história = in the end.",
    "example": {
     "text": "In the end, it was only a cat.",
@@ -143,16 +149,17 @@
   },
   {
    "id": "en-w15-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Luckily, nobody was hurt.”?",
+   "explanation": "Luckily = por sorte.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Luckily, nobody was hurt.",
+   "rate": 1.05,
    "options": [
     "Enquanto eu andava, ouvi um barulho.",
     "De repente, as luzes se apagaram.",
     "Por sorte, ninguém se feriu."
    ],
    "answer": 2,
-   "explanation": "Luckily = por sorte.",
    "why": [
     "“Enquanto eu andava, ouvi um barulho.” se diz “While I was walking, I heard a noise.”.",
     "“De repente, as luzes se apagaram.” se diz “Suddenly, the lights went out.”.",
@@ -203,6 +210,21 @@
    "example": {
     "text": "Luckily, nobody was hurt.",
     "translation": "Por sorte, ninguém se feriu."
+   }
+  },
+  {
+   "id": "en-w15-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "At the end, it was only a cat.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "In the end, it was only a cat."
+   ],
+   "explanation": "No fim da história = in the end.",
+   "example": {
+    "text": "In the end, it was only a cat.",
+    "translation": "No fim, era só um gato."
    }
   },
   {

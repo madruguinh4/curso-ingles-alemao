@@ -1,0 +1,419 @@
+{
+ "id": "en-w02-a9",
+ "weekId": "en-w02",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "cake",
+     "translation": "bolo"
+    },
+    {
+     "term": "uncle",
+     "translation": "tio"
+    },
+    {
+     "term": "guess",
+     "translation": "adivinhar"
+    },
+    {
+     "term": "share",
+     "translation": "dividir"
+    },
+    {
+     "term": "hand",
+     "translation": "mão"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "cake",
+     "translation": "bolo"
+    },
+    {
+     "term": "uncle",
+     "translation": "tio"
+    },
+    {
+     "term": "guess",
+     "translation": "adivinhar"
+    },
+    {
+     "term": "share",
+     "translation": "dividir"
+    },
+    {
+     "term": "hand",
+     "translation": "mão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "strange",
+     "translation": "estranho"
+    },
+    {
+     "term": "little",
+     "translation": "pequeno, pouco"
+    },
+    {
+     "term": "afraid",
+     "translation": "com medo"
+    },
+    {
+     "term": "winter",
+     "translation": "inverno"
+    },
+    {
+     "term": "waiter",
+     "translation": "garçom"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "strange",
+     "translation": "estranho"
+    },
+    {
+     "term": "little",
+     "translation": "pequeno, pouco"
+    },
+    {
+     "term": "afraid",
+     "translation": "com medo"
+    },
+    {
+     "term": "winter",
+     "translation": "inverno"
+    },
+    {
+     "term": "waiter",
+     "translation": "garçom"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w02-a9-s1",
+   "explanation": "cake = bolo",
+   "example": {
+    "text": "I love cake.",
+    "translation": "Eu adoro bolo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I love cake.",
+   "rate": 0.8,
+   "options": [
+    "Eu adoro bolo.",
+    "Quantos anos tem seu tio?",
+    "Você pode adivinhar o que eu tenho?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Quantos anos tem seu tio?” se diz “How old is your uncle?”.",
+    "“Você pode adivinhar o que eu tenho?” se diz “Can you guess what I have?”."
+   ]
+  },
+  {
+   "id": "en-w02-a9-s2",
+   "explanation": "uncle = tio",
+   "example": {
+    "text": "How old is your uncle?",
+    "translation": "Quantos anos tem seu tio?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quantos anos tem seu tio?”",
+   "tokens": [
+    "How",
+    "old",
+    "is",
+    "your",
+    "uncle"
+   ],
+   "answer": "How old is your uncle"
+  },
+  {
+   "id": "en-w02-a9-s3",
+   "explanation": "guess = adivinhar",
+   "example": {
+    "text": "Can you guess what I have?",
+    "translation": "Você pode adivinhar o que eu tenho?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Can you ___ what I have? (Você pode adivinhar o que eu tenho?)",
+   "answers": [
+    "guess"
+   ]
+  },
+  {
+   "id": "en-w02-a9-s4",
+   "explanation": "share = dividir",
+   "example": {
+    "text": "I can share.",
+    "translation": "Eu posso compartilhar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I can share.",
+   "rate": 0.8,
+   "options": [
+    "Eu posso compartilhar.",
+    "Que é isso em sua mão?",
+    "Que história esquisita!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Que é isso em sua mão?” se diz “What's that in your hand?”.",
+    "“Que história esquisita!” se diz “What a strange story!”."
+   ]
+  },
+  {
+   "id": "en-w02-a9-s5",
+   "explanation": "hand = mão",
+   "example": {
+    "text": "What's that in your hand?",
+    "translation": "Que é isso em sua mão?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Que é isso em sua mão?”",
+   "tokens": [
+    "What's",
+    "that",
+    "in",
+    "your",
+    "hand"
+   ],
+   "answer": "What's that in your hand"
+  },
+  {
+   "id": "en-w02-a9-s6",
+   "explanation": "strange = estranho",
+   "example": {
+    "text": "What a strange story!",
+    "translation": "Que história esquisita!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What a ___ story! (Que história esquisita!)",
+   "answers": [
+    "strange"
+   ]
+  },
+  {
+   "id": "en-w02-a9-s7",
+   "explanation": "little = pequeno, pouco",
+   "example": {
+    "text": "It is a little cold.",
+    "translation": "Está um pouco frio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It is a little cold.",
+   "rate": 0.8,
+   "options": [
+    "Está um pouco frio.",
+    "Eu acho que não é verdade.",
+    "Eu amo o inverno."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu acho que não é verdade.” se diz “I'm afraid it's not true.”.",
+    "“Eu amo o inverno.” se diz “I love winter.”."
+   ]
+  },
+  {
+   "id": "en-w02-a9-s8",
+   "explanation": "afraid = com medo",
+   "example": {
+    "text": "I'm afraid it's not true.",
+    "translation": "Eu acho que não é verdade."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu acho que não é verdade.”",
+   "tokens": [
+    "I'm",
+    "afraid",
+    "it's",
+    "not",
+    "true"
+   ],
+   "answer": "I'm afraid it's not true"
+  },
+  {
+   "id": "en-w02-a9-s9",
+   "explanation": "winter = inverno",
+   "example": {
+    "text": "I love winter.",
+    "translation": "Eu amo o inverno."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I love ___. (Eu amo o inverno.)",
+   "answers": [
+    "winter"
+   ]
+  },
+  {
+   "id": "en-w02-a9-s10",
+   "explanation": "waiter = garçom",
+   "example": {
+    "text": "I'm not a waiter.",
+    "translation": "Não sou garçom."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm not a waiter.",
+   "rate": 0.8,
+   "options": [
+    "Não sou garçom.",
+    "Eu adoro bolo.",
+    "Quantos anos tem seu tio?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu adoro bolo.” se diz “I love cake.”.",
+    "“Quantos anos tem seu tio?” se diz “How old is your uncle?”."
+   ]
+  },
+  {
+   "id": "en-w02-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I love cake.",
+   "answers": [
+    "I love cake."
+   ],
+   "explanation": "Eu adoro bolo.",
+   "lang": "en",
+   "example": {
+    "text": "I love cake.",
+    "translation": "Eu adoro bolo."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w02-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I love cake.\nHow old is your uncle?\nCan you guess what I have?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w02-a9-v1",
+   "term": "cake",
+   "translation": "bolo",
+   "example": "I love cake.",
+   "exampleTranslation": "Eu adoro bolo."
+  },
+  {
+   "id": "en-w02-a9-v2",
+   "term": "uncle",
+   "translation": "tio",
+   "example": "How old is your uncle?",
+   "exampleTranslation": "Quantos anos tem seu tio?"
+  },
+  {
+   "id": "en-w02-a9-v3",
+   "term": "guess",
+   "translation": "adivinhar",
+   "example": "Can you guess what I have?",
+   "exampleTranslation": "Você pode adivinhar o que eu tenho?"
+  },
+  {
+   "id": "en-w02-a9-v4",
+   "term": "share",
+   "translation": "dividir",
+   "example": "I can share.",
+   "exampleTranslation": "Eu posso compartilhar."
+  },
+  {
+   "id": "en-w02-a9-v5",
+   "term": "hand",
+   "translation": "mão",
+   "example": "What's that in your hand?",
+   "exampleTranslation": "Que é isso em sua mão?"
+  },
+  {
+   "id": "en-w02-a9-v6",
+   "term": "strange",
+   "translation": "estranho",
+   "example": "What a strange story!",
+   "exampleTranslation": "Que história esquisita!"
+  },
+  {
+   "id": "en-w02-a9-v7",
+   "term": "little",
+   "translation": "pequeno, pouco",
+   "example": "It is a little cold.",
+   "exampleTranslation": "Está um pouco frio."
+  },
+  {
+   "id": "en-w02-a9-v8",
+   "term": "afraid",
+   "translation": "com medo",
+   "example": "I'm afraid it's not true.",
+   "exampleTranslation": "Eu acho que não é verdade."
+  },
+  {
+   "id": "en-w02-a9-v9",
+   "term": "winter",
+   "translation": "inverno",
+   "example": "I love winter.",
+   "exampleTranslation": "Eu amo o inverno."
+  },
+  {
+   "id": "en-w02-a9-v10",
+   "term": "waiter",
+   "translation": "garçom",
+   "example": "I'm not a waiter.",
+   "exampleTranslation": "Não sou garçom."
+  }
+ ],
+ "sources": [
+  "3825948",
+  "70997",
+  "246634",
+  "3041937",
+  "2535071",
+  "1449783",
+  "488166",
+  "2545437",
+  "3818513",
+  "11170579"
+ ]
+}

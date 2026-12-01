@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w14-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Versprechen",
+     "translation": "prometer"
+    },
+    {
+     "term": "aufgeben",
+     "translation": "desistir"
+    },
+    {
+     "term": "gedacht",
+     "translation": "pensado"
+    },
+    {
+     "term": "Kuss",
+     "translation": "beijo"
+    },
+    {
+     "term": "warm",
+     "translation": "quente"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -235,25 +264,26 @@
   },
   {
    "id": "de-w14-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “perguntar-se”?",
-   "options": [
-    "wissen",
-    "sich fragen",
-    "ob"
-   ],
-   "answer": 1,
    "explanation": "sich fragen = perguntar-se",
-   "why": [
-    "“wissen” quer dizer “saber”.",
-    "",
-    "“ob” quer dizer “se (dúvida)”."
-   ],
    "example": {
     "text": "Ich frage mich, warum er so müde ist.",
     "translation": "Eu me pergunto por que ele está tão cansado."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "sich fragen",
+   "rate": 0.95,
+   "options": [
+    "saber",
+    "perguntar-se",
+    "se (dúvida)"
+   ],
+   "answer": 1,
+   "why": [
+    "“saber” se diz “wissen”.",
+    "",
+    "“se (dúvida)” se diz “ob”."
+   ]
   },
   {
    "id": "de-w14-a1-d",
@@ -325,6 +355,34 @@
    "translation": "saber",
    "example": "Wissen Sie, wo der Bahnhof ist?",
    "exampleTranslation": "O senhor sabe onde fica a estação?"
+  },
+  {
+   "id": "de-w14-a1-y1",
+   "term": "fragt",
+   "translation": "(ele) pergunta",
+   "example": "Sie fragt, was das kostet.",
+   "exampleTranslation": "Ela pergunta quanto custa isso."
+  },
+  {
+   "id": "de-w14-a1-y2",
+   "term": "frage",
+   "translation": "(eu) pergunto",
+   "example": "Ich frage mich, warum er so müde ist.",
+   "exampleTranslation": "Eu me pergunto por que ele está tão cansado."
+  },
+  {
+   "id": "de-w14-a1-y3",
+   "term": "Post",
+   "translation": "correio",
+   "example": "Entschuldigung, wissen Sie, wo die Post ist?",
+   "exampleTranslation": "Com licença, sabe onde fica o correio?"
+  },
+  {
+   "id": "de-w14-a1-y4",
+   "term": "offen",
+   "translation": "aberto",
+   "example": "Und wissen Sie, ob sie offen ist?",
+   "exampleTranslation": "E sabe se está aberto?"
   },
   {
    "id": "de-w14-a1-x1",

@@ -67,14 +67,15 @@
   },
   {
    "id": "en-w04-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "It's seven o'clock.",
-    "It's seven hours."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “São sete horas.”",
+   "tokens": [
+    "It's",
+    "seven",
+    "o'clock"
    ],
-   "answer": 0,
+   "answer": "It's seven o'clock",
    "explanation": "O'clock só na hora cheia.",
    "example": {
     "text": "It's seven o'clock.",
@@ -146,16 +147,17 @@
   },
   {
    "id": "en-w04-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “The shop opens at ten.”?",
+   "explanation": "Com he, she ou it, entra um s: opens.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "The shop opens at ten.",
+   "rate": 0.8,
    "options": [
     "Que horas são?",
     "São sete horas.",
     "A loja abre às dez."
    ],
    "answer": 2,
-   "explanation": "Com he, she ou it, entra um s: opens.",
    "why": [
     "“Que horas são?” se diz “What time is it?”.",
     "“São sete horas.” se diz “It's seven o'clock.”.",
@@ -217,11 +219,11 @@
    }
   },
   {
-   "id": "en-w04-a2-t",
+   "id": "en-w04-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "São sete horas.",
-   "instruction": "Escreva em inglês. Use: o'clock",
+   "prompt": "It's seven hours.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "It's seven o'clock.",
     "It is seven o'clock."
@@ -230,6 +232,22 @@
    "example": {
     "text": "It's seven o'clock.",
     "translation": "São sete horas."
+   }
+  },
+  {
+   "id": "en-w04-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "São oito e meia.",
+   "instruction": "Escreva em inglês. Use: half",
+   "answers": [
+    "It's half past eight.",
+    "It is half past eight."
+   ],
+   "explanation": "Half past = e meia.",
+   "example": {
+    "text": "It's half past eight.",
+    "translation": "São oito e meia."
    }
   },
   {

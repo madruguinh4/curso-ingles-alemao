@@ -38,13 +38,19 @@
    "id": "de-w11-a2-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Ich glaube, dass er krank ist.”?",
    "options": [
-    "dass er krank ist",
-    "dass er ist krank"
+    "Que bom que você está aqui.",
+    "Sei que ele fala alemão.",
+    "Acho que ele está doente."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Depois de dass, o verbo vai para o fim.",
+   "why": [
+    "“Que bom que você está aqui.” se diz “Es ist gut, dass du da bist.”.",
+    "“Sei que ele fala alemão.” se diz “Ich weiß, dass er Deutsch spricht.”.",
+    ""
+   ],
    "example": {
     "text": "Ich glaube, dass er krank ist.",
     "translation": "Acho que ele está doente."
@@ -146,16 +152,17 @@
   },
   {
    "id": "de-w11-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Meiner Meinung nach ist das falsch.”?",
+   "explanation": "Depois, o verbo vem logo.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Meiner Meinung nach ist das falsch.",
+   "rate": 0.95,
    "options": [
     "Na minha opinião, isso está errado.",
     "Acho que ele está doente.",
     "Que bom que você está aqui."
    ],
    "answer": 0,
-   "explanation": "Depois, o verbo vem logo.",
    "why": [
     "",
     "“Acho que ele está doente.” se diz “Ich glaube, dass er krank ist.”.",
@@ -210,6 +217,26 @@
    "example": {
     "text": "Meiner Meinung nach ist das falsch.",
     "translation": "Na minha opinião, isso está errado."
+   }
+  },
+  {
+   "id": "de-w11-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "dass er ist krank",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "dass er krank ist",
+    "Ich glaube, dass er krank ist."
+   ],
+   "explanation": "Depois de dass, o verbo vai para o fim.",
+   "example": {
+    "text": "Ich glaube, dass er krank ist.",
+    "translation": "Acho que ele está doente."
+   },
+   "more": {
+    "text": "Es ist gut, dass du da bist.",
+    "translation": "Que bom que você está aqui."
    }
   },
   {

@@ -1,0 +1,419 @@
+{
+ "id": "en-w08-a10",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "goal",
+     "translation": "meta, gol"
+    },
+    {
+     "term": "wall",
+     "translation": "parede"
+    },
+    {
+     "term": "body",
+     "translation": "corpo"
+    },
+    {
+     "term": "personal",
+     "translation": "pessoal"
+    },
+    {
+     "term": "neck",
+     "translation": "pescoço"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "goal",
+     "translation": "meta, gol"
+    },
+    {
+     "term": "wall",
+     "translation": "parede"
+    },
+    {
+     "term": "body",
+     "translation": "corpo"
+    },
+    {
+     "term": "personal",
+     "translation": "pessoal"
+    },
+    {
+     "term": "neck",
+     "translation": "pescoço"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "successful",
+     "translation": "bem-sucedido"
+    },
+    {
+     "term": "pet",
+     "translation": "animal de estimação"
+    },
+    {
+     "term": "ugly",
+     "translation": "feio"
+    },
+    {
+     "term": "Wednesday",
+     "translation": "quarta-feira"
+    },
+    {
+     "term": "awake",
+     "translation": "acordado"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "successful",
+     "translation": "bem-sucedido"
+    },
+    {
+     "term": "pet",
+     "translation": "animal de estimação"
+    },
+    {
+     "term": "ugly",
+     "translation": "feio"
+    },
+    {
+     "term": "Wednesday",
+     "translation": "quarta-feira"
+    },
+    {
+     "term": "awake",
+     "translation": "acordado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w08-a10-s1",
+   "explanation": "goal = meta, gol",
+   "example": {
+    "text": "Is that your goal?",
+    "translation": "É este seu objetivo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Is that your goal?",
+   "rate": 0.8,
+   "options": [
+    "Essa parede está fria.",
+    "É este seu objetivo?",
+    "Ela tem um ótimo corpo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Essa parede está fria.” se diz “That wall is cold.”.",
+    "",
+    "“Ela tem um ótimo corpo.” se diz “She has a great body.”."
+   ]
+  },
+  {
+   "id": "en-w08-a10-s2",
+   "explanation": "wall = parede",
+   "example": {
+    "text": "That wall is cold.",
+    "translation": "Essa parede está fria."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Essa parede está fria.”",
+   "tokens": [
+    "That",
+    "wall",
+    "is",
+    "cold"
+   ],
+   "answer": "That wall is cold"
+  },
+  {
+   "id": "en-w08-a10-s3",
+   "explanation": "body = corpo",
+   "example": {
+    "text": "She has a great body.",
+    "translation": "Ela tem um ótimo corpo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She has a great ___. (Ela tem um ótimo corpo.)",
+   "answers": [
+    "body"
+   ]
+  },
+  {
+   "id": "en-w08-a10-s4",
+   "explanation": "personal = pessoal",
+   "example": {
+    "text": "We know little of his personal history.",
+    "translation": "Sabemos pouco sobre sua história pessoal."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We know little of his personal history.",
+   "rate": 0.8,
+   "options": [
+    "O meu pescoço dói um pouco.",
+    "Nós conseguimos.",
+    "Sabemos pouco sobre sua história pessoal."
+   ],
+   "answer": 2,
+   "why": [
+    "“O meu pescoço dói um pouco.” se diz “My neck does hurt a little.”.",
+    "“Nós conseguimos.” se diz “We were successful!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w08-a10-s5",
+   "explanation": "neck = pescoço",
+   "example": {
+    "text": "My neck does hurt a little.",
+    "translation": "O meu pescoço dói um pouco."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O meu pescoço dói um pouco.”",
+   "tokens": [
+    "My",
+    "neck",
+    "does",
+    "hurt",
+    "a",
+    "little"
+   ],
+   "answer": "My neck does hurt a little"
+  },
+  {
+   "id": "en-w08-a10-s6",
+   "explanation": "successful = bem-sucedido",
+   "example": {
+    "text": "We were successful!",
+    "translation": "Nós conseguimos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We were ___! (Nós conseguimos.)",
+   "answers": [
+    "successful"
+   ]
+  },
+  {
+   "id": "en-w08-a10-s7",
+   "explanation": "pet = animal de estimação",
+   "example": {
+    "text": "Do you have a pet?",
+    "translation": "Você tem um bicho de estimação?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you have a pet?",
+   "rate": 0.8,
+   "options": [
+    "O meu cabelo é muito feio.",
+    "Você está livre na quarta-feira?",
+    "Você tem um bicho de estimação?"
+   ],
+   "answer": 2,
+   "why": [
+    "“O meu cabelo é muito feio.” se diz “My hair is very ugly.”.",
+    "“Você está livre na quarta-feira?” se diz “Are you free on Wednesday?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w08-a10-s8",
+   "explanation": "ugly = feio",
+   "example": {
+    "text": "My hair is very ugly.",
+    "translation": "O meu cabelo é muito feio."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O meu cabelo é muito feio.”",
+   "tokens": [
+    "My",
+    "hair",
+    "is",
+    "very",
+    "ugly"
+   ],
+   "answer": "My hair is very ugly"
+  },
+  {
+   "id": "en-w08-a10-s9",
+   "explanation": "Wednesday = quarta-feira",
+   "example": {
+    "text": "Are you free on Wednesday?",
+    "translation": "Você está livre na quarta-feira?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Are you free on ___? (Você está livre na quarta-feira?)",
+   "answers": [
+    "Wednesday"
+   ]
+  },
+  {
+   "id": "en-w08-a10-s10",
+   "explanation": "awake = acordado",
+   "example": {
+    "text": "I didn't know you were awake.",
+    "translation": "Eu não sabia que você estava acordado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I didn't know you were awake.",
+   "rate": 0.8,
+   "options": [
+    "Eu não sabia que você estava acordado.",
+    "É este seu objetivo?",
+    "Essa parede está fria."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“É este seu objetivo?” se diz “Is that your goal?”.",
+    "“Essa parede está fria.” se diz “That wall is cold.”."
+   ]
+  },
+  {
+   "id": "en-w08-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Is that your goal?",
+   "answers": [
+    "Is that your goal?"
+   ],
+   "explanation": "É este seu objetivo?",
+   "lang": "en",
+   "example": {
+    "text": "Is that your goal?",
+    "translation": "É este seu objetivo?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w08-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Is that your goal?\nThat wall is cold.\nShe has a great body.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w08-a10-v1",
+   "term": "goal",
+   "translation": "meta, gol",
+   "example": "Is that your goal?",
+   "exampleTranslation": "É este seu objetivo?"
+  },
+  {
+   "id": "en-w08-a10-v2",
+   "term": "wall",
+   "translation": "parede",
+   "example": "That wall is cold.",
+   "exampleTranslation": "Essa parede está fria."
+  },
+  {
+   "id": "en-w08-a10-v3",
+   "term": "body",
+   "translation": "corpo",
+   "example": "She has a great body.",
+   "exampleTranslation": "Ela tem um ótimo corpo."
+  },
+  {
+   "id": "en-w08-a10-v4",
+   "term": "personal",
+   "translation": "pessoal",
+   "example": "We know little of his personal history.",
+   "exampleTranslation": "Sabemos pouco sobre sua história pessoal."
+  },
+  {
+   "id": "en-w08-a10-v5",
+   "term": "neck",
+   "translation": "pescoço",
+   "example": "My neck does hurt a little.",
+   "exampleTranslation": "O meu pescoço dói um pouco."
+  },
+  {
+   "id": "en-w08-a10-v6",
+   "term": "successful",
+   "translation": "bem-sucedido",
+   "example": "We were successful!",
+   "exampleTranslation": "Nós conseguimos."
+  },
+  {
+   "id": "en-w08-a10-v7",
+   "term": "pet",
+   "translation": "animal de estimação",
+   "example": "Do you have a pet?",
+   "exampleTranslation": "Você tem um bicho de estimação?"
+  },
+  {
+   "id": "en-w08-a10-v8",
+   "term": "ugly",
+   "translation": "feio",
+   "example": "My hair is very ugly.",
+   "exampleTranslation": "O meu cabelo é muito feio."
+  },
+  {
+   "id": "en-w08-a10-v9",
+   "term": "Wednesday",
+   "translation": "quarta-feira",
+   "example": "Are you free on Wednesday?",
+   "exampleTranslation": "Você está livre na quarta-feira?"
+  },
+  {
+   "id": "en-w08-a10-v10",
+   "term": "awake",
+   "translation": "acordado",
+   "example": "I didn't know you were awake.",
+   "exampleTranslation": "Eu não sabia que você estava acordado."
+  }
+ ],
+ "sources": [
+  "2897082",
+  "1622694",
+  "2342352",
+  "287764",
+  "3831730",
+  "2826692",
+  "953189",
+  "3341599",
+  "1600538",
+  "3651434"
+ ]
+}

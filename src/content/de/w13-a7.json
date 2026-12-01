@@ -1,0 +1,435 @@
+{
+ "id": "de-w13-a7",
+ "weekId": "de-w13",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wohl",
+     "translation": "bem, provavelmente"
+    },
+    {
+     "term": "Sorgen",
+     "translation": "preocupações"
+    },
+    {
+     "term": "große",
+     "translation": "grande"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wohl",
+     "translation": "bem, provavelmente"
+    },
+    {
+     "term": "Sorgen",
+     "translation": "preocupações"
+    },
+    {
+     "term": "große",
+     "translation": "grande"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Spaß",
+     "translation": "diversão"
+    },
+    {
+     "term": "Glaubst",
+     "translation": "(você) acha"
+    },
+    {
+     "term": "Mensch",
+     "translation": "ser humano"
+    },
+    {
+     "term": "gedacht",
+     "translation": "pensado"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Spaß",
+     "translation": "diversão"
+    },
+    {
+     "term": "Glaubst",
+     "translation": "(você) acha"
+    },
+    {
+     "term": "Mensch",
+     "translation": "ser humano"
+    },
+    {
+     "term": "gedacht",
+     "translation": "pensado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Chef",
+     "translation": "chefe"
+    },
+    {
+     "term": "Fragen",
+     "translation": "perguntas, perguntar"
+    },
+    {
+     "term": "stellen",
+     "translation": "pôr, fazer (pergunta)"
+    },
+    {
+     "term": "sich",
+     "translation": "se"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Chef",
+     "translation": "chefe"
+    },
+    {
+     "term": "Fragen",
+     "translation": "perguntas, perguntar"
+    },
+    {
+     "term": "stellen",
+     "translation": "pôr, fazer (pergunta)"
+    },
+    {
+     "term": "sich",
+     "translation": "se"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w13-a7-s1",
+   "explanation": "wohl = bem, provavelmente",
+   "example": {
+    "text": "Ich fühle mich nicht wohl.",
+    "translation": "Eu não me sinto bem."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich fühle mich nicht wohl.",
+   "rate": 0.95,
+   "options": [
+    "Eu não me sinto bem.",
+    "Não se preocupe conosco!",
+    "Preocupo-me muito com ela."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não se preocupe conosco!” se diz “Mach dir um uns keine Sorgen!”.",
+    "“Preocupo-me muito com ela.” se diz “Ich mache mir um sie große Sorgen.”."
+   ]
+  },
+  {
+   "id": "de-w13-a7-s2",
+   "explanation": "Sorgen = preocupações",
+   "example": {
+    "text": "Mach dir um uns keine Sorgen!",
+    "translation": "Não se preocupe conosco!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não se preocupe conosco!”",
+   "tokens": [
+    "Mach",
+    "dir",
+    "um",
+    "uns",
+    "keine",
+    "Sorgen"
+   ],
+   "answer": "Mach dir um uns keine Sorgen"
+  },
+  {
+   "id": "de-w13-a7-s3",
+   "explanation": "große = grande",
+   "example": {
+    "text": "Ich mache mir um sie große Sorgen.",
+    "translation": "Preocupo-me muito com ela."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich mache mir um sie ___ Sorgen. (Preocupo-me muito com ela.)",
+   "answers": [
+    "große"
+   ]
+  },
+  {
+   "id": "de-w13-a7-s4",
+   "explanation": "Spaß = diversão",
+   "example": {
+    "text": "Lernen macht Spaß.",
+    "translation": "Aprender é divertido."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Lernen macht Spaß.",
+   "rate": 0.95,
+   "options": [
+    "Você acha que a Mary gosta de você?",
+    "Aprender é divertido.",
+    "Você não é pessoa em quem se possa confiar."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você acha que a Mary gosta de você?” se diz “Glaubst du, dass Maria dich mag?”.",
+    "",
+    "“Você não é pessoa em quem se possa confiar.” se diz “Du bist kein Mensch, dem man vertrauen kann.”."
+   ]
+  },
+  {
+   "id": "de-w13-a7-s5",
+   "explanation": "Glaubst = (você) acha",
+   "example": {
+    "text": "Glaubst du, dass Maria dich mag?",
+    "translation": "Você acha que a Mary gosta de você?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você acha que a Mary gosta de você?”",
+   "tokens": [
+    "Glaubst",
+    "du",
+    "dass",
+    "Maria",
+    "dich",
+    "mag"
+   ],
+   "answer": "Glaubst du dass Maria dich mag"
+  },
+  {
+   "id": "de-w13-a7-s6",
+   "explanation": "Mensch = ser humano",
+   "example": {
+    "text": "Du bist kein Mensch, dem man vertrauen kann.",
+    "translation": "Você não é pessoa em quem se possa confiar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du bist kein ___, dem man vertrauen kann. (Você não é pessoa em quem se possa confiar.)",
+   "answers": [
+    "Mensch"
+   ]
+  },
+  {
+   "id": "de-w13-a7-s7",
+   "explanation": "gedacht = pensado",
+   "example": {
+    "text": "Heute habe ich an dich gedacht.",
+    "translation": "Hoje, lembrei-me de você."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Heute habe ich an dich gedacht.",
+   "rate": 0.95,
+   "options": [
+    "Eu não me sinto bem.",
+    "Hoje, lembrei-me de você.",
+    "Não se preocupe conosco!"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu não me sinto bem.” se diz “Ich fühle mich nicht wohl.”.",
+    "",
+    "“Não se preocupe conosco!” se diz “Mach dir um uns keine Sorgen!”."
+   ]
+  },
+  {
+   "id": "de-w13-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich fühle mich nicht wohl.",
+   "answers": [
+    "Ich fühle mich nicht wohl."
+   ],
+   "explanation": "Eu não me sinto bem.",
+   "lang": "de",
+   "example": {
+    "text": "Ich fühle mich nicht wohl.",
+    "translation": "Eu não me sinto bem."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Die neue Arbeit",
+   "sentences": [
+    {
+     "text": "Tom hat eine neue Arbeit.",
+     "translation": "Tom tem um novo trabalho."
+    },
+    {
+     "text": "Er muss früh aufstehen, aber er muss keine Uniform tragen.",
+     "translation": "Ele tem que levantar cedo, mas não precisa usar uniforme."
+    },
+    {
+     "text": "Sein Chef sagt, dass er Fragen stellen darf.",
+     "translation": "O chefe diz que ele pode fazer perguntas."
+    },
+    {
+     "text": "Tom freut sich auf den ersten Tag.",
+     "translation": "Tom está ansioso pelo primeiro dia."
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Tom não precisa fazer?",
+   "options": [
+    "Usar uniforme",
+    "Levantar cedo",
+    "Fazer perguntas"
+   ],
+   "answer": 0,
+   "explanation": "Usar uniforme.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Er muss früh aufstehen, aber er muss keine Uniform tragen.",
+    "translation": "Ele tem que levantar cedo, mas não precisa usar uniforme."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w13-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich fühle mich nicht wohl.\nMach dir um uns keine Sorgen!\nIch mache mir um sie große Sorgen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w13-a7-v1",
+   "term": "wohl",
+   "translation": "bem, provavelmente",
+   "example": "Ich fühle mich nicht wohl.",
+   "exampleTranslation": "Eu não me sinto bem."
+  },
+  {
+   "id": "de-w13-a7-v2",
+   "term": "Sorgen",
+   "translation": "preocupações",
+   "example": "Mach dir um uns keine Sorgen!",
+   "exampleTranslation": "Não se preocupe conosco!"
+  },
+  {
+   "id": "de-w13-a7-v3",
+   "term": "große",
+   "translation": "grande",
+   "example": "Ich mache mir um sie große Sorgen.",
+   "exampleTranslation": "Preocupo-me muito com ela."
+  },
+  {
+   "id": "de-w13-a7-v4",
+   "term": "Spaß",
+   "translation": "diversão",
+   "example": "Lernen macht Spaß.",
+   "exampleTranslation": "Aprender é divertido."
+  },
+  {
+   "id": "de-w13-a7-v5",
+   "term": "Glaubst",
+   "translation": "(você) acha",
+   "example": "Glaubst du, dass Maria dich mag?",
+   "exampleTranslation": "Você acha que a Mary gosta de você?"
+  },
+  {
+   "id": "de-w13-a7-v6",
+   "term": "Mensch",
+   "translation": "ser humano",
+   "example": "Du bist kein Mensch, dem man vertrauen kann.",
+   "exampleTranslation": "Você não é pessoa em quem se possa confiar."
+  },
+  {
+   "id": "de-w13-a7-v7",
+   "term": "gedacht",
+   "translation": "pensado",
+   "example": "Heute habe ich an dich gedacht.",
+   "exampleTranslation": "Hoje, lembrei-me de você."
+  },
+  {
+   "id": "de-w13-a7-x1",
+   "term": "Chef",
+   "translation": "chefe",
+   "example": "Sein Chef sagt, dass er Fragen stellen darf.",
+   "exampleTranslation": "O chefe diz que ele pode fazer perguntas."
+  },
+  {
+   "id": "de-w13-a7-x2",
+   "term": "Fragen",
+   "translation": "perguntas, perguntar",
+   "example": "Sein Chef sagt, dass er Fragen stellen darf.",
+   "exampleTranslation": "O chefe diz que ele pode fazer perguntas."
+  },
+  {
+   "id": "de-w13-a7-x3",
+   "term": "stellen",
+   "translation": "pôr, fazer (pergunta)",
+   "example": "Sein Chef sagt, dass er Fragen stellen darf.",
+   "exampleTranslation": "O chefe diz que ele pode fazer perguntas."
+  },
+  {
+   "id": "de-w13-a7-x4",
+   "term": "sich",
+   "translation": "se",
+   "example": "Tom freut sich auf den ersten Tag.",
+   "exampleTranslation": "Tom está ansioso pelo primeiro dia."
+  }
+ ],
+ "sources": [
+  "1470884",
+  "6167180",
+  "3464346",
+  "7761446",
+  "9942453",
+  "2911870",
+  "4542431"
+ ]
+}

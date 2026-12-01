@@ -1,0 +1,420 @@
+{
+ "id": "de-w07-a8",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Hals",
+     "translation": "pescoço, garganta"
+    },
+    {
+     "term": "früher",
+     "translation": "antigamente"
+    },
+    {
+     "term": "Versuch",
+     "translation": "tentativa"
+    },
+    {
+     "term": "Hose",
+     "translation": "calça"
+    },
+    {
+     "term": "Mittagessen",
+     "translation": "almoço"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Hals",
+     "translation": "pescoço, garganta"
+    },
+    {
+     "term": "früher",
+     "translation": "antigamente"
+    },
+    {
+     "term": "Versuch",
+     "translation": "tentativa"
+    },
+    {
+     "term": "Hose",
+     "translation": "calça"
+    },
+    {
+     "term": "Mittagessen",
+     "translation": "almoço"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Tasse",
+     "translation": "xícara"
+    },
+    {
+     "term": "kauft",
+     "translation": "(ele) compra"
+    },
+    {
+     "term": "Französisch",
+     "translation": "francês"
+    },
+    {
+     "term": "kaufe",
+     "translation": "(eu) compro"
+    },
+    {
+     "term": "Fieber",
+     "translation": "febre"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Tasse",
+     "translation": "xícara"
+    },
+    {
+     "term": "kauft",
+     "translation": "(ele) compra"
+    },
+    {
+     "term": "Französisch",
+     "translation": "francês"
+    },
+    {
+     "term": "kaufe",
+     "translation": "(eu) compro"
+    },
+    {
+     "term": "Fieber",
+     "translation": "febre"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w07-a8-s1",
+   "explanation": "Hals = pescoço, garganta",
+   "example": {
+    "text": "Mein Hals tut weh.",
+    "translation": "Minha garganta dói."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mein Hals tut weh.",
+   "rate": 0.8,
+   "options": [
+    "Eu costumava beber cerveja.",
+    "Tente nadar!",
+    "Minha garganta dói."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu costumava beber cerveja.” se diz “Ich habe früher Bier getrunken.”.",
+    "“Tente nadar!” se diz “Versuch zu schwimmen!”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w07-a8-s2",
+   "explanation": "früher = antigamente",
+   "example": {
+    "text": "Ich habe früher Bier getrunken.",
+    "translation": "Eu costumava beber cerveja."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu costumava beber cerveja.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "früher",
+    "Bier",
+    "getrunken"
+   ],
+   "answer": "Ich habe früher Bier getrunken"
+  },
+  {
+   "id": "de-w07-a8-s3",
+   "explanation": "Versuch = tentativa",
+   "example": {
+    "text": "Versuch zu schwimmen!",
+    "translation": "Tente nadar!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ zu schwimmen! (Tente nadar!)",
+   "answers": [
+    "Versuch"
+   ]
+  },
+  {
+   "id": "de-w07-a8-s4",
+   "explanation": "Hose = calça",
+   "example": {
+    "text": "Kann ich diese Hose anprobieren?",
+    "translation": "Posso experimentar esta calça?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Kann ich diese Hose anprobieren?",
+   "rate": 0.8,
+   "options": [
+    "O que você tem para o almoço hoje?",
+    "Eu gostaria de uma xícara de café.",
+    "Posso experimentar esta calça?"
+   ],
+   "answer": 2,
+   "why": [
+    "“O que você tem para o almoço hoje?” se diz “Was hast du heute zum Mittagessen?”.",
+    "“Eu gostaria de uma xícara de café.” se diz “Ich nehme eine Tasse Kaffee.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w07-a8-s5",
+   "explanation": "Mittagessen = almoço",
+   "example": {
+    "text": "Was hast du heute zum Mittagessen?",
+    "translation": "O que você tem para o almoço hoje?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que você tem para o almoço hoje?”",
+   "tokens": [
+    "Was",
+    "hast",
+    "du",
+    "heute",
+    "zum",
+    "Mittagessen"
+   ],
+   "answer": "Was hast du heute zum Mittagessen"
+  },
+  {
+   "id": "de-w07-a8-s6",
+   "explanation": "Tasse = xícara",
+   "example": {
+    "text": "Ich nehme eine Tasse Kaffee.",
+    "translation": "Eu gostaria de uma xícara de café."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich nehme eine ___ Kaffee. (Eu gostaria de uma xícara de café.)",
+   "answers": [
+    "Tasse"
+   ]
+  },
+  {
+   "id": "de-w07-a8-s7",
+   "explanation": "kauft = (ele) compra",
+   "example": {
+    "text": "Sie kauft immer Milch.",
+    "translation": "Ela sempre compra leite."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie kauft immer Milch.",
+   "rate": 0.8,
+   "options": [
+    "Ela sempre compra leite.",
+    "Você fala francês muito bem.",
+    "Eu compro pão."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você fala francês muito bem.” se diz “Du sprichst sehr gut Französisch.”.",
+    "“Eu compro pão.” se diz “Ich kaufe Brot.”."
+   ]
+  },
+  {
+   "id": "de-w07-a8-s8",
+   "explanation": "Französisch = francês",
+   "example": {
+    "text": "Du sprichst sehr gut Französisch.",
+    "translation": "Você fala francês muito bem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você fala francês muito bem.”",
+   "tokens": [
+    "Du",
+    "sprichst",
+    "sehr",
+    "gut",
+    "Französisch"
+   ],
+   "answer": "Du sprichst sehr gut Französisch"
+  },
+  {
+   "id": "de-w07-a8-s9",
+   "explanation": "kaufe = (eu) compro",
+   "example": {
+    "text": "Ich kaufe Brot.",
+    "translation": "Eu compro pão."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ Brot. (Eu compro pão.)",
+   "answers": [
+    "kaufe"
+   ]
+  },
+  {
+   "id": "de-w07-a8-s10",
+   "explanation": "Fieber = febre",
+   "example": {
+    "text": "Er hat Fieber und Kopfschmerzen.",
+    "translation": "Ele está com febre e dor de cabeça."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er hat Fieber und Kopfschmerzen.",
+   "rate": 0.8,
+   "options": [
+    "Minha garganta dói.",
+    "Ele está com febre e dor de cabeça.",
+    "Eu costumava beber cerveja."
+   ],
+   "answer": 1,
+   "why": [
+    "“Minha garganta dói.” se diz “Mein Hals tut weh.”.",
+    "",
+    "“Eu costumava beber cerveja.” se diz “Ich habe früher Bier getrunken.”."
+   ]
+  },
+  {
+   "id": "de-w07-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Mein Hals tut weh.",
+   "answers": [
+    "Mein Hals tut weh."
+   ],
+   "explanation": "Minha garganta dói.",
+   "lang": "de",
+   "example": {
+    "text": "Mein Hals tut weh.",
+    "translation": "Minha garganta dói."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w07-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Mein Hals tut weh.\nIch habe früher Bier getrunken.\nVersuch zu schwimmen!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w07-a8-v1",
+   "term": "Hals",
+   "translation": "pescoço, garganta",
+   "example": "Mein Hals tut weh.",
+   "exampleTranslation": "Minha garganta dói."
+  },
+  {
+   "id": "de-w07-a8-v2",
+   "term": "früher",
+   "translation": "antigamente",
+   "example": "Ich habe früher Bier getrunken.",
+   "exampleTranslation": "Eu costumava beber cerveja."
+  },
+  {
+   "id": "de-w07-a8-v3",
+   "term": "Versuch",
+   "translation": "tentativa",
+   "example": "Versuch zu schwimmen!",
+   "exampleTranslation": "Tente nadar!"
+  },
+  {
+   "id": "de-w07-a8-v4",
+   "term": "Hose",
+   "translation": "calça",
+   "example": "Kann ich diese Hose anprobieren?",
+   "exampleTranslation": "Posso experimentar esta calça?"
+  },
+  {
+   "id": "de-w07-a8-v5",
+   "term": "Mittagessen",
+   "translation": "almoço",
+   "example": "Was hast du heute zum Mittagessen?",
+   "exampleTranslation": "O que você tem para o almoço hoje?"
+  },
+  {
+   "id": "de-w07-a8-v6",
+   "term": "Tasse",
+   "translation": "xícara",
+   "example": "Ich nehme eine Tasse Kaffee.",
+   "exampleTranslation": "Eu gostaria de uma xícara de café."
+  },
+  {
+   "id": "de-w07-a8-v7",
+   "term": "kauft",
+   "translation": "(ele) compra",
+   "example": "Sie kauft immer Milch.",
+   "exampleTranslation": "Ela sempre compra leite."
+  },
+  {
+   "id": "de-w07-a8-v8",
+   "term": "Französisch",
+   "translation": "francês",
+   "example": "Du sprichst sehr gut Französisch.",
+   "exampleTranslation": "Você fala francês muito bem."
+  },
+  {
+   "id": "de-w07-a8-v9",
+   "term": "kaufe",
+   "translation": "(eu) compro",
+   "example": "Ich kaufe Brot.",
+   "exampleTranslation": "Eu compro pão."
+  },
+  {
+   "id": "de-w07-a8-v10",
+   "term": "Fieber",
+   "translation": "febre",
+   "example": "Er hat Fieber und Kopfschmerzen.",
+   "exampleTranslation": "Ele está com febre e dor de cabeça."
+  }
+ ],
+ "sources": [
+  "6709609",
+  "13998322",
+  "9940881",
+  "4296524",
+  "651632",
+  "4105432",
+  "758260",
+  "2453615",
+  "4774431",
+  "10736382"
+ ]
+}

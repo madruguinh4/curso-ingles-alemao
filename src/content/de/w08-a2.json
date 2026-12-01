@@ -37,13 +37,19 @@
    "id": "de-w08-a2-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Ich war gestern zu Hause.”?",
    "options": [
-    "Ich bin gestern zu Hause.",
-    "Ich war gestern zu Hause."
+    "Nós estávamos cansados.",
+    "Você estava na festa?",
+    "Eu estava em casa ontem."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Bin e ist no passado = war.",
+   "why": [
+    "“Nós estávamos cansados.” se diz “Wir waren müde.”.",
+    "“Você estava na festa?” se diz “Warst du auf der Party?”.",
+    ""
+   ],
    "example": {
     "text": "Ich war gestern zu Hause.",
     "translation": "Eu estava em casa ontem."
@@ -141,16 +147,17 @@
   },
   {
    "id": "de-w08-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ich hatte keine Zeit.”?",
+   "explanation": "Habe no passado = hatte.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich hatte keine Zeit.",
+   "rate": 0.8,
    "options": [
     "Eu estava em casa ontem.",
     "Nós estávamos cansados.",
     "Eu não tinha tempo."
    ],
    "answer": 2,
-   "explanation": "Habe no passado = hatte.",
    "why": [
     "“Eu estava em casa ontem.” se diz “Ich war gestern zu Hause.”.",
     "“Nós estávamos cansados.” se diz “Wir waren müde.”.",
@@ -209,6 +216,25 @@
    "example": {
     "text": "Ich hatte keine Zeit.",
     "translation": "Eu não tinha tempo."
+   }
+  },
+  {
+   "id": "de-w08-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich bin gestern zu Hause.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Ich war gestern zu Hause."
+   ],
+   "explanation": "Bin e ist no passado = war.",
+   "example": {
+    "text": "Ich war gestern zu Hause.",
+    "translation": "Eu estava em casa ontem."
+   },
+   "more": {
+    "text": "Der Film war nicht gut.",
+    "translation": "O filme não foi bom."
    }
   },
   {

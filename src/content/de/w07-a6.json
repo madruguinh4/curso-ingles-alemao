@@ -120,14 +120,15 @@
   },
   {
    "id": "de-w07-a6-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Mir ist kalt.",
-    "Ich bin kalt."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou com frio.”",
+   "tokens": [
+    "Mir",
+    "ist",
+    "kalt"
    ],
-   "answer": 0,
+   "answer": "Mir ist kalt",
    "explanation": "Frio e calor: mir ist.",
    "example": {
     "text": "Mir ist kalt.",
@@ -146,16 +147,17 @@
   },
   {
    "id": "de-w07-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Können Sie mir helfen?”?",
+   "explanation": "Ajudar usa mir: helfen + mir.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Können Sie mir helfen?",
+   "rate": 0.8,
    "options": [
     "Estou com dor de cabeça.",
     "Minhas costas doem.",
     "O senhor pode me ajudar?"
    ],
    "answer": 2,
-   "explanation": "Ajudar usa mir: helfen + mir.",
    "why": [
     "“Estou com dor de cabeça.” se diz “Ich habe Kopfschmerzen.”.",
     "“Minhas costas doem.” se diz “Mein Rücken tut weh.”.",
@@ -222,6 +224,25 @@
    "more": {
     "text": "Kannst du mir helfen?",
     "translation": "Você pode me ajudar?"
+   }
+  },
+  {
+   "id": "de-w07-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich bin kalt.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Mir ist kalt."
+   ],
+   "explanation": "Frio e calor: mir ist.",
+   "example": {
+    "text": "Mir ist kalt.",
+    "translation": "Estou com frio."
+   },
+   "more": {
+    "text": "Ich habe Kopfschmerzen und mir ist kalt.",
+    "translation": "Estou com dor de cabeça e com frio."
    }
   },
   {

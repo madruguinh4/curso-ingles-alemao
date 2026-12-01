@@ -65,14 +65,18 @@
   },
   {
    "id": "en-w10-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "the most beautiful beach",
-    "the beautifulest beach"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esta é a praia mais bonita.”",
+   "tokens": [
+    "This",
+    "is",
+    "the",
+    "most",
+    "beautiful",
+    "beach"
    ],
-   "answer": 0,
+   "answer": "This is the most beautiful beach",
    "explanation": "Palavra longa: the most.",
    "example": {
     "text": "This is the most beautiful beach.",
@@ -151,16 +155,17 @@
   },
   {
    "id": "en-w10-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “What's the easiest way?”?",
+   "explanation": "Easy troca o y por i: easiest.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "What's the easiest way?",
+   "rate": 0.95,
    "options": [
     "É a maior cidade do país.",
     "Qual é o jeito mais fácil?",
     "Esta é a praia mais bonita."
    ],
    "answer": 1,
-   "explanation": "Easy troca o y por i: easiest.",
    "why": [
     "“É a maior cidade do país.” se diz “It's the biggest city in the country.”.",
     "",
@@ -214,12 +219,13 @@
    }
   },
   {
-   "id": "en-w10-a4-t",
+   "id": "en-w10-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Esta é a praia mais bonita.",
-   "instruction": "Escreva em inglês. Use: most",
+   "prompt": "the beautifulest beach",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "the most beautiful beach",
     "This is the most beautiful beach."
    ],
    "explanation": "Palavra longa: the most.",
@@ -230,6 +236,26 @@
    "more": {
     "text": "Is it the most expensive?",
     "translation": "É o mais caro?"
+   }
+  },
+  {
+   "id": "en-w10-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela é minha melhor amiga.",
+   "instruction": "Escreva em inglês. Use: best",
+   "answers": [
+    "She is my best friend.",
+    "She's my best friend."
+   ],
+   "explanation": "Good vira the best.",
+   "example": {
+    "text": "She is my best friend.",
+    "translation": "Ela é minha melhor amiga."
+   },
+   "more": {
+    "text": "What's the best restaurant here?",
+    "translation": "Qual é o melhor restaurante daqui?"
    }
   },
   {

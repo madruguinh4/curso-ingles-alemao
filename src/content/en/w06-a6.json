@@ -62,14 +62,18 @@
   },
   {
    "id": "en-w06-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "does the train leave",
-    "does the train leaves"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A que horas o trem sai?”",
+   "tokens": [
+    "What",
+    "time",
+    "does",
+    "the",
+    "train",
+    "leave"
    ],
-   "answer": 0,
+   "answer": "What time does the train leave",
    "explanation": "Com does, leave fica sem s.",
    "example": {
     "text": "What time does the train leave?",
@@ -140,16 +144,17 @@
   },
   {
    "id": "en-w06-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “We need to change trains.”?",
+   "explanation": "Precisar fazer = need to.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "We need to change trains.",
+   "rate": 0.8,
    "options": [
     "Uma passagem para Londres, por favor.",
     "Precisamos trocar de trem.",
     "A que horas o trem sai?"
    ],
    "answer": 1,
-   "explanation": "Precisar fazer = need to.",
    "why": [
     "“Uma passagem para Londres, por favor.” se diz “A ticket to London, please.”.",
     "",
@@ -203,18 +208,38 @@
    }
   },
   {
-   "id": "en-w06-a6-t",
+   "id": "en-w06-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "A que horas o trem sai?",
-   "instruction": "Escreva em inglês. Use: leave",
+   "prompt": "does the train leaves",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "does the train leave",
     "What time does the train leave?"
    ],
    "explanation": "Com does, leave fica sem s.",
    "example": {
     "text": "What time does the train leave?",
     "translation": "A que horas o trem sai?"
+   }
+  },
+  {
+   "id": "en-w06-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Qual é a plataforma?",
+   "instruction": "Escreva em inglês. Use: platform",
+   "answers": [
+    "Which platform is it?"
+   ],
+   "explanation": "Which = qual, entre opções.",
+   "example": {
+    "text": "Which platform is it?",
+    "translation": "Qual é a plataforma?"
+   },
+   "more": {
+    "text": "At ten o'clock, platform two.",
+    "translation": "Às dez horas, plataforma dois."
    }
   },
   {

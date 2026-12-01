@@ -40,13 +40,19 @@
    "id": "de-w10-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Dieser Berg ist am höchsten.”?",
    "options": [
-    "am höchsten",
-    "am hochsten"
+    "Esta montanha é a mais alta.",
+    "Este é o melhor filme.",
+    "O que mais gosto de comer é pizza."
    ],
    "answer": 0,
    "explanation": "Depois de ser: am + -sten.",
+   "why": [
+    "",
+    "“Este é o melhor filme.” se diz “Das ist der beste Film.”.",
+    "“O que mais gosto de comer é pizza.” se diz “Ich esse am liebsten Pizza.”."
+   ],
    "example": {
     "text": "Dieser Berg ist am höchsten.",
     "translation": "Esta montanha é a mais alta."
@@ -145,16 +151,17 @@
   },
   {
    "id": "de-w10-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Das ist die älteste Stadt im Land.”?",
+   "explanation": "Alt ganha trema: älteste.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das ist die älteste Stadt im Land.",
+   "rate": 0.95,
    "options": [
     "Esta montanha é a mais alta.",
     "É a cidade mais antiga do país.",
     "Este é o melhor filme."
    ],
    "answer": 1,
-   "explanation": "Alt ganha trema: älteste.",
    "why": [
     "“Esta montanha é a mais alta.” se diz “Dieser Berg ist am höchsten.”.",
     "",
@@ -205,6 +212,21 @@
    "example": {
     "text": "Das ist die älteste Stadt im Land.",
     "translation": "É a cidade mais antiga do país."
+   }
+  },
+  {
+   "id": "de-w10-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "am hochsten",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "am höchsten"
+   ],
+   "explanation": "Depois de ser: am + -sten.",
+   "example": {
+    "text": "Dieser Berg ist am höchsten.",
+    "translation": "Esta montanha é a mais alta."
    }
   },
   {

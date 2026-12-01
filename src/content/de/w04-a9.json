@@ -1,0 +1,419 @@
+{
+ "id": "de-w04-a9",
+ "weekId": "de-w04",
+ "language": "de",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "geschafft",
+     "translation": "conseguido"
+    },
+    {
+     "term": "ändern",
+     "translation": "mudar"
+    },
+    {
+     "term": "vorsichtig",
+     "translation": "cuidadoso"
+    },
+    {
+     "term": "tanzen",
+     "translation": "dançar"
+    },
+    {
+     "term": "Frieden",
+     "translation": "paz"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "geschafft",
+     "translation": "conseguido"
+    },
+    {
+     "term": "ändern",
+     "translation": "mudar"
+    },
+    {
+     "term": "vorsichtig",
+     "translation": "cuidadoso"
+    },
+    {
+     "term": "tanzen",
+     "translation": "dançar"
+    },
+    {
+     "term": "Frieden",
+     "translation": "paz"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "singen",
+     "translation": "cantar"
+    },
+    {
+     "term": "überrascht",
+     "translation": "surpreso"
+    },
+    {
+     "term": "angefangen",
+     "translation": "começado"
+    },
+    {
+     "term": "erinnert",
+     "translation": "lembra"
+    },
+    {
+     "term": "versteht",
+     "translation": "(ele) entende"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "singen",
+     "translation": "cantar"
+    },
+    {
+     "term": "überrascht",
+     "translation": "surpreso"
+    },
+    {
+     "term": "angefangen",
+     "translation": "começado"
+    },
+    {
+     "term": "erinnert",
+     "translation": "lembra"
+    },
+    {
+     "term": "versteht",
+     "translation": "(ele) entende"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w04-a9-s1",
+   "explanation": "geschafft = conseguido",
+   "example": {
+    "text": "Wir haben es geschafft!",
+    "translation": "Nós conseguimos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir haben es geschafft!",
+   "rate": 0.8,
+   "options": [
+    "Você precisa mudar sua vida.",
+    "Você deve ser cuidadoso.",
+    "Nós conseguimos."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você precisa mudar sua vida.” se diz “Du musst dein Leben ändern.”.",
+    "“Você deve ser cuidadoso.” se diz “Du musst vorsichtig sein.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w04-a9-s2",
+   "explanation": "ändern = mudar",
+   "example": {
+    "text": "Du musst dein Leben ändern.",
+    "translation": "Você precisa mudar sua vida."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você precisa mudar sua vida.”",
+   "tokens": [
+    "Du",
+    "musst",
+    "dein",
+    "Leben",
+    "ändern"
+   ],
+   "answer": "Du musst dein Leben ändern"
+  },
+  {
+   "id": "de-w04-a9-s3",
+   "explanation": "vorsichtig = cuidadoso",
+   "example": {
+    "text": "Du musst vorsichtig sein.",
+    "translation": "Você deve ser cuidadoso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du musst ___ sein. (Você deve ser cuidadoso.)",
+   "answers": [
+    "vorsichtig"
+   ]
+  },
+  {
+   "id": "de-w04-a9-s4",
+   "explanation": "tanzen = dançar",
+   "example": {
+    "text": "Tom kann nicht tanzen.",
+    "translation": "Tom não pode dançar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom kann nicht tanzen.",
+   "rate": 0.8,
+   "options": [
+    "Vivemos em paz.",
+    "Viver significa cantar e amar.",
+    "Tom não pode dançar."
+   ],
+   "answer": 2,
+   "why": [
+    "“Vivemos em paz.” se diz “Wir leben in Frieden.”.",
+    "“Viver significa cantar e amar.” se diz “Leben heißt singen und lieben.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w04-a9-s5",
+   "explanation": "Frieden = paz",
+   "example": {
+    "text": "Wir leben in Frieden.",
+    "translation": "Vivemos em paz."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vivemos em paz.”",
+   "tokens": [
+    "Wir",
+    "leben",
+    "in",
+    "Frieden"
+   ],
+   "answer": "Wir leben in Frieden"
+  },
+  {
+   "id": "de-w04-a9-s6",
+   "explanation": "singen = cantar",
+   "example": {
+    "text": "Leben heißt singen und lieben.",
+    "translation": "Viver significa cantar e amar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Leben heißt ___ und lieben. (Viver significa cantar e amar.)",
+   "answers": [
+    "singen"
+   ]
+  },
+  {
+   "id": "de-w04-a9-s7",
+   "explanation": "überrascht = surpreso",
+   "example": {
+    "text": "Es überrascht mich nicht.",
+    "translation": "Não me surpreende."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Es überrascht mich nicht.",
+   "rate": 0.8,
+   "options": [
+    "Seja como for, começamos.",
+    "Essa música me lembra ela.",
+    "Não me surpreende."
+   ],
+   "answer": 2,
+   "why": [
+    "“Seja como for, começamos.” se diz “Wie auch immer, wir haben angefangen.”.",
+    "“Essa música me lembra ela.” se diz “Diese Musik erinnert mich an sie.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w04-a9-s8",
+   "explanation": "angefangen = começado",
+   "example": {
+    "text": "Wie auch immer, wir haben angefangen.",
+    "translation": "Seja como for, começamos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Seja como for, começamos.”",
+   "tokens": [
+    "Wie",
+    "auch",
+    "immer",
+    "wir",
+    "haben",
+    "angefangen"
+   ],
+   "answer": "Wie auch immer wir haben angefangen"
+  },
+  {
+   "id": "de-w04-a9-s9",
+   "explanation": "erinnert = lembra",
+   "example": {
+    "text": "Diese Musik erinnert mich an sie.",
+    "translation": "Essa música me lembra ela."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Diese Musik ___ mich an sie. (Essa música me lembra ela.)",
+   "answers": [
+    "erinnert"
+   ]
+  },
+  {
+   "id": "de-w04-a9-s10",
+   "explanation": "versteht = (ele) entende",
+   "example": {
+    "text": "Tom versteht mich nicht.",
+    "translation": "Tom não me compreende."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom versteht mich nicht.",
+   "rate": 0.8,
+   "options": [
+    "Nós conseguimos.",
+    "Você precisa mudar sua vida.",
+    "Tom não me compreende."
+   ],
+   "answer": 2,
+   "why": [
+    "“Nós conseguimos.” se diz “Wir haben es geschafft!”.",
+    "“Você precisa mudar sua vida.” se diz “Du musst dein Leben ändern.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w04-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wir haben es geschafft!",
+   "answers": [
+    "Wir haben es geschafft!"
+   ],
+   "explanation": "Nós conseguimos.",
+   "lang": "de",
+   "example": {
+    "text": "Wir haben es geschafft!",
+    "translation": "Nós conseguimos."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w04-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Wir haben es geschafft!\nDu musst dein Leben ändern.\nDu musst vorsichtig sein.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w04-a9-v1",
+   "term": "geschafft",
+   "translation": "conseguido",
+   "example": "Wir haben es geschafft!",
+   "exampleTranslation": "Nós conseguimos."
+  },
+  {
+   "id": "de-w04-a9-v2",
+   "term": "ändern",
+   "translation": "mudar",
+   "example": "Du musst dein Leben ändern.",
+   "exampleTranslation": "Você precisa mudar sua vida."
+  },
+  {
+   "id": "de-w04-a9-v3",
+   "term": "vorsichtig",
+   "translation": "cuidadoso",
+   "example": "Du musst vorsichtig sein.",
+   "exampleTranslation": "Você deve ser cuidadoso."
+  },
+  {
+   "id": "de-w04-a9-v4",
+   "term": "tanzen",
+   "translation": "dançar",
+   "example": "Tom kann nicht tanzen.",
+   "exampleTranslation": "Tom não pode dançar."
+  },
+  {
+   "id": "de-w04-a9-v5",
+   "term": "Frieden",
+   "translation": "paz",
+   "example": "Wir leben in Frieden.",
+   "exampleTranslation": "Vivemos em paz."
+  },
+  {
+   "id": "de-w04-a9-v6",
+   "term": "singen",
+   "translation": "cantar",
+   "example": "Leben heißt singen und lieben.",
+   "exampleTranslation": "Viver significa cantar e amar."
+  },
+  {
+   "id": "de-w04-a9-v7",
+   "term": "überrascht",
+   "translation": "surpreso",
+   "example": "Es überrascht mich nicht.",
+   "exampleTranslation": "Não me surpreende."
+  },
+  {
+   "id": "de-w04-a9-v8",
+   "term": "angefangen",
+   "translation": "começado",
+   "example": "Wie auch immer, wir haben angefangen.",
+   "exampleTranslation": "Seja como for, começamos."
+  },
+  {
+   "id": "de-w04-a9-v9",
+   "term": "erinnert",
+   "translation": "lembra",
+   "example": "Diese Musik erinnert mich an sie.",
+   "exampleTranslation": "Essa música me lembra ela."
+  },
+  {
+   "id": "de-w04-a9-v10",
+   "term": "versteht",
+   "translation": "(ele) entende",
+   "example": "Tom versteht mich nicht.",
+   "exampleTranslation": "Tom não me compreende."
+  }
+ ],
+ "sources": [
+  "1270",
+  "4724148",
+  "1791478",
+  "7592431",
+  "1476135",
+  "6134339",
+  "132",
+  "9960407",
+  "9939185",
+  "3177647"
+ ]
+}

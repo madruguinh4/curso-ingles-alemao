@@ -1,0 +1,349 @@
+{
+ "id": "de-w08-a9",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Grund",
+     "translation": "motivo"
+    },
+    {
+     "term": "Vorsicht",
+     "translation": "cuidado"
+    },
+    {
+     "term": "zuvor",
+     "translation": "antes"
+    },
+    {
+     "term": "Kuchen",
+     "translation": "bolo"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Grund",
+     "translation": "motivo"
+    },
+    {
+     "term": "Vorsicht",
+     "translation": "cuidado"
+    },
+    {
+     "term": "zuvor",
+     "translation": "antes"
+    },
+    {
+     "term": "Kuchen",
+     "translation": "bolo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "erfolgreich",
+     "translation": "bem-sucedido"
+    },
+    {
+     "term": "Hausaufgaben",
+     "translation": "dever de casa"
+    },
+    {
+     "term": "Durst",
+     "translation": "sede"
+    },
+    {
+     "term": "Sicherheit",
+     "translation": "segurança"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "erfolgreich",
+     "translation": "bem-sucedido"
+    },
+    {
+     "term": "Hausaufgaben",
+     "translation": "dever de casa"
+    },
+    {
+     "term": "Durst",
+     "translation": "sede"
+    },
+    {
+     "term": "Sicherheit",
+     "translation": "segurança"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w08-a9-s1",
+   "explanation": "Grund = motivo",
+   "example": {
+    "text": "Tom hatte einen guten Grund, nicht zu gehen.",
+    "translation": "Tom tinha uma boa razão para não ir."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom hatte einen guten Grund, nicht zu gehen.",
+   "rate": 0.8,
+   "options": [
+    "Cuidado! Tem um carro vindo.",
+    "Eu não havia a visto.",
+    "Tom tinha uma boa razão para não ir."
+   ],
+   "answer": 2,
+   "why": [
+    "“Cuidado! Tem um carro vindo.” se diz “Vorsicht! Da kommt ein Auto.”.",
+    "“Eu não havia a visto.” se diz “Ich habe sie noch nie zuvor gesehen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w08-a9-s2",
+   "explanation": "Vorsicht = cuidado",
+   "example": {
+    "text": "Vorsicht! Da kommt ein Auto.",
+    "translation": "Cuidado! Tem um carro vindo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Cuidado! Tem um carro vindo.”",
+   "tokens": [
+    "Vorsicht!",
+    "Da",
+    "kommt",
+    "ein",
+    "Auto"
+   ],
+   "answer": "Vorsicht! Da kommt ein Auto"
+  },
+  {
+   "id": "de-w08-a9-s3",
+   "explanation": "zuvor = antes",
+   "example": {
+    "text": "Ich habe sie noch nie zuvor gesehen.",
+    "translation": "Eu não havia a visto."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe sie noch nie ___ gesehen. (Eu não havia a visto.)",
+   "answers": [
+    "zuvor"
+   ]
+  },
+  {
+   "id": "de-w08-a9-s4",
+   "explanation": "Kuchen = bolo",
+   "example": {
+    "text": "Sie hat mir einen Kuchen gemacht.",
+    "translation": "Ela me fez um bolo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie hat mir einen Kuchen gemacht.",
+   "rate": 0.8,
+   "options": [
+    "Ela me fez um bolo.",
+    "Nós conseguimos.",
+    "Você fez as tarefas?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Nós conseguimos.” se diz “Wir waren erfolgreich!”.",
+    "“Você fez as tarefas?” se diz “Hast du deine Hausaufgaben gemacht?”."
+   ]
+  },
+  {
+   "id": "de-w08-a9-s5",
+   "explanation": "erfolgreich = bem-sucedido",
+   "example": {
+    "text": "Wir waren erfolgreich!",
+    "translation": "Nós conseguimos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós conseguimos.”",
+   "tokens": [
+    "Wir",
+    "waren",
+    "erfolgreich"
+   ],
+   "answer": "Wir waren erfolgreich"
+  },
+  {
+   "id": "de-w08-a9-s6",
+   "explanation": "Hausaufgaben = dever de casa",
+   "example": {
+    "text": "Hast du deine Hausaufgaben gemacht?",
+    "translation": "Você fez as tarefas?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Hast du deine ___ gemacht? (Você fez as tarefas?)",
+   "answers": [
+    "Hausaufgaben"
+   ]
+  },
+  {
+   "id": "de-w08-a9-s7",
+   "explanation": "Durst = sede",
+   "example": {
+    "text": "Er hatte Durst.",
+    "translation": "Ele tinha sede."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er hatte Durst.",
+   "rate": 0.8,
+   "options": [
+    "Ele tinha sede.",
+    "Sucesso dá segurança, segurança dá sucesso.",
+    "Tom tinha uma boa razão para não ir."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Sucesso dá segurança, segurança dá sucesso.” se diz “Erfolg gibt Sicherheit, Sicherheit gibt Erfolg.”.",
+    "“Tom tinha uma boa razão para não ir.” se diz “Tom hatte einen guten Grund, nicht zu gehen.”."
+   ]
+  },
+  {
+   "id": "de-w08-a9-s8",
+   "explanation": "Sicherheit = segurança",
+   "example": {
+    "text": "Erfolg gibt Sicherheit, Sicherheit gibt Erfolg.",
+    "translation": "Sucesso dá segurança, segurança dá sucesso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sucesso dá segurança, segurança dá sucesso.”",
+   "tokens": [
+    "Erfolg",
+    "gibt",
+    "Sicherheit",
+    "Sicherheit",
+    "gibt",
+    "Erfolg"
+   ],
+   "answer": "Erfolg gibt Sicherheit Sicherheit gibt Erfolg"
+  },
+  {
+   "id": "de-w08-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Tom hatte einen guten Grund, nicht zu gehen.",
+   "answers": [
+    "Tom hatte einen guten Grund, nicht zu gehen."
+   ],
+   "explanation": "Tom tinha uma boa razão para não ir.",
+   "lang": "de",
+   "example": {
+    "text": "Tom hatte einen guten Grund, nicht zu gehen.",
+    "translation": "Tom tinha uma boa razão para não ir."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w08-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Tom hatte einen guten Grund, nicht zu gehen.\nVorsicht! Da kommt ein Auto.\nIch habe sie noch nie zuvor gesehen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w08-a9-v1",
+   "term": "Grund",
+   "translation": "motivo",
+   "example": "Tom hatte einen guten Grund, nicht zu gehen.",
+   "exampleTranslation": "Tom tinha uma boa razão para não ir."
+  },
+  {
+   "id": "de-w08-a9-v2",
+   "term": "Vorsicht",
+   "translation": "cuidado",
+   "example": "Vorsicht! Da kommt ein Auto.",
+   "exampleTranslation": "Cuidado! Tem um carro vindo."
+  },
+  {
+   "id": "de-w08-a9-v3",
+   "term": "zuvor",
+   "translation": "antes",
+   "example": "Ich habe sie noch nie zuvor gesehen.",
+   "exampleTranslation": "Eu não havia a visto."
+  },
+  {
+   "id": "de-w08-a9-v4",
+   "term": "Kuchen",
+   "translation": "bolo",
+   "example": "Sie hat mir einen Kuchen gemacht.",
+   "exampleTranslation": "Ela me fez um bolo."
+  },
+  {
+   "id": "de-w08-a9-v5",
+   "term": "erfolgreich",
+   "translation": "bem-sucedido",
+   "example": "Wir waren erfolgreich!",
+   "exampleTranslation": "Nós conseguimos."
+  },
+  {
+   "id": "de-w08-a9-v6",
+   "term": "Hausaufgaben",
+   "translation": "dever de casa",
+   "example": "Hast du deine Hausaufgaben gemacht?",
+   "exampleTranslation": "Você fez as tarefas?"
+  },
+  {
+   "id": "de-w08-a9-v7",
+   "term": "Durst",
+   "translation": "sede",
+   "example": "Er hatte Durst.",
+   "exampleTranslation": "Ele tinha sede."
+  },
+  {
+   "id": "de-w08-a9-v8",
+   "term": "Sicherheit",
+   "translation": "segurança",
+   "example": "Erfolg gibt Sicherheit, Sicherheit gibt Erfolg.",
+   "exampleTranslation": "Sucesso dá segurança, segurança dá sucesso."
+  }
+ ],
+ "sources": [
+  "3056035",
+  "409907",
+  "341243",
+  "1315405",
+  "526632",
+  "419354",
+  "765158",
+  "5591628"
+ ]
+}

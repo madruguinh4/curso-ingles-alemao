@@ -127,14 +127,17 @@
   },
   {
    "id": "en-w04-a4-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "She goes home.",
-    "She goes to home."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela vai para casa às cinco.”",
+   "tokens": [
+    "She",
+    "goes",
+    "home",
+    "at",
+    "five"
    ],
-   "answer": 0,
+   "answer": "She goes home at five",
    "explanation": "Go home não leva to.",
    "example": {
     "text": "She goes home at five.",
@@ -149,16 +152,17 @@
   },
   {
    "id": "en-w04-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “We sleep at eleven.”?",
+   "explanation": "We = nós.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "We sleep at eleven.",
+   "rate": 0.8,
    "options": [
     "Eu acordo às seis.",
     "Nós dormimos às onze.",
     "Eu tomo café da manhã às sete."
    ],
    "answer": 1,
-   "explanation": "We = nós.",
    "why": [
     "“Eu acordo às seis.” se diz “I wake up at six.”.",
     "",
@@ -213,6 +217,22 @@
    "example": {
     "text": "We sleep at eleven.",
     "translation": "Nós dormimos às onze."
+   }
+  },
+  {
+   "id": "en-w04-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "She goes to home.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "She goes home.",
+    "She goes home at five."
+   ],
+   "explanation": "Go home não leva to.",
+   "example": {
+    "text": "She goes home at five.",
+    "translation": "Ela vai para casa às cinco."
    }
   },
   {

@@ -37,13 +37,19 @@
    "id": "de-w04-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Ich stehe um sechs auf.”?",
    "options": [
-    "Ich aufstehe um sechs.",
-    "Ich stehe um sechs auf."
+    "Eu tomo café da manhã às sete.",
+    "Eu me levanto às seis.",
+    "Eu vou de ônibus."
    ],
    "answer": 1,
    "explanation": "Aufstehen se separa: auf vai para o fim.",
+   "why": [
+    "“Eu tomo café da manhã às sete.” se diz “Ich frühstücke um sieben.”.",
+    "",
+    "“Eu vou de ônibus.” se diz “Ich fahre mit dem Bus.”."
+   ],
    "example": {
     "text": "Ich stehe um sechs auf.",
     "translation": "Eu me levanto às seis."
@@ -141,16 +147,17 @@
   },
   {
    "id": "de-w04-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Wir schlafen um elf.”?",
+   "explanation": "Com wir, o verbo termina em -en.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir schlafen um elf.",
+   "rate": 0.8,
    "options": [
     "Eu me levanto às seis.",
     "Nós dormimos às onze.",
     "Eu tomo café da manhã às sete."
    ],
    "answer": 1,
-   "explanation": "Com wir, o verbo termina em -en.",
    "why": [
     "“Eu me levanto às seis.” se diz “Ich stehe um sechs auf.”.",
     "",
@@ -205,6 +212,25 @@
    "example": {
     "text": "Wir schlafen um elf.",
     "translation": "Nós dormimos às onze."
+   }
+  },
+  {
+   "id": "de-w04-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich aufstehe um sechs.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Ich stehe um sechs auf."
+   ],
+   "explanation": "Aufstehen se separa: auf vai para o fim.",
+   "example": {
+    "text": "Ich stehe um sechs auf.",
+    "translation": "Eu me levanto às seis."
+   },
+   "more": {
+    "text": "Ich stehe um sechs auf. Und du?",
+    "translation": "Me levanto às seis. E você?"
    }
   },
   {

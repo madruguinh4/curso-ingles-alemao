@@ -62,14 +62,17 @@
   },
   {
    "id": "en-w14-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "I'm looking for my glasses.",
-    "I'm looking my glasses."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou procurando meus óculos.”",
+   "tokens": [
+    "I'm",
+    "looking",
+    "for",
+    "my",
+    "glasses"
    ],
-   "answer": 0,
+   "answer": "I'm looking for my glasses",
    "explanation": "Procurar = look for.",
    "example": {
     "text": "I'm looking for my glasses.",
@@ -148,16 +151,17 @@
   },
   {
    "id": "en-w14-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “The car broke down.”?",
+   "explanation": "Break down = quebrar, parar de funcionar.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "The car broke down.",
+   "rate": 0.95,
    "options": [
     "O carro quebrou.",
     "Apague a luz, por favor.",
     "Estou procurando meus óculos."
    ],
    "answer": 0,
-   "explanation": "Break down = quebrar, parar de funcionar.",
    "why": [
     "",
     "“Apague a luz, por favor.” se diz “Turn off the light, please.”.",
@@ -215,11 +219,11 @@
    }
   },
   {
-   "id": "en-w14-a4-t",
+   "id": "en-w14-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Estou procurando meus óculos.",
-   "instruction": "Escreva em inglês. Use: for",
+   "prompt": "I'm looking my glasses.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "I'm looking for my glasses.",
     "I am looking for my glasses."
@@ -232,6 +236,25 @@
    "more": {
     "text": "What are you looking for?",
     "translation": "O que você está procurando?"
+   }
+  },
+  {
+   "id": "en-w14-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela largou o açúcar.",
+   "instruction": "Escreva em inglês. Use: up",
+   "answers": [
+    "She gave up sugar."
+   ],
+   "explanation": "Give up = desistir, largar.",
+   "example": {
+    "text": "She gave up sugar.",
+    "translation": "Ela largou o açúcar."
+   },
+   "more": {
+    "text": "I have to get up early.",
+    "translation": "Tenho que levantar cedo."
    }
   },
   {

@@ -68,14 +68,18 @@
   },
   {
    "id": "de-w12-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Ich lerne seit ein Jahr.",
-    "Ich lerne seit einem Jahr."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Aprendo alemão há um ano.”",
+   "tokens": [
+    "Ich",
+    "lerne",
+    "seit",
+    "einem",
+    "Jahr",
+    "Deutsch"
    ],
-   "answer": 1,
+   "answer": "Ich lerne seit einem Jahr Deutsch",
    "explanation": "Há, com algo que continua: seit + presente.",
    "example": {
     "text": "Ich lerne seit einem Jahr Deutsch.",
@@ -146,16 +150,17 @@
   },
   {
    "id": "de-w12-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Das Paket ist von meiner Schwester.”?",
+   "explanation": "De alguém = von.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das Paket ist von meiner Schwester.",
+   "rate": 0.95,
    "options": [
     "O pacote é da minha irmã.",
     "Eu vou de trem.",
     "Aprendo alemão há um ano."
    ],
    "answer": 0,
-   "explanation": "De alguém = von.",
    "why": [
     "",
     "“Eu vou de trem.” se diz “Ich fahre mit dem Zug.”.",
@@ -225,18 +230,34 @@
    }
   },
   {
-   "id": "de-w12-a6-t",
+   "id": "de-w12-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Aprendo alemão há um ano.",
-   "instruction": "Escreva em alemão. Use: Jahr",
+   "prompt": "Ich lerne seit ein Jahr.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "Ich lerne seit einem Jahr.",
     "Ich lerne seit einem Jahr Deutsch."
    ],
    "explanation": "Há, com algo que continua: seit + presente.",
    "example": {
     "text": "Ich lerne seit einem Jahr Deutsch.",
     "translation": "Aprendo alemão há um ano."
+   }
+  },
+  {
+   "id": "de-w12-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela mora com os pais.",
+   "instruction": "Escreva em alemão. Use: ihren",
+   "answers": [
+    "Sie wohnt bei ihren Eltern."
+   ],
+   "explanation": "Na casa de = bei.",
+   "example": {
+    "text": "Sie wohnt bei ihren Eltern.",
+    "translation": "Ela mora com os pais."
    }
   },
   {

@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w11-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "krank",
+     "translation": "doente"
+    },
+    {
+     "term": "die Meinung",
+     "translation": "opinião"
+    },
+    {
+     "term": "Sprache",
+     "translation": "língua"
+    },
+    {
+     "term": "Land",
+     "translation": "país"
+    },
+    {
+     "term": "Arbeit",
+     "translation": "trabalho"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -219,25 +248,26 @@
   },
   {
    "id": "de-w11-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “até”?",
-   "options": [
-    "bleiben",
-    "wenn",
-    "bis"
-   ],
-   "answer": 2,
    "explanation": "bis = até",
-   "why": [
-    "“bleiben” quer dizer “ficar”.",
-    "“wenn” quer dizer “se, quando”.",
-    ""
-   ],
    "example": {
     "text": "Warte hier, bis ich komme.",
     "translation": "Espere aqui até eu chegar."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "bis",
+   "rate": 0.95,
+   "options": [
+    "ficar",
+    "se, quando",
+    "até"
+   ],
+   "answer": 2,
+   "why": [
+    "“ficar” se diz “bleiben”.",
+    "“se, quando” se diz “wenn”.",
+    ""
+   ]
   },
   {
    "id": "de-w11-a3-d",
@@ -319,6 +349,27 @@
    "translation": "ficar",
    "example": "Wenn es regnet, bleibe ich zu Hause.",
    "exampleTranslation": "Se chover, fico em casa."
+  },
+  {
+   "id": "de-w11-a3-y1",
+   "term": "warte",
+   "translation": "espere",
+   "example": "Warte hier, bis ich komme.",
+   "exampleTranslation": "Espere aqui até eu chegar."
+  },
+  {
+   "id": "de-w11-a3-y2",
+   "term": "Museum",
+   "translation": "museu",
+   "example": "Dann gehen wir ins Museum.",
+   "exampleTranslation": "Então vamos ao museu."
+  },
+  {
+   "id": "de-w11-a3-y3",
+   "term": "trinken",
+   "translation": "beber",
+   "example": "Dann trinken wir Kaffee!",
+   "exampleTranslation": "Aí tomamos café!"
   },
   {
    "id": "de-w11-a3-x1",

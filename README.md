@@ -66,7 +66,7 @@ Segredos do repositório: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE
 |---|---|
 | Entrada sem cadastro: a primeira tela só pergunta o idioma; nome, voz e lembretes são opcionais em Configurações | **Implementado** |
 | 20 unidades × 2 idiomas (A1 8, A2 6, B1 6) | **Implementado** (`src/content/units.json`) |
-| Aulas em telas curtas (aprender → exercício, diálogo no fim, produção) | **Implementado**; **240 aulas curtas** (120 por idioma: palavras e uso, alternadas) |
+| Aulas em telas curtas (aprender → exercício, diálogo no fim, produção) | **Implementado**; **316 aulas curtas** (palavras, uso e vocabulário com frases reais) |
 | Recuperação de aulas anteriores, erro que volta no fim, cartões de escrever e completar | **Implementado** |
 | 6 tipos de exercício; revisão espaçada (FSRS); verificação por unidade | **Implementado** |
 | Dias de estudo (calendário, sequência, total) | **Implementado** |
@@ -93,3 +93,7 @@ Segredos do repositório: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE
 **Regra das palavras:** nenhuma palavra é usada antes de ser ensinada. As que não estão em linhas `w` ficam em `scripts/course/glossary-{en,de}.txt`; se faltar alguma, o gerador para e não grava nada, e `tests/words.test.ts` confere tela a tela.
 
 **Erros:** o aviso compara a resposta com o certo (`src/lib/why.ts`), diz o motivo e mostra exemplo. A correção é sempre no fim da lição: o erro volta até acertar (ou "Seguir assim mesmo").
+
+**Aulas extras (a7, a8):** `scripts/course/packs-*.json` (frases do Tatoeba) e `more-*.txt` (leitura e conversa), montadas por `scripts/build-more.mjs`. **Memória:** toda revisão é gravada em `reviews`; no máximo 15 cartões novos por dia. **Pular** só com prova (`SkipTest`). **Voz:** a gravação fica só na tela; "O app ouve" usa o reconhecimento do navegador.
+
+**Áudio:** `scripts/audio/` grava as vozes (Kokoro em inglês, Piper/Thorsten em alemão) em `public/audio/`. Mudou o conteúdo? Rode `list.mjs <pasta>`, grave o que falta e `list.mjs --index`. **Comemoração:** `src/components/Celebrate.tsx`.

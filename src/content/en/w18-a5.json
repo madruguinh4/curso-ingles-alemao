@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "en-w18-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wanted",
+     "translation": "queria, quis"
+    },
+    {
+     "term": "why",
+     "translation": "por que"
+    },
+    {
+     "term": "detail",
+     "translation": "detalhe"
+    },
+    {
+     "term": "kind",
+     "translation": "tipo"
+    },
+    {
+     "term": "garden",
+     "translation": "jardim"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -40,6 +69,14 @@
     {
      "term": "storm",
      "translation": "tempestade"
+    },
+    {
+     "term": "worry",
+     "translation": "preocupar-se"
+    },
+    {
+     "term": "want",
+     "translation": "querer"
     }
    ]
   },
@@ -60,17 +97,7 @@
     {
      "term": "storm",
      "translation": "tempestade"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco.",
-   "example": {
-    "text": "They warned us about the storm.",
-    "translation": "Avisaram a gente sobre a tempestade."
-   }
-  },
-  {
-   "type": "words",
-   "items": [
+    },
     {
      "term": "worry",
      "translation": "preocupar-se"
@@ -78,38 +105,6 @@
     {
      "term": "want",
      "translation": "querer"
-    },
-    {
-     "term": "us",
-     "translation": "nos, nós"
-    },
-    {
-     "term": "advised",
-     "translation": "aconselhou"
-    }
-   ]
-  },
-  {
-   "id": "en-w18-a5-m2",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "worry",
-     "translation": "preocupar-se"
-    },
-    {
-     "term": "want",
-     "translation": "querer"
-    },
-    {
-     "term": "us",
-     "translation": "nos, nós"
-    },
-    {
-     "term": "advised",
-     "translation": "aconselhou"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -122,12 +117,16 @@
    "type": "words",
    "items": [
     {
-     "term": "warned",
-     "translation": "alertou"
+     "term": "us",
+     "translation": "nos, nós"
     },
     {
-     "term": "proud",
-     "translation": "orgulhoso"
+     "term": "advised",
+     "translation": "aconselhou"
+    },
+    {
+     "term": "warned",
+     "translation": "alertou"
     },
     {
      "term": "answer",
@@ -140,18 +139,22 @@
    ]
   },
   {
-   "id": "en-w18-a5-m3",
+   "id": "en-w18-a5-m2",
    "type": "match",
    "skill": "reading",
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "warned",
-     "translation": "alertou"
+     "term": "us",
+     "translation": "nos, nós"
     },
     {
-     "term": "proud",
-     "translation": "orgulhoso"
+     "term": "advised",
+     "translation": "aconselhou"
+    },
+    {
+     "term": "warned",
+     "translation": "alertou"
     },
     {
      "term": "answer",
@@ -164,8 +167,8 @@
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "They warned us about the storm.",
-    "translation": "Avisaram a gente sobre a tempestade."
+    "text": "He told us not to worry.",
+    "translation": "Ele nos disse para não nos preocuparmos."
    }
   },
   {
@@ -214,25 +217,26 @@
   },
   {
    "id": "en-w18-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “querer”?",
-   "options": [
-    "want",
-    "us",
-    "advise"
-   ],
-   "answer": 0,
    "explanation": "want = querer",
-   "why": [
-    "",
-    "“us” quer dizer “nos, nós”.",
-    "“advise” quer dizer “aconselhar”."
-   ],
    "example": {
     "text": "I want you to listen.",
     "translation": "Quero que você escute."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "want",
+   "rate": 1.05,
+   "options": [
+    "querer",
+    "nos, nós",
+    "aconselhar"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“nos, nós” se diz “us”.",
+    "“aconselhar” se diz “advise”."
+   ]
   },
   {
    "id": "en-w18-a5-d",
@@ -306,21 +310,28 @@
    "exampleTranslation": "Avisaram a gente sobre a tempestade."
   },
   {
-   "id": "en-w18-a5-x1",
-   "term": "proud",
-   "translation": "orgulhoso",
-   "example": "I told her I wanted to be proud of my work.",
-   "exampleTranslation": "Eu disse que queria ter orgulho do meu trabalho."
+   "id": "en-w18-a5-y1",
+   "term": "advised",
+   "translation": "aconselhou",
+   "example": "The doctor advised me to rest.",
+   "exampleTranslation": "O médico me aconselhou a descansar."
   },
   {
-   "id": "en-w18-a5-x2",
+   "id": "en-w18-a5-y2",
+   "term": "warned",
+   "translation": "alertou",
+   "example": "They warned us about the storm.",
+   "exampleTranslation": "Avisaram a gente sobre a tempestade."
+  },
+  {
+   "id": "en-w18-a5-x1",
    "term": "answer",
    "translation": "resposta",
    "example": "She said that was the only answer she needed.",
    "exampleTranslation": "Ela disse que era a única resposta de que precisava."
   },
   {
-   "id": "en-w18-a5-x3",
+   "id": "en-w18-a5-x2",
    "term": "needed",
    "translation": "precisava",
    "example": "She said that was the only answer she needed.",

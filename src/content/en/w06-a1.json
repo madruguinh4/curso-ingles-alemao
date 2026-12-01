@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w06-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dirty",
+     "translation": "sujo"
+    },
+    {
+     "term": "umbrella",
+     "translation": "guarda-chuva"
+    },
+    {
+     "term": "pig",
+     "translation": "porco"
+    },
+    {
+     "term": "juice",
+     "translation": "suco"
+    },
+    {
+     "term": "boring",
+     "translation": "chato"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -269,25 +298,26 @@
   },
   {
    "id": "en-w06-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “chave”?",
-   "options": [
-    "key",
-    "table",
-    "under"
-   ],
-   "answer": 0,
    "explanation": "key = chave",
-   "why": [
-    "",
-    "“table” quer dizer “mesa”.",
-    "“under” quer dizer “embaixo de”."
-   ],
    "example": {
     "text": "The keys are on the table.",
     "translation": "As chaves estão na mesa."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "key",
+   "rate": 0.8,
+   "options": [
+    "chave",
+    "mesa",
+    "embaixo de"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“mesa” se diz “table”.",
+    "“embaixo de” se diz “under”."
+   ]
   },
   {
    "id": "en-w06-a1-d",
@@ -373,6 +403,62 @@
    "translation": "cozinha",
    "example": "My bag is in the kitchen.",
    "exampleTranslation": "Minha bolsa está na cozinha."
+  },
+  {
+   "id": "en-w06-a1-y1",
+   "term": "bedrooms",
+   "translation": "quartos",
+   "example": "There are two bedrooms.",
+   "exampleTranslation": "Há dois quartos."
+  },
+  {
+   "id": "en-w06-a1-y2",
+   "term": "keys",
+   "translation": "chaves",
+   "example": "The keys are on the table.",
+   "exampleTranslation": "As chaves estão na mesa."
+  },
+  {
+   "id": "en-w06-a1-y3",
+   "term": "cat",
+   "translation": "gato",
+   "example": "The cat is under the bed.",
+   "exampleTranslation": "O gato está embaixo da cama."
+  },
+  {
+   "id": "en-w06-a1-y4",
+   "term": "bed",
+   "translation": "cama",
+   "example": "The cat is under the bed.",
+   "exampleTranslation": "O gato está embaixo da cama."
+  },
+  {
+   "id": "en-w06-a1-y5",
+   "term": "bag",
+   "translation": "bolsa",
+   "example": "My bag is in the kitchen.",
+   "exampleTranslation": "Minha bolsa está na cozinha."
+  },
+  {
+   "id": "en-w06-a1-y6",
+   "term": "aren't",
+   "translation": "não são, não estão",
+   "example": "No, they aren't.",
+   "exampleTranslation": "Não."
+  },
+  {
+   "id": "en-w06-a1-y7",
+   "term": "look",
+   "translation": "olhar",
+   "example": "Look! They're under the bed.",
+   "exampleTranslation": "Olha! Estão embaixo da cama."
+  },
+  {
+   "id": "en-w06-a1-y8",
+   "term": "they're",
+   "translation": "eles são, estão",
+   "example": "Look! They're under the bed.",
+   "exampleTranslation": "Olha! Estão embaixo da cama."
   }
  ]
 }

@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w13-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wear",
+     "translation": "vestir, usar"
+    },
+    {
+     "term": "sign",
+     "translation": "assinar"
+    },
+    {
+     "term": "thirsty",
+     "translation": "com sede"
+    },
+    {
+     "term": "hasn't",
+     "translation": "não (tem feito)"
+    },
+    {
+     "term": "visit",
+     "translation": "visitar"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -42,6 +71,10 @@
     {
      "term": "ask",
      "translation": "perguntar, pedir"
+    },
+    {
+     "term": "taxi",
+     "translation": "táxi"
     }
    ]
   },
@@ -66,6 +99,10 @@
     {
      "term": "ask",
      "translation": "perguntar, pedir"
+    },
+    {
+     "term": "taxi",
+     "translation": "táxi"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -78,10 +115,6 @@
    "type": "words",
    "items": [
     {
-     "term": "taxi",
-     "translation": "táxi"
-    },
-    {
      "term": "wait",
      "translation": "esperar"
     },
@@ -90,8 +123,16 @@
      "translation": "não deveria"
     },
     {
-     "term": "why",
-     "translation": "por que"
+     "term": "about",
+     "translation": "sobre"
+    },
+    {
+     "term": "calling",
+     "translation": "chamando"
+    },
+    {
+     "term": "I'd",
+     "translation": "eu (faria)"
     }
    ]
   },
@@ -102,10 +143,6 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "taxi",
-     "translation": "táxi"
-    },
-    {
      "term": "wait",
      "translation": "esperar"
     },
@@ -114,8 +151,16 @@
      "translation": "não deveria"
     },
     {
-     "term": "why",
-     "translation": "por que"
+     "term": "about",
+     "translation": "sobre"
+    },
+    {
+     "term": "calling",
+     "translation": "chamando"
+    },
+    {
+     "term": "I'd",
+     "translation": "eu (faria)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -128,20 +173,24 @@
    "type": "words",
    "items": [
     {
-     "term": "about",
-     "translation": "sobre"
-    },
-    {
-     "term": "calling",
-     "translation": "chamando"
-    },
-    {
-     "term": "I'd",
-     "translation": "eu (faria)"
-    },
-    {
      "term": "night",
      "translation": "noite"
+    },
+    {
+     "term": "read",
+     "translation": "ler"
+    },
+    {
+     "term": "show",
+     "translation": "mostrar"
+    },
+    {
+     "term": "door",
+     "translation": "porta"
+    },
+    {
+     "term": "quiet",
+     "translation": "silencioso"
     }
    ]
   },
@@ -152,55 +201,9 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "about",
-     "translation": "sobre"
-    },
-    {
-     "term": "calling",
-     "translation": "chamando"
-    },
-    {
-     "term": "I'd",
-     "translation": "eu (faria)"
-    },
-    {
      "term": "night",
      "translation": "noite"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco.",
-   "example": {
-    "text": "What about calling a taxi?",
-    "translation": "Que tal chamar um táxi?"
-   }
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "read",
-     "translation": "ler"
     },
-    {
-     "term": "show",
-     "translation": "mostrar"
-    },
-    {
-     "term": "door",
-     "translation": "porta"
-    },
-    {
-     "term": "quiet",
-     "translation": "silencioso"
-    }
-   ]
-  },
-  {
-   "id": "en-w13-a3-m4",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
     {
      "term": "read",
      "translation": "ler"
@@ -220,8 +223,8 @@
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "Why don't you read a book?",
-    "translation": "Por que você não lê um livro?"
+    "text": "You shouldn't drink coffee at night.",
+    "translation": "Você não deveria tomar café à noite."
    }
   },
   {
@@ -270,25 +273,26 @@
   },
   {
    "id": "en-w13-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “táxi”?",
-   "options": [
-    "taxi",
-    "wait",
-    "rest"
-   ],
-   "answer": 0,
    "explanation": "taxi = táxi",
-   "why": [
-    "",
-    "“wait” quer dizer “esperar”.",
-    "“rest” quer dizer “descansar”."
-   ],
    "example": {
     "text": "What about calling a taxi?",
     "translation": "Que tal chamar um táxi?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "taxi",
+   "rate": 0.95,
+   "options": [
+    "táxi",
+    "esperar",
+    "descansar"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“esperar” se diz “wait”.",
+    "“descansar” se diz “rest”."
+   ]
   },
   {
    "id": "en-w13-a3-d",
@@ -360,6 +364,48 @@
    "translation": "esperar",
    "example": "If I were you, I'd wait.",
    "exampleTranslation": "Se eu fosse você, esperaria."
+  },
+  {
+   "id": "en-w13-a3-y1",
+   "term": "shouldn't",
+   "translation": "não deveria",
+   "example": "You shouldn't worry.",
+   "exampleTranslation": "Você não deveria se preocupar."
+  },
+  {
+   "id": "en-w13-a3-y2",
+   "term": "about",
+   "translation": "sobre",
+   "example": "What about calling a taxi?",
+   "exampleTranslation": "Que tal chamar um táxi?"
+  },
+  {
+   "id": "en-w13-a3-y3",
+   "term": "calling",
+   "translation": "chamando",
+   "example": "What about calling a taxi?",
+   "exampleTranslation": "Que tal chamar um táxi?"
+  },
+  {
+   "id": "en-w13-a3-y4",
+   "term": "I'd",
+   "translation": "eu (faria)",
+   "example": "If I were you, I'd wait.",
+   "exampleTranslation": "Se eu fosse você, esperaria."
+  },
+  {
+   "id": "en-w13-a3-y5",
+   "term": "night",
+   "translation": "noite",
+   "example": "You shouldn't drink coffee at night.",
+   "exampleTranslation": "Você não deveria tomar café à noite."
+  },
+  {
+   "id": "en-w13-a3-y6",
+   "term": "read",
+   "translation": "ler",
+   "example": "Why don't you read a book?",
+   "exampleTranslation": "Por que você não lê um livro?"
   },
   {
    "id": "en-w13-a3-x1",

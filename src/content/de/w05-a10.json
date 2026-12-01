@@ -1,0 +1,417 @@
+{
+ "id": "de-w05-a10",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "versucht",
+     "translation": "tentado"
+    },
+    {
+     "term": "tust",
+     "translation": "(você) faz"
+    },
+    {
+     "term": "erinnere",
+     "translation": "(me) lembro"
+    },
+    {
+     "term": "Vermisst",
+     "translation": "sente falta"
+    },
+    {
+     "term": "redet",
+     "translation": "(ele) conversa"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "versucht",
+     "translation": "tentado"
+    },
+    {
+     "term": "tust",
+     "translation": "(você) faz"
+    },
+    {
+     "term": "erinnere",
+     "translation": "(me) lembro"
+    },
+    {
+     "term": "Vermisst",
+     "translation": "sente falta"
+    },
+    {
+     "term": "redet",
+     "translation": "(ele) conversa"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Nachrichten",
+     "translation": "notícias"
+    },
+    {
+     "term": "Stimmen",
+     "translation": "estar certo"
+    },
+    {
+     "term": "Neuigkeiten",
+     "translation": "novidades"
+    },
+    {
+     "term": "Engel",
+     "translation": "anjo"
+    },
+    {
+     "term": "lüge",
+     "translation": "mentira"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Nachrichten",
+     "translation": "notícias"
+    },
+    {
+     "term": "Stimmen",
+     "translation": "estar certo"
+    },
+    {
+     "term": "Neuigkeiten",
+     "translation": "novidades"
+    },
+    {
+     "term": "Engel",
+     "translation": "anjo"
+    },
+    {
+     "term": "lüge",
+     "translation": "mentira"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w05-a10-s1",
+   "explanation": "versucht = tentado",
+   "example": {
+    "text": "Wir haben es versucht.",
+    "translation": "Nós tentamos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir haben es versucht.",
+   "rate": 0.8,
+   "options": [
+    "Nós tentamos.",
+    "Você sempre entende o que faz?",
+    "Não me lembro!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você sempre entende o que faz?” se diz “Verstehst du immer, was du tust?”.",
+    "“Não me lembro!” se diz “Ich erinnere mich nicht!”."
+   ]
+  },
+  {
+   "id": "de-w05-a10-s2",
+   "explanation": "tust = (você) faz",
+   "example": {
+    "text": "Verstehst du immer, was du tust?",
+    "translation": "Você sempre entende o que faz?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você sempre entende o que faz?”",
+   "tokens": [
+    "Verstehst",
+    "du",
+    "immer",
+    "was",
+    "du",
+    "tust"
+   ],
+   "answer": "Verstehst du immer was du tust"
+  },
+  {
+   "id": "de-w05-a10-s3",
+   "explanation": "erinnere = (me) lembro",
+   "example": {
+    "text": "Ich erinnere mich nicht!",
+    "translation": "Não me lembro!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ mich nicht! (Não me lembro!)",
+   "answers": [
+    "erinnere"
+   ]
+  },
+  {
+   "id": "de-w05-a10-s4",
+   "explanation": "Vermisst = sente falta",
+   "example": {
+    "text": "Vermisst du Tom nicht?",
+    "translation": "Você não sente saudade do Tom?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Vermisst du Tom nicht?",
+   "rate": 0.8,
+   "options": [
+    "Você não sente saudade do Tom?",
+    "Meu amigo fala muito.",
+    "Tenho uma notícia muito boa."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Meu amigo fala muito.” se diz “Mein Freund redet viel.”.",
+    "“Tenho uma notícia muito boa.” se diz “Ich habe sehr gute Nachrichten!”."
+   ]
+  },
+  {
+   "id": "de-w05-a10-s5",
+   "explanation": "redet = (ele) conversa",
+   "example": {
+    "text": "Mein Freund redet viel.",
+    "translation": "Meu amigo fala muito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu amigo fala muito.”",
+   "tokens": [
+    "Mein",
+    "Freund",
+    "redet",
+    "viel"
+   ],
+   "answer": "Mein Freund redet viel"
+  },
+  {
+   "id": "de-w05-a10-s6",
+   "explanation": "Nachrichten = notícias",
+   "example": {
+    "text": "Ich habe sehr gute Nachrichten!",
+    "translation": "Tenho uma notícia muito boa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe sehr gute ___! (Tenho uma notícia muito boa.)",
+   "answers": [
+    "Nachrichten"
+   ]
+  },
+  {
+   "id": "de-w05-a10-s7",
+   "explanation": "Stimmen = estar certo",
+   "example": {
+    "text": "Ich höre Stimmen in meinem Kopf.",
+    "translation": "Escuto vozes na minha cabeça."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich höre Stimmen in meinem Kopf.",
+   "rate": 0.8,
+   "options": [
+    "Eu tenho novidades.",
+    "Escuto vozes na minha cabeça.",
+    "Você é um anjo!"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu tenho novidades.” se diz “Ich habe Neuigkeiten.”.",
+    "",
+    "“Você é um anjo!” se diz “Du bist ein Engel!”."
+   ]
+  },
+  {
+   "id": "de-w05-a10-s8",
+   "explanation": "Neuigkeiten = novidades",
+   "example": {
+    "text": "Ich habe Neuigkeiten.",
+    "translation": "Eu tenho novidades."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tenho novidades.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "Neuigkeiten"
+   ],
+   "answer": "Ich habe Neuigkeiten"
+  },
+  {
+   "id": "de-w05-a10-s9",
+   "explanation": "Engel = anjo",
+   "example": {
+    "text": "Du bist ein Engel!",
+    "translation": "Você é um anjo!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du bist ein ___! (Você é um anjo!)",
+   "answers": [
+    "Engel"
+   ]
+  },
+  {
+   "id": "de-w05-a10-s10",
+   "explanation": "lüge = mentira",
+   "example": {
+    "text": "Ich lüge nicht.",
+    "translation": "Eu não minto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich lüge nicht.",
+   "rate": 0.8,
+   "options": [
+    "Nós tentamos.",
+    "Você sempre entende o que faz?",
+    "Eu não minto."
+   ],
+   "answer": 2,
+   "why": [
+    "“Nós tentamos.” se diz “Wir haben es versucht.”.",
+    "“Você sempre entende o que faz?” se diz “Verstehst du immer, was du tust?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w05-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wir haben es versucht.",
+   "answers": [
+    "Wir haben es versucht."
+   ],
+   "explanation": "Nós tentamos.",
+   "lang": "de",
+   "example": {
+    "text": "Wir haben es versucht.",
+    "translation": "Nós tentamos."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w05-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Wir haben es versucht.\nVerstehst du immer, was du tust?\nIch erinnere mich nicht!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w05-a10-v1",
+   "term": "versucht",
+   "translation": "tentado",
+   "example": "Wir haben es versucht.",
+   "exampleTranslation": "Nós tentamos."
+  },
+  {
+   "id": "de-w05-a10-v2",
+   "term": "tust",
+   "translation": "(você) faz",
+   "example": "Verstehst du immer, was du tust?",
+   "exampleTranslation": "Você sempre entende o que faz?"
+  },
+  {
+   "id": "de-w05-a10-v3",
+   "term": "erinnere",
+   "translation": "(me) lembro",
+   "example": "Ich erinnere mich nicht!",
+   "exampleTranslation": "Não me lembro!"
+  },
+  {
+   "id": "de-w05-a10-v4",
+   "term": "Vermisst",
+   "translation": "sente falta",
+   "example": "Vermisst du Tom nicht?",
+   "exampleTranslation": "Você não sente saudade do Tom?"
+  },
+  {
+   "id": "de-w05-a10-v5",
+   "term": "redet",
+   "translation": "(ele) conversa",
+   "example": "Mein Freund redet viel.",
+   "exampleTranslation": "Meu amigo fala muito."
+  },
+  {
+   "id": "de-w05-a10-v6",
+   "term": "Nachrichten",
+   "translation": "notícias",
+   "example": "Ich habe sehr gute Nachrichten!",
+   "exampleTranslation": "Tenho uma notícia muito boa."
+  },
+  {
+   "id": "de-w05-a10-v7",
+   "term": "Stimmen",
+   "translation": "estar certo",
+   "example": "Ich höre Stimmen in meinem Kopf.",
+   "exampleTranslation": "Escuto vozes na minha cabeça."
+  },
+  {
+   "id": "de-w05-a10-v8",
+   "term": "Neuigkeiten",
+   "translation": "novidades",
+   "example": "Ich habe Neuigkeiten.",
+   "exampleTranslation": "Eu tenho novidades."
+  },
+  {
+   "id": "de-w05-a10-v9",
+   "term": "Engel",
+   "translation": "anjo",
+   "example": "Du bist ein Engel!",
+   "exampleTranslation": "Você é um anjo!"
+  },
+  {
+   "id": "de-w05-a10-v10",
+   "term": "lüge",
+   "translation": "mentira",
+   "example": "Ich lüge nicht.",
+   "exampleTranslation": "Eu não minto."
+  }
+ ],
+ "sources": [
+  "3213581",
+  "1439951",
+  "383834",
+  "1848859",
+  "4849300",
+  "2190012",
+  "1987769",
+  "2867769",
+  "361",
+  "2556811"
+ ]
+}

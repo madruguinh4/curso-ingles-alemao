@@ -66,14 +66,16 @@
   },
   {
    "id": "de-w11-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Ich werde helfen dir.",
-    "Ich werde dir helfen."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vou te ajudar.”",
+   "tokens": [
+    "Ich",
+    "werde",
+    "dir",
+    "helfen"
    ],
-   "answer": 1,
+   "answer": "Ich werde dir helfen",
    "explanation": "Promessa: werde + ação no fim.",
    "example": {
     "text": "Ich werde dir helfen.",
@@ -148,16 +150,17 @@
   },
   {
    "id": "de-w11-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ich habe vor, nach Wien zu fahren.”?",
+   "explanation": "Pretender = vorhaben, com zu antes da ação.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich habe vor, nach Wien zu fahren.",
+   "rate": 0.95,
    "options": [
     "Amanhã vai esquentar.",
     "Pretendo ir a Viena.",
     "Vou te ajudar."
    ],
    "answer": 1,
-   "explanation": "Pretender = vorhaben, com zu antes da ação.",
    "why": [
     "“Amanhã vai esquentar.” se diz “Morgen wird es warm.”.",
     "",
@@ -219,11 +222,11 @@
    }
   },
   {
-   "id": "de-w11-a6-t",
+   "id": "de-w11-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Vou te ajudar.",
-   "instruction": "Escreva em alemão. Use: helfen",
+   "prompt": "Ich werde helfen dir.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Ich werde dir helfen."
    ],
@@ -235,6 +238,25 @@
    "more": {
     "text": "Können Sie mir helfen?",
     "translation": "O senhor pode me ajudar?"
+   }
+  },
+  {
+   "id": "de-w11-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eles vão se casar em breve.",
+   "instruction": "Escreva em alemão. Use: werden",
+   "answers": [
+    "Sie werden bald heiraten."
+   ],
+   "explanation": "Sie werden = eles vão.",
+   "example": {
+    "text": "Sie werden bald heiraten.",
+    "translation": "Eles vão se casar em breve."
+   },
+   "more": {
+    "text": "Sie wollte Ärztin werden.",
+    "translation": "Ela queria ser médica."
    }
   },
   {

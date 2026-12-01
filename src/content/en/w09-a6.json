@@ -69,14 +69,16 @@
   },
   {
    "id": "en-w09-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "She used to smoking.",
-    "She used to smoke."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela fumava.”",
+   "tokens": [
+    "She",
+    "used",
+    "to",
+    "smoke"
    ],
-   "answer": 1,
+   "answer": "She used to smoke",
    "explanation": "Depois de used to, a ação fica normal.",
    "example": {
     "text": "She used to smoke.",
@@ -153,16 +155,17 @@
   },
   {
    "id": "en-w09-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Life is different now.”?",
+   "explanation": "Now = agora.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Life is different now.",
+   "rate": 0.95,
    "options": [
     "Eu morava em um vilarejo.",
     "Ela fumava.",
     "A vida é diferente agora."
    ],
    "answer": 2,
-   "explanation": "Now = agora.",
    "why": [
     "“Eu morava em um vilarejo.” se diz “I used to live in a village.”.",
     "“Ela fumava.” se diz “She used to smoke.”.",
@@ -224,11 +227,11 @@
    }
   },
   {
-   "id": "en-w09-a6-t",
+   "id": "en-w09-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Ela fumava.",
-   "instruction": "Escreva em inglês. Use: smoke",
+   "prompt": "She used to smoking.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "She used to smoke."
    ],
@@ -236,6 +239,26 @@
    "example": {
     "text": "She used to smoke.",
     "translation": "Ela fumava."
+   }
+  },
+  {
+   "id": "en-w09-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Nós não tínhamos carro.",
+   "instruction": "Escreva em inglês. Use: use",
+   "answers": [
+    "We didn't use to have a car.",
+    "We did not use to have a car."
+   ],
+   "explanation": "Com didn't, use perde o d.",
+   "example": {
+    "text": "We didn't use to have a car.",
+    "translation": "Nós não tínhamos carro."
+   },
+   "more": {
+    "text": "Did you use to play here?",
+    "translation": "Você brincava aqui?"
    }
   },
   {

@@ -39,13 +39,19 @@
    "id": "de-w14-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Ich lerne Deutsch, um in Wien zu arbeiten.”?",
    "options": [
-    "für arbeiten in Wien",
-    "um in Wien zu arbeiten"
+    "Aprendo alemão para trabalhar em Viena.",
+    "Ela economiza para comprar um carro.",
+    "Estou ligando para reservar uma mesa."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Para fazer = um… zu.",
+   "why": [
+    "",
+    "“Ela economiza para comprar um carro.” se diz “Sie spart, um ein Auto zu kaufen.”.",
+    "“Estou ligando para reservar uma mesa.” se diz “Ich rufe an, um einen Tisch zu reservieren.”."
+   ],
    "example": {
     "text": "Ich lerne Deutsch, um in Wien zu arbeiten.",
     "translation": "Aprendo alemão para trabalhar em Viena."
@@ -150,16 +156,17 @@
   },
   {
    "id": "de-w14-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Wozu brauchst du das?”?",
+   "explanation": "Wozu = para quê.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wozu brauchst du das?",
+   "rate": 0.95,
    "options": [
     "Para que você precisa disso?",
     "Aprendo alemão para trabalhar em Viena.",
     "Ela economiza para comprar um carro."
    ],
    "answer": 0,
-   "explanation": "Wozu = para quê.",
    "why": [
     "",
     "“Aprendo alemão para trabalhar em Viena.” se diz “Ich lerne Deutsch, um in Wien zu arbeiten.”.",
@@ -222,6 +229,26 @@
    "more": {
     "text": "Wozu lernst du Deutsch?",
     "translation": "Para que você aprende alemão?"
+   }
+  },
+  {
+   "id": "de-w14-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "für arbeiten in Wien",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "um in Wien zu arbeiten",
+    "Ich lerne Deutsch, um in Wien zu arbeiten."
+   ],
+   "explanation": "Para fazer = um… zu.",
+   "example": {
+    "text": "Ich lerne Deutsch, um in Wien zu arbeiten.",
+    "translation": "Aprendo alemão para trabalhar em Viena."
+   },
+   "more": {
+    "text": "Er kommt nicht, weil er arbeiten muss.",
+    "translation": "Ele não vem porque tem que trabalhar."
    }
   },
   {

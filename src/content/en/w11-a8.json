@@ -1,0 +1,418 @@
+{
+ "id": "en-w11-a8",
+ "weekId": "en-w11",
+ "language": "en",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "human",
+     "translation": "humano"
+    },
+    {
+     "term": "patient",
+     "translation": "paciente"
+    },
+    {
+     "term": "temperature",
+     "translation": "temperatura"
+    },
+    {
+     "term": "mood",
+     "translation": "humor"
+    },
+    {
+     "term": "danger",
+     "translation": "perigo"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "human",
+     "translation": "humano"
+    },
+    {
+     "term": "patient",
+     "translation": "paciente"
+    },
+    {
+     "term": "temperature",
+     "translation": "temperatura"
+    },
+    {
+     "term": "mood",
+     "translation": "humor"
+    },
+    {
+     "term": "danger",
+     "translation": "perigo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "common",
+     "translation": "comum"
+    },
+    {
+     "term": "error",
+     "translation": "erro"
+    },
+    {
+     "term": "flight",
+     "translation": "voo"
+    },
+    {
+     "term": "follow",
+     "translation": "seguir"
+    },
+    {
+     "term": "comb",
+     "translation": "pente"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "common",
+     "translation": "comum"
+    },
+    {
+     "term": "error",
+     "translation": "erro"
+    },
+    {
+     "term": "flight",
+     "translation": "voo"
+    },
+    {
+     "term": "follow",
+     "translation": "seguir"
+    },
+    {
+     "term": "comb",
+     "translation": "pente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w11-a8-s1",
+   "explanation": "human = humano",
+   "example": {
+    "text": "This dog is almost human.",
+    "translation": "Este cachorro parece gente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This dog is almost human.",
+   "rate": 0.95,
+   "options": [
+    "Você precisa ser paciente.",
+    "Deixe-me medir a sua temperatura.",
+    "Este cachorro parece gente."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você precisa ser paciente.” se diz “You have to be patient.”.",
+    "“Deixe-me medir a sua temperatura.” se diz “Let me take your temperature.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w11-a8-s2",
+   "explanation": "patient = paciente",
+   "example": {
+    "text": "You have to be patient.",
+    "translation": "Você precisa ser paciente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você precisa ser paciente.”",
+   "tokens": [
+    "You",
+    "have",
+    "to",
+    "be",
+    "patient"
+   ],
+   "answer": "You have to be patient"
+  },
+  {
+   "id": "en-w11-a8-s3",
+   "explanation": "temperature = temperatura",
+   "example": {
+    "text": "Let me take your temperature.",
+    "translation": "Deixe-me medir a sua temperatura."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Let me take your ___. (Deixe-me medir a sua temperatura.)",
+   "answers": [
+    "temperature"
+   ]
+  },
+  {
+   "id": "en-w11-a8-s4",
+   "explanation": "mood = humor",
+   "example": {
+    "text": "I'm in a good mood.",
+    "translation": "Estou de bom humor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm in a good mood.",
+   "rate": 0.95,
+   "options": [
+    "A vida dele está em perigo.",
+    "Aquele é um nome comum?",
+    "Estou de bom humor."
+   ],
+   "answer": 2,
+   "why": [
+    "“A vida dele está em perigo.” se diz “His life is in danger.”.",
+    "“Aquele é um nome comum?” se diz “Is that a common name?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w11-a8-s5",
+   "explanation": "danger = perigo",
+   "example": {
+    "text": "His life is in danger.",
+    "translation": "A vida dele está em perigo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A vida dele está em perigo.”",
+   "tokens": [
+    "His",
+    "life",
+    "is",
+    "in",
+    "danger"
+   ],
+   "answer": "His life is in danger"
+  },
+  {
+   "id": "en-w11-a8-s6",
+   "explanation": "common = comum",
+   "example": {
+    "text": "Is that a common name?",
+    "translation": "Aquele é um nome comum?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Is that a ___ name? (Aquele é um nome comum?)",
+   "answers": [
+    "common"
+   ]
+  },
+  {
+   "id": "en-w11-a8-s7",
+   "explanation": "error = erro",
+   "example": {
+    "text": "This is not an error.",
+    "translation": "Isto não é um erro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is not an error.",
+   "rate": 0.95,
+   "options": [
+    "Tenha um bom voo!",
+    "Você precisa me seguir.",
+    "Isto não é um erro."
+   ],
+   "answer": 2,
+   "why": [
+    "“Tenha um bom voo!” se diz “Have a nice flight.”.",
+    "“Você precisa me seguir.” se diz “You need to follow me.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w11-a8-s8",
+   "explanation": "flight = voo",
+   "example": {
+    "text": "Have a nice flight.",
+    "translation": "Tenha um bom voo!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenha um bom voo!”",
+   "tokens": [
+    "Have",
+    "a",
+    "nice",
+    "flight"
+   ],
+   "answer": "Have a nice flight"
+  },
+  {
+   "id": "en-w11-a8-s9",
+   "explanation": "follow = seguir",
+   "example": {
+    "text": "You need to follow me.",
+    "translation": "Você precisa me seguir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You need to ___ me. (Você precisa me seguir.)",
+   "answers": [
+    "follow"
+   ]
+  },
+  {
+   "id": "en-w11-a8-s10",
+   "explanation": "comb = pente",
+   "example": {
+    "text": "I have to comb my hair.",
+    "translation": "Tenho que pentear o cabelo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have to comb my hair.",
+   "rate": 0.95,
+   "options": [
+    "Este cachorro parece gente.",
+    "Tenho que pentear o cabelo.",
+    "Você precisa ser paciente."
+   ],
+   "answer": 1,
+   "why": [
+    "“Este cachorro parece gente.” se diz “This dog is almost human.”.",
+    "",
+    "“Você precisa ser paciente.” se diz “You have to be patient.”."
+   ]
+  },
+  {
+   "id": "en-w11-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This dog is almost human.",
+   "answers": [
+    "This dog is almost human."
+   ],
+   "explanation": "Este cachorro parece gente.",
+   "lang": "en",
+   "example": {
+    "text": "This dog is almost human.",
+    "translation": "Este cachorro parece gente."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w11-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "This dog is almost human.\nYou have to be patient.\nLet me take your temperature.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w11-a8-v1",
+   "term": "human",
+   "translation": "humano",
+   "example": "This dog is almost human.",
+   "exampleTranslation": "Este cachorro parece gente."
+  },
+  {
+   "id": "en-w11-a8-v2",
+   "term": "patient",
+   "translation": "paciente",
+   "example": "You have to be patient.",
+   "exampleTranslation": "Você precisa ser paciente."
+  },
+  {
+   "id": "en-w11-a8-v3",
+   "term": "temperature",
+   "translation": "temperatura",
+   "example": "Let me take your temperature.",
+   "exampleTranslation": "Deixe-me medir a sua temperatura."
+  },
+  {
+   "id": "en-w11-a8-v4",
+   "term": "mood",
+   "translation": "humor",
+   "example": "I'm in a good mood.",
+   "exampleTranslation": "Estou de bom humor."
+  },
+  {
+   "id": "en-w11-a8-v5",
+   "term": "danger",
+   "translation": "perigo",
+   "example": "His life is in danger.",
+   "exampleTranslation": "A vida dele está em perigo."
+  },
+  {
+   "id": "en-w11-a8-v6",
+   "term": "common",
+   "translation": "comum",
+   "example": "Is that a common name?",
+   "exampleTranslation": "Aquele é um nome comum?"
+  },
+  {
+   "id": "en-w11-a8-v7",
+   "term": "error",
+   "translation": "erro",
+   "example": "This is not an error.",
+   "exampleTranslation": "Isto não é um erro."
+  },
+  {
+   "id": "en-w11-a8-v8",
+   "term": "flight",
+   "translation": "voo",
+   "example": "Have a nice flight.",
+   "exampleTranslation": "Tenha um bom voo!"
+  },
+  {
+   "id": "en-w11-a8-v9",
+   "term": "follow",
+   "translation": "seguir",
+   "example": "You need to follow me.",
+   "exampleTranslation": "Você precisa me seguir."
+  },
+  {
+   "id": "en-w11-a8-v10",
+   "term": "comb",
+   "translation": "pente",
+   "example": "I have to comb my hair.",
+   "exampleTranslation": "Tenho que pentear o cabelo."
+  }
+ ],
+ "sources": [
+  "48266",
+  "20305",
+  "275248",
+  "2548714",
+  "304059",
+  "42798",
+  "3942760",
+  "21295",
+  "958973",
+  "282714"
+ ]
+}

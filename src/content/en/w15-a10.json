@@ -1,0 +1,419 @@
+{
+ "id": "en-w15-a10",
+ "weekId": "en-w15",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "simple",
+     "translation": "simples"
+    },
+    {
+     "term": "garage",
+     "translation": "garagem"
+    },
+    {
+     "term": "fall",
+     "translation": "cair"
+    },
+    {
+     "term": "manage",
+     "translation": "conseguir, administrar"
+    },
+    {
+     "term": "queen",
+     "translation": "rainha"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "simple",
+     "translation": "simples"
+    },
+    {
+     "term": "garage",
+     "translation": "garagem"
+    },
+    {
+     "term": "fall",
+     "translation": "cair"
+    },
+    {
+     "term": "manage",
+     "translation": "conseguir, administrar"
+    },
+    {
+     "term": "queen",
+     "translation": "rainha"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "elephant",
+     "translation": "elefante"
+    },
+    {
+     "term": "situation",
+     "translation": "situação"
+    },
+    {
+     "term": "lack",
+     "translation": "falta"
+    },
+    {
+     "term": "seem",
+     "translation": "parecer"
+    },
+    {
+     "term": "disappear",
+     "translation": "desaparecer"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "elephant",
+     "translation": "elefante"
+    },
+    {
+     "term": "situation",
+     "translation": "situação"
+    },
+    {
+     "term": "lack",
+     "translation": "falta"
+    },
+    {
+     "term": "seem",
+     "translation": "parecer"
+    },
+    {
+     "term": "disappear",
+     "translation": "desaparecer"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w15-a10-s1",
+   "explanation": "simple = simples",
+   "example": {
+    "text": "It's as simple as that.",
+    "translation": "É simples assim."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's as simple as that.",
+   "rate": 1.05,
+   "options": [
+    "É simples assim.",
+    "Estou pintando minha garagem.",
+    "Cuidado para não cair!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Estou pintando minha garagem.” se diz “I am painting my garage.”.",
+    "“Cuidado para não cair!” se diz “Be careful not to fall.”."
+   ]
+  },
+  {
+   "id": "en-w15-a10-s2",
+   "explanation": "garage = garagem",
+   "example": {
+    "text": "I am painting my garage.",
+    "translation": "Estou pintando minha garagem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou pintando minha garagem.”",
+   "tokens": [
+    "I",
+    "am",
+    "painting",
+    "my",
+    "garage"
+   ],
+   "answer": "I am painting my garage"
+  },
+  {
+   "id": "en-w15-a10-s3",
+   "explanation": "fall = cair",
+   "example": {
+    "text": "Be careful not to fall.",
+    "translation": "Cuidado para não cair!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Be careful not to ___. (Cuidado para não cair!)",
+   "answers": [
+    "fall"
+   ]
+  },
+  {
+   "id": "en-w15-a10-s4",
+   "explanation": "manage = conseguir, administrar",
+   "example": {
+    "text": "How did you manage that?",
+    "translation": "Como você lidou com isso?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How did you manage that?",
+   "rate": 1.05,
+   "options": [
+    "Vejo uma rainha.",
+    "Como você lidou com isso?",
+    "O elefante é um animal forte."
+   ],
+   "answer": 1,
+   "why": [
+    "“Vejo uma rainha.” se diz “I see a queen.”.",
+    "",
+    "“O elefante é um animal forte.” se diz “An elephant is a strong animal.”."
+   ]
+  },
+  {
+   "id": "en-w15-a10-s5",
+   "explanation": "queen = rainha",
+   "example": {
+    "text": "I see a queen.",
+    "translation": "Vejo uma rainha."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vejo uma rainha.”",
+   "tokens": [
+    "I",
+    "see",
+    "a",
+    "queen"
+   ],
+   "answer": "I see a queen"
+  },
+  {
+   "id": "en-w15-a10-s6",
+   "explanation": "elephant = elefante",
+   "example": {
+    "text": "An elephant is a strong animal.",
+    "translation": "O elefante é um animal forte."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "An ___ is a strong animal. (O elefante é um animal forte.)",
+   "answers": [
+    "elephant"
+   ]
+  },
+  {
+   "id": "en-w15-a10-s7",
+   "explanation": "situation = situação",
+   "example": {
+    "text": "This is a difficult situation.",
+    "translation": "Esta é uma situação difícil."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is a difficult situation.",
+   "rate": 1.05,
+   "options": [
+    "Estou cansado por falta de dormir.",
+    "Esta é uma situação difícil.",
+    "Você parece gostar de frutas."
+   ],
+   "answer": 1,
+   "why": [
+    "“Estou cansado por falta de dormir.” se diz “I'm tired from lack of sleep.”.",
+    "",
+    "“Você parece gostar de frutas.” se diz “You seem to like fruit.”."
+   ]
+  },
+  {
+   "id": "en-w15-a10-s8",
+   "explanation": "lack = falta",
+   "example": {
+    "text": "I'm tired from lack of sleep.",
+    "translation": "Estou cansado por falta de dormir."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou cansado por falta de dormir.”",
+   "tokens": [
+    "I'm",
+    "tired",
+    "from",
+    "lack",
+    "of",
+    "sleep"
+   ],
+   "answer": "I'm tired from lack of sleep"
+  },
+  {
+   "id": "en-w15-a10-s9",
+   "explanation": "seem = parecer",
+   "example": {
+    "text": "You seem to like fruit.",
+    "translation": "Você parece gostar de frutas."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You ___ to like fruit. (Você parece gostar de frutas.)",
+   "answers": [
+    "seem"
+   ]
+  },
+  {
+   "id": "en-w15-a10-s10",
+   "explanation": "disappear = desaparecer",
+   "example": {
+    "text": "I just want to disappear.",
+    "translation": "Eu só quero desaparecer."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I just want to disappear.",
+   "rate": 1.05,
+   "options": [
+    "Eu só quero desaparecer.",
+    "É simples assim.",
+    "Estou pintando minha garagem."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“É simples assim.” se diz “It's as simple as that.”.",
+    "“Estou pintando minha garagem.” se diz “I am painting my garage.”."
+   ]
+  },
+  {
+   "id": "en-w15-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "It's as simple as that.",
+   "answers": [
+    "It's as simple as that."
+   ],
+   "explanation": "É simples assim.",
+   "lang": "en",
+   "example": {
+    "text": "It's as simple as that.",
+    "translation": "É simples assim."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w15-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "It's as simple as that.\nI am painting my garage.\nBe careful not to fall.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w15-a10-v1",
+   "term": "simple",
+   "translation": "simples",
+   "example": "It's as simple as that.",
+   "exampleTranslation": "É simples assim."
+  },
+  {
+   "id": "en-w15-a10-v2",
+   "term": "garage",
+   "translation": "garagem",
+   "example": "I am painting my garage.",
+   "exampleTranslation": "Estou pintando minha garagem."
+  },
+  {
+   "id": "en-w15-a10-v3",
+   "term": "fall",
+   "translation": "cair",
+   "example": "Be careful not to fall.",
+   "exampleTranslation": "Cuidado para não cair!"
+  },
+  {
+   "id": "en-w15-a10-v4",
+   "term": "manage",
+   "translation": "conseguir, administrar",
+   "example": "How did you manage that?",
+   "exampleTranslation": "Como você lidou com isso?"
+  },
+  {
+   "id": "en-w15-a10-v5",
+   "term": "queen",
+   "translation": "rainha",
+   "example": "I see a queen.",
+   "exampleTranslation": "Vejo uma rainha."
+  },
+  {
+   "id": "en-w15-a10-v6",
+   "term": "elephant",
+   "translation": "elefante",
+   "example": "An elephant is a strong animal.",
+   "exampleTranslation": "O elefante é um animal forte."
+  },
+  {
+   "id": "en-w15-a10-v7",
+   "term": "situation",
+   "translation": "situação",
+   "example": "This is a difficult situation.",
+   "exampleTranslation": "Esta é uma situação difícil."
+  },
+  {
+   "id": "en-w15-a10-v8",
+   "term": "lack",
+   "translation": "falta",
+   "example": "I'm tired from lack of sleep.",
+   "exampleTranslation": "Estou cansado por falta de dormir."
+  },
+  {
+   "id": "en-w15-a10-v9",
+   "term": "seem",
+   "translation": "parecer",
+   "example": "You seem to like fruit.",
+   "exampleTranslation": "Você parece gostar de frutas."
+  },
+  {
+   "id": "en-w15-a10-v10",
+   "term": "disappear",
+   "translation": "desaparecer",
+   "example": "I just want to disappear.",
+   "exampleTranslation": "Eu só quero desaparecer."
+  }
+ ],
+ "sources": [
+  "1486880",
+  "1686562",
+  "1345547",
+  "2928214",
+  "1912224",
+  "268249",
+  "280804",
+  "268933",
+  "23942",
+  "2342587"
+ ]
+}

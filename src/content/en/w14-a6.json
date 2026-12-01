@@ -64,14 +64,20 @@
   },
   {
    "id": "en-w14-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "the bus that goes",
-    "the bus who goes"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este é o ônibus que vai ao centro.”",
+   "tokens": [
+    "This",
+    "is",
+    "the",
+    "bus",
+    "that",
+    "goes",
+    "to",
+    "town"
    ],
-   "answer": 0,
+   "answer": "This is the bus that goes to town",
    "explanation": "Que, para coisa = that ou which.",
    "example": {
     "text": "This is the bus that goes to town.",
@@ -148,16 +154,17 @@
   },
   {
    "id": "en-w14-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “It's a thing you use to open bottles.”?",
+   "explanation": "Bom para explicar palavra que falta.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's a thing you use to open bottles.",
+   "rate": 0.95,
    "options": [
     "É uma coisa que se usa para abrir garrafas.",
     "Ela é a mulher que mora ao lado.",
     "Este é o ônibus que vai ao centro."
    ],
    "answer": 0,
-   "explanation": "Bom para explicar palavra que falta.",
    "why": [
     "",
     "“Ela é a mulher que mora ao lado.” se diz “She's the woman who lives next door.”.",
@@ -219,12 +226,13 @@
    }
   },
   {
-   "id": "en-w14-a6-t",
+   "id": "en-w14-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Este é o ônibus que vai ao centro.",
-   "instruction": "Escreva em inglês. Use: that",
+   "prompt": "the bus who goes",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "the bus that goes",
     "This is the bus that goes to town."
    ],
    "explanation": "Que, para coisa = that ou which.",
@@ -235,6 +243,26 @@
    "more": {
     "text": "She has seen that film.",
     "translation": "Ela já viu esse filme."
+   }
+  },
+  {
+   "id": "en-w14-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Essa é a escola onde estudei.",
+   "instruction": "Escreva em inglês. Use: where",
+   "answers": [
+    "That's the school where I studied.",
+    "That is the school where I studied."
+   ],
+   "explanation": "Onde = where.",
+   "example": {
+    "text": "That's the school where I studied.",
+    "translation": "Essa é a escola onde estudei."
+   },
+   "more": {
+    "text": "Excuse me, where is the station?",
+    "translation": "Com licença, onde fica a estação?"
    }
   },
   {

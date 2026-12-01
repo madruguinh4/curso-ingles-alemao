@@ -97,13 +97,19 @@
    "id": "en-w12-a4-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “We haven't eaten yet.”?",
    "options": [
-    "We haven't eaten yet.",
-    "We don't have eaten yet."
+    "Você já fez isso?",
+    "Ainda não comemos.",
+    "Ele ainda mora aqui."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Ainda não: yet no fim.",
+   "why": [
+    "“Você já fez isso?” se diz “Have you done it yet?”.",
+    "",
+    "“Ele ainda mora aqui.” se diz “He still lives here.”."
+   ],
    "example": {
     "text": "We haven't eaten yet.",
     "translation": "Ainda não comemos."
@@ -150,16 +156,17 @@
   },
   {
    "id": "en-w12-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “He still lives here.”?",
+   "explanation": "Ainda (continua) = still.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "He still lives here.",
+   "rate": 0.95,
    "options": [
     "Acabei de terminar.",
     "Ele ainda mora aqui.",
     "Ela já pagou."
    ],
    "answer": 1,
-   "explanation": "Ainda (continua) = still.",
    "why": [
     "“Acabei de terminar.” se diz “I've just finished.”.",
     "",
@@ -218,6 +225,25 @@
    "example": {
     "text": "He still lives here.",
     "translation": "Ele ainda mora aqui."
+   }
+  },
+  {
+   "id": "en-w12-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "We don't have eaten yet.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "We haven't eaten yet."
+   ],
+   "explanation": "Ainda não: yet no fim.",
+   "example": {
+    "text": "We haven't eaten yet.",
+    "translation": "Ainda não comemos."
+   },
+   "more": {
+    "text": "Have you done it yet?",
+    "translation": "Você já fez isso?"
    }
   },
   {

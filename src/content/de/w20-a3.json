@@ -28,6 +28,35 @@
    }
   },
   {
+   "id": "de-w20-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Antwort",
+     "translation": "resposta"
+    },
+    {
+     "term": "freuen",
+     "translation": "alegrar"
+    },
+    {
+     "term": "halten",
+     "translation": "segurar, parar"
+    },
+    {
+     "term": "gegen",
+     "translation": "contra"
+    },
+    {
+     "term": "Plastikflaschen",
+     "translation": "garrafas plásticas"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -269,25 +298,26 @@
   },
   {
    "id": "de-w20-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “melhorar”?",
-   "options": [
-    "verbessern",
-    "das Team",
-    "die Erfahrung"
-   ],
-   "answer": 0,
    "explanation": "verbessern = melhorar",
-   "why": [
-    "",
-    "“das Team” quer dizer “equipe”.",
-    "“die Erfahrung” quer dizer “experiência”."
-   ],
    "example": {
     "text": "Ich möchte mein Deutsch verbessern.",
     "translation": "Quero melhorar meu alemão."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "verbessern",
+   "rate": 1.05,
+   "options": [
+    "melhorar",
+    "equipe",
+    "experiência"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“equipe” se diz “das Team”.",
+    "“experiência” se diz “die Erfahrung”."
+   ]
   },
   {
    "id": "de-w20-a3-d",
@@ -368,6 +398,48 @@
    "noun": true,
    "article": "das",
    "plural": "die Teams"
+  },
+  {
+   "id": "de-w20-a3-y1",
+   "term": "daran",
+   "translation": "nisso",
+   "example": "Ich bin daran gewöhnt, im Team zu arbeiten.",
+   "exampleTranslation": "Estou acostumado a trabalhar em equipe."
+  },
+  {
+   "id": "de-w20-a3-y2",
+   "term": "größte",
+   "translation": "maior",
+   "example": "Meine größte Stärke ist die Organisation.",
+   "exampleTranslation": "Meu maior ponto forte é a organização."
+  },
+  {
+   "id": "de-w20-a3-y3",
+   "term": "Organisation",
+   "translation": "organização",
+   "example": "Meine größte Stärke ist die Organisation.",
+   "exampleTranslation": "Meu maior ponto forte é a organização."
+  },
+  {
+   "id": "de-w20-a3-y4",
+   "term": "Ihrer",
+   "translation": "sua (formal)",
+   "example": "Erzählen Sie von Ihrer Erfahrung.",
+   "exampleTranslation": "Fale da sua experiência."
+  },
+  {
+   "id": "de-w20-a3-y5",
+   "term": "leite",
+   "translation": "(eu) lidero",
+   "example": "Seit drei Jahren leite ich ein Team.",
+   "exampleTranslation": "Há três anos lidero uma equipe."
+  },
+  {
+   "id": "de-w20-a3-y6",
+   "term": "beworben",
+   "translation": "candidatado",
+   "example": "Warum haben Sie sich beworben?",
+   "exampleTranslation": "Por que se candidatou?"
   },
   {
    "id": "de-w20-a3-x1",

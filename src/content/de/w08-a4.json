@@ -62,14 +62,17 @@
   },
   {
    "id": "de-w08-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Wir haben ans Meer gefahren.",
-    "Wir sind ans Meer gefahren."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós fomos ao mar.”",
+   "tokens": [
+    "Wir",
+    "sind",
+    "ans",
+    "Meer",
+    "gefahren"
    ],
-   "answer": 1,
+   "answer": "Wir sind ans Meer gefahren",
    "explanation": "Ir de um lugar a outro usa sind, não haben.",
    "example": {
     "text": "Wir sind ans Meer gefahren.",
@@ -140,16 +143,17 @@
   },
   {
    "id": "de-w08-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Was hast du gestern gemacht?”?",
+   "explanation": "Machen no passado = gemacht.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Was hast du gestern gemacht?",
+   "rate": 0.8,
    "options": [
     "Eu vi um filme.",
     "Nós fomos ao mar.",
     "O que você fez ontem?"
    ],
    "answer": 2,
-   "explanation": "Machen no passado = gemacht.",
    "why": [
     "“Eu vi um filme.” se diz “Ich habe einen Film gesehen.”.",
     "“Nós fomos ao mar.” se diz “Wir sind ans Meer gefahren.”.",
@@ -203,11 +207,11 @@
    }
   },
   {
-   "id": "de-w08-a4-t",
+   "id": "de-w08-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Nós fomos ao mar.",
-   "instruction": "Escreva em alemão. Use: sind",
+   "prompt": "Wir haben ans Meer gefahren.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Wir sind ans Meer gefahren."
    ],
@@ -219,6 +223,21 @@
    "more": {
     "text": "Sie sind sehr nett.",
     "translation": "Eles são muito legais."
+   }
+  },
+  {
+   "id": "de-w08-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ela comeu uma pizza.",
+   "instruction": "Escreva em alemão. Use: gegessen",
+   "answers": [
+    "Sie hat eine Pizza gegessen."
+   ],
+   "explanation": "Essen no passado = gegessen.",
+   "example": {
+    "text": "Sie hat eine Pizza gegessen.",
+    "translation": "Ela comeu uma pizza."
    }
   },
   {

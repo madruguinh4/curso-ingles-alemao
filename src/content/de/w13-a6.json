@@ -40,13 +40,19 @@
    "id": "de-w13-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Mach bitte das Licht aus.”?",
    "options": [
-    "Machst bitte das Licht aus.",
-    "Mach bitte das Licht aus."
+    "Tome dois comprimidos por dia.",
+    "Apague a luz, por favor.",
+    "Façam silêncio, por favor!"
    ],
    "answer": 1,
    "explanation": "Para du: verbo sem -st e sem du.",
+   "why": [
+    "“Tome dois comprimidos por dia.” se diz “Nimm zwei Tabletten am Tag.”.",
+    "",
+    "“Façam silêncio, por favor!” se diz “Seid bitte leise!”."
+   ],
    "example": {
     "text": "Mach bitte das Licht aus.",
     "translation": "Apague a luz, por favor."
@@ -136,16 +142,17 @@
   },
   {
    "id": "de-w13-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Vergiss den Schlüssel nicht!”?",
+   "explanation": "Nicht vai para o fim.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Vergiss den Schlüssel nicht!",
+   "rate": 0.95,
    "options": [
     "Apague a luz, por favor.",
     "Não esqueça a chave!",
     "Tome dois comprimidos por dia."
    ],
    "answer": 1,
-   "explanation": "Nicht vai para o fim.",
    "why": [
     "“Apague a luz, por favor.” se diz “Mach bitte das Licht aus.”.",
     "",
@@ -196,6 +203,21 @@
    "example": {
     "text": "Vergiss den Schlüssel nicht!",
     "translation": "Não esqueça a chave!"
+   }
+  },
+  {
+   "id": "de-w13-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Machst bitte das Licht aus.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Mach bitte das Licht aus."
+   ],
+   "explanation": "Para du: verbo sem -st e sem du.",
+   "example": {
+    "text": "Mach bitte das Licht aus.",
+    "translation": "Apague a luz, por favor."
    }
   },
   {

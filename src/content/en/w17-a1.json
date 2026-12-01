@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "en-w17-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "herself",
+     "translation": "ela mesma"
+    },
+    {
+     "term": "deep",
+     "translation": "fundo"
+    },
+    {
+     "term": "direct",
+     "translation": "direto"
+    },
+    {
+     "term": "stop",
+     "translation": "parar"
+    },
+    {
+     "term": "harm",
+     "translation": "mal, dano"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -212,16 +241,16 @@
      "translation": "embora, fora"
     },
     {
-     "term": "them",
-     "translation": "eles, os"
-    },
-    {
      "term": "being",
      "translation": "sendo"
     },
     {
-     "term": "new",
-     "translation": "novo"
+     "term": "turned",
+     "translation": "transformado"
+    },
+    {
+     "term": "into",
+     "translation": "para dentro, em"
     }
    ]
   },
@@ -240,16 +269,16 @@
      "translation": "embora, fora"
     },
     {
-     "term": "them",
-     "translation": "eles, os"
-    },
-    {
      "term": "being",
      "translation": "sendo"
     },
     {
-     "term": "new",
-     "translation": "novo"
+     "term": "turned",
+     "translation": "transformado"
+    },
+    {
+     "term": "into",
+     "translation": "para dentro, em"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -300,25 +329,26 @@
   },
   {
    "id": "en-w17-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “esvaziar”?",
-   "options": [
-    "empty",
-    "cheese",
-    "grown"
-   ],
-   "answer": 0,
    "explanation": "empty = esvaziar",
-   "why": [
-    "",
-    "“cheese” quer dizer “queijo”.",
-    "“grown” quer dizer “cultivado”."
-   ],
    "example": {
     "text": "The bins are emptied every day.",
     "translation": "As lixeiras são esvaziadas todo dia."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "empty",
+   "rate": 1.05,
+   "options": [
+    "esvaziar",
+    "queijo",
+    "cultivado"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“queijo” se diz “cheese”.",
+    "“cultivado” se diz “grown”."
+   ]
   },
   {
    "id": "en-w17-a1-d",
@@ -392,6 +422,41 @@
    "exampleTranslation": "Como se faz queijo?"
   },
   {
+   "id": "en-w17-a1-y1",
+   "term": "phones",
+   "translation": "telefones",
+   "example": "These phones are made in China.",
+   "exampleTranslation": "Estes celulares são feitos na China."
+  },
+  {
+   "id": "en-w17-a1-y2",
+   "term": "bins",
+   "translation": "lixeiras",
+   "example": "The bins are emptied every day.",
+   "exampleTranslation": "As lixeiras são esvaziadas todo dia."
+  },
+  {
+   "id": "en-w17-a1-y3",
+   "term": "emptied",
+   "translation": "esvaziado",
+   "example": "The bins are emptied every day.",
+   "exampleTranslation": "As lixeiras são esvaziadas todo dia."
+  },
+  {
+   "id": "en-w17-a1-y4",
+   "term": "sold",
+   "translation": "vendido",
+   "example": "And is it sold abroad?",
+   "exampleTranslation": "E é vendido no exterior?"
+  },
+  {
+   "id": "en-w17-a1-y5",
+   "term": "abroad",
+   "translation": "no exterior",
+   "example": "And is it sold abroad?",
+   "exampleTranslation": "E é vendido no exterior?"
+  },
+  {
    "id": "en-w17-a1-x2",
    "term": "millions",
    "translation": "milhões",
@@ -421,22 +486,22 @@
   },
   {
    "id": "en-w17-a1-x6",
-   "term": "them",
-   "translation": "eles, os",
-   "example": "In one Dutch city, some of them are being used in a new way: they are turned into roads.",
-   "exampleTranslation": "Em uma cidade holandesa, algumas estão sendo usadas de um jeito novo: viram ruas."
-  },
-  {
-   "id": "en-w17-a1-x7",
    "term": "being",
    "translation": "sendo",
    "example": "In one Dutch city, some of them are being used in a new way: they are turned into roads.",
    "exampleTranslation": "Em uma cidade holandesa, algumas estão sendo usadas de um jeito novo: viram ruas."
   },
   {
+   "id": "en-w17-a1-x7",
+   "term": "turned",
+   "translation": "transformado",
+   "example": "In one Dutch city, some of them are being used in a new way: they are turned into roads.",
+   "exampleTranslation": "Em uma cidade holandesa, algumas estão sendo usadas de um jeito novo: viram ruas."
+  },
+  {
    "id": "en-w17-a1-x8",
-   "term": "new",
-   "translation": "novo",
+   "term": "into",
+   "translation": "para dentro, em",
    "example": "In one Dutch city, some of them are being used in a new way: they are turned into roads.",
    "exampleTranslation": "Em uma cidade holandesa, algumas estão sendo usadas de um jeito novo: viram ruas."
   }

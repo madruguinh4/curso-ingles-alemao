@@ -98,13 +98,19 @@
    "id": "en-w10-a6-g3",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “I'm not old enough to drive.”?",
    "options": [
-    "old enough",
-    "enough old"
+    "Não tenho idade suficiente para dirigir.",
+    "Há gente demais.",
+    "Não temos dinheiro suficiente."
    ],
    "answer": 0,
    "explanation": "Enough vem depois da característica.",
+   "why": [
+    "",
+    "“Há gente demais.” se diz “There are too many people.”.",
+    "“Não temos dinheiro suficiente.” se diz “We don't have enough money.”."
+   ],
    "example": {
     "text": "I'm not old enough to drive.",
     "translation": "Não tenho idade suficiente para dirigir."
@@ -151,16 +157,17 @@
   },
   {
    "id": "en-w10-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “We don't have enough money.”?",
+   "explanation": "Com coisa, enough vem antes.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "We don't have enough money.",
+   "rate": 0.95,
    "options": [
     "Não temos dinheiro suficiente.",
     "Ele é tão alto quanto o pai.",
     "Não é tão difícil quanto eu pensava."
    ],
    "answer": 0,
-   "explanation": "Com coisa, enough vem antes.",
    "why": [
     "",
     "“Ele é tão alto quanto o pai.” se diz “He is as tall as his father.”.",
@@ -217,6 +224,25 @@
    ],
    "explanation": "Com coisa, enough vem antes.",
    "example": {
+    "text": "We don't have enough money.",
+    "translation": "Não temos dinheiro suficiente."
+   }
+  },
+  {
+   "id": "en-w10-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "enough old",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "old enough"
+   ],
+   "explanation": "Enough vem depois da característica.",
+   "example": {
+    "text": "I'm not old enough to drive.",
+    "translation": "Não tenho idade suficiente para dirigir."
+   },
+   "more": {
     "text": "We don't have enough money.",
     "translation": "Não temos dinheiro suficiente."
    }

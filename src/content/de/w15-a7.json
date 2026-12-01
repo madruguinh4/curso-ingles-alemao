@@ -1,0 +1,493 @@
+{
+ "id": "de-w15-a7",
+ "weekId": "de-w15",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Unser",
+     "translation": "nosso"
+    },
+    {
+     "term": "sonst",
+     "translation": "senão, mais"
+    },
+    {
+     "term": "lang",
+     "translation": "longo"
+    },
+    {
+     "term": "Wagen",
+     "translation": "carro"
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Unser",
+     "translation": "nosso"
+    },
+    {
+     "term": "sonst",
+     "translation": "senão, mais"
+    },
+    {
+     "term": "lang",
+     "translation": "longo"
+    },
+    {
+     "term": "Wagen",
+     "translation": "carro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Spiel",
+     "translation": "jogo"
+    },
+    {
+     "term": "guter",
+     "translation": "bom"
+    },
+    {
+     "term": "nächste",
+     "translation": "próxima"
+    },
+    {
+     "term": "Fühlen",
+     "translation": "sentir"
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Spiel",
+     "translation": "jogo"
+    },
+    {
+     "term": "guter",
+     "translation": "bom"
+    },
+    {
+     "term": "nächste",
+     "translation": "próxima"
+    },
+    {
+     "term": "Fühlen",
+     "translation": "sentir"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "fallen",
+     "translation": "cair"
+    },
+    {
+     "term": "verlorene",
+     "translation": "perdida"
+    },
+    {
+     "term": "ganzen",
+     "translation": "inteiro"
+    },
+    {
+     "term": "nur",
+     "translation": "só, apenas"
+    },
+    {
+     "term": "ihre",
+     "translation": "seus, deles"
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "fallen",
+     "translation": "cair"
+    },
+    {
+     "term": "verlorene",
+     "translation": "perdida"
+    },
+    {
+     "term": "ganzen",
+     "translation": "inteiro"
+    },
+    {
+     "term": "nur",
+     "translation": "só, apenas"
+    },
+    {
+     "term": "ihre",
+     "translation": "seus, deles"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w15-a7-s1",
+   "explanation": "Unser = nosso",
+   "example": {
+    "text": "Unser Zug hielt plötzlich an.",
+    "translation": "Nosso trem subitamente parou."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Unser Zug hielt plötzlich an.",
+   "rate": 1.05,
+   "options": [
+    "Tem mais alguma coisa para comer?",
+    "Nosso trem subitamente parou.",
+    "Ficarei aqui por uma semana."
+   ],
+   "answer": 1,
+   "why": [
+    "“Tem mais alguma coisa para comer?” se diz “Gibt es sonst noch etwas zu essen?”.",
+    "",
+    "“Ficarei aqui por uma semana.” se diz “Ich werde hier eine Woche lang bleiben.”."
+   ]
+  },
+  {
+   "id": "de-w15-a7-s2",
+   "explanation": "sonst = senão, mais",
+   "example": {
+    "text": "Gibt es sonst noch etwas zu essen?",
+    "translation": "Tem mais alguma coisa para comer?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tem mais alguma coisa para comer?”",
+   "tokens": [
+    "Gibt",
+    "es",
+    "sonst",
+    "noch",
+    "etwas",
+    "zu",
+    "essen"
+   ],
+   "answer": "Gibt es sonst noch etwas zu essen"
+  },
+  {
+   "id": "de-w15-a7-s3",
+   "explanation": "lang = longo",
+   "example": {
+    "text": "Ich werde hier eine Woche lang bleiben.",
+    "translation": "Ficarei aqui por uma semana."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich werde hier eine Woche ___ bleiben. (Ficarei aqui por uma semana.)",
+   "answers": [
+    "lang"
+   ]
+  },
+  {
+   "id": "de-w15-a7-s4",
+   "explanation": "Wagen = carro",
+   "example": {
+    "text": "Passen alle in den Wagen?",
+    "translation": "Todos cabem no carro?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Passen alle in den Wagen?",
+   "rate": 1.05,
+   "options": [
+    "Toca o filme mais uma vez.",
+    "Todos cabem no carro?",
+    "Você é um bom motorista."
+   ],
+   "answer": 1,
+   "why": [
+    "“Toca o filme mais uma vez.” se diz “Spiel den Film noch einmal ab.”.",
+    "",
+    "“Você é um bom motorista.” se diz “Du bist ein guter Fahrer.”."
+   ]
+  },
+  {
+   "id": "de-w15-a7-s5",
+   "explanation": "Spiel = jogo",
+   "example": {
+    "text": "Spiel den Film noch einmal ab.",
+    "translation": "Toca o filme mais uma vez."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Toca o filme mais uma vez.”",
+   "tokens": [
+    "Spiel",
+    "den",
+    "Film",
+    "noch",
+    "einmal",
+    "ab"
+   ],
+   "answer": "Spiel den Film noch einmal ab"
+  },
+  {
+   "id": "de-w15-a7-s6",
+   "explanation": "guter = bom",
+   "example": {
+    "text": "Du bist ein guter Fahrer.",
+    "translation": "Você é um bom motorista."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du bist ein ___ Fahrer. (Você é um bom motorista.)",
+   "answers": [
+    "guter"
+   ]
+  },
+  {
+   "id": "de-w15-a7-s7",
+   "explanation": "nächste = próxima",
+   "example": {
+    "text": "Ich mache es nächste Woche.",
+    "translation": "Eu farei isso semana que vem."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich mache es nächste Woche.",
+   "rate": 1.05,
+   "options": [
+    "Você está se sentindo doente?",
+    "Eu farei isso semana que vem.",
+    "Tenho medo de cair."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você está se sentindo doente?” se diz “Fühlen Sie sich krank?”.",
+    "",
+    "“Tenho medo de cair.” se diz “Ich habe Angst zu fallen.”."
+   ]
+  },
+  {
+   "id": "de-w15-a7-s8",
+   "explanation": "Fühlen = sentir",
+   "example": {
+    "text": "Fühlen Sie sich krank?",
+    "translation": "Você está se sentindo doente?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você está se sentindo doente?”",
+   "tokens": [
+    "Fühlen",
+    "Sie",
+    "sich",
+    "krank"
+   ],
+   "answer": "Fühlen Sie sich krank"
+  },
+  {
+   "id": "de-w15-a7-s9",
+   "explanation": "fallen = cair",
+   "example": {
+    "text": "Ich habe Angst zu fallen.",
+    "translation": "Tenho medo de cair."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe Angst zu ___. (Tenho medo de cair.)",
+   "answers": [
+    "fallen"
+   ]
+  },
+  {
+   "id": "de-w15-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Unser Zug hielt plötzlich an.",
+   "answers": [
+    "Unser Zug hielt plötzlich an."
+   ],
+   "explanation": "Nosso trem subitamente parou.",
+   "lang": "de",
+   "example": {
+    "text": "Unser Zug hielt plötzlich an.",
+    "translation": "Nosso trem subitamente parou."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Der verlorene Schlüssel",
+   "sentences": [
+    {
+     "text": "Als Ana nach Hause kam, sah sie, dass sie ihren Schlüssel vergessen hatte.",
+     "translation": "Quando Ana chegou em casa, viu que tinha esquecido a chave."
+    },
+    {
+     "text": "Sie hatte den ganzen Tag gearbeitet und war müde.",
+     "translation": "Ela tinha trabalhado o dia todo e estava cansada."
+    },
+    {
+     "text": "Plötzlich hörte sie etwas im Haus.",
+     "translation": "De repente ouviu algo na casa."
+    },
+    {
+     "text": "Zum Glück war es nur ihre Schwester.",
+     "translation": "Por sorte, era só a irmã dela."
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quem estava na casa?",
+   "options": [
+    "O gato",
+    "O vizinho",
+    "A irmã"
+   ],
+   "answer": 2,
+   "explanation": "A irmã.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Zum Glück war es nur ihre Schwester.",
+    "translation": "Por sorte, era só a irmã dela."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w15-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Unser Zug hielt plötzlich an.\nGibt es sonst noch etwas zu essen?\nIch werde hier eine Woche lang bleiben.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w15-a7-v1",
+   "term": "Unser",
+   "translation": "nosso",
+   "example": "Unser Zug hielt plötzlich an.",
+   "exampleTranslation": "Nosso trem subitamente parou."
+  },
+  {
+   "id": "de-w15-a7-v2",
+   "term": "sonst",
+   "translation": "senão, mais",
+   "example": "Gibt es sonst noch etwas zu essen?",
+   "exampleTranslation": "Tem mais alguma coisa para comer?"
+  },
+  {
+   "id": "de-w15-a7-v3",
+   "term": "lang",
+   "translation": "longo",
+   "example": "Ich werde hier eine Woche lang bleiben.",
+   "exampleTranslation": "Ficarei aqui por uma semana."
+  },
+  {
+   "id": "de-w15-a7-v4",
+   "term": "Wagen",
+   "translation": "carro",
+   "example": "Passen alle in den Wagen?",
+   "exampleTranslation": "Todos cabem no carro?"
+  },
+  {
+   "id": "de-w15-a7-v5",
+   "term": "Spiel",
+   "translation": "jogo",
+   "example": "Spiel den Film noch einmal ab.",
+   "exampleTranslation": "Toca o filme mais uma vez."
+  },
+  {
+   "id": "de-w15-a7-v6",
+   "term": "guter",
+   "translation": "bom",
+   "example": "Du bist ein guter Fahrer.",
+   "exampleTranslation": "Você é um bom motorista."
+  },
+  {
+   "id": "de-w15-a7-v7",
+   "term": "nächste",
+   "translation": "próxima",
+   "example": "Ich mache es nächste Woche.",
+   "exampleTranslation": "Eu farei isso semana que vem."
+  },
+  {
+   "id": "de-w15-a7-v8",
+   "term": "Fühlen",
+   "translation": "sentir",
+   "example": "Fühlen Sie sich krank?",
+   "exampleTranslation": "Você está se sentindo doente?"
+  },
+  {
+   "id": "de-w15-a7-v9",
+   "term": "fallen",
+   "translation": "cair",
+   "example": "Ich habe Angst zu fallen.",
+   "exampleTranslation": "Tenho medo de cair."
+  },
+  {
+   "id": "de-w15-a7-x2",
+   "term": "ganzen",
+   "translation": "inteiro",
+   "example": "Sie hatte den ganzen Tag gearbeitet und war müde.",
+   "exampleTranslation": "Ela tinha trabalhado o dia todo e estava cansada."
+  },
+  {
+   "id": "de-w15-a7-x3",
+   "term": "nur",
+   "translation": "só, apenas",
+   "example": "Zum Glück war es nur ihre Schwester.",
+   "exampleTranslation": "Por sorte, era só a irmã dela."
+  },
+  {
+   "id": "de-w15-a7-x4",
+   "term": "ihre",
+   "translation": "seus, deles",
+   "example": "Zum Glück war es nur ihre Schwester.",
+   "exampleTranslation": "Por sorte, era só a irmã dela."
+  }
+ ],
+ "sources": [
+  "340898",
+  "4995104",
+  "4698768",
+  "2365467",
+  "13500418",
+  "4784735",
+  "9671075",
+  "576342",
+  "620"
+ ]
+}

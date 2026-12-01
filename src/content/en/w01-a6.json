@@ -147,15 +147,22 @@
   },
   {
    "id": "en-w01-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "I'm not from here.",
-    "I not am from here."
-   ],
-   "answer": 0,
    "explanation": "Não vem depois de am.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm not from here.",
+   "rate": 0.8,
+   "options": [
+    "Bom dia!",
+    "Como vai você?",
+    "Eu não sou daqui."
+   ],
+   "answer": 2,
+   "why": [
+    "“Bom dia!” se diz “Good morning!”.",
+    "“Como vai você?” se diz “How are you?”.",
+    ""
+   ],
    "example": {
     "text": "I'm not from here.",
     "translation": "Eu não sou daqui."
@@ -200,6 +207,22 @@
    "prompt": "I'm ___ from here. (Eu não sou daqui.)",
    "answers": [
     "not"
+   ],
+   "explanation": "Não vem depois de am.",
+   "example": {
+    "text": "I'm not from here.",
+    "translation": "Eu não sou daqui."
+   }
+  },
+  {
+   "id": "en-w01-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "I not am from here.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "I'm not from here.",
+    "I am not from here."
    ],
    "explanation": "Não vem depois de am.",
    "example": {

@@ -37,13 +37,19 @@
    "id": "en-w12-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “I've lived here for ten years.”?",
    "options": [
-    "I've lived here for ten years.",
-    "I live here for ten years."
+    "Moro aqui há dez anos.",
+    "Ela trabalha aqui desde maio.",
+    "Há quanto tempo você o conhece?"
    ],
    "answer": 0,
    "explanation": "Duração: for. Em inglês, have lived.",
+   "why": [
+    "",
+    "“Ela trabalha aqui desde maio.” se diz “She has worked here since May.”.",
+    "“Há quanto tempo você o conhece?” se diz “How long have you known him?”."
+   ],
    "example": {
     "text": "I've lived here for ten years.",
     "translation": "Moro aqui há dez anos."
@@ -144,16 +150,17 @@
   },
   {
    "id": "en-w12-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “I haven't seen her for weeks.”?",
+   "explanation": "Também na negativa.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "I haven't seen her for weeks.",
+   "rate": 0.95,
    "options": [
     "Não a vejo há semanas.",
     "Moro aqui há dez anos.",
     "Ela trabalha aqui desde maio."
    ],
    "answer": 0,
-   "explanation": "Também na negativa.",
    "why": [
     "",
     "“Moro aqui há dez anos.” se diz “I've lived here for ten years.”.",
@@ -216,6 +223,25 @@
    "more": {
     "text": "I've lived here for ten years.",
     "translation": "Moro aqui há dez anos."
+   }
+  },
+  {
+   "id": "en-w12-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "I live here for ten years.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "I've lived here for ten years."
+   ],
+   "explanation": "Duração: for. Em inglês, have lived.",
+   "example": {
+    "text": "I've lived here for ten years.",
+    "translation": "Moro aqui há dez anos."
+   },
+   "more": {
+    "text": "I haven't seen her for weeks.",
+    "translation": "Não a vejo há semanas."
    }
   },
   {

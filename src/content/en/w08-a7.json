@@ -1,0 +1,507 @@
+{
+ "id": "en-w08-a7",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "meal",
+     "translation": "refeição"
+    },
+    {
+     "term": "sun",
+     "translation": "sol"
+    },
+    {
+     "term": "cream",
+     "translation": "creme"
+    },
+    {
+     "term": "kick",
+     "translation": "chutar"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "meal",
+     "translation": "refeição"
+    },
+    {
+     "term": "sun",
+     "translation": "sol"
+    },
+    {
+     "term": "cream",
+     "translation": "creme"
+    },
+    {
+     "term": "kick",
+     "translation": "chutar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "foreign",
+     "translation": "estrangeiro"
+    },
+    {
+     "term": "Thursday",
+     "translation": "quinta-feira"
+    },
+    {
+     "term": "nose",
+     "translation": "nariz"
+    },
+    {
+     "term": "example",
+     "translation": "exemplo"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "foreign",
+     "translation": "estrangeiro"
+    },
+    {
+     "term": "Thursday",
+     "translation": "quinta-feira"
+    },
+    {
+     "term": "nose",
+     "translation": "nariz"
+    },
+    {
+     "term": "example",
+     "translation": "exemplo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "birth",
+     "translation": "nascimento"
+    },
+    {
+     "term": "conversation",
+     "translation": "conversa"
+    },
+    {
+     "term": "week",
+     "translation": "semana"
+    },
+    {
+     "term": "last",
+     "translation": "último, passado"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "birth",
+     "translation": "nascimento"
+    },
+    {
+     "term": "conversation",
+     "translation": "conversa"
+    },
+    {
+     "term": "week",
+     "translation": "semana"
+    },
+    {
+     "term": "last",
+     "translation": "último, passado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w08-a7-s1",
+   "explanation": "meal = refeição",
+   "example": {
+    "text": "We ate a good meal.",
+    "translation": "Comemos uma boa refeição."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We ate a good meal.",
+   "rate": 0.8,
+   "options": [
+    "Comemos uma boa refeição.",
+    "Ontem houve sol.",
+    "Eu amo sorvete de chocolate!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ontem houve sol.” se diz “Yesterday there was sun.”.",
+    "“Eu amo sorvete de chocolate!” se diz “I like chocolate ice cream!”."
+   ]
+  },
+  {
+   "id": "en-w08-a7-s2",
+   "explanation": "sun = sol",
+   "example": {
+    "text": "Yesterday there was sun.",
+    "translation": "Ontem houve sol."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ontem houve sol.”",
+   "tokens": [
+    "Yesterday",
+    "there",
+    "was",
+    "sun"
+   ],
+   "answer": "Yesterday there was sun"
+  },
+  {
+   "id": "en-w08-a7-s3",
+   "explanation": "cream = creme",
+   "example": {
+    "text": "I like chocolate ice cream!",
+    "translation": "Eu amo sorvete de chocolate!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I like chocolate ice ___! (Eu amo sorvete de chocolate!)",
+   "answers": [
+    "cream"
+   ]
+  },
+  {
+   "id": "en-w08-a7-s4",
+   "explanation": "kick = chutar",
+   "example": {
+    "text": "I hope this horse doesn't kick.",
+    "translation": "Espero que este cavalo não dê coice."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I hope this horse doesn't kick.",
+   "rate": 0.8,
+   "options": [
+    "Você estuda alguma língua estrangeira?",
+    "Espero que este cavalo não dê coice.",
+    "Ontem foi quinta-feira."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você estuda alguma língua estrangeira?” se diz “Do you study any foreign language?”.",
+    "",
+    "“Ontem foi quinta-feira.” se diz “Yesterday was Thursday.”."
+   ]
+  },
+  {
+   "id": "en-w08-a7-s5",
+   "explanation": "foreign = estrangeiro",
+   "example": {
+    "text": "Do you study any foreign language?",
+    "translation": "Você estuda alguma língua estrangeira?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você estuda alguma língua estrangeira?”",
+   "tokens": [
+    "Do",
+    "you",
+    "study",
+    "any",
+    "foreign",
+    "language"
+   ],
+   "answer": "Do you study any foreign language"
+  },
+  {
+   "id": "en-w08-a7-s6",
+   "explanation": "Thursday = quinta-feira",
+   "example": {
+    "text": "Yesterday was Thursday.",
+    "translation": "Ontem foi quinta-feira."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Yesterday was ___. (Ontem foi quinta-feira.)",
+   "answers": [
+    "Thursday"
+   ]
+  },
+  {
+   "id": "en-w08-a7-s7",
+   "explanation": "nose = nariz",
+   "example": {
+    "text": "You have a big nose.",
+    "translation": "Você tem um narigão."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You have a big nose.",
+   "rate": 0.8,
+   "options": [
+    "Foi um bom exemplo.",
+    "Você tem um narigão.",
+    "Qual é sua data de nascimento?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Foi um bom exemplo.” se diz “It was a good example.”.",
+    "",
+    "“Qual é sua data de nascimento?” se diz “What's your date of birth?”."
+   ]
+  },
+  {
+   "id": "en-w08-a7-s8",
+   "explanation": "example = exemplo",
+   "example": {
+    "text": "It was a good example.",
+    "translation": "Foi um bom exemplo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Foi um bom exemplo.”",
+   "tokens": [
+    "It",
+    "was",
+    "a",
+    "good",
+    "example"
+   ],
+   "answer": "It was a good example"
+  },
+  {
+   "id": "en-w08-a7-s9",
+   "explanation": "birth = nascimento",
+   "example": {
+    "text": "What's your date of birth?",
+    "translation": "Qual é sua data de nascimento?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What's your date of ___? (Qual é sua data de nascimento?)",
+   "answers": [
+    "birth"
+   ]
+  },
+  {
+   "id": "en-w08-a7-s10",
+   "explanation": "conversation = conversa",
+   "example": {
+    "text": "We have a conversation.",
+    "translation": "Temos uma conversa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We have a conversation.",
+   "rate": 0.8,
+   "options": [
+    "Temos uma conversa.",
+    "Comemos uma boa refeição.",
+    "Ontem houve sol."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Comemos uma boa refeição.” se diz “We ate a good meal.”.",
+    "“Ontem houve sol.” se diz “Yesterday there was sun.”."
+   ]
+  },
+  {
+   "id": "en-w08-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "We ate a good meal.",
+   "answers": [
+    "We ate a good meal."
+   ],
+   "explanation": "Comemos uma boa refeição.",
+   "lang": "en",
+   "example": {
+    "text": "We ate a good meal.",
+    "translation": "Comemos uma boa refeição."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "My week",
+   "sentences": [
+    {
+     "text": "Last week I was at the beach.",
+     "translation": "Na semana passada eu estava na praia."
+    },
+    {
+     "text": "I went with my sister and we ate a pizza.",
+     "translation": "Fui com minha irmã e comemos uma pizza."
+    },
+    {
+     "text": "Yesterday it was rainy and I watched a film.",
+     "translation": "Ontem estava chuvoso e assisti a um filme."
+    },
+    {
+     "text": "Tomorrow I'm going to study.",
+     "translation": "Amanhã vou estudar."
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que a pessoa vai fazer amanhã?",
+   "options": [
+    "Ir à praia",
+    "Estudar",
+    "Ver um filme"
+   ],
+   "answer": 1,
+   "explanation": "Estudar.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Tomorrow I'm going to study.",
+    "translation": "Amanhã vou estudar."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w08-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "We ate a good meal.\nYesterday there was sun.\nI like chocolate ice cream!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w08-a7-v1",
+   "term": "meal",
+   "translation": "refeição",
+   "example": "We ate a good meal.",
+   "exampleTranslation": "Comemos uma boa refeição."
+  },
+  {
+   "id": "en-w08-a7-v2",
+   "term": "sun",
+   "translation": "sol",
+   "example": "Yesterday there was sun.",
+   "exampleTranslation": "Ontem houve sol."
+  },
+  {
+   "id": "en-w08-a7-v3",
+   "term": "cream",
+   "translation": "creme",
+   "example": "I like chocolate ice cream!",
+   "exampleTranslation": "Eu amo sorvete de chocolate!"
+  },
+  {
+   "id": "en-w08-a7-v4",
+   "term": "kick",
+   "translation": "chutar",
+   "example": "I hope this horse doesn't kick.",
+   "exampleTranslation": "Espero que este cavalo não dê coice."
+  },
+  {
+   "id": "en-w08-a7-v5",
+   "term": "foreign",
+   "translation": "estrangeiro",
+   "example": "Do you study any foreign language?",
+   "exampleTranslation": "Você estuda alguma língua estrangeira?"
+  },
+  {
+   "id": "en-w08-a7-v6",
+   "term": "Thursday",
+   "translation": "quinta-feira",
+   "example": "Yesterday was Thursday.",
+   "exampleTranslation": "Ontem foi quinta-feira."
+  },
+  {
+   "id": "en-w08-a7-v7",
+   "term": "nose",
+   "translation": "nariz",
+   "example": "You have a big nose.",
+   "exampleTranslation": "Você tem um narigão."
+  },
+  {
+   "id": "en-w08-a7-v8",
+   "term": "example",
+   "translation": "exemplo",
+   "example": "It was a good example.",
+   "exampleTranslation": "Foi um bom exemplo."
+  },
+  {
+   "id": "en-w08-a7-v9",
+   "term": "birth",
+   "translation": "nascimento",
+   "example": "What's your date of birth?",
+   "exampleTranslation": "Qual é sua data de nascimento?"
+  },
+  {
+   "id": "en-w08-a7-v10",
+   "term": "conversation",
+   "translation": "conversa",
+   "example": "We have a conversation.",
+   "exampleTranslation": "Temos uma conversa."
+  },
+  {
+   "id": "en-w08-a7-x1",
+   "term": "week",
+   "translation": "semana",
+   "example": "Last week I was at the beach.",
+   "exampleTranslation": "Na semana passada eu estava na praia."
+  },
+  {
+   "id": "en-w08-a7-x2",
+   "term": "last",
+   "translation": "último, passado",
+   "example": "Last week I was at the beach.",
+   "exampleTranslation": "Na semana passada eu estava na praia."
+  }
+ ],
+ "sources": [
+  "11748026",
+  "10717821",
+  "855364",
+  "2751057",
+  "935321",
+  "528533",
+  "1898983",
+  "2167391",
+  "3730767",
+  "10700937"
+ ]
+}

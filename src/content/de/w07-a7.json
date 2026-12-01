@@ -1,0 +1,516 @@
+{
+ "id": "de-w07-a7",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Mädchen",
+     "translation": "menina"
+    },
+    {
+     "term": "bringen",
+     "translation": "levar, trazer"
+    },
+    {
+     "term": "dabei",
+     "translation": "junto, presente"
+    },
+    {
+     "term": "wahr",
+     "translation": "verdadeiro"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Mädchen",
+     "translation": "menina"
+    },
+    {
+     "term": "bringen",
+     "translation": "levar, trazer"
+    },
+    {
+     "term": "dabei",
+     "translation": "junto, presente"
+    },
+    {
+     "term": "wahr",
+     "translation": "verdadeiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Egal",
+     "translation": "tanto faz"
+    },
+    {
+     "term": "irgendwie",
+     "translation": "de algum jeito"
+    },
+    {
+     "term": "Mama",
+     "translation": "mamãe"
+    },
+    {
+     "term": "nächsten",
+     "translation": "próximo"
+    },
+    {
+     "term": "Interessant",
+     "translation": "interessante"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Egal",
+     "translation": "tanto faz"
+    },
+    {
+     "term": "irgendwie",
+     "translation": "de algum jeito"
+    },
+    {
+     "term": "Mama",
+     "translation": "mamãe"
+    },
+    {
+     "term": "nächsten",
+     "translation": "próximo"
+    },
+    {
+     "term": "Interessant",
+     "translation": "interessante"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "einem",
+     "translation": "um (onde)"
+    },
+    {
+     "term": "schön",
+     "translation": "bonito"
+    },
+    {
+     "term": "nimmt",
+     "translation": "(ele) pega, leva"
+    },
+    {
+     "term": "die",
+     "translation": "a, as, os"
+    },
+    {
+     "term": "für",
+     "translation": "para, por"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "einem",
+     "translation": "um (onde)"
+    },
+    {
+     "term": "schön",
+     "translation": "bonito"
+    },
+    {
+     "term": "nimmt",
+     "translation": "(ele) pega, leva"
+    },
+    {
+     "term": "die",
+     "translation": "a, as, os"
+    },
+    {
+     "term": "für",
+     "translation": "para, por"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w07-a7-s1",
+   "explanation": "Mädchen = menina",
+   "example": {
+    "text": "Beide Mädchen haben blaue Augen.",
+    "translation": "Ambas as meninas têm olhos azuis."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Beide Mädchen haben blaue Augen.",
+   "rate": 0.8,
+   "options": [
+    "Poderia me levar ao aeroporto, por favor?",
+    "Ambas as meninas têm olhos azuis.",
+    "Não posso ajudar o Tom com isso."
+   ],
+   "answer": 1,
+   "why": [
+    "“Poderia me levar ao aeroporto, por favor?” se diz “Können Sie mich bitte zum Flughafen bringen?”.",
+    "",
+    "“Não posso ajudar o Tom com isso.” se diz “Ich kann Tom dabei nicht helfen.”."
+   ]
+  },
+  {
+   "id": "de-w07-a7-s2",
+   "explanation": "bringen = levar, trazer",
+   "example": {
+    "text": "Können Sie mich bitte zum Flughafen bringen?",
+    "translation": "Poderia me levar ao aeroporto, por favor?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Poderia me levar ao aeroporto, por favor?”",
+   "tokens": [
+    "Können",
+    "Sie",
+    "mich",
+    "bitte",
+    "zum",
+    "Flughafen",
+    "bringen"
+   ],
+   "answer": "Können Sie mich bitte zum Flughafen bringen"
+  },
+  {
+   "id": "de-w07-a7-s3",
+   "explanation": "dabei = junto, presente",
+   "example": {
+    "text": "Ich kann Tom dabei nicht helfen.",
+    "translation": "Não posso ajudar o Tom com isso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich kann Tom ___ nicht helfen. (Não posso ajudar o Tom com isso.)",
+   "answers": [
+    "dabei"
+   ]
+  },
+  {
+   "id": "de-w07-a7-s4",
+   "explanation": "wahr = verdadeiro",
+   "example": {
+    "text": "Du bist einsam, nicht wahr?",
+    "translation": "Você se sente sozinho, não é mesmo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du bist einsam, nicht wahr?",
+   "rate": 0.8,
+   "options": [
+    "Pouca importa quanto isto custa.",
+    "Você se sente sozinho, não é mesmo?",
+    "Podemos ajudá-lo de algum modo?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Pouca importa quanto isto custa.” se diz “Egal wie viel es kostet.”.",
+    "",
+    "“Podemos ajudá-lo de algum modo?” se diz “Können wir irgendwie helfen?”."
+   ]
+  },
+  {
+   "id": "de-w07-a7-s5",
+   "explanation": "Egal = tanto faz",
+   "example": {
+    "text": "Egal wie viel es kostet.",
+    "translation": "Pouca importa quanto isto custa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Pouca importa quanto isto custa.”",
+   "tokens": [
+    "Egal",
+    "wie",
+    "viel",
+    "es",
+    "kostet"
+   ],
+   "answer": "Egal wie viel es kostet"
+  },
+  {
+   "id": "de-w07-a7-s6",
+   "explanation": "irgendwie = de algum jeito",
+   "example": {
+    "text": "Können wir irgendwie helfen?",
+    "translation": "Podemos ajudá-lo de algum modo?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Können wir ___ helfen? (Podemos ajudá-lo de algum modo?)",
+   "answers": [
+    "irgendwie"
+   ]
+  },
+  {
+   "id": "de-w07-a7-s7",
+   "explanation": "Mama = mamãe",
+   "example": {
+    "text": "Wann gibt es Abendessen, Mama?",
+    "translation": "Quando vamos jantar, mamãe?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wann gibt es Abendessen, Mama?",
+   "rate": 0.8,
+   "options": [
+    "Por favor, venha na próxima sexta-feira.",
+    "É interessante, não é?",
+    "Quando vamos jantar, mamãe?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Por favor, venha na próxima sexta-feira.” se diz “Kommen Sie bitte am nächsten Freitag!”.",
+    "“É interessante, não é?” se diz “Interessant, nicht wahr?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w07-a7-s8",
+   "explanation": "nächsten = próximo",
+   "example": {
+    "text": "Kommen Sie bitte am nächsten Freitag!",
+    "translation": "Por favor, venha na próxima sexta-feira."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Por favor, venha na próxima sexta-feira.”",
+   "tokens": [
+    "Kommen",
+    "Sie",
+    "bitte",
+    "am",
+    "nächsten",
+    "Freitag"
+   ],
+   "answer": "Kommen Sie bitte am nächsten Freitag"
+  },
+  {
+   "id": "de-w07-a7-s9",
+   "explanation": "Interessant = interessante",
+   "example": {
+    "text": "Interessant, nicht wahr?",
+    "translation": "É interessante, não é?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___, nicht wahr? (É interessante, não é?)",
+   "answers": [
+    "Interessant"
+   ]
+  },
+  {
+   "id": "de-w07-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Beide Mädchen haben blaue Augen.",
+   "answers": [
+    "Beide Mädchen haben blaue Augen."
+   ],
+   "explanation": "Ambas as meninas têm olhos azuis.",
+   "lang": "de",
+   "example": {
+    "text": "Beide Mädchen haben blaue Augen.",
+    "translation": "Ambas as meninas têm olhos azuis."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Im Geschäft",
+   "sentences": [
+    {
+     "text": "Julia ist in einem Geschäft.",
+     "translation": "Julia está em uma loja."
+    },
+    {
+     "text": "Das Hemd ist schön, aber zu groß.",
+     "translation": "A camisa é bonita, mas grande demais."
+    },
+    {
+     "text": "Sie nimmt die blaue Jacke.",
+     "translation": "Ela leva a jaqueta azul."
+    },
+    {
+     "text": "Leider hat sie keine Zeit für die Schuhe.",
+     "translation": "Infelizmente não tem tempo para os sapatos."
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Julia leva?",
+   "options": [
+    "A camisa",
+    "Os sapatos",
+    "A jaqueta azul"
+   ],
+   "answer": 2,
+   "explanation": "A jaqueta azul.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Sie nimmt die blaue Jacke.",
+    "translation": "Ela leva a jaqueta azul."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w07-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Beide Mädchen haben blaue Augen.\nKönnen Sie mich bitte zum Flughafen bringen?\nIch kann Tom dabei nicht helfen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w07-a7-v1",
+   "term": "Mädchen",
+   "translation": "menina",
+   "example": "Beide Mädchen haben blaue Augen.",
+   "exampleTranslation": "Ambas as meninas têm olhos azuis."
+  },
+  {
+   "id": "de-w07-a7-v2",
+   "term": "bringen",
+   "translation": "levar, trazer",
+   "example": "Können Sie mich bitte zum Flughafen bringen?",
+   "exampleTranslation": "Poderia me levar ao aeroporto, por favor?"
+  },
+  {
+   "id": "de-w07-a7-v3",
+   "term": "dabei",
+   "translation": "junto, presente",
+   "example": "Ich kann Tom dabei nicht helfen.",
+   "exampleTranslation": "Não posso ajudar o Tom com isso."
+  },
+  {
+   "id": "de-w07-a7-v4",
+   "term": "wahr",
+   "translation": "verdadeiro",
+   "example": "Du bist einsam, nicht wahr?",
+   "exampleTranslation": "Você se sente sozinho, não é mesmo?"
+  },
+  {
+   "id": "de-w07-a7-v5",
+   "term": "Egal",
+   "translation": "tanto faz",
+   "example": "Egal wie viel es kostet.",
+   "exampleTranslation": "Pouca importa quanto isto custa."
+  },
+  {
+   "id": "de-w07-a7-v6",
+   "term": "irgendwie",
+   "translation": "de algum jeito",
+   "example": "Können wir irgendwie helfen?",
+   "exampleTranslation": "Podemos ajudá-lo de algum modo?"
+  },
+  {
+   "id": "de-w07-a7-v7",
+   "term": "Mama",
+   "translation": "mamãe",
+   "example": "Wann gibt es Abendessen, Mama?",
+   "exampleTranslation": "Quando vamos jantar, mamãe?"
+  },
+  {
+   "id": "de-w07-a7-v8",
+   "term": "nächsten",
+   "translation": "próximo",
+   "example": "Kommen Sie bitte am nächsten Freitag!",
+   "exampleTranslation": "Por favor, venha na próxima sexta-feira."
+  },
+  {
+   "id": "de-w07-a7-v9",
+   "term": "Interessant",
+   "translation": "interessante",
+   "example": "Interessant, nicht wahr?",
+   "exampleTranslation": "É interessante, não é?"
+  },
+  {
+   "id": "de-w07-a7-x1",
+   "term": "einem",
+   "translation": "um (onde)",
+   "example": "Julia ist in einem Geschäft.",
+   "exampleTranslation": "Julia está em uma loja."
+  },
+  {
+   "id": "de-w07-a7-x2",
+   "term": "schön",
+   "translation": "bonito",
+   "example": "Das Hemd ist schön, aber zu groß.",
+   "exampleTranslation": "A camisa é bonita, mas grande demais."
+  },
+  {
+   "id": "de-w07-a7-x3",
+   "term": "nimmt",
+   "translation": "(ele) pega, leva",
+   "example": "Sie nimmt die blaue Jacke.",
+   "exampleTranslation": "Ela leva a jaqueta azul."
+  },
+  {
+   "id": "de-w07-a7-x4",
+   "term": "die",
+   "translation": "a, as, os",
+   "example": "Sie nimmt die blaue Jacke.",
+   "exampleTranslation": "Ela leva a jaqueta azul."
+  },
+  {
+   "id": "de-w07-a7-x5",
+   "term": "für",
+   "translation": "para, por",
+   "example": "Leider hat sie keine Zeit für die Schuhe.",
+   "exampleTranslation": "Infelizmente não tem tempo para os sapatos."
+  }
+ ],
+ "sources": [
+  "2390650",
+  "2981913",
+  "1952691",
+  "641110",
+  "718471",
+  "3243445",
+  "1422972",
+  "2121378",
+  "10685681"
+ ]
+}

@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w15-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "nachdem",
+     "translation": "depois que"
+    },
+    {
+     "term": "die Zeitung",
+     "translation": "jornal"
+    },
+    {
+     "term": "Ausland",
+     "translation": "exterior"
+    },
+    {
+     "term": "Schlange",
+     "translation": "cobra, fila"
+    },
+    {
+     "term": "das Paket",
+     "translation": "pacote"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -182,16 +211,16 @@
      "translation": "algo"
     },
     {
+     "term": "Bauer",
+     "translation": "fazendeiro"
+    },
+    {
      "term": "Nähe",
      "translation": "proximidade"
     },
     {
      "term": "seinem",
      "translation": "dele, seu"
-    },
-    {
-     "term": "Traktor",
-     "translation": "trator"
     }
    ]
   },
@@ -206,16 +235,16 @@
      "translation": "algo"
     },
     {
+     "term": "Bauer",
+     "translation": "fazendeiro"
+    },
+    {
      "term": "Nähe",
      "translation": "proximidade"
     },
     {
      "term": "seinem",
      "translation": "dele, seu"
-    },
-    {
-     "term": "Traktor",
-     "translation": "trator"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -223,6 +252,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "Traktor",
+     "translation": "trator"
+    },
     {
      "term": "frei",
      "translation": "livre"
@@ -234,10 +267,6 @@
     {
      "term": "beschwerte",
      "translation": "reclamou"
-    },
-    {
-     "term": "sich",
-     "translation": "se"
     },
     {
      "term": "über",
@@ -252,6 +281,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "Traktor",
+     "translation": "trator"
+    },
+    {
      "term": "frei",
      "translation": "livre"
     },
@@ -262,10 +295,6 @@
     {
      "term": "beschwerte",
      "translation": "reclamou"
-    },
-    {
-     "term": "sich",
-     "translation": "se"
     },
     {
      "term": "über",
@@ -320,25 +349,26 @@
   },
   {
    "id": "de-w15-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “por sorte”?",
-   "options": [
-    "passieren",
-    "als",
-    "zum Glück"
-   ],
-   "answer": 2,
    "explanation": "zum Glück = por sorte",
-   "why": [
-    "“passieren” quer dizer “acontecer”.",
-    "“als” quer dizer “quando (uma vez no passado)”.",
-    ""
-   ],
    "example": {
     "text": "Zum Glück ist nichts passiert.",
     "translation": "Por sorte, nada aconteceu."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "zum Glück",
+   "rate": 1.05,
+   "options": [
+    "acontecer",
+    "quando (uma vez no passado)",
+    "por sorte"
+   ],
+   "answer": 2,
+   "why": [
+    "“acontecer” se diz “passieren”.",
+    "“quando (uma vez no passado)” se diz “als”.",
+    ""
+   ]
   },
   {
    "id": "de-w15-a5-d",
@@ -412,51 +442,86 @@
    "exampleTranslation": "Por sorte, nada aconteceu."
   },
   {
+   "id": "de-w15-a5-y1",
+   "term": "wohnte",
+   "translation": "morava",
+   "example": "Als ich klein war, wohnte ich in Bonn.",
+   "exampleTranslation": "Quando eu era pequeno, morava em Bonn."
+  },
+  {
+   "id": "de-w15-a5-y2",
+   "term": "regnete",
+   "translation": "chovia",
+   "example": "Immer wenn es regnete, lasen wir.",
+   "exampleTranslation": "Sempre que chovia, nós líamos."
+  },
+  {
+   "id": "de-w15-a5-y3",
+   "term": "lasen",
+   "translation": "líamos",
+   "example": "Immer wenn es regnete, lasen wir.",
+   "exampleTranslation": "Sempre que chovia, nós líamos."
+  },
+  {
+   "id": "de-w15-a5-y4",
+   "term": "lief",
+   "translation": "correu",
+   "example": "Sobald er mich sah, lief er weg.",
+   "exampleTranslation": "Assim que me viu, ele fugiu."
+  },
+  {
+   "id": "de-w15-a5-y5",
+   "term": "passiert",
+   "translation": "acontecido",
+   "example": "Zum Glück ist nichts passiert.",
+   "exampleTranslation": "Por sorte, nada aconteceu."
+  },
+  {
    "id": "de-w15-a5-x1",
+   "term": "Bauer",
+   "translation": "fazendeiro",
+   "example": "Zum Glück kam ein Bauer, der in der Nähe wohnte, mit seinem Traktor.",
+   "exampleTranslation": "Por sorte, um fazendeiro que morava perto veio com seu trator."
+  },
+  {
+   "id": "de-w15-a5-x2",
    "term": "Nähe",
    "translation": "proximidade",
    "example": "Zum Glück kam ein Bauer, der in der Nähe wohnte, mit seinem Traktor.",
    "exampleTranslation": "Por sorte, um fazendeiro que morava perto veio com seu trator."
   },
   {
-   "id": "de-w15-a5-x2",
+   "id": "de-w15-a5-x3",
    "term": "seinem",
    "translation": "dele, seu",
    "example": "Zum Glück kam ein Bauer, der in der Nähe wohnte, mit seinem Traktor.",
    "exampleTranslation": "Por sorte, um fazendeiro que morava perto veio com seu trator."
   },
   {
-   "id": "de-w15-a5-x3",
+   "id": "de-w15-a5-x4",
    "term": "Traktor",
    "translation": "trator",
    "example": "Zum Glück kam ein Bauer, der in der Nähe wohnte, mit seinem Traktor.",
    "exampleTranslation": "Por sorte, um fazendeiro que morava perto veio com seu trator."
   },
   {
-   "id": "de-w15-a5-x4",
+   "id": "de-w15-a5-x5",
    "term": "frei",
    "translation": "livre",
    "example": "Sobald die Straße frei war, klatschten alle.",
    "exampleTranslation": "Assim que a estrada ficou livre, todos aplaudiram."
   },
   {
-   "id": "de-w15-a5-x5",
+   "id": "de-w15-a5-x6",
    "term": "klatschten",
    "translation": "aplaudiram",
    "example": "Sobald die Straße frei war, klatschten alle.",
    "exampleTranslation": "Assim que a estrada ficou livre, todos aplaudiram."
   },
   {
-   "id": "de-w15-a5-x6",
+   "id": "de-w15-a5-x7",
    "term": "beschwerte",
    "translation": "reclamou",
-   "example": "Niemand beschwerte sich über die Verspätung.",
-   "exampleTranslation": "Ninguém reclamou do atraso."
-  },
-  {
-   "id": "de-w15-a5-x7",
-   "term": "sich",
-   "translation": "se",
    "example": "Niemand beschwerte sich über die Verspätung.",
    "exampleTranslation": "Ninguém reclamou do atraso."
   },

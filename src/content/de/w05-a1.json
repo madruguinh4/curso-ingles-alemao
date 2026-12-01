@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w05-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Eis",
+     "translation": "gelo, sorvete"
+    },
+    {
+     "term": "Lied",
+     "translation": "canção"
+    },
+    {
+     "term": "Wohin",
+     "translation": "para onde"
+    },
+    {
+     "term": "beginnt",
+     "translation": "começa"
+    },
+    {
+     "term": "Nachmittag",
+     "translation": "tarde (período)"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -37,6 +66,14 @@
     {
      "term": "die Milch",
      "translation": "leite"
+    },
+    {
+     "term": "der Apfelsaft, die Apfelsäfte",
+     "translation": "suco de maçã"
+    },
+    {
+     "term": "das Brötchen, die Brötchen",
+     "translation": "pãozinho"
     }
    ]
   },
@@ -57,6 +94,14 @@
     {
      "term": "die Milch",
      "translation": "leite"
+    },
+    {
+     "term": "der Apfelsaft",
+     "translation": "suco de maçã"
+    },
+    {
+     "term": "das Brötchen",
+     "translation": "pãozinho"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -69,20 +114,24 @@
    "type": "words",
    "items": [
     {
-     "term": "der Apfelsaft, die Apfelsäfte",
-     "translation": "suco de maçã"
-    },
-    {
-     "term": "das Brötchen, die Brötchen",
-     "translation": "pãozinho"
-    },
-    {
      "term": "und",
      "translation": "e"
     },
     {
      "term": "alles",
      "translation": "tudo"
+    },
+    {
+     "term": "danke",
+     "translation": "obrigado(a)"
+    },
+    {
+     "term": "ein",
+     "translation": "um"
+    },
+    {
+     "term": "möchten",
+     "translation": "gostariam"
     }
    ]
   },
@@ -93,31 +142,13 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "der Apfelsaft",
-     "translation": "suco de maçã"
-    },
-    {
-     "term": "das Brötchen",
-     "translation": "pãozinho"
-    },
-    {
      "term": "und",
      "translation": "e"
     },
     {
      "term": "alles",
      "translation": "tudo"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco.",
-   "example": {
-    "text": "Einen Apfelsaft und ein Brötchen, bitte.",
-    "translation": "Um suco de maçã e um pãozinho, por favor."
-   }
-  },
-  {
-   "type": "words",
-   "items": [
+    },
     {
      "term": "danke",
      "translation": "obrigado(a)"
@@ -129,34 +160,6 @@
     {
      "term": "möchten",
      "translation": "gostariam"
-    },
-    {
-     "term": "Tag",
-     "translation": "dia"
-    }
-   ]
-  },
-  {
-   "id": "de-w05-a1-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "danke",
-     "translation": "obrigado(a)"
-    },
-    {
-     "term": "ein",
-     "translation": "um"
-    },
-    {
-     "term": "möchten",
-     "translation": "gostariam"
-    },
-    {
-     "term": "Tag",
-     "translation": "dia"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -211,25 +214,26 @@
   },
   {
    "id": "de-w05-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “pãozinho”?",
-   "options": [
-    "und",
-    "das Brötchen",
-    "alles"
-   ],
-   "answer": 1,
    "explanation": "das Brötchen = pãozinho",
-   "why": [
-    "“und” quer dizer “e”.",
-    "",
-    "“alles” quer dizer “tudo”."
-   ],
    "example": {
     "text": "Einen Apfelsaft und ein Brötchen, bitte.",
     "translation": "Um suco de maçã e um pãozinho, por favor."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "das Brötchen",
+   "rate": 0.8,
+   "options": [
+    "e",
+    "pãozinho",
+    "tudo"
+   ],
+   "answer": 1,
+   "why": [
+    "“e” se diz “und”.",
+    "",
+    "“tudo” se diz “alles”."
+   ]
   },
   {
    "id": "de-w05-a1-d",
@@ -324,6 +328,20 @@
    "translation": "obrigado(a)",
    "example": "Das ist alles, danke.",
    "exampleTranslation": "É só isso, obrigado."
+  },
+  {
+   "id": "de-w05-a1-y1",
+   "term": "ein",
+   "translation": "um",
+   "example": "Ich hätte gern ein Wasser.",
+   "exampleTranslation": "Eu gostaria de uma água."
+  },
+  {
+   "id": "de-w05-a1-y2",
+   "term": "möchten",
+   "translation": "gostariam",
+   "example": "Möchten Sie Milch?",
+   "exampleTranslation": "O senhor gostaria de leite?"
   }
  ]
 }

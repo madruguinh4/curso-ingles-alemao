@@ -24,6 +24,31 @@
    }
   },
   {
+   "id": "en-w03-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "holiday",
+     "translation": "feriado"
+    },
+    {
+     "term": "size",
+     "translation": "tamanho"
+    },
+    {
+     "term": "song",
+     "translation": "canção"
+    },
+    {
+     "term": "old",
+     "translation": "velho; anos (idade)"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -227,25 +252,26 @@
   },
   {
    "id": "en-w03-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “filho”?",
-   "options": [
-    "his",
-    "son",
-    "her"
-   ],
-   "answer": 1,
    "explanation": "son = filho",
-   "why": [
-    "“his” quer dizer “dele”.",
-    "",
-    "“her” quer dizer “dela”."
-   ],
    "example": {
     "text": "She has a son.",
     "translation": "Ela tem um filho."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "son",
+   "rate": 0.8,
+   "options": [
+    "dele",
+    "filho",
+    "dela"
+   ],
+   "answer": 1,
+   "why": [
+    "“dele” se diz “his”.",
+    "",
+    "“dela” se diz “her”."
+   ]
   },
   {
    "id": "en-w03-a1-d",
@@ -331,6 +357,41 @@
    "translation": "nome",
    "example": "His name is Leo.",
    "exampleTranslation": "O nome dele é Leo."
+  },
+  {
+   "id": "en-w03-a1-y1",
+   "term": "this",
+   "translation": "este, isto",
+   "example": "This is my mother.",
+   "exampleTranslation": "Esta é a minha mãe."
+  },
+  {
+   "id": "en-w03-a1-y2",
+   "term": "sisters",
+   "translation": "irmãs",
+   "example": "I have two sisters.",
+   "exampleTranslation": "Eu tenho duas irmãs."
+  },
+  {
+   "id": "en-w03-a1-y3",
+   "term": "to",
+   "translation": "para, a",
+   "example": "Nice to meet you, Julia.",
+   "exampleTranslation": "Prazer, Julia."
+  },
+  {
+   "id": "en-w03-a1-y4",
+   "term": "meet",
+   "translation": "conhecer, encontrar",
+   "example": "Nice to meet you, Julia.",
+   "exampleTranslation": "Prazer, Julia."
+  },
+  {
+   "id": "en-w03-a1-y5",
+   "term": "yes",
+   "translation": "sim",
+   "example": "Yes, his name is Leo.",
+   "exampleTranslation": "Sim, o nome dele é Leo."
   }
  ]
 }

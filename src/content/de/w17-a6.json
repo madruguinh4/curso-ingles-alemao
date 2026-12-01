@@ -37,13 +37,19 @@
    "id": "de-w17-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Das muss heute gemacht werden.”?",
    "options": [
-    "muss heute werden gemacht",
-    "muss heute gemacht werden"
+    "Isto tem que ser feito hoje.",
+    "Os ingressos podem ser comprados online.",
+    "Mando consertar meu carro."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Tem que ser feito = muss… werden, no fim.",
+   "why": [
+    "",
+    "“Os ingressos podem ser comprados online.” se diz “Die Karten können online gekauft werden.”.",
+    "“Mando consertar meu carro.” se diz “Ich lasse mein Auto reparieren.”."
+   ],
    "example": {
     "text": "Das muss heute gemacht werden.",
     "translation": "Isto tem que ser feito hoje."
@@ -144,16 +150,17 @@
   },
   {
    "id": "de-w17-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Hier darf nicht geraucht werden.”?",
+   "explanation": "Sem dizer quem: só a ação.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Hier darf nicht geraucht werden.",
+   "rate": 1.05,
    "options": [
     "Isto tem que ser feito hoje.",
     "Aqui não é permitido fumar.",
     "Os ingressos podem ser comprados online."
    ],
    "answer": 1,
-   "explanation": "Sem dizer quem: só a ação.",
    "why": [
     "“Isto tem que ser feito hoje.” se diz “Das muss heute gemacht werden.”.",
     "",
@@ -212,6 +219,26 @@
    "example": {
     "text": "Hier darf nicht geraucht werden.",
     "translation": "Aqui não é permitido fumar."
+   }
+  },
+  {
+   "id": "de-w17-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "muss heute werden gemacht",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "muss heute gemacht werden",
+    "Das muss heute gemacht werden."
+   ],
+   "explanation": "Tem que ser feito = muss… werden, no fim.",
+   "example": {
+    "text": "Das muss heute gemacht werden.",
+    "translation": "Isto tem que ser feito hoje."
+   },
+   "more": {
+    "text": "Die Karten können online gekauft werden.",
+    "translation": "Os ingressos podem ser comprados online."
    }
   },
   {

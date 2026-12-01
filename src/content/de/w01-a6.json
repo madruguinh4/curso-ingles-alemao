@@ -127,14 +127,17 @@
   },
   {
    "id": "de-w01-a6-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Ich bin gut, danke.",
-    "Es geht mir gut, danke."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou bem, obrigado.”",
+   "tokens": [
+    "Es",
+    "geht",
+    "mir",
+    "gut",
+    "danke"
    ],
-   "answer": 1,
+   "answer": "Es geht mir gut danke",
    "explanation": "Não se diz \"eu sou bem\".",
    "example": {
     "text": "Es geht mir gut, danke.",
@@ -153,16 +156,17 @@
   },
   {
    "id": "de-w01-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Auf Wiedersehen!”?",
+   "explanation": "Despedida formal; para amigos, Tschüss.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Auf Wiedersehen!",
+   "rate": 0.8,
    "options": [
     "Até logo!",
     "Bom dia!",
     "Como vai você?"
    ],
    "answer": 0,
-   "explanation": "Despedida formal; para amigos, Tschüss.",
    "why": [
     "",
     "“Bom dia!” se diz “Guten Morgen!”.",
@@ -221,6 +225,25 @@
    "example": {
     "text": "Auf Wiedersehen!",
     "translation": "Até logo!"
+   }
+  },
+  {
+   "id": "de-w01-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich bin gut, danke.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Es geht mir gut, danke."
+   ],
+   "explanation": "Não se diz \"eu sou bem\".",
+   "example": {
+    "text": "Es geht mir gut, danke.",
+    "translation": "Estou bem, obrigado."
+   },
+   "more": {
+    "text": "Es geht mir gut, danke. Und Ihnen?",
+    "translation": "Vou bem, obrigada. E a senhora?"
    }
   },
   {

@@ -3,15 +3,19 @@ import { useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Volume2, Turtle, Eye, EyeOff, RefreshCw, XCircle, CheckCircle2 } from 'lucide-react'
 import { db, recordStudyDay } from '../lib/db'
-import { getLesson, getWeek, isExercise } from '../lib/content'
+import { exercisesOf, getLesson, getWeek, glossOf, isExercise, lessonsFor } from '../lib/content'
 import { ensureCards } from '../lib/srs'
-import { speak } from '../lib/tts'
+import { speakAll } from '../lib/tts'
 import { todayISO } from '../lib/dates'
 import { pendingFixes, resumeIndex, screenKeys } from '../lib/course'
 import type { DialogueStep, Exercise, LearnStep, Lesson, ReadingStep, Step, WordsStep } from '../lib/types'
 import { Button, Card, Notice, ProgressBar, Screen, Spinner } from '../components/ui'
 import { Say, NoVoiceNotice, useVoice } from '../components/Say'
 import { ExerciseStep } from '../components/exercises/ExerciseRunner'
+import { Finale } from '../components/Celebrate'
+import { resetStreak } from '../lib/streak'
+import { studyStats } from '../lib/study'
+import { Speak } from '../components/Speak'
 import { Coach } from '../components/mascots/Coach'
 import { Mascot } from '../components/mascots/Mascots'
 
@@ -47,6 +51,10 @@ function LessonRun() {
     [eid, lessonId, startedAt],
   )
   const top = useRef<HTMLDivElement>(null)
+  const days = useLiveQuery(() => db.studyDays.where('enrollmentId').equals(eid).toArray(), [eid])
+  const [party, setParty] = useState(true)
+
+  useEffect(() => { resetStreak() }, [])
 
   useEffect(() => { top.current?.focus() }, [chosen])
 
@@ -90,8 +98,13 @@ function LessonRun() {
   }
 
   if (finished) {
+    const list = lessonsFor(lesson.language)
+    const following = list[list.findIndex((l) => l.id === lesson.id) + 1]
+    const wrong = screens.filter((s) => isExercise(s.step) && s.step.type !== 'free' && completion?.blocksDone.includes(`err:${s.key}`)).length
+    const facts = { total: exercisesOf(lesson).length, wrong, words: lesson.vocabulary.length, days: studyStats((days ?? []).map((d) => d.date), todayISO()).currentStreak }
     return (
       <Screen title="Aula concluída" back="/">
+        {party && days && <Finale title={lesson.title} facts={facts} nextTo={following && `/lesson/${eid}/${following.id}`} onClose={() => setParty(false)} />}
         <div className="grid gap-4">
           <div className="hero fade-in text-center">
             <Mascot id="zeca" mood="cheer" size={96} className="mx-auto" decorative />
@@ -110,6 +123,7 @@ function LessonRun() {
           )}
           <Button to={`/review/${eid}`} block icon={<RefreshCw size={18} />}>Revisar agora</Button>
           <Button variant="secondary" to="/" block>Voltar ao início</Button>
+          {!!lesson.sources?.length && <p className="text-xs muted text-center">Frases: Tatoeba, CC BY 2.0 FR ({lesson.sources.map((n, i) => <span key={n}>{i > 0 && ', '}<a className="underline" href={`https://tatoeba.org/sentences/show/${n}`}>{n}</a></span>)})</p>}
           {lesson.source && <a className="text-xs muted text-center underline" href={lesson.source}>Frase do ditado: Tatoeba, CC BY 2.0 FR</a>}
         </div>
       </Screen>
@@ -152,6 +166,7 @@ function LearnCard({ step, lesson, onNext }: { step: LearnStep; lesson: Lesson; 
           <p className="flex items-center gap-2"><CheckCircle2 size={18} style={{ color: 'var(--ok)' }} aria-label="Certo" /><b>{step.avoid.right}</b></p>
         </div>
       )}
+      <Speak text={step.text} lang={lesson.language} />
       <Button onClick={onNext} block>Continuar</Button>
     </div>
   )
@@ -161,14 +176,14 @@ function DialogueCard({ step, lesson, onNext }: { step: DialogueStep; lesson: Le
   const [show, setShow] = useState(false)
   const lang = lesson.language
   const has = useVoice(lang)
-  const all = step.lines.map((l) => l.text).join(' ')
+  const lines = step.lines.map((l) => l.text)
   const speakers = [...new Set(step.lines.map((l) => l.speaker))]
   return (
     <div className="grid gap-3 fade-in">
       <Coach who="lu"><h2 className="font-bold">Agora a conversa inteira</h2><p className="text-sm">Ouça e acompanhe.</p></Coach>
       <div className="flex gap-2 flex-wrap items-center">
-        {has && <Button variant="secondary" size="sm" icon={<Volume2 size={16} />} onClick={() => speak(all, lang, 1)}>Ouvir</Button>}
-        {has && <Button variant="secondary" size="sm" icon={<Turtle size={16} />} onClick={() => speak(all, lang, 0.8)}>Devagar</Button>}
+        {has && <Button variant="secondary" size="sm" icon={<Volume2 size={16} />} onClick={() => speakAll(lines, lang, 1)}>Ouvir</Button>}
+        {has && <Button variant="secondary" size="sm" icon={<Turtle size={16} />} onClick={() => speakAll(lines, lang, 0.8)}>Devagar</Button>}
         <Button variant="ghost" size="sm" icon={show ? <EyeOff size={16} /> : <Eye size={16} />} onClick={() => setShow(!show)}>{show ? 'Esconder tradução' : 'Tradução'}</Button>
       </div>
       <ol className="grid gap-2">
@@ -187,18 +202,27 @@ function DialogueCard({ step, lesson, onNext }: { step: DialogueStep; lesson: Le
 
 function ReadingCard({ step, lesson, onNext }: { step: ReadingStep; lesson: Lesson; onNext: () => void }) {
   const [open, setOpen] = useState<number | null>(null)
+  const [word, setWord] = useState<{ i: number; w: string; tr?: string }>()
   const lang = lesson.language
   const has = useVoice(lang)
   return (
     <div className="grid gap-3 fade-in">
-      <Coach who="tico"><h2 className="font-bold">Leia o texto</h2><p className="text-sm">Tente entender. Se travar, toque na frase.</p></Coach>
-      {has && <div><Button variant="secondary" size="sm" icon={<Volume2 size={16} />} onClick={() => speak(step.sentences.map((s) => s.text).join(' '), lang, 1)}>Ouvir</Button></div>}
+      <Coach who="tico"><h2 className="font-bold">Leia o texto</h2><p className="text-sm">Tente entender. Se travar, toque na palavra; em último caso, traduza a frase.</p></Coach>
+      {has && <div><Button variant="secondary" size="sm" icon={<Volume2 size={16} />} onClick={() => speakAll(step.sentences.map((s) => s.text), lang, 1)}>Ouvir</Button></div>}
       <Card>
         <h3 className="font-bold mb-2">{step.title}</h3>
         <ul className="grid gap-1">
           {step.sentences.map((s, i) => (
             <li key={s.text}>
-              <button type="button" className="text-left text-lg leading-relaxed w-full py-1" aria-expanded={open === i} onClick={() => setOpen(open === i ? null : i)}>{s.text}</button>
+              <p className="text-lg leading-relaxed">
+                {s.text.split(/(\s+)/).map((t, j) => {
+                  const w = t.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, '')
+                  if (!w) return t
+                  return <button key={j} type="button" className={`word ${word?.i === i && word.w === w ? 'word-on' : ''}`} onClick={() => setWord({ i, w, tr: glossOf(lang, w.toLowerCase().replace(/ß/g, 'ss')) })}>{t}</button>
+                })}
+                {' '}<button type="button" className="text-sm underline muted" aria-expanded={open === i} onClick={() => setOpen(open === i ? null : i)}>{open === i ? 'esconder' : 'traduzir'}</button>
+              </p>
+              {word?.i === i && <p className="text-sm" role="status"><b>{word.w}</b> {word.tr ? `= ${word.tr}` : '(nome ou expressão)'}</p>}
               {open === i && <p className="text-sm muted mb-1">{s.translation}</p>}
             </li>
           ))}

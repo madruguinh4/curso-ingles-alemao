@@ -39,13 +39,19 @@
    "id": "en-w13-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “You should rest more.”?",
    "options": [
-    "You should rest.",
-    "You should to rest."
+    "Você não deveria se preocupar.",
+    "Por que você não pergunta a ela?",
+    "Você deveria descansar mais."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Depois de should, sem to.",
+   "why": [
+    "“Você não deveria se preocupar.” se diz “You shouldn't worry.”.",
+    "“Por que você não pergunta a ela?” se diz “Why don't you ask her?”.",
+    ""
+   ],
    "example": {
     "text": "You should rest more.",
     "translation": "Você deveria descansar mais."
@@ -143,16 +149,17 @@
   },
   {
    "id": "en-w13-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “If I were you, I'd wait.”?",
+   "explanation": "Frase pronta para aconselhar.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "If I were you, I'd wait.",
+   "rate": 0.95,
    "options": [
     "Você deveria descansar mais.",
     "Você não deveria se preocupar.",
     "Se eu fosse você, esperaria."
    ],
    "answer": 2,
-   "explanation": "Frase pronta para aconselhar.",
    "why": [
     "“Você deveria descansar mais.” se diz “You should rest more.”.",
     "“Você não deveria se preocupar.” se diz “You shouldn't worry.”.",
@@ -211,6 +218,22 @@
    "more": {
     "text": "Wait here until I come back.",
     "translation": "Espere aqui até eu voltar."
+   }
+  },
+  {
+   "id": "en-w13-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "You should to rest.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "You should rest.",
+    "You should rest more."
+   ],
+   "explanation": "Depois de should, sem to.",
+   "example": {
+    "text": "You should rest more.",
+    "translation": "Você deveria descansar mais."
    }
   },
   {

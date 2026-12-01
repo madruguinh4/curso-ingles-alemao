@@ -56,7 +56,7 @@ export function Finish() {
         </Card>
 
         <Notice>
-          Os arquivos ficam no seu aparelho e funcionam sem o app, sem conta e sem internet. Não há assinatura nem link temporário. Áudio para download não está incluído: sem direitos de distribuição de vozes, o app não gera arquivos de áudio.
+          Os arquivos ficam no seu aparelho e funcionam sem o app, sem conta e sem internet. Não há assinatura nem link temporário. O kit não inclui áudio.
         </Notice>
 
         <Card>

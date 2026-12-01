@@ -1,0 +1,418 @@
+{
+ "id": "en-w07-a8",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "farm",
+     "translation": "fazenda"
+    },
+    {
+     "term": "sell",
+     "translation": "vender"
+    },
+    {
+     "term": "engineer",
+     "translation": "engenheiro"
+    },
+    {
+     "term": "college",
+     "translation": "faculdade"
+    },
+    {
+     "term": "everywhere",
+     "translation": "em todo lugar"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "farm",
+     "translation": "fazenda"
+    },
+    {
+     "term": "sell",
+     "translation": "vender"
+    },
+    {
+     "term": "engineer",
+     "translation": "engenheiro"
+    },
+    {
+     "term": "college",
+     "translation": "faculdade"
+    },
+    {
+     "term": "everywhere",
+     "translation": "em todo lugar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "jump",
+     "translation": "pular"
+    },
+    {
+     "term": "note",
+     "translation": "anotação"
+    },
+    {
+     "term": "Cover",
+     "translation": "cobrir"
+    },
+    {
+     "term": "newspaper",
+     "translation": "jornal"
+    },
+    {
+     "term": "chocolate",
+     "translation": "chocolate"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "jump",
+     "translation": "pular"
+    },
+    {
+     "term": "note",
+     "translation": "anotação"
+    },
+    {
+     "term": "Cover",
+     "translation": "cobrir"
+    },
+    {
+     "term": "newspaper",
+     "translation": "jornal"
+    },
+    {
+     "term": "chocolate",
+     "translation": "chocolate"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w07-a8-s1",
+   "explanation": "farm = fazenda",
+   "example": {
+    "text": "I have a farm.",
+    "translation": "Eu tenho uma fazenda."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have a farm.",
+   "rate": 0.8,
+   "options": [
+    "Seus livros vendem muito bem.",
+    "Meu irmão é engenheiro.",
+    "Eu tenho uma fazenda."
+   ],
+   "answer": 2,
+   "why": [
+    "“Seus livros vendem muito bem.” se diz “Her books sell pretty well.”.",
+    "“Meu irmão é engenheiro.” se diz “My brother is an engineer.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w07-a8-s2",
+   "explanation": "sell = vender",
+   "example": {
+    "text": "Her books sell pretty well.",
+    "translation": "Seus livros vendem muito bem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Seus livros vendem muito bem.”",
+   "tokens": [
+    "Her",
+    "books",
+    "sell",
+    "pretty",
+    "well"
+   ],
+   "answer": "Her books sell pretty well"
+  },
+  {
+   "id": "en-w07-a8-s3",
+   "explanation": "engineer = engenheiro",
+   "example": {
+    "text": "My brother is an engineer.",
+    "translation": "Meu irmão é engenheiro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My brother is an ___. (Meu irmão é engenheiro.)",
+   "answers": [
+    "engineer"
+   ]
+  },
+  {
+   "id": "en-w07-a8-s4",
+   "explanation": "college = faculdade",
+   "example": {
+    "text": "My brother is a college student.",
+    "translation": "Meu irmão é estudante universitário."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My brother is a college student.",
+   "rate": 0.8,
+   "options": [
+    "Meu irmão é estudante universitário.",
+    "Eu vou a todo lugar.",
+    "A que altura você consegue pular?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu vou a todo lugar.” se diz “I go everywhere.”.",
+    "“A que altura você consegue pular?” se diz “How high can you jump?”."
+   ]
+  },
+  {
+   "id": "en-w07-a8-s5",
+   "explanation": "everywhere = em todo lugar",
+   "example": {
+    "text": "I go everywhere.",
+    "translation": "Eu vou a todo lugar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu vou a todo lugar.”",
+   "tokens": [
+    "I",
+    "go",
+    "everywhere"
+   ],
+   "answer": "I go everywhere"
+  },
+  {
+   "id": "en-w07-a8-s6",
+   "explanation": "jump = pular",
+   "example": {
+    "text": "How high can you jump?",
+    "translation": "A que altura você consegue pular?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How high can you ___? (A que altura você consegue pular?)",
+   "answers": [
+    "jump"
+   ]
+  },
+  {
+   "id": "en-w07-a8-s7",
+   "explanation": "note = anotação",
+   "example": {
+    "text": "She left me a note.",
+    "translation": "Ela me deixou um bilhete."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She left me a note.",
+   "rate": 0.8,
+   "options": [
+    "Ela me deixou um bilhete.",
+    "Cubra o seu olho dessa maneira, por favor.",
+    "Eu escrevo para um jornal."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Cubra o seu olho dessa maneira, por favor.” se diz “Cover your eye like this please.”.",
+    "“Eu escrevo para um jornal.” se diz “I write for a newspaper.”."
+   ]
+  },
+  {
+   "id": "en-w07-a8-s8",
+   "explanation": "Cover = cobrir",
+   "example": {
+    "text": "Cover your eye like this please.",
+    "translation": "Cubra o seu olho dessa maneira, por favor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Cubra o seu olho dessa maneira, por favor.”",
+   "tokens": [
+    "Cover",
+    "your",
+    "eye",
+    "like",
+    "this",
+    "please"
+   ],
+   "answer": "Cover your eye like this please"
+  },
+  {
+   "id": "en-w07-a8-s9",
+   "explanation": "newspaper = jornal",
+   "example": {
+    "text": "I write for a newspaper.",
+    "translation": "Eu escrevo para um jornal."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I write for a ___. (Eu escrevo para um jornal.)",
+   "answers": [
+    "newspaper"
+   ]
+  },
+  {
+   "id": "en-w07-a8-s10",
+   "explanation": "chocolate = chocolate",
+   "example": {
+    "text": "Do you like white chocolate?",
+    "translation": "Você gosta de chocolate branco?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you like white chocolate?",
+   "rate": 0.8,
+   "options": [
+    "Eu tenho uma fazenda.",
+    "Seus livros vendem muito bem.",
+    "Você gosta de chocolate branco?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu tenho uma fazenda.” se diz “I have a farm.”.",
+    "“Seus livros vendem muito bem.” se diz “Her books sell pretty well.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w07-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I have a farm.",
+   "answers": [
+    "I have a farm."
+   ],
+   "explanation": "Eu tenho uma fazenda.",
+   "lang": "en",
+   "example": {
+    "text": "I have a farm.",
+    "translation": "Eu tenho uma fazenda."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w07-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I have a farm.\nHer books sell pretty well.\nMy brother is an engineer.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w07-a8-v1",
+   "term": "farm",
+   "translation": "fazenda",
+   "example": "I have a farm.",
+   "exampleTranslation": "Eu tenho uma fazenda."
+  },
+  {
+   "id": "en-w07-a8-v2",
+   "term": "sell",
+   "translation": "vender",
+   "example": "Her books sell pretty well.",
+   "exampleTranslation": "Seus livros vendem muito bem."
+  },
+  {
+   "id": "en-w07-a8-v3",
+   "term": "engineer",
+   "translation": "engenheiro",
+   "example": "My brother is an engineer.",
+   "exampleTranslation": "Meu irmão é engenheiro."
+  },
+  {
+   "id": "en-w07-a8-v4",
+   "term": "college",
+   "translation": "faculdade",
+   "example": "My brother is a college student.",
+   "exampleTranslation": "Meu irmão é estudante universitário."
+  },
+  {
+   "id": "en-w07-a8-v5",
+   "term": "everywhere",
+   "translation": "em todo lugar",
+   "example": "I go everywhere.",
+   "exampleTranslation": "Eu vou a todo lugar."
+  },
+  {
+   "id": "en-w07-a8-v6",
+   "term": "jump",
+   "translation": "pular",
+   "example": "How high can you jump?",
+   "exampleTranslation": "A que altura você consegue pular?"
+  },
+  {
+   "id": "en-w07-a8-v7",
+   "term": "note",
+   "translation": "anotação",
+   "example": "She left me a note.",
+   "exampleTranslation": "Ela me deixou um bilhete."
+  },
+  {
+   "id": "en-w07-a8-v8",
+   "term": "Cover",
+   "translation": "cobrir",
+   "example": "Cover your eye like this please.",
+   "exampleTranslation": "Cubra o seu olho dessa maneira, por favor."
+  },
+  {
+   "id": "en-w07-a8-v9",
+   "term": "newspaper",
+   "translation": "jornal",
+   "example": "I write for a newspaper.",
+   "exampleTranslation": "Eu escrevo para um jornal."
+  },
+  {
+   "id": "en-w07-a8-v10",
+   "term": "chocolate",
+   "translation": "chocolate",
+   "example": "Do you like white chocolate?",
+   "exampleTranslation": "Você gosta de chocolate branco?"
+  }
+ ],
+ "sources": [
+  "11929572",
+  "309769",
+  "250706",
+  "250722",
+  "9357078",
+  "16471",
+  "314246",
+  "9853877",
+  "10750136",
+  "568748"
+ ]
+}

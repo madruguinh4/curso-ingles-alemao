@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w08-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Meer",
+     "translation": "mar"
+    },
+    {
+     "term": "gearbeitet",
+     "translation": "trabalhado"
+    },
+    {
+     "term": "gelernt",
+     "translation": "aprendido"
+    },
+    {
+     "term": "die Kopfschmerzen",
+     "translation": "dor de cabeça"
+    },
+    {
+     "term": "geradeaus",
+     "translation": "em frente"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -220,25 +249,26 @@
   },
   {
    "id": "de-w08-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “não”?",
-   "options": [
-    "hoffen",
-    "nicht",
-    "sehen"
-   ],
-   "answer": 1,
    "explanation": "nicht = não",
-   "why": [
-    "“hoffen” quer dizer “esperar (ter esperança)”.",
-    "",
-    "“sehen” quer dizer “ver”."
-   ],
    "example": {
     "text": "Wir arbeiten morgen nicht.",
     "translation": "Nós não trabalhamos amanhã."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "nicht",
+   "rate": 0.8,
+   "options": [
+    "esperar (ter esperança)",
+    "não",
+    "ver"
+   ],
+   "answer": 1,
+   "why": [
+    "“esperar (ter esperança)” se diz “hoffen”.",
+    "",
+    "“ver” se diz “sehen”."
+   ]
   },
   {
    "id": "de-w08-a5-d",
@@ -325,6 +355,34 @@
    "id": "de-w08-a5-v8",
    "term": "bald",
    "translation": "em breve",
+   "example": "Ich hoffe, wir sehen uns bald.",
+   "exampleTranslation": "Espero que a gente se veja em breve."
+  },
+  {
+   "id": "de-w08-a5-y1",
+   "term": "will",
+   "translation": "(eu, ele) quer",
+   "example": "Sie will ein Auto kaufen.",
+   "exampleTranslation": "Ela quer comprar um carro."
+  },
+  {
+   "id": "de-w08-a5-y2",
+   "term": "willst",
+   "translation": "(você) quer",
+   "example": "Willst du Deutsch lernen?",
+   "exampleTranslation": "Você quer aprender alemão?"
+  },
+  {
+   "id": "de-w08-a5-y3",
+   "term": "hoffe",
+   "translation": "(eu) espero",
+   "example": "Ich hoffe, wir sehen uns bald.",
+   "exampleTranslation": "Espero que a gente se veja em breve."
+  },
+  {
+   "id": "de-w08-a5-y4",
+   "term": "uns",
+   "translation": "nos",
    "example": "Ich hoffe, wir sehen uns bald.",
    "exampleTranslation": "Espero que a gente se veja em breve."
   }

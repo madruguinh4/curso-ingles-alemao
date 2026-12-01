@@ -1,0 +1,421 @@
+{
+ "id": "en-w09-a9",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "design",
+     "translation": "projeto"
+    },
+    {
+     "term": "October",
+     "translation": "outubro"
+    },
+    {
+     "term": "purple",
+     "translation": "roxo"
+    },
+    {
+     "term": "tomato",
+     "translation": "tomate"
+    },
+    {
+     "term": "shape",
+     "translation": "forma"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "design",
+     "translation": "projeto"
+    },
+    {
+     "term": "October",
+     "translation": "outubro"
+    },
+    {
+     "term": "purple",
+     "translation": "roxo"
+    },
+    {
+     "term": "tomato",
+     "translation": "tomate"
+    },
+    {
+     "term": "shape",
+     "translation": "forma"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "impatient",
+     "translation": "impaciente"
+    },
+    {
+     "term": "crazy",
+     "translation": "louco"
+    },
+    {
+     "term": "consider",
+     "translation": "considerar"
+    },
+    {
+     "term": "explanation",
+     "translation": "explicação"
+    },
+    {
+     "term": "freedom",
+     "translation": "liberdade"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "impatient",
+     "translation": "impaciente"
+    },
+    {
+     "term": "crazy",
+     "translation": "louco"
+    },
+    {
+     "term": "consider",
+     "translation": "considerar"
+    },
+    {
+     "term": "explanation",
+     "translation": "explicação"
+    },
+    {
+     "term": "freedom",
+     "translation": "liberdade"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w09-a9-s1",
+   "explanation": "design = projeto",
+   "example": {
+    "text": "Did you design this?",
+    "translation": "Você projetou isto?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Did you design this?",
+   "rate": 0.95,
+   "options": [
+    "O meu aniversário é em outubro.",
+    "Você projetou isto?",
+    "A saia dela é roxa."
+   ],
+   "answer": 1,
+   "why": [
+    "“O meu aniversário é em outubro.” se diz “My birthday is in October.”.",
+    "",
+    "“A saia dela é roxa.” se diz “Her skirt is purple.”."
+   ]
+  },
+  {
+   "id": "en-w09-a9-s2",
+   "explanation": "October = outubro",
+   "example": {
+    "text": "My birthday is in October.",
+    "translation": "O meu aniversário é em outubro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O meu aniversário é em outubro.”",
+   "tokens": [
+    "My",
+    "birthday",
+    "is",
+    "in",
+    "October"
+   ],
+   "answer": "My birthday is in October"
+  },
+  {
+   "id": "en-w09-a9-s3",
+   "explanation": "purple = roxo",
+   "example": {
+    "text": "Her skirt is purple.",
+    "translation": "A saia dela é roxa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Her skirt is ___. (A saia dela é roxa.)",
+   "answers": [
+    "purple"
+   ]
+  },
+  {
+   "id": "en-w09-a9-s4",
+   "explanation": "tomato = tomate",
+   "example": {
+    "text": "She was red like a tomato.",
+    "translation": "Ela ficou vermelha como um tomate."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She was red like a tomato.",
+   "rate": 0.95,
+   "options": [
+    "Não estou em boa forma agora.",
+    "Ela ficou vermelha como um tomate.",
+    "Você é impaciente, né?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Não estou em boa forma agora.” se diz “I'm not in good shape now.”.",
+    "",
+    "“Você é impaciente, né?” se diz “You're impatient, aren't you?”."
+   ]
+  },
+  {
+   "id": "en-w09-a9-s5",
+   "explanation": "shape = forma",
+   "example": {
+    "text": "I'm not in good shape now.",
+    "translation": "Não estou em boa forma agora."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não estou em boa forma agora.”",
+   "tokens": [
+    "I'm",
+    "not",
+    "in",
+    "good",
+    "shape",
+    "now"
+   ],
+   "answer": "I'm not in good shape now"
+  },
+  {
+   "id": "en-w09-a9-s6",
+   "explanation": "impatient = impaciente",
+   "example": {
+    "text": "You're impatient, aren't you?",
+    "translation": "Você é impaciente, né?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You're ___, aren't you? (Você é impaciente, né?)",
+   "answers": [
+    "impatient"
+   ]
+  },
+  {
+   "id": "en-w09-a9-s7",
+   "explanation": "crazy = louco",
+   "example": {
+    "text": "I am crazy over you.",
+    "translation": "Eu sou maluco por você."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I am crazy over you.",
+   "rate": 0.95,
+   "options": [
+    "Eu quero que você considere isso.",
+    "Eu sou maluco por você.",
+    "Você tem uma explicação?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu quero que você considere isso.” se diz “I want you to consider this.”.",
+    "",
+    "“Você tem uma explicação?” se diz “Do you have an explanation?”."
+   ]
+  },
+  {
+   "id": "en-w09-a9-s8",
+   "explanation": "consider = considerar",
+   "example": {
+    "text": "I want you to consider this.",
+    "translation": "Eu quero que você considere isso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu quero que você considere isso.”",
+   "tokens": [
+    "I",
+    "want",
+    "you",
+    "to",
+    "consider",
+    "this"
+   ],
+   "answer": "I want you to consider this"
+  },
+  {
+   "id": "en-w09-a9-s9",
+   "explanation": "explanation = explicação",
+   "example": {
+    "text": "Do you have an explanation?",
+    "translation": "Você tem uma explicação?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you have an ___? (Você tem uma explicação?)",
+   "answers": [
+    "explanation"
+   ]
+  },
+  {
+   "id": "en-w09-a9-s10",
+   "explanation": "freedom = liberdade",
+   "example": {
+    "text": "What we want is freedom.",
+    "translation": "O que queremos é liberdade."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What we want is freedom.",
+   "rate": 0.95,
+   "options": [
+    "Você projetou isto?",
+    "O meu aniversário é em outubro.",
+    "O que queremos é liberdade."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você projetou isto?” se diz “Did you design this?”.",
+    "“O meu aniversário é em outubro.” se diz “My birthday is in October.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Did you design this?",
+   "answers": [
+    "Did you design this?"
+   ],
+   "explanation": "Você projetou isto?",
+   "lang": "en",
+   "example": {
+    "text": "Did you design this?",
+    "translation": "Você projetou isto?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w09-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Did you design this?\nMy birthday is in October.\nHer skirt is purple.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w09-a9-v1",
+   "term": "design",
+   "translation": "projeto",
+   "example": "Did you design this?",
+   "exampleTranslation": "Você projetou isto?"
+  },
+  {
+   "id": "en-w09-a9-v2",
+   "term": "October",
+   "translation": "outubro",
+   "example": "My birthday is in October.",
+   "exampleTranslation": "O meu aniversário é em outubro."
+  },
+  {
+   "id": "en-w09-a9-v3",
+   "term": "purple",
+   "translation": "roxo",
+   "example": "Her skirt is purple.",
+   "exampleTranslation": "A saia dela é roxa."
+  },
+  {
+   "id": "en-w09-a9-v4",
+   "term": "tomato",
+   "translation": "tomate",
+   "example": "She was red like a tomato.",
+   "exampleTranslation": "Ela ficou vermelha como um tomate."
+  },
+  {
+   "id": "en-w09-a9-v5",
+   "term": "shape",
+   "translation": "forma",
+   "example": "I'm not in good shape now.",
+   "exampleTranslation": "Não estou em boa forma agora."
+  },
+  {
+   "id": "en-w09-a9-v6",
+   "term": "impatient",
+   "translation": "impaciente",
+   "example": "You're impatient, aren't you?",
+   "exampleTranslation": "Você é impaciente, né?"
+  },
+  {
+   "id": "en-w09-a9-v7",
+   "term": "crazy",
+   "translation": "louco",
+   "example": "I am crazy over you.",
+   "exampleTranslation": "Eu sou maluco por você."
+  },
+  {
+   "id": "en-w09-a9-v8",
+   "term": "consider",
+   "translation": "considerar",
+   "example": "I want you to consider this.",
+   "exampleTranslation": "Eu quero que você considere isso."
+  },
+  {
+   "id": "en-w09-a9-v9",
+   "term": "explanation",
+   "translation": "explicação",
+   "example": "Do you have an explanation?",
+   "exampleTranslation": "Você tem uma explicação?"
+  },
+  {
+   "id": "en-w09-a9-v10",
+   "term": "freedom",
+   "translation": "liberdade",
+   "example": "What we want is freedom.",
+   "exampleTranslation": "O que queremos é liberdade."
+  }
+ ],
+ "sources": [
+  "3573719",
+  "3821846",
+  "11146705",
+  "5006942",
+  "243872",
+  "3373030",
+  "4799074",
+  "2033398",
+  "2644142",
+  "2011977"
+ ]
+}

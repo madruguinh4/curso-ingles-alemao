@@ -1,0 +1,555 @@
+{
+ "id": "en-w13-a7",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "moon",
+     "translation": "lua"
+    },
+    {
+     "term": "culture",
+     "translation": "cultura"
+    },
+    {
+     "term": "knock",
+     "translation": "bater (na porta)"
+    },
+    {
+     "term": "reach",
+     "translation": "alcançar"
+    },
+    {
+     "term": "noisy",
+     "translation": "barulhento"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "moon",
+     "translation": "lua"
+    },
+    {
+     "term": "culture",
+     "translation": "cultura"
+    },
+    {
+     "term": "knock",
+     "translation": "bater (na porta)"
+    },
+    {
+     "term": "reach",
+     "translation": "alcançar"
+    },
+    {
+     "term": "noisy",
+     "translation": "barulhento"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "lock",
+     "translation": "trancar"
+    },
+    {
+     "term": "cash",
+     "translation": "dinheiro vivo"
+    },
+    {
+     "term": "dessert",
+     "translation": "sobremesa"
+    },
+    {
+     "term": "possible",
+     "translation": "possível"
+    },
+    {
+     "term": "support",
+     "translation": "apoiar"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "lock",
+     "translation": "trancar"
+    },
+    {
+     "term": "cash",
+     "translation": "dinheiro vivo"
+    },
+    {
+     "term": "dessert",
+     "translation": "sobremesa"
+    },
+    {
+     "term": "possible",
+     "translation": "possível"
+    },
+    {
+     "term": "support",
+     "translation": "apoiar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "new",
+     "translation": "novo"
+    },
+    {
+     "term": "job",
+     "translation": "emprego"
+    },
+    {
+     "term": "started",
+     "translation": "começou"
+    },
+    {
+     "term": "get",
+     "translation": "(get up) levantar-se"
+    },
+    {
+     "term": "told",
+     "translation": "contou, disse a"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "new",
+     "translation": "novo"
+    },
+    {
+     "term": "job",
+     "translation": "emprego"
+    },
+    {
+     "term": "started",
+     "translation": "começou"
+    },
+    {
+     "term": "get",
+     "translation": "(get up) levantar-se"
+    },
+    {
+     "term": "told",
+     "translation": "contou, disse a"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w13-a7-s1",
+   "explanation": "moon = lua",
+   "example": {
+    "text": "There was a moon that night.",
+    "translation": "Havia lua naquela noite."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There was a moon that night.",
+   "rate": 0.95,
+   "options": [
+    "A dança é uma parte muito bonita de toda cultura.",
+    "Havia lua naquela noite.",
+    "Ouviu uma batida?"
+   ],
+   "answer": 1,
+   "why": [
+    "“A dança é uma parte muito bonita de toda cultura.” se diz “Dance is a beautiful part of every culture.”.",
+    "",
+    "“Ouviu uma batida?” se diz “Did you hear a knock?”."
+   ]
+  },
+  {
+   "id": "en-w13-a7-s2",
+   "explanation": "culture = cultura",
+   "example": {
+    "text": "Dance is a beautiful part of every culture.",
+    "translation": "A dança é uma parte muito bonita de toda cultura."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A dança é uma parte muito bonita de toda cultura.”",
+   "tokens": [
+    "Dance",
+    "is",
+    "a",
+    "beautiful",
+    "part",
+    "of",
+    "every",
+    "culture"
+   ],
+   "answer": "Dance is a beautiful part of every culture"
+  },
+  {
+   "id": "en-w13-a7-s3",
+   "explanation": "knock = bater (na porta)",
+   "example": {
+    "text": "Did you hear a knock?",
+    "translation": "Ouviu uma batida?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Did you hear a ___? (Ouviu uma batida?)",
+   "answers": [
+    "knock"
+   ]
+  },
+  {
+   "id": "en-w13-a7-s4",
+   "explanation": "reach = alcançar",
+   "example": {
+    "text": "How can I reach you?",
+    "translation": "Como posso contatá-lo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How can I reach you?",
+   "rate": 0.95,
+   "options": [
+    "Não faça tanto barulho, por favor.",
+    "Como posso contatá-lo?",
+    "Podemos trancar essa porta?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Não faça tanto barulho, por favor.” se diz “Don't be so noisy, please.”.",
+    "",
+    "“Podemos trancar essa porta?” se diz “Can we lock this door?”."
+   ]
+  },
+  {
+   "id": "en-w13-a7-s5",
+   "explanation": "noisy = barulhento",
+   "example": {
+    "text": "Don't be so noisy, please.",
+    "translation": "Não faça tanto barulho, por favor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não faça tanto barulho, por favor.”",
+   "tokens": [
+    "Don't",
+    "be",
+    "so",
+    "noisy",
+    "please"
+   ],
+   "answer": "Don't be so noisy please"
+  },
+  {
+   "id": "en-w13-a7-s6",
+   "explanation": "lock = trancar",
+   "example": {
+    "text": "Can we lock this door?",
+    "translation": "Podemos trancar essa porta?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Can we ___ this door? (Podemos trancar essa porta?)",
+   "answers": [
+    "lock"
+   ]
+  },
+  {
+   "id": "en-w13-a7-s7",
+   "explanation": "cash = dinheiro vivo",
+   "example": {
+    "text": "I don't have any cash.",
+    "translation": "Eu não tenho dinheiro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't have any cash.",
+   "rate": 0.95,
+   "options": [
+    "Eu ainda não comi a sobremesa.",
+    "Eu não tenho dinheiro.",
+    "Anda o mais rápido possível."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu ainda não comi a sobremesa.” se diz “I haven't had dessert yet.”.",
+    "",
+    "“Anda o mais rápido possível.” se diz “Walk as fast as possible.”."
+   ]
+  },
+  {
+   "id": "en-w13-a7-s8",
+   "explanation": "dessert = sobremesa",
+   "example": {
+    "text": "I haven't had dessert yet.",
+    "translation": "Eu ainda não comi a sobremesa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu ainda não comi a sobremesa.”",
+   "tokens": [
+    "I",
+    "haven't",
+    "had",
+    "dessert",
+    "yet"
+   ],
+   "answer": "I haven't had dessert yet"
+  },
+  {
+   "id": "en-w13-a7-s9",
+   "explanation": "possible = possível",
+   "example": {
+    "text": "Walk as fast as possible.",
+    "translation": "Anda o mais rápido possível."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Walk as fast as ___. (Anda o mais rápido possível.)",
+   "answers": [
+    "possible"
+   ]
+  },
+  {
+   "id": "en-w13-a7-s10",
+   "explanation": "support = apoiar",
+   "example": {
+    "text": "Thank you for your support.",
+    "translation": "Obrigado pelo seu apoio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Thank you for your support.",
+   "rate": 0.95,
+   "options": [
+    "Havia lua naquela noite.",
+    "Obrigado pelo seu apoio.",
+    "A dança é uma parte muito bonita de toda cultura."
+   ],
+   "answer": 1,
+   "why": [
+    "“Havia lua naquela noite.” se diz “There was a moon that night.”.",
+    "",
+    "“A dança é uma parte muito bonita de toda cultura.” se diz “Dance is a beautiful part of every culture.”."
+   ]
+  },
+  {
+   "id": "en-w13-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "There was a moon that night.",
+   "answers": [
+    "There was a moon that night."
+   ],
+   "explanation": "Havia lua naquela noite.",
+   "lang": "en",
+   "example": {
+    "text": "There was a moon that night.",
+    "translation": "Havia lua naquela noite."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The new job",
+   "sentences": [
+    {
+     "text": "Tom has just started a new job.",
+     "translation": "Tom acabou de começar um novo emprego."
+    },
+    {
+     "text": "He has to get up early, but he doesn't have to wear a uniform.",
+     "translation": "Ele tem que levantar cedo, mas não precisa usar uniforme."
+    },
+    {
+     "text": "His boss told him he shouldn't worry.",
+     "translation": "O chefe disse que ele não deveria se preocupar."
+    },
+    {
+     "text": "Maybe he'll like it.",
+     "translation": "Talvez ele goste."
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Tom não precisa fazer?",
+   "options": [
+    "Levantar cedo",
+    "Trabalhar",
+    "Usar uniforme"
+   ],
+   "answer": 2,
+   "explanation": "Usar uniforme.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "He has to get up early, but he doesn't have to wear a uniform.",
+    "translation": "Ele tem que levantar cedo, mas não precisa usar uniforme."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w13-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "There was a moon that night.\nDance is a beautiful part of every culture.\nDid you hear a knock?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w13-a7-v1",
+   "term": "moon",
+   "translation": "lua",
+   "example": "There was a moon that night.",
+   "exampleTranslation": "Havia lua naquela noite."
+  },
+  {
+   "id": "en-w13-a7-v2",
+   "term": "culture",
+   "translation": "cultura",
+   "example": "Dance is a beautiful part of every culture.",
+   "exampleTranslation": "A dança é uma parte muito bonita de toda cultura."
+  },
+  {
+   "id": "en-w13-a7-v3",
+   "term": "knock",
+   "translation": "bater (na porta)",
+   "example": "Did you hear a knock?",
+   "exampleTranslation": "Ouviu uma batida?"
+  },
+  {
+   "id": "en-w13-a7-v4",
+   "term": "reach",
+   "translation": "alcançar",
+   "example": "How can I reach you?",
+   "exampleTranslation": "Como posso contatá-lo?"
+  },
+  {
+   "id": "en-w13-a7-v5",
+   "term": "noisy",
+   "translation": "barulhento",
+   "example": "Don't be so noisy, please.",
+   "exampleTranslation": "Não faça tanto barulho, por favor."
+  },
+  {
+   "id": "en-w13-a7-v6",
+   "term": "lock",
+   "translation": "trancar",
+   "example": "Can we lock this door?",
+   "exampleTranslation": "Podemos trancar essa porta?"
+  },
+  {
+   "id": "en-w13-a7-v7",
+   "term": "cash",
+   "translation": "dinheiro vivo",
+   "example": "I don't have any cash.",
+   "exampleTranslation": "Eu não tenho dinheiro."
+  },
+  {
+   "id": "en-w13-a7-v8",
+   "term": "dessert",
+   "translation": "sobremesa",
+   "example": "I haven't had dessert yet.",
+   "exampleTranslation": "Eu ainda não comi a sobremesa."
+  },
+  {
+   "id": "en-w13-a7-v9",
+   "term": "possible",
+   "translation": "possível",
+   "example": "Walk as fast as possible.",
+   "exampleTranslation": "Anda o mais rápido possível."
+  },
+  {
+   "id": "en-w13-a7-v10",
+   "term": "support",
+   "translation": "apoiar",
+   "example": "Thank you for your support.",
+   "exampleTranslation": "Obrigado pelo seu apoio."
+  },
+  {
+   "id": "en-w13-a7-x1",
+   "term": "new",
+   "translation": "novo",
+   "example": "Tom has just started a new job.",
+   "exampleTranslation": "Tom acabou de começar um novo emprego."
+  },
+  {
+   "id": "en-w13-a7-x2",
+   "term": "job",
+   "translation": "emprego",
+   "example": "Tom has just started a new job.",
+   "exampleTranslation": "Tom acabou de começar um novo emprego."
+  },
+  {
+   "id": "en-w13-a7-x3",
+   "term": "started",
+   "translation": "começou",
+   "example": "Tom has just started a new job.",
+   "exampleTranslation": "Tom acabou de começar um novo emprego."
+  },
+  {
+   "id": "en-w13-a7-x4",
+   "term": "get",
+   "translation": "(get up) levantar-se",
+   "example": "He has to get up early, but he doesn't have to wear a uniform.",
+   "exampleTranslation": "Ele tem que levantar cedo, mas não precisa usar uniforme."
+  },
+  {
+   "id": "en-w13-a7-x5",
+   "term": "told",
+   "translation": "contou, disse a",
+   "example": "His boss told him he shouldn't worry.",
+   "exampleTranslation": "O chefe disse que ele não deveria se preocupar."
+  }
+ ],
+ "sources": [
+  "44408",
+  "680612",
+  "2751081",
+  "38605",
+  "38875",
+  "3327801",
+  "2574440",
+  "5494874",
+  "39509",
+  "2644069"
+ ]
+}

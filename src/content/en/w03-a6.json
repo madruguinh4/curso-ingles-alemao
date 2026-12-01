@@ -37,13 +37,19 @@
    "id": "en-w03-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “I like music.”?",
    "options": [
-    "I like music.",
-    "I like of music."
+    "Eu não gosto de café.",
+    "Você gosta de cachorros?",
+    "Eu gosto de música."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Sem \"de\": I like music.",
+   "why": [
+    "“Eu não gosto de café.” se diz “I don't like coffee.”.",
+    "“Você gosta de cachorros?” se diz “Do you like dogs?”.",
+    ""
+   ],
    "example": {
     "text": "I like music.",
     "translation": "Eu gosto de música."
@@ -148,16 +154,17 @@
   },
   {
    "id": "en-w03-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “He doesn't like fish.”?",
+   "explanation": "Com he e she: doesn't, e like sem s.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "He doesn't like fish.",
+   "rate": 0.8,
    "options": [
     "Eu gosto de música.",
     "Eu não gosto de café.",
     "Ele não gosta de peixe."
    ],
    "answer": 2,
-   "explanation": "Com he e she: doesn't, e like sem s.",
    "why": [
     "“Eu gosto de música.” se diz “I like music.”.",
     "“Eu não gosto de café.” se diz “I don't like coffee.”.",
@@ -216,6 +223,25 @@
    "example": {
     "text": "He doesn't like fish.",
     "translation": "Ele não gosta de peixe."
+   }
+  },
+  {
+   "id": "en-w03-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "I like of music.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "I like music."
+   ],
+   "explanation": "Sem \"de\": I like music.",
+   "example": {
+    "text": "I like music.",
+    "translation": "Eu gosto de música."
+   },
+   "more": {
+    "text": "I don't like coffee.",
+    "translation": "Eu não gosto de café."
    }
   },
   {

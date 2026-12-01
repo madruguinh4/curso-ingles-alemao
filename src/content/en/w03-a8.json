@@ -1,0 +1,420 @@
+{
+ "id": "en-w03-a8",
+ "weekId": "en-w03",
+ "language": "en",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "window",
+     "translation": "janela"
+    },
+    {
+     "term": "become",
+     "translation": "tornar-se"
+    },
+    {
+     "term": "remember",
+     "translation": "lembrar"
+    },
+    {
+     "term": "picture",
+     "translation": "foto, imagem"
+    },
+    {
+     "term": "Everybody",
+     "translation": "todo mundo"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "window",
+     "translation": "janela"
+    },
+    {
+     "term": "become",
+     "translation": "tornar-se"
+    },
+    {
+     "term": "remember",
+     "translation": "lembrar"
+    },
+    {
+     "term": "picture",
+     "translation": "foto, imagem"
+    },
+    {
+     "term": "Everybody",
+     "translation": "todo mundo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "present",
+     "translation": "presente"
+    },
+    {
+     "term": "evening",
+     "translation": "noite (começo)"
+    },
+    {
+     "term": "let",
+     "translation": "deixar"
+    },
+    {
+     "term": "flower",
+     "translation": "flor"
+    },
+    {
+     "term": "Tuesday",
+     "translation": "terça-feira"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "present",
+     "translation": "presente"
+    },
+    {
+     "term": "evening",
+     "translation": "noite (começo)"
+    },
+    {
+     "term": "let",
+     "translation": "deixar"
+    },
+    {
+     "term": "flower",
+     "translation": "flor"
+    },
+    {
+     "term": "Tuesday",
+     "translation": "terça-feira"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w03-a8-s1",
+   "explanation": "window = janela",
+   "example": {
+    "text": "This is a window.",
+    "translation": "Isto é uma janela."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is a window.",
+   "rate": 0.8,
+   "options": [
+    "Isto é uma janela.",
+    "Meu sonho é me tornar professor.",
+    "Você se lembra do nome dele?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Meu sonho é me tornar professor.” se diz “My dream is to become a teacher.”.",
+    "“Você se lembra do nome dele?” se diz “Do you remember his name?”."
+   ]
+  },
+  {
+   "id": "en-w03-a8-s2",
+   "explanation": "become = tornar-se",
+   "example": {
+    "text": "My dream is to become a teacher.",
+    "translation": "Meu sonho é me tornar professor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu sonho é me tornar professor.”",
+   "tokens": [
+    "My",
+    "dream",
+    "is",
+    "to",
+    "become",
+    "a",
+    "teacher"
+   ],
+   "answer": "My dream is to become a teacher"
+  },
+  {
+   "id": "en-w03-a8-s3",
+   "explanation": "remember = lembrar",
+   "example": {
+    "text": "Do you remember his name?",
+    "translation": "Você se lembra do nome dele?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you ___ his name? (Você se lembra do nome dele?)",
+   "answers": [
+    "remember"
+   ]
+  },
+  {
+   "id": "en-w03-a8-s4",
+   "explanation": "picture = foto, imagem",
+   "example": {
+    "text": "Are you in this picture?",
+    "translation": "Você está nesta foto?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Are you in this picture?",
+   "rate": 0.8,
+   "options": [
+    "Você está nesta foto?",
+    "Todo mundo tem que fazer isso.",
+    "Que bom que gostou do meu presente."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Todo mundo tem que fazer isso.” se diz “Everybody has to do this.”.",
+    "“Que bom que gostou do meu presente.” se diz “I'm glad you like my present.”."
+   ]
+  },
+  {
+   "id": "en-w03-a8-s5",
+   "explanation": "Everybody = todo mundo",
+   "example": {
+    "text": "Everybody has to do this.",
+    "translation": "Todo mundo tem que fazer isso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Todo mundo tem que fazer isso.”",
+   "tokens": [
+    "Everybody",
+    "has",
+    "to",
+    "do",
+    "this"
+   ],
+   "answer": "Everybody has to do this"
+  },
+  {
+   "id": "en-w03-a8-s6",
+   "explanation": "present = presente",
+   "example": {
+    "text": "I'm glad you like my present.",
+    "translation": "Que bom que gostou do meu presente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm glad you like my ___. (Que bom que gostou do meu presente.)",
+   "answers": [
+    "present"
+   ]
+  },
+  {
+   "id": "en-w03-a8-s7",
+   "explanation": "evening = noite (começo)",
+   "example": {
+    "text": "Call me this evening.",
+    "translation": "Me liga hoje à noite."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Call me this evening.",
+   "rate": 0.8,
+   "options": [
+    "Me liga hoje à noite.",
+    "Por favor, deixe-me entrar.",
+    "Você gosta dessa flor?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Por favor, deixe-me entrar.” se diz “Please let me in.”.",
+    "“Você gosta dessa flor?” se diz “Do you like this flower?”."
+   ]
+  },
+  {
+   "id": "en-w03-a8-s8",
+   "explanation": "let = deixar",
+   "example": {
+    "text": "Please let me in.",
+    "translation": "Por favor, deixe-me entrar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Por favor, deixe-me entrar.”",
+   "tokens": [
+    "Please",
+    "let",
+    "me",
+    "in"
+   ],
+   "answer": "Please let me in"
+  },
+  {
+   "id": "en-w03-a8-s9",
+   "explanation": "flower = flor",
+   "example": {
+    "text": "Do you like this flower?",
+    "translation": "Você gosta dessa flor?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you like this ___? (Você gosta dessa flor?)",
+   "answers": [
+    "flower"
+   ]
+  },
+  {
+   "id": "en-w03-a8-s10",
+   "explanation": "Tuesday = terça-feira",
+   "example": {
+    "text": "Isn't it Tuesday?",
+    "translation": "Não é terça-feira?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Isn't it Tuesday?",
+   "rate": 0.8,
+   "options": [
+    "Isto é uma janela.",
+    "Não é terça-feira?",
+    "Meu sonho é me tornar professor."
+   ],
+   "answer": 1,
+   "why": [
+    "“Isto é uma janela.” se diz “This is a window.”.",
+    "",
+    "“Meu sonho é me tornar professor.” se diz “My dream is to become a teacher.”."
+   ]
+  },
+  {
+   "id": "en-w03-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This is a window.",
+   "answers": [
+    "This is a window."
+   ],
+   "explanation": "Isto é uma janela.",
+   "lang": "en",
+   "example": {
+    "text": "This is a window.",
+    "translation": "Isto é uma janela."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w03-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "This is a window.\nMy dream is to become a teacher.\nDo you remember his name?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w03-a8-v1",
+   "term": "window",
+   "translation": "janela",
+   "example": "This is a window.",
+   "exampleTranslation": "Isto é uma janela."
+  },
+  {
+   "id": "en-w03-a8-v2",
+   "term": "become",
+   "translation": "tornar-se",
+   "example": "My dream is to become a teacher.",
+   "exampleTranslation": "Meu sonho é me tornar professor."
+  },
+  {
+   "id": "en-w03-a8-v3",
+   "term": "remember",
+   "translation": "lembrar",
+   "example": "Do you remember his name?",
+   "exampleTranslation": "Você se lembra do nome dele?"
+  },
+  {
+   "id": "en-w03-a8-v4",
+   "term": "picture",
+   "translation": "foto, imagem",
+   "example": "Are you in this picture?",
+   "exampleTranslation": "Você está nesta foto?"
+  },
+  {
+   "id": "en-w03-a8-v5",
+   "term": "Everybody",
+   "translation": "todo mundo",
+   "example": "Everybody has to do this.",
+   "exampleTranslation": "Todo mundo tem que fazer isso."
+  },
+  {
+   "id": "en-w03-a8-v6",
+   "term": "present",
+   "translation": "presente",
+   "example": "I'm glad you like my present.",
+   "exampleTranslation": "Que bom que gostou do meu presente."
+  },
+  {
+   "id": "en-w03-a8-v7",
+   "term": "evening",
+   "translation": "noite (começo)",
+   "example": "Call me this evening.",
+   "exampleTranslation": "Me liga hoje à noite."
+  },
+  {
+   "id": "en-w03-a8-v8",
+   "term": "let",
+   "translation": "deixar",
+   "example": "Please let me in.",
+   "exampleTranslation": "Por favor, deixe-me entrar."
+  },
+  {
+   "id": "en-w03-a8-v9",
+   "term": "flower",
+   "translation": "flor",
+   "example": "Do you like this flower?",
+   "exampleTranslation": "Você gosta dessa flor?"
+  },
+  {
+   "id": "en-w03-a8-v10",
+   "term": "Tuesday",
+   "translation": "terça-feira",
+   "example": "Isn't it Tuesday?",
+   "exampleTranslation": "Não é terça-feira?"
+  }
+ ],
+ "sources": [
+  "5764917",
+  "251938",
+  "287653",
+  "3821506",
+  "6065061",
+  "71412",
+  "243271",
+  "38828",
+  "698895",
+  "1689444"
+ ]
+}

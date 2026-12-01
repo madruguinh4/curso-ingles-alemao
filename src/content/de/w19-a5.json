@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w19-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wegen",
+     "translation": "por causa de"
+    },
+    {
+     "term": "andererseits",
+     "translation": "por outro lado"
+    },
+    {
+     "term": "Erklärt",
+     "translation": "explicado"
+    },
+    {
+     "term": "eingeschlafen",
+     "translation": "adormecido"
+    },
+    {
+     "term": "zeigen",
+     "translation": "mostrar"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -42,10 +71,6 @@
     {
      "term": "entweder oder",
      "translation": "ou, ou"
-    },
-    {
-     "term": "sondern",
-     "translation": "mas sim"
     }
    ]
   },
@@ -70,10 +95,6 @@
     {
      "term": "entweder oder",
      "translation": "ou, ou"
-    },
-    {
-     "term": "sondern",
-     "translation": "mas sim"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -85,6 +106,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "sondern",
+     "translation": "mas sim"
+    },
     {
      "term": "billig",
      "translation": "barato"
@@ -100,10 +125,6 @@
     {
      "term": "Englisch",
      "translation": "inglês"
-    },
-    {
-     "term": "Fisch",
-     "translation": "peixe"
     }
    ]
   },
@@ -114,6 +135,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "sondern",
+     "translation": "mas sim"
+    },
+    {
      "term": "billig",
      "translation": "barato"
     },
@@ -128,10 +153,6 @@
     {
      "term": "Englisch",
      "translation": "inglês"
-    },
-    {
-     "term": "Fisch",
-     "translation": "peixe"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -143,6 +164,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "Fisch",
+     "translation": "peixe"
+    },
     {
      "term": "Handys",
      "translation": "celulares"
@@ -154,10 +179,6 @@
     {
      "term": "spielt",
      "translation": "joga"
-    },
-    {
-     "term": "lernt",
-     "translation": "aprende"
     },
     {
      "term": "erreichen",
@@ -172,6 +193,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "Fisch",
+     "translation": "peixe"
+    },
+    {
      "term": "Handys",
      "translation": "celulares"
     },
@@ -184,15 +209,15 @@
      "translation": "joga"
     },
     {
-     "term": "lernt",
-     "translation": "aprende"
-    },
-    {
      "term": "erreichen",
      "translation": "alcançar, falar com"
     }
    ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Er isst weder Fleisch noch Fisch.",
+    "translation": "Ele não come carne nem peixe."
+   }
   },
   {
    "type": "words",
@@ -294,25 +319,26 @@
   },
   {
    "id": "de-w19-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “mas sim”?",
-   "options": [
-    "billig",
-    "sondern",
-    "je desto"
-   ],
-   "answer": 1,
    "explanation": "sondern = mas sim",
-   "why": [
-    "“billig” quer dizer “barato”.",
-    "",
-    "“je desto” quer dizer “quanto mais, mais”."
-   ],
    "example": {
     "text": "Das ist nicht nur billig, sondern auch gut.",
     "translation": "Isso não é só barato, mas também bom."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "sondern",
+   "rate": 1.05,
+   "options": [
+    "barato",
+    "mas sim",
+    "quanto mais, mais"
+   ],
+   "answer": 1,
+   "why": [
+    "“barato” se diz “billig”.",
+    "",
+    "“quanto mais, mais” se diz “je desto”."
+   ]
   },
   {
    "id": "de-w19-a5-d",
@@ -384,6 +410,34 @@
    "translation": "barato",
    "example": "Das ist nicht nur billig, sondern auch gut.",
    "exampleTranslation": "Isso não é só barato, mas também bom."
+  },
+  {
+   "id": "de-w19-a5-y1",
+   "term": "verstehe",
+   "translation": "(eu) entendo",
+   "example": "Je mehr ich lese, desto besser verstehe ich.",
+   "exampleTranslation": "Quanto mais leio, melhor entendo."
+  },
+  {
+   "id": "de-w19-a5-y2",
+   "term": "sowohl",
+   "translation": "tanto (como)",
+   "example": "Sie spricht sowohl Deutsch als auch Englisch.",
+   "exampleTranslation": "Ela fala tanto alemão como inglês."
+  },
+  {
+   "id": "de-w19-a5-y3",
+   "term": "Englisch",
+   "translation": "inglês",
+   "example": "Sie spricht sowohl Deutsch als auch Englisch.",
+   "exampleTranslation": "Ela fala tanto alemão como inglês."
+  },
+  {
+   "id": "de-w19-a5-y4",
+   "term": "Fisch",
+   "translation": "peixe",
+   "example": "Er isst weder Fleisch noch Fisch.",
+   "exampleTranslation": "Ele não come carne nem peixe."
   },
   {
    "id": "de-w19-a5-x1",

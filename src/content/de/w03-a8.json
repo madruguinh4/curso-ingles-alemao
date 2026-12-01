@@ -1,0 +1,413 @@
+{
+ "id": "de-w03-a8",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "seinen",
+     "translation": "dele (depois do verbo)"
+    },
+    {
+     "term": "mache",
+     "translation": "(eu) faço"
+    },
+    {
+     "term": "draußen",
+     "translation": "lá fora"
+    },
+    {
+     "term": "fast",
+     "translation": "quase"
+    },
+    {
+     "term": "oft",
+     "translation": "muitas vezes"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "seinen",
+     "translation": "dele (depois do verbo)"
+    },
+    {
+     "term": "mache",
+     "translation": "(eu) faço"
+    },
+    {
+     "term": "draußen",
+     "translation": "lá fora"
+    },
+    {
+     "term": "fast",
+     "translation": "quase"
+    },
+    {
+     "term": "oft",
+     "translation": "muitas vezes"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "außer",
+     "translation": "exceto"
+    },
+    {
+     "term": "wahrscheinlich",
+     "translation": "provavelmente"
+    },
+    {
+     "term": "lieben",
+     "translation": "amar"
+    },
+    {
+     "term": "geworden",
+     "translation": "tornado"
+    },
+    {
+     "term": "alleine",
+     "translation": "sozinho"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "außer",
+     "translation": "exceto"
+    },
+    {
+     "term": "wahrscheinlich",
+     "translation": "provavelmente"
+    },
+    {
+     "term": "lieben",
+     "translation": "amar"
+    },
+    {
+     "term": "geworden",
+     "translation": "tornado"
+    },
+    {
+     "term": "alleine",
+     "translation": "sozinho"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w03-a8-s1",
+   "explanation": "seinen = dele (depois do verbo)",
+   "example": {
+    "text": "Ich kenne seinen Namen.",
+    "translation": "Eu sei o seu nome."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich kenne seinen Namen.",
+   "rate": 0.8,
+   "options": [
+    "Eu estou fazendo café.",
+    "Gosto de estar ao ar livre.",
+    "Eu sei o seu nome."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu estou fazendo café.” se diz “Ich mache Kaffee.”.",
+    "“Gosto de estar ao ar livre.” se diz “Ich bin gerne draußen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w03-a8-s2",
+   "explanation": "mache = (eu) faço",
+   "example": {
+    "text": "Ich mache Kaffee.",
+    "translation": "Eu estou fazendo café."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu estou fazendo café.”",
+   "tokens": [
+    "Ich",
+    "mache",
+    "Kaffee"
+   ],
+   "answer": "Ich mache Kaffee"
+  },
+  {
+   "id": "de-w03-a8-s3",
+   "explanation": "draußen = lá fora",
+   "example": {
+    "text": "Ich bin gerne draußen.",
+    "translation": "Gosto de estar ao ar livre."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich bin gerne ___. (Gosto de estar ao ar livre.)",
+   "answers": [
+    "draußen"
+   ]
+  },
+  {
+   "id": "de-w03-a8-s4",
+   "explanation": "fast = quase",
+   "example": {
+    "text": "Ich bin fast fertig.",
+    "translation": "Estou quase pronta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin fast fertig.",
+   "rate": 0.8,
+   "options": [
+    "Estou quase pronta.",
+    "Eu leio frequentemente.",
+    "Estamos livres de perigo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu leio frequentemente.” se diz “Ich lese oft.”.",
+    "“Estamos livres de perigo.” se diz “Wir sind außer Gefahr.”."
+   ]
+  },
+  {
+   "id": "de-w03-a8-s5",
+   "explanation": "oft = muitas vezes",
+   "example": {
+    "text": "Ich lese oft.",
+    "translation": "Eu leio frequentemente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu leio frequentemente.”",
+   "tokens": [
+    "Ich",
+    "lese",
+    "oft"
+   ],
+   "answer": "Ich lese oft"
+  },
+  {
+   "id": "de-w03-a8-s6",
+   "explanation": "außer = exceto",
+   "example": {
+    "text": "Wir sind außer Gefahr.",
+    "translation": "Estamos livres de perigo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir sind ___ Gefahr. (Estamos livres de perigo.)",
+   "answers": [
+    "außer"
+   ]
+  },
+  {
+   "id": "de-w03-a8-s7",
+   "explanation": "wahrscheinlich = provavelmente",
+   "example": {
+    "text": "Er schläft wahrscheinlich gerade.",
+    "translation": "Ele provavelmente está dormindo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er schläft wahrscheinlich gerade.",
+   "rate": 0.8,
+   "options": [
+    "Ele provavelmente está dormindo.",
+    "Nós adoramos café.",
+    "Maria e eu nos tornamos bons amigos."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Nós adoramos café.” se diz “Wir lieben Kaffee.”.",
+    "“Maria e eu nos tornamos bons amigos.” se diz “Mary und ich sind gute Freunde geworden.”."
+   ]
+  },
+  {
+   "id": "de-w03-a8-s8",
+   "explanation": "lieben = amar",
+   "example": {
+    "text": "Wir lieben Kaffee.",
+    "translation": "Nós adoramos café."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós adoramos café.”",
+   "tokens": [
+    "Wir",
+    "lieben",
+    "Kaffee"
+   ],
+   "answer": "Wir lieben Kaffee"
+  },
+  {
+   "id": "de-w03-a8-s9",
+   "explanation": "geworden = tornado",
+   "example": {
+    "text": "Mary und ich sind gute Freunde geworden.",
+    "translation": "Maria e eu nos tornamos bons amigos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mary und ich sind gute Freunde ___. (Maria e eu nos tornamos bons amigos.)",
+   "answers": [
+    "geworden"
+   ]
+  },
+  {
+   "id": "de-w03-a8-s10",
+   "explanation": "alleine = sozinho",
+   "example": {
+    "text": "Ich bin nicht gerne alleine.",
+    "translation": "Não gosto de ficar só."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin nicht gerne alleine.",
+   "rate": 0.8,
+   "options": [
+    "Eu sei o seu nome.",
+    "Não gosto de ficar só.",
+    "Eu estou fazendo café."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu sei o seu nome.” se diz “Ich kenne seinen Namen.”.",
+    "",
+    "“Eu estou fazendo café.” se diz “Ich mache Kaffee.”."
+   ]
+  },
+  {
+   "id": "de-w03-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich kenne seinen Namen.",
+   "answers": [
+    "Ich kenne seinen Namen."
+   ],
+   "explanation": "Eu sei o seu nome.",
+   "lang": "de",
+   "example": {
+    "text": "Ich kenne seinen Namen.",
+    "translation": "Eu sei o seu nome."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w03-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich kenne seinen Namen.\nIch mache Kaffee.\nIch bin gerne draußen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w03-a8-v1",
+   "term": "seinen",
+   "translation": "dele (depois do verbo)",
+   "example": "Ich kenne seinen Namen.",
+   "exampleTranslation": "Eu sei o seu nome."
+  },
+  {
+   "id": "de-w03-a8-v2",
+   "term": "mache",
+   "translation": "(eu) faço",
+   "example": "Ich mache Kaffee.",
+   "exampleTranslation": "Eu estou fazendo café."
+  },
+  {
+   "id": "de-w03-a8-v3",
+   "term": "draußen",
+   "translation": "lá fora",
+   "example": "Ich bin gerne draußen.",
+   "exampleTranslation": "Gosto de estar ao ar livre."
+  },
+  {
+   "id": "de-w03-a8-v4",
+   "term": "fast",
+   "translation": "quase",
+   "example": "Ich bin fast fertig.",
+   "exampleTranslation": "Estou quase pronta."
+  },
+  {
+   "id": "de-w03-a8-v5",
+   "term": "oft",
+   "translation": "muitas vezes",
+   "example": "Ich lese oft.",
+   "exampleTranslation": "Eu leio frequentemente."
+  },
+  {
+   "id": "de-w03-a8-v6",
+   "term": "außer",
+   "translation": "exceto",
+   "example": "Wir sind außer Gefahr.",
+   "exampleTranslation": "Estamos livres de perigo."
+  },
+  {
+   "id": "de-w03-a8-v7",
+   "term": "wahrscheinlich",
+   "translation": "provavelmente",
+   "example": "Er schläft wahrscheinlich gerade.",
+   "exampleTranslation": "Ele provavelmente está dormindo."
+  },
+  {
+   "id": "de-w03-a8-v8",
+   "term": "lieben",
+   "translation": "amar",
+   "example": "Wir lieben Kaffee.",
+   "exampleTranslation": "Nós adoramos café."
+  },
+  {
+   "id": "de-w03-a8-v9",
+   "term": "geworden",
+   "translation": "tornado",
+   "example": "Mary und ich sind gute Freunde geworden.",
+   "exampleTranslation": "Maria e eu nos tornamos bons amigos."
+  },
+  {
+   "id": "de-w03-a8-v10",
+   "term": "alleine",
+   "translation": "sozinho",
+   "example": "Ich bin nicht gerne alleine.",
+   "exampleTranslation": "Não gosto de ficar só."
+  }
+ ],
+ "sources": [
+  "445923",
+  "646879",
+  "8887892",
+  "831",
+  "621821",
+  "368612",
+  "1367837",
+  "4943117",
+  "351712",
+  "826417"
+ ]
+}

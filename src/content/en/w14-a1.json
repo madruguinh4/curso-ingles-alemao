@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "en-w14-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "nervous",
+     "translation": "nervoso"
+    },
+    {
+     "term": "stranger",
+     "translation": "desconhecido"
+    },
+    {
+     "term": "wise",
+     "translation": "sábio"
+    },
+    {
+     "term": "early",
+     "translation": "cedo"
+    },
+    {
+     "term": "notice",
+     "translation": "notar"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -233,25 +262,26 @@
   },
   {
    "id": "en-w14-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “toalha”?",
-   "options": [
-    "morning",
-    "book",
-    "towel"
-   ],
-   "answer": 2,
    "explanation": "towel = toalha",
-   "why": [
-    "“morning” quer dizer “manhã”.",
-    "“book” quer dizer “reservar”.",
-    ""
-   ],
    "example": {
     "text": "Could you change the towels?",
     "translation": "Poderia trocar as toalhas?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "towel",
+   "rate": 0.95,
+   "options": [
+    "manhã",
+    "reservar",
+    "toalha"
+   ],
+   "answer": 2,
+   "why": [
+    "“manhã” se diz “morning”.",
+    "“reservar” se diz “book”.",
+    ""
+   ]
   },
   {
    "id": "en-w14-a1-d",
@@ -323,6 +353,27 @@
    "translation": "manhã",
    "example": "We're leaving tomorrow morning.",
    "exampleTranslation": "Vamos embora amanhã de manhã."
+  },
+  {
+   "id": "en-w14-a1-y1",
+   "term": "towels",
+   "translation": "toalhas",
+   "example": "Could you change the towels?",
+   "exampleTranslation": "Poderia trocar as toalhas?"
+  },
+  {
+   "id": "en-w14-a1-y2",
+   "term": "leaving",
+   "translation": "saindo",
+   "example": "We're leaving tomorrow morning.",
+   "exampleTranslation": "Vamos embora amanhã de manhã."
+  },
+  {
+   "id": "en-w14-a1-y3",
+   "term": "our",
+   "translation": "nosso",
+   "example": "Could you change our room?",
+   "exampleTranslation": "Poderia trocar nosso quarto?"
   },
   {
    "id": "en-w14-a1-x3",

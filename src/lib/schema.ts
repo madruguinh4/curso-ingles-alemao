@@ -39,6 +39,13 @@ export const ExerciseSchema = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('order'), prompt: z.string().min(1), tokens: z.array(z.string().min(1)).min(2), answer: z.string().min(1) }),
   z.object({ ...base, type: z.literal('transform'), prompt: z.string().min(1), instruction: z.string().min(1), answers: z.array(z.string().min(1)).min(1) }),
   z.object({ ...base, type: z.literal('match'), prompt: z.string().min(1), pairs: z.array(z.object({ term: z.string().min(1), translation: z.string().min(1) })).min(2).max(6) }),
+  z
+    .object({ ...base, type: z.literal('listen'), text: z.string().min(1), rate: z.number().min(0.5).max(1.5), options: z.array(z.string().min(1)).min(3), why: z.array(z.string()).optional(), answer: z.number().int().nonnegative() })
+    .refine((e) => e.answer < e.options.length, { path: ['answer'], message: 'answer fora do intervalo de options' }),
+  z.object({
+    ...base, type: z.literal('chat'), speaker: z.string().min(1), line: SampleSchema,
+    options: z.array(z.object({ text: z.string().min(1), translation: z.string().min(1), ok: z.boolean(), reply: SampleSchema, why: z.string().optional() })).length(3),
+  }),
   z.object({ ...base, type: z.literal('dictation'), text: z.string().min(1), answers: z.array(z.string().min(1)).min(1), lang: LanguageSchema }),
   z.object({
     id: z.string().min(1),
@@ -77,7 +84,7 @@ export const RECALL_ID = /-r\d$/
 
 export const LessonSchema = z
   .object({
-    id: z.string().regex(/^(en|de)-w\d{2}-a\d$/),
+    id: z.string().regex(/^(en|de)-w\d{2}-a\d{1,2}$/),
     weekId: z.string().regex(/^(en|de)-w\d{2}$/),
     language: LanguageSchema,
     title: z.string().min(1),
@@ -88,6 +95,8 @@ export const LessonSchema = z
     vocabulary: z.array(VocabItemSchema),
     /** origem da frase real usada no ditado */
     source: z.string().url().optional(),
+    /** frases reais da aula: números no Tatoeba */
+    sources: z.array(z.string()).optional(),
   })
   .superRefine((l, ctx) => {
     if (!l.id.startsWith(l.weekId + '-')) ctx.addIssue({ code: 'custom', path: ['weekId'], message: 'weekId não bate com id' })

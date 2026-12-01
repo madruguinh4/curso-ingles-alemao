@@ -1,0 +1,421 @@
+{
+ "id": "de-w09-a8",
+ "weekId": "de-w09",
+ "language": "de",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Jungen",
+     "translation": "meninos"
+    },
+    {
+     "term": "wem",
+     "translation": "a quem"
+    },
+    {
+     "term": "länger",
+     "translation": "mais longo"
+    },
+    {
+     "term": "hörst",
+     "translation": "(você) ouve"
+    },
+    {
+     "term": "Bitten",
+     "translation": "pedir"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Jungen",
+     "translation": "meninos"
+    },
+    {
+     "term": "wem",
+     "translation": "a quem"
+    },
+    {
+     "term": "länger",
+     "translation": "mais longo"
+    },
+    {
+     "term": "hörst",
+     "translation": "(você) ouve"
+    },
+    {
+     "term": "Bitten",
+     "translation": "pedir"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "süß",
+     "translation": "doce, fofo"
+    },
+    {
+     "term": "Hoffentlich",
+     "translation": "tomara que"
+    },
+    {
+     "term": "sauer",
+     "translation": "azedo, bravo"
+    },
+    {
+     "term": "Schlaf",
+     "translation": "sono"
+    },
+    {
+     "term": "Lust",
+     "translation": "vontade"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "süß",
+     "translation": "doce, fofo"
+    },
+    {
+     "term": "Hoffentlich",
+     "translation": "tomara que"
+    },
+    {
+     "term": "sauer",
+     "translation": "azedo, bravo"
+    },
+    {
+     "term": "Schlaf",
+     "translation": "sono"
+    },
+    {
+     "term": "Lust",
+     "translation": "vontade"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w09-a8-s1",
+   "explanation": "Jungen = meninos",
+   "example": {
+    "text": "Sehen Sie den Jungen?",
+    "translation": "O senhor está vendo o menino?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sehen Sie den Jungen?",
+   "rate": 0.95,
+   "options": [
+    "Com quem você está indo ao cinema?",
+    "Não pude ficar mais.",
+    "O senhor está vendo o menino?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Com quem você está indo ao cinema?” se diz “Mit wem gehst du ins Kino?”.",
+    "“Não pude ficar mais.” se diz “Ich konnte nicht länger bleiben.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w09-a8-s2",
+   "explanation": "wem = a quem",
+   "example": {
+    "text": "Mit wem gehst du ins Kino?",
+    "translation": "Com quem você está indo ao cinema?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Com quem você está indo ao cinema?”",
+   "tokens": [
+    "Mit",
+    "wem",
+    "gehst",
+    "du",
+    "ins",
+    "Kino"
+   ],
+   "answer": "Mit wem gehst du ins Kino"
+  },
+  {
+   "id": "de-w09-a8-s3",
+   "explanation": "länger = mais longo",
+   "example": {
+    "text": "Ich konnte nicht länger bleiben.",
+    "translation": "Não pude ficar mais."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich konnte nicht ___ bleiben. (Não pude ficar mais.)",
+   "answers": [
+    "länger"
+   ]
+  },
+  {
+   "id": "de-w09-a8-s4",
+   "explanation": "hörst = (você) ouve",
+   "example": {
+    "text": "Warum hörst du mir nicht zu?",
+    "translation": "Por que você não me escuta?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Warum hörst du mir nicht zu?",
+   "rate": 0.95,
+   "options": [
+    "Por que você não me escuta?",
+    "Vamos pedir mais tempo.",
+    "Você é tão doce!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Vamos pedir mais tempo.” se diz “Bitten wir um mehr Zeit!”.",
+    "“Você é tão doce!” se diz “Du bist so süß!”."
+   ]
+  },
+  {
+   "id": "de-w09-a8-s5",
+   "explanation": "Bitten = pedir",
+   "example": {
+    "text": "Bitten wir um mehr Zeit!",
+    "translation": "Vamos pedir mais tempo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vamos pedir mais tempo.”",
+   "tokens": [
+    "Bitten",
+    "wir",
+    "um",
+    "mehr",
+    "Zeit"
+   ],
+   "answer": "Bitten wir um mehr Zeit"
+  },
+  {
+   "id": "de-w09-a8-s6",
+   "explanation": "süß = doce, fofo",
+   "example": {
+    "text": "Du bist so süß!",
+    "translation": "Você é tão doce!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du bist so ___! (Você é tão doce!)",
+   "answers": [
+    "süß"
+   ]
+  },
+  {
+   "id": "de-w09-a8-s7",
+   "explanation": "Hoffentlich = tomara que",
+   "example": {
+    "text": "Hoffentlich regnet es heute Abend nicht.",
+    "translation": "Tomara que não chova hoje à noite."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Hoffentlich regnet es heute Abend nicht.",
+   "rate": 0.95,
+   "options": [
+    "Tomara que não chova hoje à noite.",
+    "Por que você está zangada comigo?",
+    "As crianças precisam dormir."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Por que você está zangada comigo?” se diz “Warum bist du sauer auf mich?”.",
+    "“As crianças precisam dormir.” se diz “Kinder brauchen Schlaf.”."
+   ]
+  },
+  {
+   "id": "de-w09-a8-s8",
+   "explanation": "sauer = azedo, bravo",
+   "example": {
+    "text": "Warum bist du sauer auf mich?",
+    "translation": "Por que você está zangada comigo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Por que você está zangada comigo?”",
+   "tokens": [
+    "Warum",
+    "bist",
+    "du",
+    "sauer",
+    "auf",
+    "mich"
+   ],
+   "answer": "Warum bist du sauer auf mich"
+  },
+  {
+   "id": "de-w09-a8-s9",
+   "explanation": "Schlaf = sono",
+   "example": {
+    "text": "Kinder brauchen Schlaf.",
+    "translation": "As crianças precisam dormir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Kinder brauchen ___. (As crianças precisam dormir.)",
+   "answers": [
+    "Schlaf"
+   ]
+  },
+  {
+   "id": "de-w09-a8-s10",
+   "explanation": "Lust = vontade",
+   "example": {
+    "text": "Ich habe Lust, einkaufen zu gehen.",
+    "translation": "Estou a fim de fazer compras."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich habe Lust, einkaufen zu gehen.",
+   "rate": 0.95,
+   "options": [
+    "O senhor está vendo o menino?",
+    "Com quem você está indo ao cinema?",
+    "Estou a fim de fazer compras."
+   ],
+   "answer": 2,
+   "why": [
+    "“O senhor está vendo o menino?” se diz “Sehen Sie den Jungen?”.",
+    "“Com quem você está indo ao cinema?” se diz “Mit wem gehst du ins Kino?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w09-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sehen Sie den Jungen?",
+   "answers": [
+    "Sehen Sie den Jungen?"
+   ],
+   "explanation": "O senhor está vendo o menino?",
+   "lang": "de",
+   "example": {
+    "text": "Sehen Sie den Jungen?",
+    "translation": "O senhor está vendo o menino?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w09-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Sehen Sie den Jungen?\nMit wem gehst du ins Kino?\nIch konnte nicht länger bleiben.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w09-a8-v1",
+   "term": "Jungen",
+   "translation": "meninos",
+   "example": "Sehen Sie den Jungen?",
+   "exampleTranslation": "O senhor está vendo o menino?"
+  },
+  {
+   "id": "de-w09-a8-v2",
+   "term": "wem",
+   "translation": "a quem",
+   "example": "Mit wem gehst du ins Kino?",
+   "exampleTranslation": "Com quem você está indo ao cinema?"
+  },
+  {
+   "id": "de-w09-a8-v3",
+   "term": "länger",
+   "translation": "mais longo",
+   "example": "Ich konnte nicht länger bleiben.",
+   "exampleTranslation": "Não pude ficar mais."
+  },
+  {
+   "id": "de-w09-a8-v4",
+   "term": "hörst",
+   "translation": "(você) ouve",
+   "example": "Warum hörst du mir nicht zu?",
+   "exampleTranslation": "Por que você não me escuta?"
+  },
+  {
+   "id": "de-w09-a8-v5",
+   "term": "Bitten",
+   "translation": "pedir",
+   "example": "Bitten wir um mehr Zeit!",
+   "exampleTranslation": "Vamos pedir mais tempo."
+  },
+  {
+   "id": "de-w09-a8-v6",
+   "term": "süß",
+   "translation": "doce, fofo",
+   "example": "Du bist so süß!",
+   "exampleTranslation": "Você é tão doce!"
+  },
+  {
+   "id": "de-w09-a8-v7",
+   "term": "Hoffentlich",
+   "translation": "tomara que",
+   "example": "Hoffentlich regnet es heute Abend nicht.",
+   "exampleTranslation": "Tomara que não chova hoje à noite."
+  },
+  {
+   "id": "de-w09-a8-v8",
+   "term": "sauer",
+   "translation": "azedo, bravo",
+   "example": "Warum bist du sauer auf mich?",
+   "exampleTranslation": "Por que você está zangada comigo?"
+  },
+  {
+   "id": "de-w09-a8-v9",
+   "term": "Schlaf",
+   "translation": "sono",
+   "example": "Kinder brauchen Schlaf.",
+   "exampleTranslation": "As crianças precisam dormir."
+  },
+  {
+   "id": "de-w09-a8-v10",
+   "term": "Lust",
+   "translation": "vontade",
+   "example": "Ich habe Lust, einkaufen zu gehen.",
+   "exampleTranslation": "Estou a fim de fazer compras."
+  }
+ ],
+ "sources": [
+  "6216298",
+  "6321650",
+  "3012504",
+  "504386",
+  "13269072",
+  "973765",
+  "990435",
+  "786332",
+  "1519962",
+  "2671175"
+ ]
+}

@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w10-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "expect",
+     "translation": "esperar (contar com)"
+    },
+    {
+     "term": "slowly",
+     "translation": "devagar"
+    },
+    {
+     "term": "potato",
+     "translation": "batata"
+    },
+    {
+     "term": "lived",
+     "translation": "morava, morou"
+    },
+    {
+     "term": "ice",
+     "translation": "gelo"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -302,25 +331,26 @@
   },
   {
    "id": "en-w10-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “tempo (clima)”?",
-   "options": [
-    "worse",
-    "small",
-    "weather"
-   ],
-   "answer": 2,
    "explanation": "weather = tempo (clima)",
-   "why": [
-    "“worse” quer dizer “pior”.",
-    "“small” quer dizer “pequeno”.",
-    ""
-   ],
    "example": {
     "text": "The weather is worse today.",
     "translation": "O tempo está pior hoje."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "weather",
+   "rate": 0.95,
+   "options": [
+    "pior",
+    "pequeno",
+    "tempo (clima)"
+   ],
+   "answer": 2,
+   "why": [
+    "“pior” se diz “worse”.",
+    "“pequeno” se diz “small”.",
+    ""
+   ]
   },
   {
    "id": "en-w10-a1-d",
@@ -392,6 +422,83 @@
    "translation": "pior",
    "example": "The weather is worse today.",
    "exampleTranslation": "O tempo está pior hoje."
+  },
+  {
+   "id": "en-w10-a1-y1",
+   "term": "smaller",
+   "translation": "menor",
+   "example": "My flat is smaller than yours.",
+   "exampleTranslation": "Meu apartamento é menor que o seu."
+  },
+  {
+   "id": "en-w10-a1-y2",
+   "term": "than",
+   "translation": "que (comparação)",
+   "example": "My flat is smaller than yours.",
+   "exampleTranslation": "Meu apartamento é menor que o seu."
+  },
+  {
+   "id": "en-w10-a1-y3",
+   "term": "yours",
+   "translation": "o seu, a sua",
+   "example": "My flat is smaller than yours.",
+   "exampleTranslation": "Meu apartamento é menor que o seu."
+  },
+  {
+   "id": "en-w10-a1-y4",
+   "term": "trains",
+   "translation": "trens",
+   "example": "Trains are more expensive than buses.",
+   "exampleTranslation": "Trens são mais caros que ônibus."
+  },
+  {
+   "id": "en-w10-a1-y5",
+   "term": "more",
+   "translation": "mais",
+   "example": "Trains are more expensive than buses.",
+   "exampleTranslation": "Trens são mais caros que ônibus."
+  },
+  {
+   "id": "en-w10-a1-y6",
+   "term": "buses",
+   "translation": "ônibus (plural)",
+   "example": "Trains are more expensive than buses.",
+   "exampleTranslation": "Trens são mais caros que ônibus."
+  },
+  {
+   "id": "en-w10-a1-y7",
+   "term": "cheaper",
+   "translation": "mais barato",
+   "example": "This one is cheaper.",
+   "exampleTranslation": "Este é mais barato."
+  },
+  {
+   "id": "en-w10-a1-y8",
+   "term": "better",
+   "translation": "melhor",
+   "example": "Your idea is better than mine.",
+   "exampleTranslation": "Sua ideia é melhor que a minha."
+  },
+  {
+   "id": "en-w10-a1-y9",
+   "term": "mine",
+   "translation": "o meu, a minha",
+   "example": "Your idea is better than mine.",
+   "exampleTranslation": "Sua ideia é melhor que a minha."
+  },
+  {
+   "id": "en-w10-a1-y10",
+   "term": "today",
+   "translation": "hoje",
+   "example": "The weather is worse today.",
+   "exampleTranslation": "O tempo está pior hoje."
+  },
+  {
+   "id": "en-w10-a1-y11",
+   "term": "other",
+   "translation": "outro",
+   "example": "Is the other one better?",
+   "exampleTranslation": "O outro é melhor?"
   },
   {
    "id": "en-w10-a1-x2",

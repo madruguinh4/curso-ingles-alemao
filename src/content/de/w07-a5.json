@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w07-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "kommen",
+     "translation": "vir"
+    },
+    {
+     "term": "die Zeit",
+     "translation": "tempo"
+    },
+    {
+     "term": "Einladung",
+     "translation": "convite"
+    },
+    {
+     "term": "hier",
+     "translation": "aqui"
+    },
+    {
+     "term": "der Reis",
+     "translation": "arroz"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -220,25 +249,26 @@
   },
   {
    "id": "de-w07-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “você deveria”?",
-   "options": [
-    "mir",
-    "kalt",
-    "du solltest"
-   ],
-   "answer": 2,
    "explanation": "du solltest = você deveria",
-   "why": [
-    "“mir” quer dizer “me, para mim”.",
-    "“kalt” quer dizer “frio”.",
-    ""
-   ],
    "example": {
     "text": "Du solltest zum Arzt gehen.",
     "translation": "Você deveria ir ao médico."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "du solltest",
+   "rate": 0.8,
+   "options": [
+    "me, para mim",
+    "frio",
+    "você deveria"
+   ],
+   "answer": 2,
+   "why": [
+    "“me, para mim” se diz “mir”.",
+    "“frio” se diz “kalt”.",
+    ""
+   ]
   },
   {
    "id": "de-w07-a5-d",
@@ -334,6 +364,34 @@
    "translation": "ajudar",
    "example": "Können Sie mir helfen?",
    "exampleTranslation": "O senhor pode me ajudar?"
+  },
+  {
+   "id": "de-w07-a5-y1",
+   "term": "tut",
+   "translation": "faz",
+   "example": "Mein Rücken tut weh.",
+   "exampleTranslation": "Minhas costas doem."
+  },
+  {
+   "id": "de-w07-a5-y2",
+   "term": "weh",
+   "translation": "(tut weh) dói",
+   "example": "Mein Rücken tut weh.",
+   "exampleTranslation": "Minhas costas doem."
+  },
+  {
+   "id": "de-w07-a5-y3",
+   "term": "zum",
+   "translation": "ao, para o",
+   "example": "Du solltest zum Arzt gehen.",
+   "exampleTranslation": "Você deveria ir ao médico."
+  },
+  {
+   "id": "de-w07-a5-y4",
+   "term": "los",
+   "translation": "(was ist los) o que houve",
+   "example": "Was ist los?",
+   "exampleTranslation": "O que houve?"
   }
  ]
 }

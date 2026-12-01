@@ -1,0 +1,550 @@
+{
+ "id": "en-w04-a7",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "vacation",
+     "translation": "férias"
+    },
+    {
+     "term": "moment",
+     "translation": "momento"
+    },
+    {
+     "term": "own",
+     "translation": "próprio"
+    },
+    {
+     "term": "carry",
+     "translation": "carregar"
+    },
+    {
+     "term": "page",
+     "translation": "página"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "vacation",
+     "translation": "férias"
+    },
+    {
+     "term": "moment",
+     "translation": "momento"
+    },
+    {
+     "term": "own",
+     "translation": "próprio"
+    },
+    {
+     "term": "carry",
+     "translation": "carregar"
+    },
+    {
+     "term": "page",
+     "translation": "página"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "side",
+     "translation": "lado"
+    },
+    {
+     "term": "eye",
+     "translation": "olho"
+    },
+    {
+     "term": "shopping",
+     "translation": "compras"
+    },
+    {
+     "term": "word",
+     "translation": "palavra"
+    },
+    {
+     "term": "exercise",
+     "translation": "exercício"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "side",
+     "translation": "lado"
+    },
+    {
+     "term": "eye",
+     "translation": "olho"
+    },
+    {
+     "term": "shopping",
+     "translation": "compras"
+    },
+    {
+     "term": "word",
+     "translation": "palavra"
+    },
+    {
+     "term": "exercise",
+     "translation": "exercício"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wakes",
+     "translation": "(wakes up) acorda"
+    },
+    {
+     "term": "up",
+     "translation": "para cima"
+    },
+    {
+     "term": "drinks",
+     "translation": "bebe"
+    },
+    {
+     "term": "sleeps",
+     "translation": "dorme"
+    },
+    {
+     "term": "cooks",
+     "translation": "cozinha (verbo)"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wakes",
+     "translation": "(wakes up) acorda"
+    },
+    {
+     "term": "up",
+     "translation": "para cima"
+    },
+    {
+     "term": "drinks",
+     "translation": "bebe"
+    },
+    {
+     "term": "sleeps",
+     "translation": "dorme"
+    },
+    {
+     "term": "cooks",
+     "translation": "cozinha (verbo)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w04-a7-s1",
+   "explanation": "vacation = férias",
+   "example": {
+    "text": "Are you on vacation here?",
+    "translation": "Está passando férias aqui?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Are you on vacation here?",
+   "rate": 0.8,
+   "options": [
+    "Está passando férias aqui?",
+    "Espere um momento, por favor.",
+    "Estou sozinha aqui."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Espere um momento, por favor.” se diz “Hold on a moment, please.”.",
+    "“Estou sozinha aqui.” se diz “I'm here on my own.”."
+   ]
+  },
+  {
+   "id": "en-w04-a7-s2",
+   "explanation": "moment = momento",
+   "example": {
+    "text": "Hold on a moment, please.",
+    "translation": "Espere um momento, por favor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Espere um momento, por favor.”",
+   "tokens": [
+    "Hold",
+    "on",
+    "a",
+    "moment",
+    "please"
+   ],
+   "answer": "Hold on a moment please"
+  },
+  {
+   "id": "en-w04-a7-s3",
+   "explanation": "own = próprio",
+   "example": {
+    "text": "I'm here on my own.",
+    "translation": "Estou sozinha aqui."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm here on my ___. (Estou sozinha aqui.)",
+   "answers": [
+    "own"
+   ]
+  },
+  {
+   "id": "en-w04-a7-s4",
+   "explanation": "carry = carregar",
+   "example": {
+    "text": "Let me carry it.",
+    "translation": "Deixe-me levá-lo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Let me carry it.",
+   "rate": 0.8,
+   "options": [
+    "Deixe-me levá-lo.",
+    "Em que página você está?",
+    "Eu durmo de lado."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Em que página você está?” se diz “What page are you on?”.",
+    "“Eu durmo de lado.” se diz “I sleep on my side.”."
+   ]
+  },
+  {
+   "id": "en-w04-a7-s5",
+   "explanation": "page = página",
+   "example": {
+    "text": "What page are you on?",
+    "translation": "Em que página você está?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Em que página você está?”",
+   "tokens": [
+    "What",
+    "page",
+    "are",
+    "you",
+    "on"
+   ],
+   "answer": "What page are you on"
+  },
+  {
+   "id": "en-w04-a7-s6",
+   "explanation": "side = lado",
+   "example": {
+    "text": "I sleep on my side.",
+    "translation": "Eu durmo de lado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I sleep on my ___. (Eu durmo de lado.)",
+   "answers": [
+    "side"
+   ]
+  },
+  {
+   "id": "en-w04-a7-s7",
+   "explanation": "eye = olho",
+   "example": {
+    "text": "I have something in my eye.",
+    "translation": "Tem alguma coisa no meu olho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have something in my eye.",
+   "rate": 0.8,
+   "options": [
+    "Tem alguma coisa no meu olho.",
+    "Eles vão fazer compras.",
+    "O que significa esta palavra?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eles vão fazer compras.” se diz “They go shopping.”.",
+    "“O que significa esta palavra?” se diz “What does this word mean?”."
+   ]
+  },
+  {
+   "id": "en-w04-a7-s8",
+   "explanation": "shopping = compras",
+   "example": {
+    "text": "They go shopping.",
+    "translation": "Eles vão fazer compras."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles vão fazer compras.”",
+   "tokens": [
+    "They",
+    "go",
+    "shopping"
+   ],
+   "answer": "They go shopping"
+  },
+  {
+   "id": "en-w04-a7-s9",
+   "explanation": "word = palavra",
+   "example": {
+    "text": "What does this word mean?",
+    "translation": "O que significa esta palavra?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What does this ___ mean? (O que significa esta palavra?)",
+   "answers": [
+    "word"
+   ]
+  },
+  {
+   "id": "en-w04-a7-s10",
+   "explanation": "exercise = exercício",
+   "example": {
+    "text": "Tom doesn't like to exercise.",
+    "translation": "Tom não gosta de fazer exercícios físicos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom doesn't like to exercise.",
+   "rate": 0.8,
+   "options": [
+    "Está passando férias aqui?",
+    "Tom não gosta de fazer exercícios físicos.",
+    "Espere um momento, por favor."
+   ],
+   "answer": 1,
+   "why": [
+    "“Está passando férias aqui?” se diz “Are you on vacation here?”.",
+    "",
+    "“Espere um momento, por favor.” se diz “Hold on a moment, please.”."
+   ]
+  },
+  {
+   "id": "en-w04-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Are you on vacation here?",
+   "answers": [
+    "Are you on vacation here?"
+   ],
+   "explanation": "Está passando férias aqui?",
+   "lang": "en",
+   "example": {
+    "text": "Are you on vacation here?",
+    "translation": "Está passando férias aqui?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Ana's day",
+   "sentences": [
+    {
+     "text": "Ana wakes up at six.",
+     "translation": "Ana acorda às seis."
+    },
+    {
+     "text": "She has breakfast at seven and goes to work by bus.",
+     "translation": "Ela toma café da manhã às sete e vai para o trabalho de ônibus."
+    },
+    {
+     "text": "She always drinks coffee at work.",
+     "translation": "Ela sempre toma café no trabalho."
+    },
+    {
+     "text": "On Sundays she sleeps and cooks.",
+     "translation": "Aos domingos ela dorme e cozinha."
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como Ana vai para o trabalho?",
+   "options": [
+    "A pé",
+    "De carro",
+    "De ônibus"
+   ],
+   "answer": 2,
+   "explanation": "De ônibus.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "She has breakfast at seven and goes to work by bus.",
+    "translation": "Ela toma café da manhã às sete e vai para o trabalho de ônibus."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w04-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Are you on vacation here?\nHold on a moment, please.\nI'm here on my own.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w04-a7-v1",
+   "term": "vacation",
+   "translation": "férias",
+   "example": "Are you on vacation here?",
+   "exampleTranslation": "Está passando férias aqui?"
+  },
+  {
+   "id": "en-w04-a7-v2",
+   "term": "moment",
+   "translation": "momento",
+   "example": "Hold on a moment, please.",
+   "exampleTranslation": "Espere um momento, por favor."
+  },
+  {
+   "id": "en-w04-a7-v3",
+   "term": "own",
+   "translation": "próprio",
+   "example": "I'm here on my own.",
+   "exampleTranslation": "Estou sozinha aqui."
+  },
+  {
+   "id": "en-w04-a7-v4",
+   "term": "carry",
+   "translation": "carregar",
+   "example": "Let me carry it.",
+   "exampleTranslation": "Deixe-me levá-lo."
+  },
+  {
+   "id": "en-w04-a7-v5",
+   "term": "page",
+   "translation": "página",
+   "example": "What page are you on?",
+   "exampleTranslation": "Em que página você está?"
+  },
+  {
+   "id": "en-w04-a7-v6",
+   "term": "side",
+   "translation": "lado",
+   "example": "I sleep on my side.",
+   "exampleTranslation": "Eu durmo de lado."
+  },
+  {
+   "id": "en-w04-a7-v7",
+   "term": "eye",
+   "translation": "olho",
+   "example": "I have something in my eye.",
+   "exampleTranslation": "Tem alguma coisa no meu olho."
+  },
+  {
+   "id": "en-w04-a7-v8",
+   "term": "shopping",
+   "translation": "compras",
+   "example": "They go shopping.",
+   "exampleTranslation": "Eles vão fazer compras."
+  },
+  {
+   "id": "en-w04-a7-v9",
+   "term": "word",
+   "translation": "palavra",
+   "example": "What does this word mean?",
+   "exampleTranslation": "O que significa esta palavra?"
+  },
+  {
+   "id": "en-w04-a7-v10",
+   "term": "exercise",
+   "translation": "exercício",
+   "example": "Tom doesn't like to exercise.",
+   "exampleTranslation": "Tom não gosta de fazer exercícios físicos."
+  },
+  {
+   "id": "en-w04-a7-x1",
+   "term": "wakes",
+   "translation": "(wakes up) acorda",
+   "example": "Ana wakes up at six.",
+   "exampleTranslation": "Ana acorda às seis."
+  },
+  {
+   "id": "en-w04-a7-x2",
+   "term": "up",
+   "translation": "para cima",
+   "example": "Ana wakes up at six.",
+   "exampleTranslation": "Ana acorda às seis."
+  },
+  {
+   "id": "en-w04-a7-x3",
+   "term": "drinks",
+   "translation": "bebe",
+   "example": "She always drinks coffee at work.",
+   "exampleTranslation": "Ela sempre toma café no trabalho."
+  },
+  {
+   "id": "en-w04-a7-x4",
+   "term": "sleeps",
+   "translation": "dorme",
+   "example": "On Sundays she sleeps and cooks.",
+   "exampleTranslation": "Aos domingos ela dorme e cozinha."
+  },
+  {
+   "id": "en-w04-a7-x5",
+   "term": "cooks",
+   "translation": "cozinha (verbo)",
+   "example": "On Sundays she sleeps and cooks.",
+   "exampleTranslation": "Aos domingos ela dorme e cozinha."
+  }
+ ],
+ "sources": [
+  "11484877",
+  "40045",
+  "2548716",
+  "1553416",
+  "2270135",
+  "25666",
+  "436687",
+  "564720",
+  "48085",
+  "4568490"
+ ]
+}

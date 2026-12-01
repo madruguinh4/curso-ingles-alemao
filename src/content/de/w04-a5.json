@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w04-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "frühstücken",
+     "translation": "tomar café da manhã"
+    },
+    {
+     "term": "gehen",
+     "translation": "ir (a pé)"
+    },
+    {
+     "term": "Wein",
+     "translation": "vinho"
+    },
+    {
+     "term": "keinen",
+     "translation": "nenhum (palavra der)"
+    },
+    {
+     "term": "sind",
+     "translation": "são, somos"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -277,25 +306,26 @@
   },
   {
    "id": "de-w04-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “às vezes”?",
-   "options": [
-    "kochen",
-    "manchmal",
-    "jeden Tag"
-   ],
-   "answer": 1,
    "explanation": "manchmal = às vezes",
-   "why": [
-    "“kochen” quer dizer “cozinhar”.",
-    "",
-    "“jeden Tag” quer dizer “todo dia”."
-   ],
    "example": {
     "text": "Wir kochen manchmal zusammen.",
     "translation": "Às vezes cozinhamos juntos."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "manchmal",
+   "rate": 0.8,
+   "options": [
+    "cozinhar",
+    "às vezes",
+    "todo dia"
+   ],
+   "answer": 1,
+   "why": [
+    "“cozinhar” se diz “kochen”.",
+    "",
+    "“todo dia” se diz “jeden Tag”."
+   ]
   },
   {
    "id": "de-w04-a5-d",
@@ -391,6 +421,62 @@
    "noun": true,
    "article": "der",
    "plural": "die Sonntage"
+  },
+  {
+   "id": "de-w04-a5-y1",
+   "term": "isst",
+   "translation": "(ele) come",
+   "example": "Sie isst nie Fleisch.",
+   "exampleTranslation": "Ela nunca come carne."
+  },
+  {
+   "id": "de-w04-a5-y2",
+   "term": "zusammen",
+   "translation": "juntos",
+   "example": "Wir kochen manchmal zusammen.",
+   "exampleTranslation": "Às vezes cozinhamos juntos."
+  },
+  {
+   "id": "de-w04-a5-y3",
+   "term": "am",
+   "translation": "no (dia)",
+   "example": "Am Sonntag spiele ich Fußball.",
+   "exampleTranslation": "No domingo eu jogo futebol."
+  },
+  {
+   "id": "de-w04-a5-y4",
+   "term": "spiele",
+   "translation": "(eu) jogo",
+   "example": "Am Sonntag spiele ich Fußball.",
+   "exampleTranslation": "No domingo eu jogo futebol."
+  },
+  {
+   "id": "de-w04-a5-y5",
+   "term": "Fußball",
+   "translation": "futebol",
+   "example": "Am Sonntag spiele ich Fußball.",
+   "exampleTranslation": "No domingo eu jogo futebol."
+  },
+  {
+   "id": "de-w04-a5-y6",
+   "term": "kochst",
+   "translation": "(você) cozinha",
+   "example": "Kochst du jeden Tag?",
+   "exampleTranslation": "Você cozinha todo dia?"
+  },
+  {
+   "id": "de-w04-a5-y7",
+   "term": "koche",
+   "translation": "(eu) cozinho",
+   "example": "Nein, ich koche nie!",
+   "exampleTranslation": "Não, eu nunca cozinho!"
+  },
+  {
+   "id": "de-w04-a5-y8",
+   "term": "kann",
+   "translation": "(eu, ele) pode",
+   "example": "Kann ich am Sonntag kommen?",
+   "exampleTranslation": "Posso ir no domingo?"
   }
  ]
 }

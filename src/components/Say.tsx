@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { speak, voiceFor } from '../lib/tts'
+import { canHear, speak } from '../lib/tts'
 import type { Language } from '../lib/types'
 import { LANGUAGE_NAMES } from '../lib/types'
 
@@ -8,7 +8,7 @@ export function useVoice(lang: Language): boolean | null {
   const [has, setHas] = useState<boolean | null>(null)
   useEffect(() => {
     let alive = true
-    voiceFor(lang).then((v) => alive && setHas(!!v))
+    canHear(lang).then((v) => alive && setHas(v))
     return () => { alive = false }
   }, [lang])
   return has

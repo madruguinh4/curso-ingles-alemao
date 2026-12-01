@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "de-w18-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Dorf",
+     "translation": "vilarejo"
+    },
+    {
+     "term": "nett",
+     "translation": "legal, simpático"
+    },
+    {
+     "term": "Bäume",
+     "translation": "árvores"
+    },
+    {
+     "term": "jedes",
+     "translation": "cada"
+    },
+    {
+     "term": "Traktor",
+     "translation": "trator"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -207,25 +236,26 @@
   },
   {
    "id": "de-w18-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “previsão do tempo”?",
-   "options": [
-    "der Wetterbericht",
-    "schlafen",
-    "gesagt"
-   ],
-   "answer": 0,
    "explanation": "der Wetterbericht = previsão do tempo",
-   "why": [
-    "",
-    "“schlafen” quer dizer “dormir”.",
-    "“gesagt” quer dizer “dito”."
-   ],
    "example": {
     "text": "Laut Wetterbericht regnet es morgen.",
     "translation": "Segundo a previsão, chove amanhã."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "der Wetterbericht",
+   "rate": 1.05,
+   "options": [
+    "previsão do tempo",
+    "dormir",
+    "dito"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“dormir” se diz “schlafen”.",
+    "“dito” se diz “gesagt”."
+   ]
   },
   {
    "id": "de-w18-a5-d",
@@ -298,6 +328,13 @@
    "id": "de-w18-a5-v6",
    "term": "schlafen",
    "translation": "dormir",
+   "example": "Der Arzt hat gesagt, ich soll mehr schlafen.",
+   "exampleTranslation": "O médico disse para eu dormir mais."
+  },
+  {
+   "id": "de-w18-a5-y1",
+   "term": "soll",
+   "translation": "(eu, ele) deve",
    "example": "Der Arzt hat gesagt, ich soll mehr schlafen.",
    "exampleTranslation": "O médico disse para eu dormir mais."
   },

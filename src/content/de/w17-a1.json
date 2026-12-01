@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w17-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "erreicht",
+     "translation": "alcançado"
+    },
+    {
+     "term": "berühmt",
+     "translation": "famoso"
+    },
+    {
+     "term": "hättest",
+     "translation": "(você) teria"
+    },
+    {
+     "term": "Unser",
+     "translation": "nosso"
+    },
+    {
+     "term": "hässlich",
+     "translation": "feio"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -278,25 +307,26 @@
   },
   {
    "id": "de-w17-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “entregar”?",
-   "options": [
-    "liefern",
-    "geschrieben",
-    "gesprochen"
-   ],
-   "answer": 0,
    "explanation": "liefern = entregar",
-   "why": [
-    "",
-    "“geschrieben” quer dizer “escrito”.",
-    "“gesprochen” quer dizer “falado”."
-   ],
    "example": {
     "text": "Das Paket wird morgen geliefert.",
     "translation": "O pacote será entregue amanhã."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "liefern",
+   "rate": 1.05,
+   "options": [
+    "entregar",
+    "escrito",
+    "falado"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“escrito” se diz “geschrieben”.",
+    "“falado” se diz “gesprochen”."
+   ]
   },
   {
    "id": "de-w17-a1-d",
@@ -371,6 +401,27 @@
    "translation": "escrito",
    "example": "Wie wird das geschrieben?",
    "exampleTranslation": "Como se escreve isso?"
+  },
+  {
+   "id": "de-w17-a1-y1",
+   "term": "gebaut",
+   "translation": "construído",
+   "example": "Die Autos werden in Wolfsburg gebaut.",
+   "exampleTranslation": "Os carros são feitos em Wolfsburg."
+  },
+  {
+   "id": "de-w17-a1-y2",
+   "term": "geliefert",
+   "translation": "entregue",
+   "example": "Das Paket wird morgen geliefert.",
+   "exampleTranslation": "O pacote será entregue amanhã."
+  },
+  {
+   "id": "de-w17-a1-y3",
+   "term": "Schweiz",
+   "translation": "Suíça",
+   "example": "In der Schweiz.",
+   "exampleTranslation": "Na Suíça."
   },
   {
    "id": "de-w17-a1-x2",

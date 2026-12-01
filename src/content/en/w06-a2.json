@@ -149,15 +149,22 @@
   },
   {
    "id": "en-w06-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "My bag is in the kitchen.",
-    "My bag is on the kitchen."
-   ],
-   "answer": 0,
    "explanation": "In = dentro.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "My bag is in the kitchen.",
+   "rate": 0.8,
+   "options": [
+    "Eu moro em um apartamento pequeno.",
+    "Há dois quartos.",
+    "Minha bolsa está na cozinha."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu moro em um apartamento pequeno.” se diz “I live in a small flat.”.",
+    "“Há dois quartos.” se diz “There are two bedrooms.”.",
+    ""
+   ],
    "example": {
     "text": "My bag is in the kitchen.",
     "translation": "Minha bolsa está na cozinha."
@@ -206,6 +213,25 @@
    "prompt": "My bag is ___ the kitchen. (Minha bolsa está na cozinha.)",
    "answers": [
     "in"
+   ],
+   "explanation": "In = dentro.",
+   "example": {
+    "text": "My bag is in the kitchen.",
+    "translation": "Minha bolsa está na cozinha."
+   },
+   "more": {
+    "text": "I live in a small flat.",
+    "translation": "Eu moro em um apartamento pequeno."
+   }
+  },
+  {
+   "id": "en-w06-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "My bag is on the kitchen.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "My bag is in the kitchen."
    ],
    "explanation": "In = dentro.",
    "example": {

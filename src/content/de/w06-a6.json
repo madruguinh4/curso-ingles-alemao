@@ -62,14 +62,17 @@
   },
   {
    "id": "de-w06-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Wann abfährt der Zug?",
-    "Wann fährt der Zug ab?"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quando o trem parte?”",
+   "tokens": [
+    "Wann",
+    "fährt",
+    "der",
+    "Zug",
+    "ab"
    ],
-   "answer": 1,
+   "answer": "Wann fährt der Zug ab",
    "explanation": "Abfahren se separa: ab vai para o fim.",
    "example": {
     "text": "Wann fährt der Zug ab?",
@@ -140,16 +143,17 @@
   },
   {
    "id": "de-w06-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Wir müssen umsteigen.”?",
+   "explanation": "Müssen = ter que. A ação vai para o fim.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir müssen umsteigen.",
+   "rate": 0.8,
    "options": [
     "Uma passagem para Berlim, por favor.",
     "Temos que fazer baldeação.",
     "Quando o trem parte?"
    ],
    "answer": 1,
-   "explanation": "Müssen = ter que. A ação vai para o fim.",
    "why": [
     "“Uma passagem para Berlim, por favor.” se diz “Eine Fahrkarte nach Berlin, bitte.”.",
     "",
@@ -203,11 +207,11 @@
    }
   },
   {
-   "id": "de-w06-a6-t",
+   "id": "de-w06-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Quando o trem parte?",
-   "instruction": "Escreva em alemão. Use: ab",
+   "prompt": "Wann abfährt der Zug?",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Wann fährt der Zug ab?"
    ],
@@ -215,6 +219,25 @@
    "example": {
     "text": "Wann fährt der Zug ab?",
     "translation": "Quando o trem parte?"
+   }
+  },
+  {
+   "id": "de-w06-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "O trem sai da plataforma dois.",
+   "instruction": "Escreva em alemão. Use: Gleis",
+   "answers": [
+    "Der Zug fährt von Gleis zwei."
+   ],
+   "explanation": "Gleis = plataforma, trilho.",
+   "example": {
+    "text": "Der Zug fährt von Gleis zwei.",
+    "translation": "O trem sai da plataforma dois."
+   },
+   "more": {
+    "text": "Um zehn Uhr, Gleis zwei.",
+    "translation": "Às dez horas, plataforma dois."
    }
   },
   {

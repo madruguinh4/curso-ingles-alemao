@@ -68,14 +68,20 @@
   },
   {
    "id": "en-w16-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "If I were rich",
-    "If I would be rich"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Se eu fosse rico, compraria um barco.”",
+   "tokens": [
+    "If",
+    "I",
+    "were",
+    "rich",
+    "I'd",
+    "buy",
+    "a",
+    "boat"
    ],
-   "answer": 0,
+   "answer": "If I were rich I'd buy a boat",
    "explanation": "Se eu fosse = if I were.",
    "example": {
     "text": "If I were rich, I'd buy a boat.",
@@ -150,16 +156,17 @@
   },
   {
    "id": "en-w16-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “She'd be happier if she lived here.”?",
+   "explanation": "She'd = she would.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "She'd be happier if she lived here.",
+   "rate": 1.05,
    "options": [
     "Se eu tivesse tempo, viajaria mais.",
     "Ela seria mais feliz se morasse aqui.",
     "Se eu fosse rico, compraria um barco."
    ],
    "answer": 1,
-   "explanation": "She'd = she would.",
    "why": [
     "“Se eu tivesse tempo, viajaria mais.” se diz “If I had time, I'd travel more.”.",
     "",
@@ -225,12 +232,13 @@
    }
   },
   {
-   "id": "en-w16-a2-t",
+   "id": "en-w16-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Se eu fosse rico, compraria um barco.",
-   "instruction": "Escreva em inglês. Use: were",
+   "prompt": "If I would be rich",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "If I were rich",
     "If I were rich, I'd buy a boat.",
     "If I were rich, I would buy a boat."
    ],
@@ -242,6 +250,25 @@
    "more": {
     "text": "If I were you, I'd wait.",
     "translation": "Se eu fosse você, esperaria."
+   }
+  },
+  {
+   "id": "en-w16-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "O que você faria se ganhasse?",
+   "instruction": "Escreva em inglês. Use: won",
+   "answers": [
+    "What would you do if you won?"
+   ],
+   "explanation": "Pergunta: what would you do if…",
+   "example": {
+    "text": "What would you do if you won?",
+    "translation": "O que você faria se ganhasse?"
+   },
+   "more": {
+    "text": "What would you do if you won a lot of money?",
+    "translation": "O que você faria se ganhasse muito dinheiro?"
    }
   },
   {

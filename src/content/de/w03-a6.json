@@ -67,14 +67,16 @@
   },
   {
    "id": "de-w03-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Ich mag trinken Tee.",
-    "Ich trinke gern Tee."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu gosto de beber chá.”",
+   "tokens": [
+    "Ich",
+    "trinke",
+    "gern",
+    "Tee"
    ],
-   "answer": 1,
+   "answer": "Ich trinke gern Tee",
    "explanation": "Ação de que gosto: verbo + gern.",
    "example": {
     "text": "Ich trinke gern Tee.",
@@ -145,16 +147,17 @@
   },
   {
    "id": "de-w03-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Sie liest gern Bücher.”?",
+   "explanation": "Lesen muda: sie liest.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie liest gern Bücher.",
+   "rate": 0.8,
    "options": [
     "Eu gosto de música.",
     "Eu gosto de beber chá.",
     "Ela gosta de ler livros."
    ],
    "answer": 2,
-   "explanation": "Lesen muda: sie liest.",
    "why": [
     "“Eu gosto de música.” se diz “Ich mag Musik.”.",
     "“Eu gosto de beber chá.” se diz “Ich trinke gern Tee.”.",
@@ -212,11 +215,11 @@
    }
   },
   {
-   "id": "de-w03-a6-t",
+   "id": "de-w03-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Eu gosto de beber chá.",
-   "instruction": "Escreva em alemão. Use: gern",
+   "prompt": "Ich mag trinken Tee.",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Ich trinke gern Tee."
    ],
@@ -228,6 +231,21 @@
    "more": {
     "text": "Sie liest gern Bücher.",
     "translation": "Ela gosta de ler livros."
+   }
+  },
+  {
+   "id": "de-w03-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Você gosta de cachorros?",
+   "instruction": "Escreva em alemão. Use: Hunde",
+   "answers": [
+    "Magst du Hunde?"
+   ],
+   "explanation": "Hund no plural = Hunde.",
+   "example": {
+    "text": "Magst du Hunde?",
+    "translation": "Você gosta de cachorros?"
    }
   },
   {

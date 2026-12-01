@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w04-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bus",
+     "translation": "ônibus"
+    },
+    {
+     "term": "sleep",
+     "translation": "dormir"
+    },
+    {
+     "term": "movie",
+     "translation": "filme"
+    },
+    {
+     "term": "but",
+     "translation": "mas"
+    },
+    {
+     "term": "school",
+     "translation": "escola"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -277,25 +306,26 @@
   },
   {
    "id": "en-w04-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “carne”?",
-   "options": [
-    "sometimes",
-    "meat",
-    "every day"
-   ],
-   "answer": 1,
    "explanation": "meat = carne",
-   "why": [
-    "“sometimes” quer dizer “às vezes”.",
-    "",
-    "“every day” quer dizer “todo dia”."
-   ],
    "example": {
     "text": "She never eats meat.",
     "translation": "Ela nunca come carne."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "meat",
+   "rate": 0.8,
+   "options": [
+    "às vezes",
+    "carne",
+    "todo dia"
+   ],
+   "answer": 1,
+   "why": [
+    "“às vezes” se diz “sometimes”.",
+    "",
+    "“todo dia” se diz “every day”."
+   ]
   },
   {
    "id": "en-w04-a5-d",
@@ -381,6 +411,62 @@
    "translation": "domingo",
    "example": "I play football on Sundays.",
    "exampleTranslation": "Eu jogo futebol aos domingos."
+  },
+  {
+   "id": "en-w04-a5-y1",
+   "term": "eats",
+   "translation": "come",
+   "example": "She never eats meat.",
+   "exampleTranslation": "Ela nunca come carne."
+  },
+  {
+   "id": "en-w04-a5-y2",
+   "term": "cook",
+   "translation": "cozinhar",
+   "example": "We sometimes cook together.",
+   "exampleTranslation": "Às vezes cozinhamos juntos."
+  },
+  {
+   "id": "en-w04-a5-y3",
+   "term": "together",
+   "translation": "juntos",
+   "example": "We sometimes cook together.",
+   "exampleTranslation": "Às vezes cozinhamos juntos."
+  },
+  {
+   "id": "en-w04-a5-y4",
+   "term": "play",
+   "translation": "jogar, brincar",
+   "example": "I play football on Sundays.",
+   "exampleTranslation": "Eu jogo futebol aos domingos."
+  },
+  {
+   "id": "en-w04-a5-y5",
+   "term": "football",
+   "translation": "futebol",
+   "example": "I play football on Sundays.",
+   "exampleTranslation": "Eu jogo futebol aos domingos."
+  },
+  {
+   "id": "en-w04-a5-y6",
+   "term": "on",
+   "translation": "em, sobre",
+   "example": "I play football on Sundays.",
+   "exampleTranslation": "Eu jogo futebol aos domingos."
+  },
+  {
+   "id": "en-w04-a5-y7",
+   "term": "Sundays",
+   "translation": "domingos",
+   "example": "I play football on Sundays.",
+   "exampleTranslation": "Eu jogo futebol aos domingos."
+  },
+  {
+   "id": "en-w04-a5-y8",
+   "term": "come",
+   "translation": "vir",
+   "example": "Can I come on Sunday?",
+   "exampleTranslation": "Posso ir no domingo?"
   }
  ]
 }

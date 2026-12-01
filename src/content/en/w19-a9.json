@@ -1,0 +1,419 @@
+{
+ "id": "en-w19-a9",
+ "weekId": "en-w19",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "luggage",
+     "translation": "bagagem"
+    },
+    {
+     "term": "ashamed",
+     "translation": "envergonhado"
+    },
+    {
+     "term": "immediately",
+     "translation": "imediatamente"
+    },
+    {
+     "term": "deny",
+     "translation": "negar"
+    },
+    {
+     "term": "serious",
+     "translation": "sério"
+    }
+   ]
+  },
+  {
+   "id": "en-w19-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "luggage",
+     "translation": "bagagem"
+    },
+    {
+     "term": "ashamed",
+     "translation": "envergonhado"
+    },
+    {
+     "term": "immediately",
+     "translation": "imediatamente"
+    },
+    {
+     "term": "deny",
+     "translation": "negar"
+    },
+    {
+     "term": "serious",
+     "translation": "sério"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "near",
+     "translation": "perto"
+    },
+    {
+     "term": "duty",
+     "translation": "dever"
+    },
+    {
+     "term": "absolutely",
+     "translation": "absolutamente"
+    },
+    {
+     "term": "rare",
+     "translation": "raro"
+    },
+    {
+     "term": "confusion",
+     "translation": "confusão"
+    }
+   ]
+  },
+  {
+   "id": "en-w19-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "near",
+     "translation": "perto"
+    },
+    {
+     "term": "duty",
+     "translation": "dever"
+    },
+    {
+     "term": "absolutely",
+     "translation": "absolutamente"
+    },
+    {
+     "term": "rare",
+     "translation": "raro"
+    },
+    {
+     "term": "confusion",
+     "translation": "confusão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w19-a9-s1",
+   "explanation": "luggage = bagagem",
+   "example": {
+    "text": "Please look after my luggage.",
+    "translation": "Por favor tome conta da minha bagagem."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Please look after my luggage.",
+   "rate": 1.05,
+   "options": [
+    "Por favor tome conta da minha bagagem.",
+    "Eu estou com vergonha de mim mesmo.",
+    "Pensei em você imediatamente!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu estou com vergonha de mim mesmo.” se diz “I am ashamed of myself.”.",
+    "“Pensei em você imediatamente!” se diz “I immediately thought of you!”."
+   ]
+  },
+  {
+   "id": "en-w19-a9-s2",
+   "explanation": "ashamed = envergonhado",
+   "example": {
+    "text": "I am ashamed of myself.",
+    "translation": "Eu estou com vergonha de mim mesmo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu estou com vergonha de mim mesmo.”",
+   "tokens": [
+    "I",
+    "am",
+    "ashamed",
+    "of",
+    "myself"
+   ],
+   "answer": "I am ashamed of myself"
+  },
+  {
+   "id": "en-w19-a9-s3",
+   "explanation": "immediately = imediatamente",
+   "example": {
+    "text": "I immediately thought of you!",
+    "translation": "Pensei em você imediatamente!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ thought of you! (Pensei em você imediatamente!)",
+   "answers": [
+    "immediately"
+   ]
+  },
+  {
+   "id": "en-w19-a9-s4",
+   "explanation": "deny = negar",
+   "example": {
+    "text": "It's a fact you can't deny.",
+    "translation": "É um fato que você não pode negar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's a fact you can't deny.",
+   "rate": 1.05,
+   "options": [
+    "É um fato que você não pode negar.",
+    "Cometi um grave erro.",
+    "É perto de sua casa?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Cometi um grave erro.” se diz “I made a serious mistake.”.",
+    "“É perto de sua casa?” se diz “Is it near your house?”."
+   ]
+  },
+  {
+   "id": "en-w19-a9-s5",
+   "explanation": "serious = sério",
+   "example": {
+    "text": "I made a serious mistake.",
+    "translation": "Cometi um grave erro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Cometi um grave erro.”",
+   "tokens": [
+    "I",
+    "made",
+    "a",
+    "serious",
+    "mistake"
+   ],
+   "answer": "I made a serious mistake"
+  },
+  {
+   "id": "en-w19-a9-s6",
+   "explanation": "near = perto",
+   "example": {
+    "text": "Is it near your house?",
+    "translation": "É perto de sua casa?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Is it ___ your house? (É perto de sua casa?)",
+   "answers": [
+    "near"
+   ]
+  },
+  {
+   "id": "en-w19-a9-s7",
+   "explanation": "duty = dever",
+   "example": {
+    "text": "I am now on duty.",
+    "translation": "Eu agora estou de plantão."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I am now on duty.",
+   "rate": 1.05,
+   "options": [
+    "Eu agora estou de plantão.",
+    "A sua ideia é absolutamente impossível.",
+    "É muito raro."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A sua ideia é absolutamente impossível.” se diz “Your idea is absolutely impossible.”.",
+    "“É muito raro.” se diz “It's really rare.”."
+   ]
+  },
+  {
+   "id": "en-w19-a9-s8",
+   "explanation": "absolutely = absolutamente",
+   "example": {
+    "text": "Your idea is absolutely impossible.",
+    "translation": "A sua ideia é absolutamente impossível."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A sua ideia é absolutamente impossível.”",
+   "tokens": [
+    "Your",
+    "idea",
+    "is",
+    "absolutely",
+    "impossible"
+   ],
+   "answer": "Your idea is absolutely impossible"
+  },
+  {
+   "id": "en-w19-a9-s9",
+   "explanation": "rare = raro",
+   "example": {
+    "text": "It's really rare.",
+    "translation": "É muito raro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's really ___. (É muito raro.)",
+   "answers": [
+    "rare"
+   ]
+  },
+  {
+   "id": "en-w19-a9-s10",
+   "explanation": "confusion = confusão",
+   "example": {
+    "text": "There is some confusion as to who won.",
+    "translation": "Há uma certa confusão a respeito de quem ganhou."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There is some confusion as to who won.",
+   "rate": 1.05,
+   "options": [
+    "Por favor tome conta da minha bagagem.",
+    "Há uma certa confusão a respeito de quem ganhou.",
+    "Eu estou com vergonha de mim mesmo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Por favor tome conta da minha bagagem.” se diz “Please look after my luggage.”.",
+    "",
+    "“Eu estou com vergonha de mim mesmo.” se diz “I am ashamed of myself.”."
+   ]
+  },
+  {
+   "id": "en-w19-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Please look after my luggage.",
+   "answers": [
+    "Please look after my luggage."
+   ],
+   "explanation": "Por favor tome conta da minha bagagem.",
+   "lang": "en",
+   "example": {
+    "text": "Please look after my luggage.",
+    "translation": "Por favor tome conta da minha bagagem."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w19-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Please look after my luggage.\nI am ashamed of myself.\nI immediately thought of you!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w19-a9-v1",
+   "term": "luggage",
+   "translation": "bagagem",
+   "example": "Please look after my luggage.",
+   "exampleTranslation": "Por favor tome conta da minha bagagem."
+  },
+  {
+   "id": "en-w19-a9-v2",
+   "term": "ashamed",
+   "translation": "envergonhado",
+   "example": "I am ashamed of myself.",
+   "exampleTranslation": "Eu estou com vergonha de mim mesmo."
+  },
+  {
+   "id": "en-w19-a9-v3",
+   "term": "immediately",
+   "translation": "imediatamente",
+   "example": "I immediately thought of you!",
+   "exampleTranslation": "Pensei em você imediatamente!"
+  },
+  {
+   "id": "en-w19-a9-v4",
+   "term": "deny",
+   "translation": "negar",
+   "example": "It's a fact you can't deny.",
+   "exampleTranslation": "É um fato que você não pode negar."
+  },
+  {
+   "id": "en-w19-a9-v5",
+   "term": "serious",
+   "translation": "sério",
+   "example": "I made a serious mistake.",
+   "exampleTranslation": "Cometi um grave erro."
+  },
+  {
+   "id": "en-w19-a9-v6",
+   "term": "near",
+   "translation": "perto",
+   "example": "Is it near your house?",
+   "exampleTranslation": "É perto de sua casa?"
+  },
+  {
+   "id": "en-w19-a9-v7",
+   "term": "duty",
+   "translation": "dever",
+   "example": "I am now on duty.",
+   "exampleTranslation": "Eu agora estou de plantão."
+  },
+  {
+   "id": "en-w19-a9-v8",
+   "term": "absolutely",
+   "translation": "absolutamente",
+   "example": "Your idea is absolutely impossible.",
+   "exampleTranslation": "A sua ideia é absolutamente impossível."
+  },
+  {
+   "id": "en-w19-a9-v9",
+   "term": "rare",
+   "translation": "raro",
+   "example": "It's really rare.",
+   "exampleTranslation": "É muito raro."
+  },
+  {
+   "id": "en-w19-a9-v10",
+   "term": "confusion",
+   "translation": "confusão",
+   "example": "There is some confusion as to who won.",
+   "exampleTranslation": "Há uma certa confusão a respeito de quem ganhou."
+  }
+ ],
+ "sources": [
+  "776339",
+  "28912",
+  "1246270",
+  "42118",
+  "258527",
+  "42494",
+  "257445",
+  "17175",
+  "2249227",
+  "5078254"
+ ]
+}

@@ -1,0 +1,418 @@
+{
+ "id": "de-w05-a8",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "gehst",
+     "translation": "(você) vai"
+    },
+    {
+     "term": "Wort",
+     "translation": "palavra"
+    },
+    {
+     "term": "scheint",
+     "translation": "parece"
+    },
+    {
+     "term": "Plan",
+     "translation": "plano"
+    },
+    {
+     "term": "Wochen",
+     "translation": "semanas"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gehst",
+     "translation": "(você) vai"
+    },
+    {
+     "term": "Wort",
+     "translation": "palavra"
+    },
+    {
+     "term": "scheint",
+     "translation": "parece"
+    },
+    {
+     "term": "Plan",
+     "translation": "plano"
+    },
+    {
+     "term": "Wochen",
+     "translation": "semanas"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "gutes",
+     "translation": "bom"
+    },
+    {
+     "term": "Wahl",
+     "translation": "escolha"
+    },
+    {
+     "term": "Vertrauen",
+     "translation": "confiar"
+    },
+    {
+     "term": "halte",
+     "translation": "(eu) seguro, paro"
+    },
+    {
+     "term": "hält",
+     "translation": "(ele) segura, para"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "gutes",
+     "translation": "bom"
+    },
+    {
+     "term": "Wahl",
+     "translation": "escolha"
+    },
+    {
+     "term": "Vertrauen",
+     "translation": "confiar"
+    },
+    {
+     "term": "halte",
+     "translation": "(eu) seguro, paro"
+    },
+    {
+     "term": "hält",
+     "translation": "(ele) segura, para"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w05-a8-s1",
+   "explanation": "gehst = (você) vai",
+   "example": {
+    "text": "Wohin gehst du?",
+    "translation": "Para onde você está indo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wohin gehst du?",
+   "rate": 0.8,
+   "options": [
+    "Para onde você está indo?",
+    "Eu não falo uma palavra de alemão.",
+    "Ela parece estar feliz."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu não falo uma palavra de alemão.” se diz “Ich spreche kein Wort Deutsch.”.",
+    "“Ela parece estar feliz.” se diz “Sie scheint glücklich zu sein.”."
+   ]
+  },
+  {
+   "id": "de-w05-a8-s2",
+   "explanation": "Wort = palavra",
+   "example": {
+    "text": "Ich spreche kein Wort Deutsch.",
+    "translation": "Eu não falo uma palavra de alemão."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não falo uma palavra de alemão.”",
+   "tokens": [
+    "Ich",
+    "spreche",
+    "kein",
+    "Wort",
+    "Deutsch"
+   ],
+   "answer": "Ich spreche kein Wort Deutsch"
+  },
+  {
+   "id": "de-w05-a8-s3",
+   "explanation": "scheint = parece",
+   "example": {
+    "text": "Sie scheint glücklich zu sein.",
+    "translation": "Ela parece estar feliz."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie ___ glücklich zu sein. (Ela parece estar feliz.)",
+   "answers": [
+    "scheint"
+   ]
+  },
+  {
+   "id": "de-w05-a8-s4",
+   "explanation": "Plan = plano",
+   "example": {
+    "text": "Wir brauchen einen Plan.",
+    "translation": "Nós precisamos de um plano."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir brauchen einen Plan.",
+   "rate": 0.8,
+   "options": [
+    "Nós precisamos de um plano.",
+    "Temos três semanas.",
+    "Agora estou lendo um livro muito bom."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Temos três semanas.” se diz “Wir haben drei Wochen.”.",
+    "“Agora estou lendo um livro muito bom.” se diz “Ich lese gerade ein sehr gutes Buch.”."
+   ]
+  },
+  {
+   "id": "de-w05-a8-s5",
+   "explanation": "Wochen = semanas",
+   "example": {
+    "text": "Wir haben drei Wochen.",
+    "translation": "Temos três semanas."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Temos três semanas.”",
+   "tokens": [
+    "Wir",
+    "haben",
+    "drei",
+    "Wochen"
+   ],
+   "answer": "Wir haben drei Wochen"
+  },
+  {
+   "id": "de-w05-a8-s6",
+   "explanation": "gutes = bom",
+   "example": {
+    "text": "Ich lese gerade ein sehr gutes Buch.",
+    "translation": "Agora estou lendo um livro muito bom."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich lese gerade ein sehr ___ Buch. (Agora estou lendo um livro muito bom.)",
+   "answers": [
+    "gutes"
+   ]
+  },
+  {
+   "id": "de-w05-a8-s7",
+   "explanation": "Wahl = escolha",
+   "example": {
+    "text": "Ich habe keine Wahl.",
+    "translation": "Eu não tenho escolha."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich habe keine Wahl.",
+   "rate": 0.8,
+   "options": [
+    "Eu não tenho escolha.",
+    "O senhor ainda não confia em Tom?",
+    "Estou segurando um livro."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O senhor ainda não confia em Tom?” se diz “Vertrauen Sie Tom noch nicht?”.",
+    "“Estou segurando um livro.” se diz “Ich halte ein Buch.”."
+   ]
+  },
+  {
+   "id": "de-w05-a8-s8",
+   "explanation": "Vertrauen = confiar",
+   "example": {
+    "text": "Vertrauen Sie Tom noch nicht?",
+    "translation": "O senhor ainda não confia em Tom?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O senhor ainda não confia em Tom?”",
+   "tokens": [
+    "Vertrauen",
+    "Sie",
+    "Tom",
+    "noch",
+    "nicht"
+   ],
+   "answer": "Vertrauen Sie Tom noch nicht"
+  },
+  {
+   "id": "de-w05-a8-s9",
+   "explanation": "halte = (eu) seguro, paro",
+   "example": {
+    "text": "Ich halte ein Buch.",
+    "translation": "Estou segurando um livro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ ein Buch. (Estou segurando um livro.)",
+   "answers": [
+    "halte"
+   ]
+  },
+  {
+   "id": "de-w05-a8-s10",
+   "explanation": "hält = (ele) segura, para",
+   "example": {
+    "text": "Er hält nie sein Wort.",
+    "translation": "Ele nunca mantém sua palavra."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er hält nie sein Wort.",
+   "rate": 0.8,
+   "options": [
+    "Ele nunca mantém sua palavra.",
+    "Para onde você está indo?",
+    "Eu não falo uma palavra de alemão."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Para onde você está indo?” se diz “Wohin gehst du?”.",
+    "“Eu não falo uma palavra de alemão.” se diz “Ich spreche kein Wort Deutsch.”."
+   ]
+  },
+  {
+   "id": "de-w05-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wohin gehst du?",
+   "answers": [
+    "Wohin gehst du?"
+   ],
+   "explanation": "Para onde você está indo?",
+   "lang": "de",
+   "example": {
+    "text": "Wohin gehst du?",
+    "translation": "Para onde você está indo?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w05-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Wohin gehst du?\nIch spreche kein Wort Deutsch.\nSie scheint glücklich zu sein.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w05-a8-v1",
+   "term": "gehst",
+   "translation": "(você) vai",
+   "example": "Wohin gehst du?",
+   "exampleTranslation": "Para onde você está indo?"
+  },
+  {
+   "id": "de-w05-a8-v2",
+   "term": "Wort",
+   "translation": "palavra",
+   "example": "Ich spreche kein Wort Deutsch.",
+   "exampleTranslation": "Eu não falo uma palavra de alemão."
+  },
+  {
+   "id": "de-w05-a8-v3",
+   "term": "scheint",
+   "translation": "parece",
+   "example": "Sie scheint glücklich zu sein.",
+   "exampleTranslation": "Ela parece estar feliz."
+  },
+  {
+   "id": "de-w05-a8-v4",
+   "term": "Plan",
+   "translation": "plano",
+   "example": "Wir brauchen einen Plan.",
+   "exampleTranslation": "Nós precisamos de um plano."
+  },
+  {
+   "id": "de-w05-a8-v5",
+   "term": "Wochen",
+   "translation": "semanas",
+   "example": "Wir haben drei Wochen.",
+   "exampleTranslation": "Temos três semanas."
+  },
+  {
+   "id": "de-w05-a8-v6",
+   "term": "gutes",
+   "translation": "bom",
+   "example": "Ich lese gerade ein sehr gutes Buch.",
+   "exampleTranslation": "Agora estou lendo um livro muito bom."
+  },
+  {
+   "id": "de-w05-a8-v7",
+   "term": "Wahl",
+   "translation": "escolha",
+   "example": "Ich habe keine Wahl.",
+   "exampleTranslation": "Eu não tenho escolha."
+  },
+  {
+   "id": "de-w05-a8-v8",
+   "term": "Vertrauen",
+   "translation": "confiar",
+   "example": "Vertrauen Sie Tom noch nicht?",
+   "exampleTranslation": "O senhor ainda não confia em Tom?"
+  },
+  {
+   "id": "de-w05-a8-v9",
+   "term": "halte",
+   "translation": "(eu) seguro, paro",
+   "example": "Ich halte ein Buch.",
+   "exampleTranslation": "Estou segurando um livro."
+  },
+  {
+   "id": "de-w05-a8-v10",
+   "term": "hält",
+   "translation": "(ele) segura, para",
+   "example": "Er hält nie sein Wort.",
+   "exampleTranslation": "Ele nunca mantém sua palavra."
+  }
+ ],
+ "sources": [
+  "970",
+  "3688449",
+  "347939",
+  "1039198",
+  "8454289",
+  "13723209",
+  "1453992",
+  "6218367",
+  "726115",
+  "341239"
+ ]
+}

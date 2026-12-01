@@ -69,14 +69,16 @@
   },
   {
    "id": "de-w03-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "mein Vater",
-    "meine Vater"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este é o meu pai.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "mein",
+    "Vater"
    ],
-   "answer": 0,
+   "answer": "Das ist mein Vater",
    "explanation": "Com der e das: mein. Com die: meine.",
    "example": {
     "text": "Das ist mein Vater.",
@@ -147,16 +149,17 @@
   },
   {
    "id": "de-w03-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Sein Name ist Leo.”?",
+   "explanation": "Sein = dele. Ihr = dela.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sein Name ist Leo.",
+   "rate": 0.8,
    "options": [
     "Esta é a minha mãe.",
     "O nome dele é Leo.",
     "Este é o meu pai."
    ],
    "answer": 1,
-   "explanation": "Sein = dele. Ihr = dela.",
    "why": [
     "“Esta é a minha mãe.” se diz “Das ist meine Mutter.”.",
     "",
@@ -222,13 +225,13 @@
    }
   },
   {
-   "id": "de-w03-a2-t",
+   "id": "de-w03-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Este é o meu pai.",
-   "instruction": "Escreva em alemão. Use: mein",
+   "prompt": "meine Vater",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
-    "Das ist mein Vater."
+    "mein Vater"
    ],
    "explanation": "Com der e das: mein. Com die: meine.",
    "example": {
@@ -238,6 +241,21 @@
    "more": {
     "text": "Mein Bruder ist achtzehn.",
     "translation": "Meu irmão tem dezoito anos."
+   }
+  },
+  {
+   "id": "de-w03-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Eu tenho duas irmãs.",
+   "instruction": "Escreva em alemão. Use: habe",
+   "answers": [
+    "Ich habe zwei Schwestern."
+   ],
+   "explanation": "Ich habe = eu tenho.",
+   "example": {
+    "text": "Ich habe zwei Schwestern.",
+    "translation": "Eu tenho duas irmãs."
    }
   },
   {

@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "en-w13-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "worry",
+     "translation": "preocupar-se"
+    },
+    {
+     "term": "wait",
+     "translation": "esperar"
+    },
+    {
+     "term": "suit",
+     "translation": "terno"
+    },
+    {
+     "term": "for",
+     "translation": "por, há (duração)"
+    },
+    {
+     "term": "Monday",
+     "translation": "segunda-feira"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -39,6 +68,14 @@
     {
      "term": "could",
      "translation": "poderia"
+    },
+    {
+     "term": "again",
+     "translation": "de novo"
+    },
+    {
+     "term": "sure",
+     "translation": "certo, com certeza"
     }
    ]
   },
@@ -59,6 +96,14 @@
     {
      "term": "could",
      "translation": "poderia"
+    },
+    {
+     "term": "again",
+     "translation": "de novo"
+    },
+    {
+     "term": "sure",
+     "translation": "certo, com certeza"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -71,20 +116,24 @@
    "type": "words",
    "items": [
     {
-     "term": "again",
-     "translation": "de novo"
-    },
-    {
-     "term": "sure",
-     "translation": "certo, com certeza"
-    },
-    {
      "term": "mistake",
      "translation": "erro, engano"
     },
     {
      "term": "might",
      "translation": "talvez (pode ser que)"
+    },
+    {
+     "term": "ground",
+     "translation": "chão, térreo"
+    },
+    {
+     "term": "floor",
+     "translation": "andar, piso"
+    },
+    {
+     "term": "bring",
+     "translation": "trazer"
     }
    ]
   },
@@ -95,76 +144,30 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "again",
-     "translation": "de novo"
-    },
-    {
-     "term": "sure",
-     "translation": "certo, com certeza"
-    },
-    {
      "term": "mistake",
      "translation": "erro, engano"
     },
     {
      "term": "might",
      "translation": "talvez (pode ser que)"
+    },
+    {
+     "term": "ground",
+     "translation": "chão, térreo"
+    },
+    {
+     "term": "floor",
+     "translation": "andar, piso"
+    },
+    {
+     "term": "bring",
+     "translation": "trazer"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
     "text": "It might rain later.",
     "translation": "Talvez chova mais tarde."
-   }
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "try",
-     "translation": "tentar"
-    },
-    {
-     "term": "ground",
-     "translation": "chão, térreo"
-    },
-    {
-     "term": "floor",
-     "translation": "andar, piso"
-    },
-    {
-     "term": "bring",
-     "translation": "trazer"
-    }
-   ]
-  },
-  {
-   "id": "en-w13-a5-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "try",
-     "translation": "tentar"
-    },
-    {
-     "term": "ground",
-     "translation": "chão, térreo"
-    },
-    {
-     "term": "floor",
-     "translation": "andar, piso"
-    },
-    {
-     "term": "bring",
-     "translation": "trazer"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco.",
-   "example": {
-    "text": "You could try again.",
-    "translation": "Você poderia tentar de novo."
    }
   },
   {
@@ -213,25 +216,26 @@
   },
   {
    "id": "en-w13-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “certo, com certeza”?",
-   "options": [
-    "mistake",
-    "later",
-    "sure"
-   ],
-   "answer": 2,
    "explanation": "sure = certo, com certeza",
-   "why": [
-    "“mistake” quer dizer “erro, engano”.",
-    "“later” quer dizer “mais tarde”.",
-    ""
-   ],
    "example": {
     "text": "I'm sure it's a mistake.",
     "translation": "Tenho certeza de que é um engano."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "sure",
+   "rate": 0.95,
+   "options": [
+    "erro, engano",
+    "mais tarde",
+    "certo, com certeza"
+   ],
+   "answer": 2,
+   "why": [
+    "“erro, engano” se diz “mistake”.",
+    "“mais tarde” se diz “later”.",
+    ""
+   ]
   },
   {
    "id": "en-w13-a5-d",
@@ -303,6 +307,13 @@
    "translation": "erro, engano",
    "example": "I'm sure it's a mistake.",
    "exampleTranslation": "Tenho certeza de que é um engano."
+  },
+  {
+   "id": "en-w13-a5-y1",
+   "term": "might",
+   "translation": "talvez (pode ser que)",
+   "example": "It might rain later.",
+   "exampleTranslation": "Talvez chova mais tarde."
   },
   {
    "id": "en-w13-a5-x1",

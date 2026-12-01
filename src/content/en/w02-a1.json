@@ -24,6 +24,31 @@
    }
   },
   {
+   "id": "en-w02-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dictionary",
+     "translation": "dicionário"
+    },
+    {
+     "term": "homework",
+     "translation": "dever de casa"
+    },
+    {
+     "term": "sick",
+     "translation": "doente"
+    },
+    {
+     "term": "hi",
+     "translation": "oi"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -41,10 +66,6 @@
     {
      "term": "thirty",
      "translation": "trinta"
-    },
-    {
-     "term": "only",
-     "translation": "só, apenas"
     }
    ]
   },
@@ -69,10 +90,6 @@
     {
      "term": "thirty",
      "translation": "trinta"
-    },
-    {
-     "term": "only",
-     "translation": "só, apenas"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -85,6 +102,10 @@
    "type": "words",
    "items": [
     {
+     "term": "only",
+     "translation": "só, apenas"
+    },
+    {
      "term": "ten",
      "translation": "dez"
     },
@@ -99,10 +120,6 @@
     {
      "term": "years",
      "translation": "anos"
-    },
-    {
-     "term": "he",
-     "translation": "ele"
     }
    ]
   },
@@ -113,6 +130,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "only",
+     "translation": "só, apenas"
+    },
+    {
      "term": "ten",
      "translation": "dez"
     },
@@ -127,10 +148,6 @@
     {
      "term": "years",
      "translation": "anos"
-    },
-    {
-     "term": "he",
-     "translation": "ele"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -185,25 +202,26 @@
   },
   {
    "id": "en-w02-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “só, apenas”?",
-   "options": [
-    "only",
-    "ten",
-    "brother"
-   ],
-   "answer": 0,
    "explanation": "only = só, apenas",
-   "why": [
-    "",
-    "“ten” quer dizer “dez”.",
-    "“brother” quer dizer “irmão”."
-   ],
    "example": {
     "text": "He is only ten.",
     "translation": "Ele só tem dez anos."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "only",
+   "rate": 0.8,
+   "options": [
+    "só, apenas",
+    "dez",
+    "irmão"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“dez” se diz “ten”.",
+    "“irmão” se diz “brother”."
+   ]
   },
   {
    "id": "en-w02-a1-d",
@@ -289,6 +307,13 @@
    "translation": "dezoito",
    "example": "My brother is eighteen.",
    "exampleTranslation": "Meu irmão tem dezoito anos."
+  },
+  {
+   "id": "en-w02-a1-y1",
+   "term": "years",
+   "translation": "anos",
+   "example": "I am twenty years old.",
+   "exampleTranslation": "Eu tenho vinte anos."
   }
  ]
 }

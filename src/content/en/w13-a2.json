@@ -69,14 +69,18 @@
   },
   {
    "id": "en-w13-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "She has to wear",
-    "She have to wear"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela tem que usar uniforme.”",
+   "tokens": [
+    "She",
+    "has",
+    "to",
+    "wear",
+    "a",
+    "uniform"
    ],
-   "answer": 0,
+   "answer": "She has to wear a uniform",
    "explanation": "Com she e he: has to.",
    "example": {
     "text": "She has to wear a uniform.",
@@ -155,16 +159,17 @@
   },
   {
    "id": "en-w13-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Do I have to sign this?”?",
+   "explanation": "Pergunta com do.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do I have to sign this?",
+   "rate": 0.95,
    "options": [
     "Tenho que assinar isto?",
     "Tenho que levantar cedo.",
     "Ela tem que usar uniforme."
    ],
    "answer": 0,
-   "explanation": "Pergunta com do.",
    "why": [
     "",
     "“Tenho que levantar cedo.” se diz “I have to get up early.”.",
@@ -226,12 +231,13 @@
    }
   },
   {
-   "id": "en-w13-a2-t",
+   "id": "en-w13-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Ela tem que usar uniforme.",
-   "instruction": "Escreva em inglês. Use: has",
+   "prompt": "She have to wear",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "She has to wear",
     "She has to wear a uniform."
    ],
    "explanation": "Com she e he: has to.",
@@ -242,6 +248,26 @@
    "more": {
     "text": "She has worked here since May.",
     "translation": "Ela trabalha aqui desde maio."
+   }
+  },
+  {
+   "id": "en-w13-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Você não precisa pagar.",
+   "instruction": "Escreva em inglês. Use: don't",
+   "answers": [
+    "You don't have to pay.",
+    "You do not have to pay."
+   ],
+   "explanation": "Don't have to = não precisa.",
+   "example": {
+    "text": "You don't have to pay.",
+    "translation": "Você não precisa pagar."
+   },
+   "more": {
+    "text": "No, you don't have to.",
+    "translation": "Não precisa."
    }
   },
   {

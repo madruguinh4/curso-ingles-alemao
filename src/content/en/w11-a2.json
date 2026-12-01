@@ -40,13 +40,19 @@
    "id": "en-w11-a2-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “I'll help you.”?",
    "options": [
-    "I'll to help you.",
-    "I'll help you."
+    "Não vou contar a ninguém.",
+    "Vai fazer sol amanhã.",
+    "Eu te ajudo."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Decisão na hora: I'll.",
+   "why": [
+    "“Não vou contar a ninguém.” se diz “I won't tell anyone.”.",
+    "“Vai fazer sol amanhã.” se diz “It will be sunny tomorrow.”.",
+    ""
+   ],
    "example": {
     "text": "I'll help you.",
     "translation": "Eu te ajudo."
@@ -148,16 +154,17 @@
   },
   {
    "id": "en-w11-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Will you marry me?”?",
+   "explanation": "Na pergunta, will vem primeiro.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Will you marry me?",
+   "rate": 0.95,
    "options": [
     "Você quer casar comigo?",
     "Eu te ajudo.",
     "Não vou contar a ninguém."
    ],
    "answer": 0,
-   "explanation": "Na pergunta, will vem primeiro.",
    "why": [
     "",
     "“Eu te ajudo.” se diz “I'll help you.”.",
@@ -224,6 +231,26 @@
    "more": {
     "text": "It will be sunny tomorrow.",
     "translation": "Vai fazer sol amanhã."
+   }
+  },
+  {
+   "id": "en-w11-a2-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "I'll to help you.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "I'll help you.",
+    "I will help you."
+   ],
+   "explanation": "Decisão na hora: I'll.",
+   "example": {
+    "text": "I'll help you.",
+    "translation": "Eu te ajudo."
+   },
+   "more": {
+    "text": "Can you help me, please?",
+    "translation": "Você pode me ajudar, por favor?"
    }
   },
   {

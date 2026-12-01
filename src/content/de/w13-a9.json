@@ -1,0 +1,317 @@
+{
+ "id": "de-w13-a9",
+ "weekId": "de-w13",
+ "language": "de",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Versprechen",
+     "translation": "prometer"
+    },
+    {
+     "term": "schuldig",
+     "translation": "culpado"
+    },
+    {
+     "term": "normalerweise",
+     "translation": "normalmente"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Versprechen",
+     "translation": "prometer"
+    },
+    {
+     "term": "schuldig",
+     "translation": "culpado"
+    },
+    {
+     "term": "normalerweise",
+     "translation": "normalmente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "aufgeben",
+     "translation": "desistir"
+    },
+    {
+     "term": "Schlange",
+     "translation": "cobra, fila"
+    },
+    {
+     "term": "hässlich",
+     "translation": "feio"
+    },
+    {
+     "term": "höflich",
+     "translation": "educado"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "aufgeben",
+     "translation": "desistir"
+    },
+    {
+     "term": "Schlange",
+     "translation": "cobra, fila"
+    },
+    {
+     "term": "hässlich",
+     "translation": "feio"
+    },
+    {
+     "term": "höflich",
+     "translation": "educado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w13-a9-s1",
+   "explanation": "Versprechen = prometer",
+   "example": {
+    "text": "Halte dich an dein Versprechen.",
+    "translation": "Cumpra a sua palavra."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Halte dich an dein Versprechen.",
+   "rate": 0.95,
+   "options": [
+    "Cumpra a sua palavra.",
+    "Me sinto culpado.",
+    "Apenas faça o que você faz normalmente."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Me sinto culpado.” se diz “Ich fühle mich schuldig.”.",
+    "“Apenas faça o que você faz normalmente.” se diz “Mach einfach, was du normalerweise tust.”."
+   ]
+  },
+  {
+   "id": "de-w13-a9-s2",
+   "explanation": "schuldig = culpado",
+   "example": {
+    "text": "Ich fühle mich schuldig.",
+    "translation": "Me sinto culpado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Me sinto culpado.”",
+   "tokens": [
+    "Ich",
+    "fühle",
+    "mich",
+    "schuldig"
+   ],
+   "answer": "Ich fühle mich schuldig"
+  },
+  {
+   "id": "de-w13-a9-s3",
+   "explanation": "normalerweise = normalmente",
+   "example": {
+    "text": "Mach einfach, was du normalerweise tust.",
+    "translation": "Apenas faça o que você faz normalmente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mach einfach, was du ___ tust. (Apenas faça o que você faz normalmente.)",
+   "answers": [
+    "normalerweise"
+   ]
+  },
+  {
+   "id": "de-w13-a9-s4",
+   "explanation": "aufgeben = desistir",
+   "example": {
+    "text": "Ich darf nicht aufgeben.",
+    "translation": "Eu não posso desistir."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich darf nicht aufgeben.",
+   "rate": 0.95,
+   "options": [
+    "Eu não posso desistir.",
+    "Hoje eu vi uma cobra no jardim.",
+    "Eu me sinto feio!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Hoje eu vi uma cobra no jardim.” se diz “Heute habe ich eine Schlange im Garten gesehen.”.",
+    "“Eu me sinto feio!” se diz “Ich fühle mich hässlich!”."
+   ]
+  },
+  {
+   "id": "de-w13-a9-s5",
+   "explanation": "Schlange = cobra, fila",
+   "example": {
+    "text": "Heute habe ich eine Schlange im Garten gesehen.",
+    "translation": "Hoje eu vi uma cobra no jardim."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Hoje eu vi uma cobra no jardim.”",
+   "tokens": [
+    "Heute",
+    "habe",
+    "ich",
+    "eine",
+    "Schlange",
+    "im",
+    "Garten",
+    "gesehen"
+   ],
+   "answer": "Heute habe ich eine Schlange im Garten gesehen"
+  },
+  {
+   "id": "de-w13-a9-s6",
+   "explanation": "hässlich = feio",
+   "example": {
+    "text": "Ich fühle mich hässlich!",
+    "translation": "Eu me sinto feio!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich fühle mich ___! (Eu me sinto feio!)",
+   "answers": [
+    "hässlich"
+   ]
+  },
+  {
+   "id": "de-w13-a9-s7",
+   "explanation": "höflich = educado",
+   "example": {
+    "text": "Ihr seid beide sehr höflich.",
+    "translation": "Vocês dois são muito educados."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ihr seid beide sehr höflich.",
+   "rate": 0.95,
+   "options": [
+    "Vocês dois são muito educados.",
+    "Cumpra a sua palavra.",
+    "Me sinto culpado."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Cumpra a sua palavra.” se diz “Halte dich an dein Versprechen.”.",
+    "“Me sinto culpado.” se diz “Ich fühle mich schuldig.”."
+   ]
+  },
+  {
+   "id": "de-w13-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Halte dich an dein Versprechen.",
+   "answers": [
+    "Halte dich an dein Versprechen."
+   ],
+   "explanation": "Cumpra a sua palavra.",
+   "lang": "de",
+   "example": {
+    "text": "Halte dich an dein Versprechen.",
+    "translation": "Cumpra a sua palavra."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w13-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Halte dich an dein Versprechen.\nIch fühle mich schuldig.\nMach einfach, was du normalerweise tust.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w13-a9-v1",
+   "term": "Versprechen",
+   "translation": "prometer",
+   "example": "Halte dich an dein Versprechen.",
+   "exampleTranslation": "Cumpra a sua palavra."
+  },
+  {
+   "id": "de-w13-a9-v2",
+   "term": "schuldig",
+   "translation": "culpado",
+   "example": "Ich fühle mich schuldig.",
+   "exampleTranslation": "Me sinto culpado."
+  },
+  {
+   "id": "de-w13-a9-v3",
+   "term": "normalerweise",
+   "translation": "normalmente",
+   "example": "Mach einfach, was du normalerweise tust.",
+   "exampleTranslation": "Apenas faça o que você faz normalmente."
+  },
+  {
+   "id": "de-w13-a9-v4",
+   "term": "aufgeben",
+   "translation": "desistir",
+   "example": "Ich darf nicht aufgeben.",
+   "exampleTranslation": "Eu não posso desistir."
+  },
+  {
+   "id": "de-w13-a9-v5",
+   "term": "Schlange",
+   "translation": "cobra, fila",
+   "example": "Heute habe ich eine Schlange im Garten gesehen.",
+   "exampleTranslation": "Hoje eu vi uma cobra no jardim."
+  },
+  {
+   "id": "de-w13-a9-v6",
+   "term": "hässlich",
+   "translation": "feio",
+   "example": "Ich fühle mich hässlich!",
+   "exampleTranslation": "Eu me sinto feio!"
+  },
+  {
+   "id": "de-w13-a9-v7",
+   "term": "höflich",
+   "translation": "educado",
+   "example": "Ihr seid beide sehr höflich.",
+   "exampleTranslation": "Vocês dois são muito educados."
+  }
+ ],
+ "sources": [
+  "446626",
+  "659867",
+  "3826459",
+  "3379148",
+  "14020427",
+  "12935972",
+  "2779785"
+ ]
+}

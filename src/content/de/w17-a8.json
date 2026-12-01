@@ -1,0 +1,275 @@
+{
+ "id": "de-w17-a8",
+ "weekId": "de-w17",
+ "language": "de",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Stuhl",
+     "translation": "cadeira"
+    },
+    {
+     "term": "Minister",
+     "translation": "ministro"
+    },
+    {
+     "term": "Bäume",
+     "translation": "árvores"
+    }
+   ]
+  },
+  {
+   "id": "de-w17-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Stuhl",
+     "translation": "cadeira"
+    },
+    {
+     "term": "Minister",
+     "translation": "ministro"
+    },
+    {
+     "term": "Bäume",
+     "translation": "árvores"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Fabrik",
+     "translation": "fábrica"
+    },
+    {
+     "term": "Sofa",
+     "translation": "sofá"
+    },
+    {
+     "term": "eingeschlafen",
+     "translation": "adormecido"
+    }
+   ]
+  },
+  {
+   "id": "de-w17-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Fabrik",
+     "translation": "fábrica"
+    },
+    {
+     "term": "Sofa",
+     "translation": "sofá"
+    },
+    {
+     "term": "eingeschlafen",
+     "translation": "adormecido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w17-a8-s1",
+   "explanation": "Stuhl = cadeira",
+   "example": {
+    "text": "Ich bin vom Stuhl gefallen.",
+    "translation": "Caí da cadeira."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin vom Stuhl gefallen.",
+   "rate": 1.05,
+   "options": [
+    "Tom se tornou ministro.",
+    "Caí da cadeira.",
+    "Ele está derrubando árvores na montanha."
+   ],
+   "answer": 1,
+   "why": [
+    "“Tom se tornou ministro.” se diz “Tom wurde Minister.”.",
+    "",
+    "“Ele está derrubando árvores na montanha.” se diz “Er fällt Bäume auf dem Berg.”."
+   ]
+  },
+  {
+   "id": "de-w17-a8-s2",
+   "explanation": "Minister = ministro",
+   "example": {
+    "text": "Tom wurde Minister.",
+    "translation": "Tom se tornou ministro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tom se tornou ministro.”",
+   "tokens": [
+    "Tom",
+    "wurde",
+    "Minister"
+   ],
+   "answer": "Tom wurde Minister"
+  },
+  {
+   "id": "de-w17-a8-s3",
+   "explanation": "Bäume = árvores",
+   "example": {
+    "text": "Er fällt Bäume auf dem Berg.",
+    "translation": "Ele está derrubando árvores na montanha."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er fällt ___ auf dem Berg. (Ele está derrubando árvores na montanha.)",
+   "answers": [
+    "Bäume"
+   ]
+  },
+  {
+   "id": "de-w17-a8-s4",
+   "explanation": "Fabrik = fábrica",
+   "example": {
+    "text": "Tom arbeitet in einer großen Fabrik.",
+    "translation": "Tom trabalha em uma grande fábrica."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom arbeitet in einer großen Fabrik.",
+   "rate": 1.05,
+   "options": [
+    "Eu dormi no sofá.",
+    "Tom trabalha em uma grande fábrica.",
+    "Hoje adormeci no sofá."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu dormi no sofá.” se diz “Ich habe auf dem Sofa geschlafen.”.",
+    "",
+    "“Hoje adormeci no sofá.” se diz “Heute bin ich auf dem Sofa eingeschlafen.”."
+   ]
+  },
+  {
+   "id": "de-w17-a8-s5",
+   "explanation": "Sofa = sofá",
+   "example": {
+    "text": "Ich habe auf dem Sofa geschlafen.",
+    "translation": "Eu dormi no sofá."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu dormi no sofá.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "auf",
+    "dem",
+    "Sofa",
+    "geschlafen"
+   ],
+   "answer": "Ich habe auf dem Sofa geschlafen"
+  },
+  {
+   "id": "de-w17-a8-s6",
+   "explanation": "eingeschlafen = adormecido",
+   "example": {
+    "text": "Heute bin ich auf dem Sofa eingeschlafen.",
+    "translation": "Hoje adormeci no sofá."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Heute bin ich auf dem Sofa ___. (Hoje adormeci no sofá.)",
+   "answers": [
+    "eingeschlafen"
+   ]
+  },
+  {
+   "id": "de-w17-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich bin vom Stuhl gefallen.",
+   "answers": [
+    "Ich bin vom Stuhl gefallen."
+   ],
+   "explanation": "Caí da cadeira.",
+   "lang": "de",
+   "example": {
+    "text": "Ich bin vom Stuhl gefallen.",
+    "translation": "Caí da cadeira."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w17-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich bin vom Stuhl gefallen.\nTom wurde Minister.\nEr fällt Bäume auf dem Berg.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w17-a8-v1",
+   "term": "Stuhl",
+   "translation": "cadeira",
+   "example": "Ich bin vom Stuhl gefallen.",
+   "exampleTranslation": "Caí da cadeira."
+  },
+  {
+   "id": "de-w17-a8-v2",
+   "term": "Minister",
+   "translation": "ministro",
+   "example": "Tom wurde Minister.",
+   "exampleTranslation": "Tom se tornou ministro."
+  },
+  {
+   "id": "de-w17-a8-v3",
+   "term": "Bäume",
+   "translation": "árvores",
+   "example": "Er fällt Bäume auf dem Berg.",
+   "exampleTranslation": "Ele está derrubando árvores na montanha."
+  },
+  {
+   "id": "de-w17-a8-v4",
+   "term": "Fabrik",
+   "translation": "fábrica",
+   "example": "Tom arbeitet in einer großen Fabrik.",
+   "exampleTranslation": "Tom trabalha em uma grande fábrica."
+  },
+  {
+   "id": "de-w17-a8-v5",
+   "term": "Sofa",
+   "translation": "sofá",
+   "example": "Ich habe auf dem Sofa geschlafen.",
+   "exampleTranslation": "Eu dormi no sofá."
+  },
+  {
+   "id": "de-w17-a8-v6",
+   "term": "eingeschlafen",
+   "translation": "adormecido",
+   "example": "Heute bin ich auf dem Sofa eingeschlafen.",
+   "exampleTranslation": "Hoje adormeci no sofá."
+  }
+ ],
+ "sources": [
+  "11979012",
+  "6471578",
+  "713656",
+  "5309573",
+  "11485405",
+  "12581019"
+ ]
+}

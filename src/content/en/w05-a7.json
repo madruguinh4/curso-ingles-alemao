@@ -1,0 +1,522 @@
+{
+ "id": "en-w05-a7",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "bathroom",
+     "translation": "banheiro"
+    },
+    {
+     "term": "airport",
+     "translation": "aeroporto"
+    },
+    {
+     "term": "stone",
+     "translation": "pedra"
+    },
+    {
+     "term": "supermarket",
+     "translation": "supermercado"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bathroom",
+     "translation": "banheiro"
+    },
+    {
+     "term": "airport",
+     "translation": "aeroporto"
+    },
+    {
+     "term": "stone",
+     "translation": "pedra"
+    },
+    {
+     "term": "supermarket",
+     "translation": "supermercado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "drop",
+     "translation": "gota, derrubar"
+    },
+    {
+     "term": "sale",
+     "translation": "venda, liquidação"
+    },
+    {
+     "term": "bowl",
+     "translation": "tigela"
+    },
+    {
+     "term": "mouse",
+     "translation": "rato"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "drop",
+     "translation": "gota, derrubar"
+    },
+    {
+     "term": "sale",
+     "translation": "venda, liquidação"
+    },
+    {
+     "term": "bowl",
+     "translation": "tigela"
+    },
+    {
+     "term": "mouse",
+     "translation": "rato"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "stand",
+     "translation": "ficar de pé"
+    },
+    {
+     "term": "quickly",
+     "translation": "rapidamente"
+    },
+    {
+     "term": "café",
+     "translation": "café (lugar)"
+    },
+    {
+     "term": "with",
+     "translation": "com"
+    },
+    {
+     "term": "would",
+     "translation": "(faria, seria)"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "stand",
+     "translation": "ficar de pé"
+    },
+    {
+     "term": "quickly",
+     "translation": "rapidamente"
+    },
+    {
+     "term": "café",
+     "translation": "café (lugar)"
+    },
+    {
+     "term": "with",
+     "translation": "com"
+    },
+    {
+     "term": "would",
+     "translation": "(faria, seria)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w05-a7-s1",
+   "explanation": "bathroom = banheiro",
+   "example": {
+    "text": "There was no bathroom.",
+    "translation": "Não havia banheiro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There was no bathroom.",
+   "rate": 0.8,
+   "options": [
+    "Esta é uma foto de um aeroporto.",
+    "Você tem um coração de pedra.",
+    "Não havia banheiro."
+   ],
+   "answer": 2,
+   "why": [
+    "“Esta é uma foto de um aeroporto.” se diz “This is a picture of an airport.”.",
+    "“Você tem um coração de pedra.” se diz “You have a heart of stone.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w05-a7-s2",
+   "explanation": "airport = aeroporto",
+   "example": {
+    "text": "This is a picture of an airport.",
+    "translation": "Esta é uma foto de um aeroporto."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esta é uma foto de um aeroporto.”",
+   "tokens": [
+    "This",
+    "is",
+    "a",
+    "picture",
+    "of",
+    "an",
+    "airport"
+   ],
+   "answer": "This is a picture of an airport"
+  },
+  {
+   "id": "en-w05-a7-s3",
+   "explanation": "stone = pedra",
+   "example": {
+    "text": "You have a heart of stone.",
+    "translation": "Você tem um coração de pedra."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You have a heart of ___. (Você tem um coração de pedra.)",
+   "answers": [
+    "stone"
+   ]
+  },
+  {
+   "id": "en-w05-a7-s4",
+   "explanation": "supermarket = supermercado",
+   "example": {
+    "text": "I usually do my shopping at this supermarket.",
+    "translation": "Eu geralmente faço compras neste supermercado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I usually do my shopping at this supermarket.",
+   "rate": 0.8,
+   "options": [
+    "Não derrube essa xícara.",
+    "Estava à venda.",
+    "Eu geralmente faço compras neste supermercado."
+   ],
+   "answer": 2,
+   "why": [
+    "“Não derrube essa xícara.” se diz “Don't drop that cup.”.",
+    "“Estava à venda.” se diz “It was on sale.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w05-a7-s5",
+   "explanation": "drop = gota, derrubar",
+   "example": {
+    "text": "Don't drop that cup.",
+    "translation": "Não derrube essa xícara."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não derrube essa xícara.”",
+   "tokens": [
+    "Don't",
+    "drop",
+    "that",
+    "cup"
+   ],
+   "answer": "Don't drop that cup"
+  },
+  {
+   "id": "en-w05-a7-s6",
+   "explanation": "sale = venda, liquidação",
+   "example": {
+    "text": "It was on sale.",
+    "translation": "Estava à venda."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It was on ___. (Estava à venda.)",
+   "answers": [
+    "sale"
+   ]
+  },
+  {
+   "id": "en-w05-a7-s7",
+   "explanation": "bowl = tigela",
+   "example": {
+    "text": "Do you have a soup bowl?",
+    "translation": "Você tem uma tigela para sopa?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you have a soup bowl?",
+   "rate": 0.8,
+   "options": [
+    "Você tem uma tigela para sopa?",
+    "Era um rato.",
+    "Como você suporta esse frio?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Era um rato.” se diz “It was a mouse.”.",
+    "“Como você suporta esse frio?” se diz “How do you stand this cold?”."
+   ]
+  },
+  {
+   "id": "en-w05-a7-s8",
+   "explanation": "mouse = rato",
+   "example": {
+    "text": "It was a mouse.",
+    "translation": "Era um rato."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Era um rato.”",
+   "tokens": [
+    "It",
+    "was",
+    "a",
+    "mouse"
+   ],
+   "answer": "It was a mouse"
+  },
+  {
+   "id": "en-w05-a7-s9",
+   "explanation": "stand = ficar de pé",
+   "example": {
+    "text": "How do you stand this cold?",
+    "translation": "Como você suporta esse frio?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How do you ___ this cold? (Como você suporta esse frio?)",
+   "answers": [
+    "stand"
+   ]
+  },
+  {
+   "id": "en-w05-a7-s10",
+   "explanation": "quickly = rapidamente",
+   "example": {
+    "text": "Does this medicine work quickly?",
+    "translation": "Este remédio age rapidamente?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Does this medicine work quickly?",
+   "rate": 0.8,
+   "options": [
+    "Este remédio age rapidamente?",
+    "Não havia banheiro.",
+    "Esta é uma foto de um aeroporto."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não havia banheiro.” se diz “There was no bathroom.”.",
+    "“Esta é uma foto de um aeroporto.” se diz “This is a picture of an airport.”."
+   ]
+  },
+  {
+   "id": "en-w05-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "There was no bathroom.",
+   "answers": [
+    "There was no bathroom."
+   ],
+   "explanation": "Não havia banheiro.",
+   "lang": "en",
+   "example": {
+    "text": "There was no bathroom.",
+    "translation": "Não havia banheiro."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "At the café",
+   "sentences": [
+    {
+     "text": "Tom is at the café with his brother.",
+     "translation": "Tom está no café com o irmão."
+    },
+    {
+     "text": "Tom would like a coffee and a sandwich.",
+     "translation": "Tom gostaria de um café e um sanduíche."
+    },
+    {
+     "text": "His brother doesn't like coffee.",
+     "translation": "O irmão dele não gosta de café."
+    },
+    {
+     "text": "He would like an orange juice, please.",
+     "translation": "Ele gostaria de um suco de laranja, por favor."
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que o irmão de Tom quer beber?",
+   "options": [
+    "Suco de laranja",
+    "Café",
+    "Água"
+   ],
+   "answer": 0,
+   "explanation": "Suco de laranja.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "He would like an orange juice, please.",
+    "translation": "Ele gostaria de um suco de laranja, por favor."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w05-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "There was no bathroom.\nThis is a picture of an airport.\nYou have a heart of stone.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w05-a7-v1",
+   "term": "bathroom",
+   "translation": "banheiro",
+   "example": "There was no bathroom.",
+   "exampleTranslation": "Não havia banheiro."
+  },
+  {
+   "id": "en-w05-a7-v2",
+   "term": "airport",
+   "translation": "aeroporto",
+   "example": "This is a picture of an airport.",
+   "exampleTranslation": "Esta é uma foto de um aeroporto."
+  },
+  {
+   "id": "en-w05-a7-v3",
+   "term": "stone",
+   "translation": "pedra",
+   "example": "You have a heart of stone.",
+   "exampleTranslation": "Você tem um coração de pedra."
+  },
+  {
+   "id": "en-w05-a7-v4",
+   "term": "supermarket",
+   "translation": "supermercado",
+   "example": "I usually do my shopping at this supermarket.",
+   "exampleTranslation": "Eu geralmente faço compras neste supermercado."
+  },
+  {
+   "id": "en-w05-a7-v5",
+   "term": "drop",
+   "translation": "gota, derrubar",
+   "example": "Don't drop that cup.",
+   "exampleTranslation": "Não derrube essa xícara."
+  },
+  {
+   "id": "en-w05-a7-v6",
+   "term": "sale",
+   "translation": "venda, liquidação",
+   "example": "It was on sale.",
+   "exampleTranslation": "Estava à venda."
+  },
+  {
+   "id": "en-w05-a7-v7",
+   "term": "bowl",
+   "translation": "tigela",
+   "example": "Do you have a soup bowl?",
+   "exampleTranslation": "Você tem uma tigela para sopa?"
+  },
+  {
+   "id": "en-w05-a7-v8",
+   "term": "mouse",
+   "translation": "rato",
+   "example": "It was a mouse.",
+   "exampleTranslation": "Era um rato."
+  },
+  {
+   "id": "en-w05-a7-v9",
+   "term": "stand",
+   "translation": "ficar de pé",
+   "example": "How do you stand this cold?",
+   "exampleTranslation": "Como você suporta esse frio?"
+  },
+  {
+   "id": "en-w05-a7-v10",
+   "term": "quickly",
+   "translation": "rapidamente",
+   "example": "Does this medicine work quickly?",
+   "exampleTranslation": "Este remédio age rapidamente?"
+  },
+  {
+   "id": "en-w05-a7-x1",
+   "term": "café",
+   "translation": "café (lugar)",
+   "example": "Tom is at the café with his brother.",
+   "exampleTranslation": "Tom está no café com o irmão."
+  },
+  {
+   "id": "en-w05-a7-x2",
+   "term": "with",
+   "translation": "com",
+   "example": "Tom is at the café with his brother.",
+   "exampleTranslation": "Tom está no café com o irmão."
+  },
+  {
+   "id": "en-w05-a7-x3",
+   "term": "would",
+   "translation": "(faria, seria)",
+   "example": "Tom would like a coffee and a sandwich.",
+   "exampleTranslation": "Tom gostaria de um café e um sanduíche."
+  }
+ ],
+ "sources": [
+  "64040",
+  "55759",
+  "7954656",
+  "254898",
+  "50488",
+  "2649132",
+  "2494048",
+  "35797",
+  "3592248",
+  "1540663"
+ ]
+}

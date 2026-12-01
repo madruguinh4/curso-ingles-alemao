@@ -3,7 +3,7 @@ import { db } from './db'
 // Cópia de segurança: sem conta, o progresso só sai do aparelho num arquivo
 // que o aluno guarda. Restaurar substitui tudo o que está neste aparelho.
 
-const TABLES = ['profile', 'enrollments', 'attempts', 'errors', 'cards', 'completions', 'studyDays', 'assessments'] as const
+const TABLES = ['profile', 'enrollments', 'attempts', 'errors', 'cards', 'completions', 'studyDays', 'assessments', 'reviews'] as const
 type TableName = (typeof TABLES)[number]
 
 export interface Backup {
@@ -23,6 +23,8 @@ export async function exportBackup(): Promise<Backup> {
 export async function importBackup(data: unknown): Promise<void> {
   const b = data as Partial<Backup> | null
   if (!b || b.app !== 'curso-idiomas' || b.version !== 1 || typeof b.tables !== 'object' || !b.tables) throw new Error('Este arquivo não é uma cópia deste curso.')
+  // Cópias feitas antes do histórico de revisões continuam valendo.
+  b.tables.reviews ??= []
   for (const t of TABLES) if (!Array.isArray(b.tables[t])) throw new Error(`Cópia incompleta (falta "${t}").`)
   await db.transaction('rw', TABLES.map((t) => db.table(t)), async () => {
     for (const t of TABLES) {

@@ -119,14 +119,17 @@
   },
   {
    "id": "de-w05-a6-g4",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Kann ich zahlen mit Karte?",
-    "Kann ich mit Karte zahlen?"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Posso pagar com cartão?”",
+   "tokens": [
+    "Kann",
+    "ich",
+    "mit",
+    "Karte",
+    "zahlen"
    ],
-   "answer": 1,
+   "answer": "Kann ich mit Karte zahlen",
    "explanation": "A ação vai para o fim.",
    "example": {
     "text": "Kann ich mit Karte zahlen?",
@@ -145,16 +148,17 @@
   },
   {
    "id": "de-w05-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Stimmt so.”?",
+   "explanation": "Diz-se ao dar a gorjeta.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Stimmt so.",
+   "rate": 0.8,
    "options": [
     "A sopa está muito gostosa.",
     "Isto está salgado demais.",
     "Fique com o troco."
    ],
    "answer": 2,
-   "explanation": "Diz-se ao dar a gorjeta.",
    "why": [
     "“A sopa está muito gostosa.” se diz “Die Suppe schmeckt sehr gut.”.",
     "“Isto está salgado demais.” se diz “Das ist zu salzig.”.",
@@ -213,6 +217,25 @@
    "example": {
     "text": "Stimmt so.",
     "translation": "Fique com o troco."
+   }
+  },
+  {
+   "id": "de-w05-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Kann ich zahlen mit Karte?",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Kann ich mit Karte zahlen?"
+   ],
+   "explanation": "A ação vai para o fim.",
+   "example": {
+    "text": "Kann ich mit Karte zahlen?",
+    "translation": "Posso pagar com cartão?"
+   },
+   "more": {
+    "text": "Ja, die Suppe schmeckt sehr gut. Kann ich mit Karte zahlen?",
+    "translation": "Sim, a sopa está muito gostosa. Posso pagar com cartão?"
    }
   },
   {

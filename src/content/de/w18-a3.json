@@ -26,6 +26,35 @@
    }
   },
   {
+   "id": "de-w18-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Frau",
+     "translation": "mulher"
+    },
+    {
+     "term": "kennen",
+     "translation": "conhecer"
+    },
+    {
+     "term": "Endlich",
+     "translation": "finalmente"
+    },
+    {
+     "term": "hilfreich",
+     "translation": "útil, prestativo"
+    },
+    {
+     "term": "kam",
+     "translation": "veio, cheguei"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -93,10 +122,6 @@
     {
      "term": "denen",
      "translation": "que, a quem"
-    },
-    {
-     "term": "reist",
-     "translation": "(você) viaja"
     }
    ]
   },
@@ -121,10 +146,6 @@
     {
      "term": "denen",
      "translation": "que, a quem"
-    },
-    {
-     "term": "reist",
-     "translation": "(você) viaja"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -137,8 +158,8 @@
    "type": "words",
    "items": [
     {
-     "term": "behalten",
-     "translation": "manter"
+     "term": "reist",
+     "translation": "(você) viaja"
     },
     {
      "term": "genug",
@@ -165,8 +186,8 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "behalten",
-     "translation": "manter"
+     "term": "reist",
+     "translation": "(você) viaja"
     },
     {
      "term": "genug",
@@ -185,7 +206,11 @@
      "translation": "prometeu"
     }
    ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
+   "explanation": "Essas palavras aparecem daqui a pouco.",
+   "example": {
+    "text": "Und der Freund, mit dem du reist?",
+    "translation": "E o amigo com quem você viaja?"
+   }
   },
   {
    "id": "de-w18-a3-k1",
@@ -233,25 +258,26 @@
   },
   {
    "id": "de-w18-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “ajudar”?",
-   "options": [
-    "nett",
-    "helfen",
-    "der Freund"
-   ],
-   "answer": 1,
    "explanation": "helfen = ajudar",
-   "why": [
-    "“nett” quer dizer “legal, simpático”.",
-    "",
-    "“der Freund” quer dizer “amigo”."
-   ],
    "example": {
     "text": "Die Leute, denen ich helfe, sind nett.",
     "translation": "As pessoas que ajudo são legais."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "helfen",
+   "rate": 1.05,
+   "options": [
+    "legal, simpático",
+    "ajudar",
+    "amigo"
+   ],
+   "answer": 1,
+   "why": [
+    "“legal, simpático” se diz “nett”.",
+    "",
+    "“amigo” se diz “der Freund”."
+   ]
   },
   {
    "id": "de-w18-a3-d",
@@ -334,35 +360,49 @@
    "exampleTranslation": "As pessoas que ajudo são legais."
   },
   {
-   "id": "de-w18-a3-x1",
-   "term": "behalten",
-   "translation": "manter",
-   "example": "Mein Vater sagte, dass es eine schlechte Idee ist und dass ich meine Stelle behalten soll.",
-   "exampleTranslation": "Meu pai disse que era uma má ideia e que eu deveria manter meu emprego."
+   "id": "de-w18-a3-y1",
+   "term": "reise",
+   "translation": "(eu) viajo",
+   "example": "Der Freund, mit dem ich reise, heißt Leo.",
+   "exampleTranslation": "O amigo com quem viajo se chama Leo."
   },
   {
-   "id": "de-w18-a3-x2",
+   "id": "de-w18-a3-y2",
+   "term": "denen",
+   "translation": "que, a quem",
+   "example": "Die Leute, denen ich helfe, sind nett.",
+   "exampleTranslation": "As pessoas que ajudo são legais."
+  },
+  {
+   "id": "de-w18-a3-y3",
+   "term": "reist",
+   "translation": "(você) viaja",
+   "example": "Und der Freund, mit dem du reist?",
+   "exampleTranslation": "E o amigo com quem você viaja?"
+  },
+  {
+   "id": "de-w18-a3-x1",
    "term": "genug",
    "translation": "suficiente",
    "example": "Meine Schwester fragte, ob ich genug Geld hätte.",
    "exampleTranslation": "Minha irmã perguntou se eu tinha dinheiro suficiente."
   },
   {
-   "id": "de-w18-a3-x3",
+   "id": "de-w18-a3-x2",
    "term": "Tante",
    "translation": "tia",
    "example": "Meine Tante, die immer lacht, versprach, jeden Tag zu kommen.",
    "exampleTranslation": "Minha tia, que vive rindo, prometeu ir todo dia."
   },
   {
-   "id": "de-w18-a3-x4",
+   "id": "de-w18-a3-x3",
    "term": "lacht",
    "translation": "ri",
    "example": "Meine Tante, die immer lacht, versprach, jeden Tag zu kommen.",
    "exampleTranslation": "Minha tia, que vive rindo, prometeu ir todo dia."
   },
   {
-   "id": "de-w18-a3-x5",
+   "id": "de-w18-a3-x4",
    "term": "versprach",
    "translation": "prometeu",
    "example": "Meine Tante, die immer lacht, versprach, jeden Tag zu kommen.",

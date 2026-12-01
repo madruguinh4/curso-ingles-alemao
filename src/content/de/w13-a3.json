@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "de-w13-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Hand",
+     "translation": "mão"
+    },
+    {
+     "term": "freue",
+     "translation": "(me) alegro"
+    },
+    {
+     "term": "paar",
+     "translation": "(ein paar) alguns"
+    },
+    {
+     "term": "nächstes",
+     "translation": "próximo"
+    },
+    {
+     "term": "Bild",
+     "translation": "imagem, quadro"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -300,25 +329,26 @@
   },
   {
    "id": "de-w13-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “janela”?",
-   "options": [
-    "buchen",
-    "dürfen",
-    "das Fenster"
-   ],
-   "answer": 2,
    "explanation": "das Fenster = janela",
-   "why": [
-    "“buchen” quer dizer “reservar”.",
-    "“dürfen” quer dizer “ter permissão”.",
-    ""
-   ],
    "example": {
     "text": "Darf ich das Fenster öffnen?",
     "translation": "Posso abrir a janela?"
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "das Fenster",
+   "rate": 0.95,
+   "options": [
+    "reservar",
+    "ter permissão",
+    "janela"
+   ],
+   "answer": 2,
+   "why": [
+    "“reservar” se diz “buchen”.",
+    "“ter permissão” se diz “dürfen”.",
+    ""
+   ]
   },
   {
    "id": "de-w13-a3-d",
@@ -393,6 +423,62 @@
    "translation": "reservar",
    "example": "Man sollte früh buchen.",
    "exampleTranslation": "Convém reservar cedo."
+  },
+  {
+   "id": "de-w13-a3-y1",
+   "term": "darf",
+   "translation": "(eu, ele) pode, tem permissão",
+   "example": "Hier darf man nicht parken.",
+   "exampleTranslation": "Aqui não é permitido estacionar."
+  },
+  {
+   "id": "de-w13-a3-y2",
+   "term": "parken",
+   "translation": "estacionar",
+   "example": "Hier darf man nicht parken.",
+   "exampleTranslation": "Aqui não é permitido estacionar."
+  },
+  {
+   "id": "de-w13-a3-y3",
+   "term": "sollst",
+   "translation": "(você) deve",
+   "example": "Du sollst mehr trinken, sagt der Arzt.",
+   "exampleTranslation": "O médico disse para você beber mais."
+  },
+  {
+   "id": "de-w13-a3-y4",
+   "term": "sagt",
+   "translation": "(ele) diz",
+   "example": "Du sollst mehr trinken, sagt der Arzt.",
+   "exampleTranslation": "O médico disse para você beber mais."
+  },
+  {
+   "id": "de-w13-a3-y5",
+   "term": "sollte",
+   "translation": "deveria",
+   "example": "Man sollte früh buchen.",
+   "exampleTranslation": "Convém reservar cedo."
+  },
+  {
+   "id": "de-w13-a3-y6",
+   "term": "fotografieren",
+   "translation": "fotografar",
+   "example": "Darf man hier fotografieren?",
+   "exampleTranslation": "Pode fotografar aqui?"
+  },
+  {
+   "id": "de-w13-a3-y7",
+   "term": "verboten",
+   "translation": "proibido",
+   "example": "Nein, das ist verboten.",
+   "exampleTranslation": "Não, é proibido."
+  },
+  {
+   "id": "de-w13-a3-y8",
+   "term": "abgeben",
+   "translation": "entregar",
+   "example": "Muss ich die Tasche abgeben?",
+   "exampleTranslation": "Preciso entregar a bolsa?"
   },
   {
    "id": "de-w13-a3-x1",

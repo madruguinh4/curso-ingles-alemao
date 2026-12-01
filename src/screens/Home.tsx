@@ -2,12 +2,11 @@ import { Navigate, Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Play, RefreshCw, ClipboardCheck, ChevronRight, CheckCircle2, CircleDot, Circle, Languages, FastForward } from 'lucide-react'
 import { db, type Enrollment } from '../lib/db'
-import { skipLesson } from '../lib/skip'
 import { dueCards } from '../lib/srs'
 import { todayISO } from '../lib/dates'
 import { getVocab, lessonsFor, contentStats } from '../lib/content'
 import { MONTH_TITLES, TOTAL_WEEKS } from '../content/curriculum'
-import { currentCompletions, nextLesson, upcomingLessons, currentWeek, pendingAssessments, lessonStatus } from '../lib/course'
+import { currentCompletions, nextLesson, upcomingLessons, currentWeek, pendingAssessments, pendingCheckpoints, lessonStatus } from '../lib/course'
 import { studyStats } from '../lib/study'
 import { LANGUAGE_NAMES } from '../lib/types'
 import { useActiveEnrollment } from '../state/useEnrollments'
@@ -45,6 +44,7 @@ function Today({ e, name, canSwitch }: { e: Enrollment; name: string; canSwitch:
   const doneCount = completions.filter((c) => c.completedAt && !c.skipped).length
   const upcoming = upcomingLessons(lessons, completions, 5)
   const checks = pendingAssessments(lang, completions, assessed)
+  const checkpoints = pendingCheckpoints(lang, completions, assessed)
   const study = studyStats(days.map((d) => d.date), today)
   const hour = new Date().getHours()
   const greet = hour < 12 ? 'Bom dia' : hour < 18 ? 'Boa tarde' : 'Boa noite'
@@ -77,7 +77,7 @@ function Today({ e, name, canSwitch }: { e: Enrollment; name: string; canSwitch:
           <p className="text-sm muted mt-1">{next.objective}</p>
           <Button className="mt-4" block to={`/lesson/${eid}/${next.id}`} icon={<Play size={18} />}>{lessonStatus(next.id, completions) === 'progress' ? 'Continuar aula' : 'Começar aula'}</Button>
           <div className="flex justify-between mt-2">
-            <Button variant="ghost" size="sm" icon={<FastForward size={16} />} onClick={() => skipLesson(eid, next.id)}>Já sei isso — pular</Button>
+            <Button variant="ghost" size="sm" icon={<FastForward size={16} />} to={`/skip/${eid}/${next.id}`}>Já sei isso — fazer o teste</Button>
             <Button variant="ghost" size="sm" to={`/map/${eid}`}>Escolher outra aula</Button>
           </div>
         </Card>
@@ -95,6 +95,14 @@ function Today({ e, name, canSwitch }: { e: Enrollment; name: string; canSwitch:
           <ChevronRight className="muted" />
         </Link>
       )}
+
+      {checkpoints.map((c) => (
+        <Link key={c} to={`/assessment/${eid}/${100 + c}`} className="card flex items-center gap-3">
+          <span className="grid place-items-center rounded-2xl" style={{ width: 44, height: 44, background: 'var(--ok-soft)', color: 'var(--ok)' }}><ClipboardCheck size={22} /></span>
+          <span className="grow"><b>Revisão geral {c}</b><span className="block text-sm muted">Unidades {c * 4 - 3} a {c * 4}: veja o que ficou e o que rever.</span></span>
+          <ChevronRight className="muted" />
+        </Link>
+      ))}
 
       {checks.map((w) => (
         <Link key={w.id} to={`/assessment/${eid}/${w.number}`} className="card flex items-center gap-3">

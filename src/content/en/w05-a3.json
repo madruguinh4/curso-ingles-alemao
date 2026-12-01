@@ -23,6 +23,35 @@
    }
   },
   {
+   "id": "en-w05-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "milk",
+     "translation": "leite"
+    },
+    {
+     "term": "orange",
+     "translation": "laranja"
+    },
+    {
+     "term": "wonderful",
+     "translation": "maravilhoso"
+    },
+    {
+     "term": "we",
+     "translation": "nós"
+    },
+    {
+     "term": "mother",
+     "translation": "mãe"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -226,25 +255,26 @@
   },
   {
    "id": "en-w05-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “arroz”?",
-   "options": [
-    "apple",
-    "rice",
-    "sugar"
-   ],
-   "answer": 1,
    "explanation": "rice = arroz",
-   "why": [
-    "“apple” quer dizer “maçã”.",
-    "",
-    "“sugar” quer dizer “açúcar”."
-   ],
    "example": {
     "text": "We don't have any rice.",
     "translation": "Não temos arroz nenhum."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "rice",
+   "rate": 0.8,
+   "options": [
+    "maçã",
+    "arroz",
+    "açúcar"
+   ],
+   "answer": 1,
+   "why": [
+    "“maçã” se diz “apple”.",
+    "",
+    "“açúcar” se diz “sugar”."
+   ]
   },
   {
    "id": "en-w05-a3-d",
@@ -330,6 +360,41 @@
    "translation": "querer",
    "example": "How many apples do you want?",
    "exampleTranslation": "Quantas maçãs você quer?"
+  },
+  {
+   "id": "en-w05-a3-y1",
+   "term": "three",
+   "translation": "três",
+   "example": "There are three eggs.",
+   "exampleTranslation": "Tem três ovos."
+  },
+  {
+   "id": "en-w05-a3-y2",
+   "term": "eggs",
+   "translation": "ovos",
+   "example": "There are three eggs.",
+   "exampleTranslation": "Tem três ovos."
+  },
+  {
+   "id": "en-w05-a3-y3",
+   "term": "many",
+   "translation": "muitos",
+   "example": "How many apples do you want?",
+   "exampleTranslation": "Quantas maçãs você quer?"
+  },
+  {
+   "id": "en-w05-a3-y4",
+   "term": "apples",
+   "translation": "maçãs",
+   "example": "How many apples do you want?",
+   "exampleTranslation": "Quantas maçãs você quer?"
+  },
+  {
+   "id": "en-w05-a3-y5",
+   "term": "much",
+   "translation": "muito",
+   "example": "How much sugar do you want?",
+   "exampleTranslation": "Quanto açúcar você quer?"
   }
  ]
 }

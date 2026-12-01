@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "en-w12-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "eaten",
+     "translation": "comido"
+    },
+    {
+     "term": "twice",
+     "translation": "duas vezes"
+    },
+    {
+     "term": "pass",
+     "translation": "passar"
+    },
+    {
+     "term": "museum",
+     "translation": "museu"
+    },
+    {
+     "term": "better",
+     "translation": "melhor"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -144,10 +173,6 @@
     {
      "term": "moved",
      "translation": "mudou-se"
-    },
-    {
-     "term": "because",
-     "translation": "porque"
     }
    ]
   },
@@ -172,10 +197,6 @@
     {
      "term": "moved",
      "translation": "mudou-se"
-    },
-    {
-     "term": "because",
-     "translation": "porque"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -230,25 +251,26 @@
   },
   {
    "id": "en-w12-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “ainda, já”?",
-   "options": [
-    "still",
-    "just",
-    "yet"
-   ],
-   "answer": 2,
    "explanation": "yet = ainda, já",
-   "why": [
-    "“still” quer dizer “ainda”.",
-    "“just” quer dizer “acabou de, agora mesmo”.",
-    ""
-   ],
    "example": {
     "text": "We haven't eaten yet.",
     "translation": "Ainda não comemos."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "yet",
+   "rate": 0.95,
+   "options": [
+    "ainda",
+    "acabou de, agora mesmo",
+    "ainda, já"
+   ],
+   "answer": 2,
+   "why": [
+    "“ainda” se diz “still”.",
+    "“acabou de, agora mesmo” se diz “just”.",
+    ""
+   ]
   },
   {
    "id": "en-w12-a3-d",
@@ -322,6 +344,34 @@
    "exampleTranslation": "Ele ainda mora aqui."
   },
   {
+   "id": "en-w12-a3-y1",
+   "term": "haven't",
+   "translation": "não (tenho feito)",
+   "example": "We haven't eaten yet.",
+   "exampleTranslation": "Ainda não comemos."
+  },
+  {
+   "id": "en-w12-a3-y2",
+   "term": "done",
+   "translation": "feito",
+   "example": "Have you done it yet?",
+   "exampleTranslation": "Você já fez isso?"
+  },
+  {
+   "id": "en-w12-a3-y3",
+   "term": "arrived",
+   "translation": "chegou, chegado",
+   "example": "No, I've just arrived.",
+   "exampleTranslation": "Não, acabei de chegar."
+  },
+  {
+   "id": "en-w12-a3-y4",
+   "term": "cooked",
+   "translation": "cozinhou, cozinhado",
+   "example": "I've already cooked.",
+   "exampleTranslation": "Eu já cozinhei."
+  },
+  {
    "id": "en-w12-a3-x1",
    "term": "hasn't",
    "translation": "não (tem feito)",
@@ -332,13 +382,6 @@
    "id": "en-w12-a3-x2",
    "term": "moved",
    "translation": "mudou-se",
-   "example": "She hasn't moved yet, because she is still learning Spanish.",
-   "exampleTranslation": "Ainda não se mudou, porque ainda está aprendendo espanhol."
-  },
-  {
-   "id": "en-w12-a3-x3",
-   "term": "because",
-   "translation": "porque",
    "example": "She hasn't moved yet, because she is still learning Spanish.",
    "exampleTranslation": "Ainda não se mudou, porque ainda está aprendendo espanhol."
   }

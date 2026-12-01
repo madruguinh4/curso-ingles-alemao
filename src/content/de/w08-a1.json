@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w08-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Stift",
+     "translation": "caneta, lápis"
+    },
+    {
+     "term": "Telefonnummer",
+     "translation": "número de telefone"
+    },
+    {
+     "term": "kauft",
+     "translation": "(ele) compra"
+    },
+    {
+     "term": "blaue",
+     "translation": "azul"
+    },
+    {
+     "term": "erinnere",
+     "translation": "(me) lembro"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -178,25 +207,26 @@
   },
   {
    "id": "de-w08-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “cansado”?",
-   "options": [
-    "müde",
-    "die Party",
-    "der Film"
-   ],
-   "answer": 0,
    "explanation": "müde = cansado",
-   "why": [
-    "",
-    "“die Party” quer dizer “festa”.",
-    "“der Film” quer dizer “filme”."
-   ],
    "example": {
     "text": "Wir waren müde.",
     "translation": "Nós estávamos cansados."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "müde",
+   "rate": 0.8,
+   "options": [
+    "cansado",
+    "festa",
+    "filme"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“festa” se diz “die Party”.",
+    "“filme” se diz “der Film”."
+   ]
   },
   {
    "id": "de-w08-a1-d",
@@ -288,6 +318,13 @@
    "translation": "tinha",
    "example": "Ich hatte keine Zeit.",
    "exampleTranslation": "Eu não tinha tempo."
+  },
+  {
+   "id": "de-w08-a1-y1",
+   "term": "warst",
+   "translation": "(você) estava",
+   "example": "Warst du auf der Party?",
+   "exampleTranslation": "Você estava na festa?"
   }
  ]
 }

@@ -67,14 +67,16 @@
   },
   {
    "id": "en-w03-a4-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "short hair",
-    "hair short"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele tem cabelo curto.”",
+   "tokens": [
+    "He",
+    "has",
+    "short",
+    "hair"
    ],
-   "answer": 0,
+   "answer": "He has short hair",
    "explanation": "A característica vem antes: short hair.",
    "example": {
     "text": "He has short hair.",
@@ -153,16 +155,17 @@
   },
   {
    "id": "en-w03-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “He isn't shy.”?",
+   "explanation": "Não é = isn't.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "He isn't shy.",
+   "rate": 0.8,
    "options": [
     "Ele não é tímido.",
     "Ela é alta.",
     "Ele tem cabelo curto."
    ],
    "answer": 0,
-   "explanation": "Não é = isn't.",
    "why": [
     "",
     "“Ela é alta.” se diz “She is tall.”.",
@@ -232,13 +235,13 @@
    }
   },
   {
-   "id": "en-w03-a4-t",
+   "id": "en-w03-a4-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Ele tem cabelo curto.",
-   "instruction": "Escreva em inglês. Use: short",
+   "prompt": "hair short",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
-    "He has short hair."
+    "short hair"
    ],
    "explanation": "A característica vem antes: short hair.",
    "example": {
@@ -248,6 +251,25 @@
    "more": {
     "text": "Yes, he's tall and he has short hair.",
     "translation": "Sim, ele é alto e tem cabelo curto."
+   }
+  },
+  {
+   "id": "en-w03-a4-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Meu amigo é engraçado.",
+   "instruction": "Escreva em inglês. Use: funny",
+   "answers": [
+    "My friend is funny."
+   ],
+   "explanation": "Funny = engraçado.",
+   "example": {
+    "text": "My friend is funny.",
+    "translation": "Meu amigo é engraçado."
+   },
+   "more": {
+    "text": "No, he isn't. He's very funny!",
+    "translation": "Não. Ele é muito engraçado!"
    }
   },
   {

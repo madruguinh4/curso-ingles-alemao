@@ -1,0 +1,419 @@
+{
+ "id": "en-w16-a10",
+ "weekId": "en-w16",
+ "language": "en",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "herself",
+     "translation": "ela mesma"
+    },
+    {
+     "term": "upset",
+     "translation": "chateado"
+    },
+    {
+     "term": "request",
+     "translation": "pedido"
+    },
+    {
+     "term": "deep",
+     "translation": "fundo"
+    },
+    {
+     "term": "couple",
+     "translation": "casal"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "herself",
+     "translation": "ela mesma"
+    },
+    {
+     "term": "upset",
+     "translation": "chateado"
+    },
+    {
+     "term": "request",
+     "translation": "pedido"
+    },
+    {
+     "term": "deep",
+     "translation": "fundo"
+    },
+    {
+     "term": "couple",
+     "translation": "casal"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "envelope",
+     "translation": "envelope"
+    },
+    {
+     "term": "blanket",
+     "translation": "cobertor"
+    },
+    {
+     "term": "alarm",
+     "translation": "alarme"
+    },
+    {
+     "term": "Mix",
+     "translation": "misturar"
+    },
+    {
+     "term": "meaning",
+     "translation": "significado"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "envelope",
+     "translation": "envelope"
+    },
+    {
+     "term": "blanket",
+     "translation": "cobertor"
+    },
+    {
+     "term": "alarm",
+     "translation": "alarme"
+    },
+    {
+     "term": "Mix",
+     "translation": "misturar"
+    },
+    {
+     "term": "meaning",
+     "translation": "significado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w16-a10-s1",
+   "explanation": "herself = ela mesma",
+   "example": {
+    "text": "She hurt herself this morning.",
+    "translation": "Ela se machucou esta manhã."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She hurt herself this morning.",
+   "rate": 1.05,
+   "options": [
+    "Ele está nervoso por causa disso.",
+    "Tenho um pedido.",
+    "Ela se machucou esta manhã."
+   ],
+   "answer": 2,
+   "why": [
+    "“Ele está nervoso por causa disso.” se diz “He's very upset by this.”.",
+    "“Tenho um pedido.” se diz “I have a request.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w16-a10-s2",
+   "explanation": "upset = chateado",
+   "example": {
+    "text": "He's very upset by this.",
+    "translation": "Ele está nervoso por causa disso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele está nervoso por causa disso.”",
+   "tokens": [
+    "He's",
+    "very",
+    "upset",
+    "by",
+    "this"
+   ],
+   "answer": "He's very upset by this"
+  },
+  {
+   "id": "en-w16-a10-s3",
+   "explanation": "request = pedido",
+   "example": {
+    "text": "I have a request.",
+    "translation": "Tenho um pedido."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have a ___. (Tenho um pedido.)",
+   "answers": [
+    "request"
+   ]
+  },
+  {
+   "id": "en-w16-a10-s4",
+   "explanation": "deep = fundo",
+   "example": {
+    "text": "How deep is this well?",
+    "translation": "Quão profundo é este poço?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How deep is this well?",
+   "rate": 1.05,
+   "options": [
+    "Quão profundo é este poço?",
+    "A gente era um casal perfeito.",
+    "Você precisa de um envelope?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A gente era um casal perfeito.” se diz “We were a perfect couple.”.",
+    "“Você precisa de um envelope?” se diz “Do you need an envelope?”."
+   ]
+  },
+  {
+   "id": "en-w16-a10-s5",
+   "explanation": "couple = casal",
+   "example": {
+    "text": "We were a perfect couple.",
+    "translation": "A gente era um casal perfeito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A gente era um casal perfeito.”",
+   "tokens": [
+    "We",
+    "were",
+    "a",
+    "perfect",
+    "couple"
+   ],
+   "answer": "We were a perfect couple"
+  },
+  {
+   "id": "en-w16-a10-s6",
+   "explanation": "envelope = envelope",
+   "example": {
+    "text": "Do you need an envelope?",
+    "translation": "Você precisa de um envelope?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you need an ___? (Você precisa de um envelope?)",
+   "answers": [
+    "envelope"
+   ]
+  },
+  {
+   "id": "en-w16-a10-s7",
+   "explanation": "blanket = cobertor",
+   "example": {
+    "text": "They have only one blanket.",
+    "translation": "Eles só têm um cobertor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "They have only one blanket.",
+   "rate": 1.05,
+   "options": [
+    "Eles só têm um cobertor.",
+    "Este carro tem um alarme.",
+    "Misture dois ovos e uma xícara de açúcar."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Este carro tem um alarme.” se diz “This car has an alarm.”.",
+    "“Misture dois ovos e uma xícara de açúcar.” se diz “Mix three eggs and a cup of sugar.”."
+   ]
+  },
+  {
+   "id": "en-w16-a10-s8",
+   "explanation": "alarm = alarme",
+   "example": {
+    "text": "This car has an alarm.",
+    "translation": "Este carro tem um alarme."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este carro tem um alarme.”",
+   "tokens": [
+    "This",
+    "car",
+    "has",
+    "an",
+    "alarm"
+   ],
+   "answer": "This car has an alarm"
+  },
+  {
+   "id": "en-w16-a10-s9",
+   "explanation": "Mix = misturar",
+   "example": {
+    "text": "Mix three eggs and a cup of sugar.",
+    "translation": "Misture dois ovos e uma xícara de açúcar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ three eggs and a cup of sugar. (Misture dois ovos e uma xícara de açúcar.)",
+   "answers": [
+    "Mix"
+   ]
+  },
+  {
+   "id": "en-w16-a10-s10",
+   "explanation": "meaning = significado",
+   "example": {
+    "text": "Every dream has meaning.",
+    "translation": "Todo sonho tem um sentido."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Every dream has meaning.",
+   "rate": 1.05,
+   "options": [
+    "Ela se machucou esta manhã.",
+    "Todo sonho tem um sentido.",
+    "Ele está nervoso por causa disso."
+   ],
+   "answer": 1,
+   "why": [
+    "“Ela se machucou esta manhã.” se diz “She hurt herself this morning.”.",
+    "",
+    "“Ele está nervoso por causa disso.” se diz “He's very upset by this.”."
+   ]
+  },
+  {
+   "id": "en-w16-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She hurt herself this morning.",
+   "answers": [
+    "She hurt herself this morning."
+   ],
+   "explanation": "Ela se machucou esta manhã.",
+   "lang": "en",
+   "example": {
+    "text": "She hurt herself this morning.",
+    "translation": "Ela se machucou esta manhã."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w16-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "She hurt herself this morning.\nHe's very upset by this.\nI have a request.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w16-a10-v1",
+   "term": "herself",
+   "translation": "ela mesma",
+   "example": "She hurt herself this morning.",
+   "exampleTranslation": "Ela se machucou esta manhã."
+  },
+  {
+   "id": "en-w16-a10-v2",
+   "term": "upset",
+   "translation": "chateado",
+   "example": "He's very upset by this.",
+   "exampleTranslation": "Ele está nervoso por causa disso."
+  },
+  {
+   "id": "en-w16-a10-v3",
+   "term": "request",
+   "translation": "pedido",
+   "example": "I have a request.",
+   "exampleTranslation": "Tenho um pedido."
+  },
+  {
+   "id": "en-w16-a10-v4",
+   "term": "deep",
+   "translation": "fundo",
+   "example": "How deep is this well?",
+   "exampleTranslation": "Quão profundo é este poço?"
+  },
+  {
+   "id": "en-w16-a10-v5",
+   "term": "couple",
+   "translation": "casal",
+   "example": "We were a perfect couple.",
+   "exampleTranslation": "A gente era um casal perfeito."
+  },
+  {
+   "id": "en-w16-a10-v6",
+   "term": "envelope",
+   "translation": "envelope",
+   "example": "Do you need an envelope?",
+   "exampleTranslation": "Você precisa de um envelope?"
+  },
+  {
+   "id": "en-w16-a10-v7",
+   "term": "blanket",
+   "translation": "cobertor",
+   "example": "They have only one blanket.",
+   "exampleTranslation": "Eles só têm um cobertor."
+  },
+  {
+   "id": "en-w16-a10-v8",
+   "term": "alarm",
+   "translation": "alarme",
+   "example": "This car has an alarm.",
+   "exampleTranslation": "Este carro tem um alarme."
+  },
+  {
+   "id": "en-w16-a10-v9",
+   "term": "Mix",
+   "translation": "misturar",
+   "example": "Mix three eggs and a cup of sugar.",
+   "exampleTranslation": "Misture dois ovos e uma xícara de açúcar."
+  },
+  {
+   "id": "en-w16-a10-v10",
+   "term": "meaning",
+   "translation": "significado",
+   "example": "Every dream has meaning.",
+   "exampleTranslation": "Todo sonho tem um sentido."
+  }
+ ],
+ "sources": [
+  "7383154",
+  "1370209",
+  "2358799",
+  "3818573",
+  "2511831",
+  "1037336",
+  "1572804",
+  "3826832",
+  "325209",
+  "5237052"
+ ]
+}

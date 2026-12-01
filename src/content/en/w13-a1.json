@@ -23,6 +23,35 @@
    }
   },
   {
+   "id": "en-w13-a1-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "fantastic",
+     "translation": "fantástico"
+    },
+    {
+     "term": "cross",
+     "translation": "atravessar"
+    },
+    {
+     "term": "seriously",
+     "translation": "a sério"
+    },
+    {
+     "term": "fifteen",
+     "translation": "quinze"
+    },
+    {
+     "term": "blame",
+     "translation": "culpar"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -184,25 +213,26 @@
   },
   {
    "id": "en-w13-a1-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “estacionar”?",
-   "options": [
-    "park",
-    "sign",
-    "get up"
-   ],
-   "answer": 0,
    "explanation": "park = estacionar",
-   "why": [
-    "",
-    "“sign” quer dizer “assinar”.",
-    "“get up” quer dizer “levantar-se”."
-   ],
    "example": {
     "text": "You mustn't park here.",
     "translation": "É proibido estacionar aqui."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "park",
+   "rate": 0.95,
+   "options": [
+    "estacionar",
+    "assinar",
+    "levantar-se"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“assinar” se diz “sign”.",
+    "“levantar-se” se diz “get up”."
+   ]
   },
   {
    "id": "en-w13-a1-d",
@@ -274,6 +304,13 @@
    "translation": "assinar",
    "example": "Do I have to sign this?",
    "exampleTranslation": "Tenho que assinar isto?"
+  },
+  {
+   "id": "en-w13-a1-y1",
+   "term": "mustn't",
+   "translation": "não pode (proibido)",
+   "example": "You mustn't park here.",
+   "exampleTranslation": "É proibido estacionar aqui."
   },
   {
    "id": "en-w13-a1-x1",

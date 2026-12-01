@@ -1,0 +1,491 @@
+{
+ "id": "en-w02-a7",
+ "weekId": "en-w02",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "TV",
+     "translation": "televisão"
+    },
+    {
+     "term": "dance",
+     "translation": "dançar"
+    },
+    {
+     "term": "mouth",
+     "translation": "boca"
+    },
+    {
+     "term": "lunch",
+     "translation": "almoço"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "TV",
+     "translation": "televisão"
+    },
+    {
+     "term": "dance",
+     "translation": "dançar"
+    },
+    {
+     "term": "mouth",
+     "translation": "boca"
+    },
+    {
+     "term": "lunch",
+     "translation": "almoço"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "almost",
+     "translation": "quase"
+    },
+    {
+     "term": "chair",
+     "translation": "cadeira"
+    },
+    {
+     "term": "dark",
+     "translation": "escuro"
+    },
+    {
+     "term": "story",
+     "translation": "história"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "almost",
+     "translation": "quase"
+    },
+    {
+     "term": "chair",
+     "translation": "cadeira"
+    },
+    {
+     "term": "dark",
+     "translation": "escuro"
+    },
+    {
+     "term": "story",
+     "translation": "história"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "forget",
+     "translation": "esquecer"
+    },
+    {
+     "term": "age",
+     "translation": "idade"
+    },
+    {
+     "term": "at",
+     "translation": "em, às"
+    },
+    {
+     "term": "the",
+     "translation": "o, a, os, as"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "forget",
+     "translation": "esquecer"
+    },
+    {
+     "term": "age",
+     "translation": "idade"
+    },
+    {
+     "term": "at",
+     "translation": "em, às"
+    },
+    {
+     "term": "the",
+     "translation": "o, a, os, as"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w02-a7-s1",
+   "explanation": "TV = televisão",
+   "example": {
+    "text": "Do you have a TV?",
+    "translation": "Você tem televisão?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you have a TV?",
+   "rate": 0.8,
+   "options": [
+    "Você tem televisão?",
+    "Posso dançar aqui?",
+    "Minha boca está limpa."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Posso dançar aqui?” se diz “Can I dance here?”.",
+    "“Minha boca está limpa.” se diz “My mouth is clean.”."
+   ]
+  },
+  {
+   "id": "en-w02-a7-s2",
+   "explanation": "dance = dançar",
+   "example": {
+    "text": "Can I dance here?",
+    "translation": "Posso dançar aqui?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Posso dançar aqui?”",
+   "tokens": [
+    "Can",
+    "I",
+    "dance",
+    "here"
+   ],
+   "answer": "Can I dance here"
+  },
+  {
+   "id": "en-w02-a7-s3",
+   "explanation": "mouth = boca",
+   "example": {
+    "text": "My mouth is clean.",
+    "translation": "Minha boca está limpa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My ___ is clean. (Minha boca está limpa.)",
+   "answers": [
+    "mouth"
+   ]
+  },
+  {
+   "id": "en-w02-a7-s4",
+   "explanation": "lunch = almoço",
+   "example": {
+    "text": "Where do you have lunch?",
+    "translation": "Onde você almoça?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Where do you have lunch?",
+   "rate": 0.8,
+   "options": [
+    "Eu tenho quase trinta anos.",
+    "Onde você almoça?",
+    "Eu amo aquela cadeira."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu tenho quase trinta anos.” se diz “I'm almost thirty years old.”.",
+    "",
+    "“Eu amo aquela cadeira.” se diz “I love that chair.”."
+   ]
+  },
+  {
+   "id": "en-w02-a7-s5",
+   "explanation": "almost = quase",
+   "example": {
+    "text": "I'm almost thirty years old.",
+    "translation": "Eu tenho quase trinta anos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tenho quase trinta anos.”",
+   "tokens": [
+    "I'm",
+    "almost",
+    "thirty",
+    "years",
+    "old"
+   ],
+   "answer": "I'm almost thirty years old"
+  },
+  {
+   "id": "en-w02-a7-s6",
+   "explanation": "chair = cadeira",
+   "example": {
+    "text": "I love that chair.",
+    "translation": "Eu amo aquela cadeira."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I love that ___. (Eu amo aquela cadeira.)",
+   "answers": [
+    "chair"
+   ]
+  },
+  {
+   "id": "en-w02-a7-s7",
+   "explanation": "dark = escuro",
+   "example": {
+    "text": "It's dark in here.",
+    "translation": "Está escuro aqui dentro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's dark in here.",
+   "rate": 0.8,
+   "options": [
+    "Eu acredito nessa história.",
+    "Está escuro aqui dentro.",
+    "Esqueci seu número de telefone."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu acredito nessa história.” se diz “I believe that story.”.",
+    "",
+    "“Esqueci seu número de telefone.” se diz “I forget your phone number.”."
+   ]
+  },
+  {
+   "id": "en-w02-a7-s8",
+   "explanation": "story = história",
+   "example": {
+    "text": "I believe that story.",
+    "translation": "Eu acredito nessa história."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu acredito nessa história.”",
+   "tokens": [
+    "I",
+    "believe",
+    "that",
+    "story"
+   ],
+   "answer": "I believe that story"
+  },
+  {
+   "id": "en-w02-a7-s9",
+   "explanation": "forget = esquecer",
+   "example": {
+    "text": "I forget your phone number.",
+    "translation": "Esqueci seu número de telefone."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ your phone number. (Esqueci seu número de telefone.)",
+   "answers": [
+    "forget"
+   ]
+  },
+  {
+   "id": "en-w02-a7-s10",
+   "explanation": "age = idade",
+   "example": {
+    "text": "What is your age?",
+    "translation": "Qual é a sua idade?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What is your age?",
+   "rate": 0.8,
+   "options": [
+    "Qual é a sua idade?",
+    "Você tem televisão?",
+    "Posso dançar aqui?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você tem televisão?” se diz “Do you have a TV?”.",
+    "“Posso dançar aqui?” se diz “Can I dance here?”."
+   ]
+  },
+  {
+   "id": "en-w02-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Do you have a TV?",
+   "answers": [
+    "Do you have a TV?"
+   ],
+   "explanation": "Você tem televisão?",
+   "lang": "en",
+   "example": {
+    "text": "Do you have a TV?",
+    "translation": "Você tem televisão?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "At the hospital",
+   "sentences": [
+    {
+     "text": "My name is Julia.",
+     "translation": "Meu nome é Julia."
+    },
+    {
+     "text": "I am thirty years old.",
+     "translation": "Eu tenho trinta anos."
+    },
+    {
+     "text": "I am a nurse and I work in a hospital.",
+     "translation": "Sou enfermeira e trabalho em um hospital."
+    },
+    {
+     "text": "My brother is a student.",
+     "translation": "Meu irmão é estudante."
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Julia faz?",
+   "options": [
+    "É enfermeira",
+    "É estudante",
+    "É professora"
+   ],
+   "answer": 0,
+   "explanation": "É enfermeira.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "I am a nurse and I work in a hospital.",
+    "translation": "Sou enfermeira e trabalho em um hospital."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w02-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Do you have a TV?\nCan I dance here?\nMy mouth is clean.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w02-a7-v1",
+   "term": "TV",
+   "translation": "televisão",
+   "example": "Do you have a TV?",
+   "exampleTranslation": "Você tem televisão?"
+  },
+  {
+   "id": "en-w02-a7-v2",
+   "term": "dance",
+   "translation": "dançar",
+   "example": "Can I dance here?",
+   "exampleTranslation": "Posso dançar aqui?"
+  },
+  {
+   "id": "en-w02-a7-v3",
+   "term": "mouth",
+   "translation": "boca",
+   "example": "My mouth is clean.",
+   "exampleTranslation": "Minha boca está limpa."
+  },
+  {
+   "id": "en-w02-a7-v4",
+   "term": "lunch",
+   "translation": "almoço",
+   "example": "Where do you have lunch?",
+   "exampleTranslation": "Onde você almoça?"
+  },
+  {
+   "id": "en-w02-a7-v5",
+   "term": "almost",
+   "translation": "quase",
+   "example": "I'm almost thirty years old.",
+   "exampleTranslation": "Eu tenho quase trinta anos."
+  },
+  {
+   "id": "en-w02-a7-v6",
+   "term": "chair",
+   "translation": "cadeira",
+   "example": "I love that chair.",
+   "exampleTranslation": "Eu amo aquela cadeira."
+  },
+  {
+   "id": "en-w02-a7-v7",
+   "term": "dark",
+   "translation": "escuro",
+   "example": "It's dark in here.",
+   "exampleTranslation": "Está escuro aqui dentro."
+  },
+  {
+   "id": "en-w02-a7-v8",
+   "term": "story",
+   "translation": "história",
+   "example": "I believe that story.",
+   "exampleTranslation": "Eu acredito nessa história."
+  },
+  {
+   "id": "en-w02-a7-v9",
+   "term": "forget",
+   "translation": "esquecer",
+   "example": "I forget your phone number.",
+   "exampleTranslation": "Esqueci seu número de telefone."
+  },
+  {
+   "id": "en-w02-a7-v10",
+   "term": "age",
+   "translation": "idade",
+   "example": "What is your age?",
+   "exampleTranslation": "Qual é a sua idade?"
+  }
+ ],
+ "sources": [
+  "2648849",
+  "510569",
+  "1346183",
+  "5899003",
+  "5191973",
+  "25535",
+  "1606601",
+  "254738",
+  "16966",
+  "389935"
+ ]
+}

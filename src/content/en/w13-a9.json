@@ -1,0 +1,419 @@
+{
+ "id": "en-w13-a9",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "complete",
+     "translation": "completo"
+    },
+    {
+     "term": "noon",
+     "translation": "meio-dia"
+    },
+    {
+     "term": "plate",
+     "translation": "prato"
+    },
+    {
+     "term": "author",
+     "translation": "autor"
+    },
+    {
+     "term": "attractive",
+     "translation": "atraente"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "complete",
+     "translation": "completo"
+    },
+    {
+     "term": "noon",
+     "translation": "meio-dia"
+    },
+    {
+     "term": "plate",
+     "translation": "prato"
+    },
+    {
+     "term": "author",
+     "translation": "autor"
+    },
+    {
+     "term": "attractive",
+     "translation": "atraente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "lake",
+     "translation": "lago"
+    },
+    {
+     "term": "final",
+     "translation": "final"
+    },
+    {
+     "term": "easily",
+     "translation": "facilmente"
+    },
+    {
+     "term": "account",
+     "translation": "conta"
+    },
+    {
+     "term": "realize",
+     "translation": "perceber"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "lake",
+     "translation": "lago"
+    },
+    {
+     "term": "final",
+     "translation": "final"
+    },
+    {
+     "term": "easily",
+     "translation": "facilmente"
+    },
+    {
+     "term": "account",
+     "translation": "conta"
+    },
+    {
+     "term": "realize",
+     "translation": "perceber"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w13-a9-s1",
+   "explanation": "complete = completo",
+   "example": {
+    "text": "Let's complete this picture quickly.",
+    "translation": "Vamos completar esta imagem rapidamente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Let's complete this picture quickly.",
+   "rate": 0.95,
+   "options": [
+    "Vamos completar esta imagem rapidamente.",
+    "Eu almoço ao meio dia.",
+    "Lava seu prato, por favor."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu almoço ao meio dia.” se diz “I have lunch at noon.”.",
+    "“Lava seu prato, por favor.” se diz “Wash your plate, please.”."
+   ]
+  },
+  {
+   "id": "en-w13-a9-s2",
+   "explanation": "noon = meio-dia",
+   "example": {
+    "text": "I have lunch at noon.",
+    "translation": "Eu almoço ao meio dia."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu almoço ao meio dia.”",
+   "tokens": [
+    "I",
+    "have",
+    "lunch",
+    "at",
+    "noon"
+   ],
+   "answer": "I have lunch at noon"
+  },
+  {
+   "id": "en-w13-a9-s3",
+   "explanation": "plate = prato",
+   "example": {
+    "text": "Wash your plate, please.",
+    "translation": "Lava seu prato, por favor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wash your ___, please. (Lava seu prato, por favor.)",
+   "answers": [
+    "plate"
+   ]
+  },
+  {
+   "id": "en-w13-a9-s4",
+   "explanation": "author = autor",
+   "example": {
+    "text": "I want to be an author.",
+    "translation": "Eu quero ser escritor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I want to be an author.",
+   "rate": 0.95,
+   "options": [
+    "Eu quero ser escritor.",
+    "Você acha que ela é atraente?",
+    "Posso nadar nesse lago?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você acha que ela é atraente?” se diz “Do you think she's attractive?”.",
+    "“Posso nadar nesse lago?” se diz “May I swim in this lake?”."
+   ]
+  },
+  {
+   "id": "en-w13-a9-s5",
+   "explanation": "attractive = atraente",
+   "example": {
+    "text": "Do you think she's attractive?",
+    "translation": "Você acha que ela é atraente?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você acha que ela é atraente?”",
+   "tokens": [
+    "Do",
+    "you",
+    "think",
+    "she's",
+    "attractive"
+   ],
+   "answer": "Do you think she's attractive"
+  },
+  {
+   "id": "en-w13-a9-s6",
+   "explanation": "lake = lago",
+   "example": {
+    "text": "May I swim in this lake?",
+    "translation": "Posso nadar nesse lago?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "May I swim in this ___? (Posso nadar nesse lago?)",
+   "answers": [
+    "lake"
+   ]
+  },
+  {
+   "id": "en-w13-a9-s7",
+   "explanation": "final = final",
+   "example": {
+    "text": "This is my final offer.",
+    "translation": "Esta é a minha oferta final."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is my final offer.",
+   "rate": 0.95,
+   "options": [
+    "Consigo ler em espanhol facilmente.",
+    "Esta é a minha oferta final.",
+    "Eu gostaria de abrir uma conta."
+   ],
+   "answer": 1,
+   "why": [
+    "“Consigo ler em espanhol facilmente.” se diz “I can read Spanish easily.”.",
+    "",
+    "“Eu gostaria de abrir uma conta.” se diz “I'd like to open an account.”."
+   ]
+  },
+  {
+   "id": "en-w13-a9-s8",
+   "explanation": "easily = facilmente",
+   "example": {
+    "text": "I can read Spanish easily.",
+    "translation": "Consigo ler em espanhol facilmente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Consigo ler em espanhol facilmente.”",
+   "tokens": [
+    "I",
+    "can",
+    "read",
+    "Spanish",
+    "easily"
+   ],
+   "answer": "I can read Spanish easily"
+  },
+  {
+   "id": "en-w13-a9-s9",
+   "explanation": "account = conta",
+   "example": {
+    "text": "I'd like to open an account.",
+    "translation": "Eu gostaria de abrir uma conta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'd like to open an ___. (Eu gostaria de abrir uma conta.)",
+   "answers": [
+    "account"
+   ]
+  },
+  {
+   "id": "en-w13-a9-s10",
+   "explanation": "realize = perceber",
+   "example": {
+    "text": "You realize it's very different?",
+    "translation": "Dá para perceber que é muito diferente?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You realize it's very different?",
+   "rate": 0.95,
+   "options": [
+    "Dá para perceber que é muito diferente?",
+    "Vamos completar esta imagem rapidamente.",
+    "Eu almoço ao meio dia."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Vamos completar esta imagem rapidamente.” se diz “Let's complete this picture quickly.”.",
+    "“Eu almoço ao meio dia.” se diz “I have lunch at noon.”."
+   ]
+  },
+  {
+   "id": "en-w13-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Let's complete this picture quickly.",
+   "answers": [
+    "Let's complete this picture quickly."
+   ],
+   "explanation": "Vamos completar esta imagem rapidamente.",
+   "lang": "en",
+   "example": {
+    "text": "Let's complete this picture quickly.",
+    "translation": "Vamos completar esta imagem rapidamente."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w13-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Let's complete this picture quickly.\nI have lunch at noon.\nWash your plate, please.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w13-a9-v1",
+   "term": "complete",
+   "translation": "completo",
+   "example": "Let's complete this picture quickly.",
+   "exampleTranslation": "Vamos completar esta imagem rapidamente."
+  },
+  {
+   "id": "en-w13-a9-v2",
+   "term": "noon",
+   "translation": "meio-dia",
+   "example": "I have lunch at noon.",
+   "exampleTranslation": "Eu almoço ao meio dia."
+  },
+  {
+   "id": "en-w13-a9-v3",
+   "term": "plate",
+   "translation": "prato",
+   "example": "Wash your plate, please.",
+   "exampleTranslation": "Lava seu prato, por favor."
+  },
+  {
+   "id": "en-w13-a9-v4",
+   "term": "author",
+   "translation": "autor",
+   "example": "I want to be an author.",
+   "exampleTranslation": "Eu quero ser escritor."
+  },
+  {
+   "id": "en-w13-a9-v5",
+   "term": "attractive",
+   "translation": "atraente",
+   "example": "Do you think she's attractive?",
+   "exampleTranslation": "Você acha que ela é atraente?"
+  },
+  {
+   "id": "en-w13-a9-v6",
+   "term": "lake",
+   "translation": "lago",
+   "example": "May I swim in this lake?",
+   "exampleTranslation": "Posso nadar nesse lago?"
+  },
+  {
+   "id": "en-w13-a9-v7",
+   "term": "final",
+   "translation": "final",
+   "example": "This is my final offer.",
+   "exampleTranslation": "Esta é a minha oferta final."
+  },
+  {
+   "id": "en-w13-a9-v8",
+   "term": "easily",
+   "translation": "facilmente",
+   "example": "I can read Spanish easily.",
+   "exampleTranslation": "Consigo ler em espanhol facilmente."
+  },
+  {
+   "id": "en-w13-a9-v9",
+   "term": "account",
+   "translation": "conta",
+   "example": "I'd like to open an account.",
+   "exampleTranslation": "Eu gostaria de abrir uma conta."
+  },
+  {
+   "id": "en-w13-a9-v10",
+   "term": "realize",
+   "translation": "perceber",
+   "example": "You realize it's very different?",
+   "exampleTranslation": "Dá para perceber que é muito diferente?"
+  }
+ ],
+ "sources": [
+  "54095",
+  "258971",
+  "6694819",
+  "5193600",
+  "705027",
+  "3327642",
+  "2182816",
+  "256728",
+  "240564",
+  "1581883"
+ ]
+}

@@ -65,14 +65,19 @@
   },
   {
    "id": "de-w19-a6-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "sowohl Deutsch als auch Englisch",
-    "sowohl Deutsch und auch Englisch"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela fala tanto alemão como inglês.”",
+   "tokens": [
+    "Sie",
+    "spricht",
+    "sowohl",
+    "Deutsch",
+    "als",
+    "auch",
+    "Englisch"
    ],
-   "answer": 0,
+   "answer": "Sie spricht sowohl Deutsch als auch Englisch",
    "explanation": "Sowohl… als auch = tanto… como.",
    "example": {
     "text": "Sie spricht sowohl Deutsch als auch Englisch.",
@@ -141,16 +146,17 @@
   },
   {
    "id": "de-w19-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Das ist nicht nur billig, sondern auch gut.”?",
+   "explanation": "Nicht nur… sondern auch.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das ist nicht nur billig, sondern auch gut.",
+   "rate": 1.05,
    "options": [
     "Quanto mais leio, melhor entendo.",
     "Isso não é só barato, mas também bom.",
     "Ela fala tanto alemão como inglês."
    ],
    "answer": 1,
-   "explanation": "Nicht nur… sondern auch.",
    "why": [
     "“Quanto mais leio, melhor entendo.” se diz “Je mehr ich lese, desto besser verstehe ich.”.",
     "",
@@ -204,18 +210,34 @@
    }
   },
   {
-   "id": "de-w19-a6-t",
+   "id": "de-w19-a6-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Ela fala tanto alemão como inglês.",
-   "instruction": "Escreva em alemão. Use: sowohl",
+   "prompt": "sowohl Deutsch und auch Englisch",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
+    "sowohl Deutsch als auch Englisch",
     "Sie spricht sowohl Deutsch als auch Englisch."
    ],
    "explanation": "Sowohl… als auch = tanto… como.",
    "example": {
     "text": "Sie spricht sowohl Deutsch als auch Englisch.",
     "translation": "Ela fala tanto alemão como inglês."
+   }
+  },
+  {
+   "id": "de-w19-a6-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ele não come carne nem peixe.",
+   "instruction": "Escreva em alemão. Use: weder",
+   "answers": [
+    "Er isst weder Fleisch noch Fisch."
+   ],
+   "explanation": "Weder… noch já nega.",
+   "example": {
+    "text": "Er isst weder Fleisch noch Fisch.",
+    "translation": "Ele não come carne nem peixe."
    }
   },
   {

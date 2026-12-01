@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "de-w15-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Weg",
+     "translation": "caminho"
+    },
+    {
+     "term": "niemand",
+     "translation": "ninguém"
+    },
+    {
+     "term": "könnten",
+     "translation": "poderiam"
+    },
+    {
+     "term": "schrecklich",
+     "translation": "terrível"
+    },
+    {
+     "term": "liegen",
+     "translation": "estar (deitado)"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -92,10 +121,6 @@
     {
      "term": "hatten",
      "translation": "tínhamos"
-    },
-    {
-     "term": "gingen",
-     "translation": "fomos (a pé)"
     }
    ]
   },
@@ -120,10 +145,6 @@
     {
      "term": "hatten",
      "translation": "tínhamos"
-    },
-    {
-     "term": "gingen",
-     "translation": "fomos (a pé)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -135,6 +156,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "gingen",
+     "translation": "fomos (a pé)"
+    },
     {
      "term": "kochte",
      "translation": "cozinhava"
@@ -160,6 +185,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "gingen",
+     "translation": "fomos (a pé)"
+    },
+    {
      "term": "kochte",
      "translation": "cozinhava"
     },
@@ -178,8 +207,8 @@
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "Während er kochte, las sie Zeitung.",
-    "translation": "Enquanto ele cozinhava, ela lia jornal."
+    "text": "Nachdem wir gegessen hatten, gingen wir.",
+    "translation": "Depois que tínhamos comido, saímos."
    }
   },
   {
@@ -200,10 +229,6 @@
     {
      "term": "einige",
      "translation": "alguns"
-    },
-    {
-     "term": "Fahrgäste",
-     "translation": "passageiros"
     }
    ]
   },
@@ -228,10 +253,6 @@
     {
      "term": "einige",
      "translation": "alguns"
-    },
-    {
-     "term": "Fahrgäste",
-     "translation": "passageiros"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -239,6 +260,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "Fahrgäste",
+     "translation": "passageiros"
+    },
     {
      "term": "stiegen",
      "translation": "(stiegen aus) desceram"
@@ -254,10 +279,6 @@
     {
      "term": "schwer",
      "translation": "pesado, difícil"
-    },
-    {
-     "term": "Bauer",
-     "translation": "fazendeiro"
     }
    ]
   },
@@ -268,6 +289,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "Fahrgäste",
+     "translation": "passageiros"
+    },
+    {
      "term": "stiegen",
      "translation": "(stiegen aus) desceram"
     },
@@ -282,10 +307,6 @@
     {
      "term": "schwer",
      "translation": "pesado, difícil"
-    },
-    {
-     "term": "Bauer",
-     "translation": "fazendeiro"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -336,25 +357,26 @@
   },
   {
    "id": "de-w15-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “enquanto”?",
-   "options": [
-    "während",
-    "die Zeitung",
-    "schon"
-   ],
-   "answer": 0,
    "explanation": "während = enquanto",
-   "why": [
-    "",
-    "“die Zeitung” quer dizer “jornal”.",
-    "“schon” quer dizer “já”."
-   ],
    "example": {
     "text": "Während er kochte, las sie Zeitung.",
     "translation": "Enquanto ele cozinhava, ela lia jornal."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "während",
+   "rate": 1.05,
+   "options": [
+    "enquanto",
+    "jornal",
+    "já"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“jornal” se diz “die Zeitung”.",
+    "“já” se diz “schon”."
+   ]
   },
   {
    "id": "de-w15-a3-d",
@@ -435,6 +457,55 @@
    "plural": "die Zeitungen"
   },
   {
+   "id": "de-w15-a3-y1",
+   "term": "abgefahren",
+   "translation": "partido",
+   "example": "Der Zug war schon abgefahren.",
+   "exampleTranslation": "O trem já tinha partido."
+  },
+  {
+   "id": "de-w15-a3-y2",
+   "term": "hatten",
+   "translation": "tínhamos",
+   "example": "Nachdem wir gegessen hatten, gingen wir.",
+   "exampleTranslation": "Depois que tínhamos comido, saímos."
+  },
+  {
+   "id": "de-w15-a3-y3",
+   "term": "gingen",
+   "translation": "fomos (a pé)",
+   "example": "Nachdem wir gegessen hatten, gingen wir.",
+   "exampleTranslation": "Depois que tínhamos comido, saímos."
+  },
+  {
+   "id": "de-w15-a3-y4",
+   "term": "kochte",
+   "translation": "cozinhava",
+   "example": "Während er kochte, las sie Zeitung.",
+   "exampleTranslation": "Enquanto ele cozinhava, ela lia jornal."
+  },
+  {
+   "id": "de-w15-a3-y5",
+   "term": "las",
+   "translation": "lia",
+   "example": "Während er kochte, las sie Zeitung.",
+   "exampleTranslation": "Enquanto ele cozinhava, ela lia jornal."
+  },
+  {
+   "id": "de-w15-a3-y6",
+   "term": "Flugzeug",
+   "translation": "avião",
+   "example": "Und das Flugzeug?",
+   "exampleTranslation": "E o avião?"
+  },
+  {
+   "id": "de-w15-a3-y7",
+   "term": "abgeflogen",
+   "translation": "decolado",
+   "example": "Es war schon abgeflogen!",
+   "exampleTranslation": "Já tinha decolado!"
+  },
+  {
    "id": "de-w15-a3-x1",
    "term": "unterwegs",
    "translation": "a caminho",
@@ -489,13 +560,6 @@
    "translation": "pesado, difícil",
    "example": "Einige Fahrgäste stiegen aus und versuchten, den Baum zu bewegen, aber er war zu schwer.",
    "exampleTranslation": "Alguns passageiros desceram e tentaram mover a árvore, mas era pesada demais."
-  },
-  {
-   "id": "de-w15-a3-x9",
-   "term": "Bauer",
-   "translation": "fazendeiro",
-   "example": "Zum Glück kam ein Bauer, der in der Nähe wohnte, mit seinem Traktor.",
-   "exampleTranslation": "Por sorte, um fazendeiro que morava perto veio com seu trator."
   }
  ]
 }

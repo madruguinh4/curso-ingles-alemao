@@ -1,0 +1,491 @@
+{
+ "id": "en-w19-a7",
+ "weekId": "en-w19",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "quietly",
+     "translation": "em silêncio"
+    },
+    {
+     "term": "lip",
+     "translation": "lábio"
+    },
+    {
+     "term": "vocabulary",
+     "translation": "vocabulário"
+    }
+   ]
+  },
+  {
+   "id": "en-w19-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "quietly",
+     "translation": "em silêncio"
+    },
+    {
+     "term": "lip",
+     "translation": "lábio"
+    },
+    {
+     "term": "vocabulary",
+     "translation": "vocabulário"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "separate",
+     "translation": "separado"
+    },
+    {
+     "term": "source",
+     "translation": "fonte"
+    },
+    {
+     "term": "communicate",
+     "translation": "comunicar"
+    },
+    {
+     "term": "image",
+     "translation": "imagem"
+    }
+   ]
+  },
+  {
+   "id": "en-w19-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "separate",
+     "translation": "separado"
+    },
+    {
+     "term": "source",
+     "translation": "fonte"
+    },
+    {
+     "term": "communicate",
+     "translation": "comunicar"
+    },
+    {
+     "term": "image",
+     "translation": "imagem"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "create",
+     "translation": "criar"
+    },
+    {
+     "term": "metal",
+     "translation": "metal"
+    },
+    {
+     "term": "symbol",
+     "translation": "símbolo"
+    },
+    {
+     "term": "worth",
+     "translation": "valer (a pena)"
+    }
+   ]
+  },
+  {
+   "id": "en-w19-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "create",
+     "translation": "criar"
+    },
+    {
+     "term": "metal",
+     "translation": "metal"
+    },
+    {
+     "term": "symbol",
+     "translation": "símbolo"
+    },
+    {
+     "term": "worth",
+     "translation": "valer (a pena)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w19-a7-s1",
+   "explanation": "quietly = em silêncio",
+   "example": {
+    "text": "Please talk more quietly.",
+    "translation": "Por favor, fale mais baixo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Please talk more quietly.",
+   "rate": 1.05,
+   "options": [
+    "Por favor, fale mais baixo.",
+    "Mordi meu lábio.",
+    "Já era hora de você estudar vocabulário!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Mordi meu lábio.” se diz “I bit my lip.”.",
+    "“Já era hora de você estudar vocabulário!” se diz “It is about time you studied vocabulary!”."
+   ]
+  },
+  {
+   "id": "en-w19-a7-s2",
+   "explanation": "lip = lábio",
+   "example": {
+    "text": "I bit my lip.",
+    "translation": "Mordi meu lábio."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Mordi meu lábio.”",
+   "tokens": [
+    "I",
+    "bit",
+    "my",
+    "lip"
+   ],
+   "answer": "I bit my lip"
+  },
+  {
+   "id": "en-w19-a7-s3",
+   "explanation": "vocabulary = vocabulário",
+   "example": {
+    "text": "It is about time you studied vocabulary!",
+    "translation": "Já era hora de você estudar vocabulário!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It is about time you studied ___! (Já era hora de você estudar vocabulário!)",
+   "answers": [
+    "vocabulary"
+   ]
+  },
+  {
+   "id": "en-w19-a7-s4",
+   "explanation": "separate = separado",
+   "example": {
+    "text": "You can't separate time from space.",
+    "translation": "Não se pode separar o espaço do tempo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You can't separate time from space.",
+   "rate": 1.05,
+   "options": [
+    "Cada rio tem uma nascente.",
+    "Não se pode separar o espaço do tempo.",
+    "É difícil comunicar."
+   ],
+   "answer": 1,
+   "why": [
+    "“Cada rio tem uma nascente.” se diz “Every river has a source.”.",
+    "",
+    "“É difícil comunicar.” se diz “It's hard to communicate.”."
+   ]
+  },
+  {
+   "id": "en-w19-a7-s5",
+   "explanation": "source = fonte",
+   "example": {
+    "text": "Every river has a source.",
+    "translation": "Cada rio tem uma nascente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Cada rio tem uma nascente.”",
+   "tokens": [
+    "Every",
+    "river",
+    "has",
+    "a",
+    "source"
+   ],
+   "answer": "Every river has a source"
+  },
+  {
+   "id": "en-w19-a7-s6",
+   "explanation": "communicate = comunicar",
+   "example": {
+    "text": "It's hard to communicate.",
+    "translation": "É difícil comunicar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's hard to ___. (É difícil comunicar.)",
+   "answers": [
+    "communicate"
+   ]
+  },
+  {
+   "id": "en-w19-a7-s7",
+   "explanation": "image = imagem",
+   "example": {
+    "text": "Is this image yours?",
+    "translation": "Essa imagem é sua?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Is this image yours?",
+   "rate": 1.05,
+   "options": [
+    "Pode fazer um gráfico?",
+    "Essa imagem é sua?",
+    "É uma caixa de metal."
+   ],
+   "answer": 1,
+   "why": [
+    "“Pode fazer um gráfico?” se diz “Can you create a chart?”.",
+    "",
+    "“É uma caixa de metal.” se diz “It's a metal box.”."
+   ]
+  },
+  {
+   "id": "en-w19-a7-s8",
+   "explanation": "create = criar",
+   "example": {
+    "text": "Can you create a chart?",
+    "translation": "Pode fazer um gráfico?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Pode fazer um gráfico?”",
+   "tokens": [
+    "Can",
+    "you",
+    "create",
+    "a",
+    "chart"
+   ],
+   "answer": "Can you create a chart"
+  },
+  {
+   "id": "en-w19-a7-s9",
+   "explanation": "metal = metal",
+   "example": {
+    "text": "It's a metal box.",
+    "translation": "É uma caixa de metal."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's a ___ box. (É uma caixa de metal.)",
+   "answers": [
+    "metal"
+   ]
+  },
+  {
+   "id": "en-w19-a7-s10",
+   "explanation": "symbol = símbolo",
+   "example": {
+    "text": "What does this symbol here mean?",
+    "translation": "O que este símbolo aqui quer dizer?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What does this symbol here mean?",
+   "rate": 1.05,
+   "options": [
+    "O que este símbolo aqui quer dizer?",
+    "Por favor, fale mais baixo.",
+    "Mordi meu lábio."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Por favor, fale mais baixo.” se diz “Please talk more quietly.”.",
+    "“Mordi meu lábio.” se diz “I bit my lip.”."
+   ]
+  },
+  {
+   "id": "en-w19-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Please talk more quietly.",
+   "answers": [
+    "Please talk more quietly."
+   ],
+   "explanation": "Por favor, fale mais baixo.",
+   "lang": "en",
+   "example": {
+    "text": "Please talk more quietly.",
+    "translation": "Por favor, fale mais baixo."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "City or country?",
+   "sentences": [
+    {
+     "text": "Some people say that life is better in the city, but I don't agree.",
+     "translation": "Algumas pessoas dizem que a vida é melhor na cidade, mas não concordo."
+    },
+    {
+     "text": "In the city there is more work; however, everything is more expensive.",
+     "translation": "Na cidade há mais trabalho; porém, tudo é mais caro."
+    },
+    {
+     "text": "Although my village is small, I know everyone.",
+     "translation": "Embora meu vilarejo seja pequeno, conheço todos."
+    },
+    {
+     "text": "In my opinion, that is worth more than money.",
+     "translation": "Na minha opinião, isso vale mais que dinheiro."
+    }
+   ]
+  },
+  {
+   "id": "en-w19-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que a pessoa prefere?",
+   "options": [
+    "O vilarejo",
+    "A cidade",
+    "O dinheiro"
+   ],
+   "answer": 0,
+   "explanation": "O vilarejo.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "In my opinion, that is worth more than money.",
+    "translation": "Na minha opinião, isso vale mais que dinheiro."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w19-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Please talk more quietly.\nI bit my lip.\nIt is about time you studied vocabulary!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w19-a7-v1",
+   "term": "quietly",
+   "translation": "em silêncio",
+   "example": "Please talk more quietly.",
+   "exampleTranslation": "Por favor, fale mais baixo."
+  },
+  {
+   "id": "en-w19-a7-v2",
+   "term": "lip",
+   "translation": "lábio",
+   "example": "I bit my lip.",
+   "exampleTranslation": "Mordi meu lábio."
+  },
+  {
+   "id": "en-w19-a7-v3",
+   "term": "vocabulary",
+   "translation": "vocabulário",
+   "example": "It is about time you studied vocabulary!",
+   "exampleTranslation": "Já era hora de você estudar vocabulário!"
+  },
+  {
+   "id": "en-w19-a7-v4",
+   "term": "separate",
+   "translation": "separado",
+   "example": "You can't separate time from space.",
+   "exampleTranslation": "Não se pode separar o espaço do tempo."
+  },
+  {
+   "id": "en-w19-a7-v5",
+   "term": "source",
+   "translation": "fonte",
+   "example": "Every river has a source.",
+   "exampleTranslation": "Cada rio tem uma nascente."
+  },
+  {
+   "id": "en-w19-a7-v6",
+   "term": "communicate",
+   "translation": "comunicar",
+   "example": "It's hard to communicate.",
+   "exampleTranslation": "É difícil comunicar."
+  },
+  {
+   "id": "en-w19-a7-v7",
+   "term": "image",
+   "translation": "imagem",
+   "example": "Is this image yours?",
+   "exampleTranslation": "Essa imagem é sua?"
+  },
+  {
+   "id": "en-w19-a7-v8",
+   "term": "create",
+   "translation": "criar",
+   "example": "Can you create a chart?",
+   "exampleTranslation": "Pode fazer um gráfico?"
+  },
+  {
+   "id": "en-w19-a7-v9",
+   "term": "metal",
+   "translation": "metal",
+   "example": "It's a metal box.",
+   "exampleTranslation": "É uma caixa de metal."
+  },
+  {
+   "id": "en-w19-a7-v10",
+   "term": "symbol",
+   "translation": "símbolo",
+   "example": "What does this symbol here mean?",
+   "exampleTranslation": "O que este símbolo aqui quer dizer?"
+  },
+  {
+   "id": "en-w19-a7-x1",
+   "term": "worth",
+   "translation": "valer (a pena)",
+   "example": "In my opinion, that is worth more than money.",
+   "exampleTranslation": "Na minha opinião, isso vale mais que dinheiro."
+  }
+ ],
+ "sources": [
+  "10659733",
+  "258760",
+  "6564618",
+  "11214913",
+  "3971727",
+  "9943365",
+  "11112644",
+  "6967282",
+  "3431129",
+  "1008658"
+ ]
+}

@@ -23,6 +23,35 @@
    }
   },
   {
+   "id": "en-w14-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "room",
+     "translation": "quarto"
+    },
+    {
+     "term": "towel",
+     "translation": "toalha"
+    },
+    {
+     "term": "easily",
+     "translation": "facilmente"
+    },
+    {
+     "term": "night",
+     "translation": "noite"
+    },
+    {
+     "term": "seen",
+     "translation": "visto"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -126,10 +155,6 @@
    "type": "words",
    "items": [
     {
-     "term": "up",
-     "translation": "para cima"
-    },
-    {
      "term": "put",
      "translation": "pôr"
     },
@@ -140,6 +165,10 @@
     {
      "term": "head",
      "translation": "cabeça"
+    },
+    {
+     "term": "internet",
+     "translation": "internet"
     }
    ]
   },
@@ -150,10 +179,6 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "up",
-     "translation": "para cima"
-    },
-    {
      "term": "put",
      "translation": "pôr"
     },
@@ -164,21 +189,21 @@
     {
      "term": "head",
      "translation": "cabeça"
+    },
+    {
+     "term": "internet",
+     "translation": "internet"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "She gave up sugar.",
-    "translation": "Ela largou o açúcar."
+    "text": "Put on your coat.",
+    "translation": "Vista seu casaco."
    }
   },
   {
    "type": "words",
    "items": [
-    {
-     "term": "internet",
-     "translation": "internet"
-    },
     {
      "term": "couldn't",
      "translation": "não podia, não conseguia"
@@ -203,10 +228,6 @@
    "skill": "reading",
    "prompt": "Ligue os pares.",
    "pairs": [
-    {
-     "term": "internet",
-     "translation": "internet"
-    },
     {
      "term": "couldn't",
      "translation": "não podia, não conseguia"
@@ -272,25 +293,26 @@
   },
   {
    "id": "en-w14-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “casaco”?",
-   "options": [
-    "break down",
-    "coat",
-    "turn off"
-   ],
-   "answer": 1,
    "explanation": "coat = casaco",
-   "why": [
-    "“break down” quer dizer “quebrar (máquina)”.",
-    "",
-    "“turn off” quer dizer “desligar, apagar”."
-   ],
    "example": {
     "text": "Put on your coat.",
     "translation": "Vista seu casaco."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "coat",
+   "rate": 0.95,
+   "options": [
+    "quebrar (máquina)",
+    "casaco",
+    "desligar, apagar"
+   ],
+   "answer": 1,
+   "why": [
+    "“quebrar (máquina)” se diz “break down”.",
+    "",
+    "“desligar, apagar” se diz “turn off”."
+   ]
   },
   {
    "id": "en-w14-a3-d",
@@ -362,6 +384,41 @@
    "translation": "quebrar (máquina)",
    "example": "The car broke down.",
    "exampleTranslation": "O carro quebrou."
+  },
+  {
+   "id": "en-w14-a3-y1",
+   "term": "looking",
+   "translation": "olhando, procurando",
+   "example": "I'm looking for my glasses.",
+   "exampleTranslation": "Estou procurando meus óculos."
+  },
+  {
+   "id": "en-w14-a3-y2",
+   "term": "gave",
+   "translation": "deu",
+   "example": "She gave up sugar.",
+   "exampleTranslation": "Ela largou o açúcar."
+  },
+  {
+   "id": "en-w14-a3-y3",
+   "term": "put",
+   "translation": "pôr",
+   "example": "Put on your coat.",
+   "exampleTranslation": "Vista seu casaco."
+  },
+  {
+   "id": "en-w14-a3-y4",
+   "term": "broke",
+   "translation": "quebrou",
+   "example": "The car broke down.",
+   "exampleTranslation": "O carro quebrou."
+  },
+  {
+   "id": "en-w14-a3-y5",
+   "term": "head",
+   "translation": "cabeça",
+   "example": "Oh, they're on my head.",
+   "exampleTranslation": "Ah, estão na minha cabeça."
   },
   {
    "id": "en-w14-a3-x1",

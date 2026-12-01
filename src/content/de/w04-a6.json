@@ -37,13 +37,19 @@
    "id": "de-w04-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Ich trinke immer Wasser.”?",
    "options": [
-    "Ich immer trinke Wasser.",
-    "Ich trinke immer Wasser."
+    "Eu sempre bebo água.",
+    "Ela nunca come carne.",
+    "Às vezes cozinhamos juntos."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Immer vem depois do verbo.",
+   "why": [
+    "",
+    "“Ela nunca come carne.” se diz “Sie isst nie Fleisch.”.",
+    "“Às vezes cozinhamos juntos.” se diz “Wir kochen manchmal zusammen.”."
+   ],
    "example": {
     "text": "Ich trinke immer Wasser.",
     "translation": "Eu sempre bebo água."
@@ -145,16 +151,17 @@
   },
   {
    "id": "de-w04-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Am Sonntag spiele ich Fußball.”?",
+   "explanation": "O verbo fica sempre em segundo lugar.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Am Sonntag spiele ich Fußball.",
+   "rate": 0.8,
    "options": [
     "No domingo eu jogo futebol.",
     "Eu sempre bebo água.",
     "Ela nunca come carne."
    ],
    "answer": 0,
-   "explanation": "O verbo fica sempre em segundo lugar.",
    "why": [
     "",
     "“Eu sempre bebo água.” se diz “Ich trinke immer Wasser.”.",
@@ -213,6 +220,25 @@
    "example": {
     "text": "Am Sonntag spiele ich Fußball.",
     "translation": "No domingo eu jogo futebol."
+   }
+  },
+  {
+   "id": "de-w04-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Ich immer trinke Wasser.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Ich trinke immer Wasser."
+   ],
+   "explanation": "Immer vem depois do verbo.",
+   "example": {
+    "text": "Ich trinke immer Wasser.",
+    "translation": "Eu sempre bebo água."
+   },
+   "more": {
+    "text": "Am Sonntag koche ich immer.",
+    "translation": "No domingo eu sempre cozinho."
    }
   },
   {

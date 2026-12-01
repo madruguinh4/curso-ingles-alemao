@@ -1,0 +1,523 @@
+{
+ "id": "en-w06-a8",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "poem",
+     "translation": "poema"
+    },
+    {
+     "term": "painting",
+     "translation": "pintura"
+    },
+    {
+     "term": "sweet",
+     "translation": "doce"
+    },
+    {
+     "term": "red",
+     "translation": "vermelho"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "poem",
+     "translation": "poema"
+    },
+    {
+     "term": "painting",
+     "translation": "pintura"
+    },
+    {
+     "term": "sweet",
+     "translation": "doce"
+    },
+    {
+     "term": "red",
+     "translation": "vermelho"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "pants",
+     "translation": "calça"
+    },
+    {
+     "term": "wash",
+     "translation": "lavar"
+    },
+    {
+     "term": "jacket",
+     "translation": "jaqueta"
+    },
+    {
+     "term": "daughter",
+     "translation": "filha"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "pants",
+     "translation": "calça"
+    },
+    {
+     "term": "wash",
+     "translation": "lavar"
+    },
+    {
+     "term": "jacket",
+     "translation": "jaqueta"
+    },
+    {
+     "term": "daughter",
+     "translation": "filha"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "poor",
+     "translation": "pobre"
+    },
+    {
+     "term": "theater",
+     "translation": "teatro"
+    },
+    {
+     "term": "straight",
+     "translation": "reto"
+    },
+    {
+     "term": "ahead",
+     "translation": "em frente, adiante"
+    },
+    {
+     "term": "sorry",
+     "translation": "desculpe"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "poor",
+     "translation": "pobre"
+    },
+    {
+     "term": "theater",
+     "translation": "teatro"
+    },
+    {
+     "term": "straight",
+     "translation": "reto"
+    },
+    {
+     "term": "ahead",
+     "translation": "em frente, adiante"
+    },
+    {
+     "term": "sorry",
+     "translation": "desculpe"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w06-a8-s1",
+   "explanation": "poem = poema",
+   "example": {
+    "text": "What's your favorite poem?",
+    "translation": "Qual é o seu poema favorito?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What's your favorite poem?",
+   "rate": 0.8,
+   "options": [
+    "Qual a idade dessa pintura?",
+    "Qual é o seu poema favorito?",
+    "Este bolo é muito doce."
+   ],
+   "answer": 1,
+   "why": [
+    "“Qual a idade dessa pintura?” se diz “How old is that painting?”.",
+    "",
+    "“Este bolo é muito doce.” se diz “This cake is very sweet.”."
+   ]
+  },
+  {
+   "id": "en-w06-a8-s2",
+   "explanation": "painting = pintura",
+   "example": {
+    "text": "How old is that painting?",
+    "translation": "Qual a idade dessa pintura?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Qual a idade dessa pintura?”",
+   "tokens": [
+    "How",
+    "old",
+    "is",
+    "that",
+    "painting"
+   ],
+   "answer": "How old is that painting"
+  },
+  {
+   "id": "en-w06-a8-s3",
+   "explanation": "sweet = doce",
+   "example": {
+    "text": "This cake is very sweet.",
+    "translation": "Este bolo é muito doce."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This cake is very ___. (Este bolo é muito doce.)",
+   "answers": [
+    "sweet"
+   ]
+  },
+  {
+   "id": "en-w06-a8-s4",
+   "explanation": "red = vermelho",
+   "example": {
+    "text": "This apple is very red.",
+    "translation": "Essa maçã é muito vermelha."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This apple is very red.",
+   "rate": 0.8,
+   "options": [
+    "Minhas calças são muito curtas.",
+    "Essa maçã é muito vermelha.",
+    "Temos que lavar isso."
+   ],
+   "answer": 1,
+   "why": [
+    "“Minhas calças são muito curtas.” se diz “My pants are too short.”.",
+    "",
+    "“Temos que lavar isso.” se diz “We have to wash it.”."
+   ]
+  },
+  {
+   "id": "en-w06-a8-s5",
+   "explanation": "pants = calça",
+   "example": {
+    "text": "My pants are too short.",
+    "translation": "Minhas calças são muito curtas."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Minhas calças são muito curtas.”",
+   "tokens": [
+    "My",
+    "pants",
+    "are",
+    "too",
+    "short"
+   ],
+   "answer": "My pants are too short"
+  },
+  {
+   "id": "en-w06-a8-s6",
+   "explanation": "wash = lavar",
+   "example": {
+    "text": "We have to wash it.",
+    "translation": "Temos que lavar isso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We have to ___ it. (Temos que lavar isso.)",
+   "answers": [
+    "wash"
+   ]
+  },
+  {
+   "id": "en-w06-a8-s7",
+   "explanation": "jacket = jaqueta",
+   "example": {
+    "text": "I don't like this jacket.",
+    "translation": "Eu não gosto desta jaqueta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't like this jacket.",
+   "rate": 0.8,
+   "options": [
+    "A filha dele é uma enfermeira.",
+    "Ela é pobre, porém feliz.",
+    "Eu não gosto desta jaqueta."
+   ],
+   "answer": 2,
+   "why": [
+    "“A filha dele é uma enfermeira.” se diz “His daughter is a nurse.”.",
+    "“Ela é pobre, porém feliz.” se diz “She is poor, but happy.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w06-a8-s8",
+   "explanation": "daughter = filha",
+   "example": {
+    "text": "His daughter is a nurse.",
+    "translation": "A filha dele é uma enfermeira."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A filha dele é uma enfermeira.”",
+   "tokens": [
+    "His",
+    "daughter",
+    "is",
+    "a",
+    "nurse"
+   ],
+   "answer": "His daughter is a nurse"
+  },
+  {
+   "id": "en-w06-a8-s9",
+   "explanation": "poor = pobre",
+   "example": {
+    "text": "She is poor, but happy.",
+    "translation": "Ela é pobre, porém feliz."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She is ___, but happy. (Ela é pobre, porém feliz.)",
+   "answers": [
+    "poor"
+   ]
+  },
+  {
+   "id": "en-w06-a8-s10",
+   "explanation": "theater = teatro",
+   "example": {
+    "text": "I was at a movie theater.",
+    "translation": "Eu estava no cinema."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I was at a movie theater.",
+   "rate": 0.8,
+   "options": [
+    "Eu estava no cinema.",
+    "Qual é o seu poema favorito?",
+    "Qual a idade dessa pintura?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Qual é o seu poema favorito?” se diz “What's your favorite poem?”.",
+    "“Qual a idade dessa pintura?” se diz “How old is that painting?”."
+   ]
+  },
+  {
+   "id": "en-w06-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "What's your favorite poem?",
+   "answers": [
+    "What's your favorite poem?"
+   ],
+   "explanation": "Qual é o seu poema favorito?",
+   "lang": "en",
+   "example": {
+    "text": "What's your favorite poem?",
+    "translation": "Qual é o seu poema favorito?"
+   }
+  },
+  {
+   "id": "en-w06-a8-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Man",
+   "line": {
+    "text": "Excuse me, where is the station?",
+    "translation": "Com licença, onde fica a estação?"
+   },
+   "options": [
+    {
+     "text": "Go straight ahead and turn left.",
+     "translation": "Siga em frente e vire à esquerda.",
+     "ok": true,
+     "reply": {
+      "text": "Thank you very much!",
+      "translation": "Muito obrigado!"
+     }
+    },
+    {
+     "text": "Sorry, I'm not from here.",
+     "translation": "Desculpe, não sou daqui.",
+     "ok": true,
+     "reply": {
+      "text": "No problem. Thanks!",
+      "translation": "Sem problema. Obrigado!"
+     }
+    },
+    {
+     "text": "A ticket to London, please.",
+     "translation": "Uma passagem para Londres, por favor.",
+     "ok": false,
+     "reply": {
+      "text": "Sorry?",
+      "translation": "Como?"
+     },
+     "why": "Ele está pedindo informação. Essa frase serve para comprar passagem."
+    }
+   ],
+   "example": {
+    "text": "Go straight ahead and turn left.",
+    "translation": "Siga em frente e vire à esquerda."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w06-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "What's your favorite poem?\nHow old is that painting?\nThis cake is very sweet.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w06-a8-v1",
+   "term": "poem",
+   "translation": "poema",
+   "example": "What's your favorite poem?",
+   "exampleTranslation": "Qual é o seu poema favorito?"
+  },
+  {
+   "id": "en-w06-a8-v2",
+   "term": "painting",
+   "translation": "pintura",
+   "example": "How old is that painting?",
+   "exampleTranslation": "Qual a idade dessa pintura?"
+  },
+  {
+   "id": "en-w06-a8-v3",
+   "term": "sweet",
+   "translation": "doce",
+   "example": "This cake is very sweet.",
+   "exampleTranslation": "Este bolo é muito doce."
+  },
+  {
+   "id": "en-w06-a8-v4",
+   "term": "red",
+   "translation": "vermelho",
+   "example": "This apple is very red.",
+   "exampleTranslation": "Essa maçã é muito vermelha."
+  },
+  {
+   "id": "en-w06-a8-v5",
+   "term": "pants",
+   "translation": "calça",
+   "example": "My pants are too short.",
+   "exampleTranslation": "Minhas calças são muito curtas."
+  },
+  {
+   "id": "en-w06-a8-v6",
+   "term": "wash",
+   "translation": "lavar",
+   "example": "We have to wash it.",
+   "exampleTranslation": "Temos que lavar isso."
+  },
+  {
+   "id": "en-w06-a8-v7",
+   "term": "jacket",
+   "translation": "jaqueta",
+   "example": "I don't like this jacket.",
+   "exampleTranslation": "Eu não gosto desta jaqueta."
+  },
+  {
+   "id": "en-w06-a8-v8",
+   "term": "daughter",
+   "translation": "filha",
+   "example": "His daughter is a nurse.",
+   "exampleTranslation": "A filha dele é uma enfermeira."
+  },
+  {
+   "id": "en-w06-a8-v9",
+   "term": "poor",
+   "translation": "pobre",
+   "example": "She is poor, but happy.",
+   "exampleTranslation": "Ela é pobre, porém feliz."
+  },
+  {
+   "id": "en-w06-a8-v10",
+   "term": "theater",
+   "translation": "teatro",
+   "example": "I was at a movie theater.",
+   "exampleTranslation": "Eu estava no cinema."
+  },
+  {
+   "id": "en-w06-a8-x1",
+   "term": "straight",
+   "translation": "reto",
+   "example": "Go straight ahead and turn left.",
+   "exampleTranslation": "Siga em frente e vire à esquerda."
+  },
+  {
+   "id": "en-w06-a8-x2",
+   "term": "ahead",
+   "translation": "em frente, adiante",
+   "example": "Go straight ahead and turn left.",
+   "exampleTranslation": "Siga em frente e vire à esquerda."
+  },
+  {
+   "id": "en-w06-a8-x3",
+   "term": "sorry",
+   "translation": "desculpe",
+   "example": "Sorry, I'm not from here.",
+   "exampleTranslation": "Desculpe, não sou daqui."
+  }
+ ],
+ "sources": [
+  "906847",
+  "436247",
+  "61169",
+  "60350",
+  "1103034",
+  "5073183",
+  "61041",
+  "287603",
+  "486246",
+  "26437"
+ ]
+}

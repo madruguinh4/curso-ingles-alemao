@@ -39,13 +39,19 @@
    "id": "de-w17-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Die Brücke wurde 1890 gebaut.”?",
    "options": [
-    "wurde in 1890 gebaut",
-    "wurde 1890 gebaut"
+    "Minha bicicleta foi roubada.",
+    "A ponte foi construída em 1890.",
+    "O livro foi escrito por uma médica."
    ],
    "answer": 1,
    "explanation": "Foi feito = wurde. Ano vem sem in.",
+   "why": [
+    "“Minha bicicleta foi roubada.” se diz “Mein Fahrrad wurde gestohlen.”.",
+    "",
+    "“O livro foi escrito por uma médica.” se diz “Das Buch wurde von einer Ärztin geschrieben.”."
+   ],
    "example": {
     "text": "Die Brücke wurde 1890 gebaut.",
     "translation": "A ponte foi construída em 1890."
@@ -147,16 +153,17 @@
   },
   {
    "id": "de-w17-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Die Straße ist gesperrt worden.”?",
+   "explanation": "Na conversa: ist… worden.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Straße ist gesperrt worden.",
+   "rate": 1.05,
    "options": [
     "A ponte foi construída em 1890.",
     "Minha bicicleta foi roubada.",
     "A rua foi interditada."
    ],
    "answer": 2,
-   "explanation": "Na conversa: ist… worden.",
    "why": [
     "“A ponte foi construída em 1890.” se diz “Die Brücke wurde 1890 gebaut.”.",
     "“Minha bicicleta foi roubada.” se diz “Mein Fahrrad wurde gestohlen.”.",
@@ -211,6 +218,26 @@
    "example": {
     "text": "Die Straße ist gesperrt worden.",
     "translation": "A rua foi interditada."
+   }
+  },
+  {
+   "id": "de-w17-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "wurde in 1890 gebaut",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "wurde 1890 gebaut",
+    "Die Brücke wurde 1890 gebaut."
+   ],
+   "explanation": "Foi feito = wurde. Ano vem sem in.",
+   "example": {
+    "text": "Die Brücke wurde 1890 gebaut.",
+    "translation": "A ponte foi construída em 1890."
+   },
+   "more": {
+    "text": "Mein Fahrrad wurde gestohlen.",
+    "translation": "Minha bicicleta foi roubada."
    }
   },
   {

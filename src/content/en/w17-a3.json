@@ -27,6 +27,35 @@
    }
   },
   {
+   "id": "en-w17-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "made",
+     "translation": "feito"
+    },
+    {
+     "term": "empty",
+     "translation": "esvaziar"
+    },
+    {
+     "term": "confused",
+     "translation": "confuso"
+    },
+    {
+     "term": "companies",
+     "translation": "empresas"
+    },
+    {
+     "term": "across",
+     "translation": "através de"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -94,10 +123,6 @@
     {
      "term": "happen",
      "translation": "acontecer"
-    },
-    {
-     "term": "asleep",
-     "translation": "dormindo"
     }
    ]
   },
@@ -122,10 +147,6 @@
     {
      "term": "happen",
      "translation": "acontecer"
-    },
-    {
-     "term": "asleep",
-     "translation": "dormindo"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -138,20 +159,20 @@
    "type": "words",
    "items": [
     {
+     "term": "asleep",
+     "translation": "dormindo"
+    },
+    {
      "term": "else",
      "translation": "mais, outro"
     },
     {
-     "term": "turned",
-     "translation": "transformado"
-    },
-    {
-     "term": "into",
-     "translation": "para dentro, em"
-    },
-    {
      "term": "roads",
      "translation": "estradas"
+    },
+    {
+     "term": "cleaned",
+     "translation": "limpo"
     }
    ]
   },
@@ -162,35 +183,31 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "asleep",
+     "translation": "dormindo"
+    },
+    {
      "term": "else",
      "translation": "mais, outro"
     },
     {
-     "term": "turned",
-     "translation": "transformado"
-    },
-    {
-     "term": "into",
-     "translation": "para dentro, em"
-    },
-    {
      "term": "roads",
      "translation": "estradas"
+    },
+    {
+     "term": "cleaned",
+     "translation": "limpo"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
    "example": {
-    "text": "Has anything else been taken?",
-    "translation": "Levaram mais alguma coisa?"
+    "text": "On the train. I was asleep.",
+    "translation": "No trem. Eu estava dormindo."
    }
   },
   {
    "type": "words",
    "items": [
-    {
-     "term": "cleaned",
-     "translation": "limpo"
-    },
     {
      "term": "melted",
      "translation": "derretido"
@@ -206,6 +223,10 @@
     {
      "term": "blocks",
      "translation": "blocos"
+    },
+    {
+     "term": "toy",
+     "translation": "brinquedo"
     }
    ]
   },
@@ -216,10 +237,6 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "cleaned",
-     "translation": "limpo"
-    },
-    {
      "term": "melted",
      "translation": "derretido"
     },
@@ -234,6 +251,10 @@
     {
      "term": "blocks",
      "translation": "blocos"
+    },
+    {
+     "term": "toy",
+     "translation": "brinquedo"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -284,25 +305,26 @@
   },
   {
    "id": "en-w17-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “ferido”?",
-   "options": [
-    "closed",
-    "bridge",
-    "injured"
-   ],
-   "answer": 2,
    "explanation": "injured = ferido",
-   "why": [
-    "“closed” quer dizer “fechado”.",
-    "“bridge” quer dizer “ponte”.",
-    ""
-   ],
    "example": {
     "text": "Two people were injured.",
     "translation": "Duas pessoas ficaram feridas."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "injured",
+   "rate": 1.05,
+   "options": [
+    "fechado",
+    "ponte",
+    "ferido"
+   ],
+   "answer": 2,
+   "why": [
+    "“fechado” se diz “closed”.",
+    "“ponte” se diz “bridge”.",
+    ""
+   ]
   },
   {
    "id": "en-w17-a3-d",
@@ -376,58 +398,79 @@
    "exampleTranslation": "A estrada foi fechada."
   },
   {
+   "id": "en-w17-a3-y1",
+   "term": "bike",
+   "translation": "bicicleta",
+   "example": "My bike was stolen.",
+   "exampleTranslation": "Minha bicicleta foi roubada."
+  },
+  {
+   "id": "en-w17-a3-y2",
+   "term": "happen",
+   "translation": "acontecer",
+   "example": "Where did it happen?",
+   "exampleTranslation": "Onde aconteceu?"
+  },
+  {
+   "id": "en-w17-a3-y3",
+   "term": "asleep",
+   "translation": "dormindo",
+   "example": "On the train. I was asleep.",
+   "exampleTranslation": "No trem. Eu estava dormindo."
+  },
+  {
+   "id": "en-w17-a3-y4",
+   "term": "else",
+   "translation": "mais, outro",
+   "example": "Has anything else been taken?",
+   "exampleTranslation": "Levaram mais alguma coisa?"
+  },
+  {
    "id": "en-w17-a3-x1",
-   "term": "turned",
-   "translation": "transformado",
-   "example": "In one Dutch city, some of them are being used in a new way: they are turned into roads.",
-   "exampleTranslation": "Em uma cidade holandesa, algumas estão sendo usadas de um jeito novo: viram ruas."
-  },
-  {
-   "id": "en-w17-a3-x2",
-   "term": "into",
-   "translation": "para dentro, em",
-   "example": "In one Dutch city, some of them are being used in a new way: they are turned into roads.",
-   "exampleTranslation": "Em uma cidade holandesa, algumas estão sendo usadas de um jeito novo: viram ruas."
-  },
-  {
-   "id": "en-w17-a3-x3",
    "term": "roads",
    "translation": "estradas",
    "example": "In one Dutch city, some of them are being used in a new way: they are turned into roads.",
    "exampleTranslation": "Em uma cidade holandesa, algumas estão sendo usadas de um jeito novo: viram ruas."
   },
   {
-   "id": "en-w17-a3-x4",
+   "id": "en-w17-a3-x2",
    "term": "cleaned",
    "translation": "limpo",
    "example": "First, the plastic is collected and cleaned.",
    "exampleTranslation": "Primeiro, o plástico é coletado e limpo."
   },
   {
-   "id": "en-w17-a3-x5",
+   "id": "en-w17-a3-x3",
    "term": "melted",
    "translation": "derretido",
    "example": "Then it is melted and formed into large blocks, which can be put together like a toy.",
    "exampleTranslation": "Depois é derretido e moldado em grandes blocos, que podem ser montados como um brinquedo."
   },
   {
-   "id": "en-w17-a3-x6",
+   "id": "en-w17-a3-x4",
    "term": "formed",
    "translation": "moldado",
    "example": "Then it is melted and formed into large blocks, which can be put together like a toy.",
    "exampleTranslation": "Depois é derretido e moldado em grandes blocos, que podem ser montados como um brinquedo."
   },
   {
-   "id": "en-w17-a3-x7",
+   "id": "en-w17-a3-x5",
    "term": "large",
    "translation": "grande",
    "example": "Then it is melted and formed into large blocks, which can be put together like a toy.",
    "exampleTranslation": "Depois é derretido e moldado em grandes blocos, que podem ser montados como um brinquedo."
   },
   {
-   "id": "en-w17-a3-x8",
+   "id": "en-w17-a3-x6",
    "term": "blocks",
    "translation": "blocos",
+   "example": "Then it is melted and formed into large blocks, which can be put together like a toy.",
+   "exampleTranslation": "Depois é derretido e moldado em grandes blocos, que podem ser montados como um brinquedo."
+  },
+  {
+   "id": "en-w17-a3-x7",
+   "term": "toy",
+   "translation": "brinquedo",
    "example": "Then it is melted and formed into large blocks, which can be put together like a toy.",
    "exampleTranslation": "Depois é derretido e moldado em grandes blocos, que podem ser montados como um brinquedo."
   }

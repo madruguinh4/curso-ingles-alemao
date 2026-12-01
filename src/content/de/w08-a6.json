@@ -38,13 +38,19 @@
    "id": "de-w08-a6-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Morgen fahre ich nach Berlin.”?",
    "options": [
-    "Morgen ich fahre nach Berlin.",
-    "Morgen fahre ich nach Berlin."
+    "Amanhã eu vou para Berlim.",
+    "Ela quer comprar um carro.",
+    "Nós não trabalhamos amanhã."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Com morgen, o presente já fala do futuro.",
+   "why": [
+    "",
+    "“Ela quer comprar um carro.” se diz “Sie will ein Auto kaufen.”.",
+    "“Nós não trabalhamos amanhã.” se diz “Wir arbeiten morgen nicht.”."
+   ],
    "example": {
     "text": "Morgen fahre ich nach Berlin.",
     "translation": "Amanhã eu vou para Berlim."
@@ -151,16 +157,17 @@
   },
   {
    "id": "de-w08-a6-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ich hoffe, wir sehen uns bald.”?",
+   "explanation": "Bald = em breve.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich hoffe, wir sehen uns bald.",
+   "rate": 0.8,
    "options": [
     "Amanhã eu vou para Berlim.",
     "Espero que a gente se veja em breve.",
     "Ela quer comprar um carro."
    ],
    "answer": 1,
-   "explanation": "Bald = em breve.",
    "why": [
     "“Amanhã eu vou para Berlim.” se diz “Morgen fahre ich nach Berlin.”.",
     "",
@@ -219,6 +226,25 @@
    "example": {
     "text": "Ich hoffe, wir sehen uns bald.",
     "translation": "Espero que a gente se veja em breve."
+   }
+  },
+  {
+   "id": "de-w08-a6-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Morgen ich fahre nach Berlin.",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "Morgen fahre ich nach Berlin."
+   ],
+   "explanation": "Com morgen, o presente já fala do futuro.",
+   "example": {
+    "text": "Morgen fahre ich nach Berlin.",
+    "translation": "Amanhã eu vou para Berlim."
+   },
+   "more": {
+    "text": "Ich fahre nach Berlin.",
+    "translation": "Vou para Berlim."
    }
   },
   {

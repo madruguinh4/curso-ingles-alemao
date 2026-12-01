@@ -1,0 +1,418 @@
+{
+ "id": "en-w12-a7",
+ "weekId": "en-w12",
+ "language": "en",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "sea",
+     "translation": "mar"
+    },
+    {
+     "term": "January",
+     "translation": "janeiro"
+    },
+    {
+     "term": "button",
+     "translation": "botão"
+    },
+    {
+     "term": "myself",
+     "translation": "eu mesmo"
+    },
+    {
+     "term": "enter",
+     "translation": "entrar"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "sea",
+     "translation": "mar"
+    },
+    {
+     "term": "January",
+     "translation": "janeiro"
+    },
+    {
+     "term": "button",
+     "translation": "botão"
+    },
+    {
+     "term": "myself",
+     "translation": "eu mesmo"
+    },
+    {
+     "term": "enter",
+     "translation": "entrar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "stomach",
+     "translation": "estômago"
+    },
+    {
+     "term": "part",
+     "translation": "parte"
+    },
+    {
+     "term": "rope",
+     "translation": "corda"
+    },
+    {
+     "term": "rent",
+     "translation": "aluguel"
+    },
+    {
+     "term": "another",
+     "translation": "outro"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "stomach",
+     "translation": "estômago"
+    },
+    {
+     "term": "part",
+     "translation": "parte"
+    },
+    {
+     "term": "rope",
+     "translation": "corda"
+    },
+    {
+     "term": "rent",
+     "translation": "aluguel"
+    },
+    {
+     "term": "another",
+     "translation": "outro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w12-a7-s1",
+   "explanation": "sea = mar",
+   "example": {
+    "text": "I've never seen a red sea.",
+    "translation": "Eu nunca vi um mar vermelho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I've never seen a red sea.",
+   "rate": 0.95,
+   "options": [
+    "Eu nunca vi um mar vermelho.",
+    "Eu o encontrei em janeiro.",
+    "Sua camisa está sem um botão."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu o encontrei em janeiro.” se diz “I met him in January.”.",
+    "“Sua camisa está sem um botão.” se diz “Your shirt has a button missing.”."
+   ]
+  },
+  {
+   "id": "en-w12-a7-s2",
+   "explanation": "January = janeiro",
+   "example": {
+    "text": "I met him in January.",
+    "translation": "Eu o encontrei em janeiro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu o encontrei em janeiro.”",
+   "tokens": [
+    "I",
+    "met",
+    "him",
+    "in",
+    "January"
+   ],
+   "answer": "I met him in January"
+  },
+  {
+   "id": "en-w12-a7-s3",
+   "explanation": "button = botão",
+   "example": {
+    "text": "Your shirt has a button missing.",
+    "translation": "Sua camisa está sem um botão."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Your shirt has a ___ missing. (Sua camisa está sem um botão.)",
+   "answers": [
+    "button"
+   ]
+  },
+  {
+   "id": "en-w12-a7-s4",
+   "explanation": "myself = eu mesmo",
+   "example": {
+    "text": "I will do it myself.",
+    "translation": "Farei eu mesmo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I will do it myself.",
+   "rate": 0.95,
+   "options": [
+    "Farei eu mesmo.",
+    "Você pode entrar agora.",
+    "Doutor, meu estômago dói."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você pode entrar agora.” se diz “You may enter now.”.",
+    "“Doutor, meu estômago dói.” se diz “Doctor, my stomach hurts.”."
+   ]
+  },
+  {
+   "id": "en-w12-a7-s5",
+   "explanation": "enter = entrar",
+   "example": {
+    "text": "You may enter now.",
+    "translation": "Você pode entrar agora."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode entrar agora.”",
+   "tokens": [
+    "You",
+    "may",
+    "enter",
+    "now"
+   ],
+   "answer": "You may enter now"
+  },
+  {
+   "id": "en-w12-a7-s6",
+   "explanation": "stomach = estômago",
+   "example": {
+    "text": "Doctor, my stomach hurts.",
+    "translation": "Doutor, meu estômago dói."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Doctor, my ___ hurts. (Doutor, meu estômago dói.)",
+   "answers": [
+    "stomach"
+   ]
+  },
+  {
+   "id": "en-w12-a7-s7",
+   "explanation": "part = parte",
+   "example": {
+    "text": "I play an important part.",
+    "translation": "Eu sou uma parte importante."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I play an important part.",
+   "rate": 0.95,
+   "options": [
+    "Eu sou uma parte importante.",
+    "Esta corda não é forte o suficiente.",
+    "Não posso pagar o meu aluguel."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Esta corda não é forte o suficiente.” se diz “This rope isn't strong enough.”.",
+    "“Não posso pagar o meu aluguel.” se diz “I can't pay my rent.”."
+   ]
+  },
+  {
+   "id": "en-w12-a7-s8",
+   "explanation": "rope = corda",
+   "example": {
+    "text": "This rope isn't strong enough.",
+    "translation": "Esta corda não é forte o suficiente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esta corda não é forte o suficiente.”",
+   "tokens": [
+    "This",
+    "rope",
+    "isn't",
+    "strong",
+    "enough"
+   ],
+   "answer": "This rope isn't strong enough"
+  },
+  {
+   "id": "en-w12-a7-s9",
+   "explanation": "rent = aluguel",
+   "example": {
+    "text": "I can't pay my rent.",
+    "translation": "Não posso pagar o meu aluguel."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I can't pay my ___. (Não posso pagar o meu aluguel.)",
+   "answers": [
+    "rent"
+   ]
+  },
+  {
+   "id": "en-w12-a7-s10",
+   "explanation": "another = outro",
+   "example": {
+    "text": "Let's do it another time.",
+    "translation": "Vamos deixar para fazer isso em outra ocasião."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Let's do it another time.",
+   "rate": 0.95,
+   "options": [
+    "Eu nunca vi um mar vermelho.",
+    "Eu o encontrei em janeiro.",
+    "Vamos deixar para fazer isso em outra ocasião."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu nunca vi um mar vermelho.” se diz “I've never seen a red sea.”.",
+    "“Eu o encontrei em janeiro.” se diz “I met him in January.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w12-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I've never seen a red sea.",
+   "answers": [
+    "I've never seen a red sea."
+   ],
+   "explanation": "Eu nunca vi um mar vermelho.",
+   "lang": "en",
+   "example": {
+    "text": "I've never seen a red sea.",
+    "translation": "Eu nunca vi um mar vermelho."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w12-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I've never seen a red sea.\nI met him in January.\nYour shirt has a button missing.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w12-a7-v1",
+   "term": "sea",
+   "translation": "mar",
+   "example": "I've never seen a red sea.",
+   "exampleTranslation": "Eu nunca vi um mar vermelho."
+  },
+  {
+   "id": "en-w12-a7-v2",
+   "term": "January",
+   "translation": "janeiro",
+   "example": "I met him in January.",
+   "exampleTranslation": "Eu o encontrei em janeiro."
+  },
+  {
+   "id": "en-w12-a7-v3",
+   "term": "button",
+   "translation": "botão",
+   "example": "Your shirt has a button missing.",
+   "exampleTranslation": "Sua camisa está sem um botão."
+  },
+  {
+   "id": "en-w12-a7-v4",
+   "term": "myself",
+   "translation": "eu mesmo",
+   "example": "I will do it myself.",
+   "exampleTranslation": "Farei eu mesmo."
+  },
+  {
+   "id": "en-w12-a7-v5",
+   "term": "enter",
+   "translation": "entrar",
+   "example": "You may enter now.",
+   "exampleTranslation": "Você pode entrar agora."
+  },
+  {
+   "id": "en-w12-a7-v6",
+   "term": "stomach",
+   "translation": "estômago",
+   "example": "Doctor, my stomach hurts.",
+   "exampleTranslation": "Doutor, meu estômago dói."
+  },
+  {
+   "id": "en-w12-a7-v7",
+   "term": "part",
+   "translation": "parte",
+   "example": "I play an important part.",
+   "exampleTranslation": "Eu sou uma parte importante."
+  },
+  {
+   "id": "en-w12-a7-v8",
+   "term": "rope",
+   "translation": "corda",
+   "example": "This rope isn't strong enough.",
+   "exampleTranslation": "Esta corda não é forte o suficiente."
+  },
+  {
+   "id": "en-w12-a7-v9",
+   "term": "rent",
+   "translation": "aluguel",
+   "example": "I can't pay my rent.",
+   "exampleTranslation": "Não posso pagar o meu aluguel."
+  },
+  {
+   "id": "en-w12-a7-v10",
+   "term": "another",
+   "translation": "outro",
+   "example": "Let's do it another time.",
+   "exampleTranslation": "Vamos deixar para fazer isso em outra ocasião."
+  }
+ ],
+ "sources": [
+  "2808618",
+  "641118",
+  "2433506",
+  "254816",
+  "3330991",
+  "707331",
+  "266602",
+  "6842947",
+  "2548421",
+  "32652"
+ ]
+}

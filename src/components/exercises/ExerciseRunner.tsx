@@ -12,7 +12,11 @@ import { GapEx } from './Gap'
 import { OrderEx } from './Order'
 import { TransformEx } from './Transform'
 import { DictationEx } from './Dictation'
+import { HitSheet } from '../Celebrate'
+import { countHit } from '../../lib/streak'
 import { ErrorNotice, reasonsFor } from './ErrorNotice'
+import { ChatEx } from './Chat'
+import { ListenEx } from './Listen'
 import { MatchEx } from './Match'
 import { FreeEx } from './Free'
 
@@ -29,12 +33,13 @@ export function ExerciseStep({ ex, lang, enrollmentId, lessonId, mode, last, onD
   enrollmentId: number
   lessonId: string
   /** 'fix': segunda chance de um erro — não conta de novo como tentativa nem como erro */
-  mode: 'lesson' | 'assessment' | 'fix'
+  mode: 'lesson' | 'assessment' | 'fix' | 'probe'
   /** muda o rótulo do botão final para "Concluir" */
   last?: boolean
   onDone: (result: ExerciseResult) => void
 }) {
   const [feedback, setFeedback] = useState<SubmitInfo | null>(null)
+  const [streak, setStreak] = useState(0)
   const [first, setFirst] = useState<ExerciseResult | null>(null)
   const [logged, setLogged] = useState<{ attempt?: number; error?: number }>({})
 
@@ -42,15 +47,16 @@ export function ExerciseStep({ ex, lang, enrollmentId, lessonId, mode, last, onD
     const skill = info.skill ?? ex.skill
     const at = new Date().toISOString()
     const ids: typeof logged = {}
-    if (mode !== 'fix') ids.attempt = await db.attempts.add({ enrollmentId, lessonId, exerciseId: ex.id, skill, correct: info.correct, answer: info.given, at })
-    if (!info.correct && mode !== 'fix') {
+    if (mode !== 'fix' && mode !== 'probe') ids.attempt = await db.attempts.add({ enrollmentId, lessonId, exerciseId: ex.id, skill, correct: info.correct, answer: info.given, at })
+    if (!info.correct && mode !== 'fix' && mode !== 'probe') {
       const prompt = 'prompt' in ex ? ex.prompt : 'text' in ex ? 'Ditado' : ''
       const explanation = [...reasonsFor(ex, info, lang), ...('explanation' in ex && ex.type !== 'match' ? [ex.explanation] : [])].join(' ')
       ids.error = await db.errors.add({ enrollmentId, lessonId, exerciseId: ex.id, prompt, given: info.given, expected: info.expected, explanation, at })
     }
-    await recordStudyDay(enrollmentId, todayISO())
+    if (mode !== 'probe') await recordStudyDay(enrollmentId, todayISO())
     setLogged(ids)
     setFirst({ exerciseId: ex.id, skill, correct: info.correct })
+    setStreak(countHit(info.correct))
     setFeedback(info)
   }
 
@@ -70,10 +76,17 @@ export function ExerciseStep({ ex, lang, enrollmentId, lessonId, mode, last, onD
       {ex.type === 'order' && <OrderEx key={key} {...props} ex={ex} />}
       {ex.type === 'transform' && <TransformEx key={key} {...props} ex={ex} />}
       {ex.type === 'dictation' && <DictationEx key={key} {...props} ex={ex} />}
+      {ex.type === 'listen' && <ListenEx key={key} {...props} ex={ex} />}
+      {ex.type === 'chat' && <ChatEx key={key} {...props} ex={ex} />}
       {ex.type === 'match' && <MatchEx key={key} {...props} ex={ex} />}
       {ex.type === 'free' && <FreeEx key={key} {...props} ex={ex} />}
 
-      {feedback && (
+      {feedback?.correct && ex.type !== 'free' && mode !== 'assessment' && (
+        <HitSheet streak={streak} actions={<Button block autoFocus onClick={() => onDone(first!)} icon={<ArrowRight size={18} />}>{last ? 'Concluir' : 'Continuar'}</Button>}>
+          {ex.type === 'listen' ? <p><b>{ex.text}</b> = {ex.options[ex.answer]}</p> : ex.type !== 'match' && <Md block text={ex.explanation} />}
+        </HitSheet>
+      )}
+      {feedback && (!feedback.correct || ex.type === 'free' || mode === 'assessment') && (
         <div className="grid gap-3" role="status">
           {ex.type === 'free' ? (
             <Coach who="rafa" mood={feedback.correct ? 'cheer' : 'calm'} tone={feedback.correct ? 'ok' : undefined}>
@@ -91,7 +104,7 @@ export function ExerciseStep({ ex, lang, enrollmentId, lessonId, mode, last, onD
           )}
           <div className="flex gap-2 flex-wrap">
             <Button onClick={() => onDone(first!)} icon={<ArrowRight size={16} />}>{mode === 'fix' && !feedback.correct ? 'Corrigir depois' : last ? 'Concluir' : 'Continuar'}</Button>
-            {!feedback.correct && ex.type === 'transform' && mode !== 'assessment' && <Button variant="ghost" onClick={accept}>A minha também serve</Button>}
+            {!feedback.correct && ex.type === 'transform' && mode !== 'assessment' && mode !== 'probe' && <Button variant="ghost" onClick={accept}>A minha também serve</Button>}
             {!feedback.correct && mode === 'fix' && <Button variant="ghost" onClick={() => onDone({ ...first!, correct: true })}>Seguir assim mesmo</Button>}
           </div>
         </div>
@@ -108,7 +121,7 @@ export function ExerciseRunner({ exercises, lang, enrollmentId, lessonId, lesson
   lessonId: string
   /** Na verificação semanal os exercícios vêm de várias aulas. */
   lessonIdOf?: (ex: Exercise) => string
-  mode: 'lesson' | 'assessment'
+  mode: 'lesson' | 'assessment' | 'probe'
   onFinish: (results: ExerciseResult[]) => void
 }) {
   const [idx, setIdx] = useState(0)

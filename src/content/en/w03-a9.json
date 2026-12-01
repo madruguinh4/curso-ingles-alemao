@@ -1,0 +1,418 @@
+{
+ "id": "en-w03-a9",
+ "weekId": "en-w03",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "singer",
+     "translation": "cantor"
+    },
+    {
+     "term": "luck",
+     "translation": "sorte"
+    },
+    {
+     "term": "peace",
+     "translation": "paz"
+    },
+    {
+     "term": "behind",
+     "translation": "atrás"
+    },
+    {
+     "term": "hungry",
+     "translation": "com fome"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "singer",
+     "translation": "cantor"
+    },
+    {
+     "term": "luck",
+     "translation": "sorte"
+    },
+    {
+     "term": "peace",
+     "translation": "paz"
+    },
+    {
+     "term": "behind",
+     "translation": "atrás"
+    },
+    {
+     "term": "hungry",
+     "translation": "com fome"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "food",
+     "translation": "comida"
+    },
+    {
+     "term": "tower",
+     "translation": "torre"
+    },
+    {
+     "term": "sad",
+     "translation": "triste"
+    },
+    {
+     "term": "baseball",
+     "translation": "beisebol"
+    },
+    {
+     "term": "lazy",
+     "translation": "preguiçoso"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "food",
+     "translation": "comida"
+    },
+    {
+     "term": "tower",
+     "translation": "torre"
+    },
+    {
+     "term": "sad",
+     "translation": "triste"
+    },
+    {
+     "term": "baseball",
+     "translation": "beisebol"
+    },
+    {
+     "term": "lazy",
+     "translation": "preguiçoso"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w03-a9-s1",
+   "explanation": "singer = cantor",
+   "example": {
+    "text": "You are a singer.",
+    "translation": "Você é um cantor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You are a singer.",
+   "rate": 0.8,
+   "options": [
+    "Eu não acredito em sorte.",
+    "Você é um cantor.",
+    "Deixe-me trabalhar em paz."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu não acredito em sorte.” se diz “I don't believe in luck.”.",
+    "",
+    "“Deixe-me trabalhar em paz.” se diz “Let me work in peace.”."
+   ]
+  },
+  {
+   "id": "en-w03-a9-s2",
+   "explanation": "luck = sorte",
+   "example": {
+    "text": "I don't believe in luck.",
+    "translation": "Eu não acredito em sorte."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não acredito em sorte.”",
+   "tokens": [
+    "I",
+    "don't",
+    "believe",
+    "in",
+    "luck"
+   ],
+   "answer": "I don't believe in luck"
+  },
+  {
+   "id": "en-w03-a9-s3",
+   "explanation": "peace = paz",
+   "example": {
+    "text": "Let me work in peace.",
+    "translation": "Deixe-me trabalhar em paz."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Let me work in ___. (Deixe-me trabalhar em paz.)",
+   "answers": [
+    "peace"
+   ]
+  },
+  {
+   "id": "en-w03-a9-s4",
+   "explanation": "behind = atrás",
+   "example": {
+    "text": "They are behind you.",
+    "translation": "Eles estão atrás de você."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "They are behind you.",
+   "rate": 0.8,
+   "options": [
+    "Estou com um pouco de fome.",
+    "Eles estão atrás de você.",
+    "De que comida você não gosta?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Estou com um pouco de fome.” se diz “I'm a little hungry.”.",
+    "",
+    "“De que comida você não gosta?” se diz “What food don't you like?”."
+   ]
+  },
+  {
+   "id": "en-w03-a9-s5",
+   "explanation": "hungry = com fome",
+   "example": {
+    "text": "I'm a little hungry.",
+    "translation": "Estou com um pouco de fome."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou com um pouco de fome.”",
+   "tokens": [
+    "I'm",
+    "a",
+    "little",
+    "hungry"
+   ],
+   "answer": "I'm a little hungry"
+  },
+  {
+   "id": "en-w03-a9-s6",
+   "explanation": "food = comida",
+   "example": {
+    "text": "What food don't you like?",
+    "translation": "De que comida você não gosta?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What ___ don't you like? (De que comida você não gosta?)",
+   "answers": [
+    "food"
+   ]
+  },
+  {
+   "id": "en-w03-a9-s7",
+   "explanation": "tower = torre",
+   "example": {
+    "text": "How tall is that tower?",
+    "translation": "De que tamanho é aquela torre?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How tall is that tower?",
+   "rate": 0.8,
+   "options": [
+    "É uma história muito triste.",
+    "Você sabe jogar beisebol?",
+    "De que tamanho é aquela torre?"
+   ],
+   "answer": 2,
+   "why": [
+    "“É uma história muito triste.” se diz “It's a very sad story.”.",
+    "“Você sabe jogar beisebol?” se diz “Do you know baseball?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w03-a9-s8",
+   "explanation": "sad = triste",
+   "example": {
+    "text": "It's a very sad story.",
+    "translation": "É uma história muito triste."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É uma história muito triste.”",
+   "tokens": [
+    "It's",
+    "a",
+    "very",
+    "sad",
+    "story"
+   ],
+   "answer": "It's a very sad story"
+  },
+  {
+   "id": "en-w03-a9-s9",
+   "explanation": "baseball = beisebol",
+   "example": {
+    "text": "Do you know baseball?",
+    "translation": "Você sabe jogar beisebol?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you know ___? (Você sabe jogar beisebol?)",
+   "answers": [
+    "baseball"
+   ]
+  },
+  {
+   "id": "en-w03-a9-s10",
+   "explanation": "lazy = preguiçoso",
+   "example": {
+    "text": "What a lazy teacher!",
+    "translation": "Que professor preguiçoso!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What a lazy teacher!",
+   "rate": 0.8,
+   "options": [
+    "Você é um cantor.",
+    "Eu não acredito em sorte.",
+    "Que professor preguiçoso!"
+   ],
+   "answer": 2,
+   "why": [
+    "“Você é um cantor.” se diz “You are a singer.”.",
+    "“Eu não acredito em sorte.” se diz “I don't believe in luck.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w03-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "You are a singer.",
+   "answers": [
+    "You are a singer."
+   ],
+   "explanation": "Você é um cantor.",
+   "lang": "en",
+   "example": {
+    "text": "You are a singer.",
+    "translation": "Você é um cantor."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w03-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "You are a singer.\nI don't believe in luck.\nLet me work in peace.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w03-a9-v1",
+   "term": "singer",
+   "translation": "cantor",
+   "example": "You are a singer.",
+   "exampleTranslation": "Você é um cantor."
+  },
+  {
+   "id": "en-w03-a9-v2",
+   "term": "luck",
+   "translation": "sorte",
+   "example": "I don't believe in luck.",
+   "exampleTranslation": "Eu não acredito em sorte."
+  },
+  {
+   "id": "en-w03-a9-v3",
+   "term": "peace",
+   "translation": "paz",
+   "example": "Let me work in peace.",
+   "exampleTranslation": "Deixe-me trabalhar em paz."
+  },
+  {
+   "id": "en-w03-a9-v4",
+   "term": "behind",
+   "translation": "atrás",
+   "example": "They are behind you.",
+   "exampleTranslation": "Eles estão atrás de você."
+  },
+  {
+   "id": "en-w03-a9-v5",
+   "term": "hungry",
+   "translation": "com fome",
+   "example": "I'm a little hungry.",
+   "exampleTranslation": "Estou com um pouco de fome."
+  },
+  {
+   "id": "en-w03-a9-v6",
+   "term": "food",
+   "translation": "comida",
+   "example": "What food don't you like?",
+   "exampleTranslation": "De que comida você não gosta?"
+  },
+  {
+   "id": "en-w03-a9-v7",
+   "term": "tower",
+   "translation": "torre",
+   "example": "How tall is that tower?",
+   "exampleTranslation": "De que tamanho é aquela torre?"
+  },
+  {
+   "id": "en-w03-a9-v8",
+   "term": "sad",
+   "translation": "triste",
+   "example": "It's a very sad story.",
+   "exampleTranslation": "É uma história muito triste."
+  },
+  {
+   "id": "en-w03-a9-v9",
+   "term": "baseball",
+   "translation": "beisebol",
+   "example": "Do you know baseball?",
+   "exampleTranslation": "Você sabe jogar beisebol?"
+  },
+  {
+   "id": "en-w03-a9-v10",
+   "term": "lazy",
+   "translation": "preguiçoso",
+   "example": "What a lazy teacher!",
+   "exampleTranslation": "Que professor preguiçoso!"
+  }
+ ],
+ "sources": [
+  "628352",
+  "2275962",
+  "735132",
+  "9971794",
+  "1048298",
+  "239058",
+  "1246970",
+  "1412385",
+  "68886",
+  "24881"
+ ]
+}

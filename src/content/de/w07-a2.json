@@ -64,14 +64,16 @@
   },
   {
    "id": "de-w07-a2-g2",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
-   "options": [
-    "Was kostet die Schuhe?",
-    "Was kosten die Schuhe?"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quanto custam os sapatos?”",
+   "tokens": [
+    "Was",
+    "kosten",
+    "die",
+    "Schuhe"
    ],
-   "answer": 1,
+   "answer": "Was kosten die Schuhe",
    "explanation": "Vários: kosten.",
    "example": {
     "text": "Was kosten die Schuhe?",
@@ -144,16 +146,17 @@
   },
   {
    "id": "de-w07-a2-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Ich nehme die blaue Jacke.”?",
+   "explanation": "Decidir na loja: ich nehme.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich nehme die blaue Jacke.",
+   "rate": 0.8,
    "options": [
     "Vou levar a jaqueta azul.",
     "Quanto custa a camisa?",
     "Quanto custam os sapatos?"
    ],
    "answer": 0,
-   "explanation": "Decidir na loja: ich nehme.",
    "why": [
     "",
     "“Quanto custa a camisa?” se diz “Was kostet das Hemd?”.",
@@ -211,11 +214,11 @@
    }
   },
   {
-   "id": "de-w07-a2-t",
+   "id": "de-w07-a2-c",
    "type": "transform",
    "skill": "writing",
-   "prompt": "Quanto custam os sapatos?",
-   "instruction": "Escreva em alemão. Use: kosten",
+   "prompt": "Was kostet die Schuhe?",
+   "instruction": "Está errado. Escreva do jeito certo.",
    "answers": [
     "Was kosten die Schuhe?"
    ],
@@ -223,6 +226,21 @@
    "example": {
     "text": "Was kosten die Schuhe?",
     "translation": "Quanto custam os sapatos?"
+   }
+  },
+  {
+   "id": "de-w07-a2-t",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "Posso experimentar?",
+   "instruction": "Escreva em alemão. Use: anprobieren",
+   "answers": [
+    "Kann ich das anprobieren?"
+   ],
+   "explanation": "A ação vai inteira para o fim.",
+   "example": {
+    "text": "Kann ich das anprobieren?",
+    "translation": "Posso experimentar?"
    }
   },
   {

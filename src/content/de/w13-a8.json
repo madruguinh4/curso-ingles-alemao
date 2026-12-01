@@ -1,0 +1,315 @@
+{
+ "id": "de-w13-a8",
+ "weekId": "de-w13",
+ "language": "de",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "aufhören",
+     "translation": "parar"
+    },
+    {
+     "term": "findet",
+     "translation": "(ele) acha"
+    },
+    {
+     "term": "lachen",
+     "translation": "rir"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "aufhören",
+     "translation": "parar"
+    },
+    {
+     "term": "findet",
+     "translation": "(ele) acha"
+    },
+    {
+     "term": "lachen",
+     "translation": "rir"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "schrecklich",
+     "translation": "terrível"
+    },
+    {
+     "term": "Schritt",
+     "translation": "passo"
+    },
+    {
+     "term": "hätten",
+     "translation": "teriam"
+    },
+    {
+     "term": "Erinnerst",
+     "translation": "(te) lembras"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "schrecklich",
+     "translation": "terrível"
+    },
+    {
+     "term": "Schritt",
+     "translation": "passo"
+    },
+    {
+     "term": "hätten",
+     "translation": "teriam"
+    },
+    {
+     "term": "Erinnerst",
+     "translation": "(te) lembras"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w13-a8-s1",
+   "explanation": "aufhören = parar",
+   "example": {
+    "text": "Warum sollte ich aufhören?",
+    "translation": "Porque é que eu deveria parar?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Warum sollte ich aufhören?",
+   "rate": 0.95,
+   "options": [
+    "Eu sei onde encontrar água.",
+    "Eu não consigo parar de rir.",
+    "Porque é que eu deveria parar?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu sei onde encontrar água.” se diz “Ich weiß, wo man Wasser findet.”.",
+    "“Eu não consigo parar de rir.” se diz “Ich kann nicht aufhören zu lachen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w13-a8-s2",
+   "explanation": "findet = (ele) acha",
+   "example": {
+    "text": "Ich weiß, wo man Wasser findet.",
+    "translation": "Eu sei onde encontrar água."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sei onde encontrar água.”",
+   "tokens": [
+    "Ich",
+    "weiß",
+    "wo",
+    "man",
+    "Wasser",
+    "findet"
+   ],
+   "answer": "Ich weiß wo man Wasser findet"
+  },
+  {
+   "id": "de-w13-a8-s3",
+   "explanation": "lachen = rir",
+   "example": {
+    "text": "Ich kann nicht aufhören zu lachen.",
+    "translation": "Eu não consigo parar de rir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich kann nicht aufhören zu ___. (Eu não consigo parar de rir.)",
+   "answers": [
+    "lachen"
+   ]
+  },
+  {
+   "id": "de-w13-a8-s4",
+   "explanation": "schrecklich = terrível",
+   "example": {
+    "text": "Ich fühle mich schrecklich.",
+    "translation": "Sinto-me terrível."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich fühle mich schrecklich.",
+   "rate": 0.95,
+   "options": [
+    "Dê o primeiro passo.",
+    "Eles deveriam ter estado aqui.",
+    "Sinto-me terrível."
+   ],
+   "answer": 2,
+   "why": [
+    "“Dê o primeiro passo.” se diz “Mach den ersten Schritt.”.",
+    "“Eles deveriam ter estado aqui.” se diz “Sie hätten hier sein sollen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w13-a8-s5",
+   "explanation": "Schritt = passo",
+   "example": {
+    "text": "Mach den ersten Schritt.",
+    "translation": "Dê o primeiro passo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Dê o primeiro passo.”",
+   "tokens": [
+    "Mach",
+    "den",
+    "ersten",
+    "Schritt"
+   ],
+   "answer": "Mach den ersten Schritt"
+  },
+  {
+   "id": "de-w13-a8-s6",
+   "explanation": "hätten = teriam",
+   "example": {
+    "text": "Sie hätten hier sein sollen.",
+    "translation": "Eles deveriam ter estado aqui."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie ___ hier sein sollen. (Eles deveriam ter estado aqui.)",
+   "answers": [
+    "hätten"
+   ]
+  },
+  {
+   "id": "de-w13-a8-s7",
+   "explanation": "Erinnerst = (te) lembras",
+   "example": {
+    "text": "Erinnerst du dich an mich?",
+    "translation": "Você lembra de mim?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Erinnerst du dich an mich?",
+   "rate": 0.95,
+   "options": [
+    "Porque é que eu deveria parar?",
+    "Eu sei onde encontrar água.",
+    "Você lembra de mim?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Porque é que eu deveria parar?” se diz “Warum sollte ich aufhören?”.",
+    "“Eu sei onde encontrar água.” se diz “Ich weiß, wo man Wasser findet.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w13-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Warum sollte ich aufhören?",
+   "answers": [
+    "Warum sollte ich aufhören?"
+   ],
+   "explanation": "Porque é que eu deveria parar?",
+   "lang": "de",
+   "example": {
+    "text": "Warum sollte ich aufhören?",
+    "translation": "Porque é que eu deveria parar?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w13-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Warum sollte ich aufhören?\nIch weiß, wo man Wasser findet.\nIch kann nicht aufhören zu lachen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w13-a8-v1",
+   "term": "aufhören",
+   "translation": "parar",
+   "example": "Warum sollte ich aufhören?",
+   "exampleTranslation": "Porque é que eu deveria parar?"
+  },
+  {
+   "id": "de-w13-a8-v2",
+   "term": "findet",
+   "translation": "(ele) acha",
+   "example": "Ich weiß, wo man Wasser findet.",
+   "exampleTranslation": "Eu sei onde encontrar água."
+  },
+  {
+   "id": "de-w13-a8-v3",
+   "term": "lachen",
+   "translation": "rir",
+   "example": "Ich kann nicht aufhören zu lachen.",
+   "exampleTranslation": "Eu não consigo parar de rir."
+  },
+  {
+   "id": "de-w13-a8-v4",
+   "term": "schrecklich",
+   "translation": "terrível",
+   "example": "Ich fühle mich schrecklich.",
+   "exampleTranslation": "Sinto-me terrível."
+  },
+  {
+   "id": "de-w13-a8-v5",
+   "term": "Schritt",
+   "translation": "passo",
+   "example": "Mach den ersten Schritt.",
+   "exampleTranslation": "Dê o primeiro passo."
+  },
+  {
+   "id": "de-w13-a8-v6",
+   "term": "hätten",
+   "translation": "teriam",
+   "example": "Sie hätten hier sein sollen.",
+   "exampleTranslation": "Eles deveriam ter estado aqui."
+  },
+  {
+   "id": "de-w13-a8-v7",
+   "term": "Erinnerst",
+   "translation": "(te) lembras",
+   "example": "Erinnerst du dich an mich?",
+   "exampleTranslation": "Você lembra de mim?"
+  }
+ ],
+ "sources": [
+  "9387786",
+  "2754787",
+  "1693288",
+  "1688243",
+  "13534430",
+  "2735510",
+  "338746"
+ ]
+}

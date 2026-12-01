@@ -1,0 +1,419 @@
+{
+ "id": "en-w06-a9",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "tiger",
+     "translation": "tigre"
+    },
+    {
+     "term": "candy",
+     "translation": "bala, doce"
+    },
+    {
+     "term": "spend",
+     "translation": "gastar"
+    },
+    {
+     "term": "mountain",
+     "translation": "montanha"
+    },
+    {
+     "term": "famous",
+     "translation": "famoso"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "tiger",
+     "translation": "tigre"
+    },
+    {
+     "term": "candy",
+     "translation": "bala, doce"
+    },
+    {
+     "term": "spend",
+     "translation": "gastar"
+    },
+    {
+     "term": "mountain",
+     "translation": "montanha"
+    },
+    {
+     "term": "famous",
+     "translation": "famoso"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "butterfly",
+     "translation": "borboleta"
+    },
+    {
+     "term": "ship",
+     "translation": "navio"
+    },
+    {
+     "term": "hobby",
+     "translation": "passatempo"
+    },
+    {
+     "term": "interested",
+     "translation": "interessado"
+    },
+    {
+     "term": "grammar",
+     "translation": "gramática"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "butterfly",
+     "translation": "borboleta"
+    },
+    {
+     "term": "ship",
+     "translation": "navio"
+    },
+    {
+     "term": "hobby",
+     "translation": "passatempo"
+    },
+    {
+     "term": "interested",
+     "translation": "interessado"
+    },
+    {
+     "term": "grammar",
+     "translation": "gramática"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w06-a9-s1",
+   "explanation": "tiger = tigre",
+   "example": {
+    "text": "That is not a tiger.",
+    "translation": "Aquilo não é um tigre."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "That is not a tiger.",
+   "rate": 0.8,
+   "options": [
+    "Vocês comem doces demais.",
+    "Quanto você quer gastar?",
+    "Aquilo não é um tigre."
+   ],
+   "answer": 2,
+   "why": [
+    "“Vocês comem doces demais.” se diz “You eat too much candy.”.",
+    "“Quanto você quer gastar?” se diz “How much do you want to spend?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w06-a9-s2",
+   "explanation": "candy = bala, doce",
+   "example": {
+    "text": "You eat too much candy.",
+    "translation": "Vocês comem doces demais."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vocês comem doces demais.”",
+   "tokens": [
+    "You",
+    "eat",
+    "too",
+    "much",
+    "candy"
+   ],
+   "answer": "You eat too much candy"
+  },
+  {
+   "id": "en-w06-a9-s3",
+   "explanation": "spend = gastar",
+   "example": {
+    "text": "How much do you want to spend?",
+    "translation": "Quanto você quer gastar?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How much do you want to ___? (Quanto você quer gastar?)",
+   "answers": [
+    "spend"
+   ]
+  },
+  {
+   "id": "en-w06-a9-s4",
+   "explanation": "mountain = montanha",
+   "example": {
+    "text": "Look at this high mountain!",
+    "translation": "Olhe para esta montanha alta!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Look at this high mountain!",
+   "rate": 0.8,
+   "options": [
+    "Olhe para esta montanha alta!",
+    "Sou um ator famoso.",
+    "Imagino que sou uma borboleta."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Sou um ator famoso.” se diz “I am a famous actor.”.",
+    "“Imagino que sou uma borboleta.” se diz “I imagine I am a butterfly.”."
+   ]
+  },
+  {
+   "id": "en-w06-a9-s5",
+   "explanation": "famous = famoso",
+   "example": {
+    "text": "I am a famous actor.",
+    "translation": "Sou um ator famoso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sou um ator famoso.”",
+   "tokens": [
+    "I",
+    "am",
+    "a",
+    "famous",
+    "actor"
+   ],
+   "answer": "I am a famous actor"
+  },
+  {
+   "id": "en-w06-a9-s6",
+   "explanation": "butterfly = borboleta",
+   "example": {
+    "text": "I imagine I am a butterfly.",
+    "translation": "Imagino que sou uma borboleta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I imagine I am a ___. (Imagino que sou uma borboleta.)",
+   "answers": [
+    "butterfly"
+   ]
+  },
+  {
+   "id": "en-w06-a9-s7",
+   "explanation": "ship = navio",
+   "example": {
+    "text": "This is a ship.",
+    "translation": "Isto é um navio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is a ship.",
+   "rate": 0.8,
+   "options": [
+    "Isto é um navio.",
+    "Qual é o seu passatempo favorito?",
+    "Você tem interesse por música?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Qual é o seu passatempo favorito?” se diz “What is your favorite hobby?”.",
+    "“Você tem interesse por música?” se diz “Are you interested in music?”."
+   ]
+  },
+  {
+   "id": "en-w06-a9-s8",
+   "explanation": "hobby = passatempo",
+   "example": {
+    "text": "What is your favorite hobby?",
+    "translation": "Qual é o seu passatempo favorito?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Qual é o seu passatempo favorito?”",
+   "tokens": [
+    "What",
+    "is",
+    "your",
+    "favorite",
+    "hobby"
+   ],
+   "answer": "What is your favorite hobby"
+  },
+  {
+   "id": "en-w06-a9-s9",
+   "explanation": "interested = interessado",
+   "example": {
+    "text": "Are you interested in music?",
+    "translation": "Você tem interesse por música?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Are you ___ in music? (Você tem interesse por música?)",
+   "answers": [
+    "interested"
+   ]
+  },
+  {
+   "id": "en-w06-a9-s10",
+   "explanation": "grammar = gramática",
+   "example": {
+    "text": "I have a grammar book.",
+    "translation": "Eu tenho um livro de gramática."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have a grammar book.",
+   "rate": 0.8,
+   "options": [
+    "Aquilo não é um tigre.",
+    "Eu tenho um livro de gramática.",
+    "Vocês comem doces demais."
+   ],
+   "answer": 1,
+   "why": [
+    "“Aquilo não é um tigre.” se diz “That is not a tiger.”.",
+    "",
+    "“Vocês comem doces demais.” se diz “You eat too much candy.”."
+   ]
+  },
+  {
+   "id": "en-w06-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "That is not a tiger.",
+   "answers": [
+    "That is not a tiger."
+   ],
+   "explanation": "Aquilo não é um tigre.",
+   "lang": "en",
+   "example": {
+    "text": "That is not a tiger.",
+    "translation": "Aquilo não é um tigre."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w06-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "That is not a tiger.\nYou eat too much candy.\nHow much do you want to spend?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w06-a9-v1",
+   "term": "tiger",
+   "translation": "tigre",
+   "example": "That is not a tiger.",
+   "exampleTranslation": "Aquilo não é um tigre."
+  },
+  {
+   "id": "en-w06-a9-v2",
+   "term": "candy",
+   "translation": "bala, doce",
+   "example": "You eat too much candy.",
+   "exampleTranslation": "Vocês comem doces demais."
+  },
+  {
+   "id": "en-w06-a9-v3",
+   "term": "spend",
+   "translation": "gastar",
+   "example": "How much do you want to spend?",
+   "exampleTranslation": "Quanto você quer gastar?"
+  },
+  {
+   "id": "en-w06-a9-v4",
+   "term": "mountain",
+   "translation": "montanha",
+   "example": "Look at this high mountain!",
+   "exampleTranslation": "Olhe para esta montanha alta!"
+  },
+  {
+   "id": "en-w06-a9-v5",
+   "term": "famous",
+   "translation": "famoso",
+   "example": "I am a famous actor.",
+   "exampleTranslation": "Sou um ator famoso."
+  },
+  {
+   "id": "en-w06-a9-v6",
+   "term": "butterfly",
+   "translation": "borboleta",
+   "example": "I imagine I am a butterfly.",
+   "exampleTranslation": "Imagino que sou uma borboleta."
+  },
+  {
+   "id": "en-w06-a9-v7",
+   "term": "ship",
+   "translation": "navio",
+   "example": "This is a ship.",
+   "exampleTranslation": "Isto é um navio."
+  },
+  {
+   "id": "en-w06-a9-v8",
+   "term": "hobby",
+   "translation": "passatempo",
+   "example": "What is your favorite hobby?",
+   "exampleTranslation": "Qual é o seu passatempo favorito?"
+  },
+  {
+   "id": "en-w06-a9-v9",
+   "term": "interested",
+   "translation": "interessado",
+   "example": "Are you interested in music?",
+   "exampleTranslation": "Você tem interesse por música?"
+  },
+  {
+   "id": "en-w06-a9-v10",
+   "term": "grammar",
+   "translation": "gramática",
+   "example": "I have a grammar book.",
+   "exampleTranslation": "Eu tenho um livro de gramática."
+  }
+ ],
+ "sources": [
+  "67094",
+  "9180320",
+  "2013885",
+  "1196798",
+  "262072",
+  "11187502",
+  "8170446",
+  "8699004",
+  "69629",
+  "3944988"
+ ]
+}

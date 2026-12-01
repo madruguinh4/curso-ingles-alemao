@@ -1,0 +1,414 @@
+{
+ "id": "de-w03-a9",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "verstehst",
+     "translation": "(você) entende"
+    },
+    {
+     "term": "lebt",
+     "translation": "(ele) vive"
+    },
+    {
+     "term": "interessiert",
+     "translation": "interessado"
+    },
+    {
+     "term": "genauso",
+     "translation": "do mesmo jeito"
+    },
+    {
+     "term": "kennt",
+     "translation": "(ele) conhece"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "verstehst",
+     "translation": "(você) entende"
+    },
+    {
+     "term": "lebt",
+     "translation": "(ele) vive"
+    },
+    {
+     "term": "interessiert",
+     "translation": "interessado"
+    },
+    {
+     "term": "genauso",
+     "translation": "do mesmo jeito"
+    },
+    {
+     "term": "kennt",
+     "translation": "(ele) conhece"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "getroffen",
+     "translation": "encontrado"
+    },
+    {
+     "term": "sagten",
+     "translation": "disseram"
+    },
+    {
+     "term": "Schreiben",
+     "translation": "escrever"
+    },
+    {
+     "term": "stark",
+     "translation": "forte"
+    },
+    {
+     "term": "liebt",
+     "translation": "(ele) ama"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "getroffen",
+     "translation": "encontrado"
+    },
+    {
+     "term": "sagten",
+     "translation": "disseram"
+    },
+    {
+     "term": "Schreiben",
+     "translation": "escrever"
+    },
+    {
+     "term": "stark",
+     "translation": "forte"
+    },
+    {
+     "term": "liebt",
+     "translation": "(ele) ama"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w03-a9-s1",
+   "explanation": "verstehst = (você) entende",
+   "example": {
+    "text": "Du verstehst nicht.",
+    "translation": "Você não entende."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du verstehst nicht.",
+   "rate": 0.8,
+   "options": [
+    "Ele mora sozinho.",
+    "Você não entende.",
+    "Está interessada na música."
+   ],
+   "answer": 1,
+   "why": [
+    "“Ele mora sozinho.” se diz “Er lebt allein.”.",
+    "",
+    "“Está interessada na música.” se diz “Musik interessiert sie.”."
+   ]
+  },
+  {
+   "id": "de-w03-a9-s2",
+   "explanation": "lebt = (ele) vive",
+   "example": {
+    "text": "Er lebt allein.",
+    "translation": "Ele mora sozinho."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele mora sozinho.”",
+   "tokens": [
+    "Er",
+    "lebt",
+    "allein"
+   ],
+   "answer": "Er lebt allein"
+  },
+  {
+   "id": "de-w03-a9-s3",
+   "explanation": "interessiert = interessado",
+   "example": {
+    "text": "Musik interessiert sie.",
+    "translation": "Está interessada na música."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Musik ___ sie. (Está interessada na música.)",
+   "answers": [
+    "interessiert"
+   ]
+  },
+  {
+   "id": "de-w03-a9-s4",
+   "explanation": "genauso = do mesmo jeito",
+   "example": {
+    "text": "Ich bin genauso groß wie Tom.",
+    "translation": "Sou tão alta quanto Tom."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin genauso groß wie Tom.",
+   "rate": 0.8,
+   "options": [
+    "Ele não me conhece.",
+    "Sou tão alta quanto Tom.",
+    "Acabei de me encontrar com ela."
+   ],
+   "answer": 1,
+   "why": [
+    "“Ele não me conhece.” se diz “Er kennt mich nicht.”.",
+    "",
+    "“Acabei de me encontrar com ela.” se diz “Ich habe sie gerade getroffen.”."
+   ]
+  },
+  {
+   "id": "de-w03-a9-s5",
+   "explanation": "kennt = (ele) conhece",
+   "example": {
+    "text": "Er kennt mich nicht.",
+    "translation": "Ele não me conhece."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele não me conhece.”",
+   "tokens": [
+    "Er",
+    "kennt",
+    "mich",
+    "nicht"
+   ],
+   "answer": "Er kennt mich nicht"
+  },
+  {
+   "id": "de-w03-a9-s6",
+   "explanation": "getroffen = encontrado",
+   "example": {
+    "text": "Ich habe sie gerade getroffen.",
+    "translation": "Acabei de me encontrar com ela."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe sie gerade ___. (Acabei de me encontrar com ela.)",
+   "answers": [
+    "getroffen"
+   ]
+  },
+  {
+   "id": "de-w03-a9-s7",
+   "explanation": "sagten = disseram",
+   "example": {
+    "text": "Sie sagten ja.",
+    "translation": "Eles disseram sim."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie sagten ja.",
+   "rate": 0.8,
+   "options": [
+    "Você gosta de escrever?",
+    "Eles disseram sim.",
+    "Você está forte mesmo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você gosta de escrever?” se diz “Schreiben Sie gern?”.",
+    "",
+    "“Você está forte mesmo.” se diz “Du bist ja stark.”."
+   ]
+  },
+  {
+   "id": "de-w03-a9-s8",
+   "explanation": "Schreiben = escrever",
+   "example": {
+    "text": "Schreiben Sie gern?",
+    "translation": "Você gosta de escrever?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você gosta de escrever?”",
+   "tokens": [
+    "Schreiben",
+    "Sie",
+    "gern"
+   ],
+   "answer": "Schreiben Sie gern"
+  },
+  {
+   "id": "de-w03-a9-s9",
+   "explanation": "stark = forte",
+   "example": {
+    "text": "Du bist ja stark.",
+    "translation": "Você está forte mesmo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du bist ja ___. (Você está forte mesmo.)",
+   "answers": [
+    "stark"
+   ]
+  },
+  {
+   "id": "de-w03-a9-s10",
+   "explanation": "liebt = (ele) ama",
+   "example": {
+    "text": "Mein Vater liebt meine Mutter.",
+    "translation": "Meu pai ama minha mãe."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mein Vater liebt meine Mutter.",
+   "rate": 0.8,
+   "options": [
+    "Meu pai ama minha mãe.",
+    "Você não entende.",
+    "Ele mora sozinho."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você não entende.” se diz “Du verstehst nicht.”.",
+    "“Ele mora sozinho.” se diz “Er lebt allein.”."
+   ]
+  },
+  {
+   "id": "de-w03-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Du verstehst nicht.",
+   "answers": [
+    "Du verstehst nicht."
+   ],
+   "explanation": "Você não entende.",
+   "lang": "de",
+   "example": {
+    "text": "Du verstehst nicht.",
+    "translation": "Você não entende."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w03-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Du verstehst nicht.\nEr lebt allein.\nMusik interessiert sie.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w03-a9-v1",
+   "term": "verstehst",
+   "translation": "(você) entende",
+   "example": "Du verstehst nicht.",
+   "exampleTranslation": "Você não entende."
+  },
+  {
+   "id": "de-w03-a9-v2",
+   "term": "lebt",
+   "translation": "(ele) vive",
+   "example": "Er lebt allein.",
+   "exampleTranslation": "Ele mora sozinho."
+  },
+  {
+   "id": "de-w03-a9-v3",
+   "term": "interessiert",
+   "translation": "interessado",
+   "example": "Musik interessiert sie.",
+   "exampleTranslation": "Está interessada na música."
+  },
+  {
+   "id": "de-w03-a9-v4",
+   "term": "genauso",
+   "translation": "do mesmo jeito",
+   "example": "Ich bin genauso groß wie Tom.",
+   "exampleTranslation": "Sou tão alta quanto Tom."
+  },
+  {
+   "id": "de-w03-a9-v5",
+   "term": "kennt",
+   "translation": "(ele) conhece",
+   "example": "Er kennt mich nicht.",
+   "exampleTranslation": "Ele não me conhece."
+  },
+  {
+   "id": "de-w03-a9-v6",
+   "term": "getroffen",
+   "translation": "encontrado",
+   "example": "Ich habe sie gerade getroffen.",
+   "exampleTranslation": "Acabei de me encontrar com ela."
+  },
+  {
+   "id": "de-w03-a9-v7",
+   "term": "sagten",
+   "translation": "disseram",
+   "example": "Sie sagten ja.",
+   "exampleTranslation": "Eles disseram sim."
+  },
+  {
+   "id": "de-w03-a9-v8",
+   "term": "Schreiben",
+   "translation": "escrever",
+   "example": "Schreiben Sie gern?",
+   "exampleTranslation": "Você gosta de escrever?"
+  },
+  {
+   "id": "de-w03-a9-v9",
+   "term": "stark",
+   "translation": "forte",
+   "example": "Du bist ja stark.",
+   "exampleTranslation": "Você está forte mesmo."
+  },
+  {
+   "id": "de-w03-a9-v10",
+   "term": "liebt",
+   "translation": "(ele) ama",
+   "example": "Mein Vater liebt meine Mutter.",
+   "exampleTranslation": "Meu pai ama minha mãe."
+  }
+ ],
+ "sources": [
+  "478075",
+  "375503",
+  "1742071",
+  "1312528",
+  "357771",
+  "6368417",
+  "4395653",
+  "4198968",
+  "762282",
+  "802903"
+ ]
+}

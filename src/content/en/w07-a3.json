@@ -24,6 +24,35 @@
    }
   },
   {
+   "id": "en-w07-a3-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "shoe",
+     "translation": "sapato"
+    },
+    {
+     "term": "take",
+     "translation": "levar, pegar"
+    },
+    {
+     "term": "hobby",
+     "translation": "passatempo"
+    },
+    {
+     "term": "left",
+     "translation": "esquerda"
+    },
+    {
+     "term": "milk",
+     "translation": "leite"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -41,10 +70,6 @@
     {
      "term": "let's",
      "translation": "vamos (convite)"
-    },
-    {
-     "term": "cinema",
-     "translation": "cinema"
     }
    ]
   },
@@ -69,10 +94,6 @@
     {
      "term": "let's",
      "translation": "vamos (convite)"
-    },
-    {
-     "term": "cinema",
-     "translation": "cinema"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -85,6 +106,10 @@
    "type": "words",
    "items": [
     {
+     "term": "cinema",
+     "translation": "cinema"
+    },
+    {
      "term": "free",
      "translation": "livre"
     },
@@ -99,10 +124,6 @@
     {
      "term": "can't",
      "translation": "não posso"
-    },
-    {
-     "term": "sorry",
-     "translation": "desculpe"
     }
    ]
   },
@@ -113,6 +134,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "cinema",
+     "translation": "cinema"
+    },
+    {
      "term": "free",
      "translation": "livre"
     },
@@ -127,10 +152,6 @@
     {
      "term": "can't",
      "translation": "não posso"
-    },
-    {
-     "term": "sorry",
-     "translation": "desculpe"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco.",
@@ -185,25 +206,26 @@
   },
   {
    "id": "en-w07-a3-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “cinema”?",
-   "options": [
-    "cinema",
-    "free",
-    "Friday"
-   ],
-   "answer": 0,
    "explanation": "cinema = cinema",
-   "why": [
-    "",
-    "“free” quer dizer “livre”.",
-    "“Friday” quer dizer “sexta-feira”."
-   ],
    "example": {
     "text": "Let's go to the cinema.",
     "translation": "Vamos ao cinema."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "cinema",
+   "rate": 0.8,
+   "options": [
+    "cinema",
+    "livre",
+    "sexta-feira"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“livre” se diz “free”.",
+    "“sexta-feira” se diz “Friday”."
+   ]
   },
   {
    "id": "en-w07-a3-d",
@@ -289,6 +311,13 @@
    "translation": "ocupado(a)",
    "example": "Sorry, I'm busy.",
    "exampleTranslation": "Desculpe, estou ocupado."
+  },
+  {
+   "id": "en-w07-a3-y1",
+   "term": "can't",
+   "translation": "não posso",
+   "example": "I can't come tonight.",
+   "exampleTranslation": "Não posso ir hoje à noite."
   }
  ]
 }

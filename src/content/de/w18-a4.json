@@ -41,13 +41,19 @@
    "id": "de-w18-a4-g1",
    "type": "choice",
    "skill": "reading",
-   "prompt": "Qual é a melhor forma?",
+   "prompt": "O que quer dizer “Der Freund, mit dem ich reise, heißt Leo.”?",
    "options": [
-    "mit den ich reise",
-    "mit dem ich reise"
+    "O amigo com quem viajo se chama Leo.",
+    "A cidade em que moro é pequena.",
+    "Isso é tudo o que sei."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Depois de mit: dem ou der.",
+   "why": [
+    "",
+    "“A cidade em que moro é pequena.” se diz “Die Stadt, in der ich wohne, ist klein.”.",
+    "“Isso é tudo o que sei.” se diz “Das ist alles, was ich weiß.”."
+   ],
    "example": {
     "text": "Der Freund, mit dem ich reise, heißt Leo.",
     "translation": "O amigo com quem viajo se chama Leo."
@@ -160,16 +166,17 @@
   },
   {
    "id": "de-w18-a4-g5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "O que quer dizer “Die Leute, denen ich helfe, sind nett.”?",
+   "explanation": "Helfen pede dem; no plural, denen.",
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Leute, denen ich helfe, sind nett.",
+   "rate": 1.05,
    "options": [
     "O amigo com quem viajo se chama Leo.",
     "As pessoas que ajudo são legais.",
     "A cidade em que moro é pequena."
    ],
    "answer": 1,
-   "explanation": "Helfen pede dem; no plural, denen.",
    "why": [
     "“O amigo com quem viajo se chama Leo.” se diz “Der Freund, mit dem ich reise, heißt Leo.”.",
     "",
@@ -228,6 +235,26 @@
    "example": {
     "text": "Die Leute, denen ich helfe, sind nett.",
     "translation": "As pessoas que ajudo são legais."
+   }
+  },
+  {
+   "id": "de-w18-a4-c",
+   "type": "transform",
+   "skill": "writing",
+   "prompt": "mit den ich reise",
+   "instruction": "Está errado. Escreva do jeito certo.",
+   "answers": [
+    "mit dem ich reise",
+    "Der Freund, mit dem ich reise, heißt Leo."
+   ],
+   "explanation": "Depois de mit: dem ou der.",
+   "example": {
+    "text": "Der Freund, mit dem ich reise, heißt Leo.",
+    "translation": "O amigo com quem viajo se chama Leo."
+   },
+   "more": {
+    "text": "Und der Freund, mit dem du reist?",
+    "translation": "E o amigo com quem você viaja?"
    }
   },
   {

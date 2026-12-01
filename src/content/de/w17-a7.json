@@ -1,0 +1,275 @@
+{
+ "id": "de-w17-a7",
+ "weekId": "de-w17",
+ "language": "de",
+ "title": "Mais palavras, frases reais",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "vorbei",
+     "translation": "terminado"
+    },
+    {
+     "term": "Endlich",
+     "translation": "finalmente"
+    },
+    {
+     "term": "fällt",
+     "translation": "(ele) cai"
+    }
+   ]
+  },
+  {
+   "id": "de-w17-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "vorbei",
+     "translation": "terminado"
+    },
+    {
+     "term": "Endlich",
+     "translation": "finalmente"
+    },
+    {
+     "term": "fällt",
+     "translation": "(ele) cai"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Thema",
+     "translation": "tema"
+    },
+    {
+     "term": "Seele",
+     "translation": "alma"
+    },
+    {
+     "term": "entschieden",
+     "translation": "decidido"
+    }
+   ]
+  },
+  {
+   "id": "de-w17-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Thema",
+     "translation": "tema"
+    },
+    {
+     "term": "Seele",
+     "translation": "alma"
+    },
+    {
+     "term": "entschieden",
+     "translation": "decidido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w17-a7-s1",
+   "explanation": "vorbei = terminado",
+   "example": {
+    "text": "Lassen Sie mich vorbei!",
+    "translation": "Deixem-me passar!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Lassen Sie mich vorbei!",
+   "rate": 1.05,
+   "options": [
+    "Deixem-me passar!",
+    "Finalmente falamos.",
+    "O Natal cai num domingo este ano."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Finalmente falamos.” se diz “Endlich haben wir gesprochen.”.",
+    "“O Natal cai num domingo este ano.” se diz “Dieses Jahr fällt Weihnachten auf einen Sonntag.”."
+   ]
+  },
+  {
+   "id": "de-w17-a7-s2",
+   "explanation": "Endlich = finalmente",
+   "example": {
+    "text": "Endlich haben wir gesprochen.",
+    "translation": "Finalmente falamos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Finalmente falamos.”",
+   "tokens": [
+    "Endlich",
+    "haben",
+    "wir",
+    "gesprochen"
+   ],
+   "answer": "Endlich haben wir gesprochen"
+  },
+  {
+   "id": "de-w17-a7-s3",
+   "explanation": "fällt = (ele) cai",
+   "example": {
+    "text": "Dieses Jahr fällt Weihnachten auf einen Sonntag.",
+    "translation": "O Natal cai num domingo este ano."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Dieses Jahr ___ Weihnachten auf einen Sonntag. (O Natal cai num domingo este ano.)",
+   "answers": [
+    "fällt"
+   ]
+  },
+  {
+   "id": "de-w17-a7-s4",
+   "explanation": "Thema = tema",
+   "example": {
+    "text": "Ich spreche mit ihnen nicht über dieses Thema.",
+    "translation": "Não vou falar com eles sobre esse assunto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich spreche mit ihnen nicht über dieses Thema.",
+   "rate": 1.05,
+   "options": [
+    "Não vou falar com eles sobre esse assunto.",
+    "Ele vendeu sua alma.",
+    "O que foi decidido?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ele vendeu sua alma.” se diz “Er hat seine Seele verkauft.”.",
+    "“O que foi decidido?” se diz “Was wurde entschieden?”."
+   ]
+  },
+  {
+   "id": "de-w17-a7-s5",
+   "explanation": "Seele = alma",
+   "example": {
+    "text": "Er hat seine Seele verkauft.",
+    "translation": "Ele vendeu sua alma."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele vendeu sua alma.”",
+   "tokens": [
+    "Er",
+    "hat",
+    "seine",
+    "Seele",
+    "verkauft"
+   ],
+   "answer": "Er hat seine Seele verkauft"
+  },
+  {
+   "id": "de-w17-a7-s6",
+   "explanation": "entschieden = decidido",
+   "example": {
+    "text": "Was wurde entschieden?",
+    "translation": "O que foi decidido?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Was wurde ___? (O que foi decidido?)",
+   "answers": [
+    "entschieden"
+   ]
+  },
+  {
+   "id": "de-w17-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Lassen Sie mich vorbei!",
+   "answers": [
+    "Lassen Sie mich vorbei!"
+   ],
+   "explanation": "Deixem-me passar!",
+   "lang": "de",
+   "example": {
+    "text": "Lassen Sie mich vorbei!",
+    "translation": "Deixem-me passar!"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w17-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Lassen Sie mich vorbei!\nEndlich haben wir gesprochen.\nDieses Jahr fällt Weihnachten auf einen Sonntag.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w17-a7-v1",
+   "term": "vorbei",
+   "translation": "terminado",
+   "example": "Lassen Sie mich vorbei!",
+   "exampleTranslation": "Deixem-me passar!"
+  },
+  {
+   "id": "de-w17-a7-v2",
+   "term": "Endlich",
+   "translation": "finalmente",
+   "example": "Endlich haben wir gesprochen.",
+   "exampleTranslation": "Finalmente falamos."
+  },
+  {
+   "id": "de-w17-a7-v3",
+   "term": "fällt",
+   "translation": "(ele) cai",
+   "example": "Dieses Jahr fällt Weihnachten auf einen Sonntag.",
+   "exampleTranslation": "O Natal cai num domingo este ano."
+  },
+  {
+   "id": "de-w17-a7-v4",
+   "term": "Thema",
+   "translation": "tema",
+   "example": "Ich spreche mit ihnen nicht über dieses Thema.",
+   "exampleTranslation": "Não vou falar com eles sobre esse assunto."
+  },
+  {
+   "id": "de-w17-a7-v5",
+   "term": "Seele",
+   "translation": "alma",
+   "example": "Er hat seine Seele verkauft.",
+   "exampleTranslation": "Ele vendeu sua alma."
+  },
+  {
+   "id": "de-w17-a7-v6",
+   "term": "entschieden",
+   "translation": "decidido",
+   "example": "Was wurde entschieden?",
+   "exampleTranslation": "O que foi decidido?"
+  }
+ ],
+ "sources": [
+  "383848",
+  "9941868",
+  "963158",
+  "4627607",
+  "2888070",
+  "13440920"
+ ]
+}

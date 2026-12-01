@@ -25,6 +25,35 @@
    }
   },
   {
+   "id": "en-w19-a5-r2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Você lembra destas? Ligue os pares.",
+   "pairs": [
+    {
+     "term": "however",
+     "translation": "porém"
+    },
+    {
+     "term": "full",
+     "translation": "cheio"
+    },
+    {
+     "term": "landscape",
+     "translation": "paisagem"
+    },
+    {
+     "term": "warn",
+     "translation": "alertar"
+    },
+    {
+     "term": "large",
+     "translation": "grande"
+    }
+   ],
+   "explanation": "Palavras de aulas anteriores."
+  },
+  {
    "type": "words",
    "items": [
     {
@@ -282,25 +311,26 @@
   },
   {
    "id": "en-w19-a5-k5",
-   "type": "choice",
-   "skill": "reading",
-   "prompt": "Como se diz “desenhar”?",
-   "options": [
-    "stop",
-    "enjoy",
-    "draw"
-   ],
-   "answer": 2,
    "explanation": "draw = desenhar",
-   "why": [
-    "“stop” quer dizer “parar”.",
-    "“enjoy” quer dizer “gostar de, curtir”.",
-    ""
-   ],
    "example": {
     "text": "I'm good at drawing.",
     "translation": "Sou bom em desenhar."
-   }
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "draw",
+   "rate": 1.05,
+   "options": [
+    "parar",
+    "gostar de, curtir",
+    "desenhar"
+   ],
+   "answer": 2,
+   "why": [
+    "“parar” se diz “stop”.",
+    "“gostar de, curtir” se diz “enjoy”.",
+    ""
+   ]
   },
   {
    "id": "en-w19-a5-d",
@@ -370,6 +400,34 @@
    "id": "en-w19-a5-v6",
    "term": "stop",
    "translation": "parar",
+   "example": "I stopped smoking last year.",
+   "exampleTranslation": "Parei de fumar no ano passado."
+  },
+  {
+   "id": "en-w19-a5-y1",
+   "term": "decided",
+   "translation": "decidiu",
+   "example": "She decided to leave.",
+   "exampleTranslation": "Ela decidiu ir embora."
+  },
+  {
+   "id": "en-w19-a5-y2",
+   "term": "avoids",
+   "translation": "evita",
+   "example": "He avoids driving at night.",
+   "exampleTranslation": "Ele evita dirigir à noite."
+  },
+  {
+   "id": "en-w19-a5-y3",
+   "term": "drawing",
+   "translation": "desenhando",
+   "example": "I'm good at drawing.",
+   "exampleTranslation": "Sou bom em desenhar."
+  },
+  {
+   "id": "en-w19-a5-y4",
+   "term": "smoking",
+   "translation": "fumando",
    "example": "I stopped smoking last year.",
    "exampleTranslation": "Parei de fumar no ano passado."
   },
