@@ -162,5 +162,4 @@ export async function recordStudyDay(enrollmentId: number, date: string): Promis
   if (!exists) await db.studyDays.add({ enrollmentId, date })
   // Avisa o servidor de lembretes (se o aluno ativou push). Nunca bloqueia nem quebra offline.
   import('./push').then((m) => m.syncStudy(date)).catch(() => {})
-  import('./cloud').then((m) => m.syncSoon()).catch(() => {})
 }

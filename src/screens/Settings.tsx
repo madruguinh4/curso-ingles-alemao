@@ -8,7 +8,6 @@ import { voicesFor, isNeural, speak, ttsSupported } from '../lib/tts'
 import { LANGUAGE_NAMES, type Language } from '../lib/types'
 import { Button, Card, Choice, Notice, Screen } from '../components/ui'
 import { RemindersCard } from '../components/Reminders'
-import { CloudCard } from '../components/Cloud'
 import { BackupDownload, BackupRestore } from '../components/Backup'
 
 function isIosSafariNotInstalled(): boolean {
@@ -77,8 +76,6 @@ export function Settings() {
             options={[{ value: 'sim', label: 'Posso falar em voz alta' }, { value: 'nao', label: 'Nem sempre' }]} />
           <p className="text-sm muted mt-2">Só muda as instruções das atividades orais. A gravação de “Falar e comparar” nunca é salva.</p>
         </Card>
-
-        <CloudCard />
 
         <Card>
           <h2 className="font-semibold mb-2">Cópia de segurança</h2>

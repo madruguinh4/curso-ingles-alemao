@@ -48,7 +48,7 @@ Usa a **Web Speech API** do navegador e escolhe automaticamente a melhor voz ins
 | Android | vozes Google; baixe a versão de alta qualidade em Configurações → Conversão de texto em voz |
 | iPhone | vozes Siri/aprimoradas em Ajustes → Acessibilidade → Conteúdo falado |
 
-Para áudio humano garantido em qualquer aparelho seria preciso **pré-gerar arquivos** com um serviço neural (Azure, Google Cloud TTS, ElevenLabs) e embarcá-los — tem custo e exige licença de distribuição. Não está nesta versão.
+As vozes são gravadas (veja **Áudio**); sem rede e sem cache, o app usa a voz do aparelho.
 
 ## Lembretes diários (push)
 
@@ -98,4 +98,3 @@ Segredos do repositório: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE
 
 **Áudio:** `scripts/audio/` grava as vozes (Kokoro em inglês, Piper/Thorsten em alemão) em `public/audio/`. Mudou o conteúdo? Rode `list.mjs <pasta>`, grave o que falta e `list.mjs --index`. **Comemoração:** `src/components/Celebrate.tsx`.
 
-**Cópia na nuvem:** `src/lib/cloud.ts` (entra com código por e-mail; nunca sobrescreve um lado sem perguntar). Para ativar, rode `supabase/migrations/20261201_progress_backup.sql` e siga os passos no topo do arquivo.
