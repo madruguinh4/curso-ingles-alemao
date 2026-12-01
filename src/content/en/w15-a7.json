@@ -9,16 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "corn",
-     "translation": "milho"
+     "term": "fashion",
+     "translation": "moda"
     },
     {
-     "term": "activity",
-     "translation": "atividade"
+     "term": "happily",
+     "translation": "alegremente"
     },
     {
-     "term": "bench",
-     "translation": "banco (de praça)"
+     "term": "chin",
+     "translation": "queixo"
+    },
+    {
+     "term": "fuel",
+     "translation": "combustível"
     }
    ]
   },
@@ -29,16 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "corn",
-     "translation": "milho"
+     "term": "fashion",
+     "translation": "moda"
     },
     {
-     "term": "activity",
-     "translation": "atividade"
+     "term": "happily",
+     "translation": "alegremente"
     },
     {
-     "term": "bench",
-     "translation": "banco (de praça)"
+     "term": "chin",
+     "translation": "queixo"
+    },
+    {
+     "term": "fuel",
+     "translation": "combustível"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "fashion",
-     "translation": "moda"
+     "term": "pupil",
+     "translation": "aluno"
     },
     {
-     "term": "childhood",
-     "translation": "infância"
+     "term": "kid",
+     "translation": "criança"
     },
     {
-     "term": "shoot",
-     "translation": "atirar, filmar"
+     "term": "teenager",
+     "translation": "adolescente"
     },
     {
-     "term": "express",
-     "translation": "expressar"
+     "term": "enemy",
+     "translation": "inimigo"
+    },
+    {
+     "term": "brave",
+     "translation": "corajoso"
     }
    ]
   },
@@ -71,130 +83,30 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "fashion",
-     "translation": "moda"
+     "term": "pupil",
+     "translation": "aluno"
     },
     {
-     "term": "childhood",
-     "translation": "infância"
+     "term": "kid",
+     "translation": "criança"
     },
     {
-     "term": "shoot",
-     "translation": "atirar, filmar"
+     "term": "teenager",
+     "translation": "adolescente"
     },
     {
-     "term": "express",
-     "translation": "expressar"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "law",
-     "translation": "lei"
+     "term": "enemy",
+     "translation": "inimigo"
     },
     {
-     "term": "suitcase",
-     "translation": "mala"
-    },
-    {
-     "term": "send",
-     "translation": "enviar"
-    },
-    {
-     "term": "lost",
-     "translation": "perdeu, perdido"
-    }
-   ]
-  },
-  {
-   "id": "en-w15-a7-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "law",
-     "translation": "lei"
-    },
-    {
-     "term": "suitcase",
-     "translation": "mala"
-    },
-    {
-     "term": "send",
-     "translation": "enviar"
-    },
-    {
-     "term": "lost",
-     "translation": "perdeu, perdido"
+     "term": "brave",
+     "translation": "corajoso"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w15-a7-s1",
-   "explanation": "corn = milho",
-   "example": {
-    "text": "This corn is fresh.",
-    "translation": "Este milho está fresco."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "This corn is fresh.",
-   "rate": 1.05,
-   "options": [
-    "Esta atividade é muito perigosa para você.",
-    "Este milho está fresco.",
-    "Não sente naquele banco."
-   ],
-   "answer": 1,
-   "why": [
-    "“Esta atividade é muito perigosa para você.” se diz “This activity is too dangerous for you.”.",
-    "",
-    "“Não sente naquele banco.” se diz “Don't sit on that bench.”."
-   ]
-  },
-  {
-   "id": "en-w15-a7-s2",
-   "explanation": "activity = atividade",
-   "example": {
-    "text": "This activity is too dangerous for you.",
-    "translation": "Esta atividade é muito perigosa para você."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Esta atividade é muito perigosa para você.”",
-   "tokens": [
-    "This",
-    "activity",
-    "is",
-    "too",
-    "dangerous",
-    "for",
-    "you"
-   ],
-   "answer": "This activity is too dangerous for you"
-  },
-  {
-   "id": "en-w15-a7-s3",
-   "explanation": "bench = banco (de praça)",
-   "example": {
-    "text": "Don't sit on that bench.",
-    "translation": "Não sente naquele banco."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Don't sit on that ___. (Não sente naquele banco.)",
-   "answers": [
-    "bench"
-   ]
-  },
-  {
-   "id": "en-w15-a7-s4",
    "explanation": "fashion = moda",
    "example": {
     "text": "It's already out of fashion.",
@@ -205,141 +117,178 @@
    "text": "It's already out of fashion.",
    "rate": 1.05,
    "options": [
-    "Eu tive uma infância feliz.",
+    "Eles viveram felizes para sempre.",
     "Já está fora de moda.",
-    "Não atirei em ninguém."
+    "Tom tentou manter o queixo erguido."
    ],
    "answer": 1,
    "why": [
-    "“Eu tive uma infância feliz.” se diz “I had a happy childhood.”.",
+    "“Eles viveram felizes para sempre.” se diz “They lived happily ever after.”.",
     "",
-    "“Não atirei em ninguém.” se diz “I didn't shoot anyone.”."
+    "“Tom tentou manter o queixo erguido.” se diz “Tom tried to keep his chin up.”."
+   ]
+  },
+  {
+   "id": "en-w15-a7-s2",
+   "explanation": "happily = alegremente",
+   "example": {
+    "text": "They lived happily ever after.",
+    "translation": "Eles viveram felizes para sempre."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles viveram felizes para sempre.”",
+   "tokens": [
+    "They",
+    "lived",
+    "happily",
+    "ever",
+    "after"
+   ],
+   "answer": "They lived happily ever after"
+  },
+  {
+   "id": "en-w15-a7-s3",
+   "explanation": "chin = queixo",
+   "example": {
+    "text": "Tom tried to keep his chin up.",
+    "translation": "Tom tentou manter o queixo erguido."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom tried to keep his ___ up. (Tom tentou manter o queixo erguido.)",
+   "answers": [
+    "chin"
+   ]
+  },
+  {
+   "id": "en-w15-a7-s4",
+   "explanation": "fuel = combustível",
+   "example": {
+    "text": "I ran out of fuel.",
+    "translation": "Fiquei sem combustível."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I ran out of fuel.",
+   "rate": 1.05,
+   "options": [
+    "O professor chamou o pupilo à lousa.",
+    "Fiquei sem combustível.",
+    "Um garoto é uma criança."
+   ],
+   "answer": 1,
+   "why": [
+    "“O professor chamou o pupilo à lousa.” se diz “The teacher called the pupil to the blackboard.”.",
+    "",
+    "“Um garoto é uma criança.” se diz “A boy is a kid.”."
    ]
   },
   {
    "id": "en-w15-a7-s5",
-   "explanation": "childhood = infância",
+   "explanation": "pupil = aluno",
    "example": {
-    "text": "I had a happy childhood.",
-    "translation": "Eu tive uma infância feliz."
+    "text": "The teacher called the pupil to the blackboard.",
+    "translation": "O professor chamou o pupilo à lousa."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu tive uma infância feliz.”",
+   "prompt": "Monte: “O professor chamou o pupilo à lousa.”",
    "tokens": [
-    "I",
-    "had",
-    "a",
-    "happy",
-    "childhood"
+    "The",
+    "teacher",
+    "called",
+    "the",
+    "pupil",
+    "to",
+    "the",
+    "blackboard"
    ],
-   "answer": "I had a happy childhood"
+   "answer": "The teacher called the pupil to the blackboard"
   },
   {
    "id": "en-w15-a7-s6",
-   "explanation": "shoot = atirar, filmar",
+   "explanation": "kid = criança",
    "example": {
-    "text": "I didn't shoot anyone.",
-    "translation": "Não atirei em ninguém."
+    "text": "A boy is a kid.",
+    "translation": "Um garoto é uma criança."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I didn't ___ anyone. (Não atirei em ninguém.)",
+   "prompt": "A boy is a ___. (Um garoto é uma criança.)",
    "answers": [
-    "shoot"
+    "kid"
    ]
   },
   {
    "id": "en-w15-a7-s7",
-   "explanation": "express = expressar",
+   "explanation": "teenager = adolescente",
    "example": {
-    "text": "I didn't express myself well.",
-    "translation": "Não me expressei bem."
+    "text": "You were a teenager then.",
+    "translation": "Você era adolescente naquela época."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I didn't express myself well.",
+   "text": "You were a teenager then.",
    "rate": 1.05,
    "options": [
-    "Isto é uma lei.",
-    "Deixe-me carregar sua mala.",
-    "Não me expressei bem."
+    "Não sou o seu inimigo.",
+    "Era um soldado corajoso.",
+    "Você era adolescente naquela época."
    ],
    "answer": 2,
    "why": [
-    "“Isto é uma lei.” se diz “This is a law.”.",
-    "“Deixe-me carregar sua mala.” se diz “Let me carry your suitcase.”.",
+    "“Não sou o seu inimigo.” se diz “I am not your enemy.”.",
+    "“Era um soldado corajoso.” se diz “He was a brave soldier.”.",
     ""
    ]
   },
   {
    "id": "en-w15-a7-s8",
-   "explanation": "law = lei",
+   "explanation": "enemy = inimigo",
    "example": {
-    "text": "This is a law.",
-    "translation": "Isto é uma lei."
+    "text": "I am not your enemy.",
+    "translation": "Não sou o seu inimigo."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Isto é uma lei.”",
+   "prompt": "Monte: “Não sou o seu inimigo.”",
    "tokens": [
-    "This",
-    "is",
-    "a",
-    "law"
+    "I",
+    "am",
+    "not",
+    "your",
+    "enemy"
    ],
-   "answer": "This is a law"
+   "answer": "I am not your enemy"
   },
   {
    "id": "en-w15-a7-s9",
-   "explanation": "suitcase = mala",
+   "explanation": "brave = corajoso",
    "example": {
-    "text": "Let me carry your suitcase.",
-    "translation": "Deixe-me carregar sua mala."
+    "text": "He was a brave soldier.",
+    "translation": "Era um soldado corajoso."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Let me carry your ___. (Deixe-me carregar sua mala.)",
+   "prompt": "He was a ___ soldier. (Era um soldado corajoso.)",
    "answers": [
-    "suitcase"
-   ]
-  },
-  {
-   "id": "en-w15-a7-s10",
-   "explanation": "send = enviar",
-   "example": {
-    "text": "I'll send it to you.",
-    "translation": "Eu os enviarei para você."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I'll send it to you.",
-   "rate": 1.05,
-   "options": [
-    "Este milho está fresco.",
-    "Esta atividade é muito perigosa para você.",
-    "Eu os enviarei para você."
-   ],
-   "answer": 2,
-   "why": [
-    "“Este milho está fresco.” se diz “This corn is fresh.”.",
-    "“Esta atividade é muito perigosa para você.” se diz “This activity is too dangerous for you.”.",
-    ""
+    "brave"
    ]
   },
   {
    "id": "en-w15-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "This corn is fresh.",
+   "text": "It's already out of fashion.",
    "answers": [
-    "This corn is fresh."
+    "It's already out of fashion."
    ],
-   "explanation": "Este milho está fresco.",
+   "explanation": "Já está fora de moda.",
    "lang": "en",
    "example": {
-    "text": "This corn is fresh.",
-    "translation": "Este milho está fresco."
+    "text": "It's already out of fashion.",
+    "translation": "Já está fora de moda."
    }
   },
   {
@@ -392,7 +341,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "This corn is fresh.\nThis activity is too dangerous for you.\nDon't sit on that bench.",
+  "model": "It's already out of fashion.\nThey lived happily ever after.\nTom tried to keep his chin up.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -402,92 +351,77 @@
  "vocabulary": [
   {
    "id": "en-w15-a7-v1",
-   "term": "corn",
-   "translation": "milho",
-   "example": "This corn is fresh.",
-   "exampleTranslation": "Este milho está fresco."
-  },
-  {
-   "id": "en-w15-a7-v2",
-   "term": "activity",
-   "translation": "atividade",
-   "example": "This activity is too dangerous for you.",
-   "exampleTranslation": "Esta atividade é muito perigosa para você."
-  },
-  {
-   "id": "en-w15-a7-v3",
-   "term": "bench",
-   "translation": "banco (de praça)",
-   "example": "Don't sit on that bench.",
-   "exampleTranslation": "Não sente naquele banco."
-  },
-  {
-   "id": "en-w15-a7-v4",
    "term": "fashion",
    "translation": "moda",
    "example": "It's already out of fashion.",
    "exampleTranslation": "Já está fora de moda."
   },
   {
+   "id": "en-w15-a7-v2",
+   "term": "happily",
+   "translation": "alegremente",
+   "example": "They lived happily ever after.",
+   "exampleTranslation": "Eles viveram felizes para sempre."
+  },
+  {
+   "id": "en-w15-a7-v3",
+   "term": "chin",
+   "translation": "queixo",
+   "example": "Tom tried to keep his chin up.",
+   "exampleTranslation": "Tom tentou manter o queixo erguido."
+  },
+  {
+   "id": "en-w15-a7-v4",
+   "term": "fuel",
+   "translation": "combustível",
+   "example": "I ran out of fuel.",
+   "exampleTranslation": "Fiquei sem combustível."
+  },
+  {
    "id": "en-w15-a7-v5",
-   "term": "childhood",
-   "translation": "infância",
-   "example": "I had a happy childhood.",
-   "exampleTranslation": "Eu tive uma infância feliz."
+   "term": "pupil",
+   "translation": "aluno",
+   "example": "The teacher called the pupil to the blackboard.",
+   "exampleTranslation": "O professor chamou o pupilo à lousa."
   },
   {
    "id": "en-w15-a7-v6",
-   "term": "shoot",
-   "translation": "atirar, filmar",
-   "example": "I didn't shoot anyone.",
-   "exampleTranslation": "Não atirei em ninguém."
+   "term": "kid",
+   "translation": "criança",
+   "example": "A boy is a kid.",
+   "exampleTranslation": "Um garoto é uma criança."
   },
   {
    "id": "en-w15-a7-v7",
-   "term": "express",
-   "translation": "expressar",
-   "example": "I didn't express myself well.",
-   "exampleTranslation": "Não me expressei bem."
+   "term": "teenager",
+   "translation": "adolescente",
+   "example": "You were a teenager then.",
+   "exampleTranslation": "Você era adolescente naquela época."
   },
   {
    "id": "en-w15-a7-v8",
-   "term": "law",
-   "translation": "lei",
-   "example": "This is a law.",
-   "exampleTranslation": "Isto é uma lei."
+   "term": "enemy",
+   "translation": "inimigo",
+   "example": "I am not your enemy.",
+   "exampleTranslation": "Não sou o seu inimigo."
   },
   {
    "id": "en-w15-a7-v9",
-   "term": "suitcase",
-   "translation": "mala",
-   "example": "Let me carry your suitcase.",
-   "exampleTranslation": "Deixe-me carregar sua mala."
-  },
-  {
-   "id": "en-w15-a7-v10",
-   "term": "send",
-   "translation": "enviar",
-   "example": "I'll send it to you.",
-   "exampleTranslation": "Eu os enviarei para você."
-  },
-  {
-   "id": "en-w15-a7-x1",
-   "term": "lost",
-   "translation": "perdeu, perdido",
-   "example": "When Ana arrived home, she saw that she had lost her key.",
-   "exampleTranslation": "Quando Ana chegou em casa, viu que tinha perdido a chave."
+   "term": "brave",
+   "translation": "corajoso",
+   "example": "He was a brave soldier.",
+   "exampleTranslation": "Era um soldado corajoso."
   }
  ],
  "sources": [
-  "2548628",
-  "10682725",
-  "68619",
   "42611",
-  "257385",
-  "2091224",
-  "8554515",
-  "971761",
-  "249690",
-  "2548294"
+  "290772",
+  "3174831",
+  "1510279",
+  "3931698",
+  "2732278",
+  "2644617",
+  "1841275",
+  "1457462"
  ]
 }

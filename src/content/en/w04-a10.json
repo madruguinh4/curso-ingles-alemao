@@ -2,31 +2,23 @@
  "id": "en-w04-a10",
  "weekId": "en-w04",
  "language": "en",
- "title": "Mais palavras, frases reais 4",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "strong",
-     "translation": "forte"
+     "term": "rabbit",
+     "translation": "coelho"
     },
     {
-     "term": "paper",
-     "translation": "papel"
+     "term": "Throw",
+     "translation": "jogar"
     },
     {
-     "term": "fever",
-     "translation": "febre"
-    },
-    {
-     "term": "favorite",
-     "translation": "favorito"
-    },
-    {
-     "term": "sport",
-     "translation": "esporte"
+     "term": "lion",
+     "translation": "leão"
     }
    ]
   },
@@ -37,24 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "strong",
-     "translation": "forte"
+     "term": "rabbit",
+     "translation": "coelho"
     },
     {
-     "term": "paper",
-     "translation": "papel"
+     "term": "Throw",
+     "translation": "jogar"
     },
     {
-     "term": "fever",
-     "translation": "febre"
-    },
-    {
-     "term": "favorite",
-     "translation": "favorito"
-    },
-    {
-     "term": "sport",
-     "translation": "esporte"
+     "term": "lion",
+     "translation": "leão"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "skirt",
-     "translation": "saia"
+     "term": "wind",
+     "translation": "vento"
     },
     {
-     "term": "guitar",
-     "translation": "violão"
+     "term": "Saturday",
+     "translation": "sábado"
     },
     {
-     "term": "subway",
-     "translation": "metrô"
+     "term": "farm",
+     "translation": "fazenda"
     },
     {
-     "term": "practice",
-     "translation": "praticar"
-    },
-    {
-     "term": "hat",
-     "translation": "chapéu"
+     "term": "sell",
+     "translation": "vender"
     }
    ]
   },
@@ -91,232 +71,295 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "skirt",
-     "translation": "saia"
+     "term": "wind",
+     "translation": "vento"
     },
     {
-     "term": "guitar",
-     "translation": "violão"
+     "term": "Saturday",
+     "translation": "sábado"
     },
     {
-     "term": "subway",
-     "translation": "metrô"
+     "term": "farm",
+     "translation": "fazenda"
     },
     {
-     "term": "practice",
-     "translation": "praticar"
+     "term": "sell",
+     "translation": "vender"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "engineer",
+     "translation": "engenheiro"
     },
     {
-     "term": "hat",
-     "translation": "chapéu"
+     "term": "college",
+     "translation": "faculdade"
+    },
+    {
+     "term": "wake",
+     "translation": "(wake up) acordar"
+    },
+    {
+     "term": "ok",
+     "translation": "bem, certo"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a10-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "engineer",
+     "translation": "engenheiro"
+    },
+    {
+     "term": "college",
+     "translation": "faculdade"
+    },
+    {
+     "term": "wake",
+     "translation": "(wake up) acordar"
+    },
+    {
+     "term": "ok",
+     "translation": "bem, certo"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w04-a10-s1",
-   "explanation": "strong = forte",
+   "explanation": "rabbit = coelho",
    "example": {
-    "text": "They have a strong program.",
-    "translation": "Eles têm um programa forte."
+    "text": "We have a rabbit.",
+    "translation": "Nós temos um coelho."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "They have a strong program.",
+   "text": "We have a rabbit.",
    "rate": 0.8,
    "options": [
-    "Você tem papel?",
-    "Tenho uma febre alta.",
-    "Eles têm um programa forte."
+    "Jogue-o para mim.",
+    "O leão come carne.",
+    "Nós temos um coelho."
    ],
    "answer": 2,
    "why": [
-    "“Você tem papel?” se diz “Do you have paper?”.",
-    "“Tenho uma febre alta.” se diz “I have a high fever.”.",
+    "“Jogue-o para mim.” se diz “Throw it to me.”.",
+    "“O leão come carne.” se diz “The lion eats the meat.”.",
     ""
    ]
   },
   {
    "id": "en-w04-a10-s2",
-   "explanation": "paper = papel",
+   "explanation": "Throw = jogar",
    "example": {
-    "text": "Do you have paper?",
-    "translation": "Você tem papel?"
+    "text": "Throw it to me.",
+    "translation": "Jogue-o para mim."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você tem papel?”",
+   "prompt": "Monte: “Jogue-o para mim.”",
    "tokens": [
-    "Do",
-    "you",
-    "have",
-    "paper"
+    "Throw",
+    "it",
+    "to",
+    "me"
    ],
-   "answer": "Do you have paper"
+   "answer": "Throw it to me"
   },
   {
    "id": "en-w04-a10-s3",
-   "explanation": "fever = febre",
+   "explanation": "lion = leão",
    "example": {
-    "text": "I have a high fever.",
-    "translation": "Tenho uma febre alta."
+    "text": "The lion eats the meat.",
+    "translation": "O leão come carne."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I have a high ___. (Tenho uma febre alta.)",
+   "prompt": "The ___ eats the meat. (O leão come carne.)",
    "answers": [
-    "fever"
+    "lion"
    ]
   },
   {
    "id": "en-w04-a10-s4",
-   "explanation": "favorite = favorito",
+   "explanation": "wind = vento",
    "example": {
-    "text": "What's your favorite fast food?",
-    "translation": "Qual é a sua comida pronta favorita?"
+    "text": "Where does wind come from?",
+    "translation": "De onde vem o vento?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "What's your favorite fast food?",
+   "text": "Where does wind come from?",
    "rate": 0.8,
    "options": [
-    "O tênis é meu esporte preferido.",
-    "Essa saia não é muito curta?",
-    "Qual é a sua comida pronta favorita?"
+    "Vocês abrem no sábado?",
+    "Ele tem uma fazenda.",
+    "De onde vem o vento?"
    ],
    "answer": 2,
    "why": [
-    "“O tênis é meu esporte preferido.” se diz “Tennis is my favorite sport.”.",
-    "“Essa saia não é muito curta?” se diz “Isn't that skirt too short?”.",
+    "“Vocês abrem no sábado?” se diz “Are you open on Saturday?”.",
+    "“Ele tem uma fazenda.” se diz “He has a farm.”.",
     ""
    ]
   },
   {
    "id": "en-w04-a10-s5",
-   "explanation": "sport = esporte",
+   "explanation": "Saturday = sábado",
    "example": {
-    "text": "Tennis is my favorite sport.",
-    "translation": "O tênis é meu esporte preferido."
+    "text": "Are you open on Saturday?",
+    "translation": "Vocês abrem no sábado?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O tênis é meu esporte preferido.”",
+   "prompt": "Monte: “Vocês abrem no sábado?”",
    "tokens": [
-    "Tennis",
-    "is",
-    "my",
-    "favorite",
-    "sport"
+    "Are",
+    "you",
+    "open",
+    "on",
+    "Saturday"
    ],
-   "answer": "Tennis is my favorite sport"
+   "answer": "Are you open on Saturday"
   },
   {
    "id": "en-w04-a10-s6",
-   "explanation": "skirt = saia",
+   "explanation": "farm = fazenda",
    "example": {
-    "text": "Isn't that skirt too short?",
-    "translation": "Essa saia não é muito curta?"
+    "text": "He has a farm.",
+    "translation": "Ele tem uma fazenda."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Isn't that ___ too short? (Essa saia não é muito curta?)",
+   "prompt": "He has a ___. (Ele tem uma fazenda.)",
    "answers": [
-    "skirt"
+    "farm"
    ]
   },
   {
    "id": "en-w04-a10-s7",
-   "explanation": "guitar = violão",
+   "explanation": "sell = vender",
    "example": {
-    "text": "I play a little guitar.",
-    "translation": "Eu também toco um pouco de violão."
+    "text": "Her books sell pretty well.",
+    "translation": "Seus livros vendem muito bem."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I play a little guitar.",
+   "text": "Her books sell pretty well.",
    "rate": 0.8,
    "options": [
-    "Eu também toco um pouco de violão.",
-    "Eu vou para a escola de metrô.",
-    "Deixe-me praticar."
+    "Seus livros vendem muito bem.",
+    "Meu irmão é engenheiro.",
+    "Meu irmão é estudante universitário."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eu vou para a escola de metrô.” se diz “I go to school by subway.”.",
-    "“Deixe-me praticar.” se diz “Let me practice.”."
+    "“Meu irmão é engenheiro.” se diz “My brother is an engineer.”.",
+    "“Meu irmão é estudante universitário.” se diz “My brother is a college student.”."
    ]
   },
   {
    "id": "en-w04-a10-s8",
-   "explanation": "subway = metrô",
+   "explanation": "engineer = engenheiro",
    "example": {
-    "text": "I go to school by subway.",
-    "translation": "Eu vou para a escola de metrô."
+    "text": "My brother is an engineer.",
+    "translation": "Meu irmão é engenheiro."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu vou para a escola de metrô.”",
+   "prompt": "Monte: “Meu irmão é engenheiro.”",
    "tokens": [
-    "I",
-    "go",
-    "to",
-    "school",
-    "by",
-    "subway"
+    "My",
+    "brother",
+    "is",
+    "an",
+    "engineer"
    ],
-   "answer": "I go to school by subway"
+   "answer": "My brother is an engineer"
   },
   {
    "id": "en-w04-a10-s9",
-   "explanation": "practice = praticar",
+   "explanation": "college = faculdade",
    "example": {
-    "text": "Let me practice.",
-    "translation": "Deixe-me praticar."
+    "text": "My brother is a college student.",
+    "translation": "Meu irmão é estudante universitário."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Let me ___. (Deixe-me praticar.)",
+   "prompt": "My brother is a ___ student. (Meu irmão é estudante universitário.)",
    "answers": [
-    "practice"
-   ]
-  },
-  {
-   "id": "en-w04-a10-s10",
-   "explanation": "hat = chapéu",
-   "example": {
-    "text": "I don't like his hat.",
-    "translation": "Não gosto do chapéu dele."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I don't like his hat.",
-   "rate": 0.8,
-   "options": [
-    "Não gosto do chapéu dele.",
-    "Eles têm um programa forte.",
-    "Você tem papel?"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eles têm um programa forte.” se diz “They have a strong program.”.",
-    "“Você tem papel?” se diz “Do you have paper?”."
+    "college"
    ]
   },
   {
    "id": "en-w04-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "They have a strong program.",
+   "text": "We have a rabbit.",
    "answers": [
-    "They have a strong program."
+    "We have a rabbit."
    ],
-   "explanation": "Eles têm um programa forte.",
+   "explanation": "Nós temos um coelho.",
    "lang": "en",
    "example": {
-    "text": "They have a strong program.",
-    "translation": "Eles têm um programa forte."
+    "text": "We have a rabbit.",
+    "translation": "Nós temos um coelho."
+   }
+  },
+  {
+   "id": "en-w04-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "What time do you wake up?",
+    "translation": "A que horas você acorda?"
+   },
+   "options": [
+    {
+     "text": "I wake up at six.",
+     "translation": "Eu acordo às seis.",
+     "ok": true,
+     "reply": {
+      "text": "Me too! I have breakfast at seven.",
+      "translation": "Eu também! Tomo café da manhã às sete."
+     }
+    },
+    {
+     "text": "I always sleep at eleven.",
+     "translation": "Eu sempre durmo às onze.",
+     "ok": false,
+     "reply": {
+      "text": "OK, but what time do you wake up?",
+      "translation": "Tudo bem, mas a que horas você acorda?"
+     },
+     "why": "Ela perguntou a hora de acordar (wake up), não de dormir."
+    },
+    {
+     "text": "On Sundays, at eleven!",
+     "translation": "Aos domingos, às onze!",
+     "ok": true,
+     "reply": {
+      "text": "Eleven? You're lucky!",
+      "translation": "Onze? Que sorte!"
+     }
+    }
+   ],
+   "example": {
+    "text": "I wake up at six.",
+    "translation": "Eu acordo às seis."
    }
   }
  ],
@@ -325,7 +368,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "They have a strong program.\nDo you have paper?\nI have a high fever.",
+  "model": "We have a rabbit.\nThrow it to me.\nThe lion eats the meat.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +378,91 @@
  "vocabulary": [
   {
    "id": "en-w04-a10-v1",
-   "term": "strong",
-   "translation": "forte",
-   "example": "They have a strong program.",
-   "exampleTranslation": "Eles têm um programa forte."
+   "term": "rabbit",
+   "translation": "coelho",
+   "example": "We have a rabbit.",
+   "exampleTranslation": "Nós temos um coelho."
   },
   {
    "id": "en-w04-a10-v2",
-   "term": "paper",
-   "translation": "papel",
-   "example": "Do you have paper?",
-   "exampleTranslation": "Você tem papel?"
+   "term": "Throw",
+   "translation": "jogar",
+   "example": "Throw it to me.",
+   "exampleTranslation": "Jogue-o para mim."
   },
   {
    "id": "en-w04-a10-v3",
-   "term": "fever",
-   "translation": "febre",
-   "example": "I have a high fever.",
-   "exampleTranslation": "Tenho uma febre alta."
+   "term": "lion",
+   "translation": "leão",
+   "example": "The lion eats the meat.",
+   "exampleTranslation": "O leão come carne."
   },
   {
    "id": "en-w04-a10-v4",
-   "term": "favorite",
-   "translation": "favorito",
-   "example": "What's your favorite fast food?",
-   "exampleTranslation": "Qual é a sua comida pronta favorita?"
+   "term": "wind",
+   "translation": "vento",
+   "example": "Where does wind come from?",
+   "exampleTranslation": "De onde vem o vento?"
   },
   {
    "id": "en-w04-a10-v5",
-   "term": "sport",
-   "translation": "esporte",
-   "example": "Tennis is my favorite sport.",
-   "exampleTranslation": "O tênis é meu esporte preferido."
+   "term": "Saturday",
+   "translation": "sábado",
+   "example": "Are you open on Saturday?",
+   "exampleTranslation": "Vocês abrem no sábado?"
   },
   {
    "id": "en-w04-a10-v6",
-   "term": "skirt",
-   "translation": "saia",
-   "example": "Isn't that skirt too short?",
-   "exampleTranslation": "Essa saia não é muito curta?"
+   "term": "farm",
+   "translation": "fazenda",
+   "example": "He has a farm.",
+   "exampleTranslation": "Ele tem uma fazenda."
   },
   {
    "id": "en-w04-a10-v7",
-   "term": "guitar",
-   "translation": "violão",
-   "example": "I play a little guitar.",
-   "exampleTranslation": "Eu também toco um pouco de violão."
+   "term": "sell",
+   "translation": "vender",
+   "example": "Her books sell pretty well.",
+   "exampleTranslation": "Seus livros vendem muito bem."
   },
   {
    "id": "en-w04-a10-v8",
-   "term": "subway",
-   "translation": "metrô",
-   "example": "I go to school by subway.",
-   "exampleTranslation": "Eu vou para a escola de metrô."
+   "term": "engineer",
+   "translation": "engenheiro",
+   "example": "My brother is an engineer.",
+   "exampleTranslation": "Meu irmão é engenheiro."
   },
   {
    "id": "en-w04-a10-v9",
-   "term": "practice",
-   "translation": "praticar",
-   "example": "Let me practice.",
-   "exampleTranslation": "Deixe-me praticar."
+   "term": "college",
+   "translation": "faculdade",
+   "example": "My brother is a college student.",
+   "exampleTranslation": "Meu irmão é estudante universitário."
   },
   {
-   "id": "en-w04-a10-v10",
-   "term": "hat",
-   "translation": "chapéu",
-   "example": "I don't like his hat.",
-   "exampleTranslation": "Não gosto do chapéu dele."
+   "id": "en-w04-a10-x1",
+   "term": "wake",
+   "translation": "(wake up) acordar",
+   "example": "What time do you wake up?",
+   "exampleTranslation": "A que horas você acorda?"
+  },
+  {
+   "id": "en-w04-a10-x2",
+   "term": "ok",
+   "translation": "bem, certo",
+   "example": "OK, but what time do you wake up?",
+   "exampleTranslation": "Tudo bem, mas a que horas você acorda?"
   }
  ],
  "sources": [
-  "5737815",
-  "430161",
-  "387437",
-  "906757",
-  "39403",
-  "889780",
-  "2389869",
-  "259409",
-  "2249523",
-  "3282630"
+  "10025496",
+  "2649113",
+  "4297292",
+  "10547865",
+  "2780830",
+  "7880921",
+  "309769",
+  "250706",
+  "250722"
  ]
 }

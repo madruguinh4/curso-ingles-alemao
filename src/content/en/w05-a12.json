@@ -1,0 +1,378 @@
+{
+ "id": "en-w05-a12",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "tomato",
+     "translation": "tomate"
+    },
+    {
+     "term": "cloud",
+     "translation": "nuvem"
+    },
+    {
+     "term": "shape",
+     "translation": "forma"
+    },
+    {
+     "term": "impatient",
+     "translation": "impaciente"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "tomato",
+     "translation": "tomate"
+    },
+    {
+     "term": "cloud",
+     "translation": "nuvem"
+    },
+    {
+     "term": "shape",
+     "translation": "forma"
+    },
+    {
+     "term": "impatient",
+     "translation": "impaciente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "crazy",
+     "translation": "louco"
+    },
+    {
+     "term": "consider",
+     "translation": "considerar"
+    },
+    {
+     "term": "explanation",
+     "translation": "explicação"
+    },
+    {
+     "term": "freedom",
+     "translation": "liberdade"
+    },
+    {
+     "term": "expect",
+     "translation": "esperar (contar com)"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "crazy",
+     "translation": "louco"
+    },
+    {
+     "term": "consider",
+     "translation": "considerar"
+    },
+    {
+     "term": "explanation",
+     "translation": "explicação"
+    },
+    {
+     "term": "freedom",
+     "translation": "liberdade"
+    },
+    {
+     "term": "expect",
+     "translation": "esperar (contar com)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w05-a12-s1",
+   "explanation": "tomato = tomate",
+   "example": {
+    "text": "She was red like a tomato.",
+    "translation": "Ela ficou vermelha como um tomate."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She was red like a tomato.",
+   "rate": 0.8,
+   "options": [
+    "Ela ficou vermelha como um tomate.",
+    "A nuvem é branca.",
+    "Você está em boa forma."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A nuvem é branca.” se diz “The cloud is white.”.",
+    "“Você está em boa forma.” se diz “You're in good shape.”."
+   ]
+  },
+  {
+   "id": "en-w05-a12-s2",
+   "explanation": "cloud = nuvem",
+   "example": {
+    "text": "The cloud is white.",
+    "translation": "A nuvem é branca."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A nuvem é branca.”",
+   "tokens": [
+    "The",
+    "cloud",
+    "is",
+    "white"
+   ],
+   "answer": "The cloud is white"
+  },
+  {
+   "id": "en-w05-a12-s3",
+   "explanation": "shape = forma",
+   "example": {
+    "text": "You're in good shape.",
+    "translation": "Você está em boa forma."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You're in good ___. (Você está em boa forma.)",
+   "answers": [
+    "shape"
+   ]
+  },
+  {
+   "id": "en-w05-a12-s4",
+   "explanation": "impatient = impaciente",
+   "example": {
+    "text": "They are impatient.",
+    "translation": "Eles estão impacientes."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "They are impatient.",
+   "rate": 0.8,
+   "options": [
+    "A minha mãe está louca.",
+    "Eles estão impacientes.",
+    "Eu quero que você considere isso."
+   ],
+   "answer": 1,
+   "why": [
+    "“A minha mãe está louca.” se diz “My mother is crazy.”.",
+    "",
+    "“Eu quero que você considere isso.” se diz “I want you to consider this.”."
+   ]
+  },
+  {
+   "id": "en-w05-a12-s5",
+   "explanation": "crazy = louco",
+   "example": {
+    "text": "My mother is crazy.",
+    "translation": "A minha mãe está louca."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A minha mãe está louca.”",
+   "tokens": [
+    "My",
+    "mother",
+    "is",
+    "crazy"
+   ],
+   "answer": "My mother is crazy"
+  },
+  {
+   "id": "en-w05-a12-s6",
+   "explanation": "consider = considerar",
+   "example": {
+    "text": "I want you to consider this.",
+    "translation": "Eu quero que você considere isso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I want you to ___ this. (Eu quero que você considere isso.)",
+   "answers": [
+    "consider"
+   ]
+  },
+  {
+   "id": "en-w05-a12-s7",
+   "explanation": "explanation = explicação",
+   "example": {
+    "text": "Do you have an explanation?",
+    "translation": "Você tem uma explicação?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you have an explanation?",
+   "rate": 0.8,
+   "options": [
+    "O que queremos é liberdade.",
+    "Você tem uma explicação?",
+    "Não espere muito de mim."
+   ],
+   "answer": 1,
+   "why": [
+    "“O que queremos é liberdade.” se diz “What we want is freedom.”.",
+    "",
+    "“Não espere muito de mim.” se diz “Don't expect too much of me.”."
+   ]
+  },
+  {
+   "id": "en-w05-a12-s8",
+   "explanation": "freedom = liberdade",
+   "example": {
+    "text": "What we want is freedom.",
+    "translation": "O que queremos é liberdade."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que queremos é liberdade.”",
+   "tokens": [
+    "What",
+    "we",
+    "want",
+    "is",
+    "freedom"
+   ],
+   "answer": "What we want is freedom"
+  },
+  {
+   "id": "en-w05-a12-s9",
+   "explanation": "expect = esperar (contar com)",
+   "example": {
+    "text": "Don't expect too much of me.",
+    "translation": "Não espere muito de mim."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Don't ___ too much of me. (Não espere muito de mim.)",
+   "answers": [
+    "expect"
+   ]
+  },
+  {
+   "id": "en-w05-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She was red like a tomato.",
+   "answers": [
+    "She was red like a tomato."
+   ],
+   "explanation": "Ela ficou vermelha como um tomate.",
+   "lang": "en",
+   "example": {
+    "text": "She was red like a tomato.",
+    "translation": "Ela ficou vermelha como um tomate."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w05-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "She was red like a tomato.\nThe cloud is white.\nYou're in good shape.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w05-a12-v1",
+   "term": "tomato",
+   "translation": "tomate",
+   "example": "She was red like a tomato.",
+   "exampleTranslation": "Ela ficou vermelha como um tomate."
+  },
+  {
+   "id": "en-w05-a12-v2",
+   "term": "cloud",
+   "translation": "nuvem",
+   "example": "The cloud is white.",
+   "exampleTranslation": "A nuvem é branca."
+  },
+  {
+   "id": "en-w05-a12-v3",
+   "term": "shape",
+   "translation": "forma",
+   "example": "You're in good shape.",
+   "exampleTranslation": "Você está em boa forma."
+  },
+  {
+   "id": "en-w05-a12-v4",
+   "term": "impatient",
+   "translation": "impaciente",
+   "example": "They are impatient.",
+   "exampleTranslation": "Eles estão impacientes."
+  },
+  {
+   "id": "en-w05-a12-v5",
+   "term": "crazy",
+   "translation": "louco",
+   "example": "My mother is crazy.",
+   "exampleTranslation": "A minha mãe está louca."
+  },
+  {
+   "id": "en-w05-a12-v6",
+   "term": "consider",
+   "translation": "considerar",
+   "example": "I want you to consider this.",
+   "exampleTranslation": "Eu quero que você considere isso."
+  },
+  {
+   "id": "en-w05-a12-v7",
+   "term": "explanation",
+   "translation": "explicação",
+   "example": "Do you have an explanation?",
+   "exampleTranslation": "Você tem uma explicação?"
+  },
+  {
+   "id": "en-w05-a12-v8",
+   "term": "freedom",
+   "translation": "liberdade",
+   "example": "What we want is freedom.",
+   "exampleTranslation": "O que queremos é liberdade."
+  },
+  {
+   "id": "en-w05-a12-v9",
+   "term": "expect",
+   "translation": "esperar (contar com)",
+   "example": "Don't expect too much of me.",
+   "exampleTranslation": "Não espere muito de mim."
+  }
+ ],
+ "sources": [
+  "5006942",
+  "14018089",
+  "2547437",
+  "2868382",
+  "627252",
+  "2033398",
+  "2644142",
+  "2011977",
+  "249666"
+ ]
+}

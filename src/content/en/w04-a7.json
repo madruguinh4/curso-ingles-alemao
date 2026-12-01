@@ -13,20 +13,16 @@
      "translation": "férias"
     },
     {
-     "term": "moment",
-     "translation": "momento"
+     "term": "hill",
+     "translation": "colina"
     },
     {
-     "term": "own",
-     "translation": "próprio"
+     "term": "side",
+     "translation": "lado"
     },
     {
-     "term": "carry",
-     "translation": "carregar"
-    },
-    {
-     "term": "page",
-     "translation": "página"
+     "term": "pig",
+     "translation": "porco"
     }
    ]
   },
@@ -41,20 +37,16 @@
      "translation": "férias"
     },
     {
-     "term": "moment",
-     "translation": "momento"
+     "term": "hill",
+     "translation": "colina"
     },
     {
-     "term": "own",
-     "translation": "próprio"
+     "term": "side",
+     "translation": "lado"
     },
     {
-     "term": "carry",
-     "translation": "carregar"
-    },
-    {
-     "term": "page",
-     "translation": "página"
+     "term": "pig",
+     "translation": "porco"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "side",
-     "translation": "lado"
+     "term": "sofa",
+     "translation": "sofá"
     },
     {
-     "term": "eye",
-     "translation": "olho"
+     "term": "discuss",
+     "translation": "discutir (um tema)"
     },
     {
-     "term": "shopping",
-     "translation": "compras"
+     "term": "theater",
+     "translation": "teatro"
     },
     {
-     "term": "word",
-     "translation": "palavra"
+     "term": "tiger",
+     "translation": "tigre"
     },
     {
-     "term": "exercise",
-     "translation": "exercício"
+     "term": "candy",
+     "translation": "bala, doce"
     }
    ]
   },
@@ -91,24 +83,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "side",
-     "translation": "lado"
+     "term": "sofa",
+     "translation": "sofá"
     },
     {
-     "term": "eye",
-     "translation": "olho"
+     "term": "discuss",
+     "translation": "discutir (um tema)"
     },
     {
-     "term": "shopping",
-     "translation": "compras"
+     "term": "theater",
+     "translation": "teatro"
     },
     {
-     "term": "word",
-     "translation": "palavra"
+     "term": "tiger",
+     "translation": "tigre"
     },
     {
-     "term": "exercise",
-     "translation": "exercício"
+     "term": "candy",
+     "translation": "bala, doce"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -180,93 +172,37 @@
    "rate": 0.8,
    "options": [
     "Está passando férias aqui?",
-    "Espere um momento, por favor.",
-    "Estou sozinha aqui."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Espere um momento, por favor.” se diz “Hold on a moment, please.”.",
-    "“Estou sozinha aqui.” se diz “I'm here on my own.”."
-   ]
-  },
-  {
-   "id": "en-w04-a7-s2",
-   "explanation": "moment = momento",
-   "example": {
-    "text": "Hold on a moment, please.",
-    "translation": "Espere um momento, por favor."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Espere um momento, por favor.”",
-   "tokens": [
-    "Hold",
-    "on",
-    "a",
-    "moment",
-    "please"
-   ],
-   "answer": "Hold on a moment please"
-  },
-  {
-   "id": "en-w04-a7-s3",
-   "explanation": "own = próprio",
-   "example": {
-    "text": "I'm here on my own.",
-    "translation": "Estou sozinha aqui."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "I'm here on my ___. (Estou sozinha aqui.)",
-   "answers": [
-    "own"
-   ]
-  },
-  {
-   "id": "en-w04-a7-s4",
-   "explanation": "carry = carregar",
-   "example": {
-    "text": "Let me carry it.",
-    "translation": "Deixe-me levá-lo."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Let me carry it.",
-   "rate": 0.8,
-   "options": [
-    "Deixe-me levá-lo.",
-    "Em que página você está?",
+    "A colina está sempre verde.",
     "Eu durmo de lado."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Em que página você está?” se diz “What page are you on?”.",
+    "“A colina está sempre verde.” se diz “The hill is always green.”.",
     "“Eu durmo de lado.” se diz “I sleep on my side.”."
    ]
   },
   {
-   "id": "en-w04-a7-s5",
-   "explanation": "page = página",
+   "id": "en-w04-a7-s2",
+   "explanation": "hill = colina",
    "example": {
-    "text": "What page are you on?",
-    "translation": "Em que página você está?"
+    "text": "The hill is always green.",
+    "translation": "A colina está sempre verde."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Em que página você está?”",
+   "prompt": "Monte: “A colina está sempre verde.”",
    "tokens": [
-    "What",
-    "page",
-    "are",
-    "you",
-    "on"
+    "The",
+    "hill",
+    "is",
+    "always",
+    "green"
    ],
-   "answer": "What page are you on"
+   "answer": "The hill is always green"
   },
   {
-   "id": "en-w04-a7-s6",
+   "id": "en-w04-a7-s3",
    "explanation": "side = lado",
    "example": {
     "text": "I sleep on my side.",
@@ -280,80 +216,114 @@
    ]
   },
   {
-   "id": "en-w04-a7-s7",
-   "explanation": "eye = olho",
+   "id": "en-w04-a7-s4",
+   "explanation": "pig = porco",
    "example": {
-    "text": "I have something in my eye.",
-    "translation": "Tem alguma coisa no meu olho."
+    "text": "Don't eat like a pig.",
+    "translation": "Não coma como um porco."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I have something in my eye.",
+   "text": "Don't eat like a pig.",
    "rate": 0.8,
    "options": [
-    "Tem alguma coisa no meu olho.",
-    "Eles vão fazer compras.",
-    "O que significa esta palavra?"
+    "Não coma como um porco.",
+    "Está no sofá.",
+    "Nós não temos nada a discutir."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eles vão fazer compras.” se diz “They go shopping.”.",
-    "“O que significa esta palavra?” se diz “What does this word mean?”."
+    "“Está no sofá.” se diz “It's on the sofa.”.",
+    "“Nós não temos nada a discutir.” se diz “We have nothing to discuss.”."
+   ]
+  },
+  {
+   "id": "en-w04-a7-s5",
+   "explanation": "sofa = sofá",
+   "example": {
+    "text": "It's on the sofa.",
+    "translation": "Está no sofá."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Está no sofá.”",
+   "tokens": [
+    "It's",
+    "on",
+    "the",
+    "sofa"
+   ],
+   "answer": "It's on the sofa"
+  },
+  {
+   "id": "en-w04-a7-s6",
+   "explanation": "discuss = discutir (um tema)",
+   "example": {
+    "text": "We have nothing to discuss.",
+    "translation": "Nós não temos nada a discutir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We have nothing to ___. (Nós não temos nada a discutir.)",
+   "answers": [
+    "discuss"
+   ]
+  },
+  {
+   "id": "en-w04-a7-s7",
+   "explanation": "theater = teatro",
+   "example": {
+    "text": "Do you like the theater?",
+    "translation": "Você gosta de teatro?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you like the theater?",
+   "rate": 0.8,
+   "options": [
+    "Você gosta de teatro?",
+    "Aquilo não é um tigre.",
+    "Qual é o seu doce favorito?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Aquilo não é um tigre.” se diz “That is not a tiger.”.",
+    "“Qual é o seu doce favorito?” se diz “What's your favorite candy?”."
    ]
   },
   {
    "id": "en-w04-a7-s8",
-   "explanation": "shopping = compras",
+   "explanation": "tiger = tigre",
    "example": {
-    "text": "They go shopping.",
-    "translation": "Eles vão fazer compras."
+    "text": "That is not a tiger.",
+    "translation": "Aquilo não é um tigre."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eles vão fazer compras.”",
+   "prompt": "Monte: “Aquilo não é um tigre.”",
    "tokens": [
-    "They",
-    "go",
-    "shopping"
+    "That",
+    "is",
+    "not",
+    "a",
+    "tiger"
    ],
-   "answer": "They go shopping"
+   "answer": "That is not a tiger"
   },
   {
    "id": "en-w04-a7-s9",
-   "explanation": "word = palavra",
+   "explanation": "candy = bala, doce",
    "example": {
-    "text": "What does this word mean?",
-    "translation": "O que significa esta palavra?"
+    "text": "What's your favorite candy?",
+    "translation": "Qual é o seu doce favorito?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "What does this ___ mean? (O que significa esta palavra?)",
+   "prompt": "What's your favorite ___? (Qual é o seu doce favorito?)",
    "answers": [
-    "word"
-   ]
-  },
-  {
-   "id": "en-w04-a7-s10",
-   "explanation": "exercise = exercício",
-   "example": {
-    "text": "Tom doesn't like to exercise.",
-    "translation": "Tom não gosta de fazer exercícios físicos."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Tom doesn't like to exercise.",
-   "rate": 0.8,
-   "options": [
-    "Está passando férias aqui?",
-    "Tom não gosta de fazer exercícios físicos.",
-    "Espere um momento, por favor."
-   ],
-   "answer": 1,
-   "why": [
-    "“Está passando férias aqui?” se diz “Are you on vacation here?”.",
-    "",
-    "“Espere um momento, por favor.” se diz “Hold on a moment, please.”."
+    "candy"
    ]
   },
   {
@@ -421,7 +391,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Are you on vacation here?\nHold on a moment, please.\nI'm here on my own.",
+  "model": "Are you on vacation here?\nThe hill is always green.\nI sleep on my side.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -438,66 +408,59 @@
   },
   {
    "id": "en-w04-a7-v2",
-   "term": "moment",
-   "translation": "momento",
-   "example": "Hold on a moment, please.",
-   "exampleTranslation": "Espere um momento, por favor."
+   "term": "hill",
+   "translation": "colina",
+   "example": "The hill is always green.",
+   "exampleTranslation": "A colina está sempre verde."
   },
   {
    "id": "en-w04-a7-v3",
-   "term": "own",
-   "translation": "próprio",
-   "example": "I'm here on my own.",
-   "exampleTranslation": "Estou sozinha aqui."
-  },
-  {
-   "id": "en-w04-a7-v4",
-   "term": "carry",
-   "translation": "carregar",
-   "example": "Let me carry it.",
-   "exampleTranslation": "Deixe-me levá-lo."
-  },
-  {
-   "id": "en-w04-a7-v5",
-   "term": "page",
-   "translation": "página",
-   "example": "What page are you on?",
-   "exampleTranslation": "Em que página você está?"
-  },
-  {
-   "id": "en-w04-a7-v6",
    "term": "side",
    "translation": "lado",
    "example": "I sleep on my side.",
    "exampleTranslation": "Eu durmo de lado."
   },
   {
+   "id": "en-w04-a7-v4",
+   "term": "pig",
+   "translation": "porco",
+   "example": "Don't eat like a pig.",
+   "exampleTranslation": "Não coma como um porco."
+  },
+  {
+   "id": "en-w04-a7-v5",
+   "term": "sofa",
+   "translation": "sofá",
+   "example": "It's on the sofa.",
+   "exampleTranslation": "Está no sofá."
+  },
+  {
+   "id": "en-w04-a7-v6",
+   "term": "discuss",
+   "translation": "discutir (um tema)",
+   "example": "We have nothing to discuss.",
+   "exampleTranslation": "Nós não temos nada a discutir."
+  },
+  {
    "id": "en-w04-a7-v7",
-   "term": "eye",
-   "translation": "olho",
-   "example": "I have something in my eye.",
-   "exampleTranslation": "Tem alguma coisa no meu olho."
+   "term": "theater",
+   "translation": "teatro",
+   "example": "Do you like the theater?",
+   "exampleTranslation": "Você gosta de teatro?"
   },
   {
    "id": "en-w04-a7-v8",
-   "term": "shopping",
-   "translation": "compras",
-   "example": "They go shopping.",
-   "exampleTranslation": "Eles vão fazer compras."
+   "term": "tiger",
+   "translation": "tigre",
+   "example": "That is not a tiger.",
+   "exampleTranslation": "Aquilo não é um tigre."
   },
   {
    "id": "en-w04-a7-v9",
-   "term": "word",
-   "translation": "palavra",
-   "example": "What does this word mean?",
-   "exampleTranslation": "O que significa esta palavra?"
-  },
-  {
-   "id": "en-w04-a7-v10",
-   "term": "exercise",
-   "translation": "exercício",
-   "example": "Tom doesn't like to exercise.",
-   "exampleTranslation": "Tom não gosta de fazer exercícios físicos."
+   "term": "candy",
+   "translation": "bala, doce",
+   "example": "What's your favorite candy?",
+   "exampleTranslation": "Qual é o seu doce favorito?"
   },
   {
    "id": "en-w04-a7-x1",
@@ -537,14 +500,13 @@
  ],
  "sources": [
   "11484877",
-  "40045",
-  "2548716",
-  "1553416",
-  "2270135",
+  "19857",
   "25666",
-  "436687",
-  "564720",
-  "48085",
-  "4568490"
+  "41548",
+  "43241",
+  "2543919",
+  "64442",
+  "67094",
+  "906708"
  ]
 }

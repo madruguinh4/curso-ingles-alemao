@@ -1,0 +1,420 @@
+{
+ "id": "de-w08-a10",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Schönheit",
+     "translation": "beleza"
+    },
+    {
+     "term": "der Beruf",
+     "translation": "profissão"
+    },
+    {
+     "term": "gaben",
+     "translation": "deram"
+    },
+    {
+     "term": "Vögel",
+     "translation": "pássaros"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Schönheit",
+     "translation": "beleza"
+    },
+    {
+     "term": "der Beruf",
+     "translation": "profissão"
+    },
+    {
+     "term": "gaben",
+     "translation": "deram"
+    },
+    {
+     "term": "Vögel",
+     "translation": "pássaros"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "erfolgreich",
+     "translation": "bem-sucedido"
+    },
+    {
+     "term": "begonnen",
+     "translation": "começado"
+    },
+    {
+     "term": "Hausaufgaben",
+     "translation": "dever de casa"
+    },
+    {
+     "term": "der Frühling",
+     "translation": "primavera"
+    },
+    {
+     "term": "das Trinkgeld",
+     "translation": "gorjeta"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "erfolgreich",
+     "translation": "bem-sucedido"
+    },
+    {
+     "term": "begonnen",
+     "translation": "começado"
+    },
+    {
+     "term": "Hausaufgaben",
+     "translation": "dever de casa"
+    },
+    {
+     "term": "der Frühling",
+     "translation": "primavera"
+    },
+    {
+     "term": "das Trinkgeld",
+     "translation": "gorjeta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w08-a10-s1",
+   "explanation": "Schönheit = beleza",
+   "example": {
+    "text": "Was für eine Schönheit!",
+    "translation": "Que beleza!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Was für eine Schönheit!",
+   "rate": 0.8,
+   "options": [
+    "Que beleza!",
+    "Minha profissão é muito bonita.",
+    "Nós lhe demos uma maçã."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Minha profissão é muito bonita.” se diz “Mein Beruf ist sehr schön.”.",
+    "“Nós lhe demos uma maçã.” se diz “Wir gaben ihm einen Apfel.”."
+   ]
+  },
+  {
+   "id": "de-w08-a10-s2",
+   "explanation": "Beruf = profissão",
+   "example": {
+    "text": "Mein Beruf ist sehr schön.",
+    "translation": "Minha profissão é muito bonita."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Minha profissão é muito bonita.”",
+   "tokens": [
+    "Mein",
+    "Beruf",
+    "ist",
+    "sehr",
+    "schön"
+   ],
+   "answer": "Mein Beruf ist sehr schön"
+  },
+  {
+   "id": "de-w08-a10-s3",
+   "explanation": "gaben = deram",
+   "example": {
+    "text": "Wir gaben ihm einen Apfel.",
+    "translation": "Nós lhe demos uma maçã."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir ___ ihm einen Apfel. (Nós lhe demos uma maçã.)",
+   "answers": [
+    "gaben"
+   ]
+  },
+  {
+   "id": "de-w08-a10-s4",
+   "explanation": "Vögel = pássaros",
+   "example": {
+    "text": "Vögel trinken Wasser.",
+    "translation": "Os pássaros bebem água."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Vögel trinken Wasser.",
+   "rate": 0.8,
+   "options": [
+    "Nós conseguimos.",
+    "Os pássaros bebem água.",
+    "O dia começou bem."
+   ],
+   "answer": 1,
+   "why": [
+    "“Nós conseguimos.” se diz “Wir waren erfolgreich!”.",
+    "",
+    "“O dia começou bem.” se diz “Der Tag hat schön begonnen.”."
+   ]
+  },
+  {
+   "id": "de-w08-a10-s5",
+   "explanation": "erfolgreich = bem-sucedido",
+   "example": {
+    "text": "Wir waren erfolgreich!",
+    "translation": "Nós conseguimos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós conseguimos.”",
+   "tokens": [
+    "Wir",
+    "waren",
+    "erfolgreich"
+   ],
+   "answer": "Wir waren erfolgreich"
+  },
+  {
+   "id": "de-w08-a10-s6",
+   "explanation": "begonnen = começado",
+   "example": {
+    "text": "Der Tag hat schön begonnen.",
+    "translation": "O dia começou bem."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Tag hat schön ___. (O dia começou bem.)",
+   "answers": [
+    "begonnen"
+   ]
+  },
+  {
+   "id": "de-w08-a10-s7",
+   "explanation": "Hausaufgaben = dever de casa",
+   "example": {
+    "text": "Hast du deine Hausaufgaben gemacht?",
+    "translation": "Você fez as tarefas?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Hast du deine Hausaufgaben gemacht?",
+   "rate": 0.8,
+   "options": [
+    "Na primavera é bonito.",
+    "Você fez as tarefas?",
+    "A gorjeta é para o senhor."
+   ],
+   "answer": 1,
+   "why": [
+    "“Na primavera é bonito.” se diz “Im Frühling ist es schön.”.",
+    "",
+    "“A gorjeta é para o senhor.” se diz “Das Trinkgeld ist für Sie.”."
+   ]
+  },
+  {
+   "id": "de-w08-a10-s8",
+   "explanation": "Frühling = primavera",
+   "example": {
+    "text": "Im Frühling ist es schön.",
+    "translation": "Na primavera é bonito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Na primavera é bonito.”",
+   "tokens": [
+    "Im",
+    "Frühling",
+    "ist",
+    "es",
+    "schön"
+   ],
+   "answer": "Im Frühling ist es schön"
+  },
+  {
+   "id": "de-w08-a10-s9",
+   "explanation": "Trinkgeld = gorjeta",
+   "example": {
+    "text": "Das Trinkgeld ist für Sie.",
+    "translation": "A gorjeta é para o senhor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist für Sie. (A gorjeta é para o senhor.)",
+   "answers": [
+    "Trinkgeld"
+   ]
+  },
+  {
+   "id": "de-w08-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Was für eine Schönheit!",
+   "answers": [
+    "Was für eine Schönheit!"
+   ],
+   "explanation": "Que beleza!",
+   "lang": "de",
+   "example": {
+    "text": "Was für eine Schönheit!",
+    "translation": "Que beleza!"
+   }
+  },
+  {
+   "id": "de-w08-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Was hast du gestern gemacht?",
+    "translation": "O que você fez ontem?"
+   },
+   "options": [
+    {
+     "text": "Ich bin ans Meer gefahren.",
+     "translation": "Eu fui ao mar.",
+     "ok": true,
+     "reply": {
+      "text": "Toll! War es kalt?",
+      "translation": "Que legal! Estava frio?"
+     }
+    },
+    {
+     "text": "Ich war zu Hause. Ich war müde.",
+     "translation": "Eu estava em casa. Estava cansado.",
+     "ok": true,
+     "reply": {
+      "text": "Ich auch. Ich habe einen Film gesehen.",
+      "translation": "Eu também. Vi um filme."
+     }
+    },
+    {
+     "text": "Morgen fahre ich nach Berlin.",
+     "translation": "Amanhã vou para Berlim.",
+     "ok": false,
+     "reply": {
+      "text": "Und gestern?",
+      "translation": "E ontem?"
+     },
+     "why": "Ele perguntou sobre ontem (gestern); essa frase fala de amanhã."
+    }
+   ],
+   "example": {
+    "text": "Ich bin ans Meer gefahren.",
+    "translation": "Eu fui ao mar."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w08-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Was für eine Schönheit!\nMein Beruf ist sehr schön.\nWir gaben ihm einen Apfel.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w08-a10-v1",
+   "term": "Schönheit",
+   "translation": "beleza",
+   "example": "Was für eine Schönheit!",
+   "exampleTranslation": "Que beleza!"
+  },
+  {
+   "id": "de-w08-a10-v2",
+   "term": "der Beruf",
+   "translation": "profissão",
+   "example": "Mein Beruf ist sehr schön.",
+   "exampleTranslation": "Minha profissão é muito bonita."
+  },
+  {
+   "id": "de-w08-a10-v3",
+   "term": "gaben",
+   "translation": "deram",
+   "example": "Wir gaben ihm einen Apfel.",
+   "exampleTranslation": "Nós lhe demos uma maçã."
+  },
+  {
+   "id": "de-w08-a10-v4",
+   "term": "Vögel",
+   "translation": "pássaros",
+   "example": "Vögel trinken Wasser.",
+   "exampleTranslation": "Os pássaros bebem água."
+  },
+  {
+   "id": "de-w08-a10-v5",
+   "term": "erfolgreich",
+   "translation": "bem-sucedido",
+   "example": "Wir waren erfolgreich!",
+   "exampleTranslation": "Nós conseguimos."
+  },
+  {
+   "id": "de-w08-a10-v6",
+   "term": "begonnen",
+   "translation": "começado",
+   "example": "Der Tag hat schön begonnen.",
+   "exampleTranslation": "O dia começou bem."
+  },
+  {
+   "id": "de-w08-a10-v7",
+   "term": "Hausaufgaben",
+   "translation": "dever de casa",
+   "example": "Hast du deine Hausaufgaben gemacht?",
+   "exampleTranslation": "Você fez as tarefas?"
+  },
+  {
+   "id": "de-w08-a10-v8",
+   "term": "der Frühling",
+   "translation": "primavera",
+   "example": "Im Frühling ist es schön.",
+   "exampleTranslation": "Na primavera é bonito."
+  },
+  {
+   "id": "de-w08-a10-v9",
+   "term": "das Trinkgeld",
+   "translation": "gorjeta",
+   "example": "Das Trinkgeld ist für Sie.",
+   "exampleTranslation": "A gorjeta é para o senhor."
+  }
+ ],
+ "sources": [
+  "2278475",
+  "3570174",
+  "4565988",
+  "526632",
+  "14007077",
+  "419354"
+ ]
+}

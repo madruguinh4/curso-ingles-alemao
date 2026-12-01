@@ -1,0 +1,380 @@
+{
+ "id": "en-w09-a12",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "blood",
+     "translation": "sangue"
+    },
+    {
+     "term": "increase",
+     "translation": "aumentar"
+    },
+    {
+     "term": "confused",
+     "translation": "confuso"
+    },
+    {
+     "term": "brilliant",
+     "translation": "brilhante"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "blood",
+     "translation": "sangue"
+    },
+    {
+     "term": "increase",
+     "translation": "aumentar"
+    },
+    {
+     "term": "confused",
+     "translation": "confuso"
+    },
+    {
+     "term": "brilliant",
+     "translation": "brilhante"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "beauty",
+     "translation": "beleza"
+    },
+    {
+     "term": "herself",
+     "translation": "ela mesma"
+    },
+    {
+     "term": "upset",
+     "translation": "chateado"
+    },
+    {
+     "term": "request",
+     "translation": "pedido"
+    },
+    {
+     "term": "deep",
+     "translation": "fundo"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "beauty",
+     "translation": "beleza"
+    },
+    {
+     "term": "herself",
+     "translation": "ela mesma"
+    },
+    {
+     "term": "upset",
+     "translation": "chateado"
+    },
+    {
+     "term": "request",
+     "translation": "pedido"
+    },
+    {
+     "term": "deep",
+     "translation": "fundo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w09-a12-s1",
+   "explanation": "blood = sangue",
+   "example": {
+    "text": "I don't see any blood.",
+    "translation": "Eu não vejo sangue."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't see any blood.",
+   "rate": 0.95,
+   "options": [
+    "Eu não vejo sangue.",
+    "A criminalidade está aumentando.",
+    "Eles estão confusos, não estão?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A criminalidade está aumentando.” se diz “Crime is on the increase.”.",
+    "“Eles estão confusos, não estão?” se diz “They are confused, aren't they?”."
+   ]
+  },
+  {
+   "id": "en-w09-a12-s2",
+   "explanation": "increase = aumentar",
+   "example": {
+    "text": "Crime is on the increase.",
+    "translation": "A criminalidade está aumentando."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A criminalidade está aumentando.”",
+   "tokens": [
+    "Crime",
+    "is",
+    "on",
+    "the",
+    "increase"
+   ],
+   "answer": "Crime is on the increase"
+  },
+  {
+   "id": "en-w09-a12-s3",
+   "explanation": "confused = confuso",
+   "example": {
+    "text": "They are confused, aren't they?",
+    "translation": "Eles estão confusos, não estão?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "They are ___, aren't they? (Eles estão confusos, não estão?)",
+   "answers": [
+    "confused"
+   ]
+  },
+  {
+   "id": "en-w09-a12-s4",
+   "explanation": "brilliant = brilhante",
+   "example": {
+    "text": "What a brilliant idea!",
+    "translation": "Que ideia brilhante!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What a brilliant idea!",
+   "rate": 0.95,
+   "options": [
+    "Que ideia brilhante!",
+    "A irmã dele é realmente linda.",
+    "Ela mesma fez o dever de casa."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A irmã dele é realmente linda.” se diz “His sister is a real beauty.”.",
+    "“Ela mesma fez o dever de casa.” se diz “She herself did the homework.”."
+   ]
+  },
+  {
+   "id": "en-w09-a12-s5",
+   "explanation": "beauty = beleza",
+   "example": {
+    "text": "His sister is a real beauty.",
+    "translation": "A irmã dele é realmente linda."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A irmã dele é realmente linda.”",
+   "tokens": [
+    "His",
+    "sister",
+    "is",
+    "a",
+    "real",
+    "beauty"
+   ],
+   "answer": "His sister is a real beauty"
+  },
+  {
+   "id": "en-w09-a12-s6",
+   "explanation": "herself = ela mesma",
+   "example": {
+    "text": "She herself did the homework.",
+    "translation": "Ela mesma fez o dever de casa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She ___ did the homework. (Ela mesma fez o dever de casa.)",
+   "answers": [
+    "herself"
+   ]
+  },
+  {
+   "id": "en-w09-a12-s7",
+   "explanation": "upset = chateado",
+   "example": {
+    "text": "He's very upset by this.",
+    "translation": "Ele está nervoso por causa disso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "He's very upset by this.",
+   "rate": 0.95,
+   "options": [
+    "Tenho um pedido.",
+    "Ele está nervoso por causa disso.",
+    "O rio é profundo aqui."
+   ],
+   "answer": 1,
+   "why": [
+    "“Tenho um pedido.” se diz “I have a request.”.",
+    "",
+    "“O rio é profundo aqui.” se diz “The river is deep here.”."
+   ]
+  },
+  {
+   "id": "en-w09-a12-s8",
+   "explanation": "request = pedido",
+   "example": {
+    "text": "I have a request.",
+    "translation": "Tenho um pedido."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenho um pedido.”",
+   "tokens": [
+    "I",
+    "have",
+    "a",
+    "request"
+   ],
+   "answer": "I have a request"
+  },
+  {
+   "id": "en-w09-a12-s9",
+   "explanation": "deep = fundo",
+   "example": {
+    "text": "The river is deep here.",
+    "translation": "O rio é profundo aqui."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The river is ___ here. (O rio é profundo aqui.)",
+   "answers": [
+    "deep"
+   ]
+  },
+  {
+   "id": "en-w09-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I don't see any blood.",
+   "answers": [
+    "I don't see any blood."
+   ],
+   "explanation": "Eu não vejo sangue.",
+   "lang": "en",
+   "example": {
+    "text": "I don't see any blood.",
+    "translation": "Eu não vejo sangue."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w09-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I don't see any blood.\nCrime is on the increase.\nThey are confused, aren't they?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w09-a12-v1",
+   "term": "blood",
+   "translation": "sangue",
+   "example": "I don't see any blood.",
+   "exampleTranslation": "Eu não vejo sangue."
+  },
+  {
+   "id": "en-w09-a12-v2",
+   "term": "increase",
+   "translation": "aumentar",
+   "example": "Crime is on the increase.",
+   "exampleTranslation": "A criminalidade está aumentando."
+  },
+  {
+   "id": "en-w09-a12-v3",
+   "term": "confused",
+   "translation": "confuso",
+   "example": "They are confused, aren't they?",
+   "exampleTranslation": "Eles estão confusos, não estão?"
+  },
+  {
+   "id": "en-w09-a12-v4",
+   "term": "brilliant",
+   "translation": "brilhante",
+   "example": "What a brilliant idea!",
+   "exampleTranslation": "Que ideia brilhante!"
+  },
+  {
+   "id": "en-w09-a12-v5",
+   "term": "beauty",
+   "translation": "beleza",
+   "example": "His sister is a real beauty.",
+   "exampleTranslation": "A irmã dele é realmente linda."
+  },
+  {
+   "id": "en-w09-a12-v6",
+   "term": "herself",
+   "translation": "ela mesma",
+   "example": "She herself did the homework.",
+   "exampleTranslation": "Ela mesma fez o dever de casa."
+  },
+  {
+   "id": "en-w09-a12-v7",
+   "term": "upset",
+   "translation": "chateado",
+   "example": "He's very upset by this.",
+   "exampleTranslation": "Ele está nervoso por causa disso."
+  },
+  {
+   "id": "en-w09-a12-v8",
+   "term": "request",
+   "translation": "pedido",
+   "example": "I have a request.",
+   "exampleTranslation": "Tenho um pedido."
+  },
+  {
+   "id": "en-w09-a12-v9",
+   "term": "deep",
+   "translation": "fundo",
+   "example": "The river is deep here.",
+   "exampleTranslation": "O rio é profundo aqui."
+  }
+ ],
+ "sources": [
+  "2276187",
+  "282779",
+  "306582",
+  "3823634",
+  "286444",
+  "881392",
+  "1370209",
+  "2358799",
+  "273205"
+ ]
+}

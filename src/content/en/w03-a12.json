@@ -1,0 +1,379 @@
+{
+ "id": "en-w03-a12",
+ "weekId": "en-w03",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "second",
+     "translation": "segundo"
+    },
+    {
+     "term": "cousin",
+     "translation": "primo"
+    },
+    {
+     "term": "bear",
+     "translation": "urso"
+    },
+    {
+     "term": "husband",
+     "translation": "marido"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "second",
+     "translation": "segundo"
+    },
+    {
+     "term": "cousin",
+     "translation": "primo"
+    },
+    {
+     "term": "bear",
+     "translation": "urso"
+    },
+    {
+     "term": "husband",
+     "translation": "marido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "dirty",
+     "translation": "sujo"
+    },
+    {
+     "term": "salad",
+     "translation": "salada"
+    },
+    {
+     "term": "soccer",
+     "translation": "futebol"
+    },
+    {
+     "term": "umbrella",
+     "translation": "guarda-chuva"
+    },
+    {
+     "term": "reason",
+     "translation": "motivo"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dirty",
+     "translation": "sujo"
+    },
+    {
+     "term": "salad",
+     "translation": "salada"
+    },
+    {
+     "term": "soccer",
+     "translation": "futebol"
+    },
+    {
+     "term": "umbrella",
+     "translation": "guarda-chuva"
+    },
+    {
+     "term": "reason",
+     "translation": "motivo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w03-a12-s1",
+   "explanation": "second = segundo",
+   "example": {
+    "text": "This is her second son.",
+    "translation": "Este é o segundo filho dela."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is her second son.",
+   "rate": 0.8,
+   "options": [
+    "Este é o segundo filho dela.",
+    "Você não é o meu primo.",
+    "Isto é um urso-pardo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você não é o meu primo.” se diz “You are not my cousin.”.",
+    "“Isto é um urso-pardo.” se diz “This is a brown bear.”."
+   ]
+  },
+  {
+   "id": "en-w03-a12-s2",
+   "explanation": "cousin = primo",
+   "example": {
+    "text": "You are not my cousin.",
+    "translation": "Você não é o meu primo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você não é o meu primo.”",
+   "tokens": [
+    "You",
+    "are",
+    "not",
+    "my",
+    "cousin"
+   ],
+   "answer": "You are not my cousin"
+  },
+  {
+   "id": "en-w03-a12-s3",
+   "explanation": "bear = urso",
+   "example": {
+    "text": "This is a brown bear.",
+    "translation": "Isto é um urso-pardo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This is a brown ___. (Isto é um urso-pardo.)",
+   "answers": [
+    "bear"
+   ]
+  },
+  {
+   "id": "en-w03-a12-s4",
+   "explanation": "husband = marido",
+   "example": {
+    "text": "Her husband is my friend.",
+    "translation": "O marido dela é meu amigo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Her husband is my friend.",
+   "rate": 0.8,
+   "options": [
+    "O marido dela é meu amigo.",
+    "O banheiro está sujo.",
+    "Você gosta de salada de frutas?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O banheiro está sujo.” se diz “The bathroom is dirty.”.",
+    "“Você gosta de salada de frutas?” se diz “Do you like fruit salad?”."
+   ]
+  },
+  {
+   "id": "en-w03-a12-s5",
+   "explanation": "dirty = sujo",
+   "example": {
+    "text": "The bathroom is dirty.",
+    "translation": "O banheiro está sujo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O banheiro está sujo.”",
+   "tokens": [
+    "The",
+    "bathroom",
+    "is",
+    "dirty"
+   ],
+   "answer": "The bathroom is dirty"
+  },
+  {
+   "id": "en-w03-a12-s6",
+   "explanation": "salad = salada",
+   "example": {
+    "text": "Do you like fruit salad?",
+    "translation": "Você gosta de salada de frutas?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you like fruit ___? (Você gosta de salada de frutas?)",
+   "answers": [
+    "salad"
+   ]
+  },
+  {
+   "id": "en-w03-a12-s7",
+   "explanation": "soccer = futebol",
+   "example": {
+    "text": "My favorite sport is soccer.",
+    "translation": "Meu esporte favorito é o futebol."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My favorite sport is soccer.",
+   "rate": 0.8,
+   "options": [
+    "Quantos anos tem esse guarda-chuva?",
+    "Meu esporte favorito é o futebol.",
+    "Você sabe o motivo?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Quantos anos tem esse guarda-chuva?” se diz “How old is this umbrella?”.",
+    "",
+    "“Você sabe o motivo?” se diz “Do you know the reason?”."
+   ]
+  },
+  {
+   "id": "en-w03-a12-s8",
+   "explanation": "umbrella = guarda-chuva",
+   "example": {
+    "text": "How old is this umbrella?",
+    "translation": "Quantos anos tem esse guarda-chuva?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quantos anos tem esse guarda-chuva?”",
+   "tokens": [
+    "How",
+    "old",
+    "is",
+    "this",
+    "umbrella"
+   ],
+   "answer": "How old is this umbrella"
+  },
+  {
+   "id": "en-w03-a12-s9",
+   "explanation": "reason = motivo",
+   "example": {
+    "text": "Do you know the reason?",
+    "translation": "Você sabe o motivo?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you know the ___? (Você sabe o motivo?)",
+   "answers": [
+    "reason"
+   ]
+  },
+  {
+   "id": "en-w03-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This is her second son.",
+   "answers": [
+    "This is her second son."
+   ],
+   "explanation": "Este é o segundo filho dela.",
+   "lang": "en",
+   "example": {
+    "text": "This is her second son.",
+    "translation": "Este é o segundo filho dela."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w03-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "This is her second son.\nYou are not my cousin.\nThis is a brown bear.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w03-a12-v1",
+   "term": "second",
+   "translation": "segundo",
+   "example": "This is her second son.",
+   "exampleTranslation": "Este é o segundo filho dela."
+  },
+  {
+   "id": "en-w03-a12-v2",
+   "term": "cousin",
+   "translation": "primo",
+   "example": "You are not my cousin.",
+   "exampleTranslation": "Você não é o meu primo."
+  },
+  {
+   "id": "en-w03-a12-v3",
+   "term": "bear",
+   "translation": "urso",
+   "example": "This is a brown bear.",
+   "exampleTranslation": "Isto é um urso-pardo."
+  },
+  {
+   "id": "en-w03-a12-v4",
+   "term": "husband",
+   "translation": "marido",
+   "example": "Her husband is my friend.",
+   "exampleTranslation": "O marido dela é meu amigo."
+  },
+  {
+   "id": "en-w03-a12-v5",
+   "term": "dirty",
+   "translation": "sujo",
+   "example": "The bathroom is dirty.",
+   "exampleTranslation": "O banheiro está sujo."
+  },
+  {
+   "id": "en-w03-a12-v6",
+   "term": "salad",
+   "translation": "salada",
+   "example": "Do you like fruit salad?",
+   "exampleTranslation": "Você gosta de salada de frutas?"
+  },
+  {
+   "id": "en-w03-a12-v7",
+   "term": "soccer",
+   "translation": "futebol",
+   "example": "My favorite sport is soccer.",
+   "exampleTranslation": "Meu esporte favorito é o futebol."
+  },
+  {
+   "id": "en-w03-a12-v8",
+   "term": "umbrella",
+   "translation": "guarda-chuva",
+   "example": "How old is this umbrella?",
+   "exampleTranslation": "Quantos anos tem esse guarda-chuva?"
+  },
+  {
+   "id": "en-w03-a12-v9",
+   "term": "reason",
+   "translation": "motivo",
+   "example": "Do you know the reason?",
+   "exampleTranslation": "Você sabe o motivo?"
+  }
+ ],
+ "sources": [
+  "11107256",
+  "4869856",
+  "8349981",
+  "3884046",
+  "1869829",
+  "1658664",
+  "250849",
+  "8272686",
+  "16567"
+ ]
+}

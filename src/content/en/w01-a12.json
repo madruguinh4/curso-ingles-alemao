@@ -1,0 +1,376 @@
+{
+ "id": "en-w01-a12",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "little",
+     "translation": "pequeno, pouco"
+    },
+    {
+     "term": "afraid",
+     "translation": "com medo"
+    },
+    {
+     "term": "winter",
+     "translation": "inverno"
+    },
+    {
+     "term": "waiter",
+     "translation": "garçom"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "little",
+     "translation": "pequeno, pouco"
+    },
+    {
+     "term": "afraid",
+     "translation": "com medo"
+    },
+    {
+     "term": "winter",
+     "translation": "inverno"
+    },
+    {
+     "term": "waiter",
+     "translation": "garçom"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "holiday",
+     "translation": "feriado"
+    },
+    {
+     "term": "tea",
+     "translation": "chá"
+    },
+    {
+     "term": "ready",
+     "translation": "pronto"
+    },
+    {
+     "term": "walk",
+     "translation": "andar"
+    },
+    {
+     "term": "heart",
+     "translation": "coração"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "holiday",
+     "translation": "feriado"
+    },
+    {
+     "term": "tea",
+     "translation": "chá"
+    },
+    {
+     "term": "ready",
+     "translation": "pronto"
+    },
+    {
+     "term": "walk",
+     "translation": "andar"
+    },
+    {
+     "term": "heart",
+     "translation": "coração"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w01-a12-s1",
+   "explanation": "little = pequeno, pouco",
+   "example": {
+    "text": "It is a little cold.",
+    "translation": "Está um pouco frio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It is a little cold.",
+   "rate": 0.8,
+   "options": [
+    "Não estou com medo.",
+    "Eu amo o inverno.",
+    "Está um pouco frio."
+   ],
+   "answer": 2,
+   "why": [
+    "“Não estou com medo.” se diz “I am not afraid.”.",
+    "“Eu amo o inverno.” se diz “I love winter.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w01-a12-s2",
+   "explanation": "afraid = com medo",
+   "example": {
+    "text": "I am not afraid.",
+    "translation": "Não estou com medo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não estou com medo.”",
+   "tokens": [
+    "I",
+    "am",
+    "not",
+    "afraid"
+   ],
+   "answer": "I am not afraid"
+  },
+  {
+   "id": "en-w01-a12-s3",
+   "explanation": "winter = inverno",
+   "example": {
+    "text": "I love winter.",
+    "translation": "Eu amo o inverno."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I love ___. (Eu amo o inverno.)",
+   "answers": [
+    "winter"
+   ]
+  },
+  {
+   "id": "en-w01-a12-s4",
+   "explanation": "waiter = garçom",
+   "example": {
+    "text": "I'm not a waiter.",
+    "translation": "Não sou garçom."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm not a waiter.",
+   "rate": 0.8,
+   "options": [
+    "Tenha um bom feriado.",
+    "Eu adoro chá.",
+    "Não sou garçom."
+   ],
+   "answer": 2,
+   "why": [
+    "“Tenha um bom feriado.” se diz “Have a nice holiday.”.",
+    "“Eu adoro chá.” se diz “I love tea.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w01-a12-s5",
+   "explanation": "holiday = feriado",
+   "example": {
+    "text": "Have a nice holiday.",
+    "translation": "Tenha um bom feriado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenha um bom feriado.”",
+   "tokens": [
+    "Have",
+    "a",
+    "nice",
+    "holiday"
+   ],
+   "answer": "Have a nice holiday"
+  },
+  {
+   "id": "en-w01-a12-s6",
+   "explanation": "tea = chá",
+   "example": {
+    "text": "I love tea.",
+    "translation": "Eu adoro chá."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I love ___. (Eu adoro chá.)",
+   "answers": [
+    "tea"
+   ]
+  },
+  {
+   "id": "en-w01-a12-s7",
+   "explanation": "ready = pronto",
+   "example": {
+    "text": "I'm ready. And you?",
+    "translation": "Eu estou pronto. E você?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm ready. And you?",
+   "rate": 0.8,
+   "options": [
+    "Eu estou pronto. E você?",
+    "Eu ando rápido.",
+    "Eis aqui meu coração."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu ando rápido.” se diz “I walk fast.”.",
+    "“Eis aqui meu coração.” se diz “Here is my heart.”."
+   ]
+  },
+  {
+   "id": "en-w01-a12-s8",
+   "explanation": "walk = andar",
+   "example": {
+    "text": "I walk fast.",
+    "translation": "Eu ando rápido."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu ando rápido.”",
+   "tokens": [
+    "I",
+    "walk",
+    "fast"
+   ],
+   "answer": "I walk fast"
+  },
+  {
+   "id": "en-w01-a12-s9",
+   "explanation": "heart = coração",
+   "example": {
+    "text": "Here is my heart.",
+    "translation": "Eis aqui meu coração."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Here is my ___. (Eis aqui meu coração.)",
+   "answers": [
+    "heart"
+   ]
+  },
+  {
+   "id": "en-w01-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "It is a little cold.",
+   "answers": [
+    "It is a little cold."
+   ],
+   "explanation": "Está um pouco frio.",
+   "lang": "en",
+   "example": {
+    "text": "It is a little cold.",
+    "translation": "Está um pouco frio."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w01-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "It is a little cold.\nI am not afraid.\nI love winter.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w01-a12-v1",
+   "term": "little",
+   "translation": "pequeno, pouco",
+   "example": "It is a little cold.",
+   "exampleTranslation": "Está um pouco frio."
+  },
+  {
+   "id": "en-w01-a12-v2",
+   "term": "afraid",
+   "translation": "com medo",
+   "example": "I am not afraid.",
+   "exampleTranslation": "Não estou com medo."
+  },
+  {
+   "id": "en-w01-a12-v3",
+   "term": "winter",
+   "translation": "inverno",
+   "example": "I love winter.",
+   "exampleTranslation": "Eu amo o inverno."
+  },
+  {
+   "id": "en-w01-a12-v4",
+   "term": "waiter",
+   "translation": "garçom",
+   "example": "I'm not a waiter.",
+   "exampleTranslation": "Não sou garçom."
+  },
+  {
+   "id": "en-w01-a12-v5",
+   "term": "holiday",
+   "translation": "feriado",
+   "example": "Have a nice holiday.",
+   "exampleTranslation": "Tenha um bom feriado."
+  },
+  {
+   "id": "en-w01-a12-v6",
+   "term": "tea",
+   "translation": "chá",
+   "example": "I love tea.",
+   "exampleTranslation": "Eu adoro chá."
+  },
+  {
+   "id": "en-w01-a12-v7",
+   "term": "ready",
+   "translation": "pronto",
+   "example": "I'm ready. And you?",
+   "exampleTranslation": "Eu estou pronto. E você?"
+  },
+  {
+   "id": "en-w01-a12-v8",
+   "term": "walk",
+   "translation": "andar",
+   "example": "I walk fast.",
+   "exampleTranslation": "Eu ando rápido."
+  },
+  {
+   "id": "en-w01-a12-v9",
+   "term": "heart",
+   "translation": "coração",
+   "example": "Here is my heart.",
+   "exampleTranslation": "Eis aqui meu coração."
+  }
+ ],
+ "sources": [
+  "488166",
+  "1496281",
+  "3818513",
+  "11170579",
+  "273948",
+  "2293565",
+  "2671683",
+  "5828963",
+  "1817841"
+ ]
+}

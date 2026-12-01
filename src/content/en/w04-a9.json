@@ -9,24 +9,24 @@
    "type": "words",
    "items": [
     {
-     "term": "glass",
-     "translation": "vidro, copo"
+     "term": "pocket",
+     "translation": "bolso"
     },
     {
-     "term": "cup",
-     "translation": "xícara"
+     "term": "Choose",
+     "translation": "escolher"
     },
     {
-     "term": "white",
-     "translation": "branco"
+     "term": "mail",
+     "translation": "correio"
     },
     {
-     "term": "bicycle",
-     "translation": "bicicleta"
+     "term": "ring",
+     "translation": "anel"
     },
     {
-     "term": "camera",
-     "translation": "câmera"
+     "term": "grandfather",
+     "translation": "avô"
     }
    ]
   },
@@ -37,24 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "glass",
-     "translation": "vidro, copo"
+     "term": "pocket",
+     "translation": "bolso"
     },
     {
-     "term": "cup",
-     "translation": "xícara"
+     "term": "Choose",
+     "translation": "escolher"
     },
     {
-     "term": "white",
-     "translation": "branco"
+     "term": "mail",
+     "translation": "correio"
     },
     {
-     "term": "bicycle",
-     "translation": "bicicleta"
+     "term": "ring",
+     "translation": "anel"
     },
     {
-     "term": "camera",
-     "translation": "câmera"
+     "term": "grandfather",
+     "translation": "avô"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "language",
-     "translation": "língua"
+     "term": "join",
+     "translation": "juntar-se a"
     },
     {
-     "term": "dad",
-     "translation": "papai"
+     "term": "lesson",
+     "translation": "lição"
     },
     {
-     "term": "wonderful",
-     "translation": "maravilhoso"
+     "term": "chicken",
+     "translation": "frango"
     },
     {
-     "term": "angry",
-     "translation": "bravo"
+     "term": "face",
+     "translation": "rosto"
     },
     {
-     "term": "box",
-     "translation": "caixa"
+     "term": "twelve",
+     "translation": "doze"
     }
    ]
   },
@@ -91,232 +91,253 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "language",
-     "translation": "língua"
+     "term": "join",
+     "translation": "juntar-se a"
     },
     {
-     "term": "dad",
-     "translation": "papai"
+     "term": "lesson",
+     "translation": "lição"
     },
     {
-     "term": "wonderful",
-     "translation": "maravilhoso"
+     "term": "chicken",
+     "translation": "frango"
     },
     {
-     "term": "angry",
-     "translation": "bravo"
+     "term": "face",
+     "translation": "rosto"
     },
     {
-     "term": "box",
-     "translation": "caixa"
+     "term": "twelve",
+     "translation": "doze"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w04-a9-s1",
-   "explanation": "glass = vidro, copo",
+   "explanation": "pocket = bolso",
    "example": {
-    "text": "This glass is clean.",
-    "translation": "Este copo está limpo."
+    "text": "It's in my jacket pocket.",
+    "translation": "Está no bolso da minha jaqueta."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This glass is clean.",
+   "text": "It's in my jacket pocket.",
    "rate": 0.8,
    "options": [
-    "Que boa que é esta xícara.",
-    "Meu cachorro é branco.",
-    "Este copo está limpo."
+    "Escolha um vestido de que goste.",
+    "Onde está minha correspondência?",
+    "Está no bolso da minha jaqueta."
    ],
    "answer": 2,
    "why": [
-    "“Que boa que é esta xícara.” se diz “How nice this cup is!”.",
-    "“Meu cachorro é branco.” se diz “My dog is white.”.",
+    "“Escolha um vestido de que goste.” se diz “Choose a dress you like.”.",
+    "“Onde está minha correspondência?” se diz “Where is my mail?”.",
     ""
    ]
   },
   {
    "id": "en-w04-a9-s2",
-   "explanation": "cup = xícara",
+   "explanation": "Choose = escolher",
    "example": {
-    "text": "How nice this cup is!",
-    "translation": "Que boa que é esta xícara."
+    "text": "Choose a dress you like.",
+    "translation": "Escolha um vestido de que goste."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Que boa que é esta xícara.”",
+   "prompt": "Monte: “Escolha um vestido de que goste.”",
    "tokens": [
-    "How",
-    "nice",
-    "this",
-    "cup",
-    "is"
+    "Choose",
+    "a",
+    "dress",
+    "you",
+    "like"
    ],
-   "answer": "How nice this cup is"
+   "answer": "Choose a dress you like"
   },
   {
    "id": "en-w04-a9-s3",
-   "explanation": "white = branco",
+   "explanation": "mail = correio",
    "example": {
-    "text": "My dog is white.",
-    "translation": "Meu cachorro é branco."
+    "text": "Where is my mail?",
+    "translation": "Onde está minha correspondência?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "My dog is ___. (Meu cachorro é branco.)",
+   "prompt": "Where is my ___? (Onde está minha correspondência?)",
    "answers": [
-    "white"
+    "mail"
    ]
   },
   {
    "id": "en-w04-a9-s4",
-   "explanation": "bicycle = bicicleta",
+   "explanation": "ring = anel",
    "example": {
-    "text": "I have an old bicycle.",
-    "translation": "Eu tenho uma bicicleta velha."
+    "text": "Is that a ring?",
+    "translation": "Isso é um anel?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I have an old bicycle.",
+   "text": "Is that a ring?",
    "rate": 0.8,
    "options": [
-    "Eu não gosto dessa câmera.",
-    "Eu não conheço essa língua.",
-    "Eu tenho uma bicicleta velha."
+    "Quantos anos tem seu avô?",
+    "Por favor, junte-se a mim.",
+    "Isso é um anel?"
    ],
    "answer": 2,
    "why": [
-    "“Eu não gosto dessa câmera.” se diz “I don't like this camera.”.",
-    "“Eu não conheço essa língua.” se diz “I don't know that language.”.",
+    "“Quantos anos tem seu avô?” se diz “How old is your grandfather?”.",
+    "“Por favor, junte-se a mim.” se diz “Please join me.”.",
     ""
    ]
   },
   {
    "id": "en-w04-a9-s5",
-   "explanation": "camera = câmera",
+   "explanation": "grandfather = avô",
    "example": {
-    "text": "I don't like this camera.",
-    "translation": "Eu não gosto dessa câmera."
+    "text": "How old is your grandfather?",
+    "translation": "Quantos anos tem seu avô?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu não gosto dessa câmera.”",
+   "prompt": "Monte: “Quantos anos tem seu avô?”",
    "tokens": [
-    "I",
-    "don't",
-    "like",
-    "this",
-    "camera"
+    "How",
+    "old",
+    "is",
+    "your",
+    "grandfather"
    ],
-   "answer": "I don't like this camera"
+   "answer": "How old is your grandfather"
   },
   {
    "id": "en-w04-a9-s6",
-   "explanation": "language = língua",
+   "explanation": "join = juntar-se a",
    "example": {
-    "text": "I don't know that language.",
-    "translation": "Eu não conheço essa língua."
+    "text": "Please join me.",
+    "translation": "Por favor, junte-se a mim."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I don't know that ___. (Eu não conheço essa língua.)",
+   "prompt": "Please ___ me. (Por favor, junte-se a mim.)",
    "answers": [
-    "language"
+    "join"
    ]
   },
   {
    "id": "en-w04-a9-s7",
-   "explanation": "dad = papai",
+   "explanation": "lesson = lição",
    "example": {
-    "text": "I don't like your dad.",
-    "translation": "Eu não gosto do seu pai."
+    "text": "Do you remember the second lesson?",
+    "translation": "Você se lembra da segunda lição?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I don't like your dad.",
+   "text": "Do you remember the second lesson?",
    "rate": 0.8,
    "options": [
-    "Eu não gosto do seu pai.",
-    "Este livro é maravilhoso.",
-    "Seu irmão está muito irritado."
+    "Você se lembra da segunda lição?",
+    "A galinha está comendo uma borboleta.",
+    "Ela tem uma cara engraçada."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Este livro é maravilhoso.” se diz “This is a wonderful book.”.",
-    "“Seu irmão está muito irritado.” se diz “Your brother is very angry.”."
+    "“A galinha está comendo uma borboleta.” se diz “The chicken eats a butterfly.”.",
+    "“Ela tem uma cara engraçada.” se diz “She has a funny face.”."
    ]
   },
   {
    "id": "en-w04-a9-s8",
-   "explanation": "wonderful = maravilhoso",
+   "explanation": "chicken = frango",
    "example": {
-    "text": "This is a wonderful book.",
-    "translation": "Este livro é maravilhoso."
+    "text": "The chicken eats a butterfly.",
+    "translation": "A galinha está comendo uma borboleta."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Este livro é maravilhoso.”",
+   "prompt": "Monte: “A galinha está comendo uma borboleta.”",
    "tokens": [
-    "This",
-    "is",
+    "The",
+    "chicken",
+    "eats",
     "a",
-    "wonderful",
-    "book"
+    "butterfly"
    ],
-   "answer": "This is a wonderful book"
+   "answer": "The chicken eats a butterfly"
   },
   {
    "id": "en-w04-a9-s9",
-   "explanation": "angry = bravo",
+   "explanation": "face = rosto",
    "example": {
-    "text": "Your brother is very angry.",
-    "translation": "Seu irmão está muito irritado."
+    "text": "She has a funny face.",
+    "translation": "Ela tem uma cara engraçada."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Your brother is very ___. (Seu irmão está muito irritado.)",
+   "prompt": "She has a funny ___. (Ela tem uma cara engraçada.)",
    "answers": [
-    "angry"
-   ]
-  },
-  {
-   "id": "en-w04-a9-s10",
-   "explanation": "box = caixa",
-   "example": {
-    "text": "What is in this box?",
-    "translation": "O que há nesta caixa?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "What is in this box?",
-   "rate": 0.8,
-   "options": [
-    "O que há nesta caixa?",
-    "Este copo está limpo.",
-    "Que boa que é esta xícara."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Este copo está limpo.” se diz “This glass is clean.”.",
-    "“Que boa que é esta xícara.” se diz “How nice this cup is!”."
+    "face"
    ]
   },
   {
    "id": "en-w04-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "This glass is clean.",
+   "text": "It's in my jacket pocket.",
    "answers": [
-    "This glass is clean."
+    "It's in my jacket pocket."
    ],
-   "explanation": "Este copo está limpo.",
+   "explanation": "Está no bolso da minha jaqueta.",
    "lang": "en",
    "example": {
-    "text": "This glass is clean.",
-    "translation": "Este copo está limpo."
+    "text": "It's in my jacket pocket.",
+    "translation": "Está no bolso da minha jaqueta."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "On Sunday",
+   "sentences": [
+    {
+     "text": "On Sunday Julia wakes up at ten.",
+     "translation": "No domingo Julia acorda às dez."
+    },
+    {
+     "text": "She has breakfast at home and drinks coffee.",
+     "translation": "Ela toma café da manhã em casa."
+    },
+    {
+     "text": "Her friends come at twelve and they cook together.",
+     "translation": "Os amigos dela chegam ao meio-dia e eles cozinham juntos."
+    },
+    {
+     "text": "She never works on Sundays.",
+     "translation": "Ela nunca trabalha aos domingos."
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que eles fazem juntos?",
+   "options": [
+    "Trabalham",
+    "Dormem",
+    "Cozinham"
+   ],
+   "answer": 2,
+   "explanation": "Cozinham.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Her friends come at twelve and they cook together.",
+    "translation": "Os amigos dela chegam ao meio-dia e eles cozinham juntos."
    }
   }
  ],
@@ -325,7 +346,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "This glass is clean.\nHow nice this cup is!\nMy dog is white.",
+  "model": "It's in my jacket pocket.\nChoose a dress you like.\nWhere is my mail?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +356,84 @@
  "vocabulary": [
   {
    "id": "en-w04-a9-v1",
-   "term": "glass",
-   "translation": "vidro, copo",
-   "example": "This glass is clean.",
-   "exampleTranslation": "Este copo está limpo."
+   "term": "pocket",
+   "translation": "bolso",
+   "example": "It's in my jacket pocket.",
+   "exampleTranslation": "Está no bolso da minha jaqueta."
   },
   {
    "id": "en-w04-a9-v2",
-   "term": "cup",
-   "translation": "xícara",
-   "example": "How nice this cup is!",
-   "exampleTranslation": "Que boa que é esta xícara."
+   "term": "Choose",
+   "translation": "escolher",
+   "example": "Choose a dress you like.",
+   "exampleTranslation": "Escolha um vestido de que goste."
   },
   {
    "id": "en-w04-a9-v3",
-   "term": "white",
-   "translation": "branco",
-   "example": "My dog is white.",
-   "exampleTranslation": "Meu cachorro é branco."
+   "term": "mail",
+   "translation": "correio",
+   "example": "Where is my mail?",
+   "exampleTranslation": "Onde está minha correspondência?"
   },
   {
    "id": "en-w04-a9-v4",
-   "term": "bicycle",
-   "translation": "bicicleta",
-   "example": "I have an old bicycle.",
-   "exampleTranslation": "Eu tenho uma bicicleta velha."
+   "term": "ring",
+   "translation": "anel",
+   "example": "Is that a ring?",
+   "exampleTranslation": "Isso é um anel?"
   },
   {
    "id": "en-w04-a9-v5",
-   "term": "camera",
-   "translation": "câmera",
-   "example": "I don't like this camera.",
-   "exampleTranslation": "Eu não gosto dessa câmera."
+   "term": "grandfather",
+   "translation": "avô",
+   "example": "How old is your grandfather?",
+   "exampleTranslation": "Quantos anos tem seu avô?"
   },
   {
    "id": "en-w04-a9-v6",
-   "term": "language",
-   "translation": "língua",
-   "example": "I don't know that language.",
-   "exampleTranslation": "Eu não conheço essa língua."
+   "term": "join",
+   "translation": "juntar-se a",
+   "example": "Please join me.",
+   "exampleTranslation": "Por favor, junte-se a mim."
   },
   {
    "id": "en-w04-a9-v7",
-   "term": "dad",
-   "translation": "papai",
-   "example": "I don't like your dad.",
-   "exampleTranslation": "Eu não gosto do seu pai."
+   "term": "lesson",
+   "translation": "lição",
+   "example": "Do you remember the second lesson?",
+   "exampleTranslation": "Você se lembra da segunda lição?"
   },
   {
    "id": "en-w04-a9-v8",
-   "term": "wonderful",
-   "translation": "maravilhoso",
-   "example": "This is a wonderful book.",
-   "exampleTranslation": "Este livro é maravilhoso."
+   "term": "chicken",
+   "translation": "frango",
+   "example": "The chicken eats a butterfly.",
+   "exampleTranslation": "A galinha está comendo uma borboleta."
   },
   {
    "id": "en-w04-a9-v9",
-   "term": "angry",
-   "translation": "bravo",
-   "example": "Your brother is very angry.",
-   "exampleTranslation": "Seu irmão está muito irritado."
+   "term": "face",
+   "translation": "rosto",
+   "example": "She has a funny face.",
+   "exampleTranslation": "Ela tem uma cara engraçada."
   },
   {
-   "id": "en-w04-a9-v10",
-   "term": "box",
-   "translation": "caixa",
-   "example": "What is in this box?",
-   "exampleTranslation": "O que há nesta caixa?"
+   "id": "en-w04-a9-x1",
+   "term": "twelve",
+   "translation": "doze",
+   "example": "Her friends come at twelve and they cook together.",
+   "exampleTranslation": "Os amigos dela chegam ao meio-dia e eles cozinham juntos."
   }
  ],
  "sources": [
-  "9500636",
-  "57889",
-  "250774",
-  "257299",
-  "61218",
-  "6995593",
-  "3804702",
-  "4666428",
-  "934261",
-  "57513"
+  "42363",
+  "70890",
+  "11475936",
+  "2213830",
+  "71000",
+  "4397585",
+  "6900727",
+  "11131776",
+  "310570"
  ]
 }

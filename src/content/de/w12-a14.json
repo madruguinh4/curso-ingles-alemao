@@ -1,0 +1,368 @@
+{
+ "id": "de-w12-a14",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "drücken",
+     "translation": "apertar"
+    },
+    {
+     "term": "schneiden",
+     "translation": "cortar"
+    },
+    {
+     "term": "backen",
+     "translation": "assar"
+    },
+    {
+     "term": "braten",
+     "translation": "fritar"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "drücken",
+     "translation": "apertar"
+    },
+    {
+     "term": "schneiden",
+     "translation": "cortar"
+    },
+    {
+     "term": "backen",
+     "translation": "assar"
+    },
+    {
+     "term": "braten",
+     "translation": "fritar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "riechen",
+     "translation": "cheirar"
+    },
+    {
+     "term": "anziehen",
+     "translation": "vestir"
+    },
+    {
+     "term": "ausziehen",
+     "translation": "tirar (roupa)"
+    },
+    {
+     "term": "duschen",
+     "translation": "tomar banho"
+    },
+    {
+     "term": "einschlafen",
+     "translation": "pegar no sono"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "riechen",
+     "translation": "cheirar"
+    },
+    {
+     "term": "anziehen",
+     "translation": "vestir"
+    },
+    {
+     "term": "ausziehen",
+     "translation": "tirar (roupa)"
+    },
+    {
+     "term": "duschen",
+     "translation": "tomar banho"
+    },
+    {
+     "term": "einschlafen",
+     "translation": "pegar no sono"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w12-a14-s1",
+   "explanation": "drücken = apertar",
+   "example": {
+    "text": "Sie müssen hier drücken.",
+    "translation": "O senhor tem que apertar aqui."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie müssen hier drücken.",
+   "rate": 0.95,
+   "options": [
+    "O senhor tem que apertar aqui.",
+    "Você pode cortar o pão?",
+    "Queremos assar um bolo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você pode cortar o pão?” se diz “Kannst du das Brot schneiden?”.",
+    "“Queremos assar um bolo.” se diz “Wir wollen einen Kuchen backen.”."
+   ]
+  },
+  {
+   "id": "de-w12-a14-s2",
+   "explanation": "schneiden = cortar",
+   "example": {
+    "text": "Kannst du das Brot schneiden?",
+    "translation": "Você pode cortar o pão?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode cortar o pão?”",
+   "tokens": [
+    "Kannst",
+    "du",
+    "das",
+    "Brot",
+    "schneiden"
+   ],
+   "answer": "Kannst du das Brot schneiden"
+  },
+  {
+   "id": "de-w12-a14-s3",
+   "explanation": "backen = assar",
+   "example": {
+    "text": "Wir wollen einen Kuchen backen.",
+    "translation": "Queremos assar um bolo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir wollen einen Kuchen ___. (Queremos assar um bolo.)",
+   "answers": [
+    "backen"
+   ]
+  },
+  {
+   "id": "de-w12-a14-s4",
+   "explanation": "braten = fritar",
+   "example": {
+    "text": "Ich will das Fleisch braten.",
+    "translation": "Quero fritar a carne."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich will das Fleisch braten.",
+   "rate": 0.95,
+   "options": [
+    "Quero fritar a carne.",
+    "Você sente o cheiro disso?",
+    "Você tem que vestir o casaco."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você sente o cheiro disso?” se diz “Kannst du das riechen?”.",
+    "“Você tem que vestir o casaco.” se diz “Du musst den Mantel anziehen.”."
+   ]
+  },
+  {
+   "id": "de-w12-a14-s5",
+   "explanation": "riechen = cheirar",
+   "example": {
+    "text": "Kannst du das riechen?",
+    "translation": "Você sente o cheiro disso?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você sente o cheiro disso?”",
+   "tokens": [
+    "Kannst",
+    "du",
+    "das",
+    "riechen"
+   ],
+   "answer": "Kannst du das riechen"
+  },
+  {
+   "id": "de-w12-a14-s6",
+   "explanation": "anziehen = vestir",
+   "example": {
+    "text": "Du musst den Mantel anziehen.",
+    "translation": "Você tem que vestir o casaco."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du musst den Mantel ___. (Você tem que vestir o casaco.)",
+   "answers": [
+    "anziehen"
+   ]
+  },
+  {
+   "id": "de-w12-a14-s7",
+   "explanation": "ausziehen = tirar (roupa)",
+   "example": {
+    "text": "Du kannst die Schuhe ausziehen.",
+    "translation": "Você pode tirar os sapatos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du kannst die Schuhe ausziehen.",
+   "rate": 0.95,
+   "options": [
+    "Ainda tenho que tomar banho.",
+    "Você pode tirar os sapatos.",
+    "Não consigo pegar no sono."
+   ],
+   "answer": 1,
+   "why": [
+    "“Ainda tenho que tomar banho.” se diz “Ich muss noch duschen.”.",
+    "",
+    "“Não consigo pegar no sono.” se diz “Ich kann nicht einschlafen.”."
+   ]
+  },
+  {
+   "id": "de-w12-a14-s8",
+   "explanation": "duschen = tomar banho",
+   "example": {
+    "text": "Ich muss noch duschen.",
+    "translation": "Ainda tenho que tomar banho."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ainda tenho que tomar banho.”",
+   "tokens": [
+    "Ich",
+    "muss",
+    "noch",
+    "duschen"
+   ],
+   "answer": "Ich muss noch duschen"
+  },
+  {
+   "id": "de-w12-a14-s9",
+   "explanation": "einschlafen = pegar no sono",
+   "example": {
+    "text": "Ich kann nicht einschlafen.",
+    "translation": "Não consigo pegar no sono."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich kann nicht ___. (Não consigo pegar no sono.)",
+   "answers": [
+    "einschlafen"
+   ]
+  },
+  {
+   "id": "de-w12-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sie müssen hier drücken.",
+   "answers": [
+    "Sie müssen hier drücken."
+   ],
+   "explanation": "O senhor tem que apertar aqui.",
+   "lang": "de",
+   "example": {
+    "text": "Sie müssen hier drücken.",
+    "translation": "O senhor tem que apertar aqui."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w12-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Sie müssen hier drücken.\nKannst du das Brot schneiden?\nWir wollen einen Kuchen backen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w12-a14-v1",
+   "term": "drücken",
+   "translation": "apertar",
+   "example": "Sie müssen hier drücken.",
+   "exampleTranslation": "O senhor tem que apertar aqui."
+  },
+  {
+   "id": "de-w12-a14-v2",
+   "term": "schneiden",
+   "translation": "cortar",
+   "example": "Kannst du das Brot schneiden?",
+   "exampleTranslation": "Você pode cortar o pão?"
+  },
+  {
+   "id": "de-w12-a14-v3",
+   "term": "backen",
+   "translation": "assar",
+   "example": "Wir wollen einen Kuchen backen.",
+   "exampleTranslation": "Queremos assar um bolo."
+  },
+  {
+   "id": "de-w12-a14-v4",
+   "term": "braten",
+   "translation": "fritar",
+   "example": "Ich will das Fleisch braten.",
+   "exampleTranslation": "Quero fritar a carne."
+  },
+  {
+   "id": "de-w12-a14-v5",
+   "term": "riechen",
+   "translation": "cheirar",
+   "example": "Kannst du das riechen?",
+   "exampleTranslation": "Você sente o cheiro disso?"
+  },
+  {
+   "id": "de-w12-a14-v6",
+   "term": "anziehen",
+   "translation": "vestir",
+   "example": "Du musst den Mantel anziehen.",
+   "exampleTranslation": "Você tem que vestir o casaco."
+  },
+  {
+   "id": "de-w12-a14-v7",
+   "term": "ausziehen",
+   "translation": "tirar (roupa)",
+   "example": "Du kannst die Schuhe ausziehen.",
+   "exampleTranslation": "Você pode tirar os sapatos."
+  },
+  {
+   "id": "de-w12-a14-v8",
+   "term": "duschen",
+   "translation": "tomar banho",
+   "example": "Ich muss noch duschen.",
+   "exampleTranslation": "Ainda tenho que tomar banho."
+  },
+  {
+   "id": "de-w12-a14-v9",
+   "term": "einschlafen",
+   "translation": "pegar no sono",
+   "example": "Ich kann nicht einschlafen.",
+   "exampleTranslation": "Não consigo pegar no sono."
+  }
+ ],
+ "sources": []
+}

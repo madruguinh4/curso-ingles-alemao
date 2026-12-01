@@ -17,12 +17,8 @@
      "translation": "esta, estes"
     },
     {
-     "term": "diesen",
-     "translation": "este (depois do verbo)"
-    },
-    {
-     "term": "gute",
-     "translation": "boa"
+     "term": "unsere",
+     "translation": "nossa, nossos"
     }
    ]
   },
@@ -41,12 +37,8 @@
      "translation": "esta, estes"
     },
     {
-     "term": "diesen",
-     "translation": "este (depois do verbo)"
-    },
-    {
-     "term": "gute",
-     "translation": "boa"
+     "term": "unsere",
+     "translation": "nossa, nossos"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,20 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "denke",
-     "translation": "(eu) penso"
+     "term": "selbst",
+     "translation": "mesmo, próprio"
     },
     {
-     "term": "deinen",
-     "translation": "seu (depois do verbo)"
+     "term": "gehört",
+     "translation": "pertence, ouvido"
     },
     {
-     "term": "getan",
-     "translation": "feito"
+     "term": "diesen",
+     "translation": "este (depois do verbo)"
     },
     {
-     "term": "fertig",
-     "translation": "pronto"
+     "term": "meinem",
+     "translation": "meu (depois de mit, in)"
     }
    ]
   },
@@ -79,20 +71,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "denke",
-     "translation": "(eu) penso"
+     "term": "selbst",
+     "translation": "mesmo, próprio"
     },
     {
-     "term": "deinen",
-     "translation": "seu (depois do verbo)"
+     "term": "gehört",
+     "translation": "pertence, ouvido"
     },
     {
-     "term": "getan",
-     "translation": "feito"
+     "term": "diesen",
+     "translation": "este (depois do verbo)"
     },
     {
-     "term": "fertig",
-     "translation": "pronto"
+     "term": "meinem",
+     "translation": "meu (depois de mit, in)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -101,12 +93,12 @@
    "type": "words",
    "items": [
     {
-     "term": "allein",
-     "translation": "sozinho"
+     "term": "gar",
+     "translation": "(gar nicht) de jeito nenhum"
     },
     {
-     "term": "siehst",
-     "translation": "(você) vê"
+     "term": "denke",
+     "translation": "(eu) penso"
     },
     {
      "term": "Familie",
@@ -125,12 +117,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "allein",
-     "translation": "sozinho"
+     "term": "gar",
+     "translation": "(gar nicht) de jeito nenhum"
     },
     {
-     "term": "siehst",
-     "translation": "(você) vê"
+     "term": "denke",
+     "translation": "(eu) penso"
     },
     {
      "term": "Familie",
@@ -157,13 +149,13 @@
    "options": [
     "Estes livros são muito velhos.",
     "Eu gosto dele.",
-    "Eu gosto deste cachorro."
+    "Ela é nossa filha."
    ],
    "answer": 1,
    "why": [
     "“Estes livros são muito velhos.” se diz “Diese Bücher sind sehr alt.”.",
     "",
-    "“Eu gosto deste cachorro.” se diz “Ich mag diesen Hund.”."
+    "“Ela é nossa filha.” se diz “Sie ist unsere Tochter.”."
    ]
   },
   {
@@ -187,6 +179,61 @@
   },
   {
    "id": "de-w03-a7-s3",
+   "explanation": "unsere = nossa, nossos",
+   "example": {
+    "text": "Sie ist unsere Tochter.",
+    "translation": "Ela é nossa filha."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie ist ___ Tochter. (Ela é nossa filha.)",
+   "answers": [
+    "unsere"
+   ]
+  },
+  {
+   "id": "de-w03-a7-s4",
+   "explanation": "selbst = mesmo, próprio",
+   "example": {
+    "text": "Versuchen Sie es selbst.",
+    "translation": "Tente o senhor mesmo!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Versuchen Sie es selbst.",
+   "rate": 0.8,
+   "options": [
+    "Esse livro é meu.",
+    "Eu gosto deste cachorro.",
+    "Tente o senhor mesmo!"
+   ],
+   "answer": 2,
+   "why": [
+    "“Esse livro é meu.” se diz “Das Buch gehört mir.”.",
+    "“Eu gosto deste cachorro.” se diz “Ich mag diesen Hund.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w03-a7-s5",
+   "explanation": "gehört = pertence, ouvido",
+   "example": {
+    "text": "Das Buch gehört mir.",
+    "translation": "Esse livro é meu."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esse livro é meu.”",
+   "tokens": [
+    "Das",
+    "Buch",
+    "gehört",
+    "mir"
+   ],
+   "answer": "Das Buch gehört mir"
+  },
+  {
+   "id": "de-w03-a7-s6",
    "explanation": "diesen = este (depois do verbo)",
    "example": {
     "text": "Ich mag diesen Hund.",
@@ -200,137 +247,59 @@
    ]
   },
   {
-   "id": "de-w03-a7-s4",
-   "explanation": "gute = boa",
-   "example": {
-    "text": "Wir sind gute Freunde.",
-    "translation": "Nós somos bons amigos."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Wir sind gute Freunde.",
-   "rate": 0.8,
-   "options": [
-    "Eu acho que Tom gosta de Mary.",
-    "Eu gosto do seu cachorro.",
-    "Nós somos bons amigos."
-   ],
-   "answer": 2,
-   "why": [
-    "“Eu acho que Tom gosta de Mary.” se diz “Ich denke, Tom mag Maria.”.",
-    "“Eu gosto do seu cachorro.” se diz “Ich mag deinen Hund.”.",
-    ""
-   ]
-  },
-  {
-   "id": "de-w03-a7-s5",
-   "explanation": "denke = (eu) penso",
-   "example": {
-    "text": "Ich denke, Tom mag Maria.",
-    "translation": "Eu acho que Tom gosta de Mary."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Eu acho que Tom gosta de Mary.”",
-   "tokens": [
-    "Ich",
-    "denke",
-    "Tom",
-    "mag",
-    "Maria"
-   ],
-   "answer": "Ich denke Tom mag Maria"
-  },
-  {
-   "id": "de-w03-a7-s6",
-   "explanation": "deinen = seu (depois do verbo)",
-   "example": {
-    "text": "Ich mag deinen Hund.",
-    "translation": "Eu gosto do seu cachorro."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich mag ___ Hund. (Eu gosto do seu cachorro.)",
-   "answers": [
-    "deinen"
-   ]
-  },
-  {
    "id": "de-w03-a7-s7",
-   "explanation": "getan = feito",
+   "explanation": "meinem = meu (depois de mit, in)",
    "example": {
-    "text": "Was haben Sie getan?",
-    "translation": "Que foi que você fez?"
+    "text": "Es gehört meinem Bruder.",
+    "translation": "Esse é de meu irmão."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Was haben Sie getan?",
+   "text": "Es gehört meinem Bruder.",
    "rate": 0.8,
    "options": [
-    "Eu não estou pronto.",
-    "Não gosto de ficar só.",
-    "Que foi que você fez?"
+    "Ele não vem quase nunca.",
+    "Eu acho que Tom gosta de Mary.",
+    "Esse é de meu irmão."
    ],
    "answer": 2,
    "why": [
-    "“Eu não estou pronto.” se diz “Ich bin nicht fertig.”.",
-    "“Não gosto de ficar só.” se diz “Ich bin nicht gern allein.”.",
+    "“Ele não vem quase nunca.” se diz “Er kommt fast gar nicht.”.",
+    "“Eu acho que Tom gosta de Mary.” se diz “Ich denke, Tom mag Maria.”.",
     ""
    ]
   },
   {
    "id": "de-w03-a7-s8",
-   "explanation": "fertig = pronto",
+   "explanation": "gar = (gar nicht) de jeito nenhum",
    "example": {
-    "text": "Ich bin nicht fertig.",
-    "translation": "Eu não estou pronto."
+    "text": "Er kommt fast gar nicht.",
+    "translation": "Ele não vem quase nunca."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu não estou pronto.”",
+   "prompt": "Monte: “Ele não vem quase nunca.”",
    "tokens": [
-    "Ich",
-    "bin",
-    "nicht",
-    "fertig"
+    "Er",
+    "kommt",
+    "fast",
+    "gar",
+    "nicht"
    ],
-   "answer": "Ich bin nicht fertig"
+   "answer": "Er kommt fast gar nicht"
   },
   {
    "id": "de-w03-a7-s9",
-   "explanation": "allein = sozinho",
+   "explanation": "denke = (eu) penso",
    "example": {
-    "text": "Ich bin nicht gern allein.",
-    "translation": "Não gosto de ficar só."
+    "text": "Ich denke, Tom mag Maria.",
+    "translation": "Eu acho que Tom gosta de Mary."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich bin nicht gern ___. (Não gosto de ficar só.)",
+   "prompt": "Ich ___, Tom mag Maria. (Eu acho que Tom gosta de Mary.)",
    "answers": [
-    "allein"
-   ]
-  },
-  {
-   "id": "de-w03-a7-s10",
-   "explanation": "siehst = (você) vê",
-   "example": {
-    "text": "Du siehst wie dein Vater aus.",
-    "translation": "Você se parece com o seu pai."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Du siehst wie dein Vater aus.",
-   "rate": 0.8,
-   "options": [
-    "Você se parece com o seu pai.",
-    "Eu gosto dele.",
-    "Estes livros são muito velhos."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu gosto dele.” se diz “Ich mag ihn.”.",
-    "“Estes livros são muito velhos.” se diz “Diese Bücher sind sehr alt.”."
+    "denke"
    ]
   },
   {
@@ -398,7 +367,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich mag ihn.\nDiese Bücher sind sehr alt.\nIch mag diesen Hund.",
+  "model": "Ich mag ihn.\nDiese Bücher sind sehr alt.\nSie ist unsere Tochter.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -422,59 +391,52 @@
   },
   {
    "id": "de-w03-a7-v3",
+   "term": "unsere",
+   "translation": "nossa, nossos",
+   "example": "Sie ist unsere Tochter.",
+   "exampleTranslation": "Ela é nossa filha."
+  },
+  {
+   "id": "de-w03-a7-v4",
+   "term": "selbst",
+   "translation": "mesmo, próprio",
+   "example": "Versuchen Sie es selbst.",
+   "exampleTranslation": "Tente o senhor mesmo!"
+  },
+  {
+   "id": "de-w03-a7-v5",
+   "term": "gehört",
+   "translation": "pertence, ouvido",
+   "example": "Das Buch gehört mir.",
+   "exampleTranslation": "Esse livro é meu."
+  },
+  {
+   "id": "de-w03-a7-v6",
    "term": "diesen",
    "translation": "este (depois do verbo)",
    "example": "Ich mag diesen Hund.",
    "exampleTranslation": "Eu gosto deste cachorro."
   },
   {
-   "id": "de-w03-a7-v4",
-   "term": "gute",
-   "translation": "boa",
-   "example": "Wir sind gute Freunde.",
-   "exampleTranslation": "Nós somos bons amigos."
+   "id": "de-w03-a7-v7",
+   "term": "meinem",
+   "translation": "meu (depois de mit, in)",
+   "example": "Es gehört meinem Bruder.",
+   "exampleTranslation": "Esse é de meu irmão."
   },
   {
-   "id": "de-w03-a7-v5",
+   "id": "de-w03-a7-v8",
+   "term": "gar",
+   "translation": "(gar nicht) de jeito nenhum",
+   "example": "Er kommt fast gar nicht.",
+   "exampleTranslation": "Ele não vem quase nunca."
+  },
+  {
+   "id": "de-w03-a7-v9",
    "term": "denke",
    "translation": "(eu) penso",
    "example": "Ich denke, Tom mag Maria.",
    "exampleTranslation": "Eu acho que Tom gosta de Mary."
-  },
-  {
-   "id": "de-w03-a7-v6",
-   "term": "deinen",
-   "translation": "seu (depois do verbo)",
-   "example": "Ich mag deinen Hund.",
-   "exampleTranslation": "Eu gosto do seu cachorro."
-  },
-  {
-   "id": "de-w03-a7-v7",
-   "term": "getan",
-   "translation": "feito",
-   "example": "Was haben Sie getan?",
-   "exampleTranslation": "Que foi que você fez?"
-  },
-  {
-   "id": "de-w03-a7-v8",
-   "term": "fertig",
-   "translation": "pronto",
-   "example": "Ich bin nicht fertig.",
-   "exampleTranslation": "Eu não estou pronto."
-  },
-  {
-   "id": "de-w03-a7-v9",
-   "term": "allein",
-   "translation": "sozinho",
-   "example": "Ich bin nicht gern allein.",
-   "exampleTranslation": "Não gosto de ficar só."
-  },
-  {
-   "id": "de-w03-a7-v10",
-   "term": "siehst",
-   "translation": "(você) vê",
-   "example": "Du siehst wie dein Vater aus.",
-   "exampleTranslation": "Você se parece com o seu pai."
   },
   {
    "id": "de-w03-a7-x1",
@@ -494,13 +456,12 @@
  "sources": [
   "907721",
   "1922924",
+  "11704345",
+  "1343605",
+  "450574",
   "427310",
-  "501273",
-  "6644501",
-  "1997785",
-  "1812879",
-  "7587331",
-  "3064227",
-  "1935274"
+  "338534",
+  "1606399",
+  "6644501"
  ]
 }

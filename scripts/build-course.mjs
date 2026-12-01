@@ -65,8 +65,8 @@ function variants(text, lang) {
   return [...all]
 }
 
-// Divide em frases; "3. März" não termina frase.
-const sentences = (s) => s.split(/(?<=[^\d][.!?]) +/)
+// Divide em frases; "3. März" e "Sra. Braun" não terminam frase.
+const sentences = (s) => s.split(/(?<=[^\d][.!?])(?<!\b(?:Sra|Sr|Ms|Mr|Dr)\.) +/)
 const tokens = (s) => s.replace(/[.?!]+$/, '').replace(/,/g, '').split(/\s+/)
 const others = (list, i) => [list[(i + 1) % list.length], list[(i + 2) % list.length]]
 // Posição da resposta certa: fixa por exercício, para não ser sempre a mesma.
@@ -156,7 +156,7 @@ const files = []
 const all = {}
 // Áudio mais rápido a cada nível.
 const rateOf = (n) => (n <= 8 ? 0.8 : n <= 14 ? 0.95 : 1.05)
-const escapeGap = (w) => new RegExp(`(?<![\\p{L}'])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}'])`, 'u')
+const escapeGap = (w) => new RegExp(`(?<![\\p{L}'])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}'])`, 'iu')
 for (const lang of ['en', 'de']) {
   const units = parse(lang)
   const meta = []
@@ -268,14 +268,16 @@ for (const lang of ['en', 'de']) {
     // Aulas extras: vocabulário com frases reais, leitura (A1) e conversa.
     const weekId = `${lang}-w${String(u.number).padStart(2, '0')}`
     const pack = (packs[u.number - 1] ?? []).filter((w) => !known.has(w.term.toLowerCase()) || true)
-    const m = more.get(u.number) ?? {}
+    const m = more.get(u.number) ?? { readings: [], chats: [] }
     // Até 10 palavras por aula; a leitura vai na primeira e a conversa na segunda.
     const count = Math.max(1, Math.ceil(pack.length / 10))
-    const extrasOf = [m.reading && { reading: m.reading, question: m.question }, m.chat && { chat: m.chat }]
-    if (count === 1 && (m.reading || m.chat)) extrasOf[0] = { ...extrasOf[0], ...extrasOf[1] }
-    Array.from({ length: count }, (_, i) => [pack.slice(Math.floor((i * pack.length) / count), Math.floor(((i + 1) * pack.length) / count)), extrasOf[i]]).forEach(([words, extra], i) => {
+    // Textos e conversas, um por aula; se faltar aula, a última leva uma leitura e uma conversa, e o resto ganha aula própria.
+    const queue = [...m.readings.map((r) => ({ ...r })), ...m.chats.map((chat) => ({ chat }))]
+    const extrasOf = queue.slice(0, count)
+    for (const x of queue.slice(count)) { const spot = extrasOf.find((e) => (x.chat ? !e.chat : !e.reading)); if (spot) Object.assign(spot, x); else extrasOf.push(x) }
+    Array.from({ length: Math.max(count, extrasOf.length) }, (_, i) => [pack.slice(Math.floor((i * pack.length) / count), Math.floor(((i + 1) * pack.length) / count)), extrasOf[i]]).forEach(([words, extra], i) => {
       if (words.length < 4 && !extra) return
-      words.forEach((w) => known.add(w.term.toLowerCase()))
+      words.forEach((w) => forms(w.term).length === 1 && known.add(w.term.toLowerCase()))
       const needed = extra ? [...(extra.reading ? [extra.reading.title, ...extra.reading.sentences.map((s) => s.text)] : []), ...(extra.chat ? [extra.chat.line.text, ...extra.chat.options.flatMap((o) => [o.ok ? o.text : '', o.reply.text])] : [])].flatMap(forms) : []
       const spots = extra ? [...(extra.reading?.sentences ?? []), ...(extra.chat ? [extra.chat.line, ...extra.chat.options, ...extra.chat.options.map((o) => o.reply)] : [])].map((x) => x.text) : []
       const newForms = []
@@ -285,8 +287,8 @@ for (const lang of ['en', 'de']) {
         known.add(f)
         newForms.push({ term: written(f, spots), translation: gloss.get(f) })
       }
-      const x = extraLesson({ id: `${weekId}-a${7 + i}`, weekId, lang, words, more: extra, title: i === 0 ? 'Mais palavras, frases reais' : extra?.chat ? 'Mais palavras e conversa' : `Mais palavras, frases reais ${i + 1}`, tools: { choice, groups, tokens, forms, escapeGap }, rate: rateOf(u.number), newForms })
-      taught.push(words.map((w) => ({ term: w.term, translation: w.translation })))
+      const x = extraLesson({ id: `${weekId}-a${7 + i}`, weekId, lang, words, more: extra, title: words.length < 4 ? (extra?.reading ? `Leitura: ${extra.reading.title}` : 'Conversa') : i === 0 ? 'Mais palavras, frases reais' : extra?.chat ? 'Mais palavras e conversa' : `Mais palavras, frases reais ${i + 1}`, tools: { choice, groups, tokens, forms, escapeGap }, rate: rateOf(u.number), newForms, older: (taught.filter((t) => t.length).at(-1) ?? []).slice(0, 4) })
+      taught.push(words.filter((w) => forms(w.term).length === 1).map((w) => ({ term: w.article ? `${w.article} ${w.term}` : w.term, translation: w.translation })))
       files.push([`src/content/${lang}/${x.id.slice(3)}.json`, JSON.stringify(x, null, 1) + '\n'])
     })
   }

@@ -1,0 +1,385 @@
+{
+ "id": "en-w13-a11",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "harbor",
+     "translation": "porto"
+    },
+    {
+     "term": "desert",
+     "translation": "deserto"
+    },
+    {
+     "term": "jungle",
+     "translation": "selva"
+    },
+    {
+     "term": "field",
+     "translation": "campo"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "harbor",
+     "translation": "porto"
+    },
+    {
+     "term": "desert",
+     "translation": "deserto"
+    },
+    {
+     "term": "jungle",
+     "translation": "selva"
+    },
+    {
+     "term": "field",
+     "translation": "campo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "mud",
+     "translation": "lama"
+    },
+    {
+     "term": "sand",
+     "translation": "areia"
+    },
+    {
+     "term": "leaf",
+     "translation": "folha"
+    },
+    {
+     "term": "root",
+     "translation": "raiz"
+    },
+    {
+     "term": "seed",
+     "translation": "semente"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "mud",
+     "translation": "lama"
+    },
+    {
+     "term": "sand",
+     "translation": "areia"
+    },
+    {
+     "term": "leaf",
+     "translation": "folha"
+    },
+    {
+     "term": "root",
+     "translation": "raiz"
+    },
+    {
+     "term": "seed",
+     "translation": "semente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w13-a11-s1",
+   "explanation": "harbor = porto",
+   "example": {
+    "text": "The ship is now in the harbor.",
+    "translation": "O navio está agora no porto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "The ship is now in the harbor.",
+   "rate": 0.95,
+   "options": [
+    "O navio está agora no porto.",
+    "Você mora no deserto?",
+    "O leão é o rei da selva."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você mora no deserto?” se diz “Do you live in the desert?”.",
+    "“O leão é o rei da selva.” se diz “The lion is the king of the jungle.”."
+   ]
+  },
+  {
+   "id": "en-w13-a11-s2",
+   "explanation": "desert = deserto",
+   "example": {
+    "text": "Do you live in the desert?",
+    "translation": "Você mora no deserto?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você mora no deserto?”",
+   "tokens": [
+    "Do",
+    "you",
+    "live",
+    "in",
+    "the",
+    "desert"
+   ],
+   "answer": "Do you live in the desert"
+  },
+  {
+   "id": "en-w13-a11-s3",
+   "explanation": "jungle = selva",
+   "example": {
+    "text": "The lion is the king of the jungle.",
+    "translation": "O leão é o rei da selva."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The lion is the king of the ___. (O leão é o rei da selva.)",
+   "answers": [
+    "jungle"
+   ]
+  },
+  {
+   "id": "en-w13-a11-s4",
+   "explanation": "field = campo",
+   "example": {
+    "text": "We go to the field.",
+    "translation": "Nós vamos para o campo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We go to the field.",
+   "rate": 0.95,
+   "options": [
+    "Nós vamos para o campo.",
+    "A gente gosta de brincar na lama.",
+    "Vamos deitar na areia."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A gente gosta de brincar na lama.” se diz “We like to play in the mud.”.",
+    "“Vamos deitar na areia.” se diz “Let's lie on the sand.”."
+   ]
+  },
+  {
+   "id": "en-w13-a11-s5",
+   "explanation": "mud = lama",
+   "example": {
+    "text": "We like to play in the mud.",
+    "translation": "A gente gosta de brincar na lama."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A gente gosta de brincar na lama.”",
+   "tokens": [
+    "We",
+    "like",
+    "to",
+    "play",
+    "in",
+    "the",
+    "mud"
+   ],
+   "answer": "We like to play in the mud"
+  },
+  {
+   "id": "en-w13-a11-s6",
+   "explanation": "sand = areia",
+   "example": {
+    "text": "Let's lie on the sand.",
+    "translation": "Vamos deitar na areia."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Let's lie on the ___. (Vamos deitar na areia.)",
+   "answers": [
+    "sand"
+   ]
+  },
+  {
+   "id": "en-w13-a11-s7",
+   "explanation": "leaf = folha",
+   "example": {
+    "text": "This leaf looks like a star.",
+    "translation": "Esta folha se parece com uma estrela."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This leaf looks like a star.",
+   "rate": 0.95,
+   "options": [
+    "A raiz quadrada de nove é três.",
+    "Esta folha se parece com uma estrela.",
+    "Quantas maçãs pode produzir uma semente de maçã?"
+   ],
+   "answer": 1,
+   "why": [
+    "“A raiz quadrada de nove é três.” se diz “The square root of nine is three.”.",
+    "",
+    "“Quantas maçãs pode produzir uma semente de maçã?” se diz “How many apples can an apple seed produce?”."
+   ]
+  },
+  {
+   "id": "en-w13-a11-s8",
+   "explanation": "root = raiz",
+   "example": {
+    "text": "The square root of nine is three.",
+    "translation": "A raiz quadrada de nove é três."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A raiz quadrada de nove é três.”",
+   "tokens": [
+    "The",
+    "square",
+    "root",
+    "of",
+    "nine",
+    "is",
+    "three"
+   ],
+   "answer": "The square root of nine is three"
+  },
+  {
+   "id": "en-w13-a11-s9",
+   "explanation": "seed = semente",
+   "example": {
+    "text": "How many apples can an apple seed produce?",
+    "translation": "Quantas maçãs pode produzir uma semente de maçã?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How many apples can an apple ___ produce? (Quantas maçãs pode produzir uma semente de maçã?)",
+   "answers": [
+    "seed"
+   ]
+  },
+  {
+   "id": "en-w13-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "The ship is now in the harbor.",
+   "answers": [
+    "The ship is now in the harbor."
+   ],
+   "explanation": "O navio está agora no porto.",
+   "lang": "en",
+   "example": {
+    "text": "The ship is now in the harbor.",
+    "translation": "O navio está agora no porto."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w13-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "The ship is now in the harbor.\nDo you live in the desert?\nThe lion is the king of the jungle.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w13-a11-v1",
+   "term": "harbor",
+   "translation": "porto",
+   "example": "The ship is now in the harbor.",
+   "exampleTranslation": "O navio está agora no porto."
+  },
+  {
+   "id": "en-w13-a11-v2",
+   "term": "desert",
+   "translation": "deserto",
+   "example": "Do you live in the desert?",
+   "exampleTranslation": "Você mora no deserto?"
+  },
+  {
+   "id": "en-w13-a11-v3",
+   "term": "jungle",
+   "translation": "selva",
+   "example": "The lion is the king of the jungle.",
+   "exampleTranslation": "O leão é o rei da selva."
+  },
+  {
+   "id": "en-w13-a11-v4",
+   "term": "field",
+   "translation": "campo",
+   "example": "We go to the field.",
+   "exampleTranslation": "Nós vamos para o campo."
+  },
+  {
+   "id": "en-w13-a11-v5",
+   "term": "mud",
+   "translation": "lama",
+   "example": "We like to play in the mud.",
+   "exampleTranslation": "A gente gosta de brincar na lama."
+  },
+  {
+   "id": "en-w13-a11-v6",
+   "term": "sand",
+   "translation": "areia",
+   "example": "Let's lie on the sand.",
+   "exampleTranslation": "Vamos deitar na areia."
+  },
+  {
+   "id": "en-w13-a11-v7",
+   "term": "leaf",
+   "translation": "folha",
+   "example": "This leaf looks like a star.",
+   "exampleTranslation": "Esta folha se parece com uma estrela."
+  },
+  {
+   "id": "en-w13-a11-v8",
+   "term": "root",
+   "translation": "raiz",
+   "example": "The square root of nine is three.",
+   "exampleTranslation": "A raiz quadrada de nove é três."
+  },
+  {
+   "id": "en-w13-a11-v9",
+   "term": "seed",
+   "translation": "semente",
+   "example": "How many apples can an apple seed produce?",
+   "exampleTranslation": "Quantas maçãs pode produzir uma semente de maçã?"
+  }
+ ],
+ "sources": [
+  "45683",
+  "2191541",
+  "29846",
+  "8220358",
+  "4505034",
+  "2985591",
+  "10292503",
+  "11562732",
+  "9060062"
+ ]
+}

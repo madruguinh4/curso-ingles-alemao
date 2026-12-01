@@ -1,0 +1,370 @@
+{
+ "id": "de-w13-a11",
+ "weekId": "de-w13",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "kaum",
+     "translation": "quase não"
+    },
+    {
+     "term": "besonders",
+     "translation": "especialmente"
+    },
+    {
+     "term": "wenigstens",
+     "translation": "pelo menos"
+    },
+    {
+     "term": "übrigens",
+     "translation": "a propósito"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "kaum",
+     "translation": "quase não"
+    },
+    {
+     "term": "besonders",
+     "translation": "especialmente"
+    },
+    {
+     "term": "wenigstens",
+     "translation": "pelo menos"
+    },
+    {
+     "term": "übrigens",
+     "translation": "a propósito"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "schließlich",
+     "translation": "por fim"
+    },
+    {
+     "term": "anstatt",
+     "translation": "em vez de"
+    },
+    {
+     "term": "außerdem",
+     "translation": "além disso"
+    },
+    {
+     "term": "inzwischen",
+     "translation": "enquanto isso"
+    },
+    {
+     "term": "doppelt",
+     "translation": "em dobro"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "schließlich",
+     "translation": "por fim"
+    },
+    {
+     "term": "anstatt",
+     "translation": "em vez de"
+    },
+    {
+     "term": "außerdem",
+     "translation": "além disso"
+    },
+    {
+     "term": "inzwischen",
+     "translation": "enquanto isso"
+    },
+    {
+     "term": "doppelt",
+     "translation": "em dobro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w13-a11-s1",
+   "explanation": "kaum = quase não",
+   "example": {
+    "text": "Ich habe kaum Zeit.",
+    "translation": "Quase não tenho tempo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich habe kaum Zeit.",
+   "rate": 0.95,
+   "options": [
+    "A comida está especialmente boa.",
+    "Pelo menos você tem tempo.",
+    "Quase não tenho tempo."
+   ],
+   "answer": 2,
+   "why": [
+    "“A comida está especialmente boa.” se diz “Das Essen ist besonders gut.”.",
+    "“Pelo menos você tem tempo.” se diz “Du hast wenigstens Zeit.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w13-a11-s2",
+   "explanation": "besonders = especialmente",
+   "example": {
+    "text": "Das Essen ist besonders gut.",
+    "translation": "A comida está especialmente boa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A comida está especialmente boa.”",
+   "tokens": [
+    "Das",
+    "Essen",
+    "ist",
+    "besonders",
+    "gut"
+   ],
+   "answer": "Das Essen ist besonders gut"
+  },
+  {
+   "id": "de-w13-a11-s3",
+   "explanation": "wenigstens = pelo menos",
+   "example": {
+    "text": "Du hast wenigstens Zeit.",
+    "translation": "Pelo menos você tem tempo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du hast ___ Zeit. (Pelo menos você tem tempo.)",
+   "answers": [
+    "wenigstens"
+   ]
+  },
+  {
+   "id": "de-w13-a11-s4",
+   "explanation": "übrigens = a propósito",
+   "example": {
+    "text": "Übrigens, ich habe morgen Geburtstag.",
+    "translation": "A propósito, amanhã é meu aniversário."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Übrigens, ich habe morgen Geburtstag.",
+   "rate": 0.95,
+   "options": [
+    "Por fim fomos para casa.",
+    "Tomo chá em vez de café.",
+    "A propósito, amanhã é meu aniversário."
+   ],
+   "answer": 2,
+   "why": [
+    "“Por fim fomos para casa.” se diz “Schließlich sind wir nach Hause gefahren.”.",
+    "“Tomo chá em vez de café.” se diz “Ich trinke Tee anstatt Kaffee.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w13-a11-s5",
+   "explanation": "schließlich = por fim",
+   "example": {
+    "text": "Schließlich sind wir nach Hause gefahren.",
+    "translation": "Por fim fomos para casa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Por fim fomos para casa.”",
+   "tokens": [
+    "Schließlich",
+    "sind",
+    "wir",
+    "nach",
+    "Hause",
+    "gefahren"
+   ],
+   "answer": "Schließlich sind wir nach Hause gefahren"
+  },
+  {
+   "id": "de-w13-a11-s6",
+   "explanation": "anstatt = em vez de",
+   "example": {
+    "text": "Ich trinke Tee anstatt Kaffee.",
+    "translation": "Tomo chá em vez de café."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich trinke Tee ___ Kaffee. (Tomo chá em vez de café.)",
+   "answers": [
+    "anstatt"
+   ]
+  },
+  {
+   "id": "de-w13-a11-s7",
+   "explanation": "außerdem = além disso",
+   "example": {
+    "text": "Es ist spät, außerdem bin ich müde.",
+    "translation": "É tarde, além disso estou cansado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Es ist spät, außerdem bin ich müde.",
+   "rate": 0.95,
+   "options": [
+    "É tarde, além disso estou cansado.",
+    "Enquanto isso posso cozinhar.",
+    "Custa o dobro."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Enquanto isso posso cozinhar.” se diz “Inzwischen kann ich kochen.”.",
+    "“Custa o dobro.” se diz “Das kostet doppelt so viel.”."
+   ]
+  },
+  {
+   "id": "de-w13-a11-s8",
+   "explanation": "inzwischen = enquanto isso",
+   "example": {
+    "text": "Inzwischen kann ich kochen.",
+    "translation": "Enquanto isso posso cozinhar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Enquanto isso posso cozinhar.”",
+   "tokens": [
+    "Inzwischen",
+    "kann",
+    "ich",
+    "kochen"
+   ],
+   "answer": "Inzwischen kann ich kochen"
+  },
+  {
+   "id": "de-w13-a11-s9",
+   "explanation": "doppelt = em dobro",
+   "example": {
+    "text": "Das kostet doppelt so viel.",
+    "translation": "Custa o dobro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das kostet ___ so viel. (Custa o dobro.)",
+   "answers": [
+    "doppelt"
+   ]
+  },
+  {
+   "id": "de-w13-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich habe kaum Zeit.",
+   "answers": [
+    "Ich habe kaum Zeit."
+   ],
+   "explanation": "Quase não tenho tempo.",
+   "lang": "de",
+   "example": {
+    "text": "Ich habe kaum Zeit.",
+    "translation": "Quase não tenho tempo."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w13-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich habe kaum Zeit.\nDas Essen ist besonders gut.\nDu hast wenigstens Zeit.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w13-a11-v1",
+   "term": "kaum",
+   "translation": "quase não",
+   "example": "Ich habe kaum Zeit.",
+   "exampleTranslation": "Quase não tenho tempo."
+  },
+  {
+   "id": "de-w13-a11-v2",
+   "term": "besonders",
+   "translation": "especialmente",
+   "example": "Das Essen ist besonders gut.",
+   "exampleTranslation": "A comida está especialmente boa."
+  },
+  {
+   "id": "de-w13-a11-v3",
+   "term": "wenigstens",
+   "translation": "pelo menos",
+   "example": "Du hast wenigstens Zeit.",
+   "exampleTranslation": "Pelo menos você tem tempo."
+  },
+  {
+   "id": "de-w13-a11-v4",
+   "term": "übrigens",
+   "translation": "a propósito",
+   "example": "Übrigens, ich habe morgen Geburtstag.",
+   "exampleTranslation": "A propósito, amanhã é meu aniversário."
+  },
+  {
+   "id": "de-w13-a11-v5",
+   "term": "schließlich",
+   "translation": "por fim",
+   "example": "Schließlich sind wir nach Hause gefahren.",
+   "exampleTranslation": "Por fim fomos para casa."
+  },
+  {
+   "id": "de-w13-a11-v6",
+   "term": "anstatt",
+   "translation": "em vez de",
+   "example": "Ich trinke Tee anstatt Kaffee.",
+   "exampleTranslation": "Tomo chá em vez de café."
+  },
+  {
+   "id": "de-w13-a11-v7",
+   "term": "außerdem",
+   "translation": "além disso",
+   "example": "Es ist spät, außerdem bin ich müde.",
+   "exampleTranslation": "É tarde, além disso estou cansado."
+  },
+  {
+   "id": "de-w13-a11-v8",
+   "term": "inzwischen",
+   "translation": "enquanto isso",
+   "example": "Inzwischen kann ich kochen.",
+   "exampleTranslation": "Enquanto isso posso cozinhar."
+  },
+  {
+   "id": "de-w13-a11-v9",
+   "term": "doppelt",
+   "translation": "em dobro",
+   "example": "Das kostet doppelt so viel.",
+   "exampleTranslation": "Custa o dobro."
+  }
+ ],
+ "sources": []
+}

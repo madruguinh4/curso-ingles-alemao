@@ -9,20 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "Tschüss",
-     "translation": "tchau"
+     "term": "schuldig",
+     "translation": "culpado"
     },
     {
-     "term": "nächstes",
-     "translation": "próximo"
+     "term": "verdienen",
+     "translation": "ganhar (dinheiro)"
     },
     {
-     "term": "waschen",
-     "translation": "lavar"
+     "term": "Test",
+     "translation": "teste"
     },
     {
-     "term": "Vögel",
-     "translation": "pássaros"
+     "term": "blieb",
+     "translation": "ficou"
     }
    ]
   },
@@ -33,20 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Tschüss",
-     "translation": "tchau"
+     "term": "schuldig",
+     "translation": "culpado"
     },
     {
-     "term": "nächstes",
-     "translation": "próximo"
+     "term": "verdienen",
+     "translation": "ganhar (dinheiro)"
     },
     {
-     "term": "waschen",
-     "translation": "lavar"
+     "term": "Test",
+     "translation": "teste"
     },
     {
-     "term": "Vögel",
-     "translation": "pássaros"
+     "term": "blieb",
+     "translation": "ficou"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,24 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "hundert",
-     "translation": "cem"
+     "term": "Kleidung",
+     "translation": "roupa"
     },
     {
-     "term": "hell",
-     "translation": "claro"
+     "term": "waschen",
+     "translation": "lavar"
     },
     {
-     "term": "Blume",
-     "translation": "flor"
+     "term": "der Schnee",
+     "translation": "neve"
     },
     {
-     "term": "November",
-     "translation": "novembro"
-    },
-    {
-     "term": "denken",
-     "translation": "pensar"
+     "term": "Juli",
+     "translation": "julho"
     }
    ]
   },
@@ -83,73 +79,172 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "hundert",
-     "translation": "cem"
+     "term": "Kleidung",
+     "translation": "roupa"
     },
     {
-     "term": "hell",
-     "translation": "claro"
+     "term": "waschen",
+     "translation": "lavar"
     },
     {
-     "term": "Blume",
-     "translation": "flor"
+     "term": "der Schnee",
+     "translation": "neve"
     },
     {
-     "term": "November",
-     "translation": "novembro"
+     "term": "Juli",
+     "translation": "julho"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "höflich",
+     "translation": "educado"
     },
     {
-     "term": "denken",
-     "translation": "pensar"
+     "term": "seinem",
+     "translation": "dele, seu"
+    },
+    {
+     "term": "gefällt",
+     "translation": "agrada"
+    },
+    {
+     "term": "sagen",
+     "translation": "dizer"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "höflich",
+     "translation": "educado"
+    },
+    {
+     "term": "seinem",
+     "translation": "dele, seu"
+    },
+    {
+     "term": "gefällt",
+     "translation": "agrada"
+    },
+    {
+     "term": "sagen",
+     "translation": "dizer"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w11-a9-s1",
-   "explanation": "Tschüss = tchau",
+   "explanation": "schuldig = culpado",
    "example": {
-    "text": "Tschüss, bis morgen!",
-    "translation": "Tchau, até amanhã!"
+    "text": "Ich glaube, dass er nicht schuldig ist.",
+    "translation": "Para mim, ele é inocente."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Tschüss, bis morgen!",
+   "text": "Ich glaube, dass er nicht schuldig ist.",
    "rate": 0.95,
    "options": [
-    "O que você vai fazer ano que vem?",
-    "Eu vou lavar meu carro.",
-    "Tchau, até amanhã!"
+    "Quer ganhar muito dinheiro?",
+    "Acho que a prova vai ser fácil.",
+    "Para mim, ele é inocente."
    ],
    "answer": 2,
    "why": [
-    "“O que você vai fazer ano que vem?” se diz “Was wirst du nächstes Jahr machen?”.",
-    "“Eu vou lavar meu carro.” se diz “Ich werde mein Auto waschen.”.",
+    "“Quer ganhar muito dinheiro?” se diz “Wollen Sie viel Geld verdienen?”.",
+    "“Acho que a prova vai ser fácil.” se diz “Ich glaube, der Test wird einfach sein.”.",
     ""
    ]
   },
   {
    "id": "de-w11-a9-s2",
-   "explanation": "nächstes = próximo",
+   "explanation": "verdienen = ganhar (dinheiro)",
    "example": {
-    "text": "Was wirst du nächstes Jahr machen?",
-    "translation": "O que você vai fazer ano que vem?"
+    "text": "Wollen Sie viel Geld verdienen?",
+    "translation": "Quer ganhar muito dinheiro?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O que você vai fazer ano que vem?”",
+   "prompt": "Monte: “Quer ganhar muito dinheiro?”",
    "tokens": [
-    "Was",
-    "wirst",
-    "du",
-    "nächstes",
-    "Jahr",
-    "machen"
+    "Wollen",
+    "Sie",
+    "viel",
+    "Geld",
+    "verdienen"
    ],
-   "answer": "Was wirst du nächstes Jahr machen"
+   "answer": "Wollen Sie viel Geld verdienen"
   },
   {
    "id": "de-w11-a9-s3",
+   "explanation": "Test = teste",
+   "example": {
+    "text": "Ich glaube, der Test wird einfach sein.",
+    "translation": "Acho que a prova vai ser fácil."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich glaube, der ___ wird einfach sein. (Acho que a prova vai ser fácil.)",
+   "answers": [
+    "Test"
+   ]
+  },
+  {
+   "id": "de-w11-a9-s4",
+   "explanation": "blieb = ficou",
+   "example": {
+    "text": "Sie blieb immer an meiner Seite.",
+    "translation": "Ela sempre ficava ao meu lado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie blieb immer an meiner Seite.",
+   "rate": 0.95,
+   "options": [
+    "Ela sempre ficava ao meu lado.",
+    "Maria gasta bastante dinheiro em roupas.",
+    "Eu vou lavar meu carro."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Maria gasta bastante dinheiro em roupas.” se diz “Maria gibt viel Geld für Kleidung aus.”.",
+    "“Eu vou lavar meu carro.” se diz “Ich werde mein Auto waschen.”."
+   ]
+  },
+  {
+   "id": "de-w11-a9-s5",
+   "explanation": "Kleidung = roupa",
+   "example": {
+    "text": "Maria gibt viel Geld für Kleidung aus.",
+    "translation": "Maria gasta bastante dinheiro em roupas."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Maria gasta bastante dinheiro em roupas.”",
+   "tokens": [
+    "Maria",
+    "gibt",
+    "viel",
+    "Geld",
+    "für",
+    "Kleidung",
+    "aus"
+   ],
+   "answer": "Maria gibt viel Geld für Kleidung aus"
+  },
+  {
+   "id": "de-w11-a9-s6",
    "explanation": "waschen = lavar",
    "example": {
     "text": "Ich werde mein Auto waschen.",
@@ -163,133 +258,118 @@
    ]
   },
   {
-   "id": "de-w11-a9-s4",
-   "explanation": "Vögel = pássaros",
-   "example": {
-    "text": "Vögel trinken Wasser.",
-    "translation": "Os pássaros bebem água."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Vögel trinken Wasser.",
-   "rate": 0.95,
-   "options": [
-    "Os pássaros bebem água.",
-    "Pretendo viver até os cem anos.",
-    "Logo amanhecerá."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Pretendo viver até os cem anos.” se diz “Ich habe vor, hundert Jahre alt zu werden.”.",
-    "“Logo amanhecerá.” se diz “Es wird bald hell werden.”."
-   ]
-  },
-  {
-   "id": "de-w11-a9-s5",
-   "explanation": "hundert = cem",
-   "example": {
-    "text": "Ich habe vor, hundert Jahre alt zu werden.",
-    "translation": "Pretendo viver até os cem anos."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Pretendo viver até os cem anos.”",
-   "tokens": [
-    "Ich",
-    "habe",
-    "vor",
-    "hundert",
-    "Jahre",
-    "alt",
-    "zu",
-    "werden"
-   ],
-   "answer": "Ich habe vor hundert Jahre alt zu werden"
-  },
-  {
-   "id": "de-w11-a9-s6",
-   "explanation": "hell = claro",
-   "example": {
-    "text": "Es wird bald hell werden.",
-    "translation": "Logo amanhecerá."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Es wird bald ___ werden. (Logo amanhecerá.)",
-   "answers": [
-    "hell"
-   ]
-  },
-  {
    "id": "de-w11-a9-s7",
-   "explanation": "Blume = flor",
+   "explanation": "Schnee = neve",
    "example": {
-    "text": "Weißt du, wie diese Blume heißt?",
-    "translation": "Sabe o nome desta flor?"
+    "text": "Der Schnee ist weiß.",
+    "translation": "A neve é branca."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Weißt du, wie diese Blume heißt?",
+   "text": "Der Schnee ist weiß.",
    "rate": 0.95,
    "options": [
-    "Sabe o nome desta flor?",
-    "Em novembro eu irei me casar.",
-    "Eu vou lembrar de suas palavras."
+    "A neve é branca.",
+    "O meu aniversário é em julho.",
+    "O vendedor é muito educado."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Em novembro eu irei me casar.” se diz “Im November werde ich heiraten.”.",
-    "“Eu vou lembrar de suas palavras.” se diz “Ich werde an deine Worte denken.”."
+    "“O meu aniversário é em julho.” se diz “Mein Geburtstag ist im Juli.”.",
+    "“O vendedor é muito educado.” se diz “Der Verkäufer ist sehr höflich.”."
    ]
   },
   {
    "id": "de-w11-a9-s8",
-   "explanation": "November = novembro",
+   "explanation": "Juli = julho",
    "example": {
-    "text": "Im November werde ich heiraten.",
-    "translation": "Em novembro eu irei me casar."
+    "text": "Mein Geburtstag ist im Juli.",
+    "translation": "O meu aniversário é em julho."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Em novembro eu irei me casar.”",
+   "prompt": "Monte: “O meu aniversário é em julho.”",
    "tokens": [
-    "Im",
-    "November",
-    "werde",
-    "ich",
-    "heiraten"
+    "Mein",
+    "Geburtstag",
+    "ist",
+    "im",
+    "Juli"
    ],
-   "answer": "Im November werde ich heiraten"
+   "answer": "Mein Geburtstag ist im Juli"
   },
   {
    "id": "de-w11-a9-s9",
-   "explanation": "denken = pensar",
+   "explanation": "höflich = educado",
    "example": {
-    "text": "Ich werde an deine Worte denken.",
-    "translation": "Eu vou lembrar de suas palavras."
+    "text": "Der Verkäufer ist sehr höflich.",
+    "translation": "O vendedor é muito educado."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich werde an deine Worte ___. (Eu vou lembrar de suas palavras.)",
+   "prompt": "Der Verkäufer ist sehr ___. (O vendedor é muito educado.)",
    "answers": [
-    "denken"
+    "höflich"
    ]
   },
   {
    "id": "de-w11-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Tschüss, bis morgen!",
+   "text": "Ich glaube, dass er nicht schuldig ist.",
    "answers": [
-    "Tschüss, bis morgen!"
+    "Ich glaube, dass er nicht schuldig ist."
    ],
-   "explanation": "Tchau, até amanhã!",
+   "explanation": "Para mim, ele é inocente.",
    "lang": "de",
    "example": {
-    "text": "Tschüss, bis morgen!",
-    "translation": "Tchau, até amanhã!"
+    "text": "Ich glaube, dass er nicht schuldig ist.",
+    "translation": "Para mim, ele é inocente."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Der Geburtstag",
+   "sentences": [
+    {
+     "text": "Am Samstag hat mein Vater Geburtstag.",
+     "translation": "No sábado é aniversário do meu pai."
+    },
+    {
+     "text": "Wir essen in seinem Restaurant.",
+     "translation": "Vamos comer no restaurante dele."
+    },
+    {
+     "text": "Wenn ihm das Geschenk gefällt, wird er sehr glücklich sein.",
+     "translation": "Se ele gostar do presente, vai ficar muito feliz."
+    },
+    {
+     "text": "Ich werde ihm nichts sagen!",
+     "translation": "Não vou contar nada a ele!"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde vão comer?",
+   "options": [
+    "No restaurante dele",
+    "Em casa",
+    "No cinema"
+   ],
+   "answer": 0,
+   "explanation": "No restaurante dele.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Wir essen in seinem Restaurant.",
+    "translation": "Vamos comer no restaurante dele."
    }
   }
  ],
@@ -298,7 +378,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Tschüss, bis morgen!\nWas wirst du nächstes Jahr machen?\nIch werde mein Auto waschen.",
+  "model": "Ich glaube, dass er nicht schuldig ist.\nWollen Sie viel Geld verdienen?\nIch glaube, der Test wird einfach sein.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -308,77 +388,96 @@
  "vocabulary": [
   {
    "id": "de-w11-a9-v1",
-   "term": "Tschüss",
-   "translation": "tchau",
-   "example": "Tschüss, bis morgen!",
-   "exampleTranslation": "Tchau, até amanhã!"
+   "term": "schuldig",
+   "translation": "culpado",
+   "example": "Ich glaube, dass er nicht schuldig ist.",
+   "exampleTranslation": "Para mim, ele é inocente."
   },
   {
    "id": "de-w11-a9-v2",
-   "term": "nächstes",
-   "translation": "próximo",
-   "example": "Was wirst du nächstes Jahr machen?",
-   "exampleTranslation": "O que você vai fazer ano que vem?"
+   "term": "verdienen",
+   "translation": "ganhar (dinheiro)",
+   "example": "Wollen Sie viel Geld verdienen?",
+   "exampleTranslation": "Quer ganhar muito dinheiro?"
   },
   {
    "id": "de-w11-a9-v3",
+   "term": "Test",
+   "translation": "teste",
+   "example": "Ich glaube, der Test wird einfach sein.",
+   "exampleTranslation": "Acho que a prova vai ser fácil."
+  },
+  {
+   "id": "de-w11-a9-v4",
+   "term": "blieb",
+   "translation": "ficou",
+   "example": "Sie blieb immer an meiner Seite.",
+   "exampleTranslation": "Ela sempre ficava ao meu lado."
+  },
+  {
+   "id": "de-w11-a9-v5",
+   "term": "Kleidung",
+   "translation": "roupa",
+   "example": "Maria gibt viel Geld für Kleidung aus.",
+   "exampleTranslation": "Maria gasta bastante dinheiro em roupas."
+  },
+  {
+   "id": "de-w11-a9-v6",
    "term": "waschen",
    "translation": "lavar",
    "example": "Ich werde mein Auto waschen.",
    "exampleTranslation": "Eu vou lavar meu carro."
   },
   {
-   "id": "de-w11-a9-v4",
-   "term": "Vögel",
-   "translation": "pássaros",
-   "example": "Vögel trinken Wasser.",
-   "exampleTranslation": "Os pássaros bebem água."
-  },
-  {
-   "id": "de-w11-a9-v5",
-   "term": "hundert",
-   "translation": "cem",
-   "example": "Ich habe vor, hundert Jahre alt zu werden.",
-   "exampleTranslation": "Pretendo viver até os cem anos."
-  },
-  {
-   "id": "de-w11-a9-v6",
-   "term": "hell",
-   "translation": "claro",
-   "example": "Es wird bald hell werden.",
-   "exampleTranslation": "Logo amanhecerá."
-  },
-  {
    "id": "de-w11-a9-v7",
-   "term": "Blume",
-   "translation": "flor",
-   "example": "Weißt du, wie diese Blume heißt?",
-   "exampleTranslation": "Sabe o nome desta flor?"
+   "term": "der Schnee",
+   "translation": "neve",
+   "example": "Der Schnee ist weiß.",
+   "exampleTranslation": "A neve é branca."
   },
   {
    "id": "de-w11-a9-v8",
-   "term": "November",
-   "translation": "novembro",
-   "example": "Im November werde ich heiraten.",
-   "exampleTranslation": "Em novembro eu irei me casar."
+   "term": "Juli",
+   "translation": "julho",
+   "example": "Mein Geburtstag ist im Juli.",
+   "exampleTranslation": "O meu aniversário é em julho."
   },
   {
    "id": "de-w11-a9-v9",
-   "term": "denken",
-   "translation": "pensar",
-   "example": "Ich werde an deine Worte denken.",
-   "exampleTranslation": "Eu vou lembrar de suas palavras."
+   "term": "höflich",
+   "translation": "educado",
+   "example": "Der Verkäufer ist sehr höflich.",
+   "exampleTranslation": "O vendedor é muito educado."
+  },
+  {
+   "id": "de-w11-a9-x1",
+   "term": "seinem",
+   "translation": "dele, seu",
+   "example": "Wir essen in seinem Restaurant.",
+   "exampleTranslation": "Vamos comer no restaurante dele."
+  },
+  {
+   "id": "de-w11-a9-x2",
+   "term": "gefällt",
+   "translation": "agrada",
+   "example": "Wenn ihm das Geschenk gefällt, wird er sehr glücklich sein.",
+   "exampleTranslation": "Se ele gostar do presente, vai ficar muito feliz."
+  },
+  {
+   "id": "de-w11-a9-x3",
+   "term": "sagen",
+   "translation": "dizer",
+   "example": "Ich werde ihm nichts sagen!",
+   "exampleTranslation": "Não vou contar nada a ele!"
   }
  ],
  "sources": [
-  "573240",
-  "773857",
+  "622991",
+  "11230058",
+  "13843979",
+  "1864803",
+  "404402",
   "1306758",
-  "4565988",
-  "5652769",
-  "1772015",
-  "2282872",
-  "5173051",
-  "1097446"
+  "908091"
  ]
 }

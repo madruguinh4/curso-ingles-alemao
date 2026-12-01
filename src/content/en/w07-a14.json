@@ -1,0 +1,379 @@
+{
+ "id": "en-w07-a14",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "complete",
+     "translation": "completo"
+    },
+    {
+     "term": "noon",
+     "translation": "meio-dia"
+    },
+    {
+     "term": "plate",
+     "translation": "prato"
+    },
+    {
+     "term": "author",
+     "translation": "autor"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "complete",
+     "translation": "completo"
+    },
+    {
+     "term": "noon",
+     "translation": "meio-dia"
+    },
+    {
+     "term": "plate",
+     "translation": "prato"
+    },
+    {
+     "term": "author",
+     "translation": "autor"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "attractive",
+     "translation": "atraente"
+    },
+    {
+     "term": "lake",
+     "translation": "lago"
+    },
+    {
+     "term": "final",
+     "translation": "final"
+    },
+    {
+     "term": "easily",
+     "translation": "facilmente"
+    },
+    {
+     "term": "account",
+     "translation": "conta"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "attractive",
+     "translation": "atraente"
+    },
+    {
+     "term": "lake",
+     "translation": "lago"
+    },
+    {
+     "term": "final",
+     "translation": "final"
+    },
+    {
+     "term": "easily",
+     "translation": "facilmente"
+    },
+    {
+     "term": "account",
+     "translation": "conta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w07-a14-s1",
+   "explanation": "complete = completo",
+   "example": {
+    "text": "Let's complete this picture quickly.",
+    "translation": "Vamos completar esta imagem rapidamente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Let's complete this picture quickly.",
+   "rate": 0.8,
+   "options": [
+    "Eu almoço ao meio dia.",
+    "Vamos completar esta imagem rapidamente.",
+    "O prato está sujo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu almoço ao meio dia.” se diz “I have lunch at noon.”.",
+    "",
+    "“O prato está sujo.” se diz “The plate is dirty.”."
+   ]
+  },
+  {
+   "id": "en-w07-a14-s2",
+   "explanation": "noon = meio-dia",
+   "example": {
+    "text": "I have lunch at noon.",
+    "translation": "Eu almoço ao meio dia."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu almoço ao meio dia.”",
+   "tokens": [
+    "I",
+    "have",
+    "lunch",
+    "at",
+    "noon"
+   ],
+   "answer": "I have lunch at noon"
+  },
+  {
+   "id": "en-w07-a14-s3",
+   "explanation": "plate = prato",
+   "example": {
+    "text": "The plate is dirty.",
+    "translation": "O prato está sujo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The ___ is dirty. (O prato está sujo.)",
+   "answers": [
+    "plate"
+   ]
+  },
+  {
+   "id": "en-w07-a14-s4",
+   "explanation": "author = autor",
+   "example": {
+    "text": "The author is my friend.",
+    "translation": "O autor é meu amigo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "The author is my friend.",
+   "rate": 0.8,
+   "options": [
+    "O azul lhe assenta muito bem.",
+    "O autor é meu amigo.",
+    "Nós algumas vezes nadamos no lago."
+   ],
+   "answer": 1,
+   "why": [
+    "“O azul lhe assenta muito bem.” se diz “You're very attractive in blue.”.",
+    "",
+    "“Nós algumas vezes nadamos no lago.” se diz “We sometimes swim in the lake.”."
+   ]
+  },
+  {
+   "id": "en-w07-a14-s5",
+   "explanation": "attractive = atraente",
+   "example": {
+    "text": "You're very attractive in blue.",
+    "translation": "O azul lhe assenta muito bem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O azul lhe assenta muito bem.”",
+   "tokens": [
+    "You're",
+    "very",
+    "attractive",
+    "in",
+    "blue"
+   ],
+   "answer": "You're very attractive in blue"
+  },
+  {
+   "id": "en-w07-a14-s6",
+   "explanation": "lake = lago",
+   "example": {
+    "text": "We sometimes swim in the lake.",
+    "translation": "Nós algumas vezes nadamos no lago."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We sometimes swim in the ___. (Nós algumas vezes nadamos no lago.)",
+   "answers": [
+    "lake"
+   ]
+  },
+  {
+   "id": "en-w07-a14-s7",
+   "explanation": "final = final",
+   "example": {
+    "text": "This is my final offer.",
+    "translation": "Esta é a minha oferta final."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is my final offer.",
+   "rate": 0.8,
+   "options": [
+    "Eu não choro facilmente.",
+    "Eu gostaria de abrir uma conta.",
+    "Esta é a minha oferta final."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu não choro facilmente.” se diz “I don't cry easily.”.",
+    "“Eu gostaria de abrir uma conta.” se diz “I'd like to open an account.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w07-a14-s8",
+   "explanation": "easily = facilmente",
+   "example": {
+    "text": "I don't cry easily.",
+    "translation": "Eu não choro facilmente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não choro facilmente.”",
+   "tokens": [
+    "I",
+    "don't",
+    "cry",
+    "easily"
+   ],
+   "answer": "I don't cry easily"
+  },
+  {
+   "id": "en-w07-a14-s9",
+   "explanation": "account = conta",
+   "example": {
+    "text": "I'd like to open an account.",
+    "translation": "Eu gostaria de abrir uma conta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'd like to open an ___. (Eu gostaria de abrir uma conta.)",
+   "answers": [
+    "account"
+   ]
+  },
+  {
+   "id": "en-w07-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Let's complete this picture quickly.",
+   "answers": [
+    "Let's complete this picture quickly."
+   ],
+   "explanation": "Vamos completar esta imagem rapidamente.",
+   "lang": "en",
+   "example": {
+    "text": "Let's complete this picture quickly.",
+    "translation": "Vamos completar esta imagem rapidamente."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w07-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Let's complete this picture quickly.\nI have lunch at noon.\nThe plate is dirty.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w07-a14-v1",
+   "term": "complete",
+   "translation": "completo",
+   "example": "Let's complete this picture quickly.",
+   "exampleTranslation": "Vamos completar esta imagem rapidamente."
+  },
+  {
+   "id": "en-w07-a14-v2",
+   "term": "noon",
+   "translation": "meio-dia",
+   "example": "I have lunch at noon.",
+   "exampleTranslation": "Eu almoço ao meio dia."
+  },
+  {
+   "id": "en-w07-a14-v3",
+   "term": "plate",
+   "translation": "prato",
+   "example": "The plate is dirty.",
+   "exampleTranslation": "O prato está sujo."
+  },
+  {
+   "id": "en-w07-a14-v4",
+   "term": "author",
+   "translation": "autor",
+   "example": "The author is my friend.",
+   "exampleTranslation": "O autor é meu amigo."
+  },
+  {
+   "id": "en-w07-a14-v5",
+   "term": "attractive",
+   "translation": "atraente",
+   "example": "You're very attractive in blue.",
+   "exampleTranslation": "O azul lhe assenta muito bem."
+  },
+  {
+   "id": "en-w07-a14-v6",
+   "term": "lake",
+   "translation": "lago",
+   "example": "We sometimes swim in the lake.",
+   "exampleTranslation": "Nós algumas vezes nadamos no lago."
+  },
+  {
+   "id": "en-w07-a14-v7",
+   "term": "final",
+   "translation": "final",
+   "example": "This is my final offer.",
+   "exampleTranslation": "Esta é a minha oferta final."
+  },
+  {
+   "id": "en-w07-a14-v8",
+   "term": "easily",
+   "translation": "facilmente",
+   "example": "I don't cry easily.",
+   "exampleTranslation": "Eu não choro facilmente."
+  },
+  {
+   "id": "en-w07-a14-v9",
+   "term": "account",
+   "translation": "conta",
+   "example": "I'd like to open an account.",
+   "exampleTranslation": "Eu gostaria de abrir uma conta."
+  }
+ ],
+ "sources": [
+  "54095",
+  "258971",
+  "2730922",
+  "10716618",
+  "9725329",
+  "248224",
+  "2182816",
+  "411872",
+  "240564"
+ ]
+}

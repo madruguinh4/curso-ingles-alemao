@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "dirty",
-     "translation": "sujo"
+     "term": "judge",
+     "translation": "julgar"
     },
     {
-     "term": "salad",
-     "translation": "salada"
+     "term": "July",
+     "translation": "julho"
     },
     {
-     "term": "soccer",
-     "translation": "futebol"
+     "term": "dish",
+     "translation": "prato"
     },
     {
-     "term": "umbrella",
-     "translation": "guarda-chuva"
-    },
-    {
-     "term": "reason",
-     "translation": "motivo"
+     "term": "couch",
+     "translation": "sofá (EUA)"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "dirty",
-     "translation": "sujo"
+     "term": "judge",
+     "translation": "julgar"
     },
     {
-     "term": "salad",
-     "translation": "salada"
+     "term": "July",
+     "translation": "julho"
     },
     {
-     "term": "soccer",
-     "translation": "futebol"
+     "term": "dish",
+     "translation": "prato"
     },
     {
-     "term": "umbrella",
-     "translation": "guarda-chuva"
-    },
-    {
-     "term": "reason",
-     "translation": "motivo"
+     "term": "couch",
+     "translation": "sofá (EUA)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "garbage",
-     "translation": "lixo"
+     "term": "grow",
+     "translation": "crescer"
     },
     {
-     "term": "rose",
-     "translation": "rosa"
+     "term": "code",
+     "translation": "código"
     },
     {
-     "term": "smell",
-     "translation": "cheiro"
+     "term": "partner",
+     "translation": "parceiro"
     },
     {
-     "term": "discuss",
-     "translation": "discutir (um tema)"
+     "term": "celebrate",
+     "translation": "comemorar"
     },
     {
-     "term": "sentence",
-     "translation": "frase"
+     "term": "character",
+     "translation": "personagem"
     }
    ]
   },
@@ -91,232 +83,207 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "garbage",
-     "translation": "lixo"
+     "term": "grow",
+     "translation": "crescer"
     },
     {
-     "term": "rose",
-     "translation": "rosa"
+     "term": "code",
+     "translation": "código"
     },
     {
-     "term": "smell",
-     "translation": "cheiro"
+     "term": "partner",
+     "translation": "parceiro"
     },
     {
-     "term": "discuss",
-     "translation": "discutir (um tema)"
+     "term": "celebrate",
+     "translation": "comemorar"
     },
     {
-     "term": "sentence",
-     "translation": "frase"
+     "term": "character",
+     "translation": "personagem"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w05-a10-s1",
-   "explanation": "dirty = sujo",
+   "explanation": "judge = julgar",
    "example": {
-    "text": "This glass is dirty.",
-    "translation": "Este copo está sujo."
+    "text": "Don't judge me.",
+    "translation": "Não me julgue!"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This glass is dirty.",
+   "text": "Don't judge me.",
    "rate": 0.8,
    "options": [
-    "Você gosta de salada de frutas?",
-    "Este copo está sujo.",
-    "Meu esporte favorito é o futebol."
+    "O meu aniversário é em julho.",
+    "Não me julgue!",
+    "É o meu prato favorito!"
    ],
    "answer": 1,
    "why": [
-    "“Você gosta de salada de frutas?” se diz “Do you like fruit salad?”.",
+    "“O meu aniversário é em julho.” se diz “My birthday is in July.”.",
     "",
-    "“Meu esporte favorito é o futebol.” se diz “My favorite sport is soccer.”."
+    "“É o meu prato favorito!” se diz “It's my favorite dish!”."
    ]
   },
   {
    "id": "en-w05-a10-s2",
-   "explanation": "salad = salada",
+   "explanation": "July = julho",
    "example": {
-    "text": "Do you like fruit salad?",
-    "translation": "Você gosta de salada de frutas?"
+    "text": "My birthday is in July.",
+    "translation": "O meu aniversário é em julho."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você gosta de salada de frutas?”",
+   "prompt": "Monte: “O meu aniversário é em julho.”",
    "tokens": [
-    "Do",
-    "you",
-    "like",
-    "fruit",
-    "salad"
+    "My",
+    "birthday",
+    "is",
+    "in",
+    "July"
    ],
-   "answer": "Do you like fruit salad"
+   "answer": "My birthday is in July"
   },
   {
    "id": "en-w05-a10-s3",
-   "explanation": "soccer = futebol",
+   "explanation": "dish = prato",
    "example": {
-    "text": "My favorite sport is soccer.",
-    "translation": "Meu esporte favorito é o futebol."
+    "text": "It's my favorite dish!",
+    "translation": "É o meu prato favorito!"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "My favorite sport is ___. (Meu esporte favorito é o futebol.)",
+   "prompt": "It's my favorite ___! (É o meu prato favorito!)",
    "answers": [
-    "soccer"
+    "dish"
    ]
   },
   {
    "id": "en-w05-a10-s4",
-   "explanation": "umbrella = guarda-chuva",
+   "explanation": "couch = sofá (EUA)",
    "example": {
-    "text": "I don't want your umbrella.",
-    "translation": "Eu não quero o seu guarda-chuva."
+    "text": "Can I sleep on the couch?",
+    "translation": "Posso dormir no sofá?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I don't want your umbrella.",
+   "text": "Can I sleep on the couch?",
    "rate": 0.8,
    "options": [
-    "Quer um motivo?",
-    "Eu não quero o seu guarda-chuva.",
-    "Onde está sua lata de lixo?"
+    "Eles cultivam frutos por aqui.",
+    "Posso dormir no sofá?",
+    "A linguagem é um código."
    ],
    "answer": 1,
    "why": [
-    "“Quer um motivo?” se diz “Do you want a reason?”.",
+    "“Eles cultivam frutos por aqui.” se diz “They grow fruit here.”.",
     "",
-    "“Onde está sua lata de lixo?” se diz “Where is your garbage can?”."
+    "“A linguagem é um código.” se diz “Language is a code.”."
    ]
   },
   {
    "id": "en-w05-a10-s5",
-   "explanation": "reason = motivo",
+   "explanation": "grow = crescer",
    "example": {
-    "text": "Do you want a reason?",
-    "translation": "Quer um motivo?"
+    "text": "They grow fruit here.",
+    "translation": "Eles cultivam frutos por aqui."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Quer um motivo?”",
+   "prompt": "Monte: “Eles cultivam frutos por aqui.”",
    "tokens": [
-    "Do",
-    "you",
-    "want",
-    "a",
-    "reason"
+    "They",
+    "grow",
+    "fruit",
+    "here"
    ],
-   "answer": "Do you want a reason"
+   "answer": "They grow fruit here"
   },
   {
    "id": "en-w05-a10-s6",
-   "explanation": "garbage = lixo",
+   "explanation": "code = código",
    "example": {
-    "text": "Where is your garbage can?",
-    "translation": "Onde está sua lata de lixo?"
+    "text": "Language is a code.",
+    "translation": "A linguagem é um código."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Where is your ___ can? (Onde está sua lata de lixo?)",
+   "prompt": "Language is a ___. (A linguagem é um código.)",
    "answers": [
-    "garbage"
+    "code"
    ]
   },
   {
    "id": "en-w05-a10-s7",
-   "explanation": "rose = rosa",
+   "explanation": "partner = parceiro",
    "example": {
-    "text": "She has a rose in her hand.",
-    "translation": "Ela tem uma rosa na mão."
+    "text": "I have a business partner.",
+    "translation": "Eu tenho um parceiro de negócios."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "She has a rose in her hand.",
+   "text": "I have a business partner.",
    "rate": 0.8,
    "options": [
-    "Isso tem cheiro de quê?",
-    "Nós não temos nada a discutir.",
-    "Ela tem uma rosa na mão."
+    "Não comemore muito cedo.",
+    "Por favor, escolha o seu personagem.",
+    "Eu tenho um parceiro de negócios."
    ],
    "answer": 2,
    "why": [
-    "“Isso tem cheiro de quê?” se diz “What does this smell like?”.",
-    "“Nós não temos nada a discutir.” se diz “We have nothing to discuss.”.",
+    "“Não comemore muito cedo.” se diz “Don't celebrate too early.”.",
+    "“Por favor, escolha o seu personagem.” se diz “Please choose your character.”.",
     ""
    ]
   },
   {
    "id": "en-w05-a10-s8",
-   "explanation": "smell = cheiro",
+   "explanation": "celebrate = comemorar",
    "example": {
-    "text": "What does this smell like?",
-    "translation": "Isso tem cheiro de quê?"
+    "text": "Don't celebrate too early.",
+    "translation": "Não comemore muito cedo."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Isso tem cheiro de quê?”",
+   "prompt": "Monte: “Não comemore muito cedo.”",
    "tokens": [
-    "What",
-    "does",
-    "this",
-    "smell",
-    "like"
+    "Don't",
+    "celebrate",
+    "too",
+    "early"
    ],
-   "answer": "What does this smell like"
+   "answer": "Don't celebrate too early"
   },
   {
    "id": "en-w05-a10-s9",
-   "explanation": "discuss = discutir (um tema)",
+   "explanation": "character = personagem",
    "example": {
-    "text": "We have nothing to discuss.",
-    "translation": "Nós não temos nada a discutir."
+    "text": "Please choose your character.",
+    "translation": "Por favor, escolha o seu personagem."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "We have nothing to ___. (Nós não temos nada a discutir.)",
+   "prompt": "Please choose your ___. (Por favor, escolha o seu personagem.)",
    "answers": [
-    "discuss"
-   ]
-  },
-  {
-   "id": "en-w05-a10-s10",
-   "explanation": "sentence = frase",
-   "example": {
-    "text": "What is your favorite sentence?",
-    "translation": "Qual é a sua frase preferida?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "What is your favorite sentence?",
-   "rate": 0.8,
-   "options": [
-    "Este copo está sujo.",
-    "Você gosta de salada de frutas?",
-    "Qual é a sua frase preferida?"
-   ],
-   "answer": 2,
-   "why": [
-    "“Este copo está sujo.” se diz “This glass is dirty.”.",
-    "“Você gosta de salada de frutas?” se diz “Do you like fruit salad?”.",
-    ""
+    "character"
    ]
   },
   {
    "id": "en-w05-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "This glass is dirty.",
+   "text": "Don't judge me.",
    "answers": [
-    "This glass is dirty."
+    "Don't judge me."
    ],
-   "explanation": "Este copo está sujo.",
+   "explanation": "Não me julgue!",
    "lang": "en",
    "example": {
-    "text": "This glass is dirty.",
-    "translation": "Este copo está sujo."
+    "text": "Don't judge me.",
+    "translation": "Não me julgue!"
    }
   }
  ],
@@ -325,7 +292,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "This glass is dirty.\nDo you like fruit salad?\nMy favorite sport is soccer.",
+  "model": "Don't judge me.\nMy birthday is in July.\nIt's my favorite dish!",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +302,77 @@
  "vocabulary": [
   {
    "id": "en-w05-a10-v1",
-   "term": "dirty",
-   "translation": "sujo",
-   "example": "This glass is dirty.",
-   "exampleTranslation": "Este copo está sujo."
+   "term": "judge",
+   "translation": "julgar",
+   "example": "Don't judge me.",
+   "exampleTranslation": "Não me julgue!"
   },
   {
    "id": "en-w05-a10-v2",
-   "term": "salad",
-   "translation": "salada",
-   "example": "Do you like fruit salad?",
-   "exampleTranslation": "Você gosta de salada de frutas?"
+   "term": "July",
+   "translation": "julho",
+   "example": "My birthday is in July.",
+   "exampleTranslation": "O meu aniversário é em julho."
   },
   {
    "id": "en-w05-a10-v3",
-   "term": "soccer",
-   "translation": "futebol",
-   "example": "My favorite sport is soccer.",
-   "exampleTranslation": "Meu esporte favorito é o futebol."
+   "term": "dish",
+   "translation": "prato",
+   "example": "It's my favorite dish!",
+   "exampleTranslation": "É o meu prato favorito!"
   },
   {
    "id": "en-w05-a10-v4",
-   "term": "umbrella",
-   "translation": "guarda-chuva",
-   "example": "I don't want your umbrella.",
-   "exampleTranslation": "Eu não quero o seu guarda-chuva."
+   "term": "couch",
+   "translation": "sofá (EUA)",
+   "example": "Can I sleep on the couch?",
+   "exampleTranslation": "Posso dormir no sofá?"
   },
   {
    "id": "en-w05-a10-v5",
-   "term": "reason",
-   "translation": "motivo",
-   "example": "Do you want a reason?",
-   "exampleTranslation": "Quer um motivo?"
+   "term": "grow",
+   "translation": "crescer",
+   "example": "They grow fruit here.",
+   "exampleTranslation": "Eles cultivam frutos por aqui."
   },
   {
    "id": "en-w05-a10-v6",
-   "term": "garbage",
-   "translation": "lixo",
-   "example": "Where is your garbage can?",
-   "exampleTranslation": "Onde está sua lata de lixo?"
+   "term": "code",
+   "translation": "código",
+   "example": "Language is a code.",
+   "exampleTranslation": "A linguagem é um código."
   },
   {
    "id": "en-w05-a10-v7",
-   "term": "rose",
-   "translation": "rosa",
-   "example": "She has a rose in her hand.",
-   "exampleTranslation": "Ela tem uma rosa na mão."
+   "term": "partner",
+   "translation": "parceiro",
+   "example": "I have a business partner.",
+   "exampleTranslation": "Eu tenho um parceiro de negócios."
   },
   {
    "id": "en-w05-a10-v8",
-   "term": "smell",
-   "translation": "cheiro",
-   "example": "What does this smell like?",
-   "exampleTranslation": "Isso tem cheiro de quê?"
+   "term": "celebrate",
+   "translation": "comemorar",
+   "example": "Don't celebrate too early.",
+   "exampleTranslation": "Não comemore muito cedo."
   },
   {
    "id": "en-w05-a10-v9",
-   "term": "discuss",
-   "translation": "discutir (um tema)",
-   "example": "We have nothing to discuss.",
-   "exampleTranslation": "Nós não temos nada a discutir."
-  },
-  {
-   "id": "en-w05-a10-v10",
-   "term": "sentence",
-   "translation": "frase",
-   "example": "What is your favorite sentence?",
-   "exampleTranslation": "Qual é a sua frase preferida?"
+   "term": "character",
+   "translation": "personagem",
+   "example": "Please choose your character.",
+   "exampleTranslation": "Por favor, escolha o seu personagem."
   }
  ],
  "sources": [
-  "2516414",
-  "1658664",
-  "250849",
-  "2276264",
-  "2547955",
-  "2997234",
-  "317534",
-  "1553322",
-  "2543919",
-  "543151"
+  "2245355",
+  "885486",
+  "2633511",
+  "2753577",
+  "61946",
+  "3806507",
+  "2358671",
+  "8592830",
+  "5172607"
  ]
 }

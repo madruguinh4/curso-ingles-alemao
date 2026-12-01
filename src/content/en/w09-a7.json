@@ -9,20 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "river",
-     "translation": "rio"
+     "term": "January",
+     "translation": "janeiro"
+    },
+    {
+     "term": "corn",
+     "translation": "milho"
     },
     {
      "term": "June",
      "translation": "junho"
     },
     {
-     "term": "tool",
-     "translation": "ferramenta"
-    },
-    {
-     "term": "judge",
-     "translation": "julgar"
+     "term": "activity",
+     "translation": "atividade"
     }
    ]
   },
@@ -33,20 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "river",
-     "translation": "rio"
+     "term": "January",
+     "translation": "janeiro"
+    },
+    {
+     "term": "corn",
+     "translation": "milho"
     },
     {
      "term": "June",
      "translation": "junho"
     },
     {
-     "term": "tool",
-     "translation": "ferramenta"
-    },
-    {
-     "term": "judge",
-     "translation": "julgar"
+     "term": "activity",
+     "translation": "atividade"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,20 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "July",
-     "translation": "julho"
+     "term": "leisure",
+     "translation": "lazer"
     },
     {
-     "term": "dish",
-     "translation": "prato"
+     "term": "interest",
+     "translation": "interesse"
     },
     {
-     "term": "couch",
-     "translation": "sofá (EUA)"
+     "term": "Somebody",
+     "translation": "alguém"
     },
     {
-     "term": "grow",
-     "translation": "crescer"
+     "term": "international",
+     "translation": "internacional"
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "July",
-     "translation": "julho"
+     "term": "leisure",
+     "translation": "lazer"
     },
     {
-     "term": "dish",
-     "translation": "prato"
+     "term": "interest",
+     "translation": "interesse"
     },
     {
-     "term": "couch",
-     "translation": "sofá (EUA)"
+     "term": "Somebody",
+     "translation": "alguém"
     },
     {
-     "term": "grow",
-     "translation": "crescer"
+     "term": "international",
+     "translation": "internacional"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -101,12 +101,8 @@
    "type": "words",
    "items": [
     {
-     "term": "code",
-     "translation": "código"
-    },
-    {
-     "term": "knee",
-     "translation": "joelho"
+     "term": "exam",
+     "translation": "prova"
     },
     {
      "term": "came",
@@ -129,12 +125,8 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "code",
-     "translation": "código"
-    },
-    {
-     "term": "knee",
-     "translation": "joelho"
+     "term": "exam",
+     "translation": "prova"
     },
     {
      "term": "came",
@@ -153,209 +145,186 @@
   },
   {
    "id": "en-w09-a7-s1",
-   "explanation": "river = rio",
+   "explanation": "January = janeiro",
    "example": {
-    "text": "Children can't swim in this river.",
-    "translation": "Crianças não podem nadar neste rio."
+    "text": "Today is the last day of January.",
+    "translation": "Hoje é o último dia de janeiro."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Children can't swim in this river.",
+   "text": "Today is the last day of January.",
    "rate": 0.95,
    "options": [
-    "Temos muitos dias chuvosos em junho.",
-    "Crianças não podem nadar neste rio.",
-    "Eu tenho uma ferramenta."
+    "Este calo dói muito.",
+    "Hoje é o último dia de janeiro.",
+    "Temos muitos dias chuvosos em junho."
    ],
    "answer": 1,
    "why": [
-    "“Temos muitos dias chuvosos em junho.” se diz “We have many rainy days in June.”.",
+    "“Este calo dói muito.” se diz “This corn hurts a lot.”.",
     "",
-    "“Eu tenho uma ferramenta.” se diz “I have a tool.”."
+    "“Temos muitos dias chuvosos em junho.” se diz “We have many rainy days in June.”."
    ]
   },
   {
    "id": "en-w09-a7-s2",
+   "explanation": "corn = milho",
+   "example": {
+    "text": "This corn hurts a lot.",
+    "translation": "Este calo dói muito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este calo dói muito.”",
+   "tokens": [
+    "This",
+    "corn",
+    "hurts",
+    "a",
+    "lot"
+   ],
+   "answer": "This corn hurts a lot"
+  },
+  {
+   "id": "en-w09-a7-s3",
    "explanation": "June = junho",
    "example": {
     "text": "We have many rainy days in June.",
     "translation": "Temos muitos dias chuvosos em junho."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Temos muitos dias chuvosos em junho.”",
-   "tokens": [
-    "We",
-    "have",
-    "many",
-    "rainy",
-    "days",
-    "in",
-    "June"
-   ],
-   "answer": "We have many rainy days in June"
-  },
-  {
-   "id": "en-w09-a7-s3",
-   "explanation": "tool = ferramenta",
-   "example": {
-    "text": "I have a tool.",
-    "translation": "Eu tenho uma ferramenta."
-   },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I have a ___. (Eu tenho uma ferramenta.)",
+   "prompt": "We have many rainy days in ___. (Temos muitos dias chuvosos em junho.)",
    "answers": [
-    "tool"
+    "June"
    ]
   },
   {
    "id": "en-w09-a7-s4",
-   "explanation": "judge = julgar",
+   "explanation": "activity = atividade",
    "example": {
-    "text": "I'm not one to judge.",
-    "translation": "Eu não sou ninguém para julgar."
+    "text": "This activity is too dangerous for you.",
+    "translation": "Esta atividade é muito perigosa para você."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I'm not one to judge.",
+   "text": "This activity is too dangerous for you.",
    "rate": 0.95,
    "options": [
-    "O meu aniversário é em julho.",
-    "É o meu prato favorito!",
-    "Eu não sou ninguém para julgar."
+    "Não tenho tempo livre para estudar.",
+    "Este problema não me interessa.",
+    "Esta atividade é muito perigosa para você."
    ],
    "answer": 2,
    "why": [
-    "“O meu aniversário é em julho.” se diz “My birthday is in July.”.",
-    "“É o meu prato favorito!” se diz “It's my favorite dish!”.",
+    "“Não tenho tempo livre para estudar.” se diz “I have no leisure to study.”.",
+    "“Este problema não me interessa.” se diz “This problem doesn't interest me.”.",
     ""
    ]
   },
   {
    "id": "en-w09-a7-s5",
-   "explanation": "July = julho",
+   "explanation": "leisure = lazer",
    "example": {
-    "text": "My birthday is in July.",
-    "translation": "O meu aniversário é em julho."
+    "text": "I have no leisure to study.",
+    "translation": "Não tenho tempo livre para estudar."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O meu aniversário é em julho.”",
+   "prompt": "Monte: “Não tenho tempo livre para estudar.”",
    "tokens": [
-    "My",
-    "birthday",
-    "is",
-    "in",
-    "July"
+    "I",
+    "have",
+    "no",
+    "leisure",
+    "to",
+    "study"
    ],
-   "answer": "My birthday is in July"
+   "answer": "I have no leisure to study"
   },
   {
    "id": "en-w09-a7-s6",
-   "explanation": "dish = prato",
+   "explanation": "interest = interesse",
    "example": {
-    "text": "It's my favorite dish!",
-    "translation": "É o meu prato favorito!"
+    "text": "This problem doesn't interest me.",
+    "translation": "Este problema não me interessa."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "It's my favorite ___! (É o meu prato favorito!)",
+   "prompt": "This problem doesn't ___ me. (Este problema não me interessa.)",
    "answers": [
-    "dish"
+    "interest"
    ]
   },
   {
    "id": "en-w09-a7-s7",
-   "explanation": "couch = sofá (EUA)",
+   "explanation": "Somebody = alguém",
    "example": {
-    "text": "I want to buy a couch.",
-    "translation": "Quero comprar um sofá."
+    "text": "Somebody has to do something.",
+    "translation": "Alguém tem de fazer alguma coisa."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I want to buy a couch.",
+   "text": "Somebody has to do something.",
    "rate": 0.95,
    "options": [
-    "Eles cultivam frutos por aqui.",
-    "A linguagem é um código.",
-    "Quero comprar um sofá."
+    "A música é a língua internacional.",
+    "Como foi a prova?",
+    "Alguém tem de fazer alguma coisa."
    ],
    "answer": 2,
    "why": [
-    "“Eles cultivam frutos por aqui.” se diz “They grow fruit here.”.",
-    "“A linguagem é um código.” se diz “Language is a code.”.",
+    "“A música é a língua internacional.” se diz “Music is the international language.”.",
+    "“Como foi a prova?” se diz “How did the exam go?”.",
     ""
    ]
   },
   {
    "id": "en-w09-a7-s8",
-   "explanation": "grow = crescer",
+   "explanation": "international = internacional",
    "example": {
-    "text": "They grow fruit here.",
-    "translation": "Eles cultivam frutos por aqui."
+    "text": "Music is the international language.",
+    "translation": "A música é a língua internacional."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eles cultivam frutos por aqui.”",
+   "prompt": "Monte: “A música é a língua internacional.”",
    "tokens": [
-    "They",
-    "grow",
-    "fruit",
-    "here"
+    "Music",
+    "is",
+    "the",
+    "international",
+    "language"
    ],
-   "answer": "They grow fruit here"
+   "answer": "Music is the international language"
   },
   {
    "id": "en-w09-a7-s9",
-   "explanation": "code = código",
+   "explanation": "exam = prova",
    "example": {
-    "text": "Language is a code.",
-    "translation": "A linguagem é um código."
+    "text": "How did the exam go?",
+    "translation": "Como foi a prova?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Language is a ___. (A linguagem é um código.)",
+   "prompt": "How did the ___ go? (Como foi a prova?)",
    "answers": [
-    "code"
-   ]
-  },
-  {
-   "id": "en-w09-a7-s10",
-   "explanation": "knee = joelho",
-   "example": {
-    "text": "I hurt my knee.",
-    "translation": "Eu machuquei o meu joelho."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I hurt my knee.",
-   "rate": 0.95,
-   "options": [
-    "Crianças não podem nadar neste rio.",
-    "Temos muitos dias chuvosos em junho.",
-    "Eu machuquei o meu joelho."
-   ],
-   "answer": 2,
-   "why": [
-    "“Crianças não podem nadar neste rio.” se diz “Children can't swim in this river.”.",
-    "“Temos muitos dias chuvosos em junho.” se diz “We have many rainy days in June.”.",
-    ""
+    "exam"
    ]
   },
   {
    "id": "en-w09-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Children can't swim in this river.",
+   "text": "Today is the last day of January.",
    "answers": [
-    "Children can't swim in this river."
+    "Today is the last day of January."
    ],
-   "explanation": "Crianças não podem nadar neste rio.",
+   "explanation": "Hoje é o último dia de janeiro.",
    "lang": "en",
    "example": {
-    "text": "Children can't swim in this river.",
-    "translation": "Crianças não podem nadar neste rio."
+    "text": "Today is the last day of January.",
+    "translation": "Hoje é o último dia de janeiro."
    }
   },
   {
@@ -408,7 +377,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Children can't swim in this river.\nWe have many rainy days in June.\nI have a tool.",
+  "model": "Today is the last day of January.\nThis corn hurts a lot.\nWe have many rainy days in June.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -418,73 +387,66 @@
  "vocabulary": [
   {
    "id": "en-w09-a7-v1",
-   "term": "river",
-   "translation": "rio",
-   "example": "Children can't swim in this river.",
-   "exampleTranslation": "Crianças não podem nadar neste rio."
+   "term": "January",
+   "translation": "janeiro",
+   "example": "Today is the last day of January.",
+   "exampleTranslation": "Hoje é o último dia de janeiro."
   },
   {
    "id": "en-w09-a7-v2",
+   "term": "corn",
+   "translation": "milho",
+   "example": "This corn hurts a lot.",
+   "exampleTranslation": "Este calo dói muito."
+  },
+  {
+   "id": "en-w09-a7-v3",
    "term": "June",
    "translation": "junho",
    "example": "We have many rainy days in June.",
    "exampleTranslation": "Temos muitos dias chuvosos em junho."
   },
   {
-   "id": "en-w09-a7-v3",
-   "term": "tool",
-   "translation": "ferramenta",
-   "example": "I have a tool.",
-   "exampleTranslation": "Eu tenho uma ferramenta."
-  },
-  {
    "id": "en-w09-a7-v4",
-   "term": "judge",
-   "translation": "julgar",
-   "example": "I'm not one to judge.",
-   "exampleTranslation": "Eu não sou ninguém para julgar."
+   "term": "activity",
+   "translation": "atividade",
+   "example": "This activity is too dangerous for you.",
+   "exampleTranslation": "Esta atividade é muito perigosa para você."
   },
   {
    "id": "en-w09-a7-v5",
-   "term": "July",
-   "translation": "julho",
-   "example": "My birthday is in July.",
-   "exampleTranslation": "O meu aniversário é em julho."
+   "term": "leisure",
+   "translation": "lazer",
+   "example": "I have no leisure to study.",
+   "exampleTranslation": "Não tenho tempo livre para estudar."
   },
   {
    "id": "en-w09-a7-v6",
-   "term": "dish",
-   "translation": "prato",
-   "example": "It's my favorite dish!",
-   "exampleTranslation": "É o meu prato favorito!"
+   "term": "interest",
+   "translation": "interesse",
+   "example": "This problem doesn't interest me.",
+   "exampleTranslation": "Este problema não me interessa."
   },
   {
    "id": "en-w09-a7-v7",
-   "term": "couch",
-   "translation": "sofá (EUA)",
-   "example": "I want to buy a couch.",
-   "exampleTranslation": "Quero comprar um sofá."
+   "term": "Somebody",
+   "translation": "alguém",
+   "example": "Somebody has to do something.",
+   "exampleTranslation": "Alguém tem de fazer alguma coisa."
   },
   {
    "id": "en-w09-a7-v8",
-   "term": "grow",
-   "translation": "crescer",
-   "example": "They grow fruit here.",
-   "exampleTranslation": "Eles cultivam frutos por aqui."
+   "term": "international",
+   "translation": "internacional",
+   "example": "Music is the international language.",
+   "exampleTranslation": "A música é a língua internacional."
   },
   {
    "id": "en-w09-a7-v9",
-   "term": "code",
-   "translation": "código",
-   "example": "Language is a code.",
-   "exampleTranslation": "A linguagem é um código."
-  },
-  {
-   "id": "en-w09-a7-v10",
-   "term": "knee",
-   "translation": "joelho",
-   "example": "I hurt my knee.",
-   "exampleTranslation": "Eu machuquei o meu joelho."
+   "term": "exam",
+   "translation": "prova",
+   "example": "How did the exam go?",
+   "exampleTranslation": "Como foi a prova?"
   },
   {
    "id": "en-w09-a7-x1",
@@ -509,15 +471,14 @@
   }
  ],
  "sources": [
-  "245911",
+  "3866904",
+  "61317",
   "72447",
-  "1120842",
-  "5099232",
-  "885486",
-  "2633511",
-  "9135962",
-  "61946",
-  "3806507",
-  "3732792"
+  "10682725",
+  "261653",
+  "5350466",
+  "2064793",
+  "2694813",
+  "263436"
  ]
 }

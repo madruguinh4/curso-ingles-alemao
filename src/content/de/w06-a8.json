@@ -2,31 +2,27 @@
  "id": "de-w06-a8",
  "weekId": "de-w06",
  "language": "de",
- "title": "Mais palavras e conversa",
+ "title": "Mais palavras, frases reais 2",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "Abendessen",
-     "translation": "jantar"
+     "term": "die Wahl",
+     "translation": "eleição, escolha"
     },
     {
-     "term": "Flasche",
-     "translation": "garrafa"
+     "term": "sitzen",
+     "translation": "estar sentado"
     },
     {
-     "term": "Rose",
-     "translation": "rosa"
+     "term": "Sicherheit",
+     "translation": "segurança"
     },
     {
-     "term": "Solange",
-     "translation": "enquanto"
-    },
-    {
-     "term": "Freunden",
-     "translation": "amigos (depois de mit, von)"
+     "term": "großes",
+     "translation": "grande"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Abendessen",
-     "translation": "jantar"
+     "term": "die Wahl",
+     "translation": "eleição, escolha"
     },
     {
-     "term": "Flasche",
-     "translation": "garrafa"
+     "term": "sitzen",
+     "translation": "estar sentado"
     },
     {
-     "term": "Rose",
-     "translation": "rosa"
+     "term": "Sicherheit",
+     "translation": "segurança"
     },
     {
-     "term": "Solange",
-     "translation": "enquanto"
-    },
-    {
-     "term": "Freunden",
-     "translation": "amigos (depois de mit, von)"
+     "term": "großes",
+     "translation": "grande"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "schwarze",
-     "translation": "preta"
+     "term": "Kindern",
+     "translation": "crianças (depois de mit, von)"
     },
     {
-     "term": "Beweis",
-     "translation": "prova"
+     "term": "Fotos",
+     "translation": "fotos"
     },
     {
-     "term": "Held",
-     "translation": "herói"
+     "term": "gegenüber",
+     "translation": "em frente"
     },
     {
-     "term": "getrunken",
-     "translation": "bebido"
+     "term": "sauber",
+     "translation": "limpo"
     },
     {
-     "term": "weiße",
-     "translation": "branca"
+     "term": "Abendessen",
+     "translation": "jantar"
     }
    ]
   },
@@ -91,274 +83,252 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "schwarze",
-     "translation": "preta"
+     "term": "Kindern",
+     "translation": "crianças (depois de mit, von)"
     },
     {
-     "term": "Beweis",
-     "translation": "prova"
+     "term": "Fotos",
+     "translation": "fotos"
     },
     {
-     "term": "Held",
-     "translation": "herói"
+     "term": "gegenüber",
+     "translation": "em frente"
     },
     {
-     "term": "getrunken",
-     "translation": "bebido"
+     "term": "sauber",
+     "translation": "limpo"
     },
     {
-     "term": "weiße",
-     "translation": "branca"
+     "term": "Abendessen",
+     "translation": "jantar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w06-a8-s1",
-   "explanation": "Abendessen = jantar",
+   "explanation": "Wahl = eleição, escolha",
    "example": {
-    "text": "Wir gehen nach dem Abendessen.",
-    "translation": "Caminhamos depois do jantar."
+    "text": "Die Wahl ist am Sonntag.",
+    "translation": "A eleição é no domingo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Wir gehen nach dem Abendessen.",
+   "text": "Die Wahl ist am Sonntag.",
    "rate": 0.8,
    "options": [
-    "Uma garrafa de água, por favor.",
-    "Caminhamos depois do jantar.",
-    "Ela tem uma rosa nos cabelos."
+    "Posso me sentar aqui?",
+    "A eleição é no domingo.",
+    "Sucesso dá segurança, segurança dá sucesso."
    ],
    "answer": 1,
    "why": [
-    "“Uma garrafa de água, por favor.” se diz “Eine Flasche Wasser bitte.”.",
+    "“Posso me sentar aqui?” se diz “Kann ich hier sitzen?”.",
     "",
-    "“Ela tem uma rosa nos cabelos.” se diz “Sie hat eine Rose im Haar.”."
+    "“Sucesso dá segurança, segurança dá sucesso.” se diz “Erfolg gibt Sicherheit, Sicherheit gibt Erfolg.”."
    ]
   },
   {
    "id": "de-w06-a8-s2",
-   "explanation": "Flasche = garrafa",
+   "explanation": "sitzen = estar sentado",
    "example": {
-    "text": "Eine Flasche Wasser bitte.",
-    "translation": "Uma garrafa de água, por favor."
+    "text": "Kann ich hier sitzen?",
+    "translation": "Posso me sentar aqui?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Uma garrafa de água, por favor.”",
+   "prompt": "Monte: “Posso me sentar aqui?”",
    "tokens": [
-    "Eine",
-    "Flasche",
-    "Wasser",
-    "bitte"
+    "Kann",
+    "ich",
+    "hier",
+    "sitzen"
    ],
-   "answer": "Eine Flasche Wasser bitte"
+   "answer": "Kann ich hier sitzen"
   },
   {
    "id": "de-w06-a8-s3",
-   "explanation": "Rose = rosa",
+   "explanation": "Sicherheit = segurança",
    "example": {
-    "text": "Sie hat eine Rose im Haar.",
-    "translation": "Ela tem uma rosa nos cabelos."
+    "text": "Erfolg gibt Sicherheit, Sicherheit gibt Erfolg.",
+    "translation": "Sucesso dá segurança, segurança dá sucesso."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Sie hat eine ___ im Haar. (Ela tem uma rosa nos cabelos.)",
+   "prompt": "Erfolg gibt ___, Sicherheit gibt Erfolg. (Sucesso dá segurança, segurança dá sucesso.)",
    "answers": [
-    "Rose"
+    "Sicherheit"
    ]
   },
   {
    "id": "de-w06-a8-s4",
-   "explanation": "Solange = enquanto",
+   "explanation": "großes = grande",
    "example": {
-    "text": "Solange wir leben, müssen wir arbeiten.",
-    "translation": "Enquanto estamos vivos, temos de trabalhar."
+    "text": "Das ist mir ein großes Vergnügen.",
+    "translation": "Isto é para mim um grande prazer."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Solange wir leben, müssen wir arbeiten.",
+   "text": "Das ist mir ein großes Vergnügen.",
    "rate": 0.8,
    "options": [
-    "Estamos entre amigos.",
-    "Enquanto estamos vivos, temos de trabalhar.",
-    "Tenho um gato preto."
+    "Tom é pai de três filhos.",
+    "Isto é para mim um grande prazer.",
+    "Por favor, não tirem fotos aqui."
    ],
    "answer": 1,
    "why": [
-    "“Estamos entre amigos.” se diz “Wir sind unter Freunden.”.",
+    "“Tom é pai de três filhos.” se diz “Tom ist Vater von drei Kindern.”.",
     "",
-    "“Tenho um gato preto.” se diz “Ich habe eine schwarze Katze.”."
+    "“Por favor, não tirem fotos aqui.” se diz “Bitte machen Sie hier keine Fotos.”."
    ]
   },
   {
    "id": "de-w06-a8-s5",
-   "explanation": "Freunden = amigos (depois de mit, von)",
+   "explanation": "Kindern = crianças (depois de mit, von)",
    "example": {
-    "text": "Wir sind unter Freunden.",
-    "translation": "Estamos entre amigos."
+    "text": "Tom ist Vater von drei Kindern.",
+    "translation": "Tom é pai de três filhos."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Estamos entre amigos.”",
+   "prompt": "Monte: “Tom é pai de três filhos.”",
    "tokens": [
-    "Wir",
-    "sind",
-    "unter",
-    "Freunden"
+    "Tom",
+    "ist",
+    "Vater",
+    "von",
+    "drei",
+    "Kindern"
    ],
-   "answer": "Wir sind unter Freunden"
+   "answer": "Tom ist Vater von drei Kindern"
   },
   {
    "id": "de-w06-a8-s6",
-   "explanation": "schwarze = preta",
+   "explanation": "Fotos = fotos",
    "example": {
-    "text": "Ich habe eine schwarze Katze.",
-    "translation": "Tenho um gato preto."
+    "text": "Bitte machen Sie hier keine Fotos.",
+    "translation": "Por favor, não tirem fotos aqui."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich habe eine ___ Katze. (Tenho um gato preto.)",
+   "prompt": "Bitte machen Sie hier keine ___. (Por favor, não tirem fotos aqui.)",
    "answers": [
-    "schwarze"
+    "Fotos"
    ]
   },
   {
    "id": "de-w06-a8-s7",
-   "explanation": "Beweis = prova",
+   "explanation": "gegenüber = em frente",
    "example": {
-    "text": "Beweis es mir.",
-    "translation": "Prove-o para mim."
+    "text": "Die Bank ist gegenüber.",
+    "translation": "O banco fica em frente."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Beweis es mir.",
+   "text": "Die Bank ist gegenüber.",
    "rate": 0.8,
    "options": [
-    "Eu sou um herói.",
-    "Você bebeu muita água.",
-    "Prove-o para mim."
+    "A cozinha está limpa.",
+    "Quando vamos jantar, mamãe?",
+    "O banco fica em frente."
    ],
    "answer": 2,
    "why": [
-    "“Eu sou um herói.” se diz “Ich bin ein Held.”.",
-    "“Você bebeu muita água.” se diz “Du hast viel Wasser getrunken.”.",
+    "“A cozinha está limpa.” se diz “Die Küche ist sauber.”.",
+    "“Quando vamos jantar, mamãe?” se diz “Wann gibt es Abendessen, Mama?”.",
     ""
    ]
   },
   {
    "id": "de-w06-a8-s8",
-   "explanation": "Held = herói",
+   "explanation": "sauber = limpo",
    "example": {
-    "text": "Ich bin ein Held.",
-    "translation": "Eu sou um herói."
+    "text": "Die Küche ist sauber.",
+    "translation": "A cozinha está limpa."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu sou um herói.”",
+   "prompt": "Monte: “A cozinha está limpa.”",
    "tokens": [
-    "Ich",
-    "bin",
-    "ein",
-    "Held"
+    "Die",
+    "Küche",
+    "ist",
+    "sauber"
    ],
-   "answer": "Ich bin ein Held"
+   "answer": "Die Küche ist sauber"
   },
   {
    "id": "de-w06-a8-s9",
-   "explanation": "getrunken = bebido",
+   "explanation": "Abendessen = jantar",
    "example": {
-    "text": "Du hast viel Wasser getrunken.",
-    "translation": "Você bebeu muita água."
+    "text": "Wann gibt es Abendessen, Mama?",
+    "translation": "Quando vamos jantar, mamãe?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Du hast viel Wasser ___. (Você bebeu muita água.)",
+   "prompt": "Wann gibt es ___, Mama? (Quando vamos jantar, mamãe?)",
    "answers": [
-    "getrunken"
-   ]
-  },
-  {
-   "id": "de-w06-a8-s10",
-   "explanation": "weiße = branca",
-   "example": {
-    "text": "Sie hat eine weiße Katze.",
-    "translation": "Ela tem um gato branco."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Sie hat eine weiße Katze.",
-   "rate": 0.8,
-   "options": [
-    "Caminhamos depois do jantar.",
-    "Uma garrafa de água, por favor.",
-    "Ela tem um gato branco."
-   ],
-   "answer": 2,
-   "why": [
-    "“Caminhamos depois do jantar.” se diz “Wir gehen nach dem Abendessen.”.",
-    "“Uma garrafa de água, por favor.” se diz “Eine Flasche Wasser bitte.”.",
-    ""
+    "Abendessen"
    ]
   },
   {
    "id": "de-w06-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Wir gehen nach dem Abendessen.",
+   "text": "Die Wahl ist am Sonntag.",
    "answers": [
-    "Wir gehen nach dem Abendessen."
+    "Die Wahl ist am Sonntag."
    ],
-   "explanation": "Caminhamos depois do jantar.",
+   "explanation": "A eleição é no domingo.",
    "lang": "de",
    "example": {
-    "text": "Wir gehen nach dem Abendessen.",
-    "translation": "Caminhamos depois do jantar."
+    "text": "Die Wahl ist am Sonntag.",
+    "translation": "A eleição é no domingo."
    }
   },
   {
-   "id": "de-w06-a8-chat",
-   "type": "chat",
-   "skill": "reading",
-   "explanation": "Responda ao que a pessoa disse.",
-   "speaker": "Mann",
-   "line": {
-    "text": "Entschuldigung, wo ist der Bahnhof?",
-    "translation": "Com licença, onde fica a estação?"
-   },
-   "options": [
+   "type": "reading",
+   "title": "Wo ist die Katze?",
+   "sentences": [
     {
-     "text": "Gehen Sie geradeaus und dann nach links.",
-     "translation": "Siga em frente e depois à esquerda.",
-     "ok": true,
-     "reply": {
-      "text": "Danke sehr!",
-      "translation": "Muito obrigado!"
-     }
+     "text": "Wo ist die Katze?",
+     "translation": "Onde está o gato?"
     },
     {
-     "text": "Der Bahnhof ist neben dem Park.",
-     "translation": "A estação fica ao lado do parque.",
-     "ok": true,
-     "reply": {
-      "text": "Ist es weit?",
-      "translation": "É longe?"
-     }
+     "text": "Sie liegt nicht auf dem Bett und nicht unter dem Tisch.",
+     "translation": "Não está na cama nem embaixo da mesa."
     },
     {
-     "text": "Eine Fahrkarte nach Berlin, bitte.",
-     "translation": "Uma passagem para Berlim, por favor.",
-     "ok": false,
-     "reply": {
-      "text": "Wie bitte?",
-      "translation": "Como?"
-     },
-     "why": "Ele está pedindo informação. Essa frase serve para comprar passagem."
+     "text": "Ana geht in die Küche.",
+     "translation": "Ana vai à cozinha."
+    },
+    {
+     "text": "Die Katze ist in der Tasche!",
+     "translation": "O gato está na bolsa!"
     }
+   ]
+  },
+  {
+   "id": "de-w06-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde está o gato?",
+   "options": [
+    "Embaixo da mesa",
+    "Na cozinha",
+    "Na bolsa"
+   ],
+   "answer": 2,
+   "explanation": "Na bolsa.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
    ],
    "example": {
-    "text": "Gehen Sie geradeaus und dann nach links.",
-    "translation": "Siga em frente e depois à esquerda."
+    "text": "Die Katze ist in der Tasche!",
+    "translation": "O gato está na bolsa!"
    }
   }
  ],
@@ -367,7 +337,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Wir gehen nach dem Abendessen.\nEine Flasche Wasser bitte.\nSie hat eine Rose im Haar.",
+  "model": "Die Wahl ist am Sonntag.\nKann ich hier sitzen?\nErfolg gibt Sicherheit, Sicherheit gibt Erfolg.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -377,85 +347,74 @@
  "vocabulary": [
   {
    "id": "de-w06-a8-v1",
-   "term": "Abendessen",
-   "translation": "jantar",
-   "example": "Wir gehen nach dem Abendessen.",
-   "exampleTranslation": "Caminhamos depois do jantar."
+   "term": "die Wahl",
+   "translation": "eleição, escolha",
+   "example": "Die Wahl ist am Sonntag.",
+   "exampleTranslation": "A eleição é no domingo."
   },
   {
    "id": "de-w06-a8-v2",
-   "term": "Flasche",
-   "translation": "garrafa",
-   "example": "Eine Flasche Wasser bitte.",
-   "exampleTranslation": "Uma garrafa de água, por favor."
+   "term": "sitzen",
+   "translation": "estar sentado",
+   "example": "Kann ich hier sitzen?",
+   "exampleTranslation": "Posso me sentar aqui?"
   },
   {
    "id": "de-w06-a8-v3",
-   "term": "Rose",
-   "translation": "rosa",
-   "example": "Sie hat eine Rose im Haar.",
-   "exampleTranslation": "Ela tem uma rosa nos cabelos."
+   "term": "Sicherheit",
+   "translation": "segurança",
+   "example": "Erfolg gibt Sicherheit, Sicherheit gibt Erfolg.",
+   "exampleTranslation": "Sucesso dá segurança, segurança dá sucesso."
   },
   {
    "id": "de-w06-a8-v4",
-   "term": "Solange",
-   "translation": "enquanto",
-   "example": "Solange wir leben, müssen wir arbeiten.",
-   "exampleTranslation": "Enquanto estamos vivos, temos de trabalhar."
+   "term": "großes",
+   "translation": "grande",
+   "example": "Das ist mir ein großes Vergnügen.",
+   "exampleTranslation": "Isto é para mim um grande prazer."
   },
   {
    "id": "de-w06-a8-v5",
-   "term": "Freunden",
-   "translation": "amigos (depois de mit, von)",
-   "example": "Wir sind unter Freunden.",
-   "exampleTranslation": "Estamos entre amigos."
+   "term": "Kindern",
+   "translation": "crianças (depois de mit, von)",
+   "example": "Tom ist Vater von drei Kindern.",
+   "exampleTranslation": "Tom é pai de três filhos."
   },
   {
    "id": "de-w06-a8-v6",
-   "term": "schwarze",
-   "translation": "preta",
-   "example": "Ich habe eine schwarze Katze.",
-   "exampleTranslation": "Tenho um gato preto."
+   "term": "Fotos",
+   "translation": "fotos",
+   "example": "Bitte machen Sie hier keine Fotos.",
+   "exampleTranslation": "Por favor, não tirem fotos aqui."
   },
   {
    "id": "de-w06-a8-v7",
-   "term": "Beweis",
-   "translation": "prova",
-   "example": "Beweis es mir.",
-   "exampleTranslation": "Prove-o para mim."
+   "term": "gegenüber",
+   "translation": "em frente",
+   "example": "Die Bank ist gegenüber.",
+   "exampleTranslation": "O banco fica em frente."
   },
   {
    "id": "de-w06-a8-v8",
-   "term": "Held",
-   "translation": "herói",
-   "example": "Ich bin ein Held.",
-   "exampleTranslation": "Eu sou um herói."
+   "term": "sauber",
+   "translation": "limpo",
+   "example": "Die Küche ist sauber.",
+   "exampleTranslation": "A cozinha está limpa."
   },
   {
    "id": "de-w06-a8-v9",
-   "term": "getrunken",
-   "translation": "bebido",
-   "example": "Du hast viel Wasser getrunken.",
-   "exampleTranslation": "Você bebeu muita água."
-  },
-  {
-   "id": "de-w06-a8-v10",
-   "term": "weiße",
-   "translation": "branca",
-   "example": "Sie hat eine weiße Katze.",
-   "exampleTranslation": "Ela tem um gato branco."
+   "term": "Abendessen",
+   "translation": "jantar",
+   "example": "Wann gibt es Abendessen, Mama?",
+   "exampleTranslation": "Quando vamos jantar, mamãe?"
   }
  ],
  "sources": [
-  "9018778",
-  "2812082",
-  "11956604",
-  "379075",
-  "7413675",
-  "6942215",
-  "1743344",
-  "360810",
-  "12584145",
-  "1037499"
+  "804487",
+  "5591628",
+  "727070",
+  "1488260",
+  "6084",
+  "1422972"
  ]
 }

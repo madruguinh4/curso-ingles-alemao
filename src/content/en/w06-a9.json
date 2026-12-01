@@ -9,24 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "tiger",
-     "translation": "tigre"
+     "term": "quite",
+     "translation": "bastante"
     },
     {
-     "term": "candy",
-     "translation": "bala, doce"
+     "term": "lawyer",
+     "translation": "advogado"
     },
     {
-     "term": "spend",
-     "translation": "gastar"
-    },
-    {
-     "term": "mountain",
-     "translation": "montanha"
-    },
-    {
-     "term": "famous",
-     "translation": "famoso"
+     "term": "similar",
+     "translation": "parecido"
     }
    ]
   },
@@ -37,24 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "tiger",
-     "translation": "tigre"
+     "term": "quite",
+     "translation": "bastante"
     },
     {
-     "term": "candy",
-     "translation": "bala, doce"
+     "term": "lawyer",
+     "translation": "advogado"
     },
     {
-     "term": "spend",
-     "translation": "gastar"
-    },
-    {
-     "term": "mountain",
-     "translation": "montanha"
-    },
-    {
-     "term": "famous",
-     "translation": "famoso"
+     "term": "similar",
+     "translation": "parecido"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "butterfly",
-     "translation": "borboleta"
+     "term": "helpful",
+     "translation": "prestativo"
     },
     {
-     "term": "ship",
-     "translation": "navio"
+     "term": "lend",
+     "translation": "emprestar"
     },
     {
-     "term": "hobby",
-     "translation": "passatempo"
+     "term": "perfect",
+     "translation": "perfeito"
     },
     {
-     "term": "interested",
-     "translation": "interessado"
-    },
-    {
-     "term": "grammar",
-     "translation": "gramática"
+     "term": "report",
+     "translation": "relatório"
     }
    ]
   },
@@ -91,232 +71,295 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "butterfly",
-     "translation": "borboleta"
+     "term": "helpful",
+     "translation": "prestativo"
     },
     {
-     "term": "ship",
-     "translation": "navio"
+     "term": "lend",
+     "translation": "emprestar"
     },
     {
-     "term": "hobby",
-     "translation": "passatempo"
+     "term": "perfect",
+     "translation": "perfeito"
     },
     {
-     "term": "interested",
-     "translation": "interessado"
+     "term": "report",
+     "translation": "relatório"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "worried",
+     "translation": "preocupado"
     },
     {
-     "term": "grammar",
-     "translation": "gramática"
+     "term": "private",
+     "translation": "particular"
+    },
+    {
+     "term": "straight",
+     "translation": "reto"
+    },
+    {
+     "term": "ahead",
+     "translation": "em frente, adiante"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "worried",
+     "translation": "preocupado"
+    },
+    {
+     "term": "private",
+     "translation": "particular"
+    },
+    {
+     "term": "straight",
+     "translation": "reto"
+    },
+    {
+     "term": "ahead",
+     "translation": "em frente, adiante"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w06-a9-s1",
-   "explanation": "tiger = tigre",
+   "explanation": "quite = bastante",
    "example": {
-    "text": "That is not a tiger.",
-    "translation": "Aquilo não é um tigre."
+    "text": "This coffee is quite strong.",
+    "translation": "Esse café está muito forte."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "That is not a tiger.",
+   "text": "This coffee is quite strong.",
    "rate": 0.8,
    "options": [
-    "Vocês comem doces demais.",
-    "Quanto você quer gastar?",
-    "Aquilo não é um tigre."
+    "A minha mãe é advogada.",
+    "Somos muito similares.",
+    "Esse café está muito forte."
    ],
    "answer": 2,
    "why": [
-    "“Vocês comem doces demais.” se diz “You eat too much candy.”.",
-    "“Quanto você quer gastar?” se diz “How much do you want to spend?”.",
+    "“A minha mãe é advogada.” se diz “My mother is a lawyer.”.",
+    "“Somos muito similares.” se diz “We are very similar.”.",
     ""
    ]
   },
   {
    "id": "en-w06-a9-s2",
-   "explanation": "candy = bala, doce",
+   "explanation": "lawyer = advogado",
    "example": {
-    "text": "You eat too much candy.",
-    "translation": "Vocês comem doces demais."
+    "text": "My mother is a lawyer.",
+    "translation": "A minha mãe é advogada."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Vocês comem doces demais.”",
+   "prompt": "Monte: “A minha mãe é advogada.”",
    "tokens": [
-    "You",
-    "eat",
-    "too",
-    "much",
-    "candy"
+    "My",
+    "mother",
+    "is",
+    "a",
+    "lawyer"
    ],
-   "answer": "You eat too much candy"
+   "answer": "My mother is a lawyer"
   },
   {
    "id": "en-w06-a9-s3",
-   "explanation": "spend = gastar",
+   "explanation": "similar = parecido",
    "example": {
-    "text": "How much do you want to spend?",
-    "translation": "Quanto você quer gastar?"
+    "text": "We are very similar.",
+    "translation": "Somos muito similares."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "How much do you want to ___? (Quanto você quer gastar?)",
+   "prompt": "We are very ___. (Somos muito similares.)",
    "answers": [
-    "spend"
+    "similar"
    ]
   },
   {
    "id": "en-w06-a9-s4",
-   "explanation": "mountain = montanha",
+   "explanation": "helpful = prestativo",
    "example": {
-    "text": "Look at this high mountain!",
-    "translation": "Olhe para esta montanha alta!"
+    "text": "How is that helpful?",
+    "translation": "Como isso é útil?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Look at this high mountain!",
+   "text": "How is that helpful?",
    "rate": 0.8,
    "options": [
-    "Olhe para esta montanha alta!",
-    "Sou um ator famoso.",
-    "Imagino que sou uma borboleta."
+    "Como isso é útil?",
+    "Por favor, me empreste a sua faca.",
+    "Ele está longe de ser perfeito."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Sou um ator famoso.” se diz “I am a famous actor.”.",
-    "“Imagino que sou uma borboleta.” se diz “I imagine I am a butterfly.”."
+    "“Por favor, me empreste a sua faca.” se diz “Please lend me your knife.”.",
+    "“Ele está longe de ser perfeito.” se diz “He is far from perfect.”."
    ]
   },
   {
    "id": "en-w06-a9-s5",
-   "explanation": "famous = famoso",
+   "explanation": "lend = emprestar",
    "example": {
-    "text": "I am a famous actor.",
-    "translation": "Sou um ator famoso."
+    "text": "Please lend me your knife.",
+    "translation": "Por favor, me empreste a sua faca."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Sou um ator famoso.”",
+   "prompt": "Monte: “Por favor, me empreste a sua faca.”",
    "tokens": [
-    "I",
-    "am",
-    "a",
-    "famous",
-    "actor"
+    "Please",
+    "lend",
+    "me",
+    "your",
+    "knife"
    ],
-   "answer": "I am a famous actor"
+   "answer": "Please lend me your knife"
   },
   {
    "id": "en-w06-a9-s6",
-   "explanation": "butterfly = borboleta",
+   "explanation": "perfect = perfeito",
    "example": {
-    "text": "I imagine I am a butterfly.",
-    "translation": "Imagino que sou uma borboleta."
+    "text": "He is far from perfect.",
+    "translation": "Ele está longe de ser perfeito."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I imagine I am a ___. (Imagino que sou uma borboleta.)",
+   "prompt": "He is far from ___. (Ele está longe de ser perfeito.)",
    "answers": [
-    "butterfly"
+    "perfect"
    ]
   },
   {
    "id": "en-w06-a9-s7",
-   "explanation": "ship = navio",
+   "explanation": "report = relatório",
    "example": {
-    "text": "This is a ship.",
-    "translation": "Isto é um navio."
+    "text": "This is not the report.",
+    "translation": "Este não é o relatório."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is a ship.",
+   "text": "This is not the report.",
    "rate": 0.8,
    "options": [
-    "Isto é um navio.",
-    "Qual é o seu passatempo favorito?",
-    "Você tem interesse por música?"
+    "Este não é o relatório.",
+    "Eu sei que está preocupado.",
+    "Eu tenho um professor particular."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Qual é o seu passatempo favorito?” se diz “What is your favorite hobby?”.",
-    "“Você tem interesse por música?” se diz “Are you interested in music?”."
+    "“Eu sei que está preocupado.” se diz “I know that you're worried.”.",
+    "“Eu tenho um professor particular.” se diz “I have a private teacher.”."
    ]
   },
   {
    "id": "en-w06-a9-s8",
-   "explanation": "hobby = passatempo",
+   "explanation": "worried = preocupado",
    "example": {
-    "text": "What is your favorite hobby?",
-    "translation": "Qual é o seu passatempo favorito?"
+    "text": "I know that you're worried.",
+    "translation": "Eu sei que está preocupado."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Qual é o seu passatempo favorito?”",
+   "prompt": "Monte: “Eu sei que está preocupado.”",
    "tokens": [
-    "What",
-    "is",
-    "your",
-    "favorite",
-    "hobby"
+    "I",
+    "know",
+    "that",
+    "you're",
+    "worried"
    ],
-   "answer": "What is your favorite hobby"
+   "answer": "I know that you're worried"
   },
   {
    "id": "en-w06-a9-s9",
-   "explanation": "interested = interessado",
+   "explanation": "private = particular",
    "example": {
-    "text": "Are you interested in music?",
-    "translation": "Você tem interesse por música?"
+    "text": "I have a private teacher.",
+    "translation": "Eu tenho um professor particular."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Are you ___ in music? (Você tem interesse por música?)",
+   "prompt": "I have a ___ teacher. (Eu tenho um professor particular.)",
    "answers": [
-    "interested"
-   ]
-  },
-  {
-   "id": "en-w06-a9-s10",
-   "explanation": "grammar = gramática",
-   "example": {
-    "text": "I have a grammar book.",
-    "translation": "Eu tenho um livro de gramática."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I have a grammar book.",
-   "rate": 0.8,
-   "options": [
-    "Aquilo não é um tigre.",
-    "Eu tenho um livro de gramática.",
-    "Vocês comem doces demais."
-   ],
-   "answer": 1,
-   "why": [
-    "“Aquilo não é um tigre.” se diz “That is not a tiger.”.",
-    "",
-    "“Vocês comem doces demais.” se diz “You eat too much candy.”."
+    "private"
    ]
   },
   {
    "id": "en-w06-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "That is not a tiger.",
+   "text": "This coffee is quite strong.",
    "answers": [
-    "That is not a tiger."
+    "This coffee is quite strong."
    ],
-   "explanation": "Aquilo não é um tigre.",
+   "explanation": "Esse café está muito forte.",
    "lang": "en",
    "example": {
-    "text": "That is not a tiger.",
-    "translation": "Aquilo não é um tigre."
+    "text": "This coffee is quite strong.",
+    "translation": "Esse café está muito forte."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The hotel",
+   "sentences": [
+    {
+     "text": "Excuse me, where is the hotel?",
+     "translation": "Com licença, onde fica o hotel?"
+    },
+    {
+     "text": "Go straight ahead and turn left at the bank.",
+     "translation": "Siga em frente e vire à esquerda no banco."
+    },
+    {
+     "text": "The hotel is next to the park, on the right.",
+     "translation": "O hotel fica ao lado do parque, à direita."
+    },
+    {
+     "text": "It's not far.",
+     "translation": "Não é longe."
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde fica o hotel?",
+   "options": [
+    "Ao lado do banco",
+    "Ao lado do parque",
+    "Na estação"
+   ],
+   "answer": 1,
+   "explanation": "Ao lado do parque.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "The hotel is next to the park, on the right.",
+    "translation": "O hotel fica ao lado do parque, à direita."
    }
   }
  ],
@@ -325,7 +368,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "That is not a tiger.\nYou eat too much candy.\nHow much do you want to spend?",
+  "model": "This coffee is quite strong.\nMy mother is a lawyer.\nWe are very similar.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +378,91 @@
  "vocabulary": [
   {
    "id": "en-w06-a9-v1",
-   "term": "tiger",
-   "translation": "tigre",
-   "example": "That is not a tiger.",
-   "exampleTranslation": "Aquilo não é um tigre."
+   "term": "quite",
+   "translation": "bastante",
+   "example": "This coffee is quite strong.",
+   "exampleTranslation": "Esse café está muito forte."
   },
   {
    "id": "en-w06-a9-v2",
-   "term": "candy",
-   "translation": "bala, doce",
-   "example": "You eat too much candy.",
-   "exampleTranslation": "Vocês comem doces demais."
+   "term": "lawyer",
+   "translation": "advogado",
+   "example": "My mother is a lawyer.",
+   "exampleTranslation": "A minha mãe é advogada."
   },
   {
    "id": "en-w06-a9-v3",
-   "term": "spend",
-   "translation": "gastar",
-   "example": "How much do you want to spend?",
-   "exampleTranslation": "Quanto você quer gastar?"
+   "term": "similar",
+   "translation": "parecido",
+   "example": "We are very similar.",
+   "exampleTranslation": "Somos muito similares."
   },
   {
    "id": "en-w06-a9-v4",
-   "term": "mountain",
-   "translation": "montanha",
-   "example": "Look at this high mountain!",
-   "exampleTranslation": "Olhe para esta montanha alta!"
+   "term": "helpful",
+   "translation": "prestativo",
+   "example": "How is that helpful?",
+   "exampleTranslation": "Como isso é útil?"
   },
   {
    "id": "en-w06-a9-v5",
-   "term": "famous",
-   "translation": "famoso",
-   "example": "I am a famous actor.",
-   "exampleTranslation": "Sou um ator famoso."
+   "term": "lend",
+   "translation": "emprestar",
+   "example": "Please lend me your knife.",
+   "exampleTranslation": "Por favor, me empreste a sua faca."
   },
   {
    "id": "en-w06-a9-v6",
-   "term": "butterfly",
-   "translation": "borboleta",
-   "example": "I imagine I am a butterfly.",
-   "exampleTranslation": "Imagino que sou uma borboleta."
+   "term": "perfect",
+   "translation": "perfeito",
+   "example": "He is far from perfect.",
+   "exampleTranslation": "Ele está longe de ser perfeito."
   },
   {
    "id": "en-w06-a9-v7",
-   "term": "ship",
-   "translation": "navio",
-   "example": "This is a ship.",
-   "exampleTranslation": "Isto é um navio."
+   "term": "report",
+   "translation": "relatório",
+   "example": "This is not the report.",
+   "exampleTranslation": "Este não é o relatório."
   },
   {
    "id": "en-w06-a9-v8",
-   "term": "hobby",
-   "translation": "passatempo",
-   "example": "What is your favorite hobby?",
-   "exampleTranslation": "Qual é o seu passatempo favorito?"
+   "term": "worried",
+   "translation": "preocupado",
+   "example": "I know that you're worried.",
+   "exampleTranslation": "Eu sei que está preocupado."
   },
   {
    "id": "en-w06-a9-v9",
-   "term": "interested",
-   "translation": "interessado",
-   "example": "Are you interested in music?",
-   "exampleTranslation": "Você tem interesse por música?"
+   "term": "private",
+   "translation": "particular",
+   "example": "I have a private teacher.",
+   "exampleTranslation": "Eu tenho um professor particular."
   },
   {
-   "id": "en-w06-a9-v10",
-   "term": "grammar",
-   "translation": "gramática",
-   "example": "I have a grammar book.",
-   "exampleTranslation": "Eu tenho um livro de gramática."
+   "id": "en-w06-a9-x1",
+   "term": "straight",
+   "translation": "reto",
+   "example": "Go straight ahead and turn left at the bank.",
+   "exampleTranslation": "Siga em frente e vire à esquerda no banco."
+  },
+  {
+   "id": "en-w06-a9-x2",
+   "term": "ahead",
+   "translation": "em frente, adiante",
+   "example": "Go straight ahead and turn left at the bank.",
+   "exampleTranslation": "Siga em frente e vire à esquerda no banco."
   }
  ],
  "sources": [
-  "67094",
-  "9180320",
-  "2013885",
-  "1196798",
-  "262072",
-  "11187502",
-  "8170446",
-  "8699004",
-  "69629",
-  "3944988"
+  "2276333",
+  "1771641",
+  "991998",
+  "2647684",
+  "36536",
+  "294901",
+  "8243462",
+  "7521241",
+  "2915019"
  ]
 }

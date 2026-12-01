@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "offer",
-     "translation": "oferecer"
+     "term": "West",
+     "translation": "oeste"
     },
     {
-     "term": "novel",
-     "translation": "romance (livro)"
+     "term": "slide",
+     "translation": "escorregar"
     },
     {
-     "term": "friendship",
-     "translation": "amizade"
+     "term": "center",
+     "translation": "centro"
     },
     {
-     "term": "fail",
-     "translation": "falhar"
-    },
-    {
-     "term": "whole",
-     "translation": "inteiro"
+     "term": "theory",
+     "translation": "teoria"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "offer",
-     "translation": "oferecer"
+     "term": "West",
+     "translation": "oeste"
     },
     {
-     "term": "novel",
-     "translation": "romance (livro)"
+     "term": "slide",
+     "translation": "escorregar"
     },
     {
-     "term": "friendship",
-     "translation": "amizade"
+     "term": "center",
+     "translation": "centro"
     },
     {
-     "term": "fail",
-     "translation": "falhar"
-    },
-    {
-     "term": "whole",
-     "translation": "inteiro"
+     "term": "theory",
+     "translation": "teoria"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "furniture",
-     "translation": "móveis"
+     "term": "curious",
+     "translation": "curioso"
     },
     {
-     "term": "fix",
-     "translation": "consertar"
+     "term": "propose",
+     "translation": "propor"
     },
     {
-     "term": "pass",
-     "translation": "passar"
+     "term": "Justice",
+     "translation": "justiça"
     },
     {
-     "term": "purpose",
-     "translation": "propósito"
-    },
-    {
-     "term": "cause",
-     "translation": "causar"
+     "term": "independent",
+     "translation": "independente"
     }
    ]
   },
@@ -91,232 +79,294 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "furniture",
-     "translation": "móveis"
+     "term": "curious",
+     "translation": "curioso"
     },
     {
-     "term": "fix",
-     "translation": "consertar"
+     "term": "propose",
+     "translation": "propor"
     },
     {
-     "term": "pass",
-     "translation": "passar"
+     "term": "Justice",
+     "translation": "justiça"
     },
     {
-     "term": "purpose",
-     "translation": "propósito"
+     "term": "independent",
+     "translation": "independente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "luggage",
+     "translation": "bagagem"
     },
     {
-     "term": "cause",
-     "translation": "causar"
+     "term": "father's",
+     "translation": "do pai"
+    },
+    {
+     "term": "having",
+     "translation": "tendo, comendo"
+    },
+    {
+     "term": "him",
+     "translation": "ele, o"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "luggage",
+     "translation": "bagagem"
+    },
+    {
+     "term": "father's",
+     "translation": "do pai"
+    },
+    {
+     "term": "having",
+     "translation": "tendo, comendo"
+    },
+    {
+     "term": "him",
+     "translation": "ele, o"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w11-a9-s1",
-   "explanation": "offer = oferecer",
+   "explanation": "West = oeste",
    "example": {
-    "text": "What more can we offer?",
-    "translation": "O que mais nós podemos oferecer?"
+    "text": "I'm from the West Coast.",
+    "translation": "Eu sou da costa oeste."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "What more can we offer?",
+   "text": "I'm from the West Coast.",
    "rate": 0.95,
    "options": [
-    "O que mais nós podemos oferecer?",
-    "Você devia escrever um romance.",
-    "O que é melhor do que a amizade?"
+    "Eu sou da costa oeste.",
+    "Eu estava no escorregador.",
+    "Ele trabalha num call center."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você devia escrever um romance.” se diz “You should write a novel.”.",
-    "“O que é melhor do que a amizade?” se diz “What is better than friendship?”."
+    "“Eu estava no escorregador.” se diz “I was on the slide.”.",
+    "“Ele trabalha num call center.” se diz “He works in a call center.”."
    ]
   },
   {
    "id": "en-w11-a9-s2",
-   "explanation": "novel = romance (livro)",
+   "explanation": "slide = escorregar",
    "example": {
-    "text": "You should write a novel.",
-    "translation": "Você devia escrever um romance."
+    "text": "I was on the slide.",
+    "translation": "Eu estava no escorregador."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você devia escrever um romance.”",
+   "prompt": "Monte: “Eu estava no escorregador.”",
    "tokens": [
-    "You",
-    "should",
-    "write",
-    "a",
-    "novel"
+    "I",
+    "was",
+    "on",
+    "the",
+    "slide"
    ],
-   "answer": "You should write a novel"
+   "answer": "I was on the slide"
   },
   {
    "id": "en-w11-a9-s3",
-   "explanation": "friendship = amizade",
+   "explanation": "center = centro",
    "example": {
-    "text": "What is better than friendship?",
-    "translation": "O que é melhor do que a amizade?"
+    "text": "He works in a call center.",
+    "translation": "Ele trabalha num call center."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "What is better than ___? (O que é melhor do que a amizade?)",
+   "prompt": "He works in a call ___. (Ele trabalha num call center.)",
    "answers": [
-    "friendship"
+    "center"
    ]
   },
   {
    "id": "en-w11-a9-s4",
-   "explanation": "fail = falhar",
+   "explanation": "theory = teoria",
    "example": {
-    "text": "What if we should fail?",
-    "translation": "E daí se tivéssemos fracassado?"
+    "text": "Do you have a theory?",
+    "translation": "Você tem uma teoria?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "What if we should fail?",
+   "text": "Do you have a theory?",
    "rate": 0.95,
    "options": [
-    "E daí se tivéssemos fracassado?",
-    "Onde você estava o tempo todo?",
-    "Não tenho nenhuma mobília."
+    "Você tem uma teoria?",
+    "Ele era muito curioso.",
+    "Eu gostaria de propor uma coisa."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Onde você estava o tempo todo?” se diz “Where were you that whole time?”.",
-    "“Não tenho nenhuma mobília.” se diz “I don't have any furniture.”."
+    "“Ele era muito curioso.” se diz “He was too curious.”.",
+    "“Eu gostaria de propor uma coisa.” se diz “I'd like to propose something.”."
    ]
   },
   {
    "id": "en-w11-a9-s5",
-   "explanation": "whole = inteiro",
+   "explanation": "curious = curioso",
    "example": {
-    "text": "Where were you that whole time?",
-    "translation": "Onde você estava o tempo todo?"
+    "text": "He was too curious.",
+    "translation": "Ele era muito curioso."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Onde você estava o tempo todo?”",
+   "prompt": "Monte: “Ele era muito curioso.”",
    "tokens": [
-    "Where",
-    "were",
-    "you",
-    "that",
-    "whole",
-    "time"
+    "He",
+    "was",
+    "too",
+    "curious"
    ],
-   "answer": "Where were you that whole time"
+   "answer": "He was too curious"
   },
   {
    "id": "en-w11-a9-s6",
-   "explanation": "furniture = móveis",
+   "explanation": "propose = propor",
    "example": {
-    "text": "I don't have any furniture.",
-    "translation": "Não tenho nenhuma mobília."
+    "text": "I'd like to propose something.",
+    "translation": "Eu gostaria de propor uma coisa."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I don't have any ___. (Não tenho nenhuma mobília.)",
+   "prompt": "I'd like to ___ something. (Eu gostaria de propor uma coisa.)",
    "answers": [
-    "furniture"
+    "propose"
    ]
   },
   {
    "id": "en-w11-a9-s7",
-   "explanation": "fix = consertar",
+   "explanation": "Justice = justiça",
    "example": {
-    "text": "I have to fix this.",
-    "translation": "Eu tenho de consertar isto."
+    "text": "Justice is expensive.",
+    "translation": "A justiça é cara."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I have to fix this.",
+   "text": "Justice is expensive.",
    "rate": 0.95,
    "options": [
-    "Eu tenho de consertar isto.",
-    "Eles não passarão!",
-    "Todo mundo deveria ter um objetivo."
+    "A justiça é cara.",
+    "Eu sou uma pessoa muito independente.",
+    "Qual é a sua bagagem?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eles não passarão!” se diz “They will not pass!”.",
-    "“Todo mundo deveria ter um objetivo.” se diz “Everybody should have a purpose.”."
+    "“Eu sou uma pessoa muito independente.” se diz “I'm a very independent person.”.",
+    "“Qual é a sua bagagem?” se diz “Which is your luggage?”."
    ]
   },
   {
    "id": "en-w11-a9-s8",
-   "explanation": "pass = passar",
+   "explanation": "independent = independente",
    "example": {
-    "text": "They will not pass!",
-    "translation": "Eles não passarão!"
+    "text": "I'm a very independent person.",
+    "translation": "Eu sou uma pessoa muito independente."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eles não passarão!”",
+   "prompt": "Monte: “Eu sou uma pessoa muito independente.”",
    "tokens": [
-    "They",
-    "will",
-    "not",
-    "pass"
+    "I'm",
+    "a",
+    "very",
+    "independent",
+    "person"
    ],
-   "answer": "They will not pass"
+   "answer": "I'm a very independent person"
   },
   {
    "id": "en-w11-a9-s9",
-   "explanation": "purpose = propósito",
+   "explanation": "luggage = bagagem",
    "example": {
-    "text": "Everybody should have a purpose.",
-    "translation": "Todo mundo deveria ter um objetivo."
+    "text": "Which is your luggage?",
+    "translation": "Qual é a sua bagagem?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Everybody should have a ___. (Todo mundo deveria ter um objetivo.)",
+   "prompt": "Which is your ___? (Qual é a sua bagagem?)",
    "answers": [
-    "purpose"
-   ]
-  },
-  {
-   "id": "en-w11-a9-s10",
-   "explanation": "cause = causar",
-   "example": {
-    "text": "It does cause a problem, doesn't it?",
-    "translation": "Isso causa um problema mesmo, não é?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "It does cause a problem, doesn't it?",
-   "rate": 0.95,
-   "options": [
-    "O que mais nós podemos oferecer?",
-    "Você devia escrever um romance.",
-    "Isso causa um problema mesmo, não é?"
-   ],
-   "answer": 2,
-   "why": [
-    "“O que mais nós podemos oferecer?” se diz “What more can we offer?”.",
-    "“Você devia escrever um romance.” se diz “You should write a novel.”.",
-    ""
+    "luggage"
    ]
   },
   {
    "id": "en-w11-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "What more can we offer?",
+   "text": "I'm from the West Coast.",
    "answers": [
-    "What more can we offer?"
+    "I'm from the West Coast."
    ],
-   "explanation": "O que mais nós podemos oferecer?",
+   "explanation": "Eu sou da costa oeste.",
    "lang": "en",
    "example": {
-    "text": "What more can we offer?",
-    "translation": "O que mais nós podemos oferecer?"
+    "text": "I'm from the West Coast.",
+    "translation": "Eu sou da costa oeste."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The birthday",
+   "sentences": [
+    {
+     "text": "My father's birthday is on Saturday.",
+     "translation": "O aniversário do meu pai é no sábado."
+    },
+    {
+     "text": "We're having dinner at his favorite restaurant.",
+     "translation": "Vamos jantar no restaurante favorito dele."
+    },
+    {
+     "text": "If he likes the present, he will be very happy.",
+     "translation": "Se ele gostar do presente, vai ficar muito feliz."
+    },
+    {
+     "text": "I won't tell him anything!",
+     "translation": "Não vou contar nada a ele!"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde vão jantar?",
+   "options": [
+    "Em casa",
+    "No cinema",
+    "No restaurante favorito dele"
+   ],
+   "answer": 2,
+   "explanation": "No restaurante favorito dele.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "We're having dinner at his favorite restaurant.",
+    "translation": "Vamos jantar no restaurante favorito dele."
    }
   }
  ],
@@ -325,7 +375,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "What more can we offer?\nYou should write a novel.\nWhat is better than friendship?",
+  "model": "I'm from the West Coast.\nI was on the slide.\nHe works in a call center.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +385,98 @@
  "vocabulary": [
   {
    "id": "en-w11-a9-v1",
-   "term": "offer",
-   "translation": "oferecer",
-   "example": "What more can we offer?",
-   "exampleTranslation": "O que mais nós podemos oferecer?"
+   "term": "West",
+   "translation": "oeste",
+   "example": "I'm from the West Coast.",
+   "exampleTranslation": "Eu sou da costa oeste."
   },
   {
    "id": "en-w11-a9-v2",
-   "term": "novel",
-   "translation": "romance (livro)",
-   "example": "You should write a novel.",
-   "exampleTranslation": "Você devia escrever um romance."
+   "term": "slide",
+   "translation": "escorregar",
+   "example": "I was on the slide.",
+   "exampleTranslation": "Eu estava no escorregador."
   },
   {
    "id": "en-w11-a9-v3",
-   "term": "friendship",
-   "translation": "amizade",
-   "example": "What is better than friendship?",
-   "exampleTranslation": "O que é melhor do que a amizade?"
+   "term": "center",
+   "translation": "centro",
+   "example": "He works in a call center.",
+   "exampleTranslation": "Ele trabalha num call center."
   },
   {
    "id": "en-w11-a9-v4",
-   "term": "fail",
-   "translation": "falhar",
-   "example": "What if we should fail?",
-   "exampleTranslation": "E daí se tivéssemos fracassado?"
+   "term": "theory",
+   "translation": "teoria",
+   "example": "Do you have a theory?",
+   "exampleTranslation": "Você tem uma teoria?"
   },
   {
    "id": "en-w11-a9-v5",
-   "term": "whole",
-   "translation": "inteiro",
-   "example": "Where were you that whole time?",
-   "exampleTranslation": "Onde você estava o tempo todo?"
+   "term": "curious",
+   "translation": "curioso",
+   "example": "He was too curious.",
+   "exampleTranslation": "Ele era muito curioso."
   },
   {
    "id": "en-w11-a9-v6",
-   "term": "furniture",
-   "translation": "móveis",
-   "example": "I don't have any furniture.",
-   "exampleTranslation": "Não tenho nenhuma mobília."
+   "term": "propose",
+   "translation": "propor",
+   "example": "I'd like to propose something.",
+   "exampleTranslation": "Eu gostaria de propor uma coisa."
   },
   {
    "id": "en-w11-a9-v7",
-   "term": "fix",
-   "translation": "consertar",
-   "example": "I have to fix this.",
-   "exampleTranslation": "Eu tenho de consertar isto."
+   "term": "Justice",
+   "translation": "justiça",
+   "example": "Justice is expensive.",
+   "exampleTranslation": "A justiça é cara."
   },
   {
    "id": "en-w11-a9-v8",
-   "term": "pass",
-   "translation": "passar",
-   "example": "They will not pass!",
-   "exampleTranslation": "Eles não passarão!"
+   "term": "independent",
+   "translation": "independente",
+   "example": "I'm a very independent person.",
+   "exampleTranslation": "Eu sou uma pessoa muito independente."
   },
   {
    "id": "en-w11-a9-v9",
-   "term": "purpose",
-   "translation": "propósito",
-   "example": "Everybody should have a purpose.",
-   "exampleTranslation": "Todo mundo deveria ter um objetivo."
+   "term": "luggage",
+   "translation": "bagagem",
+   "example": "Which is your luggage?",
+   "exampleTranslation": "Qual é a sua bagagem?"
   },
   {
-   "id": "en-w11-a9-v10",
-   "term": "cause",
-   "translation": "causar",
-   "example": "It does cause a problem, doesn't it?",
-   "exampleTranslation": "Isso causa um problema mesmo, não é?"
+   "id": "en-w11-a9-x1",
+   "term": "father's",
+   "translation": "do pai",
+   "example": "My father's birthday is on Saturday.",
+   "exampleTranslation": "O aniversário do meu pai é no sábado."
+  },
+  {
+   "id": "en-w11-a9-x2",
+   "term": "having",
+   "translation": "tendo, comendo",
+   "example": "We're having dinner at his favorite restaurant.",
+   "exampleTranslation": "Vamos jantar no restaurante favorito dele."
+  },
+  {
+   "id": "en-w11-a9-x3",
+   "term": "him",
+   "translation": "ele, o",
+   "example": "I won't tell him anything!",
+   "exampleTranslation": "Não vou contar nada a ele!"
   }
  ],
  "sources": [
-  "3738389",
-  "4198391",
-  "780852",
-  "23512",
-  "3730555",
-  "2276035",
-  "2360474",
-  "816864",
-  "681826",
-  "2663143"
+  "1912020",
+  "11880778",
+  "1777409",
+  "2547956",
+  "1055447",
+  "8936784",
+  "1867",
+  "5642782",
+  "2218"
  ]
 }

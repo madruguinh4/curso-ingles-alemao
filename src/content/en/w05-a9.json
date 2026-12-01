@@ -2,31 +2,23 @@
  "id": "en-w05-a9",
  "weekId": "en-w05",
  "language": "en",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "sofa",
-     "translation": "sofá"
+     "term": "body",
+     "translation": "corpo"
     },
     {
-     "term": "interesting",
-     "translation": "interessante"
+     "term": "personal",
+     "translation": "pessoal"
     },
     {
-     "term": "cute",
-     "translation": "fofo"
-    },
-    {
-     "term": "building",
-     "translation": "prédio"
-    },
-    {
-     "term": "notebook",
-     "translation": "caderno"
+     "term": "successful",
+     "translation": "bem-sucedido"
     }
    ]
   },
@@ -37,24 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "sofa",
-     "translation": "sofá"
+     "term": "body",
+     "translation": "corpo"
     },
     {
-     "term": "interesting",
-     "translation": "interessante"
+     "term": "personal",
+     "translation": "pessoal"
     },
     {
-     "term": "cute",
-     "translation": "fofo"
-    },
-    {
-     "term": "building",
-     "translation": "prédio"
-    },
-    {
-     "term": "notebook",
-     "translation": "caderno"
+     "term": "successful",
+     "translation": "bem-sucedido"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "club",
-     "translation": "clube"
+     "term": "pet",
+     "translation": "animal de estimação"
     },
     {
-     "term": "second",
-     "translation": "segundo"
+     "term": "ugly",
+     "translation": "feio"
     },
     {
-     "term": "cousin",
-     "translation": "primo"
+     "term": "Wednesday",
+     "translation": "quarta-feira"
     },
     {
-     "term": "bear",
-     "translation": "urso"
-    },
-    {
-     "term": "husband",
-     "translation": "marido"
+     "term": "top",
+     "translation": "topo"
     }
    ]
   },
@@ -91,232 +71,296 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "club",
-     "translation": "clube"
+     "term": "pet",
+     "translation": "animal de estimação"
     },
     {
-     "term": "second",
-     "translation": "segundo"
+     "term": "ugly",
+     "translation": "feio"
     },
     {
-     "term": "cousin",
-     "translation": "primo"
+     "term": "Wednesday",
+     "translation": "quarta-feira"
     },
     {
-     "term": "bear",
-     "translation": "urso"
+     "term": "top",
+     "translation": "topo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "awake",
+     "translation": "acordado"
     },
     {
-     "term": "husband",
-     "translation": "marido"
+     "term": "tool",
+     "translation": "ferramenta"
+    },
+    {
+     "term": "I'd",
+     "translation": "eu (faria)"
+    },
+    {
+     "term": "sorry",
+     "translation": "desculpe"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "awake",
+     "translation": "acordado"
+    },
+    {
+     "term": "tool",
+     "translation": "ferramenta"
+    },
+    {
+     "term": "I'd",
+     "translation": "eu (faria)"
+    },
+    {
+     "term": "sorry",
+     "translation": "desculpe"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w05-a9-s1",
-   "explanation": "sofa = sofá",
+   "explanation": "body = corpo",
    "example": {
-    "text": "How much is this sofa?",
-    "translation": "Quanto custa este sofá?"
+    "text": "She has a great body.",
+    "translation": "Ela tem um ótimo corpo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "How much is this sofa?",
+   "text": "She has a great body.",
    "rate": 0.8,
    "options": [
-    "Esta é uma história interessante.",
-    "Quanto custa este sofá?",
-    "Que menininho fofo!"
+    "Sabemos pouco sobre sua história pessoal.",
+    "Ela tem um ótimo corpo.",
+    "O trabalho foi bem-sucedido."
    ],
    "answer": 1,
    "why": [
-    "“Esta é uma história interessante.” se diz “This is an interesting story.”.",
+    "“Sabemos pouco sobre sua história pessoal.” se diz “We know little of his personal history.”.",
     "",
-    "“Que menininho fofo!” se diz “What a cute little boy!”."
+    "“O trabalho foi bem-sucedido.” se diz “The work was successful.”."
    ]
   },
   {
    "id": "en-w05-a9-s2",
-   "explanation": "interesting = interessante",
+   "explanation": "personal = pessoal",
    "example": {
-    "text": "This is an interesting story.",
-    "translation": "Esta é uma história interessante."
+    "text": "We know little of his personal history.",
+    "translation": "Sabemos pouco sobre sua história pessoal."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Esta é uma história interessante.”",
+   "prompt": "Monte: “Sabemos pouco sobre sua história pessoal.”",
    "tokens": [
-    "This",
-    "is",
-    "an",
-    "interesting",
-    "story"
+    "We",
+    "know",
+    "little",
+    "of",
+    "his",
+    "personal",
+    "history"
    ],
-   "answer": "This is an interesting story"
+   "answer": "We know little of his personal history"
   },
   {
    "id": "en-w05-a9-s3",
-   "explanation": "cute = fofo",
+   "explanation": "successful = bem-sucedido",
    "example": {
-    "text": "What a cute little boy!",
-    "translation": "Que menininho fofo!"
+    "text": "The work was successful.",
+    "translation": "O trabalho foi bem-sucedido."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "What a ___ little boy! (Que menininho fofo!)",
+   "prompt": "The work was ___. (O trabalho foi bem-sucedido.)",
    "answers": [
-    "cute"
+    "successful"
    ]
   },
   {
    "id": "en-w05-a9-s4",
-   "explanation": "building = prédio",
+   "explanation": "pet = animal de estimação",
    "example": {
-    "text": "How high is that building?",
-    "translation": "Quão alto é aquele imóvel?"
+    "text": "Do you have a pet?",
+    "translation": "Você tem um bicho de estimação?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "How high is that building?",
+   "text": "Do you have a pet?",
    "rate": 0.8,
    "options": [
-    "Esse é um caderno verde.",
-    "Quão alto é aquele imóvel?",
-    "Tom está em um clube de livro."
+    "O meu cabelo é muito feio.",
+    "Você tem um bicho de estimação?",
+    "É quarta-feira."
    ],
    "answer": 1,
    "why": [
-    "“Esse é um caderno verde.” se diz “This is a green notebook.”.",
+    "“O meu cabelo é muito feio.” se diz “My hair is very ugly.”.",
     "",
-    "“Tom está em um clube de livro.” se diz “Tom is in a book club.”."
+    "“É quarta-feira.” se diz “It is Wednesday.”."
    ]
   },
   {
    "id": "en-w05-a9-s5",
-   "explanation": "notebook = caderno",
+   "explanation": "ugly = feio",
    "example": {
-    "text": "This is a green notebook.",
-    "translation": "Esse é um caderno verde."
+    "text": "My hair is very ugly.",
+    "translation": "O meu cabelo é muito feio."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Esse é um caderno verde.”",
+   "prompt": "Monte: “O meu cabelo é muito feio.”",
    "tokens": [
-    "This",
+    "My",
+    "hair",
     "is",
-    "a",
-    "green",
-    "notebook"
+    "very",
+    "ugly"
    ],
-   "answer": "This is a green notebook"
+   "answer": "My hair is very ugly"
   },
   {
    "id": "en-w05-a9-s6",
-   "explanation": "club = clube",
+   "explanation": "Wednesday = quarta-feira",
    "example": {
-    "text": "Tom is in a book club.",
-    "translation": "Tom está em um clube de livro."
+    "text": "It is Wednesday.",
+    "translation": "É quarta-feira."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Tom is in a book ___. (Tom está em um clube de livro.)",
+   "prompt": "It is ___. (É quarta-feira.)",
    "answers": [
-    "club"
+    "Wednesday"
    ]
   },
   {
    "id": "en-w05-a9-s7",
-   "explanation": "second = segundo",
+   "explanation": "top = topo",
    "example": {
-    "text": "This is her second son.",
-    "translation": "Este é o segundo filho dela."
+    "text": "I'm at the top of my class.",
+    "translation": "Sou o melhor aluno da turma."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is her second son.",
+   "text": "I'm at the top of my class.",
    "rate": 0.8,
    "options": [
-    "Você não é o meu primo.",
-    "Isto é um urso-pardo.",
-    "Este é o segundo filho dela."
+    "Você está acordada?",
+    "Eu tenho uma ferramenta.",
+    "Sou o melhor aluno da turma."
    ],
    "answer": 2,
    "why": [
-    "“Você não é o meu primo.” se diz “You are not my cousin.”.",
-    "“Isto é um urso-pardo.” se diz “This is a brown bear.”.",
+    "“Você está acordada?” se diz “Are you awake?”.",
+    "“Eu tenho uma ferramenta.” se diz “I have a tool.”.",
     ""
    ]
   },
   {
    "id": "en-w05-a9-s8",
-   "explanation": "cousin = primo",
+   "explanation": "awake = acordado",
    "example": {
-    "text": "You are not my cousin.",
-    "translation": "Você não é o meu primo."
+    "text": "Are you awake?",
+    "translation": "Você está acordada?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você não é o meu primo.”",
+   "prompt": "Monte: “Você está acordada?”",
    "tokens": [
-    "You",
-    "are",
-    "not",
-    "my",
-    "cousin"
+    "Are",
+    "you",
+    "awake"
    ],
-   "answer": "You are not my cousin"
+   "answer": "Are you awake"
   },
   {
    "id": "en-w05-a9-s9",
-   "explanation": "bear = urso",
+   "explanation": "tool = ferramenta",
    "example": {
-    "text": "This is a brown bear.",
-    "translation": "Isto é um urso-pardo."
+    "text": "I have a tool.",
+    "translation": "Eu tenho uma ferramenta."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "This is a brown ___. (Isto é um urso-pardo.)",
+   "prompt": "I have a ___. (Eu tenho uma ferramenta.)",
    "answers": [
-    "bear"
-   ]
-  },
-  {
-   "id": "en-w05-a9-s10",
-   "explanation": "husband = marido",
-   "example": {
-    "text": "Is your husband at home?",
-    "translation": "O seu marido está em casa?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Is your husband at home?",
-   "rate": 0.8,
-   "options": [
-    "Quanto custa este sofá?",
-    "Esta é uma história interessante.",
-    "O seu marido está em casa?"
-   ],
-   "answer": 2,
-   "why": [
-    "“Quanto custa este sofá?” se diz “How much is this sofa?”.",
-    "“Esta é uma história interessante.” se diz “This is an interesting story.”.",
-    ""
+    "tool"
    ]
   },
   {
    "id": "en-w05-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "How much is this sofa?",
+   "text": "She has a great body.",
    "answers": [
-    "How much is this sofa?"
+    "She has a great body."
    ],
-   "explanation": "Quanto custa este sofá?",
+   "explanation": "Ela tem um ótimo corpo.",
    "lang": "en",
    "example": {
-    "text": "How much is this sofa?",
-    "translation": "Quanto custa este sofá?"
+    "text": "She has a great body.",
+    "translation": "Ela tem um ótimo corpo."
+   }
+  },
+  {
+   "id": "en-w05-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Waiter",
+   "line": {
+    "text": "Hello! What would you like?",
+    "translation": "Olá! O que você gostaria?"
+   },
+   "options": [
+    {
+     "text": "I'd like a coffee, please.",
+     "translation": "Eu queria um café, por favor.",
+     "ok": true,
+     "reply": {
+      "text": "Would you like milk?",
+      "translation": "Gostaria de leite?"
+     }
+    },
+    {
+     "text": "Can I have the bill, please?",
+     "translation": "A conta, por favor?",
+     "ok": true,
+     "reply": {
+      "text": "Of course.",
+      "translation": "Claro."
+     }
+    },
+    {
+     "text": "Keep the change.",
+     "translation": "Fique com o troco.",
+     "ok": false,
+     "reply": {
+      "text": "Sorry?",
+      "translation": "Como?"
+     },
+     "why": "Keep the change se diz ao pagar, não ao pedir."
+    }
+   ],
+   "example": {
+    "text": "I'd like a coffee, please.",
+    "translation": "Eu queria um café, por favor."
    }
   }
  ],
@@ -325,7 +369,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "How much is this sofa?\nThis is an interesting story.\nWhat a cute little boy!",
+  "model": "She has a great body.\nWe know little of his personal history.\nThe work was successful.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +379,91 @@
  "vocabulary": [
   {
    "id": "en-w05-a9-v1",
-   "term": "sofa",
-   "translation": "sofá",
-   "example": "How much is this sofa?",
-   "exampleTranslation": "Quanto custa este sofá?"
+   "term": "body",
+   "translation": "corpo",
+   "example": "She has a great body.",
+   "exampleTranslation": "Ela tem um ótimo corpo."
   },
   {
    "id": "en-w05-a9-v2",
-   "term": "interesting",
-   "translation": "interessante",
-   "example": "This is an interesting story.",
-   "exampleTranslation": "Esta é uma história interessante."
+   "term": "personal",
+   "translation": "pessoal",
+   "example": "We know little of his personal history.",
+   "exampleTranslation": "Sabemos pouco sobre sua história pessoal."
   },
   {
    "id": "en-w05-a9-v3",
-   "term": "cute",
-   "translation": "fofo",
-   "example": "What a cute little boy!",
-   "exampleTranslation": "Que menininho fofo!"
+   "term": "successful",
+   "translation": "bem-sucedido",
+   "example": "The work was successful.",
+   "exampleTranslation": "O trabalho foi bem-sucedido."
   },
   {
    "id": "en-w05-a9-v4",
-   "term": "building",
-   "translation": "prédio",
-   "example": "How high is that building?",
-   "exampleTranslation": "Quão alto é aquele imóvel?"
+   "term": "pet",
+   "translation": "animal de estimação",
+   "example": "Do you have a pet?",
+   "exampleTranslation": "Você tem um bicho de estimação?"
   },
   {
    "id": "en-w05-a9-v5",
-   "term": "notebook",
-   "translation": "caderno",
-   "example": "This is a green notebook.",
-   "exampleTranslation": "Esse é um caderno verde."
+   "term": "ugly",
+   "translation": "feio",
+   "example": "My hair is very ugly.",
+   "exampleTranslation": "O meu cabelo é muito feio."
   },
   {
    "id": "en-w05-a9-v6",
-   "term": "club",
-   "translation": "clube",
-   "example": "Tom is in a book club.",
-   "exampleTranslation": "Tom está em um clube de livro."
+   "term": "Wednesday",
+   "translation": "quarta-feira",
+   "example": "It is Wednesday.",
+   "exampleTranslation": "É quarta-feira."
   },
   {
    "id": "en-w05-a9-v7",
-   "term": "second",
-   "translation": "segundo",
-   "example": "This is her second son.",
-   "exampleTranslation": "Este é o segundo filho dela."
+   "term": "top",
+   "translation": "topo",
+   "example": "I'm at the top of my class.",
+   "exampleTranslation": "Sou o melhor aluno da turma."
   },
   {
    "id": "en-w05-a9-v8",
-   "term": "cousin",
-   "translation": "primo",
-   "example": "You are not my cousin.",
-   "exampleTranslation": "Você não é o meu primo."
+   "term": "awake",
+   "translation": "acordado",
+   "example": "Are you awake?",
+   "exampleTranslation": "Você está acordada?"
   },
   {
    "id": "en-w05-a9-v9",
-   "term": "bear",
-   "translation": "urso",
-   "example": "This is a brown bear.",
-   "exampleTranslation": "Isto é um urso-pardo."
+   "term": "tool",
+   "translation": "ferramenta",
+   "example": "I have a tool.",
+   "exampleTranslation": "Eu tenho uma ferramenta."
   },
   {
-   "id": "en-w05-a9-v10",
-   "term": "husband",
-   "translation": "marido",
-   "example": "Is your husband at home?",
-   "exampleTranslation": "O seu marido está em casa?"
+   "id": "en-w05-a9-x1",
+   "term": "I'd",
+   "translation": "eu (faria)",
+   "example": "I'd like a coffee, please.",
+   "exampleTranslation": "Eu queria um café, por favor."
+  },
+  {
+   "id": "en-w05-a9-x2",
+   "term": "sorry",
+   "translation": "desculpe",
+   "example": "Sorry?",
+   "exampleTranslation": "Como?"
   }
  ],
  "sources": [
-  "60927",
-  "55387",
-  "3732151",
-  "68630",
-  "55374",
-  "8645662",
-  "11107256",
-  "4869856",
-  "8349981",
-  "1192252"
+  "2342352",
+  "287764",
+  "874928",
+  "953189",
+  "3341599",
+  "5628579",
+  "6665775",
+  "1067015",
+  "1120842"
  ]
 }

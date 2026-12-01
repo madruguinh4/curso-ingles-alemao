@@ -2,31 +2,27 @@
  "id": "en-w20-a8",
  "weekId": "en-w20",
  "language": "en",
- "title": "Mais palavras, frases reais 2",
+ "title": "Leitura: The refund",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "amount",
-     "translation": "quantidade"
+     "term": "December",
+     "translation": "dezembro"
     },
     {
-     "term": "able",
-     "translation": "capaz"
+     "term": "item",
+     "translation": "item"
     },
     {
-     "term": "worth",
-     "translation": "valer a pena"
+     "term": "fluently",
+     "translation": "fluentemente"
     },
     {
-     "term": "loss",
-     "translation": "perda"
-    },
-    {
-     "term": "cave",
-     "translation": "caverna"
+     "term": "gather",
+     "translation": "reunir"
     }
    ]
   },
@@ -37,286 +33,152 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "amount",
-     "translation": "quantidade"
+     "term": "December",
+     "translation": "dezembro"
     },
     {
-     "term": "able",
-     "translation": "capaz"
+     "term": "item",
+     "translation": "item"
     },
     {
-     "term": "worth",
-     "translation": "valer a pena"
+     "term": "fluently",
+     "translation": "fluentemente"
     },
     {
-     "term": "loss",
-     "translation": "perda"
-    },
-    {
-     "term": "cave",
-     "translation": "caverna"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "prove",
-     "translation": "provar"
-    },
-    {
-     "term": "progress",
-     "translation": "progresso"
-    },
-    {
-     "term": "suppose",
-     "translation": "supor"
-    },
-    {
-     "term": "narrow",
-     "translation": "estreito"
-    },
-    {
-     "term": "ordinary",
-     "translation": "comum"
-    }
-   ]
-  },
-  {
-   "id": "en-w20-a8-m2",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "prove",
-     "translation": "provar"
-    },
-    {
-     "term": "progress",
-     "translation": "progresso"
-    },
-    {
-     "term": "suppose",
-     "translation": "supor"
-    },
-    {
-     "term": "narrow",
-     "translation": "estreito"
-    },
-    {
-     "term": "ordinary",
-     "translation": "comum"
+     "term": "gather",
+     "translation": "reunir"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w20-a8-s1",
-   "explanation": "amount = quantidade",
+   "explanation": "Last month I ordered a lamp on the internet. = No mês passado encomendei uma luminária pela internet.",
    "example": {
-    "text": "Any amount of information will do.",
-    "translation": "Qualquer informação é suficiente."
+    "text": "Last month I ordered a lamp on the internet.",
+    "translation": "No mês passado encomendei uma luminária pela internet."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Any amount of information will do.",
+   "text": "Last month I ordered a lamp on the internet.",
    "rate": 1.05,
    "options": [
-    "Qualquer informação é suficiente.",
-    "Você sabe nadar?",
-    "Você torna a vida digna de ser vivida."
+    "No mês passado encomendei uma luminária pela internet.",
+    "Ela estava danificada quando chegou, então fiz uma reclamação.",
+    "Disseram que eu receberia o dinheiro de volta em uma semana."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você sabe nadar?” se diz “Are you able to swim?”.",
-    "“Você torna a vida digna de ser vivida.” se diz “You make life worth living.”."
+    "“Ela estava danificada quando chegou, então fiz uma reclamação.” se diz “It was damaged when it arrived, so I made a complaint.”.",
+    "“Disseram que eu receberia o dinheiro de volta em uma semana.” se diz “They told me that I would get a refund within a week.”."
    ]
   },
   {
    "id": "en-w20-a8-s2",
-   "explanation": "able = capaz",
+   "explanation": "It was damaged when it arrived, so I made a complaint. = Ela estava danificada quando chegou, então fiz uma reclamação.",
    "example": {
-    "text": "Are you able to swim?",
-    "translation": "Você sabe nadar?"
+    "text": "It was damaged when it arrived, so I made a complaint.",
+    "translation": "Ela estava danificada quando chegou, então fiz uma reclamação."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você sabe nadar?”",
+   "prompt": "Monte: “Ela estava danificada quando chegou, então fiz uma reclamação.”",
    "tokens": [
-    "Are",
-    "you",
-    "able",
-    "to",
-    "swim"
+    "It",
+    "was",
+    "damaged",
+    "when",
+    "it",
+    "arrived",
+    "so",
+    "I",
+    "made",
+    "a",
+    "complaint"
    ],
-   "answer": "Are you able to swim"
+   "answer": "It was damaged when it arrived so I made a complaint"
   },
   {
    "id": "en-w20-a8-s3",
-   "explanation": "worth = valer a pena",
+   "explanation": "They told me that I would get a refund within a week. = Disseram que eu receberia o dinheiro de volta em uma semana.",
    "example": {
-    "text": "You make life worth living.",
-    "translation": "Você torna a vida digna de ser vivida."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "You make life ___ living. (Você torna a vida digna de ser vivida.)",
-   "answers": [
-    "worth"
-   ]
-  },
-  {
-   "id": "en-w20-a8-s4",
-   "explanation": "loss = perda",
-   "example": {
-    "text": "It was a great loss.",
-    "translation": "Foi uma grande perda."
+    "text": "They told me that I would get a refund within a week.",
+    "translation": "Disseram que eu receberia o dinheiro de volta em uma semana."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "It was a great loss.",
+   "text": "They told me that I would get a refund within a week.",
    "rate": 1.05,
    "options": [
-    "Foi uma grande perda.",
-    "Vamos nos esconder dentro desta caverna.",
-    "Isso não prova nada."
+    "Disseram que eu receberia o dinheiro de volta em uma semana.",
+    "O problema foi resolvido, e o gerente foi muito educado.",
+    "No mês passado encomendei uma luminária pela internet."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Vamos nos esconder dentro desta caverna.” se diz “Let's hide inside this cave.”.",
-    "“Isso não prova nada.” se diz “This doesn't prove a thing.”."
-   ]
-  },
-  {
-   "id": "en-w20-a8-s5",
-   "explanation": "cave = caverna",
-   "example": {
-    "text": "Let's hide inside this cave.",
-    "translation": "Vamos nos esconder dentro desta caverna."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Vamos nos esconder dentro desta caverna.”",
-   "tokens": [
-    "Let's",
-    "hide",
-    "inside",
-    "this",
-    "cave"
-   ],
-   "answer": "Let's hide inside this cave"
-  },
-  {
-   "id": "en-w20-a8-s6",
-   "explanation": "prove = provar",
-   "example": {
-    "text": "This doesn't prove a thing.",
-    "translation": "Isso não prova nada."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "This doesn't ___ a thing. (Isso não prova nada.)",
-   "answers": [
-    "prove"
-   ]
-  },
-  {
-   "id": "en-w20-a8-s7",
-   "explanation": "progress = progresso",
-   "example": {
-    "text": "I haven't made much progress.",
-    "translation": "Eu não progredi muito."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I haven't made much progress.",
-   "rate": 1.05,
-   "options": [
-    "Eu não progredi muito.",
-    "Eu suponho que você o ama.",
-    "Esta estrada é muito estreita."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu suponho que você o ama.” se diz “I suppose you love him.”.",
-    "“Esta estrada é muito estreita.” se diz “This road is very narrow.”."
-   ]
-  },
-  {
-   "id": "en-w20-a8-s8",
-   "explanation": "suppose = supor",
-   "example": {
-    "text": "I suppose you love him.",
-    "translation": "Eu suponho que você o ama."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Eu suponho que você o ama.”",
-   "tokens": [
-    "I",
-    "suppose",
-    "you",
-    "love",
-    "him"
-   ],
-   "answer": "I suppose you love him"
-  },
-  {
-   "id": "en-w20-a8-s9",
-   "explanation": "narrow = estreito",
-   "example": {
-    "text": "This road is very narrow.",
-    "translation": "Esta estrada é muito estreita."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "This road is very ___. (Esta estrada é muito estreita.)",
-   "answers": [
-    "narrow"
-   ]
-  },
-  {
-   "id": "en-w20-a8-s10",
-   "explanation": "ordinary = comum",
-   "example": {
-    "text": "That was no ordinary storm.",
-    "translation": "Não foi uma tempestade comum."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "That was no ordinary storm.",
-   "rate": 1.05,
-   "options": [
-    "Qualquer informação é suficiente.",
-    "Não foi uma tempestade comum.",
-    "Você sabe nadar?"
-   ],
-   "answer": 1,
-   "why": [
-    "“Qualquer informação é suficiente.” se diz “Any amount of information will do.”.",
-    "",
-    "“Você sabe nadar?” se diz “Are you able to swim?”."
+    "“O problema foi resolvido, e o gerente foi muito educado.” se diz “The problem was solved, and the manager was very polite.”.",
+    "“No mês passado encomendei uma luminária pela internet.” se diz “Last month I ordered a lamp on the internet.”."
    ]
   },
   {
    "id": "en-w20-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Any amount of information will do.",
+   "text": "The problem was solved, and the manager was very polite.",
    "answers": [
-    "Any amount of information will do."
+    "The problem was solved, and the manager was very polite."
    ],
-   "explanation": "Qualquer informação é suficiente.",
+   "explanation": "O problema foi resolvido, e o gerente foi muito educado.",
    "lang": "en",
    "example": {
-    "text": "Any amount of information will do.",
-    "translation": "Qualquer informação é suficiente."
+    "text": "The problem was solved, and the manager was very polite.",
+    "translation": "O problema foi resolvido, e o gerente foi muito educado."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The refund",
+   "sentences": [
+    {
+     "text": "Last month I ordered a lamp on the internet.",
+     "translation": "No mês passado encomendei uma luminária pela internet."
+    },
+    {
+     "text": "It was damaged when it arrived, so I made a complaint.",
+     "translation": "Ela estava danificada quando chegou, então fiz uma reclamação."
+    },
+    {
+     "text": "They told me that I would get a refund within a week.",
+     "translation": "Disseram que eu receberia o dinheiro de volta em uma semana."
+    },
+    {
+     "text": "The problem was solved, and the manager was very polite.",
+     "translation": "O problema foi resolvido, e o gerente foi muito educado."
+    }
+   ]
+  },
+  {
+   "id": "en-w20-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como terminou?",
+   "options": [
+    "Não devolveram o dinheiro",
+    "Mandaram outra luminária",
+    "O problema foi resolvido"
+   ],
+   "answer": 2,
+   "explanation": "O problema foi resolvido.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "The problem was solved, and the manager was very polite.",
+    "translation": "O problema foi resolvido, e o gerente foi muito educado."
    }
   }
  ],
@@ -325,95 +187,13 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Any amount of information will do.\nAre you able to swim?\nYou make life worth living.",
+  "model": "Last month I ordered a lamp on the internet.\nIt was damaged when it arrived, so I made a complaint.\nThey told me that I would get a refund within a week.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
    "Ouvi o modelo e repeti"
   ]
  },
- "vocabulary": [
-  {
-   "id": "en-w20-a8-v1",
-   "term": "amount",
-   "translation": "quantidade",
-   "example": "Any amount of information will do.",
-   "exampleTranslation": "Qualquer informação é suficiente."
-  },
-  {
-   "id": "en-w20-a8-v2",
-   "term": "able",
-   "translation": "capaz",
-   "example": "Are you able to swim?",
-   "exampleTranslation": "Você sabe nadar?"
-  },
-  {
-   "id": "en-w20-a8-v3",
-   "term": "worth",
-   "translation": "valer a pena",
-   "example": "You make life worth living.",
-   "exampleTranslation": "Você torna a vida digna de ser vivida."
-  },
-  {
-   "id": "en-w20-a8-v4",
-   "term": "loss",
-   "translation": "perda",
-   "example": "It was a great loss.",
-   "exampleTranslation": "Foi uma grande perda."
-  },
-  {
-   "id": "en-w20-a8-v5",
-   "term": "cave",
-   "translation": "caverna",
-   "example": "Let's hide inside this cave.",
-   "exampleTranslation": "Vamos nos esconder dentro desta caverna."
-  },
-  {
-   "id": "en-w20-a8-v6",
-   "term": "prove",
-   "translation": "provar",
-   "example": "This doesn't prove a thing.",
-   "exampleTranslation": "Isso não prova nada."
-  },
-  {
-   "id": "en-w20-a8-v7",
-   "term": "progress",
-   "translation": "progresso",
-   "example": "I haven't made much progress.",
-   "exampleTranslation": "Eu não progredi muito."
-  },
-  {
-   "id": "en-w20-a8-v8",
-   "term": "suppose",
-   "translation": "supor",
-   "example": "I suppose you love him.",
-   "exampleTranslation": "Eu suponho que você o ama."
-  },
-  {
-   "id": "en-w20-a8-v9",
-   "term": "narrow",
-   "translation": "estreito",
-   "example": "This road is very narrow.",
-   "exampleTranslation": "Esta estrada é muito estreita."
-  },
-  {
-   "id": "en-w20-a8-v10",
-   "term": "ordinary",
-   "translation": "comum",
-   "example": "That was no ordinary storm.",
-   "exampleTranslation": "Não foi uma tempestade comum."
-  }
- ],
- "sources": [
-  "36853",
-  "69668",
-  "70984",
-  "3822934",
-  "9365511",
-  "2279308",
-  "2359939",
-  "984618",
-  "2915478",
-  "42675"
- ]
+ "vocabulary": [],
+ "sources": []
 }

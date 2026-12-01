@@ -1,0 +1,380 @@
+{
+ "id": "en-w07-a13",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "trouble",
+     "translation": "problema"
+    },
+    {
+     "term": "diet",
+     "translation": "dieta"
+    },
+    {
+     "term": "exactly",
+     "translation": "exatamente"
+    },
+    {
+     "term": "surprising",
+     "translation": "surpreendente"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "trouble",
+     "translation": "problema"
+    },
+    {
+     "term": "diet",
+     "translation": "dieta"
+    },
+    {
+     "term": "exactly",
+     "translation": "exatamente"
+    },
+    {
+     "term": "surprising",
+     "translation": "surpreendente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wise",
+     "translation": "sábio"
+    },
+    {
+     "term": "gate",
+     "translation": "portão"
+    },
+    {
+     "term": "hit",
+     "translation": "bater em"
+    },
+    {
+     "term": "include",
+     "translation": "incluir"
+    },
+    {
+     "term": "receive",
+     "translation": "receber"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wise",
+     "translation": "sábio"
+    },
+    {
+     "term": "gate",
+     "translation": "portão"
+    },
+    {
+     "term": "hit",
+     "translation": "bater em"
+    },
+    {
+     "term": "include",
+     "translation": "incluir"
+    },
+    {
+     "term": "receive",
+     "translation": "receber"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w07-a13-s1",
+   "explanation": "trouble = problema",
+   "example": {
+    "text": "I'm sorry to trouble you.",
+    "translation": "Desculpe-me por perturbá-lo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm sorry to trouble you.",
+   "rate": 0.8,
+   "options": [
+    "Desculpe-me por perturbá-lo.",
+    "Ela está de dieta.",
+    "O que isso significa exatamente?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ela está de dieta.” se diz “She is on a diet.”.",
+    "“O que isso significa exatamente?” se diz “What exactly does that mean?”."
+   ]
+  },
+  {
+   "id": "en-w07-a13-s2",
+   "explanation": "diet = dieta",
+   "example": {
+    "text": "She is on a diet.",
+    "translation": "Ela está de dieta."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela está de dieta.”",
+   "tokens": [
+    "She",
+    "is",
+    "on",
+    "a",
+    "diet"
+   ],
+   "answer": "She is on a diet"
+  },
+  {
+   "id": "en-w07-a13-s3",
+   "explanation": "exactly = exatamente",
+   "example": {
+    "text": "What exactly does that mean?",
+    "translation": "O que isso significa exatamente?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What ___ does that mean? (O que isso significa exatamente?)",
+   "answers": [
+    "exactly"
+   ]
+  },
+  {
+   "id": "en-w07-a13-s4",
+   "explanation": "surprising = surpreendente",
+   "example": {
+    "text": "That is surprising.",
+    "translation": "Isso é surpreendente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "That is surprising.",
+   "rate": 0.8,
+   "options": [
+    "Isso é surpreendente.",
+    "Não envelheça, fique mais experiente!",
+    "Deixaram o portão aberto."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não envelheça, fique mais experiente!” se diz “Don't grow old, grow wise!”.",
+    "“Deixaram o portão aberto.” se diz “The gate was left open.”."
+   ]
+  },
+  {
+   "id": "en-w07-a13-s5",
+   "explanation": "wise = sábio",
+   "example": {
+    "text": "Don't grow old, grow wise!",
+    "translation": "Não envelheça, fique mais experiente!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não envelheça, fique mais experiente!”",
+   "tokens": [
+    "Don't",
+    "grow",
+    "old",
+    "grow",
+    "wise"
+   ],
+   "answer": "Don't grow old grow wise"
+  },
+  {
+   "id": "en-w07-a13-s6",
+   "explanation": "gate = portão",
+   "example": {
+    "text": "The gate was left open.",
+    "translation": "Deixaram o portão aberto."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The ___ was left open. (Deixaram o portão aberto.)",
+   "answers": [
+    "gate"
+   ]
+  },
+  {
+   "id": "en-w07-a13-s7",
+   "explanation": "hit = bater em",
+   "example": {
+    "text": "A truck hit the dog.",
+    "translation": "Um caminhão atropelou o cachorro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "A truck hit the dog.",
+   "rate": 0.8,
+   "options": [
+    "Um caminhão atropelou o cachorro.",
+    "O que inclui o menu?",
+    "Recebemos e compartilhamos."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O que inclui o menu?” se diz “What does the menu include?”.",
+    "“Recebemos e compartilhamos.” se diz “We receive and share.”."
+   ]
+  },
+  {
+   "id": "en-w07-a13-s8",
+   "explanation": "include = incluir",
+   "example": {
+    "text": "What does the menu include?",
+    "translation": "O que inclui o menu?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que inclui o menu?”",
+   "tokens": [
+    "What",
+    "does",
+    "the",
+    "menu",
+    "include"
+   ],
+   "answer": "What does the menu include"
+  },
+  {
+   "id": "en-w07-a13-s9",
+   "explanation": "receive = receber",
+   "example": {
+    "text": "We receive and share.",
+    "translation": "Recebemos e compartilhamos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We ___ and share. (Recebemos e compartilhamos.)",
+   "answers": [
+    "receive"
+   ]
+  },
+  {
+   "id": "en-w07-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I'm sorry to trouble you.",
+   "answers": [
+    "I'm sorry to trouble you."
+   ],
+   "explanation": "Desculpe-me por perturbá-lo.",
+   "lang": "en",
+   "example": {
+    "text": "I'm sorry to trouble you.",
+    "translation": "Desculpe-me por perturbá-lo."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w07-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I'm sorry to trouble you.\nShe is on a diet.\nWhat exactly does that mean?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w07-a13-v1",
+   "term": "trouble",
+   "translation": "problema",
+   "example": "I'm sorry to trouble you.",
+   "exampleTranslation": "Desculpe-me por perturbá-lo."
+  },
+  {
+   "id": "en-w07-a13-v2",
+   "term": "diet",
+   "translation": "dieta",
+   "example": "She is on a diet.",
+   "exampleTranslation": "Ela está de dieta."
+  },
+  {
+   "id": "en-w07-a13-v3",
+   "term": "exactly",
+   "translation": "exatamente",
+   "example": "What exactly does that mean?",
+   "exampleTranslation": "O que isso significa exatamente?"
+  },
+  {
+   "id": "en-w07-a13-v4",
+   "term": "surprising",
+   "translation": "surpreendente",
+   "example": "That is surprising.",
+   "exampleTranslation": "Isso é surpreendente."
+  },
+  {
+   "id": "en-w07-a13-v5",
+   "term": "wise",
+   "translation": "sábio",
+   "example": "Don't grow old, grow wise!",
+   "exampleTranslation": "Não envelheça, fique mais experiente!"
+  },
+  {
+   "id": "en-w07-a13-v6",
+   "term": "gate",
+   "translation": "portão",
+   "example": "The gate was left open.",
+   "exampleTranslation": "Deixaram o portão aberto."
+  },
+  {
+   "id": "en-w07-a13-v7",
+   "term": "hit",
+   "translation": "bater em",
+   "example": "A truck hit the dog.",
+   "exampleTranslation": "Um caminhão atropelou o cachorro."
+  },
+  {
+   "id": "en-w07-a13-v8",
+   "term": "include",
+   "translation": "incluir",
+   "example": "What does the menu include?",
+   "exampleTranslation": "O que inclui o menu?"
+  },
+  {
+   "id": "en-w07-a13-v9",
+   "term": "receive",
+   "translation": "receber",
+   "example": "We receive and share.",
+   "exampleTranslation": "Recebemos e compartilhamos."
+  }
+ ],
+ "sources": [
+  "54313",
+  "315104",
+  "42281",
+  "42511",
+  "328064",
+  "266849",
+  "36953",
+  "11177246",
+  "1195113"
+ ]
+}

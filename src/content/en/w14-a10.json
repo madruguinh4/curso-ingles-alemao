@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "attitude",
-     "translation": "atitude"
+     "term": "Art",
+     "translation": "arte"
     },
     {
-     "term": "sense",
-     "translation": "sentido"
+     "term": "poetry",
+     "translation": "poesia"
     },
     {
-     "term": "harm",
-     "translation": "mal, dano"
+     "term": "spelling",
+     "translation": "ortografia"
     },
     {
-     "term": "pretend",
-     "translation": "fingir"
-    },
-    {
-     "term": "natural",
-     "translation": "natural"
+     "term": "translate",
+     "translation": "traduzir"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "attitude",
-     "translation": "atitude"
+     "term": "Art",
+     "translation": "arte"
     },
     {
-     "term": "sense",
-     "translation": "sentido"
+     "term": "poetry",
+     "translation": "poesia"
     },
     {
-     "term": "harm",
-     "translation": "mal, dano"
+     "term": "spelling",
+     "translation": "ortografia"
     },
     {
-     "term": "pretend",
-     "translation": "fingir"
-    },
-    {
-     "term": "natural",
-     "translation": "natural"
+     "term": "translate",
+     "translation": "traduzir"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "explain",
-     "translation": "explicar"
+     "term": "translation",
+     "translation": "tradução"
     },
     {
-     "term": "emergency",
-     "translation": "emergência"
+     "term": "pronounce",
+     "translation": "pronunciar"
     },
     {
-     "term": "wedding",
-     "translation": "casamento"
+     "term": "pronunciation",
+     "translation": "pronúncia"
     },
     {
-     "term": "wet",
-     "translation": "molhado"
+     "term": "accent",
+     "translation": "sotaque"
     },
     {
-     "term": "unusual",
-     "translation": "incomum"
+     "term": "fluent",
+     "translation": "fluente"
     }
    ]
   },
@@ -91,233 +83,209 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "explain",
-     "translation": "explicar"
+     "term": "translation",
+     "translation": "tradução"
     },
     {
-     "term": "emergency",
-     "translation": "emergência"
+     "term": "pronounce",
+     "translation": "pronunciar"
     },
     {
-     "term": "wedding",
-     "translation": "casamento"
+     "term": "pronunciation",
+     "translation": "pronúncia"
     },
     {
-     "term": "wet",
-     "translation": "molhado"
+     "term": "accent",
+     "translation": "sotaque"
     },
     {
-     "term": "unusual",
-     "translation": "incomum"
+     "term": "fluent",
+     "translation": "fluente"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w14-a10-s1",
-   "explanation": "attitude = atitude",
+   "explanation": "Art = arte",
    "example": {
-    "text": "I don't understand your attitude.",
-    "translation": "Eu não compreendo a sua atitude."
+    "text": "Art is a serious thing.",
+    "translation": "A arte é uma coisa séria."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I don't understand your attitude.",
+   "text": "Art is a serious thing.",
    "rate": 0.95,
    "options": [
-    "Em certo sentido, você tem razão.",
-    "Eu não compreendo a sua atitude.",
-    "Eles não pretendiam fazer nenhum mal."
+    "Quando escrevo poemas?",
+    "A arte é uma coisa séria.",
+    "Corrija minha ortografia se estiver errada."
    ],
    "answer": 1,
    "why": [
-    "“Em certo sentido, você tem razão.” se diz “You're right in a sense.”.",
+    "“Quando escrevo poemas?” se diz “When do I write poetry?”.",
     "",
-    "“Eles não pretendiam fazer nenhum mal.” se diz “They didn't mean any harm.”."
+    "“Corrija minha ortografia se estiver errada.” se diz “Correct my spelling if it's wrong.”."
    ]
   },
   {
    "id": "en-w14-a10-s2",
-   "explanation": "sense = sentido",
+   "explanation": "poetry = poesia",
    "example": {
-    "text": "You're right in a sense.",
-    "translation": "Em certo sentido, você tem razão."
+    "text": "When do I write poetry?",
+    "translation": "Quando escrevo poemas?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Em certo sentido, você tem razão.”",
+   "prompt": "Monte: “Quando escrevo poemas?”",
    "tokens": [
-    "You're",
-    "right",
-    "in",
-    "a",
-    "sense"
+    "When",
+    "do",
+    "I",
+    "write",
+    "poetry"
    ],
-   "answer": "You're right in a sense"
+   "answer": "When do I write poetry"
   },
   {
    "id": "en-w14-a10-s3",
-   "explanation": "harm = mal, dano",
+   "explanation": "spelling = ortografia",
    "example": {
-    "text": "They didn't mean any harm.",
-    "translation": "Eles não pretendiam fazer nenhum mal."
+    "text": "Correct my spelling if it's wrong.",
+    "translation": "Corrija minha ortografia se estiver errada."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "They didn't mean any ___. (Eles não pretendiam fazer nenhum mal.)",
+   "prompt": "Correct my ___ if it's wrong. (Corrija minha ortografia se estiver errada.)",
    "answers": [
-    "harm"
+    "spelling"
    ]
   },
   {
    "id": "en-w14-a10-s4",
-   "explanation": "pretend = fingir",
+   "explanation": "translate = traduzir",
    "example": {
-    "text": "Just pretend I'm not here.",
-    "translation": "Só finja que eu não estou aqui."
+    "text": "Do not translate this sentence!",
+    "translation": "Não traduza esta frase!"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Just pretend I'm not here.",
+   "text": "Do not translate this sentence!",
    "rate": 0.95,
    "options": [
-    "É uma frase boa e natural.",
-    "Só finja que eu não estou aqui.",
-    "Como você explica isso?"
+    "Você não pode confiar em traduções por computador.",
+    "Não traduza esta frase!",
+    "Alguém pode pronunciar esta palavra?"
    ],
    "answer": 1,
    "why": [
-    "“É uma frase boa e natural.” se diz “It's a good and natural sentence.”.",
+    "“Você não pode confiar em traduções por computador.” se diz “You can't trust computer translation.”.",
     "",
-    "“Como você explica isso?” se diz “How do you explain this?”."
+    "“Alguém pode pronunciar esta palavra?” se diz “Can anyone pronounce this word?”."
    ]
   },
   {
    "id": "en-w14-a10-s5",
-   "explanation": "natural = natural",
+   "explanation": "translation = tradução",
    "example": {
-    "text": "It's a good and natural sentence.",
-    "translation": "É uma frase boa e natural."
+    "text": "You can't trust computer translation.",
+    "translation": "Você não pode confiar em traduções por computador."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “É uma frase boa e natural.”",
+   "prompt": "Monte: “Você não pode confiar em traduções por computador.”",
    "tokens": [
-    "It's",
-    "a",
-    "good",
-    "and",
-    "natural",
-    "sentence"
+    "You",
+    "can't",
+    "trust",
+    "computer",
+    "translation"
    ],
-   "answer": "It's a good and natural sentence"
+   "answer": "You can't trust computer translation"
   },
   {
    "id": "en-w14-a10-s6",
-   "explanation": "explain = explicar",
+   "explanation": "pronounce = pronunciar",
    "example": {
-    "text": "How do you explain this?",
-    "translation": "Como você explica isso?"
+    "text": "Can anyone pronounce this word?",
+    "translation": "Alguém pode pronunciar esta palavra?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "How do you ___ this? (Como você explica isso?)",
+   "prompt": "Can anyone ___ this word? (Alguém pode pronunciar esta palavra?)",
    "answers": [
-    "explain"
+    "pronounce"
    ]
   },
   {
    "id": "en-w14-a10-s7",
-   "explanation": "emergency = emergência",
+   "explanation": "pronunciation = pronúncia",
    "example": {
-    "text": "This is an emergency.",
-    "translation": "Esta é uma emergência."
+    "text": "Your pronunciation is excellent.",
+    "translation": "A sua pronúncia é excelente."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is an emergency.",
+   "text": "Your pronunciation is excellent.",
    "rate": 0.95,
    "options": [
-    "Foi um casamento lindo.",
-    "Meu cabelo ainda está molhado.",
-    "Esta é uma emergência."
+    "Eu não conseguia entender seu sotaque.",
+    "Pensei que você era fluente.",
+    "A sua pronúncia é excelente."
    ],
    "answer": 2,
    "why": [
-    "“Foi um casamento lindo.” se diz “It was a beautiful wedding.”.",
-    "“Meu cabelo ainda está molhado.” se diz “My hair is still wet.”.",
+    "“Eu não conseguia entender seu sotaque.” se diz “I couldn't understand her accent.”.",
+    "“Pensei que você era fluente.” se diz “I thought you were fluent.”.",
     ""
    ]
   },
   {
    "id": "en-w14-a10-s8",
-   "explanation": "wedding = casamento",
+   "explanation": "accent = sotaque",
    "example": {
-    "text": "It was a beautiful wedding.",
-    "translation": "Foi um casamento lindo."
+    "text": "I couldn't understand her accent.",
+    "translation": "Eu não conseguia entender seu sotaque."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Foi um casamento lindo.”",
+   "prompt": "Monte: “Eu não conseguia entender seu sotaque.”",
    "tokens": [
-    "It",
-    "was",
-    "a",
-    "beautiful",
-    "wedding"
+    "I",
+    "couldn't",
+    "understand",
+    "her",
+    "accent"
    ],
-   "answer": "It was a beautiful wedding"
+   "answer": "I couldn't understand her accent"
   },
   {
    "id": "en-w14-a10-s9",
-   "explanation": "wet = molhado",
+   "explanation": "fluent = fluente",
    "example": {
-    "text": "My hair is still wet.",
-    "translation": "Meu cabelo ainda está molhado."
+    "text": "I thought you were fluent.",
+    "translation": "Pensei que você era fluente."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "My hair is still ___. (Meu cabelo ainda está molhado.)",
+   "prompt": "I thought you were ___. (Pensei que você era fluente.)",
    "answers": [
-    "wet"
-   ]
-  },
-  {
-   "id": "en-w14-a10-s10",
-   "explanation": "unusual = incomum",
-   "example": {
-    "text": "I didn't notice anything unusual.",
-    "translation": "Não notei nada fora do comum."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I didn't notice anything unusual.",
-   "rate": 0.95,
-   "options": [
-    "Eu não compreendo a sua atitude.",
-    "Não notei nada fora do comum.",
-    "Em certo sentido, você tem razão."
-   ],
-   "answer": 1,
-   "why": [
-    "“Eu não compreendo a sua atitude.” se diz “I don't understand your attitude.”.",
-    "",
-    "“Em certo sentido, você tem razão.” se diz “You're right in a sense.”."
+    "fluent"
    ]
   },
   {
    "id": "en-w14-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I don't understand your attitude.",
+   "text": "Art is a serious thing.",
    "answers": [
-    "I don't understand your attitude."
+    "Art is a serious thing."
    ],
-   "explanation": "Eu não compreendo a sua atitude.",
+   "explanation": "A arte é uma coisa séria.",
    "lang": "en",
    "example": {
-    "text": "I don't understand your attitude.",
-    "translation": "Eu não compreendo a sua atitude."
+    "text": "Art is a serious thing.",
+    "translation": "A arte é uma coisa séria."
    }
   }
  ],
@@ -326,7 +294,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I don't understand your attitude.\nYou're right in a sense.\nThey didn't mean any harm.",
+  "model": "Art is a serious thing.\nWhen do I write poetry?\nCorrect my spelling if it's wrong.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -336,85 +304,77 @@
  "vocabulary": [
   {
    "id": "en-w14-a10-v1",
-   "term": "attitude",
-   "translation": "atitude",
-   "example": "I don't understand your attitude.",
-   "exampleTranslation": "Eu não compreendo a sua atitude."
+   "term": "Art",
+   "translation": "arte",
+   "example": "Art is a serious thing.",
+   "exampleTranslation": "A arte é uma coisa séria."
   },
   {
    "id": "en-w14-a10-v2",
-   "term": "sense",
-   "translation": "sentido",
-   "example": "You're right in a sense.",
-   "exampleTranslation": "Em certo sentido, você tem razão."
+   "term": "poetry",
+   "translation": "poesia",
+   "example": "When do I write poetry?",
+   "exampleTranslation": "Quando escrevo poemas?"
   },
   {
    "id": "en-w14-a10-v3",
-   "term": "harm",
-   "translation": "mal, dano",
-   "example": "They didn't mean any harm.",
-   "exampleTranslation": "Eles não pretendiam fazer nenhum mal."
+   "term": "spelling",
+   "translation": "ortografia",
+   "example": "Correct my spelling if it's wrong.",
+   "exampleTranslation": "Corrija minha ortografia se estiver errada."
   },
   {
    "id": "en-w14-a10-v4",
-   "term": "pretend",
-   "translation": "fingir",
-   "example": "Just pretend I'm not here.",
-   "exampleTranslation": "Só finja que eu não estou aqui."
+   "term": "translate",
+   "translation": "traduzir",
+   "example": "Do not translate this sentence!",
+   "exampleTranslation": "Não traduza esta frase!"
   },
   {
    "id": "en-w14-a10-v5",
-   "term": "natural",
-   "translation": "natural",
-   "example": "It's a good and natural sentence.",
-   "exampleTranslation": "É uma frase boa e natural."
+   "term": "translation",
+   "translation": "tradução",
+   "example": "You can't trust computer translation.",
+   "exampleTranslation": "Você não pode confiar em traduções por computador."
   },
   {
    "id": "en-w14-a10-v6",
-   "term": "explain",
-   "translation": "explicar",
-   "example": "How do you explain this?",
-   "exampleTranslation": "Como você explica isso?"
+   "term": "pronounce",
+   "translation": "pronunciar",
+   "example": "Can anyone pronounce this word?",
+   "exampleTranslation": "Alguém pode pronunciar esta palavra?"
   },
   {
    "id": "en-w14-a10-v7",
-   "term": "emergency",
-   "translation": "emergência",
-   "example": "This is an emergency.",
-   "exampleTranslation": "Esta é uma emergência."
+   "term": "pronunciation",
+   "translation": "pronúncia",
+   "example": "Your pronunciation is excellent.",
+   "exampleTranslation": "A sua pronúncia é excelente."
   },
   {
    "id": "en-w14-a10-v8",
-   "term": "wedding",
-   "translation": "casamento",
-   "example": "It was a beautiful wedding.",
-   "exampleTranslation": "Foi um casamento lindo."
+   "term": "accent",
+   "translation": "sotaque",
+   "example": "I couldn't understand her accent.",
+   "exampleTranslation": "Eu não conseguia entender seu sotaque."
   },
   {
    "id": "en-w14-a10-v9",
-   "term": "wet",
-   "translation": "molhado",
-   "example": "My hair is still wet.",
-   "exampleTranslation": "Meu cabelo ainda está molhado."
-  },
-  {
-   "id": "en-w14-a10-v10",
-   "term": "unusual",
-   "translation": "incomum",
-   "example": "I didn't notice anything unusual.",
-   "exampleTranslation": "Não notei nada fora do comum."
+   "term": "fluent",
+   "translation": "fluente",
+   "example": "I thought you were fluent.",
+   "exampleTranslation": "Pensei que você era fluente."
   }
  ],
  "sources": [
-  "2276252",
-  "71012",
-  "2276869",
-  "1860678",
-  "8880304",
-  "1078156",
-  "236828",
-  "2045785",
-  "2871394",
-  "2821271"
+  "1806706",
+  "1798723",
+  "20839",
+  "586041",
+  "1272504",
+  "387555",
+  "3831398",
+  "1528306",
+  "9462917"
  ]
 }

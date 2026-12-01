@@ -1,0 +1,374 @@
+{
+ "id": "de-w07-a12",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Bibliothek",
+     "translation": "biblioteca"
+    },
+    {
+     "term": "köstlich",
+     "translation": "delicioso"
+    },
+    {
+     "term": "Durst",
+     "translation": "sede"
+    },
+    {
+     "term": "eingeschlafen",
+     "translation": "adormecido"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Bibliothek",
+     "translation": "biblioteca"
+    },
+    {
+     "term": "köstlich",
+     "translation": "delicioso"
+    },
+    {
+     "term": "Durst",
+     "translation": "sede"
+    },
+    {
+     "term": "eingeschlafen",
+     "translation": "adormecido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Eingang",
+     "translation": "entrada"
+    },
+    {
+     "term": "Kellner",
+     "translation": "garçom"
+    },
+    {
+     "term": "der Bauch",
+     "translation": "barriga"
+    },
+    {
+     "term": "der Finger",
+     "translation": "dedo"
+    },
+    {
+     "term": "der Zahn",
+     "translation": "dente"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Eingang",
+     "translation": "entrada"
+    },
+    {
+     "term": "Kellner",
+     "translation": "garçom"
+    },
+    {
+     "term": "der Bauch",
+     "translation": "barriga"
+    },
+    {
+     "term": "der Finger",
+     "translation": "dedo"
+    },
+    {
+     "term": "der Zahn",
+     "translation": "dente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w07-a12-s1",
+   "explanation": "Bibliothek = biblioteca",
+   "example": {
+    "text": "Tom lernt gerade in der Bibliothek.",
+    "translation": "O Tom está estudando na biblioteca agora."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom lernt gerade in der Bibliothek.",
+   "rate": 0.8,
+   "options": [
+    "O Tom está estudando na biblioteca agora.",
+    "Esta laranja está deliciosa.",
+    "O menino está com sede."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Esta laranja está deliciosa.” se diz “Diese Orange ist köstlich.”.",
+    "“O menino está com sede.” se diz “Der Junge hat Durst.”."
+   ]
+  },
+  {
+   "id": "de-w07-a12-s2",
+   "explanation": "köstlich = delicioso",
+   "example": {
+    "text": "Diese Orange ist köstlich.",
+    "translation": "Esta laranja está deliciosa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esta laranja está deliciosa.”",
+   "tokens": [
+    "Diese",
+    "Orange",
+    "ist",
+    "köstlich"
+   ],
+   "answer": "Diese Orange ist köstlich"
+  },
+  {
+   "id": "de-w07-a12-s3",
+   "explanation": "Durst = sede",
+   "example": {
+    "text": "Der Junge hat Durst.",
+    "translation": "O menino está com sede."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Junge hat ___. (O menino está com sede.)",
+   "answers": [
+    "Durst"
+   ]
+  },
+  {
+   "id": "de-w07-a12-s4",
+   "explanation": "eingeschlafen = adormecido",
+   "example": {
+    "text": "Heute bin ich auf dem Sofa eingeschlafen.",
+    "translation": "Hoje adormeci no sofá."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Heute bin ich auf dem Sofa eingeschlafen.",
+   "rate": 0.8,
+   "options": [
+    "Onde é a entrada?",
+    "Hoje adormeci no sofá.",
+    "Onde está o garçom?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Onde é a entrada?” se diz “Wo ist der Eingang?”.",
+    "",
+    "“Onde está o garçom?” se diz “Wo ist der Kellner?”."
+   ]
+  },
+  {
+   "id": "de-w07-a12-s5",
+   "explanation": "Eingang = entrada",
+   "example": {
+    "text": "Wo ist der Eingang?",
+    "translation": "Onde é a entrada?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Onde é a entrada?”",
+   "tokens": [
+    "Wo",
+    "ist",
+    "der",
+    "Eingang"
+   ],
+   "answer": "Wo ist der Eingang"
+  },
+  {
+   "id": "de-w07-a12-s6",
+   "explanation": "Kellner = garçom",
+   "example": {
+    "text": "Wo ist der Kellner?",
+    "translation": "Onde está o garçom?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wo ist der ___? (Onde está o garçom?)",
+   "answers": [
+    "Kellner"
+   ]
+  },
+  {
+   "id": "de-w07-a12-s7",
+   "explanation": "Bauch = barriga",
+   "example": {
+    "text": "Mein Bauch tut weh.",
+    "translation": "Minha barriga dói."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mein Bauch tut weh.",
+   "rate": 0.8,
+   "options": [
+    "Meu dedo está frio.",
+    "Minha barriga dói.",
+    "Meu dente dói."
+   ],
+   "answer": 1,
+   "why": [
+    "“Meu dedo está frio.” se diz “Mein Finger ist kalt.”.",
+    "",
+    "“Meu dente dói.” se diz “Mein Zahn tut weh.”."
+   ]
+  },
+  {
+   "id": "de-w07-a12-s8",
+   "explanation": "Finger = dedo",
+   "example": {
+    "text": "Mein Finger ist kalt.",
+    "translation": "Meu dedo está frio."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu dedo está frio.”",
+   "tokens": [
+    "Mein",
+    "Finger",
+    "ist",
+    "kalt"
+   ],
+   "answer": "Mein Finger ist kalt"
+  },
+  {
+   "id": "de-w07-a12-s9",
+   "explanation": "Zahn = dente",
+   "example": {
+    "text": "Mein Zahn tut weh.",
+    "translation": "Meu dente dói."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein ___ tut weh. (Meu dente dói.)",
+   "answers": [
+    "Zahn"
+   ]
+  },
+  {
+   "id": "de-w07-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Tom lernt gerade in der Bibliothek.",
+   "answers": [
+    "Tom lernt gerade in der Bibliothek."
+   ],
+   "explanation": "O Tom está estudando na biblioteca agora.",
+   "lang": "de",
+   "example": {
+    "text": "Tom lernt gerade in der Bibliothek.",
+    "translation": "O Tom está estudando na biblioteca agora."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w07-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Tom lernt gerade in der Bibliothek.\nDiese Orange ist köstlich.\nDer Junge hat Durst.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w07-a12-v1",
+   "term": "Bibliothek",
+   "translation": "biblioteca",
+   "example": "Tom lernt gerade in der Bibliothek.",
+   "exampleTranslation": "O Tom está estudando na biblioteca agora."
+  },
+  {
+   "id": "de-w07-a12-v2",
+   "term": "köstlich",
+   "translation": "delicioso",
+   "example": "Diese Orange ist köstlich.",
+   "exampleTranslation": "Esta laranja está deliciosa."
+  },
+  {
+   "id": "de-w07-a12-v3",
+   "term": "Durst",
+   "translation": "sede",
+   "example": "Der Junge hat Durst.",
+   "exampleTranslation": "O menino está com sede."
+  },
+  {
+   "id": "de-w07-a12-v4",
+   "term": "eingeschlafen",
+   "translation": "adormecido",
+   "example": "Heute bin ich auf dem Sofa eingeschlafen.",
+   "exampleTranslation": "Hoje adormeci no sofá."
+  },
+  {
+   "id": "de-w07-a12-v5",
+   "term": "Eingang",
+   "translation": "entrada",
+   "example": "Wo ist der Eingang?",
+   "exampleTranslation": "Onde é a entrada?"
+  },
+  {
+   "id": "de-w07-a12-v6",
+   "term": "Kellner",
+   "translation": "garçom",
+   "example": "Wo ist der Kellner?",
+   "exampleTranslation": "Onde está o garçom?"
+  },
+  {
+   "id": "de-w07-a12-v7",
+   "term": "der Bauch",
+   "translation": "barriga",
+   "example": "Mein Bauch tut weh.",
+   "exampleTranslation": "Minha barriga dói."
+  },
+  {
+   "id": "de-w07-a12-v8",
+   "term": "der Finger",
+   "translation": "dedo",
+   "example": "Mein Finger ist kalt.",
+   "exampleTranslation": "Meu dedo está frio."
+  },
+  {
+   "id": "de-w07-a12-v9",
+   "term": "der Zahn",
+   "translation": "dente",
+   "example": "Mein Zahn tut weh.",
+   "exampleTranslation": "Meu dente dói."
+  }
+ ],
+ "sources": [
+  "2853459",
+  "905618",
+  "987847",
+  "12581019",
+  "1185851",
+  "7780477"
+ ]
+}

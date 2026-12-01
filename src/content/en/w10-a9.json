@@ -2,31 +2,27 @@
  "id": "en-w10-a9",
  "weekId": "en-w10",
  "language": "en",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "truck",
-     "translation": "caminhão"
+     "term": "trap",
+     "translation": "armadilha"
     },
     {
-     "term": "impossible",
-     "translation": "impossível"
+     "term": "ancient",
+     "translation": "antigo"
     },
     {
-     "term": "quite",
-     "translation": "bastante"
+     "term": "third",
+     "translation": "terceiro"
     },
     {
-     "term": "lawyer",
-     "translation": "advogado"
-    },
-    {
-     "term": "similar",
-     "translation": "parecido"
+     "term": "beginner",
+     "translation": "iniciante"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "truck",
-     "translation": "caminhão"
+     "term": "trap",
+     "translation": "armadilha"
     },
     {
-     "term": "impossible",
-     "translation": "impossível"
+     "term": "ancient",
+     "translation": "antigo"
     },
     {
-     "term": "quite",
-     "translation": "bastante"
+     "term": "third",
+     "translation": "terceiro"
     },
     {
-     "term": "lawyer",
-     "translation": "advogado"
-    },
-    {
-     "term": "similar",
-     "translation": "parecido"
+     "term": "beginner",
+     "translation": "iniciante"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "helpful",
-     "translation": "prestativo"
+     "term": "Relax",
+     "translation": "relaxar"
     },
     {
-     "term": "lend",
-     "translation": "emprestar"
+     "term": "lemon",
+     "translation": "limão"
     },
     {
-     "term": "perfect",
-     "translation": "perfeito"
+     "term": "text",
+     "translation": "texto"
     },
     {
-     "term": "report",
-     "translation": "relatório"
+     "term": "Raise",
+     "translation": "levantar"
     },
     {
-     "term": "worried",
-     "translation": "preocupado"
+     "term": "normal",
+     "translation": "normal"
     }
    ]
   },
@@ -91,232 +83,255 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "helpful",
-     "translation": "prestativo"
+     "term": "Relax",
+     "translation": "relaxar"
     },
     {
-     "term": "lend",
-     "translation": "emprestar"
+     "term": "lemon",
+     "translation": "limão"
     },
     {
-     "term": "perfect",
-     "translation": "perfeito"
+     "term": "text",
+     "translation": "texto"
     },
     {
-     "term": "report",
-     "translation": "relatório"
+     "term": "Raise",
+     "translation": "levantar"
     },
     {
-     "term": "worried",
-     "translation": "preocupado"
+     "term": "normal",
+     "translation": "normal"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w10-a9-s1",
-   "explanation": "truck = caminhão",
+   "explanation": "trap = armadilha",
    "example": {
-    "text": "I have a truck.",
-    "translation": "Eu tenho um caminhão."
+    "text": "Trust me, it's a trap.",
+    "translation": "Isso é uma armadilha, confie em mim."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I have a truck.",
+   "text": "Trust me, it's a trap.",
    "rate": 0.95,
    "options": [
-    "Eu sei que não é impossível.",
-    "Esta casa é bem pequena.",
-    "Eu tenho um caminhão."
+    "Ela tem um sobrenome antigo.",
+    "É dia três de outubro.",
+    "Isso é uma armadilha, confie em mim."
    ],
    "answer": 2,
    "why": [
-    "“Eu sei que não é impossível.” se diz “I know it's not impossible.”.",
-    "“Esta casa é bem pequena.” se diz “This house is quite small.”.",
+    "“Ela tem um sobrenome antigo.” se diz “She has an ancient family name.”.",
+    "“É dia três de outubro.” se diz “It's the third of October.”.",
     ""
    ]
   },
   {
    "id": "en-w10-a9-s2",
-   "explanation": "impossible = impossível",
+   "explanation": "ancient = antigo",
    "example": {
-    "text": "I know it's not impossible.",
-    "translation": "Eu sei que não é impossível."
+    "text": "She has an ancient family name.",
+    "translation": "Ela tem um sobrenome antigo."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu sei que não é impossível.”",
+   "prompt": "Monte: “Ela tem um sobrenome antigo.”",
    "tokens": [
-    "I",
-    "know",
-    "it's",
-    "not",
-    "impossible"
+    "She",
+    "has",
+    "an",
+    "ancient",
+    "family",
+    "name"
    ],
-   "answer": "I know it's not impossible"
+   "answer": "She has an ancient family name"
   },
   {
    "id": "en-w10-a9-s3",
-   "explanation": "quite = bastante",
+   "explanation": "third = terceiro",
    "example": {
-    "text": "This house is quite small.",
-    "translation": "Esta casa é bem pequena."
+    "text": "It's the third of October.",
+    "translation": "É dia três de outubro."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "This house is ___ small. (Esta casa é bem pequena.)",
+   "prompt": "It's the ___ of October. (É dia três de outubro.)",
    "answers": [
-    "quite"
+    "third"
    ]
   },
   {
    "id": "en-w10-a9-s4",
-   "explanation": "lawyer = advogado",
+   "explanation": "beginner = iniciante",
    "example": {
-    "text": "My mother is a lawyer.",
-    "translation": "A minha mãe é advogada."
+    "text": "I'm a beginner, too.",
+    "translation": "Também sou um principiante."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "My mother is a lawyer.",
+   "text": "I'm a beginner, too.",
    "rate": 0.95,
    "options": [
-    "Não é nada parecido.",
-    "Como isso é útil?",
-    "A minha mãe é advogada."
+    "Relaxe e faça a prova.",
+    "Um chá com limão, por favor.",
+    "Também sou um principiante."
    ],
    "answer": 2,
    "why": [
-    "“Não é nada parecido.” se diz “It's not similar at all.”.",
-    "“Como isso é útil?” se diz “How is that helpful?”.",
+    "“Relaxe e faça a prova.” se diz “Relax and take the test.”.",
+    "“Um chá com limão, por favor.” se diz “A tea with lemon, please.”.",
     ""
    ]
   },
   {
    "id": "en-w10-a9-s5",
-   "explanation": "similar = parecido",
+   "explanation": "Relax = relaxar",
    "example": {
-    "text": "It's not similar at all.",
-    "translation": "Não é nada parecido."
+    "text": "Relax and take the test.",
+    "translation": "Relaxe e faça a prova."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Não é nada parecido.”",
+   "prompt": "Monte: “Relaxe e faça a prova.”",
    "tokens": [
-    "It's",
-    "not",
-    "similar",
-    "at",
-    "all"
+    "Relax",
+    "and",
+    "take",
+    "the",
+    "test"
    ],
-   "answer": "It's not similar at all"
+   "answer": "Relax and take the test"
   },
   {
    "id": "en-w10-a9-s6",
-   "explanation": "helpful = prestativo",
+   "explanation": "lemon = limão",
    "example": {
-    "text": "How is that helpful?",
-    "translation": "Como isso é útil?"
+    "text": "A tea with lemon, please.",
+    "translation": "Um chá com limão, por favor."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "How is that ___? (Como isso é útil?)",
+   "prompt": "A tea with ___, please. (Um chá com limão, por favor.)",
    "answers": [
-    "helpful"
+    "lemon"
    ]
   },
   {
    "id": "en-w10-a9-s7",
-   "explanation": "lend = emprestar",
+   "explanation": "text = texto",
    "example": {
-    "text": "Please lend me your car.",
-    "translation": "Por favor, me empresta seu carro."
+    "text": "State the text for me.",
+    "translation": "Ditai-me o texto."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Please lend me your car.",
+   "text": "State the text for me.",
    "rate": 0.95,
    "options": [
-    "Eu sei que não sou perfeito.",
-    "Está tudo em meu relatório.",
-    "Por favor, me empresta seu carro."
+    "Levante a sua mão esquerda.",
+    "O exame de sangue está normal.",
+    "Ditai-me o texto."
    ],
    "answer": 2,
    "why": [
-    "“Eu sei que não sou perfeito.” se diz “I know I'm not perfect.”.",
-    "“Está tudo em meu relatório.” se diz “It's all in my report.”.",
+    "“Levante a sua mão esquerda.” se diz “Raise up your left hand.”.",
+    "“O exame de sangue está normal.” se diz “The blood test is normal.”.",
     ""
    ]
   },
   {
    "id": "en-w10-a9-s8",
-   "explanation": "perfect = perfeito",
+   "explanation": "Raise = levantar",
    "example": {
-    "text": "I know I'm not perfect.",
-    "translation": "Eu sei que não sou perfeito."
+    "text": "Raise up your left hand.",
+    "translation": "Levante a sua mão esquerda."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu sei que não sou perfeito.”",
+   "prompt": "Monte: “Levante a sua mão esquerda.”",
    "tokens": [
-    "I",
-    "know",
-    "I'm",
-    "not",
-    "perfect"
+    "Raise",
+    "up",
+    "your",
+    "left",
+    "hand"
    ],
-   "answer": "I know I'm not perfect"
+   "answer": "Raise up your left hand"
   },
   {
    "id": "en-w10-a9-s9",
-   "explanation": "report = relatório",
+   "explanation": "normal = normal",
    "example": {
-    "text": "It's all in my report.",
-    "translation": "Está tudo em meu relatório."
+    "text": "The blood test is normal.",
+    "translation": "O exame de sangue está normal."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "It's all in my ___. (Está tudo em meu relatório.)",
+   "prompt": "The blood test is ___. (O exame de sangue está normal.)",
    "answers": [
-    "report"
-   ]
-  },
-  {
-   "id": "en-w10-a9-s10",
-   "explanation": "worried = preocupado",
-   "example": {
-    "text": "I was worried for nothing.",
-    "translation": "Preocupei-me por nada."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I was worried for nothing.",
-   "rate": 0.95,
-   "options": [
-    "Preocupei-me por nada.",
-    "Eu tenho um caminhão.",
-    "Eu sei que não é impossível."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu tenho um caminhão.” se diz “I have a truck.”.",
-    "“Eu sei que não é impossível.” se diz “I know it's not impossible.”."
+    "normal"
    ]
   },
   {
    "id": "en-w10-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I have a truck.",
+   "text": "Trust me, it's a trap.",
    "answers": [
-    "I have a truck."
+    "Trust me, it's a trap."
    ],
-   "explanation": "Eu tenho um caminhão.",
+   "explanation": "Isso é uma armadilha, confie em mim.",
    "lang": "en",
    "example": {
-    "text": "I have a truck.",
-    "translation": "Eu tenho um caminhão."
+    "text": "Trust me, it's a trap.",
+    "translation": "Isso é uma armadilha, confie em mim."
+   }
+  },
+  {
+   "id": "en-w10-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Which hotel is better?",
+    "translation": "Qual hotel é melhor?"
+   },
+   "options": [
+    {
+     "text": "This one is cheaper.",
+     "translation": "Este é mais barato.",
+     "ok": true,
+     "reply": {
+      "text": "OK, let's take it.",
+      "translation": "Certo, vamos ficar com ele."
+     }
+    },
+    {
+     "text": "This one is bigger, but more expensive.",
+     "translation": "Este é maior, porém mais caro.",
+     "ok": true,
+     "reply": {
+      "text": "We don't have enough money.",
+      "translation": "Não temos dinheiro suficiente."
+     }
+    },
+    {
+     "text": "I am better, thanks.",
+     "translation": "Estou melhor, obrigado.",
+     "ok": false,
+     "reply": {
+      "text": "No, the hotel!",
+      "translation": "Não, o hotel!"
+     },
+     "why": "Ela quer comparar hotéis; essa frase fala da sua saúde."
+    }
+   ],
+   "example": {
+    "text": "This one is cheaper.",
+    "translation": "Este é mais barato."
    }
   }
  ],
@@ -325,7 +340,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I have a truck.\nI know it's not impossible.\nThis house is quite small.",
+  "model": "Trust me, it's a trap.\nShe has an ancient family name.\nIt's the third of October.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +350,77 @@
  "vocabulary": [
   {
    "id": "en-w10-a9-v1",
-   "term": "truck",
-   "translation": "caminhão",
-   "example": "I have a truck.",
-   "exampleTranslation": "Eu tenho um caminhão."
+   "term": "trap",
+   "translation": "armadilha",
+   "example": "Trust me, it's a trap.",
+   "exampleTranslation": "Isso é uma armadilha, confie em mim."
   },
   {
    "id": "en-w10-a9-v2",
-   "term": "impossible",
-   "translation": "impossível",
-   "example": "I know it's not impossible.",
-   "exampleTranslation": "Eu sei que não é impossível."
+   "term": "ancient",
+   "translation": "antigo",
+   "example": "She has an ancient family name.",
+   "exampleTranslation": "Ela tem um sobrenome antigo."
   },
   {
    "id": "en-w10-a9-v3",
-   "term": "quite",
-   "translation": "bastante",
-   "example": "This house is quite small.",
-   "exampleTranslation": "Esta casa é bem pequena."
+   "term": "third",
+   "translation": "terceiro",
+   "example": "It's the third of October.",
+   "exampleTranslation": "É dia três de outubro."
   },
   {
    "id": "en-w10-a9-v4",
-   "term": "lawyer",
-   "translation": "advogado",
-   "example": "My mother is a lawyer.",
-   "exampleTranslation": "A minha mãe é advogada."
+   "term": "beginner",
+   "translation": "iniciante",
+   "example": "I'm a beginner, too.",
+   "exampleTranslation": "Também sou um principiante."
   },
   {
    "id": "en-w10-a9-v5",
-   "term": "similar",
-   "translation": "parecido",
-   "example": "It's not similar at all.",
-   "exampleTranslation": "Não é nada parecido."
+   "term": "Relax",
+   "translation": "relaxar",
+   "example": "Relax and take the test.",
+   "exampleTranslation": "Relaxe e faça a prova."
   },
   {
    "id": "en-w10-a9-v6",
-   "term": "helpful",
-   "translation": "prestativo",
-   "example": "How is that helpful?",
-   "exampleTranslation": "Como isso é útil?"
+   "term": "lemon",
+   "translation": "limão",
+   "example": "A tea with lemon, please.",
+   "exampleTranslation": "Um chá com limão, por favor."
   },
   {
    "id": "en-w10-a9-v7",
-   "term": "lend",
-   "translation": "emprestar",
-   "example": "Please lend me your car.",
-   "exampleTranslation": "Por favor, me empresta seu carro."
+   "term": "text",
+   "translation": "texto",
+   "example": "State the text for me.",
+   "exampleTranslation": "Ditai-me o texto."
   },
   {
    "id": "en-w10-a9-v8",
-   "term": "perfect",
-   "translation": "perfeito",
-   "example": "I know I'm not perfect.",
-   "exampleTranslation": "Eu sei que não sou perfeito."
+   "term": "Raise",
+   "translation": "levantar",
+   "example": "Raise up your left hand.",
+   "exampleTranslation": "Levante a sua mão esquerda."
   },
   {
    "id": "en-w10-a9-v9",
-   "term": "report",
-   "translation": "relatório",
-   "example": "It's all in my report.",
-   "exampleTranslation": "Está tudo em meu relatório."
-  },
-  {
-   "id": "en-w10-a9-v10",
-   "term": "worried",
-   "translation": "preocupado",
-   "example": "I was worried for nothing.",
-   "exampleTranslation": "Preocupei-me por nada."
+   "term": "normal",
+   "translation": "normal",
+   "example": "The blood test is normal.",
+   "exampleTranslation": "O exame de sangue está normal."
   }
  ],
  "sources": [
-  "1495907",
-  "2376070",
-  "1438804",
-  "1771641",
-  "2153294",
-  "2647684",
-  "17078",
-  "5823436",
-  "2870199",
-  "1690633"
+  "8967587",
+  "922243",
+  "73449",
+  "1468392",
+  "3052966",
+  "29490",
+  "8302483",
+  "844198",
+  "238773"
  ]
 }

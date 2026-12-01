@@ -1,0 +1,429 @@
+{
+ "id": "de-w12-a9",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Rabatt",
+     "translation": "desconto"
+    },
+    {
+     "term": "das Angebot",
+     "translation": "oferta"
+    },
+    {
+     "term": "die Kasse",
+     "translation": "caixa (de loja)"
+    },
+    {
+     "term": "die Quittung",
+     "translation": "recibo"
+    },
+    {
+     "term": "die Tüte",
+     "translation": "sacola"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Rabatt",
+     "translation": "desconto"
+    },
+    {
+     "term": "das Angebot",
+     "translation": "oferta"
+    },
+    {
+     "term": "die Kasse",
+     "translation": "caixa (de loja)"
+    },
+    {
+     "term": "die Quittung",
+     "translation": "recibo"
+    },
+    {
+     "term": "die Tüte",
+     "translation": "sacola"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Bäckerei",
+     "translation": "padaria"
+    },
+    {
+     "term": "die Metzgerei",
+     "translation": "açougue"
+    },
+    {
+     "term": "die Buchhandlung",
+     "translation": "livraria"
+    },
+    {
+     "term": "umtauschen",
+     "translation": "trocar (compra)"
+    },
+    {
+     "term": "nimm",
+     "translation": "pegue, tome"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Bäckerei",
+     "translation": "padaria"
+    },
+    {
+     "term": "die Metzgerei",
+     "translation": "açougue"
+    },
+    {
+     "term": "die Buchhandlung",
+     "translation": "livraria"
+    },
+    {
+     "term": "umtauschen",
+     "translation": "trocar (compra)"
+    },
+    {
+     "term": "nimm",
+     "translation": "pegue, tome"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w12-a9-s1",
+   "explanation": "Rabatt = desconto",
+   "example": {
+    "text": "Gibt es einen Rabatt?",
+    "translation": "Tem desconto?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Gibt es einen Rabatt?",
+   "rate": 0.95,
+   "options": [
+    "A oferta é muito boa.",
+    "O caixa fica ali à esquerda.",
+    "Tem desconto?"
+   ],
+   "answer": 2,
+   "why": [
+    "“A oferta é muito boa.” se diz “Das Angebot ist sehr gut.”.",
+    "“O caixa fica ali à esquerda.” se diz “Die Kasse ist dort links.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w12-a9-s2",
+   "explanation": "Angebot = oferta",
+   "example": {
+    "text": "Das Angebot ist sehr gut.",
+    "translation": "A oferta é muito boa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A oferta é muito boa.”",
+   "tokens": [
+    "Das",
+    "Angebot",
+    "ist",
+    "sehr",
+    "gut"
+   ],
+   "answer": "Das Angebot ist sehr gut"
+  },
+  {
+   "id": "de-w12-a9-s3",
+   "explanation": "Kasse = caixa (de loja)",
+   "example": {
+    "text": "Die Kasse ist dort links.",
+    "translation": "O caixa fica ali à esquerda."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist dort links. (O caixa fica ali à esquerda.)",
+   "answers": [
+    "Kasse"
+   ]
+  },
+  {
+   "id": "de-w12-a9-s4",
+   "explanation": "Quittung = recibo",
+   "example": {
+    "text": "Ich brauche eine Quittung.",
+    "translation": "Preciso de um recibo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich brauche eine Quittung.",
+   "rate": 0.95,
+   "options": [
+    "O senhor quer uma sacola?",
+    "A padaria abre às seis.",
+    "Preciso de um recibo."
+   ],
+   "answer": 2,
+   "why": [
+    "“O senhor quer uma sacola?” se diz “Möchten Sie eine Tüte?”.",
+    "“A padaria abre às seis.” se diz “Die Bäckerei öffnet um sechs.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w12-a9-s5",
+   "explanation": "Tüte = sacola",
+   "example": {
+    "text": "Möchten Sie eine Tüte?",
+    "translation": "O senhor quer uma sacola?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O senhor quer uma sacola?”",
+   "tokens": [
+    "Möchten",
+    "Sie",
+    "eine",
+    "Tüte"
+   ],
+   "answer": "Möchten Sie eine Tüte"
+  },
+  {
+   "id": "de-w12-a9-s6",
+   "explanation": "Bäckerei = padaria",
+   "example": {
+    "text": "Die Bäckerei öffnet um sechs.",
+    "translation": "A padaria abre às seis."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ öffnet um sechs. (A padaria abre às seis.)",
+   "answers": [
+    "Bäckerei"
+   ]
+  },
+  {
+   "id": "de-w12-a9-s7",
+   "explanation": "Metzgerei = açougue",
+   "example": {
+    "text": "Die Metzgerei ist neben der Bäckerei.",
+    "translation": "O açougue fica ao lado da padaria."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Metzgerei ist neben der Bäckerei.",
+   "rate": 0.95,
+   "options": [
+    "A livraria é muito bonita.",
+    "Posso trocar a camisa?",
+    "O açougue fica ao lado da padaria."
+   ],
+   "answer": 2,
+   "why": [
+    "“A livraria é muito bonita.” se diz “Die Buchhandlung ist sehr schön.”.",
+    "“Posso trocar a camisa?” se diz “Kann ich das Hemd umtauschen?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w12-a9-s8",
+   "explanation": "Buchhandlung = livraria",
+   "example": {
+    "text": "Die Buchhandlung ist sehr schön.",
+    "translation": "A livraria é muito bonita."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A livraria é muito bonita.”",
+   "tokens": [
+    "Die",
+    "Buchhandlung",
+    "ist",
+    "sehr",
+    "schön"
+   ],
+   "answer": "Die Buchhandlung ist sehr schön"
+  },
+  {
+   "id": "de-w12-a9-s9",
+   "explanation": "umtauschen = trocar (compra)",
+   "example": {
+    "text": "Kann ich das Hemd umtauschen?",
+    "translation": "Posso trocar a camisa?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Kann ich das Hemd ___? (Posso trocar a camisa?)",
+   "answers": [
+    "umtauschen"
+   ]
+  },
+  {
+   "id": "de-w12-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Gibt es einen Rabatt?",
+   "answers": [
+    "Gibt es einen Rabatt?"
+   ],
+   "explanation": "Tem desconto?",
+   "lang": "de",
+   "example": {
+    "text": "Gibt es einen Rabatt?",
+    "translation": "Tem desconto?"
+   }
+  },
+  {
+   "id": "de-w12-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Gefällt dir die Jacke?",
+    "translation": "Você gosta da jaqueta?"
+   },
+   "options": [
+    {
+     "text": "Ja, sie gefällt mir sehr.",
+     "translation": "Sim, gosto muito dela.",
+     "ok": true,
+     "reply": {
+      "text": "Dann nimm sie!",
+      "translation": "Então leve!"
+     }
+    },
+    {
+     "text": "Ja, aber sie passt mir nicht.",
+     "translation": "Sim, mas não me serve.",
+     "ok": true,
+     "reply": {
+      "text": "Ich suche eine andere.",
+      "translation": "Vou procurar outra."
+     }
+    },
+    {
+     "text": "Ja, ich gefalle die Jacke.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "É a jaqueta que agrada a mim: Die Jacke gefällt mir."
+    }
+   ],
+   "example": {
+    "text": "Ja, sie gefällt mir sehr.",
+    "translation": "Sim, gosto muito dela."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w12-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Gibt es einen Rabatt?\nDas Angebot ist sehr gut.\nDie Kasse ist dort links.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w12-a9-v1",
+   "term": "der Rabatt",
+   "translation": "desconto",
+   "example": "Gibt es einen Rabatt?",
+   "exampleTranslation": "Tem desconto?"
+  },
+  {
+   "id": "de-w12-a9-v2",
+   "term": "das Angebot",
+   "translation": "oferta",
+   "example": "Das Angebot ist sehr gut.",
+   "exampleTranslation": "A oferta é muito boa."
+  },
+  {
+   "id": "de-w12-a9-v3",
+   "term": "die Kasse",
+   "translation": "caixa (de loja)",
+   "example": "Die Kasse ist dort links.",
+   "exampleTranslation": "O caixa fica ali à esquerda."
+  },
+  {
+   "id": "de-w12-a9-v4",
+   "term": "die Quittung",
+   "translation": "recibo",
+   "example": "Ich brauche eine Quittung.",
+   "exampleTranslation": "Preciso de um recibo."
+  },
+  {
+   "id": "de-w12-a9-v5",
+   "term": "die Tüte",
+   "translation": "sacola",
+   "example": "Möchten Sie eine Tüte?",
+   "exampleTranslation": "O senhor quer uma sacola?"
+  },
+  {
+   "id": "de-w12-a9-v6",
+   "term": "die Bäckerei",
+   "translation": "padaria",
+   "example": "Die Bäckerei öffnet um sechs.",
+   "exampleTranslation": "A padaria abre às seis."
+  },
+  {
+   "id": "de-w12-a9-v7",
+   "term": "die Metzgerei",
+   "translation": "açougue",
+   "example": "Die Metzgerei ist neben der Bäckerei.",
+   "exampleTranslation": "O açougue fica ao lado da padaria."
+  },
+  {
+   "id": "de-w12-a9-v8",
+   "term": "die Buchhandlung",
+   "translation": "livraria",
+   "example": "Die Buchhandlung ist sehr schön.",
+   "exampleTranslation": "A livraria é muito bonita."
+  },
+  {
+   "id": "de-w12-a9-v9",
+   "term": "umtauschen",
+   "translation": "trocar (compra)",
+   "example": "Kann ich das Hemd umtauschen?",
+   "exampleTranslation": "Posso trocar a camisa?"
+  },
+  {
+   "id": "de-w12-a9-x1",
+   "term": "nimm",
+   "translation": "pegue, tome",
+   "example": "Dann nimm sie!",
+   "exampleTranslation": "Então leve!"
+  }
+ ],
+ "sources": []
+}

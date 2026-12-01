@@ -9,20 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "Unsere",
-     "translation": "nossa, nossos"
-    },
-    {
      "term": "raus",
      "translation": "para fora"
+    },
+    {
+     "term": "dachte",
+     "translation": "pensei, pensava"
     },
     {
      "term": "Nacht",
      "translation": "noite"
     },
     {
-     "term": "geh",
-     "translation": "vá"
+     "term": "gefunden",
+     "translation": "encontrado"
     }
    ]
   },
@@ -33,20 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Unsere",
-     "translation": "nossa, nossos"
-    },
-    {
      "term": "raus",
      "translation": "para fora"
+    },
+    {
+     "term": "dachte",
+     "translation": "pensei, pensava"
     },
     {
      "term": "Nacht",
      "translation": "noite"
     },
     {
-     "term": "geh",
-     "translation": "vá"
+     "term": "gefunden",
+     "translation": "encontrado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,20 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "andere",
-     "translation": "outros, outra"
+     "term": "Ende",
+     "translation": "fim"
     },
     {
-     "term": "gefunden",
-     "translation": "encontrado"
-    },
-    {
-     "term": "verloren",
-     "translation": "perdido"
+     "term": "braucht",
+     "translation": "(ele) precisa"
     },
     {
      "term": "bleibt",
      "translation": "(ele) fica"
+    },
+    {
+     "term": "Tage",
+     "translation": "dias"
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "andere",
-     "translation": "outros, outra"
+     "term": "Ende",
+     "translation": "fim"
     },
     {
-     "term": "gefunden",
-     "translation": "encontrado"
-    },
-    {
-     "term": "verloren",
-     "translation": "perdido"
+     "term": "braucht",
+     "translation": "(ele) precisa"
     },
     {
      "term": "bleibt",
      "translation": "(ele) fica"
+    },
+    {
+     "term": "Tage",
+     "translation": "dias"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -101,12 +101,8 @@
    "type": "words",
    "items": [
     {
-     "term": "möglich",
-     "translation": "possível"
-    },
-    {
-     "term": "Papa",
-     "translation": "papai"
+     "term": "Jungen",
+     "translation": "meninos"
     },
     {
      "term": "falsche",
@@ -129,12 +125,8 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "möglich",
-     "translation": "possível"
-    },
-    {
-     "term": "Papa",
-     "translation": "papai"
+     "term": "Jungen",
+     "translation": "meninos"
     },
     {
      "term": "falsche",
@@ -153,44 +145,47 @@
   },
   {
    "id": "de-w09-a7-s1",
-   "explanation": "Unsere = nossa, nossos",
+   "explanation": "raus = para fora",
    "example": {
-    "text": "Unsere Arbeit hört nie auf.",
-    "translation": "Nosso trabalho nunca acaba."
+    "text": "Ich muss hier raus.",
+    "translation": "Tenho que sair daqui."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Unsere Arbeit hört nie auf.",
+   "text": "Ich muss hier raus.",
    "rate": 0.95,
    "options": [
+    "É perfeitamente o que eu pensei.",
     "Tenho que sair daqui.",
-    "Nosso trabalho nunca acaba.",
     "Ontem à noite cheguei tarde."
    ],
    "answer": 1,
    "why": [
-    "“Tenho que sair daqui.” se diz “Ich muss hier raus.”.",
+    "“É perfeitamente o que eu pensei.” se diz “Es ist ganz so, wie ich dachte.”.",
     "",
     "“Ontem à noite cheguei tarde.” se diz “Gestern Nacht bin ich spät angekommen.”."
    ]
   },
   {
    "id": "de-w09-a7-s2",
-   "explanation": "raus = para fora",
+   "explanation": "dachte = pensei, pensava",
    "example": {
-    "text": "Ich muss hier raus.",
-    "translation": "Tenho que sair daqui."
+    "text": "Es ist ganz so, wie ich dachte.",
+    "translation": "É perfeitamente o que eu pensei."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Tenho que sair daqui.”",
+   "prompt": "Monte: “É perfeitamente o que eu pensei.”",
    "tokens": [
-    "Ich",
-    "muss",
-    "hier",
-    "raus"
+    "Es",
+    "ist",
+    "ganz",
+    "so",
+    "wie",
+    "ich",
+    "dachte"
    ],
-   "answer": "Ich muss hier raus"
+   "answer": "Es ist ganz so wie ich dachte"
   },
   {
    "id": "de-w09-a7-s3",
@@ -208,154 +203,130 @@
   },
   {
    "id": "de-w09-a7-s4",
-   "explanation": "geh = vá",
-   "example": {
-    "text": "Ich geh ins Kino.",
-    "translation": "Vou ao cinema."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich geh ins Kino.",
-   "rate": 0.95,
-   "options": [
-    "Outra chance nós não teremos.",
-    "Vou ao cinema.",
-    "Tom ainda não encontrou um emprego."
-   ],
-   "answer": 1,
-   "why": [
-    "“Outra chance nós não teremos.” se diz “Eine andere Chance werden wir nicht bekommen.”.",
-    "",
-    "“Tom ainda não encontrou um emprego.” se diz “Tom hat noch keine Arbeit gefunden.”."
-   ]
-  },
-  {
-   "id": "de-w09-a7-s5",
-   "explanation": "andere = outros, outra",
-   "example": {
-    "text": "Eine andere Chance werden wir nicht bekommen.",
-    "translation": "Outra chance nós não teremos."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Outra chance nós não teremos.”",
-   "tokens": [
-    "Eine",
-    "andere",
-    "Chance",
-    "werden",
-    "wir",
-    "nicht",
-    "bekommen"
-   ],
-   "answer": "Eine andere Chance werden wir nicht bekommen"
-  },
-  {
-   "id": "de-w09-a7-s6",
    "explanation": "gefunden = encontrado",
    "example": {
     "text": "Tom hat noch keine Arbeit gefunden.",
     "translation": "Tom ainda não encontrou um emprego."
    },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom hat noch keine Arbeit gefunden.",
+   "rate": 0.95,
+   "options": [
+    "Isso tem que acabar.",
+    "Tom ainda não encontrou um emprego.",
+    "Vocês não precisam esperar."
+   ],
+   "answer": 1,
+   "why": [
+    "“Isso tem que acabar.” se diz “Das muss ein Ende haben.”.",
+    "",
+    "“Vocês não precisam esperar.” se diz “Ihr braucht nicht zu warten.”."
+   ]
+  },
+  {
+   "id": "de-w09-a7-s5",
+   "explanation": "Ende = fim",
+   "example": {
+    "text": "Das muss ein Ende haben.",
+    "translation": "Isso tem que acabar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isso tem que acabar.”",
+   "tokens": [
+    "Das",
+    "muss",
+    "ein",
+    "Ende",
+    "haben"
+   ],
+   "answer": "Das muss ein Ende haben"
+  },
+  {
+   "id": "de-w09-a7-s6",
+   "explanation": "braucht = (ele) precisa",
+   "example": {
+    "text": "Ihr braucht nicht zu warten.",
+    "translation": "Vocês não precisam esperar."
+   },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Tom hat noch keine Arbeit ___. (Tom ainda não encontrou um emprego.)",
+   "prompt": "Ihr ___ nicht zu warten. (Vocês não precisam esperar.)",
    "answers": [
-    "gefunden"
+    "braucht"
    ]
   },
   {
    "id": "de-w09-a7-s7",
-   "explanation": "verloren = perdido",
-   "example": {
-    "text": "Du hast nichts verloren.",
-    "translation": "Você não perdeu nada."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Du hast nichts verloren.",
-   "rate": 0.95,
-   "options": [
-    "Espero que continue assim.",
-    "Eles devem começar assim que possível.",
-    "Você não perdeu nada."
-   ],
-   "answer": 2,
-   "why": [
-    "“Espero que continue assim.” se diz “Ich hoffe, es bleibt so.”.",
-    "“Eles devem começar assim que possível.” se diz “Sie müssen so bald wie möglich anfangen.”.",
-    ""
-   ]
-  },
-  {
-   "id": "de-w09-a7-s8",
    "explanation": "bleibt = (ele) fica",
    "example": {
     "text": "Ich hoffe, es bleibt so.",
     "translation": "Espero que continue assim."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Espero que continue assim.”",
-   "tokens": [
-    "Ich",
-    "hoffe",
-    "es",
-    "bleibt",
-    "so"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich hoffe, es bleibt so.",
+   "rate": 0.95,
+   "options": [
+    "Mais dez dias e, então, a primavera!",
+    "A menina vê o menino.",
+    "Espero que continue assim."
    ],
-   "answer": "Ich hoffe es bleibt so"
-  },
-  {
-   "id": "de-w09-a7-s9",
-   "explanation": "möglich = possível",
-   "example": {
-    "text": "Sie müssen so bald wie möglich anfangen.",
-    "translation": "Eles devem começar assim que possível."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Sie müssen so bald wie ___ anfangen. (Eles devem começar assim que possível.)",
-   "answers": [
-    "möglich"
+   "answer": 2,
+   "why": [
+    "“Mais dez dias e, então, a primavera!” se diz “Noch zehn Tage, dann ist Frühling!”.",
+    "“A menina vê o menino.” se diz “Das Mädchen sieht den Jungen.”.",
+    ""
    ]
   },
   {
-   "id": "de-w09-a7-s10",
-   "explanation": "Papa = papai",
+   "id": "de-w09-a7-s8",
+   "explanation": "Tage = dias",
    "example": {
-    "text": "Was muss ich jetzt machen, Papa?",
-    "translation": "O que devo fazer agora, pai?"
+    "text": "Noch zehn Tage, dann ist Frühling!",
+    "translation": "Mais dez dias e, então, a primavera!"
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Was muss ich jetzt machen, Papa?",
-   "rate": 0.95,
-   "options": [
-    "Nosso trabalho nunca acaba.",
-    "O que devo fazer agora, pai?",
-    "Tenho que sair daqui."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Mais dez dias e, então, a primavera!”",
+   "tokens": [
+    "Noch",
+    "zehn",
+    "Tage",
+    "dann",
+    "ist",
+    "Frühling"
    ],
-   "answer": 1,
-   "why": [
-    "“Nosso trabalho nunca acaba.” se diz “Unsere Arbeit hört nie auf.”.",
-    "",
-    "“Tenho que sair daqui.” se diz “Ich muss hier raus.”."
+   "answer": "Noch zehn Tage dann ist Frühling"
+  },
+  {
+   "id": "de-w09-a7-s9",
+   "explanation": "Jungen = meninos",
+   "example": {
+    "text": "Das Mädchen sieht den Jungen.",
+    "translation": "A menina vê o menino."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Mädchen sieht den ___. (A menina vê o menino.)",
+   "answers": [
+    "Jungen"
    ]
   },
   {
    "id": "de-w09-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Unsere Arbeit hört nie auf.",
+   "text": "Ich muss hier raus.",
    "answers": [
-    "Unsere Arbeit hört nie auf."
+    "Ich muss hier raus."
    ],
-   "explanation": "Nosso trabalho nunca acaba.",
+   "explanation": "Tenho que sair daqui.",
    "lang": "de",
    "example": {
-    "text": "Unsere Arbeit hört nie auf.",
-    "translation": "Nosso trabalho nunca acaba."
+    "text": "Ich muss hier raus.",
+    "translation": "Tenho que sair daqui."
    }
   },
   {
@@ -408,7 +379,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Unsere Arbeit hört nie auf.\nIch muss hier raus.\nGestern Nacht bin ich spät angekommen.",
+  "model": "Ich muss hier raus.\nEs ist ganz so, wie ich dachte.\nGestern Nacht bin ich spät angekommen.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -418,17 +389,17 @@
  "vocabulary": [
   {
    "id": "de-w09-a7-v1",
-   "term": "Unsere",
-   "translation": "nossa, nossos",
-   "example": "Unsere Arbeit hört nie auf.",
-   "exampleTranslation": "Nosso trabalho nunca acaba."
-  },
-  {
-   "id": "de-w09-a7-v2",
    "term": "raus",
    "translation": "para fora",
    "example": "Ich muss hier raus.",
    "exampleTranslation": "Tenho que sair daqui."
+  },
+  {
+   "id": "de-w09-a7-v2",
+   "term": "dachte",
+   "translation": "pensei, pensava",
+   "example": "Es ist ganz so, wie ich dachte.",
+   "exampleTranslation": "É perfeitamente o que eu pensei."
   },
   {
    "id": "de-w09-a7-v3",
@@ -439,52 +410,45 @@
   },
   {
    "id": "de-w09-a7-v4",
-   "term": "geh",
-   "translation": "vá",
-   "example": "Ich geh ins Kino.",
-   "exampleTranslation": "Vou ao cinema."
-  },
-  {
-   "id": "de-w09-a7-v5",
-   "term": "andere",
-   "translation": "outros, outra",
-   "example": "Eine andere Chance werden wir nicht bekommen.",
-   "exampleTranslation": "Outra chance nós não teremos."
-  },
-  {
-   "id": "de-w09-a7-v6",
    "term": "gefunden",
    "translation": "encontrado",
    "example": "Tom hat noch keine Arbeit gefunden.",
    "exampleTranslation": "Tom ainda não encontrou um emprego."
   },
   {
-   "id": "de-w09-a7-v7",
-   "term": "verloren",
-   "translation": "perdido",
-   "example": "Du hast nichts verloren.",
-   "exampleTranslation": "Você não perdeu nada."
+   "id": "de-w09-a7-v5",
+   "term": "Ende",
+   "translation": "fim",
+   "example": "Das muss ein Ende haben.",
+   "exampleTranslation": "Isso tem que acabar."
   },
   {
-   "id": "de-w09-a7-v8",
+   "id": "de-w09-a7-v6",
+   "term": "braucht",
+   "translation": "(ele) precisa",
+   "example": "Ihr braucht nicht zu warten.",
+   "exampleTranslation": "Vocês não precisam esperar."
+  },
+  {
+   "id": "de-w09-a7-v7",
    "term": "bleibt",
    "translation": "(ele) fica",
    "example": "Ich hoffe, es bleibt so.",
    "exampleTranslation": "Espero que continue assim."
   },
   {
-   "id": "de-w09-a7-v9",
-   "term": "möglich",
-   "translation": "possível",
-   "example": "Sie müssen so bald wie möglich anfangen.",
-   "exampleTranslation": "Eles devem começar assim que possível."
+   "id": "de-w09-a7-v8",
+   "term": "Tage",
+   "translation": "dias",
+   "example": "Noch zehn Tage, dann ist Frühling!",
+   "exampleTranslation": "Mais dez dias e, então, a primavera!"
   },
   {
-   "id": "de-w09-a7-v10",
-   "term": "Papa",
-   "translation": "papai",
-   "example": "Was muss ich jetzt machen, Papa?",
-   "exampleTranslation": "O que devo fazer agora, pai?"
+   "id": "de-w09-a7-v9",
+   "term": "Jungen",
+   "translation": "meninos",
+   "example": "Das Mädchen sieht den Jungen.",
+   "exampleTranslation": "A menina vê o menino."
   },
   {
    "id": "de-w09-a7-x1",
@@ -509,15 +473,14 @@
   }
  ],
  "sources": [
-  "712491",
   "797880",
+  "1608102",
   "1289128",
-  "1055870",
-  "6175932",
   "12454055",
-  "6171288",
+  "8645886",
+  "6373370",
   "3383373",
-  "1032525",
-  "10155221"
+  "6207516",
+  "1588969"
  ]
 }

@@ -9,24 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "remain",
-     "translation": "permanecer"
+     "term": "miserable",
+     "translation": "infeliz"
     },
     {
-     "term": "prepare",
-     "translation": "preparar"
+     "term": "embarrassed",
+     "translation": "envergonhado"
     },
     {
-     "term": "leisure",
-     "translation": "lazer"
-    },
-    {
-     "term": "interest",
-     "translation": "interesse"
-    },
-    {
-     "term": "Somebody",
-     "translation": "alguém"
+     "term": "frightened",
+     "translation": "assustado"
     }
    ]
   },
@@ -37,24 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "remain",
-     "translation": "permanecer"
+     "term": "miserable",
+     "translation": "infeliz"
     },
     {
-     "term": "prepare",
-     "translation": "preparar"
+     "term": "embarrassed",
+     "translation": "envergonhado"
     },
     {
-     "term": "leisure",
-     "translation": "lazer"
-    },
-    {
-     "term": "interest",
-     "translation": "interesse"
-    },
-    {
-     "term": "Somebody",
-     "translation": "alguém"
+     "term": "frightened",
+     "translation": "assustado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "international",
-     "translation": "internacional"
+     "term": "amazed",
+     "translation": "espantado"
     },
     {
-     "term": "exam",
-     "translation": "prova"
+     "term": "amazing",
+     "translation": "incrível"
     },
     {
-     "term": "truly",
-     "translation": "verdadeiramente"
+     "term": "horrible",
+     "translation": "horrível"
     },
     {
-     "term": "century",
-     "translation": "século"
-    },
-    {
-     "term": "fact",
-     "translation": "fato"
+     "term": "weird",
+     "translation": "esquisito"
     }
    ]
   },
@@ -91,233 +71,294 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "international",
-     "translation": "internacional"
+     "term": "amazed",
+     "translation": "espantado"
     },
     {
-     "term": "exam",
-     "translation": "prova"
+     "term": "amazing",
+     "translation": "incrível"
     },
     {
-     "term": "truly",
-     "translation": "verdadeiramente"
+     "term": "horrible",
+     "translation": "horrível"
     },
     {
-     "term": "century",
-     "translation": "século"
+     "term": "weird",
+     "translation": "esquisito"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wealthy",
+     "translation": "rico"
     },
     {
-     "term": "fact",
-     "translation": "fato"
+     "term": "intelligent",
+     "translation": "inteligente"
+    },
+    {
+     "term": "opened",
+     "translation": "aberto"
+    },
+    {
+     "term": "taken",
+     "translation": "pego, aceitado"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wealthy",
+     "translation": "rico"
+    },
+    {
+     "term": "intelligent",
+     "translation": "inteligente"
+    },
+    {
+     "term": "opened",
+     "translation": "aberto"
+    },
+    {
+     "term": "taken",
+     "translation": "pego, aceitado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w15-a9-s1",
-   "explanation": "remain = permanecer",
+   "explanation": "miserable = infeliz",
    "example": {
-    "text": "I will remain at home.",
-    "translation": "Ficarei em casa."
+    "text": "He looked miserable.",
+    "translation": "Ele parecia infeliz."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I will remain at home.",
+   "text": "He looked miserable.",
    "rate": 1.05,
    "options": [
-    "Ficarei em casa.",
-    "Precisamos preparar o almoço.",
-    "Não tenho tempo livre para estudar."
+    "Ele parecia infeliz.",
+    "Ele estava visivelmente constrangido.",
+    "Eu posso ver que você está com medo."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Precisamos preparar o almoço.” se diz “We need to prepare lunch.”.",
-    "“Não tenho tempo livre para estudar.” se diz “I have no leisure to study.”."
+    "“Ele estava visivelmente constrangido.” se diz “He was clearly embarrassed.”.",
+    "“Eu posso ver que você está com medo.” se diz “I can see you're frightened.”."
    ]
   },
   {
    "id": "en-w15-a9-s2",
-   "explanation": "prepare = preparar",
+   "explanation": "embarrassed = envergonhado",
    "example": {
-    "text": "We need to prepare lunch.",
-    "translation": "Precisamos preparar o almoço."
+    "text": "He was clearly embarrassed.",
+    "translation": "Ele estava visivelmente constrangido."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Precisamos preparar o almoço.”",
+   "prompt": "Monte: “Ele estava visivelmente constrangido.”",
    "tokens": [
-    "We",
-    "need",
-    "to",
-    "prepare",
-    "lunch"
+    "He",
+    "was",
+    "clearly",
+    "embarrassed"
    ],
-   "answer": "We need to prepare lunch"
+   "answer": "He was clearly embarrassed"
   },
   {
    "id": "en-w15-a9-s3",
-   "explanation": "leisure = lazer",
+   "explanation": "frightened = assustado",
    "example": {
-    "text": "I have no leisure to study.",
-    "translation": "Não tenho tempo livre para estudar."
+    "text": "I can see you're frightened.",
+    "translation": "Eu posso ver que você está com medo."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I have no ___ to study. (Não tenho tempo livre para estudar.)",
+   "prompt": "I can see you're ___. (Eu posso ver que você está com medo.)",
    "answers": [
-    "leisure"
+    "frightened"
    ]
   },
   {
    "id": "en-w15-a9-s4",
-   "explanation": "interest = interesse",
+   "explanation": "amazed = espantado",
    "example": {
-    "text": "This problem doesn't interest me.",
-    "translation": "Este problema não me interessa."
+    "text": "It amazed me.",
+    "translation": "Surpreendeu-me."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This problem doesn't interest me.",
+   "text": "It amazed me.",
    "rate": 1.05,
    "options": [
-    "Alguém quebrou este prato.",
-    "Este problema não me interessa.",
-    "Inglês é um idioma universal."
+    "Vai ser incrível.",
+    "Surpreendeu-me.",
+    "Tive um dia horrível."
    ],
    "answer": 1,
    "why": [
-    "“Alguém quebrou este prato.” se diz “Somebody has broken this dish.”.",
+    "“Vai ser incrível.” se diz “It's going to be amazing.”.",
     "",
-    "“Inglês é um idioma universal.” se diz “English is an international language.”."
+    "“Tive um dia horrível.” se diz “I've had a horrible day.”."
    ]
   },
   {
    "id": "en-w15-a9-s5",
-   "explanation": "Somebody = alguém",
+   "explanation": "amazing = incrível",
    "example": {
-    "text": "Somebody has broken this dish.",
-    "translation": "Alguém quebrou este prato."
+    "text": "It's going to be amazing.",
+    "translation": "Vai ser incrível."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Alguém quebrou este prato.”",
+   "prompt": "Monte: “Vai ser incrível.”",
    "tokens": [
-    "Somebody",
-    "has",
-    "broken",
-    "this",
-    "dish"
+    "It's",
+    "going",
+    "to",
+    "be",
+    "amazing"
    ],
-   "answer": "Somebody has broken this dish"
+   "answer": "It's going to be amazing"
   },
   {
    "id": "en-w15-a9-s6",
-   "explanation": "international = internacional",
+   "explanation": "horrible = horrível",
    "example": {
-    "text": "English is an international language.",
-    "translation": "Inglês é um idioma universal."
+    "text": "I've had a horrible day.",
+    "translation": "Tive um dia horrível."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "English is an ___ language. (Inglês é um idioma universal.)",
+   "prompt": "I've had a ___ day. (Tive um dia horrível.)",
    "answers": [
-    "international"
+    "horrible"
    ]
   },
   {
    "id": "en-w15-a9-s7",
-   "explanation": "exam = prova",
+   "explanation": "weird = esquisito",
    "example": {
-    "text": "I have to pass this exam.",
-    "translation": "Preciso passar nesta prova."
+    "text": "Don't you think it's weird?",
+    "translation": "Você não acha estranho?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I have to pass this exam.",
+   "text": "Don't you think it's weird?",
    "rate": 1.05,
    "options": [
-    "Eu estou feliz por você, de verdade.",
-    "Preciso passar nesta prova.",
-    "Eu tenho meio século de idade."
+    "Ela é uma mulher rica.",
+    "Você não acha estranho?",
+    "A minha irmã é muito inteligente."
    ],
    "answer": 1,
    "why": [
-    "“Eu estou feliz por você, de verdade.” se diz “I am truly happy for you.”.",
+    "“Ela é uma mulher rica.” se diz “She is a wealthy woman.”.",
     "",
-    "“Eu tenho meio século de idade.” se diz “I'm over a half century old.”."
+    "“A minha irmã é muito inteligente.” se diz “My sister is very intelligent.”."
    ]
   },
   {
    "id": "en-w15-a9-s8",
-   "explanation": "truly = verdadeiramente",
+   "explanation": "wealthy = rico",
    "example": {
-    "text": "I am truly happy for you.",
-    "translation": "Eu estou feliz por você, de verdade."
+    "text": "She is a wealthy woman.",
+    "translation": "Ela é uma mulher rica."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu estou feliz por você, de verdade.”",
+   "prompt": "Monte: “Ela é uma mulher rica.”",
    "tokens": [
-    "I",
-    "am",
-    "truly",
-    "happy",
-    "for",
-    "you"
+    "She",
+    "is",
+    "a",
+    "wealthy",
+    "woman"
    ],
-   "answer": "I am truly happy for you"
+   "answer": "She is a wealthy woman"
   },
   {
    "id": "en-w15-a9-s9",
-   "explanation": "century = século",
+   "explanation": "intelligent = inteligente",
    "example": {
-    "text": "I'm over a half century old.",
-    "translation": "Eu tenho meio século de idade."
+    "text": "My sister is very intelligent.",
+    "translation": "A minha irmã é muito inteligente."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I'm over a half ___ old. (Eu tenho meio século de idade.)",
+   "prompt": "My sister is very ___. (A minha irmã é muito inteligente.)",
    "answers": [
-    "century"
-   ]
-  },
-  {
-   "id": "en-w15-a9-s10",
-   "explanation": "fact = fato",
-   "example": {
-    "text": "I know it for a fact.",
-    "translation": "Eu não tenho nenhuma dúvida."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I know it for a fact.",
-   "rate": 1.05,
-   "options": [
-    "Ficarei em casa.",
-    "Eu não tenho nenhuma dúvida.",
-    "Precisamos preparar o almoço."
-   ],
-   "answer": 1,
-   "why": [
-    "“Ficarei em casa.” se diz “I will remain at home.”.",
-    "",
-    "“Precisamos preparar o almoço.” se diz “We need to prepare lunch.”."
+    "intelligent"
    ]
   },
   {
    "id": "en-w15-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I will remain at home.",
+   "text": "He looked miserable.",
    "answers": [
-    "I will remain at home."
+    "He looked miserable."
    ],
-   "explanation": "Ficarei em casa.",
+   "explanation": "Ele parecia infeliz.",
    "lang": "en",
    "example": {
-    "text": "I will remain at home.",
-    "translation": "Ficarei em casa."
+    "text": "He looked miserable.",
+    "translation": "Ele parecia infeliz."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The wrong bag",
+   "sentences": [
+    {
+     "text": "When I arrived at the hotel, I opened my bag and saw a dress.",
+     "translation": "Quando cheguei ao hotel, abri minha mala e vi um vestido."
+    },
+    {
+     "text": "Someone had taken my bag at the airport!",
+     "translation": "Alguém tinha levado minha mala no aeroporto!"
+    },
+    {
+     "text": "I had been travelling for ten hours and I was very tired.",
+     "translation": "Eu tinha viajado por dez horas e estava muito cansado."
+    },
+    {
+     "text": "Luckily, the woman who had my bag called the hotel.",
+     "translation": "Por sorte, a mulher que estava com a minha mala ligou para o hotel."
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quem ligou para o hotel?",
+   "options": [
+    "O aeroporto",
+    "A mulher que estava com a mala",
+    "Um amigo"
+   ],
+   "answer": 1,
+   "explanation": "A mulher que estava com a mala.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Luckily, the woman who had my bag called the hotel.",
+    "translation": "Por sorte, a mulher que estava com a minha mala ligou para o hotel."
    }
   }
  ],
@@ -326,7 +367,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I will remain at home.\nWe need to prepare lunch.\nI have no leisure to study.",
+  "model": "He looked miserable.\nHe was clearly embarrassed.\nI can see you're frightened.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -336,85 +377,91 @@
  "vocabulary": [
   {
    "id": "en-w15-a9-v1",
-   "term": "remain",
-   "translation": "permanecer",
-   "example": "I will remain at home.",
-   "exampleTranslation": "Ficarei em casa."
+   "term": "miserable",
+   "translation": "infeliz",
+   "example": "He looked miserable.",
+   "exampleTranslation": "Ele parecia infeliz."
   },
   {
    "id": "en-w15-a9-v2",
-   "term": "prepare",
-   "translation": "preparar",
-   "example": "We need to prepare lunch.",
-   "exampleTranslation": "Precisamos preparar o almoço."
+   "term": "embarrassed",
+   "translation": "envergonhado",
+   "example": "He was clearly embarrassed.",
+   "exampleTranslation": "Ele estava visivelmente constrangido."
   },
   {
    "id": "en-w15-a9-v3",
-   "term": "leisure",
-   "translation": "lazer",
-   "example": "I have no leisure to study.",
-   "exampleTranslation": "Não tenho tempo livre para estudar."
+   "term": "frightened",
+   "translation": "assustado",
+   "example": "I can see you're frightened.",
+   "exampleTranslation": "Eu posso ver que você está com medo."
   },
   {
    "id": "en-w15-a9-v4",
-   "term": "interest",
-   "translation": "interesse",
-   "example": "This problem doesn't interest me.",
-   "exampleTranslation": "Este problema não me interessa."
+   "term": "amazed",
+   "translation": "espantado",
+   "example": "It amazed me.",
+   "exampleTranslation": "Surpreendeu-me."
   },
   {
    "id": "en-w15-a9-v5",
-   "term": "Somebody",
-   "translation": "alguém",
-   "example": "Somebody has broken this dish.",
-   "exampleTranslation": "Alguém quebrou este prato."
+   "term": "amazing",
+   "translation": "incrível",
+   "example": "It's going to be amazing.",
+   "exampleTranslation": "Vai ser incrível."
   },
   {
    "id": "en-w15-a9-v6",
-   "term": "international",
-   "translation": "internacional",
-   "example": "English is an international language.",
-   "exampleTranslation": "Inglês é um idioma universal."
+   "term": "horrible",
+   "translation": "horrível",
+   "example": "I've had a horrible day.",
+   "exampleTranslation": "Tive um dia horrível."
   },
   {
    "id": "en-w15-a9-v7",
-   "term": "exam",
-   "translation": "prova",
-   "example": "I have to pass this exam.",
-   "exampleTranslation": "Preciso passar nesta prova."
+   "term": "weird",
+   "translation": "esquisito",
+   "example": "Don't you think it's weird?",
+   "exampleTranslation": "Você não acha estranho?"
   },
   {
    "id": "en-w15-a9-v8",
-   "term": "truly",
-   "translation": "verdadeiramente",
-   "example": "I am truly happy for you.",
-   "exampleTranslation": "Eu estou feliz por você, de verdade."
+   "term": "wealthy",
+   "translation": "rico",
+   "example": "She is a wealthy woman.",
+   "exampleTranslation": "Ela é uma mulher rica."
   },
   {
    "id": "en-w15-a9-v9",
-   "term": "century",
-   "translation": "século",
-   "example": "I'm over a half century old.",
-   "exampleTranslation": "Eu tenho meio século de idade."
+   "term": "intelligent",
+   "translation": "inteligente",
+   "example": "My sister is very intelligent.",
+   "exampleTranslation": "A minha irmã é muito inteligente."
   },
   {
-   "id": "en-w15-a9-v10",
-   "term": "fact",
-   "translation": "fato",
-   "example": "I know it for a fact.",
-   "exampleTranslation": "Eu não tenho nenhuma dúvida."
+   "id": "en-w15-a9-x1",
+   "term": "opened",
+   "translation": "aberto",
+   "example": "When I arrived at the hotel, I opened my bag and saw a dress.",
+   "exampleTranslation": "Quando cheguei ao hotel, abri minha mala e vi um vestido."
+  },
+  {
+   "id": "en-w15-a9-x2",
+   "term": "taken",
+   "translation": "pego, aceitado",
+   "example": "Someone had taken my bag at the airport!",
+   "exampleTranslation": "Alguém tinha levado minha mala no aeroporto!"
   }
  ],
  "sources": [
-  "1207351",
-  "10708696",
-  "261653",
-  "5350466",
-  "276117",
-  "26277",
-  "1744984",
-  "2483589",
-  "5737062",
-  "258102"
+  "2968954",
+  "304066",
+  "1887109",
+  "1152180",
+  "2891569",
+  "1891190",
+  "2275411",
+  "313315",
+  "530066"
  ]
 }

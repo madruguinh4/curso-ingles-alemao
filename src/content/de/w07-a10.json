@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "Stift",
-     "translation": "caneta, lápis"
+     "term": "erledigt",
+     "translation": "resolvido"
     },
     {
-     "term": "beliebt",
-     "translation": "querido, popular"
+     "term": "Stimmen",
+     "translation": "estar certo"
     },
     {
-     "term": "intelligent",
-     "translation": "inteligente"
+     "term": "Kuchen",
+     "translation": "bolo"
     },
     {
-     "term": "Telefonnummer",
-     "translation": "número de telefone"
-    },
-    {
-     "term": "Gemüse",
-     "translation": "legumes"
+     "term": "der Strand",
+     "translation": "praia"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Stift",
-     "translation": "caneta, lápis"
+     "term": "erledigt",
+     "translation": "resolvido"
     },
     {
-     "term": "beliebt",
-     "translation": "querido, popular"
+     "term": "Stimmen",
+     "translation": "estar certo"
     },
     {
-     "term": "intelligent",
-     "translation": "inteligente"
+     "term": "Kuchen",
+     "translation": "bolo"
     },
     {
-     "term": "Telefonnummer",
-     "translation": "número de telefone"
-    },
-    {
-     "term": "Gemüse",
-     "translation": "legumes"
+     "term": "der Strand",
+     "translation": "praia"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "Gitarre",
-     "translation": "violão"
+     "term": "Knie",
+     "translation": "joelho"
     },
     {
-     "term": "gefährliche",
-     "translation": "perigosa"
+     "term": "geöffnet",
+     "translation": "aberto"
     },
     {
-     "term": "Schach",
-     "translation": "xadrez"
+     "term": "Mittagessen",
+     "translation": "almoço"
     },
     {
-     "term": "gelernt",
-     "translation": "aprendido"
+     "term": "der Spiegel",
+     "translation": "espelho"
     },
     {
-     "term": "sprach",
-     "translation": "falava"
+     "term": "Winter",
+     "translation": "inverno"
     }
    ]
   },
@@ -91,229 +83,210 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Gitarre",
-     "translation": "violão"
+     "term": "Knie",
+     "translation": "joelho"
     },
     {
-     "term": "gefährliche",
-     "translation": "perigosa"
+     "term": "geöffnet",
+     "translation": "aberto"
     },
     {
-     "term": "Schach",
-     "translation": "xadrez"
+     "term": "Mittagessen",
+     "translation": "almoço"
     },
     {
-     "term": "gelernt",
-     "translation": "aprendido"
+     "term": "der Spiegel",
+     "translation": "espelho"
     },
     {
-     "term": "sprach",
-     "translation": "falava"
+     "term": "Winter",
+     "translation": "inverno"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w07-a10-s1",
-   "explanation": "Stift = caneta, lápis",
+   "explanation": "erledigt = resolvido",
    "example": {
-    "text": "Hast du einen Stift?",
-    "translation": "Você tem uma caneta?"
+    "text": "Hast du das alles heute erledigt?",
+    "translation": "Você fez tudo isso hoje?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Hast du einen Stift?",
+   "text": "Hast du das alles heute erledigt?",
    "rate": 0.8,
    "options": [
-    "Eu sou popular.",
-    "Você tem uma caneta?",
-    "Você é muito inteligente."
+    "Escuto vozes na minha cabeça.",
+    "Você fez tudo isso hoje?",
+    "O bolo é uma mentira."
    ],
    "answer": 1,
    "why": [
-    "“Eu sou popular.” se diz “Ich bin beliebt.”.",
+    "“Escuto vozes na minha cabeça.” se diz “Ich höre Stimmen in meinem Kopf.”.",
     "",
-    "“Você é muito inteligente.” se diz “Du bist sehr intelligent.”."
+    "“O bolo é uma mentira.” se diz “Der Kuchen ist eine Lüge.”."
    ]
   },
   {
    "id": "de-w07-a10-s2",
-   "explanation": "beliebt = querido, popular",
+   "explanation": "Stimmen = estar certo",
    "example": {
-    "text": "Ich bin beliebt.",
-    "translation": "Eu sou popular."
+    "text": "Ich höre Stimmen in meinem Kopf.",
+    "translation": "Escuto vozes na minha cabeça."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu sou popular.”",
+   "prompt": "Monte: “Escuto vozes na minha cabeça.”",
    "tokens": [
     "Ich",
-    "bin",
-    "beliebt"
+    "höre",
+    "Stimmen",
+    "in",
+    "meinem",
+    "Kopf"
    ],
-   "answer": "Ich bin beliebt"
+   "answer": "Ich höre Stimmen in meinem Kopf"
   },
   {
    "id": "de-w07-a10-s3",
-   "explanation": "intelligent = inteligente",
+   "explanation": "Kuchen = bolo",
    "example": {
-    "text": "Du bist sehr intelligent.",
-    "translation": "Você é muito inteligente."
+    "text": "Der Kuchen ist eine Lüge.",
+    "translation": "O bolo é uma mentira."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Du bist sehr ___. (Você é muito inteligente.)",
+   "prompt": "Der ___ ist eine Lüge. (O bolo é uma mentira.)",
    "answers": [
-    "intelligent"
+    "Kuchen"
    ]
   },
   {
    "id": "de-w07-a10-s4",
-   "explanation": "Telefonnummer = número de telefone",
+   "explanation": "Strand = praia",
    "example": {
-    "text": "Kennt sie deine Telefonnummer?",
-    "translation": "Ela sabe o seu número de telefone?"
+    "text": "Der Strand ist nicht weit.",
+    "translation": "A praia não é longe."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Kennt sie deine Telefonnummer?",
+   "text": "Der Strand ist nicht weit.",
    "rate": 0.8,
    "options": [
-    "Estou comprando carne e verduras.",
-    "Ela sabe o seu número de telefone?",
-    "Eu gosto de tocar violão."
+    "Me dói o joelho.",
+    "A praia não é longe.",
+    "O castelo está aberto hoje?"
    ],
    "answer": 1,
    "why": [
-    "“Estou comprando carne e verduras.” se diz “Ich kaufe Fleisch und Gemüse.”.",
+    "“Me dói o joelho.” se diz “Mir tut das Knie weh.”.",
     "",
-    "“Eu gosto de tocar violão.” se diz “Ich spiele gerne Gitarre.”."
+    "“O castelo está aberto hoje?” se diz “Ist das Schloss heute geöffnet?”."
    ]
   },
   {
    "id": "de-w07-a10-s5",
-   "explanation": "Gemüse = legumes",
+   "explanation": "Knie = joelho",
    "example": {
-    "text": "Ich kaufe Fleisch und Gemüse.",
-    "translation": "Estou comprando carne e verduras."
+    "text": "Mir tut das Knie weh.",
+    "translation": "Me dói o joelho."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Estou comprando carne e verduras.”",
+   "prompt": "Monte: “Me dói o joelho.”",
    "tokens": [
-    "Ich",
-    "kaufe",
-    "Fleisch",
-    "und",
-    "Gemüse"
+    "Mir",
+    "tut",
+    "das",
+    "Knie",
+    "weh"
    ],
-   "answer": "Ich kaufe Fleisch und Gemüse"
+   "answer": "Mir tut das Knie weh"
   },
   {
    "id": "de-w07-a10-s6",
-   "explanation": "Gitarre = violão",
+   "explanation": "geöffnet = aberto",
    "example": {
-    "text": "Ich spiele gerne Gitarre.",
-    "translation": "Eu gosto de tocar violão."
+    "text": "Ist das Schloss heute geöffnet?",
+    "translation": "O castelo está aberto hoje?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich spiele gerne ___. (Eu gosto de tocar violão.)",
+   "prompt": "Ist das Schloss heute ___? (O castelo está aberto hoje?)",
    "answers": [
-    "Gitarre"
+    "geöffnet"
    ]
   },
   {
    "id": "de-w07-a10-s7",
-   "explanation": "gefährliche = perigosa",
+   "explanation": "Mittagessen = almoço",
    "example": {
-    "text": "Pferde sind gefährliche Tiere.",
-    "translation": "Os cavalos são animais perigosos."
+    "text": "Was hast du heute zum Mittagessen?",
+    "translation": "O que você tem para o almoço hoje?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Pferde sind gefährliche Tiere.",
+   "text": "Was hast du heute zum Mittagessen?",
    "rate": 0.8,
    "options": [
-    "Tom não gosta de xadrez.",
-    "Onde aprendeste espanhol?",
-    "Os cavalos são animais perigosos."
+    "O espelho está no banheiro.",
+    "Está frio como no inverno.",
+    "O que você tem para o almoço hoje?"
    ],
    "answer": 2,
    "why": [
-    "“Tom não gosta de xadrez.” se diz “Tom mag Schach nicht.”.",
-    "“Onde aprendeste espanhol?” se diz “Wo hast du Spanisch gelernt?”.",
+    "“O espelho está no banheiro.” se diz “Der Spiegel ist im Badezimmer.”.",
+    "“Está frio como no inverno.” se diz “Es ist kalt wie im Winter.”.",
     ""
    ]
   },
   {
    "id": "de-w07-a10-s8",
-   "explanation": "Schach = xadrez",
+   "explanation": "Spiegel = espelho",
    "example": {
-    "text": "Tom mag Schach nicht.",
-    "translation": "Tom não gosta de xadrez."
+    "text": "Der Spiegel ist im Badezimmer.",
+    "translation": "O espelho está no banheiro."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Tom não gosta de xadrez.”",
+   "prompt": "Monte: “O espelho está no banheiro.”",
    "tokens": [
-    "Tom",
-    "mag",
-    "Schach",
-    "nicht"
+    "Der",
+    "Spiegel",
+    "ist",
+    "im",
+    "Badezimmer"
    ],
-   "answer": "Tom mag Schach nicht"
+   "answer": "Der Spiegel ist im Badezimmer"
   },
   {
    "id": "de-w07-a10-s9",
-   "explanation": "gelernt = aprendido",
+   "explanation": "Winter = inverno",
    "example": {
-    "text": "Wo hast du Spanisch gelernt?",
-    "translation": "Onde aprendeste espanhol?"
+    "text": "Es ist kalt wie im Winter.",
+    "translation": "Está frio como no inverno."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Wo hast du Spanisch ___? (Onde aprendeste espanhol?)",
+   "prompt": "Es ist kalt wie im ___. (Está frio como no inverno.)",
    "answers": [
-    "gelernt"
-   ]
-  },
-  {
-   "id": "de-w07-a10-s10",
-   "explanation": "sprach = falava",
-   "example": {
-    "text": "Sie sprach mich auf Spanisch an.",
-    "translation": "Falou comigo em espanhol."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Sie sprach mich auf Spanisch an.",
-   "rate": 0.8,
-   "options": [
-    "Você tem uma caneta?",
-    "Falou comigo em espanhol.",
-    "Eu sou popular."
-   ],
-   "answer": 1,
-   "why": [
-    "“Você tem uma caneta?” se diz “Hast du einen Stift?”.",
-    "",
-    "“Eu sou popular.” se diz “Ich bin beliebt.”."
+    "Winter"
    ]
   },
   {
    "id": "de-w07-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Hast du einen Stift?",
+   "text": "Hast du das alles heute erledigt?",
    "answers": [
-    "Hast du einen Stift?"
+    "Hast du das alles heute erledigt?"
    ],
-   "explanation": "Você tem uma caneta?",
+   "explanation": "Você fez tudo isso hoje?",
    "lang": "de",
    "example": {
-    "text": "Hast du einen Stift?",
-    "translation": "Você tem uma caneta?"
+    "text": "Hast du das alles heute erledigt?",
+    "translation": "Você fez tudo isso hoje?"
    }
   }
  ],
@@ -322,7 +295,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Hast du einen Stift?\nIch bin beliebt.\nDu bist sehr intelligent.",
+  "model": "Hast du das alles heute erledigt?\nIch höre Stimmen in meinem Kopf.\nDer Kuchen ist eine Lüge.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -332,85 +305,75 @@
  "vocabulary": [
   {
    "id": "de-w07-a10-v1",
-   "term": "Stift",
-   "translation": "caneta, lápis",
-   "example": "Hast du einen Stift?",
-   "exampleTranslation": "Você tem uma caneta?"
+   "term": "erledigt",
+   "translation": "resolvido",
+   "example": "Hast du das alles heute erledigt?",
+   "exampleTranslation": "Você fez tudo isso hoje?"
   },
   {
    "id": "de-w07-a10-v2",
-   "term": "beliebt",
-   "translation": "querido, popular",
-   "example": "Ich bin beliebt.",
-   "exampleTranslation": "Eu sou popular."
+   "term": "Stimmen",
+   "translation": "estar certo",
+   "example": "Ich höre Stimmen in meinem Kopf.",
+   "exampleTranslation": "Escuto vozes na minha cabeça."
   },
   {
    "id": "de-w07-a10-v3",
-   "term": "intelligent",
-   "translation": "inteligente",
-   "example": "Du bist sehr intelligent.",
-   "exampleTranslation": "Você é muito inteligente."
+   "term": "Kuchen",
+   "translation": "bolo",
+   "example": "Der Kuchen ist eine Lüge.",
+   "exampleTranslation": "O bolo é uma mentira."
   },
   {
    "id": "de-w07-a10-v4",
-   "term": "Telefonnummer",
-   "translation": "número de telefone",
-   "example": "Kennt sie deine Telefonnummer?",
-   "exampleTranslation": "Ela sabe o seu número de telefone?"
+   "term": "der Strand",
+   "translation": "praia",
+   "example": "Der Strand ist nicht weit.",
+   "exampleTranslation": "A praia não é longe."
   },
   {
    "id": "de-w07-a10-v5",
-   "term": "Gemüse",
-   "translation": "legumes",
-   "example": "Ich kaufe Fleisch und Gemüse.",
-   "exampleTranslation": "Estou comprando carne e verduras."
+   "term": "Knie",
+   "translation": "joelho",
+   "example": "Mir tut das Knie weh.",
+   "exampleTranslation": "Me dói o joelho."
   },
   {
    "id": "de-w07-a10-v6",
-   "term": "Gitarre",
-   "translation": "violão",
-   "example": "Ich spiele gerne Gitarre.",
-   "exampleTranslation": "Eu gosto de tocar violão."
+   "term": "geöffnet",
+   "translation": "aberto",
+   "example": "Ist das Schloss heute geöffnet?",
+   "exampleTranslation": "O castelo está aberto hoje?"
   },
   {
    "id": "de-w07-a10-v7",
-   "term": "gefährliche",
-   "translation": "perigosa",
-   "example": "Pferde sind gefährliche Tiere.",
-   "exampleTranslation": "Os cavalos são animais perigosos."
+   "term": "Mittagessen",
+   "translation": "almoço",
+   "example": "Was hast du heute zum Mittagessen?",
+   "exampleTranslation": "O que você tem para o almoço hoje?"
   },
   {
    "id": "de-w07-a10-v8",
-   "term": "Schach",
-   "translation": "xadrez",
-   "example": "Tom mag Schach nicht.",
-   "exampleTranslation": "Tom não gosta de xadrez."
+   "term": "der Spiegel",
+   "translation": "espelho",
+   "example": "Der Spiegel ist im Badezimmer.",
+   "exampleTranslation": "O espelho está no banheiro."
   },
   {
    "id": "de-w07-a10-v9",
-   "term": "gelernt",
-   "translation": "aprendido",
-   "example": "Wo hast du Spanisch gelernt?",
-   "exampleTranslation": "Onde aprendeste espanhol?"
-  },
-  {
-   "id": "de-w07-a10-v10",
-   "term": "sprach",
-   "translation": "falava",
-   "example": "Sie sprach mich auf Spanisch an.",
-   "exampleTranslation": "Falou comigo em espanhol."
+   "term": "Winter",
+   "translation": "inverno",
+   "example": "Es ist kalt wie im Winter.",
+   "exampleTranslation": "Está frio como no inverno."
   }
  ],
  "sources": [
-  "783407",
-  "5294898",
-  "2223345",
-  "526270",
-  "674681",
-  "457951",
-  "2588332",
-  "2106625",
-  "9996836",
-  "966156"
+  "13613312",
+  "1987769",
+  "1395781",
+  "3256914",
+  "3261313",
+  "651632",
+  "6368369"
  ]
 }

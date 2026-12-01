@@ -1,0 +1,374 @@
+{
+ "id": "de-w02-a14",
+ "weekId": "de-w02",
+ "language": "de",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Held",
+     "translation": "herói"
+    },
+    {
+     "term": "Deutsche",
+     "translation": "alemã, alemães"
+    },
+    {
+     "term": "Hose",
+     "translation": "calça"
+    },
+    {
+     "term": "sprichst",
+     "translation": "(você) fala"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Held",
+     "translation": "herói"
+    },
+    {
+     "term": "Deutsche",
+     "translation": "alemã, alemães"
+    },
+    {
+     "term": "Hose",
+     "translation": "calça"
+    },
+    {
+     "term": "sprichst",
+     "translation": "(você) fala"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "morgens",
+     "translation": "de manhã"
+    },
+    {
+     "term": "ähnlich",
+     "translation": "parecido"
+    },
+    {
+     "term": "schwarz",
+     "translation": "preto"
+    },
+    {
+     "term": "Pferde",
+     "translation": "cavalos"
+    },
+    {
+     "term": "einsam",
+     "translation": "solitário"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "morgens",
+     "translation": "de manhã"
+    },
+    {
+     "term": "ähnlich",
+     "translation": "parecido"
+    },
+    {
+     "term": "schwarz",
+     "translation": "preto"
+    },
+    {
+     "term": "Pferde",
+     "translation": "cavalos"
+    },
+    {
+     "term": "einsam",
+     "translation": "solitário"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w02-a14-s1",
+   "explanation": "Held = herói",
+   "example": {
+    "text": "Er ist mein Held.",
+    "translation": "Ele é meu herói."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er ist mein Held.",
+   "rate": 0.8,
+   "options": [
+    "Eu sou alemã.",
+    "Essas são as minhas calças.",
+    "Ele é meu herói."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu sou alemã.” se diz “Ich bin Deutsche.”.",
+    "“Essas são as minhas calças.” se diz “Das ist meine Hose.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w02-a14-s2",
+   "explanation": "Deutsche = alemã, alemães",
+   "example": {
+    "text": "Ich bin Deutsche.",
+    "translation": "Eu sou alemã."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sou alemã.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "Deutsche"
+   ],
+   "answer": "Ich bin Deutsche"
+  },
+  {
+   "id": "de-w02-a14-s3",
+   "explanation": "Hose = calça",
+   "example": {
+    "text": "Das ist meine Hose.",
+    "translation": "Essas são as minhas calças."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist meine ___. (Essas são as minhas calças.)",
+   "answers": [
+    "Hose"
+   ]
+  },
+  {
+   "id": "de-w02-a14-s4",
+   "explanation": "sprichst = (você) fala",
+   "example": {
+    "text": "Du sprichst Deutsch.",
+    "translation": "Você fala alemão."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du sprichst Deutsch.",
+   "rate": 0.8,
+   "options": [
+    "Eu trabalho de manhã.",
+    "É parecida.",
+    "Você fala alemão."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu trabalho de manhã.” se diz “Ich arbeite morgens.”.",
+    "“É parecida.” se diz “Es ist ähnlich.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w02-a14-s5",
+   "explanation": "morgens = de manhã",
+   "example": {
+    "text": "Ich arbeite morgens.",
+    "translation": "Eu trabalho de manhã."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu trabalho de manhã.”",
+   "tokens": [
+    "Ich",
+    "arbeite",
+    "morgens"
+   ],
+   "answer": "Ich arbeite morgens"
+  },
+  {
+   "id": "de-w02-a14-s6",
+   "explanation": "ähnlich = parecido",
+   "example": {
+    "text": "Es ist ähnlich.",
+    "translation": "É parecida."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es ist ___. (É parecida.)",
+   "answers": [
+    "ähnlich"
+   ]
+  },
+  {
+   "id": "de-w02-a14-s7",
+   "explanation": "schwarz = preto",
+   "example": {
+    "text": "Ist das Pferd schwarz?",
+    "translation": "O cavalo é negro?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ist das Pferd schwarz?",
+   "rate": 0.8,
+   "options": [
+    "O cavalo é negro?",
+    "Os cavalos são animais.",
+    "A garota é solitária."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Os cavalos são animais.” se diz “Pferde sind Tiere.”.",
+    "“A garota é solitária.” se diz “Das Mädchen ist einsam.”."
+   ]
+  },
+  {
+   "id": "de-w02-a14-s8",
+   "explanation": "Pferde = cavalos",
+   "example": {
+    "text": "Pferde sind Tiere.",
+    "translation": "Os cavalos são animais."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Os cavalos são animais.”",
+   "tokens": [
+    "Pferde",
+    "sind",
+    "Tiere"
+   ],
+   "answer": "Pferde sind Tiere"
+  },
+  {
+   "id": "de-w02-a14-s9",
+   "explanation": "einsam = solitário",
+   "example": {
+    "text": "Das Mädchen ist einsam.",
+    "translation": "A garota é solitária."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Mädchen ist ___. (A garota é solitária.)",
+   "answers": [
+    "einsam"
+   ]
+  },
+  {
+   "id": "de-w02-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Er ist mein Held.",
+   "answers": [
+    "Er ist mein Held."
+   ],
+   "explanation": "Ele é meu herói.",
+   "lang": "de",
+   "example": {
+    "text": "Er ist mein Held.",
+    "translation": "Ele é meu herói."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w02-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Er ist mein Held.\nIch bin Deutsche.\nDas ist meine Hose.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w02-a14-v1",
+   "term": "Held",
+   "translation": "herói",
+   "example": "Er ist mein Held.",
+   "exampleTranslation": "Ele é meu herói."
+  },
+  {
+   "id": "de-w02-a14-v2",
+   "term": "Deutsche",
+   "translation": "alemã, alemães",
+   "example": "Ich bin Deutsche.",
+   "exampleTranslation": "Eu sou alemã."
+  },
+  {
+   "id": "de-w02-a14-v3",
+   "term": "Hose",
+   "translation": "calça",
+   "example": "Das ist meine Hose.",
+   "exampleTranslation": "Essas são as minhas calças."
+  },
+  {
+   "id": "de-w02-a14-v4",
+   "term": "sprichst",
+   "translation": "(você) fala",
+   "example": "Du sprichst Deutsch.",
+   "exampleTranslation": "Você fala alemão."
+  },
+  {
+   "id": "de-w02-a14-v5",
+   "term": "morgens",
+   "translation": "de manhã",
+   "example": "Ich arbeite morgens.",
+   "exampleTranslation": "Eu trabalho de manhã."
+  },
+  {
+   "id": "de-w02-a14-v6",
+   "term": "ähnlich",
+   "translation": "parecido",
+   "example": "Es ist ähnlich.",
+   "exampleTranslation": "É parecida."
+  },
+  {
+   "id": "de-w02-a14-v7",
+   "term": "schwarz",
+   "translation": "preto",
+   "example": "Ist das Pferd schwarz?",
+   "exampleTranslation": "O cavalo é negro?"
+  },
+  {
+   "id": "de-w02-a14-v8",
+   "term": "Pferde",
+   "translation": "cavalos",
+   "example": "Pferde sind Tiere.",
+   "exampleTranslation": "Os cavalos são animais."
+  },
+  {
+   "id": "de-w02-a14-v9",
+   "term": "einsam",
+   "translation": "solitário",
+   "example": "Das Mädchen ist einsam.",
+   "exampleTranslation": "A garota é solitária."
+  }
+ ],
+ "sources": [
+  "2306795",
+  "5885511",
+  "394349",
+  "3231965",
+  "1995522",
+  "9940874",
+  "2579078",
+  "1222817",
+  "684966"
+ ]
+}

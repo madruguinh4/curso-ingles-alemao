@@ -1,0 +1,377 @@
+{
+ "id": "de-w03-a14",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Sprachen",
+     "translation": "línguas"
+    },
+    {
+     "term": "vermissen",
+     "translation": "sentir falta"
+    },
+    {
+     "term": "Deutschland",
+     "translation": "Alemanha"
+    },
+    {
+     "term": "hungrig",
+     "translation": "com fome"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Sprachen",
+     "translation": "línguas"
+    },
+    {
+     "term": "vermissen",
+     "translation": "sentir falta"
+    },
+    {
+     "term": "Deutschland",
+     "translation": "Alemanha"
+    },
+    {
+     "term": "hungrig",
+     "translation": "com fome"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "neugierig",
+     "translation": "curioso"
+    },
+    {
+     "term": "Osten",
+     "translation": "leste"
+    },
+    {
+     "term": "Roman",
+     "translation": "romance (livro)"
+    },
+    {
+     "term": "Französisch",
+     "translation": "francês"
+    },
+    {
+     "term": "Fieber",
+     "translation": "febre"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "neugierig",
+     "translation": "curioso"
+    },
+    {
+     "term": "Osten",
+     "translation": "leste"
+    },
+    {
+     "term": "Roman",
+     "translation": "romance (livro)"
+    },
+    {
+     "term": "Französisch",
+     "translation": "francês"
+    },
+    {
+     "term": "Fieber",
+     "translation": "febre"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w03-a14-s1",
+   "explanation": "Sprachen = línguas",
+   "example": {
+    "text": "Sprachen lernen ist sehr interessant.",
+    "translation": "Estudar idiomas é muito interessante."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sprachen lernen ist sehr interessant.",
+   "rate": 0.8,
+   "options": [
+    "Estudar idiomas é muito interessante.",
+    "Estamos com saudades dele.",
+    "Somos ambos da Alemanha."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Estamos com saudades dele.” se diz “Wir vermissen ihn.”.",
+    "“Somos ambos da Alemanha.” se diz “Wir beide sind aus Deutschland.”."
+   ]
+  },
+  {
+   "id": "de-w03-a14-s2",
+   "explanation": "vermissen = sentir falta",
+   "example": {
+    "text": "Wir vermissen ihn.",
+    "translation": "Estamos com saudades dele."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estamos com saudades dele.”",
+   "tokens": [
+    "Wir",
+    "vermissen",
+    "ihn"
+   ],
+   "answer": "Wir vermissen ihn"
+  },
+  {
+   "id": "de-w03-a14-s3",
+   "explanation": "Deutschland = Alemanha",
+   "example": {
+    "text": "Wir beide sind aus Deutschland.",
+    "translation": "Somos ambos da Alemanha."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir beide sind aus ___. (Somos ambos da Alemanha.)",
+   "answers": [
+    "Deutschland"
+   ]
+  },
+  {
+   "id": "de-w03-a14-s4",
+   "explanation": "hungrig = com fome",
+   "example": {
+    "text": "Ich bin nicht hungrig.",
+    "translation": "Eu não estou com fome."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin nicht hungrig.",
+   "rate": 0.8,
+   "options": [
+    "Eu não estou com fome.",
+    "Ele é muito curioso.",
+    "Onde está o leste?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ele é muito curioso.” se diz “Er ist sehr neugierig.”.",
+    "“Onde está o leste?” se diz “Wo ist Osten?”."
+   ]
+  },
+  {
+   "id": "de-w03-a14-s5",
+   "explanation": "neugierig = curioso",
+   "example": {
+    "text": "Er ist sehr neugierig.",
+    "translation": "Ele é muito curioso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele é muito curioso.”",
+   "tokens": [
+    "Er",
+    "ist",
+    "sehr",
+    "neugierig"
+   ],
+   "answer": "Er ist sehr neugierig"
+  },
+  {
+   "id": "de-w03-a14-s6",
+   "explanation": "Osten = leste",
+   "example": {
+    "text": "Wo ist Osten?",
+    "translation": "Onde está o leste?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wo ist ___? (Onde está o leste?)",
+   "answers": [
+    "Osten"
+   ]
+  },
+  {
+   "id": "de-w03-a14-s7",
+   "explanation": "Roman = romance (livro)",
+   "example": {
+    "text": "Tom liest einen Roman.",
+    "translation": "Tom está lendo um romance."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom liest einen Roman.",
+   "rate": 0.8,
+   "options": [
+    "Você fala francês muito bem.",
+    "Tom está lendo um romance.",
+    "Tenho febre."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você fala francês muito bem.” se diz “Du sprichst sehr gut Französisch.”.",
+    "",
+    "“Tenho febre.” se diz “Ich habe Fieber.”."
+   ]
+  },
+  {
+   "id": "de-w03-a14-s8",
+   "explanation": "Französisch = francês",
+   "example": {
+    "text": "Du sprichst sehr gut Französisch.",
+    "translation": "Você fala francês muito bem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você fala francês muito bem.”",
+   "tokens": [
+    "Du",
+    "sprichst",
+    "sehr",
+    "gut",
+    "Französisch"
+   ],
+   "answer": "Du sprichst sehr gut Französisch"
+  },
+  {
+   "id": "de-w03-a14-s9",
+   "explanation": "Fieber = febre",
+   "example": {
+    "text": "Ich habe Fieber.",
+    "translation": "Tenho febre."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe ___. (Tenho febre.)",
+   "answers": [
+    "Fieber"
+   ]
+  },
+  {
+   "id": "de-w03-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sprachen lernen ist sehr interessant.",
+   "answers": [
+    "Sprachen lernen ist sehr interessant."
+   ],
+   "explanation": "Estudar idiomas é muito interessante.",
+   "lang": "de",
+   "example": {
+    "text": "Sprachen lernen ist sehr interessant.",
+    "translation": "Estudar idiomas é muito interessante."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w03-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Sprachen lernen ist sehr interessant.\nWir vermissen ihn.\nWir beide sind aus Deutschland.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w03-a14-v1",
+   "term": "Sprachen",
+   "translation": "línguas",
+   "example": "Sprachen lernen ist sehr interessant.",
+   "exampleTranslation": "Estudar idiomas é muito interessante."
+  },
+  {
+   "id": "de-w03-a14-v2",
+   "term": "vermissen",
+   "translation": "sentir falta",
+   "example": "Wir vermissen ihn.",
+   "exampleTranslation": "Estamos com saudades dele."
+  },
+  {
+   "id": "de-w03-a14-v3",
+   "term": "Deutschland",
+   "translation": "Alemanha",
+   "example": "Wir beide sind aus Deutschland.",
+   "exampleTranslation": "Somos ambos da Alemanha."
+  },
+  {
+   "id": "de-w03-a14-v4",
+   "term": "hungrig",
+   "translation": "com fome",
+   "example": "Ich bin nicht hungrig.",
+   "exampleTranslation": "Eu não estou com fome."
+  },
+  {
+   "id": "de-w03-a14-v5",
+   "term": "neugierig",
+   "translation": "curioso",
+   "example": "Er ist sehr neugierig.",
+   "exampleTranslation": "Ele é muito curioso."
+  },
+  {
+   "id": "de-w03-a14-v6",
+   "term": "Osten",
+   "translation": "leste",
+   "example": "Wo ist Osten?",
+   "exampleTranslation": "Onde está o leste?"
+  },
+  {
+   "id": "de-w03-a14-v7",
+   "term": "Roman",
+   "translation": "romance (livro)",
+   "example": "Tom liest einen Roman.",
+   "exampleTranslation": "Tom está lendo um romance."
+  },
+  {
+   "id": "de-w03-a14-v8",
+   "term": "Französisch",
+   "translation": "francês",
+   "example": "Du sprichst sehr gut Französisch.",
+   "exampleTranslation": "Você fala francês muito bem."
+  },
+  {
+   "id": "de-w03-a14-v9",
+   "term": "Fieber",
+   "translation": "febre",
+   "example": "Ich habe Fieber.",
+   "exampleTranslation": "Tenho febre."
+  }
+ ],
+ "sources": [
+  "10054106",
+  "1325301",
+  "3798135",
+  "2182957",
+  "1985909",
+  "2272308",
+  "1713275",
+  "2453615",
+  "421657"
+ ]
+}

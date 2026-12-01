@@ -2,31 +2,27 @@
  "id": "en-w09-a10",
  "weekId": "en-w09",
  "language": "en",
- "title": "Mais palavras, frases reais 4",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "expect",
-     "translation": "esperar (contar com)"
+     "term": "double",
+     "translation": "duplo"
     },
     {
-     "term": "wallet",
-     "translation": "carteira"
+     "term": "achieve",
+     "translation": "alcançar"
     },
     {
-     "term": "bored",
-     "translation": "entediado"
+     "term": "steal",
+     "translation": "roubar"
     },
     {
-     "term": "slowly",
-     "translation": "devagar"
-    },
-    {
-     "term": "police",
-     "translation": "polícia"
+     "term": "sudden",
+     "translation": "repentino"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "expect",
-     "translation": "esperar (contar com)"
+     "term": "double",
+     "translation": "duplo"
     },
     {
-     "term": "wallet",
-     "translation": "carteira"
+     "term": "achieve",
+     "translation": "alcançar"
     },
     {
-     "term": "bored",
-     "translation": "entediado"
+     "term": "steal",
+     "translation": "roubar"
     },
     {
-     "term": "slowly",
-     "translation": "devagar"
-    },
-    {
-     "term": "police",
-     "translation": "polícia"
+     "term": "sudden",
+     "translation": "repentino"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "understand",
-     "translation": "entender"
+     "term": "shade",
+     "translation": "sombra"
     },
     {
-     "term": "university",
-     "translation": "universidade"
+     "term": "silly",
+     "translation": "bobo"
     },
     {
-     "term": "plenty",
-     "translation": "bastante"
+     "term": "entrance",
+     "translation": "entrada"
     },
     {
-     "term": "wide",
-     "translation": "largo"
+     "term": "crime",
+     "translation": "crime"
     },
     {
-     "term": "suggest",
-     "translation": "sugerir"
+     "term": "appear",
+     "translation": "aparecer"
     }
    ]
   },
@@ -91,232 +83,253 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "understand",
-     "translation": "entender"
+     "term": "shade",
+     "translation": "sombra"
     },
     {
-     "term": "university",
-     "translation": "universidade"
+     "term": "silly",
+     "translation": "bobo"
     },
     {
-     "term": "plenty",
-     "translation": "bastante"
+     "term": "entrance",
+     "translation": "entrada"
     },
     {
-     "term": "wide",
-     "translation": "largo"
+     "term": "crime",
+     "translation": "crime"
     },
     {
-     "term": "suggest",
-     "translation": "sugerir"
+     "term": "appear",
+     "translation": "aparecer"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w09-a10-s1",
-   "explanation": "expect = esperar (contar com)",
+   "explanation": "double = duplo",
    "example": {
-    "text": "I didn't expect this question.",
-    "translation": "Eu não esperava essa pergunta."
+    "text": "I see double.",
+    "translation": "Estou vendo dobrado."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I didn't expect this question.",
+   "text": "I see double.",
    "rate": 0.95,
    "options": [
-    "Devolva a minha carteira.",
-    "Eu não esperava essa pergunta.",
-    "Você não está aborrecido, está?"
+    "Como você conseguiu?",
+    "Estou vendo dobrado.",
+    "É errado roubar."
    ],
    "answer": 1,
    "why": [
-    "“Devolva a minha carteira.” se diz “Give me back my wallet.”.",
+    "“Como você conseguiu?” se diz “How did you achieve that?”.",
     "",
-    "“Você não está aborrecido, está?” se diz “You're not bored, are you?”."
+    "“É errado roubar.” se diz “It is wrong to steal.”."
    ]
   },
   {
    "id": "en-w09-a10-s2",
-   "explanation": "wallet = carteira",
+   "explanation": "achieve = alcançar",
    "example": {
-    "text": "Give me back my wallet.",
-    "translation": "Devolva a minha carteira."
+    "text": "How did you achieve that?",
+    "translation": "Como você conseguiu?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Devolva a minha carteira.”",
+   "prompt": "Monte: “Como você conseguiu?”",
    "tokens": [
-    "Give",
-    "me",
-    "back",
-    "my",
-    "wallet"
+    "How",
+    "did",
+    "you",
+    "achieve",
+    "that"
    ],
-   "answer": "Give me back my wallet"
+   "answer": "How did you achieve that"
   },
   {
    "id": "en-w09-a10-s3",
-   "explanation": "bored = entediado",
+   "explanation": "steal = roubar",
    "example": {
-    "text": "You're not bored, are you?",
-    "translation": "Você não está aborrecido, está?"
+    "text": "It is wrong to steal.",
+    "translation": "É errado roubar."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "You're not ___, are you? (Você não está aborrecido, está?)",
+   "prompt": "It is wrong to ___. (É errado roubar.)",
    "answers": [
-    "bored"
+    "steal"
    ]
   },
   {
    "id": "en-w09-a10-s4",
-   "explanation": "slowly = devagar",
+   "explanation": "sudden = repentino",
    "example": {
-    "text": "She did it slowly.",
-    "translation": "Ela fez vagarosamente."
+    "text": "It was a little sudden.",
+    "translation": "Foi um pouco repentino."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "She did it slowly.",
+   "text": "It was a little sudden.",
    "rate": 0.95,
    "options": [
-    "Preciso de um carro de polícia.",
-    "Ela fez vagarosamente.",
-    "Eu entendo o que você está sentindo."
+    "Fique na sombra.",
+    "Foi um pouco repentino.",
+    "Tenho uma pergunta estúpida."
    ],
    "answer": 1,
    "why": [
-    "“Preciso de um carro de polícia.” se diz “I need a police car.”.",
+    "“Fique na sombra.” se diz “Keep in the shade.”.",
     "",
-    "“Eu entendo o que você está sentindo.” se diz “I understand how you feel.”."
+    "“Tenho uma pergunta estúpida.” se diz “I have a silly question.”."
    ]
   },
   {
    "id": "en-w09-a10-s5",
-   "explanation": "police = polícia",
+   "explanation": "shade = sombra",
    "example": {
-    "text": "I need a police car.",
-    "translation": "Preciso de um carro de polícia."
+    "text": "Keep in the shade.",
+    "translation": "Fique na sombra."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Preciso de um carro de polícia.”",
+   "prompt": "Monte: “Fique na sombra.”",
    "tokens": [
-    "I",
-    "need",
-    "a",
-    "police",
-    "car"
+    "Keep",
+    "in",
+    "the",
+    "shade"
    ],
-   "answer": "I need a police car"
+   "answer": "Keep in the shade"
   },
   {
    "id": "en-w09-a10-s6",
-   "explanation": "understand = entender",
+   "explanation": "silly = bobo",
    "example": {
-    "text": "I understand how you feel.",
-    "translation": "Eu entendo o que você está sentindo."
+    "text": "I have a silly question.",
+    "translation": "Tenho uma pergunta estúpida."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I ___ how you feel. (Eu entendo o que você está sentindo.)",
+   "prompt": "I have a ___ question. (Tenho uma pergunta estúpida.)",
    "answers": [
-    "understand"
+    "silly"
    ]
   },
   {
    "id": "en-w09-a10-s7",
-   "explanation": "university = universidade",
+   "explanation": "entrance = entrada",
    "example": {
-    "text": "My sister goes to a university.",
-    "translation": "Minha irmã vai para uma universidade."
+    "text": "Where is the entrance?",
+    "translation": "Onde é a entrada?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "My sister goes to a university.",
+   "text": "Where is the entrance?",
    "rate": 0.95,
    "options": [
-    "Você tinha muito tempo.",
-    "Minha irmã vai para uma universidade.",
-    "Abra bem a boca."
+    "O amor não é um crime.",
+    "Onde é a entrada?",
+    "Deve apresentar-se pessoalmente."
    ],
    "answer": 1,
    "why": [
-    "“Você tinha muito tempo.” se diz “You had plenty of time.”.",
+    "“O amor não é um crime.” se diz “Love is not a crime.”.",
     "",
-    "“Abra bem a boca.” se diz “Open your mouth wide.”."
+    "“Deve apresentar-se pessoalmente.” se diz “You have to appear in person.”."
    ]
   },
   {
    "id": "en-w09-a10-s8",
-   "explanation": "plenty = bastante",
+   "explanation": "crime = crime",
    "example": {
-    "text": "You had plenty of time.",
-    "translation": "Você tinha muito tempo."
+    "text": "Love is not a crime.",
+    "translation": "O amor não é um crime."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você tinha muito tempo.”",
+   "prompt": "Monte: “O amor não é um crime.”",
    "tokens": [
-    "You",
-    "had",
-    "plenty",
-    "of",
-    "time"
+    "Love",
+    "is",
+    "not",
+    "a",
+    "crime"
    ],
-   "answer": "You had plenty of time"
+   "answer": "Love is not a crime"
   },
   {
    "id": "en-w09-a10-s9",
-   "explanation": "wide = largo",
+   "explanation": "appear = aparecer",
    "example": {
-    "text": "Open your mouth wide.",
-    "translation": "Abra bem a boca."
+    "text": "You have to appear in person.",
+    "translation": "Deve apresentar-se pessoalmente."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Open your mouth ___. (Abra bem a boca.)",
+   "prompt": "You have to ___ in person. (Deve apresentar-se pessoalmente.)",
    "answers": [
-    "wide"
-   ]
-  },
-  {
-   "id": "en-w09-a10-s10",
-   "explanation": "suggest = sugerir",
-   "example": {
-    "text": "I suggest you eat it.",
-    "translation": "Eu sugiro que você coma."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I suggest you eat it.",
-   "rate": 0.95,
-   "options": [
-    "Eu não esperava essa pergunta.",
-    "Devolva a minha carteira.",
-    "Eu sugiro que você coma."
-   ],
-   "answer": 2,
-   "why": [
-    "“Eu não esperava essa pergunta.” se diz “I didn't expect this question.”.",
-    "“Devolva a minha carteira.” se diz “Give me back my wallet.”.",
-    ""
+    "appear"
    ]
   },
   {
    "id": "en-w09-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I didn't expect this question.",
+   "text": "I see double.",
    "answers": [
-    "I didn't expect this question."
+    "I see double."
    ],
-   "explanation": "Eu não esperava essa pergunta.",
+   "explanation": "Estou vendo dobrado.",
    "lang": "en",
    "example": {
-    "text": "I didn't expect this question.",
-    "translation": "Eu não esperava essa pergunta."
+    "text": "I see double.",
+    "translation": "Estou vendo dobrado."
+   }
+  },
+  {
+   "id": "en-w09-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Did you go to the party?",
+    "translation": "Você foi à festa?"
+   },
+   "options": [
+    {
+     "text": "No, I was sleeping at eight.",
+     "translation": "Não, eu estava dormindo às oito.",
+     "ok": true,
+     "reply": {
+      "text": "You were tired!",
+      "translation": "Você estava cansado!"
+     }
+    },
+    {
+     "text": "Yes, I went with my brother.",
+     "translation": "Sim, fui com meu irmão.",
+     "ok": true,
+     "reply": {
+      "text": "Did you like it?",
+      "translation": "Você gostou?"
+     }
+    },
+    {
+     "text": "No, I didn't went.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Sorry?",
+      "translation": "Como?"
+     },
+     "why": "Depois de didn't, a ação fica normal: I didn't go."
+    }
+   ],
+   "example": {
+    "text": "No, I was sleeping at eight.",
+    "translation": "Não, eu estava dormindo às oito."
    }
   }
  ],
@@ -325,7 +338,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I didn't expect this question.\nGive me back my wallet.\nYou're not bored, are you?",
+  "model": "I see double.\nHow did you achieve that?\nIt is wrong to steal.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +348,77 @@
  "vocabulary": [
   {
    "id": "en-w09-a10-v1",
-   "term": "expect",
-   "translation": "esperar (contar com)",
-   "example": "I didn't expect this question.",
-   "exampleTranslation": "Eu não esperava essa pergunta."
+   "term": "double",
+   "translation": "duplo",
+   "example": "I see double.",
+   "exampleTranslation": "Estou vendo dobrado."
   },
   {
    "id": "en-w09-a10-v2",
-   "term": "wallet",
-   "translation": "carteira",
-   "example": "Give me back my wallet.",
-   "exampleTranslation": "Devolva a minha carteira."
+   "term": "achieve",
+   "translation": "alcançar",
+   "example": "How did you achieve that?",
+   "exampleTranslation": "Como você conseguiu?"
   },
   {
    "id": "en-w09-a10-v3",
-   "term": "bored",
-   "translation": "entediado",
-   "example": "You're not bored, are you?",
-   "exampleTranslation": "Você não está aborrecido, está?"
+   "term": "steal",
+   "translation": "roubar",
+   "example": "It is wrong to steal.",
+   "exampleTranslation": "É errado roubar."
   },
   {
    "id": "en-w09-a10-v4",
-   "term": "slowly",
-   "translation": "devagar",
-   "example": "She did it slowly.",
-   "exampleTranslation": "Ela fez vagarosamente."
+   "term": "sudden",
+   "translation": "repentino",
+   "example": "It was a little sudden.",
+   "exampleTranslation": "Foi um pouco repentino."
   },
   {
    "id": "en-w09-a10-v5",
-   "term": "police",
-   "translation": "polícia",
-   "example": "I need a police car.",
-   "exampleTranslation": "Preciso de um carro de polícia."
+   "term": "shade",
+   "translation": "sombra",
+   "example": "Keep in the shade.",
+   "exampleTranslation": "Fique na sombra."
   },
   {
    "id": "en-w09-a10-v6",
-   "term": "understand",
-   "translation": "entender",
-   "example": "I understand how you feel.",
-   "exampleTranslation": "Eu entendo o que você está sentindo."
+   "term": "silly",
+   "translation": "bobo",
+   "example": "I have a silly question.",
+   "exampleTranslation": "Tenho uma pergunta estúpida."
   },
   {
    "id": "en-w09-a10-v7",
-   "term": "university",
-   "translation": "universidade",
-   "example": "My sister goes to a university.",
-   "exampleTranslation": "Minha irmã vai para uma universidade."
+   "term": "entrance",
+   "translation": "entrada",
+   "example": "Where is the entrance?",
+   "exampleTranslation": "Onde é a entrada?"
   },
   {
    "id": "en-w09-a10-v8",
-   "term": "plenty",
-   "translation": "bastante",
-   "example": "You had plenty of time.",
-   "exampleTranslation": "Você tinha muito tempo."
+   "term": "crime",
+   "translation": "crime",
+   "example": "Love is not a crime.",
+   "exampleTranslation": "O amor não é um crime."
   },
   {
    "id": "en-w09-a10-v9",
-   "term": "wide",
-   "translation": "largo",
-   "example": "Open your mouth wide.",
-   "exampleTranslation": "Abra bem a boca."
-  },
-  {
-   "id": "en-w09-a10-v10",
-   "term": "suggest",
-   "translation": "sugerir",
-   "example": "I suggest you eat it.",
-   "exampleTranslation": "Eu sugiro que você coma."
+   "term": "appear",
+   "translation": "aparecer",
+   "example": "You have to appear in person.",
+   "exampleTranslation": "Deve apresentar-se pessoalmente."
   }
  ],
  "sources": [
-  "1672898",
-  "4317003",
-  "4269260",
-  "2179084",
-  "35134",
-  "20315",
-  "250970",
-  "2037",
-  "240560",
-  "8926291"
+  "319882",
+  "4781054",
+  "279853",
+  "3725433",
+  "281103",
+  "4499782",
+  "687646",
+  "1943951",
+  "264583"
  ]
 }

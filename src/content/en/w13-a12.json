@@ -1,0 +1,380 @@
+{
+ "id": "en-w13-a12",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "thunder",
+     "translation": "trovão"
+    },
+    {
+     "term": "lightning",
+     "translation": "relâmpago"
+    },
+    {
+     "term": "fog",
+     "translation": "neblina"
+    },
+    {
+     "term": "rainbow",
+     "translation": "arco-íris"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "thunder",
+     "translation": "trovão"
+    },
+    {
+     "term": "lightning",
+     "translation": "relâmpago"
+    },
+    {
+     "term": "fog",
+     "translation": "neblina"
+    },
+    {
+     "term": "rainbow",
+     "translation": "arco-íris"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "flood",
+     "translation": "enchente"
+    },
+    {
+     "term": "freezing",
+     "translation": "congelante"
+    },
+    {
+     "term": "humid",
+     "translation": "úmido"
+    },
+    {
+     "term": "bee",
+     "translation": "abelha"
+    },
+    {
+     "term": "ant",
+     "translation": "formiga"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "flood",
+     "translation": "enchente"
+    },
+    {
+     "term": "freezing",
+     "translation": "congelante"
+    },
+    {
+     "term": "humid",
+     "translation": "úmido"
+    },
+    {
+     "term": "bee",
+     "translation": "abelha"
+    },
+    {
+     "term": "ant",
+     "translation": "formiga"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w13-a12-s1",
+   "explanation": "thunder = trovão",
+   "example": {
+    "text": "I'm afraid of thunder.",
+    "translation": "Tenho medo de trovões."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm afraid of thunder.",
+   "rate": 0.95,
+   "options": [
+    "Fui atingido por um raio.",
+    "Tenho medo de trovões.",
+    "Tirando a névoa, não era possível ver nada."
+   ],
+   "answer": 1,
+   "why": [
+    "“Fui atingido por um raio.” se diz “I got hit by lightning.”.",
+    "",
+    "“Tirando a névoa, não era possível ver nada.” se diz “We could see nothing but fog.”."
+   ]
+  },
+  {
+   "id": "en-w13-a12-s2",
+   "explanation": "lightning = relâmpago",
+   "example": {
+    "text": "I got hit by lightning.",
+    "translation": "Fui atingido por um raio."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Fui atingido por um raio.”",
+   "tokens": [
+    "I",
+    "got",
+    "hit",
+    "by",
+    "lightning"
+   ],
+   "answer": "I got hit by lightning"
+  },
+  {
+   "id": "en-w13-a12-s3",
+   "explanation": "fog = neblina",
+   "example": {
+    "text": "We could see nothing but fog.",
+    "translation": "Tirando a névoa, não era possível ver nada."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We could see nothing but ___. (Tirando a névoa, não era possível ver nada.)",
+   "answers": [
+    "fog"
+   ]
+  },
+  {
+   "id": "en-w13-a12-s4",
+   "explanation": "rainbow = arco-íris",
+   "example": {
+    "text": "I've never seen a rainbow.",
+    "translation": "Eu nunca vi um arco-íris."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I've never seen a rainbow.",
+   "rate": 0.95,
+   "options": [
+    "Nós perdemos tudo na inundação.",
+    "Faz um frio glacial.",
+    "Eu nunca vi um arco-íris."
+   ],
+   "answer": 2,
+   "why": [
+    "“Nós perdemos tudo na inundação.” se diz “We lost everything in the flood.”.",
+    "“Faz um frio glacial.” se diz “It is freezing cold.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w13-a12-s5",
+   "explanation": "flood = enchente",
+   "example": {
+    "text": "We lost everything in the flood.",
+    "translation": "Nós perdemos tudo na inundação."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós perdemos tudo na inundação.”",
+   "tokens": [
+    "We",
+    "lost",
+    "everything",
+    "in",
+    "the",
+    "flood"
+   ],
+   "answer": "We lost everything in the flood"
+  },
+  {
+   "id": "en-w13-a12-s6",
+   "explanation": "freezing = congelante",
+   "example": {
+    "text": "It is freezing cold.",
+    "translation": "Faz um frio glacial."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It is ___ cold. (Faz um frio glacial.)",
+   "answers": [
+    "freezing"
+   ]
+  },
+  {
+   "id": "en-w13-a12-s7",
+   "explanation": "humid = úmido",
+   "example": {
+    "text": "It's very humid, isn't it?",
+    "translation": "Está muito úmido, não é?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's very humid, isn't it?",
+   "rate": 0.95,
+   "options": [
+    "Isto é uma abelha.",
+    "A formiga era vermelha.",
+    "Está muito úmido, não é?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Isto é uma abelha.” se diz “This is a bee.”.",
+    "“A formiga era vermelha.” se diz “The ant was red.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w13-a12-s8",
+   "explanation": "bee = abelha",
+   "example": {
+    "text": "This is a bee.",
+    "translation": "Isto é uma abelha."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isto é uma abelha.”",
+   "tokens": [
+    "This",
+    "is",
+    "a",
+    "bee"
+   ],
+   "answer": "This is a bee"
+  },
+  {
+   "id": "en-w13-a12-s9",
+   "explanation": "ant = formiga",
+   "example": {
+    "text": "The ant was red.",
+    "translation": "A formiga era vermelha."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The ___ was red. (A formiga era vermelha.)",
+   "answers": [
+    "ant"
+   ]
+  },
+  {
+   "id": "en-w13-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I'm afraid of thunder.",
+   "answers": [
+    "I'm afraid of thunder."
+   ],
+   "explanation": "Tenho medo de trovões.",
+   "lang": "en",
+   "example": {
+    "text": "I'm afraid of thunder.",
+    "translation": "Tenho medo de trovões."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w13-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I'm afraid of thunder.\nI got hit by lightning.\nWe could see nothing but fog.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w13-a12-v1",
+   "term": "thunder",
+   "translation": "trovão",
+   "example": "I'm afraid of thunder.",
+   "exampleTranslation": "Tenho medo de trovões."
+  },
+  {
+   "id": "en-w13-a12-v2",
+   "term": "lightning",
+   "translation": "relâmpago",
+   "example": "I got hit by lightning.",
+   "exampleTranslation": "Fui atingido por um raio."
+  },
+  {
+   "id": "en-w13-a12-v3",
+   "term": "fog",
+   "translation": "neblina",
+   "example": "We could see nothing but fog.",
+   "exampleTranslation": "Tirando a névoa, não era possível ver nada."
+  },
+  {
+   "id": "en-w13-a12-v4",
+   "term": "rainbow",
+   "translation": "arco-íris",
+   "example": "I've never seen a rainbow.",
+   "exampleTranslation": "Eu nunca vi um arco-íris."
+  },
+  {
+   "id": "en-w13-a12-v5",
+   "term": "flood",
+   "translation": "enchente",
+   "example": "We lost everything in the flood.",
+   "exampleTranslation": "Nós perdemos tudo na inundação."
+  },
+  {
+   "id": "en-w13-a12-v6",
+   "term": "freezing",
+   "translation": "congelante",
+   "example": "It is freezing cold.",
+   "exampleTranslation": "Faz um frio glacial."
+  },
+  {
+   "id": "en-w13-a12-v7",
+   "term": "humid",
+   "translation": "úmido",
+   "example": "It's very humid, isn't it?",
+   "exampleTranslation": "Está muito úmido, não é?"
+  },
+  {
+   "id": "en-w13-a12-v8",
+   "term": "bee",
+   "translation": "abelha",
+   "example": "This is a bee.",
+   "exampleTranslation": "Isto é uma abelha."
+  },
+  {
+   "id": "en-w13-a12-v9",
+   "term": "ant",
+   "translation": "formiga",
+   "example": "The ant was red.",
+   "exampleTranslation": "A formiga era vermelha."
+  }
+ ],
+ "sources": [
+  "5751927",
+  "2329613",
+  "322861",
+  "2360078",
+  "4498723",
+  "269819",
+  "3368809",
+  "7291430",
+  "6162778"
+ ]
+}

@@ -1,0 +1,379 @@
+{
+ "id": "en-w08-a11",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "certain",
+     "translation": "certo"
+    },
+    {
+     "term": "journey",
+     "translation": "viagem"
+    },
+    {
+     "term": "apartment",
+     "translation": "apartamento"
+    },
+    {
+     "term": "nearly",
+     "translation": "quase"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "certain",
+     "translation": "certo"
+    },
+    {
+     "term": "journey",
+     "translation": "viagem"
+    },
+    {
+     "term": "apartment",
+     "translation": "apartamento"
+    },
+    {
+     "term": "nearly",
+     "translation": "quase"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "remind",
+     "translation": "lembrar (alguém)"
+    },
+    {
+     "term": "admire",
+     "translation": "admirar"
+    },
+    {
+     "term": "attitude",
+     "translation": "atitude"
+    },
+    {
+     "term": "sense",
+     "translation": "sentido"
+    },
+    {
+     "term": "harm",
+     "translation": "mal, dano"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "remind",
+     "translation": "lembrar (alguém)"
+    },
+    {
+     "term": "admire",
+     "translation": "admirar"
+    },
+    {
+     "term": "attitude",
+     "translation": "atitude"
+    },
+    {
+     "term": "sense",
+     "translation": "sentido"
+    },
+    {
+     "term": "harm",
+     "translation": "mal, dano"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w08-a11-s1",
+   "explanation": "certain = certo",
+   "example": {
+    "text": "I don't know for certain.",
+    "translation": "Eu não sei ao certo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't know for certain.",
+   "rate": 0.8,
+   "options": [
+    "Eu não sei ao certo.",
+    "Tenha uma boa viagem!",
+    "Esse é um grande apartamento."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Tenha uma boa viagem!” se diz “Have a pleasant journey.”.",
+    "“Esse é um grande apartamento.” se diz “This is a great apartment.”."
+   ]
+  },
+  {
+   "id": "en-w08-a11-s2",
+   "explanation": "journey = viagem",
+   "example": {
+    "text": "Have a pleasant journey.",
+    "translation": "Tenha uma boa viagem!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenha uma boa viagem!”",
+   "tokens": [
+    "Have",
+    "a",
+    "pleasant",
+    "journey"
+   ],
+   "answer": "Have a pleasant journey"
+  },
+  {
+   "id": "en-w08-a11-s3",
+   "explanation": "apartment = apartamento",
+   "example": {
+    "text": "This is a great apartment.",
+    "translation": "Esse é um grande apartamento."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This is a great ___. (Esse é um grande apartamento.)",
+   "answers": [
+    "apartment"
+   ]
+  },
+  {
+   "id": "en-w08-a11-s4",
+   "explanation": "nearly = quase",
+   "example": {
+    "text": "My homework is nearly complete.",
+    "translation": "Minha tarefa está quase pronta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My homework is nearly complete.",
+   "rate": 0.8,
+   "options": [
+    "Minha tarefa está quase pronta.",
+    "Você me lembra alguém.",
+    "Lembre-se de admirar o novo vestido dela."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você me lembra alguém.” se diz “You remind me of someone.”.",
+    "“Lembre-se de admirar o novo vestido dela.” se diz “Remember to admire her new dress.”."
+   ]
+  },
+  {
+   "id": "en-w08-a11-s5",
+   "explanation": "remind = lembrar (alguém)",
+   "example": {
+    "text": "You remind me of someone.",
+    "translation": "Você me lembra alguém."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você me lembra alguém.”",
+   "tokens": [
+    "You",
+    "remind",
+    "me",
+    "of",
+    "someone"
+   ],
+   "answer": "You remind me of someone"
+  },
+  {
+   "id": "en-w08-a11-s6",
+   "explanation": "admire = admirar",
+   "example": {
+    "text": "Remember to admire her new dress.",
+    "translation": "Lembre-se de admirar o novo vestido dela."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Remember to ___ her new dress. (Lembre-se de admirar o novo vestido dela.)",
+   "answers": [
+    "admire"
+   ]
+  },
+  {
+   "id": "en-w08-a11-s7",
+   "explanation": "attitude = atitude",
+   "example": {
+    "text": "I don't understand your attitude.",
+    "translation": "Eu não compreendo a sua atitude."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't understand your attitude.",
+   "rate": 0.8,
+   "options": [
+    "Eu não compreendo a sua atitude.",
+    "Em certo sentido, você tem razão.",
+    "Eles não pretendiam fazer nenhum mal."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Em certo sentido, você tem razão.” se diz “You're right in a sense.”.",
+    "“Eles não pretendiam fazer nenhum mal.” se diz “They didn't mean any harm.”."
+   ]
+  },
+  {
+   "id": "en-w08-a11-s8",
+   "explanation": "sense = sentido",
+   "example": {
+    "text": "You're right in a sense.",
+    "translation": "Em certo sentido, você tem razão."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Em certo sentido, você tem razão.”",
+   "tokens": [
+    "You're",
+    "right",
+    "in",
+    "a",
+    "sense"
+   ],
+   "answer": "You're right in a sense"
+  },
+  {
+   "id": "en-w08-a11-s9",
+   "explanation": "harm = mal, dano",
+   "example": {
+    "text": "They didn't mean any harm.",
+    "translation": "Eles não pretendiam fazer nenhum mal."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "They didn't mean any ___. (Eles não pretendiam fazer nenhum mal.)",
+   "answers": [
+    "harm"
+   ]
+  },
+  {
+   "id": "en-w08-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I don't know for certain.",
+   "answers": [
+    "I don't know for certain."
+   ],
+   "explanation": "Eu não sei ao certo.",
+   "lang": "en",
+   "example": {
+    "text": "I don't know for certain.",
+    "translation": "Eu não sei ao certo."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w08-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I don't know for certain.\nHave a pleasant journey.\nThis is a great apartment.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w08-a11-v1",
+   "term": "certain",
+   "translation": "certo",
+   "example": "I don't know for certain.",
+   "exampleTranslation": "Eu não sei ao certo."
+  },
+  {
+   "id": "en-w08-a11-v2",
+   "term": "journey",
+   "translation": "viagem",
+   "example": "Have a pleasant journey.",
+   "exampleTranslation": "Tenha uma boa viagem!"
+  },
+  {
+   "id": "en-w08-a11-v3",
+   "term": "apartment",
+   "translation": "apartamento",
+   "example": "This is a great apartment.",
+   "exampleTranslation": "Esse é um grande apartamento."
+  },
+  {
+   "id": "en-w08-a11-v4",
+   "term": "nearly",
+   "translation": "quase",
+   "example": "My homework is nearly complete.",
+   "exampleTranslation": "Minha tarefa está quase pronta."
+  },
+  {
+   "id": "en-w08-a11-v5",
+   "term": "remind",
+   "translation": "lembrar (alguém)",
+   "example": "You remind me of someone.",
+   "exampleTranslation": "Você me lembra alguém."
+  },
+  {
+   "id": "en-w08-a11-v6",
+   "term": "admire",
+   "translation": "admirar",
+   "example": "Remember to admire her new dress.",
+   "exampleTranslation": "Lembre-se de admirar o novo vestido dela."
+  },
+  {
+   "id": "en-w08-a11-v7",
+   "term": "attitude",
+   "translation": "atitude",
+   "example": "I don't understand your attitude.",
+   "exampleTranslation": "Eu não compreendo a sua atitude."
+  },
+  {
+   "id": "en-w08-a11-v8",
+   "term": "sense",
+   "translation": "sentido",
+   "example": "You're right in a sense.",
+   "exampleTranslation": "Em certo sentido, você tem razão."
+  },
+  {
+   "id": "en-w08-a11-v9",
+   "term": "harm",
+   "translation": "mal, dano",
+   "example": "They didn't mean any harm.",
+   "exampleTranslation": "Eles não pretendiam fazer nenhum mal."
+  }
+ ],
+ "sources": [
+  "35179",
+  "3737299",
+  "66822",
+  "251195",
+  "1060106",
+  "309454",
+  "2276252",
+  "71012",
+  "2276869"
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "id": "en-w09-a13",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "couple",
+     "translation": "casal"
+    },
+    {
+     "term": "envelope",
+     "translation": "envelope"
+    },
+    {
+     "term": "blanket",
+     "translation": "cobertor"
+    },
+    {
+     "term": "alarm",
+     "translation": "alarme"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "couple",
+     "translation": "casal"
+    },
+    {
+     "term": "envelope",
+     "translation": "envelope"
+    },
+    {
+     "term": "blanket",
+     "translation": "cobertor"
+    },
+    {
+     "term": "alarm",
+     "translation": "alarme"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "mix",
+     "translation": "misturar"
+    },
+    {
+     "term": "meaning",
+     "translation": "significado"
+    },
+    {
+     "term": "romantic",
+     "translation": "romântico"
+    },
+    {
+     "term": "actually",
+     "translation": "na verdade"
+    },
+    {
+     "term": "force",
+     "translation": "força"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "mix",
+     "translation": "misturar"
+    },
+    {
+     "term": "meaning",
+     "translation": "significado"
+    },
+    {
+     "term": "romantic",
+     "translation": "romântico"
+    },
+    {
+     "term": "actually",
+     "translation": "na verdade"
+    },
+    {
+     "term": "force",
+     "translation": "força"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w09-a13-s1",
+   "explanation": "couple = casal",
+   "example": {
+    "text": "The couple have seven children.",
+    "translation": "O casal tem 7 filhos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "The couple have seven children.",
+   "rate": 0.95,
+   "options": [
+    "Você precisa de um envelope?",
+    "O casal tem 7 filhos.",
+    "Eles só têm um cobertor."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você precisa de um envelope?” se diz “Do you need an envelope?”.",
+    "",
+    "“Eles só têm um cobertor.” se diz “They have only one blanket.”."
+   ]
+  },
+  {
+   "id": "en-w09-a13-s2",
+   "explanation": "envelope = envelope",
+   "example": {
+    "text": "Do you need an envelope?",
+    "translation": "Você precisa de um envelope?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você precisa de um envelope?”",
+   "tokens": [
+    "Do",
+    "you",
+    "need",
+    "an",
+    "envelope"
+   ],
+   "answer": "Do you need an envelope"
+  },
+  {
+   "id": "en-w09-a13-s3",
+   "explanation": "blanket = cobertor",
+   "example": {
+    "text": "They have only one blanket.",
+    "translation": "Eles só têm um cobertor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "They have only one ___. (Eles só têm um cobertor.)",
+   "answers": [
+    "blanket"
+   ]
+  },
+  {
+   "id": "en-w09-a13-s4",
+   "explanation": "alarm = alarme",
+   "example": {
+    "text": "This car has an alarm.",
+    "translation": "Este carro tem um alarme."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This car has an alarm.",
+   "rate": 0.95,
+   "options": [
+    "Não misture açúcar com sal.",
+    "Este carro tem um alarme.",
+    "O que significa aquilo?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Não misture açúcar com sal.” se diz “Don't mix sugar with salt.”.",
+    "",
+    "“O que significa aquilo?” se diz “What's the meaning of that?”."
+   ]
+  },
+  {
+   "id": "en-w09-a13-s5",
+   "explanation": "mix = misturar",
+   "example": {
+    "text": "Don't mix sugar with salt.",
+    "translation": "Não misture açúcar com sal."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não misture açúcar com sal.”",
+   "tokens": [
+    "Don't",
+    "mix",
+    "sugar",
+    "with",
+    "salt"
+   ],
+   "answer": "Don't mix sugar with salt"
+  },
+  {
+   "id": "en-w09-a13-s6",
+   "explanation": "meaning = significado",
+   "example": {
+    "text": "What's the meaning of that?",
+    "translation": "O que significa aquilo?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What's the ___ of that? (O que significa aquilo?)",
+   "answers": [
+    "meaning"
+   ]
+  },
+  {
+   "id": "en-w09-a13-s7",
+   "explanation": "romantic = romântico",
+   "example": {
+    "text": "You were always the romantic.",
+    "translation": "Você sempre foi o romântico."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You were always the romantic.",
+   "rate": 0.95,
+   "options": [
+    "Na verdade, eu sou professor universitário.",
+    "Estou na força aérea.",
+    "Você sempre foi o romântico."
+   ],
+   "answer": 2,
+   "why": [
+    "“Na verdade, eu sou professor universitário.” se diz “I'm actually a university teacher.”.",
+    "“Estou na força aérea.” se diz “I'm in the air force.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a13-s8",
+   "explanation": "actually = na verdade",
+   "example": {
+    "text": "I'm actually a university teacher.",
+    "translation": "Na verdade, eu sou professor universitário."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Na verdade, eu sou professor universitário.”",
+   "tokens": [
+    "I'm",
+    "actually",
+    "a",
+    "university",
+    "teacher"
+   ],
+   "answer": "I'm actually a university teacher"
+  },
+  {
+   "id": "en-w09-a13-s9",
+   "explanation": "force = força",
+   "example": {
+    "text": "I'm in the air force.",
+    "translation": "Estou na força aérea."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm in the air ___. (Estou na força aérea.)",
+   "answers": [
+    "force"
+   ]
+  },
+  {
+   "id": "en-w09-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "The couple have seven children.",
+   "answers": [
+    "The couple have seven children."
+   ],
+   "explanation": "O casal tem 7 filhos.",
+   "lang": "en",
+   "example": {
+    "text": "The couple have seven children.",
+    "translation": "O casal tem 7 filhos."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w09-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "The couple have seven children.\nDo you need an envelope?\nThey have only one blanket.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w09-a13-v1",
+   "term": "couple",
+   "translation": "casal",
+   "example": "The couple have seven children.",
+   "exampleTranslation": "O casal tem 7 filhos."
+  },
+  {
+   "id": "en-w09-a13-v2",
+   "term": "envelope",
+   "translation": "envelope",
+   "example": "Do you need an envelope?",
+   "exampleTranslation": "Você precisa de um envelope?"
+  },
+  {
+   "id": "en-w09-a13-v3",
+   "term": "blanket",
+   "translation": "cobertor",
+   "example": "They have only one blanket.",
+   "exampleTranslation": "Eles só têm um cobertor."
+  },
+  {
+   "id": "en-w09-a13-v4",
+   "term": "alarm",
+   "translation": "alarme",
+   "example": "This car has an alarm.",
+   "exampleTranslation": "Este carro tem um alarme."
+  },
+  {
+   "id": "en-w09-a13-v5",
+   "term": "mix",
+   "translation": "misturar",
+   "example": "Don't mix sugar with salt.",
+   "exampleTranslation": "Não misture açúcar com sal."
+  },
+  {
+   "id": "en-w09-a13-v6",
+   "term": "meaning",
+   "translation": "significado",
+   "example": "What's the meaning of that?",
+   "exampleTranslation": "O que significa aquilo?"
+  },
+  {
+   "id": "en-w09-a13-v7",
+   "term": "romantic",
+   "translation": "romântico",
+   "example": "You were always the romantic.",
+   "exampleTranslation": "Você sempre foi o romântico."
+  },
+  {
+   "id": "en-w09-a13-v8",
+   "term": "actually",
+   "translation": "na verdade",
+   "example": "I'm actually a university teacher.",
+   "exampleTranslation": "Na verdade, eu sou professor universitário."
+  },
+  {
+   "id": "en-w09-a13-v9",
+   "term": "force",
+   "translation": "força",
+   "example": "I'm in the air force.",
+   "exampleTranslation": "Estou na força aérea."
+  }
+ ],
+ "sources": [
+  "1402206",
+  "1037336",
+  "1572804",
+  "3826832",
+  "1386981",
+  "1156571",
+  "3721377",
+  "496113",
+  "2547734"
+ ]
+}

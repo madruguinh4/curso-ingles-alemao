@@ -2,27 +2,31 @@
  "id": "de-w07-a9",
  "weekId": "de-w07",
  "language": "de",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "Fische",
-     "translation": "peixes"
+     "term": "heiß",
+     "translation": "quente"
     },
     {
-     "term": "Schokolade",
-     "translation": "chocolate"
+     "term": "Präsident",
+     "translation": "presidente"
     },
     {
-     "term": "Steine",
-     "translation": "pedras"
+     "term": "entscheiden",
+     "translation": "decidir"
     },
     {
-     "term": "nass",
-     "translation": "molhado"
+     "term": "Hals",
+     "translation": "pescoço, garganta"
+    },
+    {
+     "term": "Gebäude",
+     "translation": "prédio"
     }
    ]
   },
@@ -33,20 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Fische",
-     "translation": "peixes"
+     "term": "heiß",
+     "translation": "quente"
     },
     {
-     "term": "Schokolade",
-     "translation": "chocolate"
+     "term": "Präsident",
+     "translation": "presidente"
     },
     {
-     "term": "Steine",
-     "translation": "pedras"
+     "term": "entscheiden",
+     "translation": "decidir"
     },
     {
-     "term": "nass",
-     "translation": "molhado"
+     "term": "Hals",
+     "translation": "pescoço, garganta"
+    },
+    {
+     "term": "Gebäude",
+     "translation": "prédio"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "Spanisch",
-     "translation": "espanhol"
+     "term": "ungefähr",
+     "translation": "mais ou menos"
     },
     {
-     "term": "erwachsene",
-     "translation": "adultos"
+     "term": "das Eis",
+     "translation": "gelo, sorvete"
     },
     {
-     "term": "Wohnzimmer",
-     "translation": "sala"
+     "term": "der Grund",
+     "translation": "motivo"
     },
     {
-     "term": "Spielzeug",
-     "translation": "brinquedo"
+     "term": "Versuch",
+     "translation": "tentativa"
     },
     {
-     "term": "Führerschein",
-     "translation": "carteira de motorista"
+     "term": "ins",
+     "translation": "para o"
     }
    ]
   },
@@ -83,208 +91,252 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Spanisch",
-     "translation": "espanhol"
+     "term": "ungefähr",
+     "translation": "mais ou menos"
     },
     {
-     "term": "erwachsene",
-     "translation": "adultos"
+     "term": "das Eis",
+     "translation": "gelo, sorvete"
     },
     {
-     "term": "Wohnzimmer",
-     "translation": "sala"
+     "term": "der Grund",
+     "translation": "motivo"
     },
     {
-     "term": "Spielzeug",
-     "translation": "brinquedo"
+     "term": "Versuch",
+     "translation": "tentativa"
     },
     {
-     "term": "Führerschein",
-     "translation": "carteira de motorista"
+     "term": "ins",
+     "translation": "para o"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w07-a9-s1",
-   "explanation": "Fische = peixes",
+   "explanation": "heiß = quente",
    "example": {
-    "text": "Es gibt Fische.",
-    "translation": "Há peixes."
+    "text": "Heute ist es sehr heiß.",
+    "translation": "Hoje está muito quente."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Es gibt Fische.",
+   "text": "Heute ist es sehr heiß.",
    "rate": 0.8,
    "options": [
-    "Há peixes.",
-    "Você gosta de chocolate branco?",
-    "Pedras não nadam."
+    "Hoje está muito quente.",
+    "Onde está o presidente?",
+    "Você tem que decidir isso hoje."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você gosta de chocolate branco?” se diz “Mögen Sie weiße Schokolade?”.",
-    "“Pedras não nadam.” se diz “Steine können nicht schwimmen.”."
+    "“Onde está o presidente?” se diz “Wo ist der Präsident?”.",
+    "“Você tem que decidir isso hoje.” se diz “Du musst das heute entscheiden.”."
    ]
   },
   {
    "id": "de-w07-a9-s2",
-   "explanation": "Schokolade = chocolate",
+   "explanation": "Präsident = presidente",
    "example": {
-    "text": "Mögen Sie weiße Schokolade?",
-    "translation": "Você gosta de chocolate branco?"
+    "text": "Wo ist der Präsident?",
+    "translation": "Onde está o presidente?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você gosta de chocolate branco?”",
+   "prompt": "Monte: “Onde está o presidente?”",
    "tokens": [
-    "Mögen",
-    "Sie",
-    "weiße",
-    "Schokolade"
+    "Wo",
+    "ist",
+    "der",
+    "Präsident"
    ],
-   "answer": "Mögen Sie weiße Schokolade"
+   "answer": "Wo ist der Präsident"
   },
   {
    "id": "de-w07-a9-s3",
-   "explanation": "Steine = pedras",
+   "explanation": "entscheiden = decidir",
    "example": {
-    "text": "Steine können nicht schwimmen.",
-    "translation": "Pedras não nadam."
+    "text": "Du musst das heute entscheiden.",
+    "translation": "Você tem que decidir isso hoje."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "___ können nicht schwimmen. (Pedras não nadam.)",
+   "prompt": "Du musst das heute ___. (Você tem que decidir isso hoje.)",
    "answers": [
-    "Steine"
+    "entscheiden"
    ]
   },
   {
    "id": "de-w07-a9-s4",
-   "explanation": "nass = molhado",
+   "explanation": "Hals = pescoço, garganta",
    "example": {
-    "text": "Bist du nass geworden?",
-    "translation": "Você se molhou?"
+    "text": "Mein Hals tut weh.",
+    "translation": "Minha garganta dói."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Bist du nass geworden?",
+   "text": "Mein Hals tut weh.",
    "rate": 0.8,
    "options": [
-    "Você se molhou?",
-    "Falo um pouco de espanhol.",
-    "O Tom tem uma filha adulta."
+    "Minha garganta dói.",
+    "O prédio é azul.",
+    "Custa mais ou menos vinte euros."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Falo um pouco de espanhol.” se diz “Ich spreche ein bisschen Spanisch.”.",
-    "“O Tom tem uma filha adulta.” se diz “Tom hat eine erwachsene Tochter.”."
+    "“O prédio é azul.” se diz “Das Gebäude ist blau.”.",
+    "“Custa mais ou menos vinte euros.” se diz “Es kostet ungefähr zwanzig Euro.”."
    ]
   },
   {
    "id": "de-w07-a9-s5",
-   "explanation": "Spanisch = espanhol",
+   "explanation": "Gebäude = prédio",
    "example": {
-    "text": "Ich spreche ein bisschen Spanisch.",
-    "translation": "Falo um pouco de espanhol."
+    "text": "Das Gebäude ist blau.",
+    "translation": "O prédio é azul."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Falo um pouco de espanhol.”",
+   "prompt": "Monte: “O prédio é azul.”",
    "tokens": [
-    "Ich",
-    "spreche",
-    "ein",
-    "bisschen",
-    "Spanisch"
+    "Das",
+    "Gebäude",
+    "ist",
+    "blau"
    ],
-   "answer": "Ich spreche ein bisschen Spanisch"
+   "answer": "Das Gebäude ist blau"
   },
   {
    "id": "de-w07-a9-s6",
-   "explanation": "erwachsene = adultos",
+   "explanation": "ungefähr = mais ou menos",
    "example": {
-    "text": "Tom hat eine erwachsene Tochter.",
-    "translation": "O Tom tem uma filha adulta."
+    "text": "Es kostet ungefähr zwanzig Euro.",
+    "translation": "Custa mais ou menos vinte euros."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Tom hat eine ___ Tochter. (O Tom tem uma filha adulta.)",
+   "prompt": "Es kostet ___ zwanzig Euro. (Custa mais ou menos vinte euros.)",
    "answers": [
-    "erwachsene"
+    "ungefähr"
    ]
   },
   {
    "id": "de-w07-a9-s7",
-   "explanation": "Wohnzimmer = sala",
+   "explanation": "Eis = gelo, sorvete",
    "example": {
-    "text": "Wir haben ein Wohnzimmer.",
-    "translation": "Temos uma sala de estar."
+    "text": "Das Eis ist zu kalt.",
+    "translation": "O gelo é frio demais."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Wir haben ein Wohnzimmer.",
+   "text": "Das Eis ist zu kalt.",
    "rate": 0.8,
    "options": [
-    "Não sou seu brinquedo.",
-    "Temos uma sala de estar.",
-    "Eu ainda não tenho uma carteira de habilitação."
+    "O motivo é muito simples.",
+    "O gelo é frio demais.",
+    "Tente nadar!"
    ],
    "answer": 1,
    "why": [
-    "“Não sou seu brinquedo.” se diz “Ich bin nicht dein Spielzeug!”.",
+    "“O motivo é muito simples.” se diz “Der Grund ist sehr einfach.”.",
     "",
-    "“Eu ainda não tenho uma carteira de habilitação.” se diz “Ich habe noch keinen Führerschein.”."
+    "“Tente nadar!” se diz “Versuch zu schwimmen!”."
    ]
   },
   {
    "id": "de-w07-a9-s8",
-   "explanation": "Spielzeug = brinquedo",
+   "explanation": "Grund = motivo",
    "example": {
-    "text": "Ich bin nicht dein Spielzeug!",
-    "translation": "Não sou seu brinquedo."
+    "text": "Der Grund ist sehr einfach.",
+    "translation": "O motivo é muito simples."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Não sou seu brinquedo.”",
+   "prompt": "Monte: “O motivo é muito simples.”",
    "tokens": [
-    "Ich",
-    "bin",
-    "nicht",
-    "dein",
-    "Spielzeug"
+    "Der",
+    "Grund",
+    "ist",
+    "sehr",
+    "einfach"
    ],
-   "answer": "Ich bin nicht dein Spielzeug"
+   "answer": "Der Grund ist sehr einfach"
   },
   {
    "id": "de-w07-a9-s9",
-   "explanation": "Führerschein = carteira de motorista",
+   "explanation": "Versuch = tentativa",
    "example": {
-    "text": "Ich habe noch keinen Führerschein.",
-    "translation": "Eu ainda não tenho uma carteira de habilitação."
+    "text": "Versuch zu schwimmen!",
+    "translation": "Tente nadar!"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich habe noch keinen ___. (Eu ainda não tenho uma carteira de habilitação.)",
+   "prompt": "___ zu schwimmen! (Tente nadar!)",
    "answers": [
-    "Führerschein"
+    "Versuch"
    ]
   },
   {
    "id": "de-w07-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Es gibt Fische.",
+   "text": "Heute ist es sehr heiß.",
    "answers": [
-    "Es gibt Fische."
+    "Heute ist es sehr heiß."
    ],
-   "explanation": "Há peixes.",
+   "explanation": "Hoje está muito quente.",
    "lang": "de",
    "example": {
-    "text": "Es gibt Fische.",
-    "translation": "Há peixes."
+    "text": "Heute ist es sehr heiß.",
+    "translation": "Hoje está muito quente."
+   }
+  },
+  {
+   "id": "de-w07-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Hast du am Freitag Zeit?",
+    "translation": "Você tem tempo na sexta?"
+   },
+   "options": [
+    {
+     "text": "Ja! Gehen wir ins Kino!",
+     "translation": "Sim! Vamos ao cinema!",
+     "ok": true,
+     "reply": {
+      "text": "Toll!",
+      "translation": "Que legal!"
+     }
+    },
+    {
+     "text": "Leider habe ich keine Zeit.",
+     "translation": "Infelizmente não tenho tempo.",
+     "ok": true,
+     "reply": {
+      "text": "Kannst du am Sonntag kommen?",
+      "translation": "Você pode vir no domingo?"
+     }
+    },
+    {
+     "text": "Was kostet das?",
+     "translation": "Quanto custa isso?",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "Ele está convidando você; Was kostet pergunta o preço."
+    }
+   ],
+   "example": {
+    "text": "Ja! Gehen wir ins Kino!",
+    "translation": "Sim! Vamos ao cinema!"
    }
   }
  ],
@@ -293,7 +345,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Es gibt Fische.\nMögen Sie weiße Schokolade?\nSteine können nicht schwimmen.",
+  "model": "Heute ist es sehr heiß.\nWo ist der Präsident?\nDu musst das heute entscheiden.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -303,77 +355,80 @@
  "vocabulary": [
   {
    "id": "de-w07-a9-v1",
-   "term": "Fische",
-   "translation": "peixes",
-   "example": "Es gibt Fische.",
-   "exampleTranslation": "Há peixes."
+   "term": "heiß",
+   "translation": "quente",
+   "example": "Heute ist es sehr heiß.",
+   "exampleTranslation": "Hoje está muito quente."
   },
   {
    "id": "de-w07-a9-v2",
-   "term": "Schokolade",
-   "translation": "chocolate",
-   "example": "Mögen Sie weiße Schokolade?",
-   "exampleTranslation": "Você gosta de chocolate branco?"
+   "term": "Präsident",
+   "translation": "presidente",
+   "example": "Wo ist der Präsident?",
+   "exampleTranslation": "Onde está o presidente?"
   },
   {
    "id": "de-w07-a9-v3",
-   "term": "Steine",
-   "translation": "pedras",
-   "example": "Steine können nicht schwimmen.",
-   "exampleTranslation": "Pedras não nadam."
+   "term": "entscheiden",
+   "translation": "decidir",
+   "example": "Du musst das heute entscheiden.",
+   "exampleTranslation": "Você tem que decidir isso hoje."
   },
   {
    "id": "de-w07-a9-v4",
-   "term": "nass",
-   "translation": "molhado",
-   "example": "Bist du nass geworden?",
-   "exampleTranslation": "Você se molhou?"
+   "term": "Hals",
+   "translation": "pescoço, garganta",
+   "example": "Mein Hals tut weh.",
+   "exampleTranslation": "Minha garganta dói."
   },
   {
    "id": "de-w07-a9-v5",
-   "term": "Spanisch",
-   "translation": "espanhol",
-   "example": "Ich spreche ein bisschen Spanisch.",
-   "exampleTranslation": "Falo um pouco de espanhol."
+   "term": "Gebäude",
+   "translation": "prédio",
+   "example": "Das Gebäude ist blau.",
+   "exampleTranslation": "O prédio é azul."
   },
   {
    "id": "de-w07-a9-v6",
-   "term": "erwachsene",
-   "translation": "adultos",
-   "example": "Tom hat eine erwachsene Tochter.",
-   "exampleTranslation": "O Tom tem uma filha adulta."
+   "term": "ungefähr",
+   "translation": "mais ou menos",
+   "example": "Es kostet ungefähr zwanzig Euro.",
+   "exampleTranslation": "Custa mais ou menos vinte euros."
   },
   {
    "id": "de-w07-a9-v7",
-   "term": "Wohnzimmer",
-   "translation": "sala",
-   "example": "Wir haben ein Wohnzimmer.",
-   "exampleTranslation": "Temos uma sala de estar."
+   "term": "das Eis",
+   "translation": "gelo, sorvete",
+   "example": "Das Eis ist zu kalt.",
+   "exampleTranslation": "O gelo é frio demais."
   },
   {
    "id": "de-w07-a9-v8",
-   "term": "Spielzeug",
-   "translation": "brinquedo",
-   "example": "Ich bin nicht dein Spielzeug!",
-   "exampleTranslation": "Não sou seu brinquedo."
+   "term": "der Grund",
+   "translation": "motivo",
+   "example": "Der Grund ist sehr einfach.",
+   "exampleTranslation": "O motivo é muito simples."
   },
   {
    "id": "de-w07-a9-v9",
-   "term": "Führerschein",
-   "translation": "carteira de motorista",
-   "example": "Ich habe noch keinen Führerschein.",
-   "exampleTranslation": "Eu ainda não tenho uma carteira de habilitação."
+   "term": "Versuch",
+   "translation": "tentativa",
+   "example": "Versuch zu schwimmen!",
+   "exampleTranslation": "Tente nadar!"
+  },
+  {
+   "id": "de-w07-a9-x1",
+   "term": "ins",
+   "translation": "para o",
+   "example": "Ja! Gehen wir ins Kino!",
+   "exampleTranslation": "Sim! Vamos ao cinema!"
   }
  ],
  "sources": [
-  "9940863",
-  "383807",
-  "659535",
-  "5853321",
-  "352794",
-  "3086543",
-  "6284458",
-  "7127892",
-  "11680638"
+  "494",
+  "507888",
+  "6709609",
+  "2446243",
+  "9940881"
  ]
 }

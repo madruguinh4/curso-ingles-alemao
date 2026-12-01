@@ -1,0 +1,381 @@
+{
+ "id": "de-w05-a12",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Verantwortung",
+     "translation": "responsabilidade"
+    },
+    {
+     "term": "erreicht",
+     "translation": "alcançado"
+    },
+    {
+     "term": "weiße",
+     "translation": "branca"
+    },
+    {
+     "term": "küssen",
+     "translation": "beijar"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Verantwortung",
+     "translation": "responsabilidade"
+    },
+    {
+     "term": "erreicht",
+     "translation": "alcançado"
+    },
+    {
+     "term": "weiße",
+     "translation": "branca"
+    },
+    {
+     "term": "küssen",
+     "translation": "beijar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "normalerweise",
+     "translation": "normalmente"
+    },
+    {
+     "term": "schwach",
+     "translation": "fraco"
+    },
+    {
+     "term": "frisch",
+     "translation": "fresco"
+    },
+    {
+     "term": "Mittag",
+     "translation": "meio-dia"
+    },
+    {
+     "term": "Gesundheit",
+     "translation": "saúde"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "normalerweise",
+     "translation": "normalmente"
+    },
+    {
+     "term": "schwach",
+     "translation": "fraco"
+    },
+    {
+     "term": "frisch",
+     "translation": "fresco"
+    },
+    {
+     "term": "Mittag",
+     "translation": "meio-dia"
+    },
+    {
+     "term": "Gesundheit",
+     "translation": "saúde"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w05-a12-s1",
+   "explanation": "Verantwortung = responsabilidade",
+   "example": {
+    "text": "Ich habe viel Verantwortung.",
+    "translation": "Tenho muita responsabilidade."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich habe viel Verantwortung.",
+   "rate": 0.8,
+   "options": [
+    "Alcancei o meu objetivo.",
+    "Você gosta de chocolate branco?",
+    "Tenho muita responsabilidade."
+   ],
+   "answer": 2,
+   "why": [
+    "“Alcancei o meu objetivo.” se diz “Ich habe mein Ziel erreicht.”.",
+    "“Você gosta de chocolate branco?” se diz “Mögen Sie weiße Schokolade?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w05-a12-s2",
+   "explanation": "erreicht = alcançado",
+   "example": {
+    "text": "Ich habe mein Ziel erreicht.",
+    "translation": "Alcancei o meu objetivo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Alcancei o meu objetivo.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "mein",
+    "Ziel",
+    "erreicht"
+   ],
+   "answer": "Ich habe mein Ziel erreicht"
+  },
+  {
+   "id": "de-w05-a12-s3",
+   "explanation": "weiße = branca",
+   "example": {
+    "text": "Mögen Sie weiße Schokolade?",
+    "translation": "Você gosta de chocolate branco?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mögen Sie ___ Schokolade? (Você gosta de chocolate branco?)",
+   "answers": [
+    "weiße"
+   ]
+  },
+  {
+   "id": "de-w05-a12-s4",
+   "explanation": "küssen = beijar",
+   "example": {
+    "text": "Möchtest du mich küssen?",
+    "translation": "Você me dá um beijo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Möchtest du mich küssen?",
+   "rate": 0.8,
+   "options": [
+    "Normalmente, você se levanta a que horas?",
+    "Ainda estou muito fraco.",
+    "Você me dá um beijo?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Normalmente, você se levanta a que horas?” se diz “Wann steht du normalerweise auf?”.",
+    "“Ainda estou muito fraco.” se diz “Ich bin noch sehr schwach.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w05-a12-s5",
+   "explanation": "normalerweise = normalmente",
+   "example": {
+    "text": "Wann steht du normalerweise auf?",
+    "translation": "Normalmente, você se levanta a que horas?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Normalmente, você se levanta a que horas?”",
+   "tokens": [
+    "Wann",
+    "steht",
+    "du",
+    "normalerweise",
+    "auf"
+   ],
+   "answer": "Wann steht du normalerweise auf"
+  },
+  {
+   "id": "de-w05-a12-s6",
+   "explanation": "schwach = fraco",
+   "example": {
+    "text": "Ich bin noch sehr schwach.",
+    "translation": "Ainda estou muito fraco."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich bin noch sehr ___. (Ainda estou muito fraco.)",
+   "answers": [
+    "schwach"
+   ]
+  },
+  {
+   "id": "de-w05-a12-s7",
+   "explanation": "frisch = fresco",
+   "example": {
+    "text": "Sind diese Eier frisch?",
+    "translation": "Esses ovos estão frescos?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sind diese Eier frisch?",
+   "rate": 0.8,
+   "options": [
+    "Esses ovos estão frescos?",
+    "Eu almoço à uma hora.",
+    "A saúde é tudo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu almoço à uma hora.” se diz “Ich esse um ein Uhr zu Mittag.”.",
+    "“A saúde é tudo.” se diz “Gesundheit ist alles.”."
+   ]
+  },
+  {
+   "id": "de-w05-a12-s8",
+   "explanation": "Mittag = meio-dia",
+   "example": {
+    "text": "Ich esse um ein Uhr zu Mittag.",
+    "translation": "Eu almoço à uma hora."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu almoço à uma hora.”",
+   "tokens": [
+    "Ich",
+    "esse",
+    "um",
+    "ein",
+    "Uhr",
+    "zu",
+    "Mittag"
+   ],
+   "answer": "Ich esse um ein Uhr zu Mittag"
+  },
+  {
+   "id": "de-w05-a12-s9",
+   "explanation": "Gesundheit = saúde",
+   "example": {
+    "text": "Gesundheit ist alles.",
+    "translation": "A saúde é tudo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ ist alles. (A saúde é tudo.)",
+   "answers": [
+    "Gesundheit"
+   ]
+  },
+  {
+   "id": "de-w05-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich habe viel Verantwortung.",
+   "answers": [
+    "Ich habe viel Verantwortung."
+   ],
+   "explanation": "Tenho muita responsabilidade.",
+   "lang": "de",
+   "example": {
+    "text": "Ich habe viel Verantwortung.",
+    "translation": "Tenho muita responsabilidade."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w05-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich habe viel Verantwortung.\nIch habe mein Ziel erreicht.\nMögen Sie weiße Schokolade?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w05-a12-v1",
+   "term": "die Verantwortung",
+   "translation": "responsabilidade",
+   "example": "Ich habe viel Verantwortung.",
+   "exampleTranslation": "Tenho muita responsabilidade."
+  },
+  {
+   "id": "de-w05-a12-v2",
+   "term": "erreicht",
+   "translation": "alcançado",
+   "example": "Ich habe mein Ziel erreicht.",
+   "exampleTranslation": "Alcancei o meu objetivo."
+  },
+  {
+   "id": "de-w05-a12-v3",
+   "term": "weiße",
+   "translation": "branca",
+   "example": "Mögen Sie weiße Schokolade?",
+   "exampleTranslation": "Você gosta de chocolate branco?"
+  },
+  {
+   "id": "de-w05-a12-v4",
+   "term": "küssen",
+   "translation": "beijar",
+   "example": "Möchtest du mich küssen?",
+   "exampleTranslation": "Você me dá um beijo?"
+  },
+  {
+   "id": "de-w05-a12-v5",
+   "term": "normalerweise",
+   "translation": "normalmente",
+   "example": "Wann steht du normalerweise auf?",
+   "exampleTranslation": "Normalmente, você se levanta a que horas?"
+  },
+  {
+   "id": "de-w05-a12-v6",
+   "term": "schwach",
+   "translation": "fraco",
+   "example": "Ich bin noch sehr schwach.",
+   "exampleTranslation": "Ainda estou muito fraco."
+  },
+  {
+   "id": "de-w05-a12-v7",
+   "term": "frisch",
+   "translation": "fresco",
+   "example": "Sind diese Eier frisch?",
+   "exampleTranslation": "Esses ovos estão frescos?"
+  },
+  {
+   "id": "de-w05-a12-v8",
+   "term": "Mittag",
+   "translation": "meio-dia",
+   "example": "Ich esse um ein Uhr zu Mittag.",
+   "exampleTranslation": "Eu almoço à uma hora."
+  },
+  {
+   "id": "de-w05-a12-v9",
+   "term": "Gesundheit",
+   "translation": "saúde",
+   "example": "Gesundheit ist alles.",
+   "exampleTranslation": "A saúde é tudo."
+  }
+ ],
+ "sources": [
+  "2682033",
+  "383807",
+  "6298867",
+  "1806591",
+  "12293330",
+  "2219138",
+  "10267919",
+  "941449"
+ ]
+}

@@ -1,0 +1,379 @@
+{
+ "id": "en-w12-a11",
+ "weekId": "en-w12",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ham",
+     "translation": "presunto"
+    },
+    {
+     "term": "bacon",
+     "translation": "bacon"
+    },
+    {
+     "term": "shrimp",
+     "translation": "camarão"
+    },
+    {
+     "term": "seafood",
+     "translation": "frutos do mar"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ham",
+     "translation": "presunto"
+    },
+    {
+     "term": "bacon",
+     "translation": "bacon"
+    },
+    {
+     "term": "shrimp",
+     "translation": "camarão"
+    },
+    {
+     "term": "seafood",
+     "translation": "frutos do mar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "jam",
+     "translation": "geleia"
+    },
+    {
+     "term": "pie",
+     "translation": "torta"
+    },
+    {
+     "term": "Cookie",
+     "translation": "biscoito"
+    },
+    {
+     "term": "snack",
+     "translation": "lanche"
+    },
+    {
+     "term": "supper",
+     "translation": "ceia"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "jam",
+     "translation": "geleia"
+    },
+    {
+     "term": "pie",
+     "translation": "torta"
+    },
+    {
+     "term": "Cookie",
+     "translation": "biscoito"
+    },
+    {
+     "term": "snack",
+     "translation": "lanche"
+    },
+    {
+     "term": "supper",
+     "translation": "ceia"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w12-a11-s1",
+   "explanation": "ham = presunto",
+   "example": {
+    "text": "He likes ham and eggs.",
+    "translation": "Ele gosta de presunto e ovos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "He likes ham and eggs.",
+   "rate": 0.95,
+   "options": [
+    "Eu vou fazer bacon e ovos.",
+    "Ele gosta de presunto e ovos.",
+    "Quando foi a última vez que comeste camarão?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu vou fazer bacon e ovos.” se diz “I'll cook bacon and eggs.”.",
+    "",
+    "“Quando foi a última vez que comeste camarão?” se diz “When was the last time you ate shrimp?”."
+   ]
+  },
+  {
+   "id": "en-w12-a11-s2",
+   "explanation": "bacon = bacon",
+   "example": {
+    "text": "I'll cook bacon and eggs.",
+    "translation": "Eu vou fazer bacon e ovos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu vou fazer bacon e ovos.”",
+   "tokens": [
+    "I'll",
+    "cook",
+    "bacon",
+    "and",
+    "eggs"
+   ],
+   "answer": "I'll cook bacon and eggs"
+  },
+  {
+   "id": "en-w12-a11-s3",
+   "explanation": "shrimp = camarão",
+   "example": {
+    "text": "When was the last time you ate shrimp?",
+    "translation": "Quando foi a última vez que comeste camarão?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "When was the last time you ate ___? (Quando foi a última vez que comeste camarão?)",
+   "answers": [
+    "shrimp"
+   ]
+  },
+  {
+   "id": "en-w12-a11-s4",
+   "explanation": "seafood = frutos do mar",
+   "example": {
+    "text": "Do you like seafood?",
+    "translation": "Você gosta de frutos do mar?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you like seafood?",
+   "rate": 0.95,
+   "options": [
+    "Estamos em um engarrafamento.",
+    "Você gosta de frutos do mar?",
+    "Alguém quer mais um pedaço de torta?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Estamos em um engarrafamento.” se diz “We're in a traffic jam.”.",
+    "",
+    "“Alguém quer mais um pedaço de torta?” se diz “Does anyone want some more pie?”."
+   ]
+  },
+  {
+   "id": "en-w12-a11-s5",
+   "explanation": "jam = geleia",
+   "example": {
+    "text": "We're in a traffic jam.",
+    "translation": "Estamos em um engarrafamento."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estamos em um engarrafamento.”",
+   "tokens": [
+    "We're",
+    "in",
+    "a",
+    "traffic",
+    "jam"
+   ],
+   "answer": "We're in a traffic jam"
+  },
+  {
+   "id": "en-w12-a11-s6",
+   "explanation": "pie = torta",
+   "example": {
+    "text": "Does anyone want some more pie?",
+    "translation": "Alguém quer mais um pedaço de torta?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Does anyone want some more ___? (Alguém quer mais um pedaço de torta?)",
+   "answers": [
+    "pie"
+   ]
+  },
+  {
+   "id": "en-w12-a11-s7",
+   "explanation": "Cookie = biscoito",
+   "example": {
+    "text": "Cookie is under the table.",
+    "translation": "Cookie está debaixo da mesa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Cookie is under the table.",
+   "rate": 0.95,
+   "options": [
+    "Preciso de um lanche.",
+    "Já jantei.",
+    "Cookie está debaixo da mesa."
+   ],
+   "answer": 2,
+   "why": [
+    "“Preciso de um lanche.” se diz “I need a snack.”.",
+    "“Já jantei.” se diz “I've already had my supper.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w12-a11-s8",
+   "explanation": "snack = lanche",
+   "example": {
+    "text": "I need a snack.",
+    "translation": "Preciso de um lanche."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Preciso de um lanche.”",
+   "tokens": [
+    "I",
+    "need",
+    "a",
+    "snack"
+   ],
+   "answer": "I need a snack"
+  },
+  {
+   "id": "en-w12-a11-s9",
+   "explanation": "supper = ceia",
+   "example": {
+    "text": "I've already had my supper.",
+    "translation": "Já jantei."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I've already had my ___. (Já jantei.)",
+   "answers": [
+    "supper"
+   ]
+  },
+  {
+   "id": "en-w12-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "He likes ham and eggs.",
+   "answers": [
+    "He likes ham and eggs."
+   ],
+   "explanation": "Ele gosta de presunto e ovos.",
+   "lang": "en",
+   "example": {
+    "text": "He likes ham and eggs.",
+    "translation": "Ele gosta de presunto e ovos."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w12-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "He likes ham and eggs.\nI'll cook bacon and eggs.\nWhen was the last time you ate shrimp?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w12-a11-v1",
+   "term": "ham",
+   "translation": "presunto",
+   "example": "He likes ham and eggs.",
+   "exampleTranslation": "Ele gosta de presunto e ovos."
+  },
+  {
+   "id": "en-w12-a11-v2",
+   "term": "bacon",
+   "translation": "bacon",
+   "example": "I'll cook bacon and eggs.",
+   "exampleTranslation": "Eu vou fazer bacon e ovos."
+  },
+  {
+   "id": "en-w12-a11-v3",
+   "term": "shrimp",
+   "translation": "camarão",
+   "example": "When was the last time you ate shrimp?",
+   "exampleTranslation": "Quando foi a última vez que comeste camarão?"
+  },
+  {
+   "id": "en-w12-a11-v4",
+   "term": "seafood",
+   "translation": "frutos do mar",
+   "example": "Do you like seafood?",
+   "exampleTranslation": "Você gosta de frutos do mar?"
+  },
+  {
+   "id": "en-w12-a11-v5",
+   "term": "jam",
+   "translation": "geleia",
+   "example": "We're in a traffic jam.",
+   "exampleTranslation": "Estamos em um engarrafamento."
+  },
+  {
+   "id": "en-w12-a11-v6",
+   "term": "pie",
+   "translation": "torta",
+   "example": "Does anyone want some more pie?",
+   "exampleTranslation": "Alguém quer mais um pedaço de torta?"
+  },
+  {
+   "id": "en-w12-a11-v7",
+   "term": "Cookie",
+   "translation": "biscoito",
+   "example": "Cookie is under the table.",
+   "exampleTranslation": "Cookie está debaixo da mesa."
+  },
+  {
+   "id": "en-w12-a11-v8",
+   "term": "snack",
+   "translation": "lanche",
+   "example": "I need a snack.",
+   "exampleTranslation": "Preciso de um lanche."
+  },
+  {
+   "id": "en-w12-a11-v9",
+   "term": "supper",
+   "translation": "ceia",
+   "example": "I've already had my supper.",
+   "exampleTranslation": "Já jantei."
+  }
+ ],
+ "sources": [
+  "292421",
+  "3775595",
+  "954620",
+  "5970878",
+  "8796663",
+  "30502",
+  "63007",
+  "881796",
+  "31141"
+ ]
+}

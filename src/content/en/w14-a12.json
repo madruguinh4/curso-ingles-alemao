@@ -1,0 +1,376 @@
+{
+ "id": "en-w14-a12",
+ "weekId": "en-w14",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "debt",
+     "translation": "dívida"
+    },
+    {
+     "term": "loan",
+     "translation": "empréstimo"
+    },
+    {
+     "term": "discount",
+     "translation": "desconto"
+    },
+    {
+     "term": "receipt",
+     "translation": "recibo"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "debt",
+     "translation": "dívida"
+    },
+    {
+     "term": "loan",
+     "translation": "empréstimo"
+    },
+    {
+     "term": "discount",
+     "translation": "desconto"
+    },
+    {
+     "term": "receipt",
+     "translation": "recibo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "cashier",
+     "translation": "caixa (pessoa)"
+    },
+    {
+     "term": "clerk",
+     "translation": "balconista"
+    },
+    {
+     "term": "baker",
+     "translation": "padeiro"
+    },
+    {
+     "term": "butcher",
+     "translation": "açougueiro"
+    },
+    {
+     "term": "carpenter",
+     "translation": "carpinteiro"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "cashier",
+     "translation": "caixa (pessoa)"
+    },
+    {
+     "term": "clerk",
+     "translation": "balconista"
+    },
+    {
+     "term": "baker",
+     "translation": "padeiro"
+    },
+    {
+     "term": "butcher",
+     "translation": "açougueiro"
+    },
+    {
+     "term": "carpenter",
+     "translation": "carpinteiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w14-a12-s1",
+   "explanation": "debt = dívida",
+   "example": {
+    "text": "I am free of debt.",
+    "translation": "Estou livre de dívidas."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I am free of debt.",
+   "rate": 0.95,
+   "options": [
+    "Estou livre de dívidas.",
+    "Você conseguiu o empréstimo?",
+    "De quanto foi o desconto?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você conseguiu o empréstimo?” se diz “Did you get the loan?”.",
+    "“De quanto foi o desconto?” se diz “How much was the discount?”."
+   ]
+  },
+  {
+   "id": "en-w14-a12-s2",
+   "explanation": "loan = empréstimo",
+   "example": {
+    "text": "Did you get the loan?",
+    "translation": "Você conseguiu o empréstimo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você conseguiu o empréstimo?”",
+   "tokens": [
+    "Did",
+    "you",
+    "get",
+    "the",
+    "loan"
+   ],
+   "answer": "Did you get the loan"
+  },
+  {
+   "id": "en-w14-a12-s3",
+   "explanation": "discount = desconto",
+   "example": {
+    "text": "How much was the discount?",
+    "translation": "De quanto foi o desconto?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How much was the ___? (De quanto foi o desconto?)",
+   "answers": [
+    "discount"
+   ]
+  },
+  {
+   "id": "en-w14-a12-s4",
+   "explanation": "receipt = recibo",
+   "example": {
+    "text": "I'd like a receipt, please.",
+    "translation": "Poderia me dar um recibo, por favor?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'd like a receipt, please.",
+   "rate": 0.95,
+   "options": [
+    "Sou um caixa.",
+    "Poderia me dar um recibo, por favor?",
+    "Meu pai é atendente bancário."
+   ],
+   "answer": 1,
+   "why": [
+    "“Sou um caixa.” se diz “I'm a cashier.”.",
+    "",
+    "“Meu pai é atendente bancário.” se diz “My father is a bank clerk.”."
+   ]
+  },
+  {
+   "id": "en-w14-a12-s5",
+   "explanation": "cashier = caixa (pessoa)",
+   "example": {
+    "text": "I'm a cashier.",
+    "translation": "Sou um caixa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sou um caixa.”",
+   "tokens": [
+    "I'm",
+    "a",
+    "cashier"
+   ],
+   "answer": "I'm a cashier"
+  },
+  {
+   "id": "en-w14-a12-s6",
+   "explanation": "clerk = balconista",
+   "example": {
+    "text": "My father is a bank clerk.",
+    "translation": "Meu pai é atendente bancário."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My father is a bank ___. (Meu pai é atendente bancário.)",
+   "answers": [
+    "clerk"
+   ]
+  },
+  {
+   "id": "en-w14-a12-s7",
+   "explanation": "baker = padeiro",
+   "example": {
+    "text": "My husband is a baker.",
+    "translation": "Meu marido é padeiro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My husband is a baker.",
+   "rate": 0.95,
+   "options": [
+    "Ele é um açougueiro.",
+    "Meu marido é padeiro.",
+    "Meu avô é carpinteiro."
+   ],
+   "answer": 1,
+   "why": [
+    "“Ele é um açougueiro.” se diz “He's a butcher.”.",
+    "",
+    "“Meu avô é carpinteiro.” se diz “My grandfather is a carpenter.”."
+   ]
+  },
+  {
+   "id": "en-w14-a12-s8",
+   "explanation": "butcher = açougueiro",
+   "example": {
+    "text": "He's a butcher.",
+    "translation": "Ele é um açougueiro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele é um açougueiro.”",
+   "tokens": [
+    "He's",
+    "a",
+    "butcher"
+   ],
+   "answer": "He's a butcher"
+  },
+  {
+   "id": "en-w14-a12-s9",
+   "explanation": "carpenter = carpinteiro",
+   "example": {
+    "text": "My grandfather is a carpenter.",
+    "translation": "Meu avô é carpinteiro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My grandfather is a ___. (Meu avô é carpinteiro.)",
+   "answers": [
+    "carpenter"
+   ]
+  },
+  {
+   "id": "en-w14-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I am free of debt.",
+   "answers": [
+    "I am free of debt."
+   ],
+   "explanation": "Estou livre de dívidas.",
+   "lang": "en",
+   "example": {
+    "text": "I am free of debt.",
+    "translation": "Estou livre de dívidas."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w14-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I am free of debt.\nDid you get the loan?\nHow much was the discount?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w14-a12-v1",
+   "term": "debt",
+   "translation": "dívida",
+   "example": "I am free of debt.",
+   "exampleTranslation": "Estou livre de dívidas."
+  },
+  {
+   "id": "en-w14-a12-v2",
+   "term": "loan",
+   "translation": "empréstimo",
+   "example": "Did you get the loan?",
+   "exampleTranslation": "Você conseguiu o empréstimo?"
+  },
+  {
+   "id": "en-w14-a12-v3",
+   "term": "discount",
+   "translation": "desconto",
+   "example": "How much was the discount?",
+   "exampleTranslation": "De quanto foi o desconto?"
+  },
+  {
+   "id": "en-w14-a12-v4",
+   "term": "receipt",
+   "translation": "recibo",
+   "example": "I'd like a receipt, please.",
+   "exampleTranslation": "Poderia me dar um recibo, por favor?"
+  },
+  {
+   "id": "en-w14-a12-v5",
+   "term": "cashier",
+   "translation": "caixa (pessoa)",
+   "example": "I'm a cashier.",
+   "exampleTranslation": "Sou um caixa."
+  },
+  {
+   "id": "en-w14-a12-v6",
+   "term": "clerk",
+   "translation": "balconista",
+   "example": "My father is a bank clerk.",
+   "exampleTranslation": "Meu pai é atendente bancário."
+  },
+  {
+   "id": "en-w14-a12-v7",
+   "term": "baker",
+   "translation": "padeiro",
+   "example": "My husband is a baker.",
+   "exampleTranslation": "Meu marido é padeiro."
+  },
+  {
+   "id": "en-w14-a12-v8",
+   "term": "butcher",
+   "translation": "açougueiro",
+   "example": "He's a butcher.",
+   "exampleTranslation": "Ele é um açougueiro."
+  },
+  {
+   "id": "en-w14-a12-v9",
+   "term": "carpenter",
+   "translation": "carpinteiro",
+   "example": "My grandfather is a carpenter.",
+   "exampleTranslation": "Meu avô é carpinteiro."
+  }
+ ],
+ "sources": [
+  "249916",
+  "2891058",
+  "8947752",
+  "325901",
+  "11885111",
+  "251673",
+  "9700422",
+  "2009078",
+  "250235"
+ ]
+}

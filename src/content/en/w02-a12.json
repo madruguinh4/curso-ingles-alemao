@@ -1,0 +1,380 @@
+{
+ "id": "en-w02-a12",
+ "weekId": "en-w02",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "program",
+     "translation": "programa"
+    },
+    {
+     "term": "warm",
+     "translation": "quente, morno"
+    },
+    {
+     "term": "cup",
+     "translation": "xícara"
+    },
+    {
+     "term": "white",
+     "translation": "branco"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "program",
+     "translation": "programa"
+    },
+    {
+     "term": "warm",
+     "translation": "quente, morno"
+    },
+    {
+     "term": "cup",
+     "translation": "xícara"
+    },
+    {
+     "term": "white",
+     "translation": "branco"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "bicycle",
+     "translation": "bicicleta"
+    },
+    {
+     "term": "camera",
+     "translation": "câmera"
+    },
+    {
+     "term": "language",
+     "translation": "língua"
+    },
+    {
+     "term": "dad",
+     "translation": "papai"
+    },
+    {
+     "term": "wonderful",
+     "translation": "maravilhoso"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bicycle",
+     "translation": "bicicleta"
+    },
+    {
+     "term": "camera",
+     "translation": "câmera"
+    },
+    {
+     "term": "language",
+     "translation": "língua"
+    },
+    {
+     "term": "dad",
+     "translation": "papai"
+    },
+    {
+     "term": "wonderful",
+     "translation": "maravilhoso"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w02-a12-s1",
+   "explanation": "program = programa",
+   "example": {
+    "text": "I love that program.",
+    "translation": "Eu adoro aquele programa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I love that program.",
+   "rate": 0.8,
+   "options": [
+    "Está agradavelmente aquecido aqui dentro.",
+    "Eu adoro aquele programa.",
+    "Essa não é a sua xícara."
+   ],
+   "answer": 1,
+   "why": [
+    "“Está agradavelmente aquecido aqui dentro.” se diz “It's nice and warm in here.”.",
+    "",
+    "“Essa não é a sua xícara.” se diz “That is not your cup.”."
+   ]
+  },
+  {
+   "id": "en-w02-a12-s2",
+   "explanation": "warm = quente, morno",
+   "example": {
+    "text": "It's nice and warm in here.",
+    "translation": "Está agradavelmente aquecido aqui dentro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Está agradavelmente aquecido aqui dentro.”",
+   "tokens": [
+    "It's",
+    "nice",
+    "and",
+    "warm",
+    "in",
+    "here"
+   ],
+   "answer": "It's nice and warm in here"
+  },
+  {
+   "id": "en-w02-a12-s3",
+   "explanation": "cup = xícara",
+   "example": {
+    "text": "That is not your cup.",
+    "translation": "Essa não é a sua xícara."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "That is not your ___. (Essa não é a sua xícara.)",
+   "answers": [
+    "cup"
+   ]
+  },
+  {
+   "id": "en-w02-a12-s4",
+   "explanation": "white = branco",
+   "example": {
+    "text": "Do you have a white dress?",
+    "translation": "Tem um vestido branco?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you have a white dress?",
+   "rate": 0.8,
+   "options": [
+    "Eu tenho uma bicicleta velha.",
+    "Tem um vestido branco?",
+    "Aquela é uma câmera velha."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu tenho uma bicicleta velha.” se diz “I have an old bicycle.”.",
+    "",
+    "“Aquela é uma câmera velha.” se diz “That is an old camera.”."
+   ]
+  },
+  {
+   "id": "en-w02-a12-s5",
+   "explanation": "bicycle = bicicleta",
+   "example": {
+    "text": "I have an old bicycle.",
+    "translation": "Eu tenho uma bicicleta velha."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tenho uma bicicleta velha.”",
+   "tokens": [
+    "I",
+    "have",
+    "an",
+    "old",
+    "bicycle"
+   ],
+   "answer": "I have an old bicycle"
+  },
+  {
+   "id": "en-w02-a12-s6",
+   "explanation": "camera = câmera",
+   "example": {
+    "text": "That is an old camera.",
+    "translation": "Aquela é uma câmera velha."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "That is an old ___. (Aquela é uma câmera velha.)",
+   "answers": [
+    "camera"
+   ]
+  },
+  {
+   "id": "en-w02-a12-s7",
+   "explanation": "language = língua",
+   "example": {
+    "text": "What a language it is!",
+    "translation": "Que língua esta!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What a language it is!",
+   "rate": 0.8,
+   "options": [
+    "Onde meu pai está?",
+    "Você é uma pessoa maravilhosa!",
+    "Que língua esta!"
+   ],
+   "answer": 2,
+   "why": [
+    "“Onde meu pai está?” se diz “Where is my dad?”.",
+    "“Você é uma pessoa maravilhosa!” se diz “You are a wonderful person!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w02-a12-s8",
+   "explanation": "dad = papai",
+   "example": {
+    "text": "Where is my dad?",
+    "translation": "Onde meu pai está?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Onde meu pai está?”",
+   "tokens": [
+    "Where",
+    "is",
+    "my",
+    "dad"
+   ],
+   "answer": "Where is my dad"
+  },
+  {
+   "id": "en-w02-a12-s9",
+   "explanation": "wonderful = maravilhoso",
+   "example": {
+    "text": "You are a wonderful person!",
+    "translation": "Você é uma pessoa maravilhosa!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You are a ___ person! (Você é uma pessoa maravilhosa!)",
+   "answers": [
+    "wonderful"
+   ]
+  },
+  {
+   "id": "en-w02-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I love that program.",
+   "answers": [
+    "I love that program."
+   ],
+   "explanation": "Eu adoro aquele programa.",
+   "lang": "en",
+   "example": {
+    "text": "I love that program.",
+    "translation": "Eu adoro aquele programa."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w02-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I love that program.\nIt's nice and warm in here.\nThat is not your cup.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w02-a12-v1",
+   "term": "program",
+   "translation": "programa",
+   "example": "I love that program.",
+   "exampleTranslation": "Eu adoro aquele programa."
+  },
+  {
+   "id": "en-w02-a12-v2",
+   "term": "warm",
+   "translation": "quente, morno",
+   "example": "It's nice and warm in here.",
+   "exampleTranslation": "Está agradavelmente aquecido aqui dentro."
+  },
+  {
+   "id": "en-w02-a12-v3",
+   "term": "cup",
+   "translation": "xícara",
+   "example": "That is not your cup.",
+   "exampleTranslation": "Essa não é a sua xícara."
+  },
+  {
+   "id": "en-w02-a12-v4",
+   "term": "white",
+   "translation": "branco",
+   "example": "Do you have a white dress?",
+   "exampleTranslation": "Tem um vestido branco?"
+  },
+  {
+   "id": "en-w02-a12-v5",
+   "term": "bicycle",
+   "translation": "bicicleta",
+   "example": "I have an old bicycle.",
+   "exampleTranslation": "Eu tenho uma bicicleta velha."
+  },
+  {
+   "id": "en-w02-a12-v6",
+   "term": "camera",
+   "translation": "câmera",
+   "example": "That is an old camera.",
+   "exampleTranslation": "Aquela é uma câmera velha."
+  },
+  {
+   "id": "en-w02-a12-v7",
+   "term": "language",
+   "translation": "língua",
+   "example": "What a language it is!",
+   "exampleTranslation": "Que língua esta!"
+  },
+  {
+   "id": "en-w02-a12-v8",
+   "term": "dad",
+   "translation": "papai",
+   "example": "Where is my dad?",
+   "exampleTranslation": "Onde meu pai está?"
+  },
+  {
+   "id": "en-w02-a12-v9",
+   "term": "wonderful",
+   "translation": "maravilhoso",
+   "example": "You are a wonderful person!",
+   "exampleTranslation": "Você é uma pessoa maravilhosa!"
+  }
+ ],
+ "sources": [
+  "3821349",
+  "2970709",
+  "1580254",
+  "8860191",
+  "257299",
+  "67072",
+  "7849407",
+  "595504",
+  "11242832"
+ ]
+}

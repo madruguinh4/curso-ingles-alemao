@@ -1,0 +1,379 @@
+{
+ "id": "en-w17-a11",
+ "weekId": "en-w17",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Generally",
+     "translation": "geralmente"
+    },
+    {
+     "term": "basically",
+     "translation": "basicamente"
+    },
+    {
+     "term": "simply",
+     "translation": "simplesmente"
+    },
+    {
+     "term": "gently",
+     "translation": "gentilmente"
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Generally",
+     "translation": "geralmente"
+    },
+    {
+     "term": "basically",
+     "translation": "basicamente"
+    },
+    {
+     "term": "simply",
+     "translation": "simplesmente"
+    },
+    {
+     "term": "gently",
+     "translation": "gentilmente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "politely",
+     "translation": "educadamente"
+    },
+    {
+     "term": "Honestly",
+     "translation": "honestamente"
+    },
+    {
+     "term": "Fortunately",
+     "translation": "felizmente"
+    },
+    {
+     "term": "sadly",
+     "translation": "tristemente"
+    },
+    {
+     "term": "angrily",
+     "translation": "com raiva"
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "politely",
+     "translation": "educadamente"
+    },
+    {
+     "term": "Honestly",
+     "translation": "honestamente"
+    },
+    {
+     "term": "Fortunately",
+     "translation": "felizmente"
+    },
+    {
+     "term": "sadly",
+     "translation": "tristemente"
+    },
+    {
+     "term": "angrily",
+     "translation": "com raiva"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w17-a11-s1",
+   "explanation": "Generally = geralmente",
+   "example": {
+    "text": "Generally, Japanese people are shy.",
+    "translation": "Geralmente, os japoneses são tímidos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Generally, Japanese people are shy.",
+   "rate": 1.05,
+   "options": [
+    "Geralmente, os japoneses são tímidos.",
+    "Basicamente gosto do seu plano.",
+    "Isso simplesmente não é verdade."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Basicamente gosto do seu plano.” se diz “I basically like your plan.”.",
+    "“Isso simplesmente não é verdade.” se diz “This is simply not true.”."
+   ]
+  },
+  {
+   "id": "en-w17-a11-s2",
+   "explanation": "basically = basicamente",
+   "example": {
+    "text": "I basically like your plan.",
+    "translation": "Basicamente gosto do seu plano."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Basicamente gosto do seu plano.”",
+   "tokens": [
+    "I",
+    "basically",
+    "like",
+    "your",
+    "plan"
+   ],
+   "answer": "I basically like your plan"
+  },
+  {
+   "id": "en-w17-a11-s3",
+   "explanation": "simply = simplesmente",
+   "example": {
+    "text": "This is simply not true.",
+    "translation": "Isso simplesmente não é verdade."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This is ___ not true. (Isso simplesmente não é verdade.)",
+   "answers": [
+    "simply"
+   ]
+  },
+  {
+   "id": "en-w17-a11-s4",
+   "explanation": "gently = gentilmente",
+   "example": {
+    "text": "Hold the baby gently.",
+    "translation": "Segure o bebê delicadamente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Hold the baby gently.",
+   "rate": 1.05,
+   "options": [
+    "Segure o bebê delicadamente.",
+    "Dirijo-me às pessoas com educação.",
+    "Honestamente, é tudo ou nada."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Dirijo-me às pessoas com educação.” se diz “I address people politely.”.",
+    "“Honestamente, é tudo ou nada.” se diz “Honestly, it's all or nothing.”."
+   ]
+  },
+  {
+   "id": "en-w17-a11-s5",
+   "explanation": "politely = educadamente",
+   "example": {
+    "text": "I address people politely.",
+    "translation": "Dirijo-me às pessoas com educação."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Dirijo-me às pessoas com educação.”",
+   "tokens": [
+    "I",
+    "address",
+    "people",
+    "politely"
+   ],
+   "answer": "I address people politely"
+  },
+  {
+   "id": "en-w17-a11-s6",
+   "explanation": "Honestly = honestamente",
+   "example": {
+    "text": "Honestly, it's all or nothing.",
+    "translation": "Honestamente, é tudo ou nada."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___, it's all or nothing. (Honestamente, é tudo ou nada.)",
+   "answers": [
+    "Honestly"
+   ]
+  },
+  {
+   "id": "en-w17-a11-s7",
+   "explanation": "Fortunately = felizmente",
+   "example": {
+    "text": "Fortunately, I was on time.",
+    "translation": "Felizmente, cheguei a tempo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Fortunately, I was on time.",
+   "rate": 1.05,
+   "options": [
+    "Felizmente, cheguei a tempo.",
+    "Ela me mirou com tristeza.",
+    "Ele olhou para ela com raiva."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ela me mirou com tristeza.” se diz “She looked sadly at me.”.",
+    "“Ele olhou para ela com raiva.” se diz “He looked at her angrily.”."
+   ]
+  },
+  {
+   "id": "en-w17-a11-s8",
+   "explanation": "sadly = tristemente",
+   "example": {
+    "text": "She looked sadly at me.",
+    "translation": "Ela me mirou com tristeza."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela me mirou com tristeza.”",
+   "tokens": [
+    "She",
+    "looked",
+    "sadly",
+    "at",
+    "me"
+   ],
+   "answer": "She looked sadly at me"
+  },
+  {
+   "id": "en-w17-a11-s9",
+   "explanation": "angrily = com raiva",
+   "example": {
+    "text": "He looked at her angrily.",
+    "translation": "Ele olhou para ela com raiva."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He looked at her ___. (Ele olhou para ela com raiva.)",
+   "answers": [
+    "angrily"
+   ]
+  },
+  {
+   "id": "en-w17-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Generally, Japanese people are shy.",
+   "answers": [
+    "Generally, Japanese people are shy."
+   ],
+   "explanation": "Geralmente, os japoneses são tímidos.",
+   "lang": "en",
+   "example": {
+    "text": "Generally, Japanese people are shy.",
+    "translation": "Geralmente, os japoneses são tímidos."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w17-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Generally, Japanese people are shy.\nI basically like your plan.\nThis is simply not true.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w17-a11-v1",
+   "term": "Generally",
+   "translation": "geralmente",
+   "example": "Generally, Japanese people are shy.",
+   "exampleTranslation": "Geralmente, os japoneses são tímidos."
+  },
+  {
+   "id": "en-w17-a11-v2",
+   "term": "basically",
+   "translation": "basicamente",
+   "example": "I basically like your plan.",
+   "exampleTranslation": "Basicamente gosto do seu plano."
+  },
+  {
+   "id": "en-w17-a11-v3",
+   "term": "simply",
+   "translation": "simplesmente",
+   "example": "This is simply not true.",
+   "exampleTranslation": "Isso simplesmente não é verdade."
+  },
+  {
+   "id": "en-w17-a11-v4",
+   "term": "gently",
+   "translation": "gentilmente",
+   "example": "Hold the baby gently.",
+   "exampleTranslation": "Segure o bebê delicadamente."
+  },
+  {
+   "id": "en-w17-a11-v5",
+   "term": "politely",
+   "translation": "educadamente",
+   "example": "I address people politely.",
+   "exampleTranslation": "Dirijo-me às pessoas com educação."
+  },
+  {
+   "id": "en-w17-a11-v6",
+   "term": "Honestly",
+   "translation": "honestamente",
+   "example": "Honestly, it's all or nothing.",
+   "exampleTranslation": "Honestamente, é tudo ou nada."
+  },
+  {
+   "id": "en-w17-a11-v7",
+   "term": "Fortunately",
+   "translation": "felizmente",
+   "example": "Fortunately, I was on time.",
+   "exampleTranslation": "Felizmente, cheguei a tempo."
+  },
+  {
+   "id": "en-w17-a11-v8",
+   "term": "sadly",
+   "translation": "tristemente",
+   "example": "She looked sadly at me.",
+   "exampleTranslation": "Ela me mirou com tristeza."
+  },
+  {
+   "id": "en-w17-a11-v9",
+   "term": "angrily",
+   "translation": "com raiva",
+   "example": "He looked at her angrily.",
+   "exampleTranslation": "Ele olhou para ela com raiva."
+  }
+ ],
+ "sources": [
+  "27316",
+  "3870080",
+  "1532951",
+  "272378",
+  "1728331",
+  "271660",
+  "240760",
+  "316544",
+  "303467"
+ ]
+}

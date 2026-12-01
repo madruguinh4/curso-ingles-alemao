@@ -1,0 +1,370 @@
+{
+ "id": "de-w07-a14",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Boden",
+     "translation": "chão"
+    },
+    {
+     "term": "die Dusche",
+     "translation": "chuveiro"
+    },
+    {
+     "term": "der Schrank",
+     "translation": "armário"
+    },
+    {
+     "term": "der Sessel",
+     "translation": "poltrona"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Boden",
+     "translation": "chão"
+    },
+    {
+     "term": "die Dusche",
+     "translation": "chuveiro"
+    },
+    {
+     "term": "der Schrank",
+     "translation": "armário"
+    },
+    {
+     "term": "der Sessel",
+     "translation": "poltrona"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Teppich",
+     "translation": "tapete"
+    },
+    {
+     "term": "der Ofen",
+     "translation": "forno"
+    },
+    {
+     "term": "der Herd",
+     "translation": "fogão"
+    },
+    {
+     "term": "der Umzug",
+     "translation": "mudança"
+    },
+    {
+     "term": "der Rock",
+     "translation": "saia"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Teppich",
+     "translation": "tapete"
+    },
+    {
+     "term": "der Ofen",
+     "translation": "forno"
+    },
+    {
+     "term": "der Herd",
+     "translation": "fogão"
+    },
+    {
+     "term": "der Umzug",
+     "translation": "mudança"
+    },
+    {
+     "term": "der Rock",
+     "translation": "saia"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w07-a14-s1",
+   "explanation": "Boden = chão",
+   "example": {
+    "text": "Der Boden ist kalt.",
+    "translation": "O chão está frio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Boden ist kalt.",
+   "rate": 0.8,
+   "options": [
+    "O chão está frio.",
+    "O chuveiro está frio.",
+    "O armário é grande demais."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O chuveiro está frio.” se diz “Die Dusche ist kalt.”.",
+    "“O armário é grande demais.” se diz “Der Schrank ist zu groß.”."
+   ]
+  },
+  {
+   "id": "de-w07-a14-s2",
+   "explanation": "Dusche = chuveiro",
+   "example": {
+    "text": "Die Dusche ist kalt.",
+    "translation": "O chuveiro está frio."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O chuveiro está frio.”",
+   "tokens": [
+    "Die",
+    "Dusche",
+    "ist",
+    "kalt"
+   ],
+   "answer": "Die Dusche ist kalt"
+  },
+  {
+   "id": "de-w07-a14-s3",
+   "explanation": "Schrank = armário",
+   "example": {
+    "text": "Der Schrank ist zu groß.",
+    "translation": "O armário é grande demais."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ ist zu groß. (O armário é grande demais.)",
+   "answers": [
+    "Schrank"
+   ]
+  },
+  {
+   "id": "de-w07-a14-s4",
+   "explanation": "Sessel = poltrona",
+   "example": {
+    "text": "Der Sessel ist sehr alt.",
+    "translation": "A poltrona é muito velha."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Sessel ist sehr alt.",
+   "rate": 0.8,
+   "options": [
+    "A poltrona é muito velha.",
+    "O cachorro dorme no tapete.",
+    "O forno ainda está quente."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O cachorro dorme no tapete.” se diz “Der Hund schläft auf dem Teppich.”.",
+    "“O forno ainda está quente.” se diz “Der Ofen ist noch heiß.”."
+   ]
+  },
+  {
+   "id": "de-w07-a14-s5",
+   "explanation": "Teppich = tapete",
+   "example": {
+    "text": "Der Hund schläft auf dem Teppich.",
+    "translation": "O cachorro dorme no tapete."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O cachorro dorme no tapete.”",
+   "tokens": [
+    "Der",
+    "Hund",
+    "schläft",
+    "auf",
+    "dem",
+    "Teppich"
+   ],
+   "answer": "Der Hund schläft auf dem Teppich"
+  },
+  {
+   "id": "de-w07-a14-s6",
+   "explanation": "Ofen = forno",
+   "example": {
+    "text": "Der Ofen ist noch heiß.",
+    "translation": "O forno ainda está quente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ ist noch heiß. (O forno ainda está quente.)",
+   "answers": [
+    "Ofen"
+   ]
+  },
+  {
+   "id": "de-w07-a14-s7",
+   "explanation": "Herd = fogão",
+   "example": {
+    "text": "Der Herd ist in der Küche.",
+    "translation": "O fogão fica na cozinha."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Herd ist in der Küche.",
+   "rate": 0.8,
+   "options": [
+    "O fogão fica na cozinha.",
+    "A mudança é no sábado.",
+    "A saia é curta demais."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A mudança é no sábado.” se diz “Der Umzug ist am Samstag.”.",
+    "“A saia é curta demais.” se diz “Der Rock ist zu kurz.”."
+   ]
+  },
+  {
+   "id": "de-w07-a14-s8",
+   "explanation": "Umzug = mudança",
+   "example": {
+    "text": "Der Umzug ist am Samstag.",
+    "translation": "A mudança é no sábado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A mudança é no sábado.”",
+   "tokens": [
+    "Der",
+    "Umzug",
+    "ist",
+    "am",
+    "Samstag"
+   ],
+   "answer": "Der Umzug ist am Samstag"
+  },
+  {
+   "id": "de-w07-a14-s9",
+   "explanation": "Rock = saia",
+   "example": {
+    "text": "Der Rock ist zu kurz.",
+    "translation": "A saia é curta demais."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ ist zu kurz. (A saia é curta demais.)",
+   "answers": [
+    "Rock"
+   ]
+  },
+  {
+   "id": "de-w07-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Der Boden ist kalt.",
+   "answers": [
+    "Der Boden ist kalt."
+   ],
+   "explanation": "O chão está frio.",
+   "lang": "de",
+   "example": {
+    "text": "Der Boden ist kalt.",
+    "translation": "O chão está frio."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w07-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Der Boden ist kalt.\nDie Dusche ist kalt.\nDer Schrank ist zu groß.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w07-a14-v1",
+   "term": "der Boden",
+   "translation": "chão",
+   "example": "Der Boden ist kalt.",
+   "exampleTranslation": "O chão está frio."
+  },
+  {
+   "id": "de-w07-a14-v2",
+   "term": "die Dusche",
+   "translation": "chuveiro",
+   "example": "Die Dusche ist kalt.",
+   "exampleTranslation": "O chuveiro está frio."
+  },
+  {
+   "id": "de-w07-a14-v3",
+   "term": "der Schrank",
+   "translation": "armário",
+   "example": "Der Schrank ist zu groß.",
+   "exampleTranslation": "O armário é grande demais."
+  },
+  {
+   "id": "de-w07-a14-v4",
+   "term": "der Sessel",
+   "translation": "poltrona",
+   "example": "Der Sessel ist sehr alt.",
+   "exampleTranslation": "A poltrona é muito velha."
+  },
+  {
+   "id": "de-w07-a14-v5",
+   "term": "der Teppich",
+   "translation": "tapete",
+   "example": "Der Hund schläft auf dem Teppich.",
+   "exampleTranslation": "O cachorro dorme no tapete."
+  },
+  {
+   "id": "de-w07-a14-v6",
+   "term": "der Ofen",
+   "translation": "forno",
+   "example": "Der Ofen ist noch heiß.",
+   "exampleTranslation": "O forno ainda está quente."
+  },
+  {
+   "id": "de-w07-a14-v7",
+   "term": "der Herd",
+   "translation": "fogão",
+   "example": "Der Herd ist in der Küche.",
+   "exampleTranslation": "O fogão fica na cozinha."
+  },
+  {
+   "id": "de-w07-a14-v8",
+   "term": "der Umzug",
+   "translation": "mudança",
+   "example": "Der Umzug ist am Samstag.",
+   "exampleTranslation": "A mudança é no sábado."
+  },
+  {
+   "id": "de-w07-a14-v9",
+   "term": "der Rock",
+   "translation": "saia",
+   "example": "Der Rock ist zu kurz.",
+   "exampleTranslation": "A saia é curta demais."
+  }
+ ],
+ "sources": []
+}

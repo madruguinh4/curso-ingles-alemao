@@ -1,0 +1,368 @@
+{
+ "id": "de-w06-a12",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Nudeln",
+     "translation": "macarrão"
+    },
+    {
+     "term": "die Speisekarte",
+     "translation": "cardápio"
+    },
+    {
+     "term": "scharf",
+     "translation": "picante"
+    },
+    {
+     "term": "das Dach",
+     "translation": "telhado"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Nudeln",
+     "translation": "macarrão"
+    },
+    {
+     "term": "die Speisekarte",
+     "translation": "cardápio"
+    },
+    {
+     "term": "scharf",
+     "translation": "picante"
+    },
+    {
+     "term": "das Dach",
+     "translation": "telhado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Balkon",
+     "translation": "varanda"
+    },
+    {
+     "term": "das Badezimmer",
+     "translation": "banheiro"
+    },
+    {
+     "term": "die Toilette",
+     "translation": "banheiro (vaso)"
+    },
+    {
+     "term": "das Kissen",
+     "translation": "travesseiro"
+    },
+    {
+     "term": "der Nachbar",
+     "translation": "vizinho"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Balkon",
+     "translation": "varanda"
+    },
+    {
+     "term": "das Badezimmer",
+     "translation": "banheiro"
+    },
+    {
+     "term": "die Toilette",
+     "translation": "banheiro (vaso)"
+    },
+    {
+     "term": "das Kissen",
+     "translation": "travesseiro"
+    },
+    {
+     "term": "der Nachbar",
+     "translation": "vizinho"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w06-a12-s1",
+   "explanation": "Nudeln = macarrão",
+   "example": {
+    "text": "Die Nudeln schmecken gut.",
+    "translation": "O macarrão está gostoso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Nudeln schmecken gut.",
+   "rate": 0.8,
+   "options": [
+    "O cardápio, por favor.",
+    "O macarrão está gostoso.",
+    "A sopa está picante demais."
+   ],
+   "answer": 1,
+   "why": [
+    "“O cardápio, por favor.” se diz “Die Speisekarte, bitte.”.",
+    "",
+    "“A sopa está picante demais.” se diz “Die Suppe ist zu scharf.”."
+   ]
+  },
+  {
+   "id": "de-w06-a12-s2",
+   "explanation": "Speisekarte = cardápio",
+   "example": {
+    "text": "Die Speisekarte, bitte.",
+    "translation": "O cardápio, por favor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O cardápio, por favor.”",
+   "tokens": [
+    "Die",
+    "Speisekarte",
+    "bitte"
+   ],
+   "answer": "Die Speisekarte bitte"
+  },
+  {
+   "id": "de-w06-a12-s3",
+   "explanation": "scharf = picante",
+   "example": {
+    "text": "Die Suppe ist zu scharf.",
+    "translation": "A sopa está picante demais."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Suppe ist zu ___. (A sopa está picante demais.)",
+   "answers": [
+    "scharf"
+   ]
+  },
+  {
+   "id": "de-w06-a12-s4",
+   "explanation": "Dach = telhado",
+   "example": {
+    "text": "Die Katze ist auf dem Dach.",
+    "translation": "O gato está no telhado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Katze ist auf dem Dach.",
+   "rate": 0.8,
+   "options": [
+    "O apartamento tem uma varanda.",
+    "O banheiro fica à esquerda.",
+    "O gato está no telhado."
+   ],
+   "answer": 2,
+   "why": [
+    "“O apartamento tem uma varanda.” se diz “Die Wohnung hat einen Balkon.”.",
+    "“O banheiro fica à esquerda.” se diz “Das Badezimmer ist links.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w06-a12-s5",
+   "explanation": "Balkon = varanda",
+   "example": {
+    "text": "Die Wohnung hat einen Balkon.",
+    "translation": "O apartamento tem uma varanda."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O apartamento tem uma varanda.”",
+   "tokens": [
+    "Die",
+    "Wohnung",
+    "hat",
+    "einen",
+    "Balkon"
+   ],
+   "answer": "Die Wohnung hat einen Balkon"
+  },
+  {
+   "id": "de-w06-a12-s6",
+   "explanation": "Badezimmer = banheiro",
+   "example": {
+    "text": "Das Badezimmer ist links.",
+    "translation": "O banheiro fica à esquerda."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist links. (O banheiro fica à esquerda.)",
+   "answers": [
+    "Badezimmer"
+   ]
+  },
+  {
+   "id": "de-w06-a12-s7",
+   "explanation": "Toilette = banheiro (vaso)",
+   "example": {
+    "text": "Wo ist die Toilette?",
+    "translation": "Onde fica o banheiro?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wo ist die Toilette?",
+   "rate": 0.8,
+   "options": [
+    "Preciso de mais um travesseiro.",
+    "Meu vizinho é muito simpático.",
+    "Onde fica o banheiro?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Preciso de mais um travesseiro.” se diz “Ich brauche noch ein Kissen.”.",
+    "“Meu vizinho é muito simpático.” se diz “Mein Nachbar ist sehr nett.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w06-a12-s8",
+   "explanation": "Kissen = travesseiro",
+   "example": {
+    "text": "Ich brauche noch ein Kissen.",
+    "translation": "Preciso de mais um travesseiro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Preciso de mais um travesseiro.”",
+   "tokens": [
+    "Ich",
+    "brauche",
+    "noch",
+    "ein",
+    "Kissen"
+   ],
+   "answer": "Ich brauche noch ein Kissen"
+  },
+  {
+   "id": "de-w06-a12-s9",
+   "explanation": "Nachbar = vizinho",
+   "example": {
+    "text": "Mein Nachbar ist sehr nett.",
+    "translation": "Meu vizinho é muito simpático."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein ___ ist sehr nett. (Meu vizinho é muito simpático.)",
+   "answers": [
+    "Nachbar"
+   ]
+  },
+  {
+   "id": "de-w06-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Die Nudeln schmecken gut.",
+   "answers": [
+    "Die Nudeln schmecken gut."
+   ],
+   "explanation": "O macarrão está gostoso.",
+   "lang": "de",
+   "example": {
+    "text": "Die Nudeln schmecken gut.",
+    "translation": "O macarrão está gostoso."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w06-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Die Nudeln schmecken gut.\nDie Speisekarte, bitte.\nDie Suppe ist zu scharf.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w06-a12-v1",
+   "term": "die Nudeln",
+   "translation": "macarrão",
+   "example": "Die Nudeln schmecken gut.",
+   "exampleTranslation": "O macarrão está gostoso."
+  },
+  {
+   "id": "de-w06-a12-v2",
+   "term": "die Speisekarte",
+   "translation": "cardápio",
+   "example": "Die Speisekarte, bitte.",
+   "exampleTranslation": "O cardápio, por favor."
+  },
+  {
+   "id": "de-w06-a12-v3",
+   "term": "scharf",
+   "translation": "picante",
+   "example": "Die Suppe ist zu scharf.",
+   "exampleTranslation": "A sopa está picante demais."
+  },
+  {
+   "id": "de-w06-a12-v4",
+   "term": "das Dach",
+   "translation": "telhado",
+   "example": "Die Katze ist auf dem Dach.",
+   "exampleTranslation": "O gato está no telhado."
+  },
+  {
+   "id": "de-w06-a12-v5",
+   "term": "der Balkon",
+   "translation": "varanda",
+   "example": "Die Wohnung hat einen Balkon.",
+   "exampleTranslation": "O apartamento tem uma varanda."
+  },
+  {
+   "id": "de-w06-a12-v6",
+   "term": "das Badezimmer",
+   "translation": "banheiro",
+   "example": "Das Badezimmer ist links.",
+   "exampleTranslation": "O banheiro fica à esquerda."
+  },
+  {
+   "id": "de-w06-a12-v7",
+   "term": "die Toilette",
+   "translation": "banheiro (vaso)",
+   "example": "Wo ist die Toilette?",
+   "exampleTranslation": "Onde fica o banheiro?"
+  },
+  {
+   "id": "de-w06-a12-v8",
+   "term": "das Kissen",
+   "translation": "travesseiro",
+   "example": "Ich brauche noch ein Kissen.",
+   "exampleTranslation": "Preciso de mais um travesseiro."
+  },
+  {
+   "id": "de-w06-a12-v9",
+   "term": "der Nachbar",
+   "translation": "vizinho",
+   "example": "Mein Nachbar ist sehr nett.",
+   "exampleTranslation": "Meu vizinho é muito simpático."
+  }
+ ],
+ "sources": []
+}

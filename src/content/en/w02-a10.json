@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "holiday",
-     "translation": "feriado"
+     "term": "dry",
+     "translation": "seco"
     },
     {
-     "term": "tea",
-     "translation": "chá"
+     "term": "picture",
+     "translation": "foto, imagem"
     },
     {
-     "term": "ready",
-     "translation": "pronto"
+     "term": "evening",
+     "translation": "noite (começo)"
     },
     {
-     "term": "size",
-     "translation": "tamanho"
-    },
-    {
-     "term": "walk",
-     "translation": "andar"
+     "term": "Let",
+     "translation": "deixar"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "holiday",
-     "translation": "feriado"
+     "term": "dry",
+     "translation": "seco"
     },
     {
-     "term": "tea",
-     "translation": "chá"
+     "term": "picture",
+     "translation": "foto, imagem"
     },
     {
-     "term": "ready",
-     "translation": "pronto"
+     "term": "evening",
+     "translation": "noite (começo)"
     },
     {
-     "term": "size",
-     "translation": "tamanho"
-    },
-    {
-     "term": "walk",
-     "translation": "andar"
+     "term": "Let",
+     "translation": "deixar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "heart",
-     "translation": "coração"
+     "term": "flower",
+     "translation": "flor"
     },
     {
-     "term": "green",
-     "translation": "verde"
+     "term": "luck",
+     "translation": "sorte"
     },
     {
-     "term": "dry",
-     "translation": "seco"
+     "term": "baseball",
+     "translation": "beisebol"
     },
     {
-     "term": "trip",
-     "translation": "viagem"
+     "term": "band",
+     "translation": "banda"
     },
     {
-     "term": "weekend",
-     "translation": "fim de semana"
+     "term": "imagine",
+     "translation": "imaginar"
     }
    ]
   },
@@ -91,227 +83,206 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "heart",
-     "translation": "coração"
+     "term": "flower",
+     "translation": "flor"
     },
     {
-     "term": "green",
-     "translation": "verde"
+     "term": "luck",
+     "translation": "sorte"
     },
     {
-     "term": "dry",
-     "translation": "seco"
+     "term": "baseball",
+     "translation": "beisebol"
     },
     {
-     "term": "trip",
-     "translation": "viagem"
+     "term": "band",
+     "translation": "banda"
     },
     {
-     "term": "weekend",
-     "translation": "fim de semana"
+     "term": "imagine",
+     "translation": "imaginar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w02-a10-s1",
-   "explanation": "holiday = feriado",
-   "example": {
-    "text": "Have a nice holiday.",
-    "translation": "Tenha um bom feriado."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Have a nice holiday.",
-   "rate": 0.8,
-   "options": [
-    "Eu adoro chá.",
-    "Estou quase pronto.",
-    "Tenha um bom feriado."
-   ],
-   "answer": 2,
-   "why": [
-    "“Eu adoro chá.” se diz “I love tea.”.",
-    "“Estou quase pronto.” se diz “I am almost ready.”.",
-    ""
-   ]
-  },
-  {
-   "id": "en-w02-a10-s2",
-   "explanation": "tea = chá",
-   "example": {
-    "text": "I love tea.",
-    "translation": "Eu adoro chá."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Eu adoro chá.”",
-   "tokens": [
-    "I",
-    "love",
-    "tea"
-   ],
-   "answer": "I love tea"
-  },
-  {
-   "id": "en-w02-a10-s3",
-   "explanation": "ready = pronto",
-   "example": {
-    "text": "I am almost ready.",
-    "translation": "Estou quase pronto."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "I am almost ___. (Estou quase pronto.)",
-   "answers": [
-    "ready"
-   ]
-  },
-  {
-   "id": "en-w02-a10-s4",
-   "explanation": "size = tamanho",
-   "example": {
-    "text": "Do you know your size?",
-    "translation": "Você sabe qual é o seu tamanho?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Do you know your size?",
-   "rate": 0.8,
-   "options": [
-    "Eu normalmente vou andando.",
-    "Você está em meu coração.",
-    "Você sabe qual é o seu tamanho?"
-   ],
-   "answer": 2,
-   "why": [
-    "“Eu normalmente vou andando.” se diz “I usually walk.”.",
-    "“Você está em meu coração.” se diz “You are in my heart.”.",
-    ""
-   ]
-  },
-  {
-   "id": "en-w02-a10-s5",
-   "explanation": "walk = andar",
-   "example": {
-    "text": "I usually walk.",
-    "translation": "Eu normalmente vou andando."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Eu normalmente vou andando.”",
-   "tokens": [
-    "I",
-    "usually",
-    "walk"
-   ],
-   "answer": "I usually walk"
-  },
-  {
-   "id": "en-w02-a10-s6",
-   "explanation": "heart = coração",
-   "example": {
-    "text": "You are in my heart.",
-    "translation": "Você está em meu coração."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "You are in my ___. (Você está em meu coração.)",
-   "answers": [
-    "heart"
-   ]
-  },
-  {
-   "id": "en-w02-a10-s7",
-   "explanation": "green = verde",
-   "example": {
-    "text": "What fruit is green?",
-    "translation": "Que fruta é verde?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "What fruit is green?",
-   "rate": 0.8,
-   "options": [
-    "A minha boca está seca.",
-    "Faça boa viagem.",
-    "Que fruta é verde?"
-   ],
-   "answer": 2,
-   "why": [
-    "“A minha boca está seca.” se diz “My mouth is dry.”.",
-    "“Faça boa viagem.” se diz “Have a nice trip!”.",
-    ""
-   ]
-  },
-  {
-   "id": "en-w02-a10-s8",
    "explanation": "dry = seco",
    "example": {
     "text": "My mouth is dry.",
     "translation": "A minha boca está seca."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “A minha boca está seca.”",
-   "tokens": [
-    "My",
-    "mouth",
-    "is",
-    "dry"
+   "type": "listen",
+   "skill": "listening",
+   "text": "My mouth is dry.",
+   "rate": 0.8,
+   "options": [
+    "Eu amo aquela foto.",
+    "Boa noite! Como você está?",
+    "A minha boca está seca."
    ],
-   "answer": "My mouth is dry"
-  },
-  {
-   "id": "en-w02-a10-s9",
-   "explanation": "trip = viagem",
-   "example": {
-    "text": "Have a nice trip!",
-    "translation": "Faça boa viagem."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Have a nice ___! (Faça boa viagem.)",
-   "answers": [
-    "trip"
+   "answer": 2,
+   "why": [
+    "“Eu amo aquela foto.” se diz “I love that picture.”.",
+    "“Boa noite! Como você está?” se diz “Good evening, how are you?”.",
+    ""
    ]
   },
   {
-   "id": "en-w02-a10-s10",
-   "explanation": "weekend = fim de semana",
+   "id": "en-w02-a10-s2",
+   "explanation": "picture = foto, imagem",
    "example": {
-    "text": "Have a nice weekend.",
-    "translation": "Bom fim de semana!"
+    "text": "I love that picture.",
+    "translation": "Eu amo aquela foto."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu amo aquela foto.”",
+   "tokens": [
+    "I",
+    "love",
+    "that",
+    "picture"
+   ],
+   "answer": "I love that picture"
+  },
+  {
+   "id": "en-w02-a10-s3",
+   "explanation": "evening = noite (começo)",
+   "example": {
+    "text": "Good evening, how are you?",
+    "translation": "Boa noite! Como você está?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Good ___, how are you? (Boa noite! Como você está?)",
+   "answers": [
+    "evening"
+   ]
+  },
+  {
+   "id": "en-w02-a10-s4",
+   "explanation": "Let = deixar",
+   "example": {
+    "text": "Let me work in peace.",
+    "translation": "Deixe-me trabalhar em paz."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Have a nice weekend.",
+   "text": "Let me work in peace.",
    "rate": 0.8,
    "options": [
-    "Bom fim de semana!",
-    "Tenha um bom feriado.",
-    "Eu adoro chá."
+    "Que flor é essa?",
+    "Claro. Boa sorte!",
+    "Deixe-me trabalhar em paz."
    ],
-   "answer": 0,
+   "answer": 2,
    "why": [
-    "",
-    "“Tenha um bom feriado.” se diz “Have a nice holiday.”.",
-    "“Eu adoro chá.” se diz “I love tea.”."
+    "“Que flor é essa?” se diz “What's that flower?”.",
+    "“Claro. Boa sorte!” se diz “Sure. Good luck!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w02-a10-s5",
+   "explanation": "flower = flor",
+   "example": {
+    "text": "What's that flower?",
+    "translation": "Que flor é essa?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Que flor é essa?”",
+   "tokens": [
+    "What's",
+    "that",
+    "flower"
+   ],
+   "answer": "What's that flower"
+  },
+  {
+   "id": "en-w02-a10-s6",
+   "explanation": "luck = sorte",
+   "example": {
+    "text": "Sure. Good luck!",
+    "translation": "Claro. Boa sorte!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sure. Good ___! (Claro. Boa sorte!)",
+   "answers": [
+    "luck"
+   ]
+  },
+  {
+   "id": "en-w02-a10-s7",
+   "explanation": "baseball = beisebol",
+   "example": {
+    "text": "Do you know baseball?",
+    "translation": "Você sabe jogar beisebol?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you know baseball?",
+   "rate": 0.8,
+   "options": [
+    "Você tem uma banda?",
+    "Você pode imaginar isso?",
+    "Você sabe jogar beisebol?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Você tem uma banda?” se diz “Do you have a band?”.",
+    "“Você pode imaginar isso?” se diz “Can you imagine it?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w02-a10-s8",
+   "explanation": "band = banda",
+   "example": {
+    "text": "Do you have a band?",
+    "translation": "Você tem uma banda?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tem uma banda?”",
+   "tokens": [
+    "Do",
+    "you",
+    "have",
+    "a",
+    "band"
+   ],
+   "answer": "Do you have a band"
+  },
+  {
+   "id": "en-w02-a10-s9",
+   "explanation": "imagine = imaginar",
+   "example": {
+    "text": "Can you imagine it?",
+    "translation": "Você pode imaginar isso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Can you ___ it? (Você pode imaginar isso?)",
+   "answers": [
+    "imagine"
    ]
   },
   {
    "id": "en-w02-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Have a nice holiday.",
+   "text": "My mouth is dry.",
    "answers": [
-    "Have a nice holiday."
+    "My mouth is dry."
    ],
-   "explanation": "Tenha um bom feriado.",
+   "explanation": "A minha boca está seca.",
    "lang": "en",
    "example": {
-    "text": "Have a nice holiday.",
-    "translation": "Tenha um bom feriado."
+    "text": "My mouth is dry.",
+    "translation": "A minha boca está seca."
    }
   }
  ],
@@ -320,7 +291,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Have a nice holiday.\nI love tea.\nI am almost ready.",
+  "model": "My mouth is dry.\nI love that picture.\nGood evening, how are you?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -330,85 +301,77 @@
  "vocabulary": [
   {
    "id": "en-w02-a10-v1",
-   "term": "holiday",
-   "translation": "feriado",
-   "example": "Have a nice holiday.",
-   "exampleTranslation": "Tenha um bom feriado."
-  },
-  {
-   "id": "en-w02-a10-v2",
-   "term": "tea",
-   "translation": "chá",
-   "example": "I love tea.",
-   "exampleTranslation": "Eu adoro chá."
-  },
-  {
-   "id": "en-w02-a10-v3",
-   "term": "ready",
-   "translation": "pronto",
-   "example": "I am almost ready.",
-   "exampleTranslation": "Estou quase pronto."
-  },
-  {
-   "id": "en-w02-a10-v4",
-   "term": "size",
-   "translation": "tamanho",
-   "example": "Do you know your size?",
-   "exampleTranslation": "Você sabe qual é o seu tamanho?"
-  },
-  {
-   "id": "en-w02-a10-v5",
-   "term": "walk",
-   "translation": "andar",
-   "example": "I usually walk.",
-   "exampleTranslation": "Eu normalmente vou andando."
-  },
-  {
-   "id": "en-w02-a10-v6",
-   "term": "heart",
-   "translation": "coração",
-   "example": "You are in my heart.",
-   "exampleTranslation": "Você está em meu coração."
-  },
-  {
-   "id": "en-w02-a10-v7",
-   "term": "green",
-   "translation": "verde",
-   "example": "What fruit is green?",
-   "exampleTranslation": "Que fruta é verde?"
-  },
-  {
-   "id": "en-w02-a10-v8",
    "term": "dry",
    "translation": "seco",
    "example": "My mouth is dry.",
    "exampleTranslation": "A minha boca está seca."
   },
   {
-   "id": "en-w02-a10-v9",
-   "term": "trip",
-   "translation": "viagem",
-   "example": "Have a nice trip!",
-   "exampleTranslation": "Faça boa viagem."
+   "id": "en-w02-a10-v2",
+   "term": "picture",
+   "translation": "foto, imagem",
+   "example": "I love that picture.",
+   "exampleTranslation": "Eu amo aquela foto."
   },
   {
-   "id": "en-w02-a10-v10",
-   "term": "weekend",
-   "translation": "fim de semana",
-   "example": "Have a nice weekend.",
-   "exampleTranslation": "Bom fim de semana!"
+   "id": "en-w02-a10-v3",
+   "term": "evening",
+   "translation": "noite (começo)",
+   "example": "Good evening, how are you?",
+   "exampleTranslation": "Boa noite! Como você está?"
+  },
+  {
+   "id": "en-w02-a10-v4",
+   "term": "Let",
+   "translation": "deixar",
+   "example": "Let me work in peace.",
+   "exampleTranslation": "Deixe-me trabalhar em paz."
+  },
+  {
+   "id": "en-w02-a10-v5",
+   "term": "flower",
+   "translation": "flor",
+   "example": "What's that flower?",
+   "exampleTranslation": "Que flor é essa?"
+  },
+  {
+   "id": "en-w02-a10-v6",
+   "term": "luck",
+   "translation": "sorte",
+   "example": "Sure. Good luck!",
+   "exampleTranslation": "Claro. Boa sorte!"
+  },
+  {
+   "id": "en-w02-a10-v7",
+   "term": "baseball",
+   "translation": "beisebol",
+   "example": "Do you know baseball?",
+   "exampleTranslation": "Você sabe jogar beisebol?"
+  },
+  {
+   "id": "en-w02-a10-v8",
+   "term": "band",
+   "translation": "banda",
+   "example": "Do you have a band?",
+   "exampleTranslation": "Você tem uma banda?"
+  },
+  {
+   "id": "en-w02-a10-v9",
+   "term": "imagine",
+   "translation": "imaginar",
+   "example": "Can you imagine it?",
+   "exampleTranslation": "Você pode imaginar isso?"
   }
  ],
  "sources": [
-  "273948",
-  "2293565",
-  "1448744",
-  "54165",
-  "41158",
-  "3529911",
-  "464570",
   "1740261",
-  "339238",
-  "21294"
+  "5207788",
+  "413820",
+  "735132",
+  "68518",
+  "4431177",
+  "68886",
+  "2648152",
+  "11464692"
  ]
 }

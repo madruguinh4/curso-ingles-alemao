@@ -1,0 +1,367 @@
+{
+ "id": "de-w07-a13",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "das Ohr",
+     "translation": "orelha"
+    },
+    {
+     "term": "die Schulter",
+     "translation": "ombro"
+    },
+    {
+     "term": "die Apotheke",
+     "translation": "farmácia"
+    },
+    {
+     "term": "die Kartoffel",
+     "translation": "batata"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Ohr",
+     "translation": "orelha"
+    },
+    {
+     "term": "die Schulter",
+     "translation": "ombro"
+    },
+    {
+     "term": "die Apotheke",
+     "translation": "farmácia"
+    },
+    {
+     "term": "die Kartoffel",
+     "translation": "batata"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Salat",
+     "translation": "salada"
+    },
+    {
+     "term": "der Honig",
+     "translation": "mel"
+    },
+    {
+     "term": "der Nachtisch",
+     "translation": "sobremesa"
+    },
+    {
+     "term": "das Getränk",
+     "translation": "bebida"
+    },
+    {
+     "term": "bitter",
+     "translation": "amargo"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Salat",
+     "translation": "salada"
+    },
+    {
+     "term": "der Honig",
+     "translation": "mel"
+    },
+    {
+     "term": "der Nachtisch",
+     "translation": "sobremesa"
+    },
+    {
+     "term": "das Getränk",
+     "translation": "bebida"
+    },
+    {
+     "term": "bitter",
+     "translation": "amargo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w07-a13-s1",
+   "explanation": "Ohr = orelha",
+   "example": {
+    "text": "Mein Ohr tut weh.",
+    "translation": "Minha orelha dói."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mein Ohr tut weh.",
+   "rate": 0.8,
+   "options": [
+    "Meu ombro dói.",
+    "Minha orelha dói.",
+    "A farmácia fica ao lado do banco."
+   ],
+   "answer": 1,
+   "why": [
+    "“Meu ombro dói.” se diz “Meine Schulter tut weh.”.",
+    "",
+    "“A farmácia fica ao lado do banco.” se diz “Die Apotheke ist neben der Bank.”."
+   ]
+  },
+  {
+   "id": "de-w07-a13-s2",
+   "explanation": "Schulter = ombro",
+   "example": {
+    "text": "Meine Schulter tut weh.",
+    "translation": "Meu ombro dói."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu ombro dói.”",
+   "tokens": [
+    "Meine",
+    "Schulter",
+    "tut",
+    "weh"
+   ],
+   "answer": "Meine Schulter tut weh"
+  },
+  {
+   "id": "de-w07-a13-s3",
+   "explanation": "Apotheke = farmácia",
+   "example": {
+    "text": "Die Apotheke ist neben der Bank.",
+    "translation": "A farmácia fica ao lado do banco."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist neben der Bank. (A farmácia fica ao lado do banco.)",
+   "answers": [
+    "Apotheke"
+   ]
+  },
+  {
+   "id": "de-w07-a13-s4",
+   "explanation": "Kartoffel = batata",
+   "example": {
+    "text": "Die Kartoffel ist noch heiß.",
+    "translation": "A batata ainda está quente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Kartoffel ist noch heiß.",
+   "rate": 0.8,
+   "options": [
+    "A salada está gostosa.",
+    "O mel é muito doce.",
+    "A batata ainda está quente."
+   ],
+   "answer": 2,
+   "why": [
+    "“A salada está gostosa.” se diz “Der Salat schmeckt gut.”.",
+    "“O mel é muito doce.” se diz “Der Honig ist sehr süß.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w07-a13-s5",
+   "explanation": "Salat = salada",
+   "example": {
+    "text": "Der Salat schmeckt gut.",
+    "translation": "A salada está gostosa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A salada está gostosa.”",
+   "tokens": [
+    "Der",
+    "Salat",
+    "schmeckt",
+    "gut"
+   ],
+   "answer": "Der Salat schmeckt gut"
+  },
+  {
+   "id": "de-w07-a13-s6",
+   "explanation": "Honig = mel",
+   "example": {
+    "text": "Der Honig ist sehr süß.",
+    "translation": "O mel é muito doce."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ ist sehr süß. (O mel é muito doce.)",
+   "answers": [
+    "Honig"
+   ]
+  },
+  {
+   "id": "de-w07-a13-s7",
+   "explanation": "Nachtisch = sobremesa",
+   "example": {
+    "text": "Was gibt es zum Nachtisch?",
+    "translation": "O que tem de sobremesa?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Was gibt es zum Nachtisch?",
+   "rate": 0.8,
+   "options": [
+    "A bebida está gelada.",
+    "O café está amargo.",
+    "O que tem de sobremesa?"
+   ],
+   "answer": 2,
+   "why": [
+    "“A bebida está gelada.” se diz “Das Getränk ist kalt.”.",
+    "“O café está amargo.” se diz “Der Kaffee ist bitter.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w07-a13-s8",
+   "explanation": "Getränk = bebida",
+   "example": {
+    "text": "Das Getränk ist kalt.",
+    "translation": "A bebida está gelada."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A bebida está gelada.”",
+   "tokens": [
+    "Das",
+    "Getränk",
+    "ist",
+    "kalt"
+   ],
+   "answer": "Das Getränk ist kalt"
+  },
+  {
+   "id": "de-w07-a13-s9",
+   "explanation": "bitter = amargo",
+   "example": {
+    "text": "Der Kaffee ist bitter.",
+    "translation": "O café está amargo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Kaffee ist ___. (O café está amargo.)",
+   "answers": [
+    "bitter"
+   ]
+  },
+  {
+   "id": "de-w07-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Mein Ohr tut weh.",
+   "answers": [
+    "Mein Ohr tut weh."
+   ],
+   "explanation": "Minha orelha dói.",
+   "lang": "de",
+   "example": {
+    "text": "Mein Ohr tut weh.",
+    "translation": "Minha orelha dói."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w07-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Mein Ohr tut weh.\nMeine Schulter tut weh.\nDie Apotheke ist neben der Bank.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w07-a13-v1",
+   "term": "das Ohr",
+   "translation": "orelha",
+   "example": "Mein Ohr tut weh.",
+   "exampleTranslation": "Minha orelha dói."
+  },
+  {
+   "id": "de-w07-a13-v2",
+   "term": "die Schulter",
+   "translation": "ombro",
+   "example": "Meine Schulter tut weh.",
+   "exampleTranslation": "Meu ombro dói."
+  },
+  {
+   "id": "de-w07-a13-v3",
+   "term": "die Apotheke",
+   "translation": "farmácia",
+   "example": "Die Apotheke ist neben der Bank.",
+   "exampleTranslation": "A farmácia fica ao lado do banco."
+  },
+  {
+   "id": "de-w07-a13-v4",
+   "term": "die Kartoffel",
+   "translation": "batata",
+   "example": "Die Kartoffel ist noch heiß.",
+   "exampleTranslation": "A batata ainda está quente."
+  },
+  {
+   "id": "de-w07-a13-v5",
+   "term": "der Salat",
+   "translation": "salada",
+   "example": "Der Salat schmeckt gut.",
+   "exampleTranslation": "A salada está gostosa."
+  },
+  {
+   "id": "de-w07-a13-v6",
+   "term": "der Honig",
+   "translation": "mel",
+   "example": "Der Honig ist sehr süß.",
+   "exampleTranslation": "O mel é muito doce."
+  },
+  {
+   "id": "de-w07-a13-v7",
+   "term": "der Nachtisch",
+   "translation": "sobremesa",
+   "example": "Was gibt es zum Nachtisch?",
+   "exampleTranslation": "O que tem de sobremesa?"
+  },
+  {
+   "id": "de-w07-a13-v8",
+   "term": "das Getränk",
+   "translation": "bebida",
+   "example": "Das Getränk ist kalt.",
+   "exampleTranslation": "A bebida está gelada."
+  },
+  {
+   "id": "de-w07-a13-v9",
+   "term": "bitter",
+   "translation": "amargo",
+   "example": "Der Kaffee ist bitter.",
+   "exampleTranslation": "O café está amargo."
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,377 @@
+{
+ "id": "de-w03-a13",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Neuigkeiten",
+     "translation": "novidades"
+    },
+    {
+     "term": "lüge",
+     "translation": "mentira"
+    },
+    {
+     "term": "der Großvater",
+     "translation": "avô"
+    },
+    {
+     "term": "getrunken",
+     "translation": "bebido"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Neuigkeiten",
+     "translation": "novidades"
+    },
+    {
+     "term": "lüge",
+     "translation": "mentira"
+    },
+    {
+     "term": "der Großvater",
+     "translation": "avô"
+    },
+    {
+     "term": "getrunken",
+     "translation": "bebido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Radio",
+     "translation": "rádio"
+    },
+    {
+     "term": "Opa",
+     "translation": "vovô"
+    },
+    {
+     "term": "dick",
+     "translation": "gordo, grosso"
+    },
+    {
+     "term": "kompliziert",
+     "translation": "complicado"
+    },
+    {
+     "term": "Samstag",
+     "translation": "sábado"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Radio",
+     "translation": "rádio"
+    },
+    {
+     "term": "Opa",
+     "translation": "vovô"
+    },
+    {
+     "term": "dick",
+     "translation": "gordo, grosso"
+    },
+    {
+     "term": "kompliziert",
+     "translation": "complicado"
+    },
+    {
+     "term": "Samstag",
+     "translation": "sábado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w03-a13-s1",
+   "explanation": "Neuigkeiten = novidades",
+   "example": {
+    "text": "Ich habe Neuigkeiten.",
+    "translation": "Eu tenho novidades."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich habe Neuigkeiten.",
+   "rate": 0.8,
+   "options": [
+    "Eu não minto.",
+    "Meu avô é muito velho.",
+    "Eu tenho novidades."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu não minto.” se diz “Ich lüge nicht.”.",
+    "“Meu avô é muito velho.” se diz “Mein Großvater ist sehr alt.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w03-a13-s2",
+   "explanation": "lüge = mentira",
+   "example": {
+    "text": "Ich lüge nicht.",
+    "translation": "Eu não minto."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não minto.”",
+   "tokens": [
+    "Ich",
+    "lüge",
+    "nicht"
+   ],
+   "answer": "Ich lüge nicht"
+  },
+  {
+   "id": "de-w03-a13-s3",
+   "explanation": "Großvater = avô",
+   "example": {
+    "text": "Mein Großvater ist sehr alt.",
+    "translation": "Meu avô é muito velho."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein ___ ist sehr alt. (Meu avô é muito velho.)",
+   "answers": [
+    "Großvater"
+   ]
+  },
+  {
+   "id": "de-w03-a13-s4",
+   "explanation": "getrunken = bebido",
+   "example": {
+    "text": "Ich habe Wein getrunken.",
+    "translation": "Eu bebi vinho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich habe Wein getrunken.",
+   "rate": 0.8,
+   "options": [
+    "Ouvi pelo rádio.",
+    "Onde vive o seu avô?",
+    "Eu bebi vinho."
+   ],
+   "answer": 2,
+   "why": [
+    "“Ouvi pelo rádio.” se diz “Ich habe es im Radio gehört.”.",
+    "“Onde vive o seu avô?” se diz “Wo lebt dein Opa?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w03-a13-s5",
+   "explanation": "Radio = rádio",
+   "example": {
+    "text": "Ich habe es im Radio gehört.",
+    "translation": "Ouvi pelo rádio."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ouvi pelo rádio.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "es",
+    "im",
+    "Radio",
+    "gehört"
+   ],
+   "answer": "Ich habe es im Radio gehört"
+  },
+  {
+   "id": "de-w03-a13-s6",
+   "explanation": "Opa = vovô",
+   "example": {
+    "text": "Wo lebt dein Opa?",
+    "translation": "Onde vive o seu avô?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wo lebt dein ___? (Onde vive o seu avô?)",
+   "answers": [
+    "Opa"
+   ]
+  },
+  {
+   "id": "de-w03-a13-s7",
+   "explanation": "dick = gordo, grosso",
+   "example": {
+    "text": "Sie ist nicht dick.",
+    "translation": "Ela não é gorda."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie ist nicht dick.",
+   "rate": 0.8,
+   "options": [
+    "Ela não é gorda.",
+    "É muito complicado.",
+    "É sábado."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“É muito complicado.” se diz “Das ist sehr kompliziert.”.",
+    "“É sábado.” se diz “Es ist Samstag.”."
+   ]
+  },
+  {
+   "id": "de-w03-a13-s8",
+   "explanation": "kompliziert = complicado",
+   "example": {
+    "text": "Das ist sehr kompliziert.",
+    "translation": "É muito complicado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É muito complicado.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "sehr",
+    "kompliziert"
+   ],
+   "answer": "Das ist sehr kompliziert"
+  },
+  {
+   "id": "de-w03-a13-s9",
+   "explanation": "Samstag = sábado",
+   "example": {
+    "text": "Es ist Samstag.",
+    "translation": "É sábado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es ist ___. (É sábado.)",
+   "answers": [
+    "Samstag"
+   ]
+  },
+  {
+   "id": "de-w03-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich habe Neuigkeiten.",
+   "answers": [
+    "Ich habe Neuigkeiten."
+   ],
+   "explanation": "Eu tenho novidades.",
+   "lang": "de",
+   "example": {
+    "text": "Ich habe Neuigkeiten.",
+    "translation": "Eu tenho novidades."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w03-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich habe Neuigkeiten.\nIch lüge nicht.\nMein Großvater ist sehr alt.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w03-a13-v1",
+   "term": "Neuigkeiten",
+   "translation": "novidades",
+   "example": "Ich habe Neuigkeiten.",
+   "exampleTranslation": "Eu tenho novidades."
+  },
+  {
+   "id": "de-w03-a13-v2",
+   "term": "lüge",
+   "translation": "mentira",
+   "example": "Ich lüge nicht.",
+   "exampleTranslation": "Eu não minto."
+  },
+  {
+   "id": "de-w03-a13-v3",
+   "term": "der Großvater",
+   "translation": "avô",
+   "example": "Mein Großvater ist sehr alt.",
+   "exampleTranslation": "Meu avô é muito velho."
+  },
+  {
+   "id": "de-w03-a13-v4",
+   "term": "getrunken",
+   "translation": "bebido",
+   "example": "Ich habe Wein getrunken.",
+   "exampleTranslation": "Eu bebi vinho."
+  },
+  {
+   "id": "de-w03-a13-v5",
+   "term": "Radio",
+   "translation": "rádio",
+   "example": "Ich habe es im Radio gehört.",
+   "exampleTranslation": "Ouvi pelo rádio."
+  },
+  {
+   "id": "de-w03-a13-v6",
+   "term": "Opa",
+   "translation": "vovô",
+   "example": "Wo lebt dein Opa?",
+   "exampleTranslation": "Onde vive o seu avô?"
+  },
+  {
+   "id": "de-w03-a13-v7",
+   "term": "dick",
+   "translation": "gordo, grosso",
+   "example": "Sie ist nicht dick.",
+   "exampleTranslation": "Ela não é gorda."
+  },
+  {
+   "id": "de-w03-a13-v8",
+   "term": "kompliziert",
+   "translation": "complicado",
+   "example": "Das ist sehr kompliziert.",
+   "exampleTranslation": "É muito complicado."
+  },
+  {
+   "id": "de-w03-a13-v9",
+   "term": "Samstag",
+   "translation": "sábado",
+   "example": "Es ist Samstag.",
+   "exampleTranslation": "É sábado."
+  }
+ ],
+ "sources": [
+  "2867769",
+  "2556811",
+  "1764370",
+  "1103480",
+  "1096738",
+  "3104422",
+  "2824341",
+  "621629"
+ ]
+}

@@ -9,6 +9,10 @@
    "type": "words",
    "items": [
     {
+     "term": "dream",
+     "translation": "sonho"
+    },
+    {
      "term": "hot",
      "translation": "quente"
     },
@@ -19,14 +23,6 @@
     {
      "term": "smart",
      "translation": "esperto"
-    },
-    {
-     "term": "mean",
-     "translation": "significar"
-    },
-    {
-     "term": "believe",
-     "translation": "acreditar"
     }
    ]
   },
@@ -37,6 +33,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "dream",
+     "translation": "sonho"
+    },
+    {
      "term": "hot",
      "translation": "quente"
     },
@@ -47,14 +47,6 @@
     {
      "term": "smart",
      "translation": "esperto"
-    },
-    {
-     "term": "mean",
-     "translation": "significar"
-    },
-    {
-     "term": "believe",
-     "translation": "acreditar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,20 @@
    "type": "words",
    "items": [
     {
+     "term": "mean",
+     "translation": "significar"
+    },
+    {
+     "term": "believe",
+     "translation": "acreditar"
+    },
+    {
      "term": "baby",
      "translation": "bebê"
     },
     {
      "term": "sick",
      "translation": "doente"
-    },
-    {
-     "term": "feel",
-     "translation": "sentir"
-    },
-    {
-     "term": "pen",
-     "translation": "caneta"
-    },
-    {
-     "term": "true",
-     "translation": "verdade, verdadeiro"
     }
    ]
   },
@@ -91,208 +79,85 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "mean",
+     "translation": "significar"
+    },
+    {
+     "term": "believe",
+     "translation": "acreditar"
+    },
+    {
      "term": "baby",
      "translation": "bebê"
     },
     {
      "term": "sick",
      "translation": "doente"
-    },
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
     {
      "term": "feel",
      "translation": "sentir"
     },
     {
-     "term": "pen",
-     "translation": "caneta"
+     "term": "new",
+     "translation": "novo"
     },
     {
-     "term": "true",
-     "translation": "verdade, verdadeiro"
+     "term": "good",
+     "translation": "bom"
+    },
+    {
+     "term": "morning",
+     "translation": "manhã"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "feel",
+     "translation": "sentir"
+    },
+    {
+     "term": "new",
+     "translation": "novo"
+    },
+    {
+     "term": "good",
+     "translation": "bom"
+    },
+    {
+     "term": "morning",
+     "translation": "manhã"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w01-a8-s1",
-   "explanation": "hot = quente",
+   "explanation": "dream = sonho",
    "example": {
-    "text": "It is too hot.",
-    "translation": "Está muito quente."
+    "text": "She is my dream girl.",
+    "translation": "Ela é a garota dos meus sonhos."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "It is too hot.",
-   "rate": 0.8,
-   "options": [
-    "Como sou feliz!",
-    "Eu não sou muito inteligente.",
-    "Está muito quente."
-   ],
-   "answer": 2,
-   "why": [
-    "“Como sou feliz!” se diz “How happy I am!”.",
-    "“Eu não sou muito inteligente.” se diz “I'm not too smart.”.",
-    ""
-   ]
-  },
-  {
-   "id": "en-w01-a8-s2",
-   "explanation": "happy = feliz",
-   "example": {
-    "text": "How happy I am!",
-    "translation": "Como sou feliz!"
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Como sou feliz!”",
-   "tokens": [
-    "How",
-    "happy",
-    "I",
-    "am"
-   ],
-   "answer": "How happy I am"
-  },
-  {
-   "id": "en-w01-a8-s3",
-   "explanation": "smart = esperto",
-   "example": {
-    "text": "I'm not too smart.",
-    "translation": "Eu não sou muito inteligente."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "I'm not too ___. (Eu não sou muito inteligente.)",
-   "answers": [
-    "smart"
-   ]
-  },
-  {
-   "id": "en-w01-a8-s4",
-   "explanation": "mean = significar",
-   "example": {
-    "text": "I mean it.",
-    "translation": "Estou falando sério."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I mean it.",
-   "rate": 0.8,
-   "options": [
-    "Estou falando sério.",
-    "Eu acredito em você.",
-    "Eu não sou um bebê."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu acredito em você.” se diz “I believe you.”.",
-    "“Eu não sou um bebê.” se diz “I'm not a baby.”."
-   ]
-  },
-  {
-   "id": "en-w01-a8-s5",
-   "explanation": "believe = acreditar",
-   "example": {
-    "text": "I believe you.",
-    "translation": "Eu acredito em você."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Eu acredito em você.”",
-   "tokens": [
-    "I",
-    "believe",
-    "you"
-   ],
-   "answer": "I believe you"
-  },
-  {
-   "id": "en-w01-a8-s6",
-   "explanation": "baby = bebê",
-   "example": {
-    "text": "I'm not a baby.",
-    "translation": "Eu não sou um bebê."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "I'm not a ___. (Eu não sou um bebê.)",
-   "answers": [
-    "baby"
-   ]
-  },
-  {
-   "id": "en-w01-a8-s7",
-   "explanation": "sick = doente",
-   "example": {
-    "text": "I am not sick.",
-    "translation": "Eu não estou doente."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I am not sick.",
-   "rate": 0.8,
-   "options": [
-    "Eu não estou doente.",
-    "Eu sei como você se sente.",
-    "Tenho uma caneta."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu sei como você se sente.” se diz “I know how you feel.”.",
-    "“Tenho uma caneta.” se diz “I have a pen.”."
-   ]
-  },
-  {
-   "id": "en-w01-a8-s8",
-   "explanation": "feel = sentir",
-   "example": {
-    "text": "I know how you feel.",
-    "translation": "Eu sei como você se sente."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Eu sei como você se sente.”",
-   "tokens": [
-    "I",
-    "know",
-    "how",
-    "you",
-    "feel"
-   ],
-   "answer": "I know how you feel"
-  },
-  {
-   "id": "en-w01-a8-s9",
-   "explanation": "pen = caneta",
-   "example": {
-    "text": "I have a pen.",
-    "translation": "Tenho uma caneta."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "I have a ___. (Tenho uma caneta.)",
-   "answers": [
-    "pen"
-   ]
-  },
-  {
-   "id": "en-w01-a8-s10",
-   "explanation": "true = verdade, verdadeiro",
-   "example": {
-    "text": "Is it true?",
-    "translation": "É verdade?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Is it true?",
+   "text": "She is my dream girl.",
    "rate": 0.8,
    "options": [
     "Está muito quente.",
     "Como sou feliz!",
-    "É verdade?"
+    "Ela é a garota dos meus sonhos."
    ],
    "answer": 2,
    "why": [
@@ -302,18 +167,203 @@
    ]
   },
   {
-   "id": "en-w01-a8-d",
-   "type": "dictation",
-   "skill": "listening",
-   "text": "It is too hot.",
-   "answers": [
-    "It is too hot."
-   ],
-   "explanation": "Está muito quente.",
-   "lang": "en",
+   "id": "en-w01-a8-s2",
+   "explanation": "hot = quente",
    "example": {
     "text": "It is too hot.",
     "translation": "Está muito quente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Está muito quente.”",
+   "tokens": [
+    "It",
+    "is",
+    "too",
+    "hot"
+   ],
+   "answer": "It is too hot"
+  },
+  {
+   "id": "en-w01-a8-s3",
+   "explanation": "happy = feliz",
+   "example": {
+    "text": "How happy I am!",
+    "translation": "Como sou feliz!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How ___ I am! (Como sou feliz!)",
+   "answers": [
+    "happy"
+   ]
+  },
+  {
+   "id": "en-w01-a8-s4",
+   "explanation": "smart = esperto",
+   "example": {
+    "text": "I'm not too smart.",
+    "translation": "Eu não sou muito inteligente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm not too smart.",
+   "rate": 0.8,
+   "options": [
+    "Eu não sou muito inteligente.",
+    "Estou falando sério.",
+    "Eu acredito em você."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Estou falando sério.” se diz “I mean it.”.",
+    "“Eu acredito em você.” se diz “I believe you.”."
+   ]
+  },
+  {
+   "id": "en-w01-a8-s5",
+   "explanation": "mean = significar",
+   "example": {
+    "text": "I mean it.",
+    "translation": "Estou falando sério."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou falando sério.”",
+   "tokens": [
+    "I",
+    "mean",
+    "it"
+   ],
+   "answer": "I mean it"
+  },
+  {
+   "id": "en-w01-a8-s6",
+   "explanation": "believe = acreditar",
+   "example": {
+    "text": "I believe you.",
+    "translation": "Eu acredito em você."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ you. (Eu acredito em você.)",
+   "answers": [
+    "believe"
+   ]
+  },
+  {
+   "id": "en-w01-a8-s7",
+   "explanation": "baby = bebê",
+   "example": {
+    "text": "I'm not a baby.",
+    "translation": "Eu não sou um bebê."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm not a baby.",
+   "rate": 0.8,
+   "options": [
+    "Eu não sou um bebê.",
+    "Eu não estou doente.",
+    "Eu sei como você se sente."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu não estou doente.” se diz “I am not sick.”.",
+    "“Eu sei como você se sente.” se diz “I know how you feel.”."
+   ]
+  },
+  {
+   "id": "en-w01-a8-s8",
+   "explanation": "sick = doente",
+   "example": {
+    "text": "I am not sick.",
+    "translation": "Eu não estou doente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não estou doente.”",
+   "tokens": [
+    "I",
+    "am",
+    "not",
+    "sick"
+   ],
+   "answer": "I am not sick"
+  },
+  {
+   "id": "en-w01-a8-s9",
+   "explanation": "feel = sentir",
+   "example": {
+    "text": "I know how you feel.",
+    "translation": "Eu sei como você se sente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I know how you ___. (Eu sei como você se sente.)",
+   "answers": [
+    "feel"
+   ]
+  },
+  {
+   "id": "en-w01-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She is my dream girl.",
+   "answers": [
+    "She is my dream girl."
+   ],
+   "explanation": "Ela é a garota dos meus sonhos.",
+   "lang": "en",
+   "example": {
+    "text": "She is my dream girl.",
+    "translation": "Ela é a garota dos meus sonhos."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "A new friend",
+   "sentences": [
+    {
+     "text": "Good morning!",
+     "translation": "Bom dia!"
+    },
+    {
+     "text": "My name is Leo.",
+     "translation": "Meu nome é Leo."
+    },
+    {
+     "text": "I'm not from here, I'm from Japan.",
+     "translation": "Não sou daqui, sou do Japão."
+    },
+    {
+     "text": "Where are you from?",
+     "translation": "De onde você é?"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "De onde é Leo?",
+   "options": [
+    "Do Japão",
+    "Daqui",
+    "Do Canadá"
+   ],
+   "answer": 0,
+   "explanation": "Do Japão.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "I'm not from here, I'm from Japan.",
+    "translation": "Não sou daqui, sou do Japão."
    }
   }
  ],
@@ -322,7 +372,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "It is too hot.\nHow happy I am!\nI'm not too smart.",
+  "model": "She is my dream girl.\nIt is too hot.\nHow happy I am!",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -332,76 +382,84 @@
  "vocabulary": [
   {
    "id": "en-w01-a8-v1",
+   "term": "dream",
+   "translation": "sonho",
+   "example": "She is my dream girl.",
+   "exampleTranslation": "Ela é a garota dos meus sonhos."
+  },
+  {
+   "id": "en-w01-a8-v2",
    "term": "hot",
    "translation": "quente",
    "example": "It is too hot.",
    "exampleTranslation": "Está muito quente."
   },
   {
-   "id": "en-w01-a8-v2",
+   "id": "en-w01-a8-v3",
    "term": "happy",
    "translation": "feliz",
    "example": "How happy I am!",
    "exampleTranslation": "Como sou feliz!"
   },
   {
-   "id": "en-w01-a8-v3",
+   "id": "en-w01-a8-v4",
    "term": "smart",
    "translation": "esperto",
    "example": "I'm not too smart.",
    "exampleTranslation": "Eu não sou muito inteligente."
   },
   {
-   "id": "en-w01-a8-v4",
+   "id": "en-w01-a8-v5",
    "term": "mean",
    "translation": "significar",
    "example": "I mean it.",
    "exampleTranslation": "Estou falando sério."
   },
   {
-   "id": "en-w01-a8-v5",
+   "id": "en-w01-a8-v6",
    "term": "believe",
    "translation": "acreditar",
    "example": "I believe you.",
    "exampleTranslation": "Eu acredito em você."
   },
   {
-   "id": "en-w01-a8-v6",
+   "id": "en-w01-a8-v7",
    "term": "baby",
    "translation": "bebê",
    "example": "I'm not a baby.",
    "exampleTranslation": "Eu não sou um bebê."
   },
   {
-   "id": "en-w01-a8-v7",
+   "id": "en-w01-a8-v8",
    "term": "sick",
    "translation": "doente",
    "example": "I am not sick.",
    "exampleTranslation": "Eu não estou doente."
   },
   {
-   "id": "en-w01-a8-v8",
+   "id": "en-w01-a8-v9",
    "term": "feel",
    "translation": "sentir",
    "example": "I know how you feel.",
    "exampleTranslation": "Eu sei como você se sente."
   },
   {
-   "id": "en-w01-a8-v9",
-   "term": "pen",
-   "translation": "caneta",
-   "example": "I have a pen.",
-   "exampleTranslation": "Tenho uma caneta."
+   "id": "en-w01-a8-x2",
+   "term": "good",
+   "translation": "bom",
+   "example": "Good morning!",
+   "exampleTranslation": "Bom dia!"
   },
   {
-   "id": "en-w01-a8-v10",
-   "term": "true",
-   "translation": "verdade, verdadeiro",
-   "example": "Is it true?",
-   "exampleTranslation": "É verdade?"
+   "id": "en-w01-a8-x3",
+   "term": "morning",
+   "translation": "manhã",
+   "example": "Good morning!",
+   "exampleTranslation": "Bom dia!"
   }
  ],
  "sources": [
+  "317018",
   "664952",
   "28992",
   "5858982",
@@ -409,8 +467,6 @@
   "17421",
   "2549638",
   "4773786",
-  "20318",
-  "255571",
-  "378827"
+  "20318"
  ]
 }

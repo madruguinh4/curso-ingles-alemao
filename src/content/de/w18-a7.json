@@ -9,24 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "gegen",
-     "translation": "contra"
-    },
-    {
-     "term": "ganzen",
-     "translation": "inteiro"
-    },
-    {
-     "term": "Liste",
-     "translation": "lista"
-    },
-    {
-     "term": "Erklärt",
-     "translation": "explicado"
+     "term": "tatsächlich",
+     "translation": "de fato"
     },
     {
      "term": "Konto",
      "translation": "conta"
+    },
+    {
+     "term": "das Motorrad",
+     "translation": "moto"
     }
    ]
   },
@@ -37,111 +29,83 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "gegen",
-     "translation": "contra"
-    },
-    {
-     "term": "ganzen",
-     "translation": "inteiro"
-    },
-    {
-     "term": "Liste",
-     "translation": "lista"
-    },
-    {
-     "term": "Erklärt",
-     "translation": "explicado"
+     "term": "tatsächlich",
+     "translation": "de fato"
     },
     {
      "term": "Konto",
      "translation": "conta"
+    },
+    {
+     "term": "das Motorrad",
+     "translation": "moto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Stau",
+     "translation": "engarrafamento"
+    },
+    {
+     "term": "bedeuten",
+     "translation": "significar"
+    },
+    {
+     "term": "sei",
+     "translation": "seja"
+    }
+   ]
+  },
+  {
+   "id": "de-w18-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Stau",
+     "translation": "engarrafamento"
+    },
+    {
+     "term": "bedeuten",
+     "translation": "significar"
+    },
+    {
+     "term": "sei",
+     "translation": "seja"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w18-a7-s1",
-   "explanation": "gegen = contra",
+   "explanation": "tatsächlich = de fato",
    "example": {
-    "text": "Ich bin gegen diese Reise.",
-    "translation": "Sou contra essa viagem."
+    "text": "Ist dieser Unfall tatsächlich letztes Jahr passiert?",
+    "translation": "Este acidente ocorreu mesmo ano passado?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich bin gegen diese Reise.",
+   "text": "Ist dieser Unfall tatsächlich letztes Jahr passiert?",
    "rate": 1.05,
    "options": [
-    "Devo passar a tarde toda aqui.",
-    "O meu nome deveria estar naquela lista.",
-    "Sou contra essa viagem."
+    "Abra a sua conta.",
+    "A moto faz barulho demais.",
+    "Este acidente ocorreu mesmo ano passado?"
    ],
    "answer": 2,
    "why": [
-    "“Devo passar a tarde toda aqui.” se diz “Ich soll den ganzen Nachmittag hier sein.”.",
-    "“O meu nome deveria estar naquela lista.” se diz “Mein Name sollte auf dieser Liste stehen.”.",
+    "“Abra a sua conta.” se diz “Eröffnen Sie Ihr Konto.”.",
+    "“A moto faz barulho demais.” se diz “Das Motorrad ist zu laut.”.",
     ""
    ]
   },
   {
    "id": "de-w18-a7-s2",
-   "explanation": "ganzen = inteiro",
-   "example": {
-    "text": "Ich soll den ganzen Nachmittag hier sein.",
-    "translation": "Devo passar a tarde toda aqui."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Devo passar a tarde toda aqui.”",
-   "tokens": [
-    "Ich",
-    "soll",
-    "den",
-    "ganzen",
-    "Nachmittag",
-    "hier",
-    "sein"
-   ],
-   "answer": "Ich soll den ganzen Nachmittag hier sein"
-  },
-  {
-   "id": "de-w18-a7-s3",
-   "explanation": "Liste = lista",
-   "example": {
-    "text": "Mein Name sollte auf dieser Liste stehen.",
-    "translation": "O meu nome deveria estar naquela lista."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Mein Name sollte auf dieser ___ stehen. (O meu nome deveria estar naquela lista.)",
-   "answers": [
-    "Liste"
-   ]
-  },
-  {
-   "id": "de-w18-a7-s4",
-   "explanation": "Erklärt = explicado",
-   "example": {
-    "text": "Erklärt mir jemand, was da passiert?",
-    "translation": "Alguém me explica o que está acontecendo?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Erklärt mir jemand, was da passiert?",
-   "rate": 1.05,
-   "options": [
-    "Abra a sua conta.",
-    "Sou contra essa viagem.",
-    "Alguém me explica o que está acontecendo?"
-   ],
-   "answer": 2,
-   "why": [
-    "“Abra a sua conta.” se diz “Eröffnen Sie Ihr Konto.”.",
-    "“Sou contra essa viagem.” se diz “Ich bin gegen diese Reise.”.",
-    ""
-   ]
-  },
-  {
-   "id": "de-w18-a7-s5",
    "explanation": "Konto = conta",
    "example": {
     "text": "Eröffnen Sie Ihr Konto.",
@@ -159,18 +123,117 @@
    "answer": "Eröffnen Sie Ihr Konto"
   },
   {
+   "id": "de-w18-a7-s3",
+   "explanation": "Motorrad = moto",
+   "example": {
+    "text": "Das Motorrad ist zu laut.",
+    "translation": "A moto faz barulho demais."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist zu laut. (A moto faz barulho demais.)",
+   "answers": [
+    "Motorrad"
+   ]
+  },
+  {
+   "id": "de-w18-a7-s4",
+   "explanation": "Stau = engarrafamento",
+   "example": {
+    "text": "Wir stehen im Stau.",
+    "translation": "Estamos no engarrafamento."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir stehen im Stau.",
+   "rate": 1.05,
+   "options": [
+    "O que isso quer dizer?",
+    "Este acidente ocorreu mesmo ano passado?",
+    "Estamos no engarrafamento."
+   ],
+   "answer": 2,
+   "why": [
+    "“O que isso quer dizer?” se diz “Was soll das bedeuten?”.",
+    "“Este acidente ocorreu mesmo ano passado?” se diz “Ist dieser Unfall tatsächlich letztes Jahr passiert?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w18-a7-s5",
+   "explanation": "bedeuten = significar",
+   "example": {
+    "text": "Was soll das bedeuten?",
+    "translation": "O que isso quer dizer?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que isso quer dizer?”",
+   "tokens": [
+    "Was",
+    "soll",
+    "das",
+    "bedeuten"
+   ],
+   "answer": "Was soll das bedeuten"
+  },
+  {
    "id": "de-w18-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich bin gegen diese Reise.",
+   "text": "Ist dieser Unfall tatsächlich letztes Jahr passiert?",
    "answers": [
-    "Ich bin gegen diese Reise."
+    "Ist dieser Unfall tatsächlich letztes Jahr passiert?"
    ],
-   "explanation": "Sou contra essa viagem.",
+   "explanation": "Este acidente ocorreu mesmo ano passado?",
    "lang": "de",
    "example": {
-    "text": "Ich bin gegen diese Reise.",
-    "translation": "Sou contra essa viagem."
+    "text": "Ist dieser Unfall tatsächlich letztes Jahr passiert?",
+    "translation": "Este acidente ocorreu mesmo ano passado?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Der Anruf",
+   "sentences": [
+    {
+     "text": "Meine Chefin hat heute angerufen.",
+     "translation": "Minha chefe ligou hoje."
+    },
+    {
+     "text": "Sie hat gefragt, ob ich am Samstag arbeiten kann.",
+     "translation": "Ela perguntou se eu posso trabalhar no sábado."
+    },
+    {
+     "text": "Ich habe gesagt, dass ich zu einer Hochzeit gehe.",
+     "translation": "Eu disse que vou a um casamento."
+    },
+    {
+     "text": "Sie hat gesagt, das sei kein Problem.",
+     "translation": "Ela disse que não tem problema."
+    }
+   ]
+  },
+  {
+   "id": "de-w18-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Por que a pessoa não pode trabalhar?",
+   "options": [
+    "Vai a um casamento",
+    "Está doente",
+    "Vai viajar"
+   ],
+   "answer": 0,
+   "explanation": "Vai a um casamento.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Ich habe gesagt, dass ich zu einer Hochzeit gehe.",
+    "translation": "Eu disse que vou a um casamento."
    }
   },
   {
@@ -224,7 +287,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich bin gegen diese Reise.\nIch soll den ganzen Nachmittag hier sein.\nMein Name sollte auf dieser Liste stehen.",
+  "model": "Ist dieser Unfall tatsächlich letztes Jahr passiert?\nEröffnen Sie Ihr Konto.\nDas Motorrad ist zu laut.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -234,45 +297,49 @@
  "vocabulary": [
   {
    "id": "de-w18-a7-v1",
-   "term": "gegen",
-   "translation": "contra",
-   "example": "Ich bin gegen diese Reise.",
-   "exampleTranslation": "Sou contra essa viagem."
+   "term": "tatsächlich",
+   "translation": "de fato",
+   "example": "Ist dieser Unfall tatsächlich letztes Jahr passiert?",
+   "exampleTranslation": "Este acidente ocorreu mesmo ano passado?"
   },
   {
    "id": "de-w18-a7-v2",
-   "term": "ganzen",
-   "translation": "inteiro",
-   "example": "Ich soll den ganzen Nachmittag hier sein.",
-   "exampleTranslation": "Devo passar a tarde toda aqui."
-  },
-  {
-   "id": "de-w18-a7-v3",
-   "term": "Liste",
-   "translation": "lista",
-   "example": "Mein Name sollte auf dieser Liste stehen.",
-   "exampleTranslation": "O meu nome deveria estar naquela lista."
-  },
-  {
-   "id": "de-w18-a7-v4",
-   "term": "Erklärt",
-   "translation": "explicado",
-   "example": "Erklärt mir jemand, was da passiert?",
-   "exampleTranslation": "Alguém me explica o que está acontecendo?"
-  },
-  {
-   "id": "de-w18-a7-v5",
    "term": "Konto",
    "translation": "conta",
    "example": "Eröffnen Sie Ihr Konto.",
    "exampleTranslation": "Abra a sua conta."
+  },
+  {
+   "id": "de-w18-a7-v3",
+   "term": "das Motorrad",
+   "translation": "moto",
+   "example": "Das Motorrad ist zu laut.",
+   "exampleTranslation": "A moto faz barulho demais."
+  },
+  {
+   "id": "de-w18-a7-v4",
+   "term": "der Stau",
+   "translation": "engarrafamento",
+   "example": "Wir stehen im Stau.",
+   "exampleTranslation": "Estamos no engarrafamento."
+  },
+  {
+   "id": "de-w18-a7-v5",
+   "term": "bedeuten",
+   "translation": "significar",
+   "example": "Was soll das bedeuten?",
+   "exampleTranslation": "O que isso quer dizer?"
+  },
+  {
+   "id": "de-w18-a7-x1",
+   "term": "sei",
+   "translation": "seja",
+   "example": "Sie hat gesagt, das sei kein Problem.",
+   "exampleTranslation": "Ela disse que não tem problema."
   }
  ],
  "sources": [
-  "6167168",
-  "4951735",
-  "3831979",
-  "5173090",
+  "4453479",
   "384912"
  ]
 }

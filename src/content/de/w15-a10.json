@@ -1,0 +1,401 @@
+{
+ "id": "de-w15-a10",
+ "weekId": "de-w15",
+ "language": "de",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Dom",
+     "translation": "catedral"
+    },
+    {
+     "term": "das Rathaus",
+     "translation": "prefeitura"
+    },
+    {
+     "term": "der Stein",
+     "translation": "pedra"
+    },
+    {
+     "term": "die Vergangenheit",
+     "translation": "passado"
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Dom",
+     "translation": "catedral"
+    },
+    {
+     "term": "das Rathaus",
+     "translation": "prefeitura"
+    },
+    {
+     "term": "der Stein",
+     "translation": "pedra"
+    },
+    {
+     "term": "die Vergangenheit",
+     "translation": "passado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Übung",
+     "translation": "exercício"
+    },
+    {
+     "term": "die Aussprache",
+     "translation": "pronúncia"
+    },
+    {
+     "term": "die Rente",
+     "translation": "aposentadoria"
+    },
+    {
+     "term": "aufgeregt",
+     "translation": "agitado, nervoso"
+    },
+    {
+     "term": "schade",
+     "translation": "pena"
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Übung",
+     "translation": "exercício"
+    },
+    {
+     "term": "die Aussprache",
+     "translation": "pronúncia"
+    },
+    {
+     "term": "die Rente",
+     "translation": "aposentadoria"
+    },
+    {
+     "term": "aufgeregt",
+     "translation": "agitado, nervoso"
+    },
+    {
+     "term": "schade",
+     "translation": "pena"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w15-a10-s1",
+   "explanation": "Dom = catedral",
+   "example": {
+    "text": "Der Dom ist neben dem Platz.",
+    "translation": "A catedral fica ao lado da praça."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Dom ist neben dem Platz.",
+   "rate": 1.05,
+   "options": [
+    "A prefeitura fica na praça.",
+    "A pedra é pesada.",
+    "A catedral fica ao lado da praça."
+   ],
+   "answer": 2,
+   "why": [
+    "“A prefeitura fica na praça.” se diz “Das Rathaus ist am Platz.”.",
+    "“A pedra é pesada.” se diz “Der Stein ist schwer.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w15-a10-s2",
+   "explanation": "Rathaus = prefeitura",
+   "example": {
+    "text": "Das Rathaus ist am Platz.",
+    "translation": "A prefeitura fica na praça."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A prefeitura fica na praça.”",
+   "tokens": [
+    "Das",
+    "Rathaus",
+    "ist",
+    "am",
+    "Platz"
+   ],
+   "answer": "Das Rathaus ist am Platz"
+  },
+  {
+   "id": "de-w15-a10-s3",
+   "explanation": "Stein = pedra",
+   "example": {
+    "text": "Der Stein ist schwer.",
+    "translation": "A pedra é pesada."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ ist schwer. (A pedra é pesada.)",
+   "answers": [
+    "Stein"
+   ]
+  },
+  {
+   "id": "de-w15-a10-s4",
+   "explanation": "Vergangenheit = passado",
+   "example": {
+    "text": "Das ist schon Vergangenheit.",
+    "translation": "Isso já é passado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das ist schon Vergangenheit.",
+   "rate": 1.05,
+   "options": [
+    "O exercício é difícil.",
+    "A pronúncia é difícil.",
+    "Isso já é passado."
+   ],
+   "answer": 2,
+   "why": [
+    "“O exercício é difícil.” se diz “Die Übung ist schwer.”.",
+    "“A pronúncia é difícil.” se diz “Die Aussprache ist schwer.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w15-a10-s5",
+   "explanation": "Übung = exercício",
+   "example": {
+    "text": "Die Übung ist schwer.",
+    "translation": "O exercício é difícil."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O exercício é difícil.”",
+   "tokens": [
+    "Die",
+    "Übung",
+    "ist",
+    "schwer"
+   ],
+   "answer": "Die Übung ist schwer"
+  },
+  {
+   "id": "de-w15-a10-s6",
+   "explanation": "Aussprache = pronúncia",
+   "example": {
+    "text": "Die Aussprache ist schwer.",
+    "translation": "A pronúncia é difícil."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist schwer. (A pronúncia é difícil.)",
+   "answers": [
+    "Aussprache"
+   ]
+  },
+  {
+   "id": "de-w15-a10-s7",
+   "explanation": "Rente = aposentadoria",
+   "example": {
+    "text": "Mein Vater ist schon in Rente.",
+    "translation": "Meu pai já está aposentado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mein Vater ist schon in Rente.",
+   "rate": 1.05,
+   "options": [
+    "Meu pai já está aposentado.",
+    "Antes da prova fico nervoso.",
+    "A catedral fica ao lado da praça."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Antes da prova fico nervoso.” se diz “Vor der Prüfung bin ich aufgeregt.”.",
+    "“A catedral fica ao lado da praça.” se diz “Der Dom ist neben dem Platz.”."
+   ]
+  },
+  {
+   "id": "de-w15-a10-s8",
+   "explanation": "aufgeregt = agitado, nervoso",
+   "example": {
+    "text": "Vor der Prüfung bin ich aufgeregt.",
+    "translation": "Antes da prova fico nervoso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Antes da prova fico nervoso.”",
+   "tokens": [
+    "Vor",
+    "der",
+    "Prüfung",
+    "bin",
+    "ich",
+    "aufgeregt"
+   ],
+   "answer": "Vor der Prüfung bin ich aufgeregt"
+  },
+  {
+   "id": "de-w15-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Der Dom ist neben dem Platz.",
+   "answers": [
+    "Der Dom ist neben dem Platz."
+   ],
+   "explanation": "A catedral fica ao lado da praça.",
+   "lang": "de",
+   "example": {
+    "text": "Der Dom ist neben dem Platz.",
+    "translation": "A catedral fica ao lado da praça."
+   }
+  },
+  {
+   "id": "de-w15-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Warum bist du so spät?",
+    "translation": "Por que você está tão atrasado?"
+   },
+   "options": [
+    {
+     "text": "Ich hatte meinen Pass vergessen.",
+     "translation": "Eu tinha esquecido meu passaporte.",
+     "ok": true,
+     "reply": {
+      "text": "Schon wieder?",
+      "translation": "De novo?"
+     }
+    },
+    {
+     "text": "Der Zug war schon abgefahren.",
+     "translation": "O trem já tinha partido.",
+     "ok": true,
+     "reply": {
+      "text": "Das ist schade.",
+      "translation": "Que pena."
+     }
+    },
+    {
+     "text": "Ich habe schon abgefahren.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "Com movimento use sein, e quem partiu foi o trem: Der Zug war schon abgefahren."
+    }
+   ],
+   "example": {
+    "text": "Ich hatte meinen Pass vergessen.",
+    "translation": "Eu tinha esquecido meu passaporte."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w15-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Der Dom ist neben dem Platz.\nDas Rathaus ist am Platz.\nDer Stein ist schwer.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w15-a10-v1",
+   "term": "der Dom",
+   "translation": "catedral",
+   "example": "Der Dom ist neben dem Platz.",
+   "exampleTranslation": "A catedral fica ao lado da praça."
+  },
+  {
+   "id": "de-w15-a10-v2",
+   "term": "das Rathaus",
+   "translation": "prefeitura",
+   "example": "Das Rathaus ist am Platz.",
+   "exampleTranslation": "A prefeitura fica na praça."
+  },
+  {
+   "id": "de-w15-a10-v3",
+   "term": "der Stein",
+   "translation": "pedra",
+   "example": "Der Stein ist schwer.",
+   "exampleTranslation": "A pedra é pesada."
+  },
+  {
+   "id": "de-w15-a10-v4",
+   "term": "die Vergangenheit",
+   "translation": "passado",
+   "example": "Das ist schon Vergangenheit.",
+   "exampleTranslation": "Isso já é passado."
+  },
+  {
+   "id": "de-w15-a10-v5",
+   "term": "die Übung",
+   "translation": "exercício",
+   "example": "Die Übung ist schwer.",
+   "exampleTranslation": "O exercício é difícil."
+  },
+  {
+   "id": "de-w15-a10-v6",
+   "term": "die Aussprache",
+   "translation": "pronúncia",
+   "example": "Die Aussprache ist schwer.",
+   "exampleTranslation": "A pronúncia é difícil."
+  },
+  {
+   "id": "de-w15-a10-v7",
+   "term": "die Rente",
+   "translation": "aposentadoria",
+   "example": "Mein Vater ist schon in Rente.",
+   "exampleTranslation": "Meu pai já está aposentado."
+  },
+  {
+   "id": "de-w15-a10-v8",
+   "term": "aufgeregt",
+   "translation": "agitado, nervoso",
+   "example": "Vor der Prüfung bin ich aufgeregt.",
+   "exampleTranslation": "Antes da prova fico nervoso."
+  },
+  {
+   "id": "de-w15-a10-x1",
+   "term": "schade",
+   "translation": "pena",
+   "example": "Das ist schade.",
+   "exampleTranslation": "Que pena."
+  }
+ ],
+ "sources": []
+}

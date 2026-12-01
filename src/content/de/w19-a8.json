@@ -2,23 +2,15 @@
  "id": "de-w19-a8",
  "weekId": "de-w19",
  "language": "de",
- "title": "Mais palavras, frases reais 2",
+ "title": "Leitura: Stadt oder Dorf?",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "Farbe",
-     "translation": "cor"
-    },
-    {
-     "term": "Schönheit",
-     "translation": "beleza"
-    },
-    {
-     "term": "Unterricht",
-     "translation": "aula"
+     "term": "glücklicher",
+     "translation": "mais feliz"
     }
    ]
   },
@@ -29,198 +21,89 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Farbe",
-     "translation": "cor"
+     "term": "glücklicher",
+     "translation": "mais feliz"
     },
     {
-     "term": "Schönheit",
-     "translation": "beleza"
+     "term": "Entschuldigen",
+     "translation": "desculpar"
     },
     {
-     "term": "Unterricht",
-     "translation": "aula"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "Bibliothek",
-     "translation": "biblioteca"
-    },
-    {
-     "term": "Puppe",
-     "translation": "boneca"
-    },
-    {
-     "term": "leiser",
-     "translation": "mais baixo (som)"
-    },
-    {
-     "term": "Kartoffeln",
-     "translation": "batatas"
-    }
-   ]
-  },
-  {
-   "id": "de-w19-a8-m2",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "Bibliothek",
-     "translation": "biblioteca"
-    },
-    {
-     "term": "Puppe",
-     "translation": "boneca"
-    },
-    {
-     "term": "leiser",
-     "translation": "mais baixo (som)"
-    },
-    {
-     "term": "Kartoffeln",
-     "translation": "batatas"
+     "term": "Herrn",
+     "translation": "senhor (depois do verbo)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w19-a8-s1",
-   "explanation": "Farbe = cor",
+   "explanation": "Einige sagen, dass das Leben in der Stadt besser ist. = Alguns dizem que a vida na cidade é melhor.",
    "example": {
-    "text": "Welche Farbe hat dieser Fisch?",
-    "translation": "De que cor é este peixe?"
+    "text": "Einige sagen, dass das Leben in der Stadt besser ist.",
+    "translation": "Alguns dizem que a vida na cidade é melhor."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Welche Farbe hat dieser Fisch?",
+   "text": "Einige sagen, dass das Leben in der Stadt besser ist.",
    "rate": 1.05,
    "options": [
-    "A beleza tem seu preço.",
-    "De que cor é este peixe?",
-    "Nós falamos em inglês na aula."
+    "Vejo de outro jeito, embora na cidade haja mais trabalho.",
+    "Alguns dizem que a vida na cidade é melhor.",
+    "No meu vilarejo todos se conhecem."
    ],
    "answer": 1,
    "why": [
-    "“A beleza tem seu preço.” se diz “Schönheit hat ihren Preis.”.",
+    "“Vejo de outro jeito, embora na cidade haja mais trabalho.” se diz “Das sehe ich anders, obwohl es in der Stadt mehr Arbeit gibt.”.",
     "",
-    "“Nós falamos em inglês na aula.” se diz “Im Unterricht sprechen wir englisch.”."
+    "“No meu vilarejo todos se conhecem.” se diz “In meinem Dorf kennt jeder jeden.”."
    ]
   },
   {
    "id": "de-w19-a8-s2",
-   "explanation": "Schönheit = beleza",
+   "explanation": "Das sehe ich anders, obwohl es in der Stadt mehr Arbeit gibt. = Vejo de outro jeito, embora na cidade haja mais trabalho.",
    "example": {
-    "text": "Schönheit hat ihren Preis.",
-    "translation": "A beleza tem seu preço."
+    "text": "Das sehe ich anders, obwohl es in der Stadt mehr Arbeit gibt.",
+    "translation": "Vejo de outro jeito, embora na cidade haja mais trabalho."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “A beleza tem seu preço.”",
+   "prompt": "Monte: “Vejo de outro jeito, embora na cidade haja mais trabalho.”",
    "tokens": [
-    "Schönheit",
-    "hat",
-    "ihren",
-    "Preis"
+    "Das",
+    "sehe",
+    "ich",
+    "anders",
+    "obwohl",
+    "es",
+    "in",
+    "der",
+    "Stadt",
+    "mehr",
+    "Arbeit",
+    "gibt"
    ],
-   "answer": "Schönheit hat ihren Preis"
+   "answer": "Das sehe ich anders obwohl es in der Stadt mehr Arbeit gibt"
   },
   {
    "id": "de-w19-a8-s3",
-   "explanation": "Unterricht = aula",
+   "explanation": "In meinem Dorf kennt jeder jeden. = No meu vilarejo todos se conhecem.",
    "example": {
-    "text": "Im Unterricht sprechen wir englisch.",
-    "translation": "Nós falamos em inglês na aula."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Im ___ sprechen wir englisch. (Nós falamos em inglês na aula.)",
-   "answers": [
-    "Unterricht"
-   ]
-  },
-  {
-   "id": "de-w19-a8-s4",
-   "explanation": "Bibliothek = biblioteca",
-   "example": {
-    "text": "In unserer Stadt gibt es eine Bibliothek.",
-    "translation": "Há uma biblioteca em nossa cidade."
+    "text": "In meinem Dorf kennt jeder jeden.",
+    "translation": "No meu vilarejo todos se conhecem."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "In unserer Stadt gibt es eine Bibliothek.",
+   "text": "In meinem Dorf kennt jeder jeden.",
    "rate": 1.05,
    "options": [
-    "A minha irmã brinca de boneca.",
-    "Você poderia falar mais baixo, por favor?",
-    "Há uma biblioteca em nossa cidade."
+    "Quanto mais tempo moro aqui, mais feliz sou.",
+    "Alguns dizem que a vida na cidade é melhor.",
+    "No meu vilarejo todos se conhecem."
    ],
    "answer": 2,
    "why": [
-    "“A minha irmã brinca de boneca.” se diz “Meine Schwester spielt mit einer Puppe.”.",
-    "“Você poderia falar mais baixo, por favor?” se diz “Würdest du bitte leiser sprechen?”.",
-    ""
-   ]
-  },
-  {
-   "id": "de-w19-a8-s5",
-   "explanation": "Puppe = boneca",
-   "example": {
-    "text": "Meine Schwester spielt mit einer Puppe.",
-    "translation": "A minha irmã brinca de boneca."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “A minha irmã brinca de boneca.”",
-   "tokens": [
-    "Meine",
-    "Schwester",
-    "spielt",
-    "mit",
-    "einer",
-    "Puppe"
-   ],
-   "answer": "Meine Schwester spielt mit einer Puppe"
-  },
-  {
-   "id": "de-w19-a8-s6",
-   "explanation": "leiser = mais baixo (som)",
-   "example": {
-    "text": "Würdest du bitte leiser sprechen?",
-    "translation": "Você poderia falar mais baixo, por favor?"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Würdest du bitte ___ sprechen? (Você poderia falar mais baixo, por favor?)",
-   "answers": [
-    "leiser"
-   ]
-  },
-  {
-   "id": "de-w19-a8-s7",
-   "explanation": "Kartoffeln = batatas",
-   "example": {
-    "text": "Kartoffeln sind billig.",
-    "translation": "As batatas são baratas."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Kartoffeln sind billig.",
-   "rate": 1.05,
-   "options": [
-    "De que cor é este peixe?",
-    "A beleza tem seu preço.",
-    "As batatas são baratas."
-   ],
-   "answer": 2,
-   "why": [
-    "“De que cor é este peixe?” se diz “Welche Farbe hat dieser Fisch?”.",
-    "“A beleza tem seu preço.” se diz “Schönheit hat ihren Preis.”.",
+    "“Quanto mais tempo moro aqui, mais feliz sou.” se diz “Je länger ich hier wohne, desto glücklicher bin ich.”.",
+    "“Alguns dizem que a vida na cidade é melhor.” se diz “Einige sagen, dass das Leben in der Stadt besser ist.”.",
     ""
    ]
   },
@@ -228,15 +111,59 @@
    "id": "de-w19-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Welche Farbe hat dieser Fisch?",
+   "text": "Je länger ich hier wohne, desto glücklicher bin ich.",
    "answers": [
-    "Welche Farbe hat dieser Fisch?"
+    "Je länger ich hier wohne, desto glücklicher bin ich."
    ],
-   "explanation": "De que cor é este peixe?",
+   "explanation": "Quanto mais tempo moro aqui, mais feliz sou.",
    "lang": "de",
    "example": {
-    "text": "Welche Farbe hat dieser Fisch?",
-    "translation": "De que cor é este peixe?"
+    "text": "Je länger ich hier wohne, desto glücklicher bin ich.",
+    "translation": "Quanto mais tempo moro aqui, mais feliz sou."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Stadt oder Dorf?",
+   "sentences": [
+    {
+     "text": "Einige sagen, dass das Leben in der Stadt besser ist.",
+     "translation": "Alguns dizem que a vida na cidade é melhor."
+    },
+    {
+     "text": "Das sehe ich anders, obwohl es in der Stadt mehr Arbeit gibt.",
+     "translation": "Vejo de outro jeito, embora na cidade haja mais trabalho."
+    },
+    {
+     "text": "In meinem Dorf kennt jeder jeden.",
+     "translation": "No meu vilarejo todos se conhecem."
+    },
+    {
+     "text": "Je länger ich hier wohne, desto glücklicher bin ich.",
+     "translation": "Quanto mais tempo moro aqui, mais feliz sou."
+    }
+   ]
+  },
+  {
+   "id": "de-w19-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que a pessoa prefere?",
+   "options": [
+    "A cidade",
+    "Tanto faz",
+    "O vilarejo"
+   ],
+   "answer": 2,
+   "explanation": "O vilarejo.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Je länger ich hier wohne, desto glücklicher bin ich.",
+    "translation": "Quanto mais tempo moro aqui, mais feliz sou."
    }
   }
  ],
@@ -245,7 +172,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Welche Farbe hat dieser Fisch?\nSchönheit hat ihren Preis.\nIm Unterricht sprechen wir englisch.",
+  "model": "Einige sagen, dass das Leben in der Stadt besser ist.\nDas sehe ich anders, obwohl es in der Stadt mehr Arbeit gibt.\nIn meinem Dorf kennt jeder jeden.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -254,62 +181,12 @@
  },
  "vocabulary": [
   {
-   "id": "de-w19-a8-v1",
-   "term": "Farbe",
-   "translation": "cor",
-   "example": "Welche Farbe hat dieser Fisch?",
-   "exampleTranslation": "De que cor é este peixe?"
-  },
-  {
-   "id": "de-w19-a8-v2",
-   "term": "Schönheit",
-   "translation": "beleza",
-   "example": "Schönheit hat ihren Preis.",
-   "exampleTranslation": "A beleza tem seu preço."
-  },
-  {
-   "id": "de-w19-a8-v3",
-   "term": "Unterricht",
-   "translation": "aula",
-   "example": "Im Unterricht sprechen wir englisch.",
-   "exampleTranslation": "Nós falamos em inglês na aula."
-  },
-  {
-   "id": "de-w19-a8-v4",
-   "term": "Bibliothek",
-   "translation": "biblioteca",
-   "example": "In unserer Stadt gibt es eine Bibliothek.",
-   "exampleTranslation": "Há uma biblioteca em nossa cidade."
-  },
-  {
-   "id": "de-w19-a8-v5",
-   "term": "Puppe",
-   "translation": "boneca",
-   "example": "Meine Schwester spielt mit einer Puppe.",
-   "exampleTranslation": "A minha irmã brinca de boneca."
-  },
-  {
-   "id": "de-w19-a8-v6",
-   "term": "leiser",
-   "translation": "mais baixo (som)",
-   "example": "Würdest du bitte leiser sprechen?",
-   "exampleTranslation": "Você poderia falar mais baixo, por favor?"
-  },
-  {
-   "id": "de-w19-a8-v7",
-   "term": "Kartoffeln",
-   "translation": "batatas",
-   "example": "Kartoffeln sind billig.",
-   "exampleTranslation": "As batatas são baratas."
+   "id": "de-w19-a8-x1",
+   "term": "glücklicher",
+   "translation": "mais feliz",
+   "example": "Je länger ich hier wohne, desto glücklicher bin ich.",
+   "exampleTranslation": "Quanto mais tempo moro aqui, mais feliz sou."
   }
  ],
- "sources": [
-  "11286235",
-  "3858713",
-  "8381099",
-  "367317",
-  "811471",
-  "6216302",
-  "2158486"
- ]
+ "sources": []
 }

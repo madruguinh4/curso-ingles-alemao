@@ -1,0 +1,382 @@
+{
+ "id": "en-w03-a13",
+ "weekId": "en-w03",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "garbage",
+     "translation": "lixo"
+    },
+    {
+     "term": "rose",
+     "translation": "rosa"
+    },
+    {
+     "term": "smell",
+     "translation": "cheiro"
+    },
+    {
+     "term": "sentence",
+     "translation": "frase"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "garbage",
+     "translation": "lixo"
+    },
+    {
+     "term": "rose",
+     "translation": "rosa"
+    },
+    {
+     "term": "smell",
+     "translation": "cheiro"
+    },
+    {
+     "term": "sentence",
+     "translation": "frase"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "thin",
+     "translation": "magro, fino"
+    },
+    {
+     "term": "factory",
+     "translation": "fábrica"
+    },
+    {
+     "term": "color",
+     "translation": "cor"
+    },
+    {
+     "term": "date",
+     "translation": "data, encontro"
+    },
+    {
+     "term": "clock",
+     "translation": "relógio de parede"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "thin",
+     "translation": "magro, fino"
+    },
+    {
+     "term": "factory",
+     "translation": "fábrica"
+    },
+    {
+     "term": "color",
+     "translation": "cor"
+    },
+    {
+     "term": "date",
+     "translation": "data, encontro"
+    },
+    {
+     "term": "clock",
+     "translation": "relógio de parede"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w03-a13-s1",
+   "explanation": "garbage = lixo",
+   "example": {
+    "text": "Where is your garbage can?",
+    "translation": "Onde está sua lata de lixo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Where is your garbage can?",
+   "rate": 0.8,
+   "options": [
+    "Ela tem uma rosa na mão.",
+    "Onde está sua lata de lixo?",
+    "Isso tem cheiro de quê?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Ela tem uma rosa na mão.” se diz “She has a rose in her hand.”.",
+    "",
+    "“Isso tem cheiro de quê?” se diz “What does this smell like?”."
+   ]
+  },
+  {
+   "id": "en-w03-a13-s2",
+   "explanation": "rose = rosa",
+   "example": {
+    "text": "She has a rose in her hand.",
+    "translation": "Ela tem uma rosa na mão."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela tem uma rosa na mão.”",
+   "tokens": [
+    "She",
+    "has",
+    "a",
+    "rose",
+    "in",
+    "her",
+    "hand"
+   ],
+   "answer": "She has a rose in her hand"
+  },
+  {
+   "id": "en-w03-a13-s3",
+   "explanation": "smell = cheiro",
+   "example": {
+    "text": "What does this smell like?",
+    "translation": "Isso tem cheiro de quê?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What does this ___ like? (Isso tem cheiro de quê?)",
+   "answers": [
+    "smell"
+   ]
+  },
+  {
+   "id": "en-w03-a13-s4",
+   "explanation": "sentence = frase",
+   "example": {
+    "text": "What is your favorite sentence?",
+    "translation": "Qual é a sua frase preferida?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What is your favorite sentence?",
+   "rate": 0.8,
+   "options": [
+    "Este livro é muito fino.",
+    "Ele trabalha numa fábrica.",
+    "Qual é a sua frase preferida?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Este livro é muito fino.” se diz “This book is very thin.”.",
+    "“Ele trabalha numa fábrica.” se diz “He works in a factory.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w03-a13-s5",
+   "explanation": "thin = magro, fino",
+   "example": {
+    "text": "This book is very thin.",
+    "translation": "Este livro é muito fino."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este livro é muito fino.”",
+   "tokens": [
+    "This",
+    "book",
+    "is",
+    "very",
+    "thin"
+   ],
+   "answer": "This book is very thin"
+  },
+  {
+   "id": "en-w03-a13-s6",
+   "explanation": "factory = fábrica",
+   "example": {
+    "text": "He works in a factory.",
+    "translation": "Ele trabalha numa fábrica."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He works in a ___. (Ele trabalha numa fábrica.)",
+   "answers": [
+    "factory"
+   ]
+  },
+  {
+   "id": "en-w03-a13-s7",
+   "explanation": "color = cor",
+   "example": {
+    "text": "Do you like this color?",
+    "translation": "Você gosta dessa cor?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you like this color?",
+   "rate": 0.8,
+   "options": [
+    "Eu não tenho um encontro.",
+    "O relógio está errado.",
+    "Você gosta dessa cor?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu não tenho um encontro.” se diz “I don't have a date.”.",
+    "“O relógio está errado.” se diz “The clock is wrong.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w03-a13-s8",
+   "explanation": "date = data, encontro",
+   "example": {
+    "text": "I don't have a date.",
+    "translation": "Eu não tenho um encontro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não tenho um encontro.”",
+   "tokens": [
+    "I",
+    "don't",
+    "have",
+    "a",
+    "date"
+   ],
+   "answer": "I don't have a date"
+  },
+  {
+   "id": "en-w03-a13-s9",
+   "explanation": "clock = relógio de parede",
+   "example": {
+    "text": "The clock is wrong.",
+    "translation": "O relógio está errado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The ___ is wrong. (O relógio está errado.)",
+   "answers": [
+    "clock"
+   ]
+  },
+  {
+   "id": "en-w03-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Where is your garbage can?",
+   "answers": [
+    "Where is your garbage can?"
+   ],
+   "explanation": "Onde está sua lata de lixo?",
+   "lang": "en",
+   "example": {
+    "text": "Where is your garbage can?",
+    "translation": "Onde está sua lata de lixo?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w03-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Where is your garbage can?\nShe has a rose in her hand.\nWhat does this smell like?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w03-a13-v1",
+   "term": "garbage",
+   "translation": "lixo",
+   "example": "Where is your garbage can?",
+   "exampleTranslation": "Onde está sua lata de lixo?"
+  },
+  {
+   "id": "en-w03-a13-v2",
+   "term": "rose",
+   "translation": "rosa",
+   "example": "She has a rose in her hand.",
+   "exampleTranslation": "Ela tem uma rosa na mão."
+  },
+  {
+   "id": "en-w03-a13-v3",
+   "term": "smell",
+   "translation": "cheiro",
+   "example": "What does this smell like?",
+   "exampleTranslation": "Isso tem cheiro de quê?"
+  },
+  {
+   "id": "en-w03-a13-v4",
+   "term": "sentence",
+   "translation": "frase",
+   "example": "What is your favorite sentence?",
+   "exampleTranslation": "Qual é a sua frase preferida?"
+  },
+  {
+   "id": "en-w03-a13-v5",
+   "term": "thin",
+   "translation": "magro, fino",
+   "example": "This book is very thin.",
+   "exampleTranslation": "Este livro é muito fino."
+  },
+  {
+   "id": "en-w03-a13-v6",
+   "term": "factory",
+   "translation": "fábrica",
+   "example": "He works in a factory.",
+   "exampleTranslation": "Ele trabalha numa fábrica."
+  },
+  {
+   "id": "en-w03-a13-v7",
+   "term": "color",
+   "translation": "cor",
+   "example": "Do you like this color?",
+   "exampleTranslation": "Você gosta dessa cor?"
+  },
+  {
+   "id": "en-w03-a13-v8",
+   "term": "date",
+   "translation": "data, encontro",
+   "example": "I don't have a date.",
+   "exampleTranslation": "Eu não tenho um encontro."
+  },
+  {
+   "id": "en-w03-a13-v9",
+   "term": "clock",
+   "translation": "relógio de parede",
+   "example": "The clock is wrong.",
+   "exampleTranslation": "O relógio está errado."
+  }
+ ],
+ "sources": [
+  "2997234",
+  "317534",
+  "1553322",
+  "543151",
+  "2915477",
+  "296292",
+  "58382",
+  "6691365",
+  "46988"
+ ]
+}

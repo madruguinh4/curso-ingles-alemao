@@ -1,0 +1,373 @@
+{
+ "id": "de-w02-a13",
+ "weekId": "de-w02",
+ "language": "de",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Tiere",
+     "translation": "animais"
+    },
+    {
+     "term": "Freiheit",
+     "translation": "liberdade"
+    },
+    {
+     "term": "gerade",
+     "translation": "agora mesmo"
+    },
+    {
+     "term": "Baby",
+     "translation": "bebê"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Tiere",
+     "translation": "animais"
+    },
+    {
+     "term": "Freiheit",
+     "translation": "liberdade"
+    },
+    {
+     "term": "gerade",
+     "translation": "agora mesmo"
+    },
+    {
+     "term": "Baby",
+     "translation": "bebê"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Professor",
+     "translation": "professor (universidade)"
+    },
+    {
+     "term": "der Ehemann",
+     "translation": "marido"
+    },
+    {
+     "term": "wünschen",
+     "translation": "desejar"
+    },
+    {
+     "term": "Beweis",
+     "translation": "prova"
+    },
+    {
+     "term": "Nachmittag",
+     "translation": "tarde (período)"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Professor",
+     "translation": "professor (universidade)"
+    },
+    {
+     "term": "der Ehemann",
+     "translation": "marido"
+    },
+    {
+     "term": "wünschen",
+     "translation": "desejar"
+    },
+    {
+     "term": "Beweis",
+     "translation": "prova"
+    },
+    {
+     "term": "Nachmittag",
+     "translation": "tarde (período)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w02-a13-s1",
+   "explanation": "Tiere = animais",
+   "example": {
+    "text": "Menschen sind Tiere.",
+    "translation": "Humanos são animais."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Menschen sind Tiere.",
+   "rate": 0.8,
+   "options": [
+    "A liberdade o que é?",
+    "Humanos são animais.",
+    "Estou trabalhando agora."
+   ],
+   "answer": 1,
+   "why": [
+    "“A liberdade o que é?” se diz “Was ist Freiheit?”.",
+    "",
+    "“Estou trabalhando agora.” se diz “Ich arbeite gerade.”."
+   ]
+  },
+  {
+   "id": "de-w02-a13-s2",
+   "explanation": "Freiheit = liberdade",
+   "example": {
+    "text": "Was ist Freiheit?",
+    "translation": "A liberdade o que é?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A liberdade o que é?”",
+   "tokens": [
+    "Was",
+    "ist",
+    "Freiheit"
+   ],
+   "answer": "Was ist Freiheit"
+  },
+  {
+   "id": "de-w02-a13-s3",
+   "explanation": "gerade = agora mesmo",
+   "example": {
+    "text": "Ich arbeite gerade.",
+    "translation": "Estou trabalhando agora."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich arbeite ___. (Estou trabalhando agora.)",
+   "answers": [
+    "gerade"
+   ]
+  },
+  {
+   "id": "de-w02-a13-s4",
+   "explanation": "Baby = bebê",
+   "example": {
+    "text": "Das Baby schläft.",
+    "translation": "O bebê está dormindo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das Baby schläft.",
+   "rate": 0.8,
+   "options": [
+    "Sou professor.",
+    "O bebê está dormindo.",
+    "Meu marido trabalha no hospital."
+   ],
+   "answer": 1,
+   "why": [
+    "“Sou professor.” se diz “Ich bin Professor.”.",
+    "",
+    "“Meu marido trabalha no hospital.” se diz “Mein Ehemann arbeitet im Krankenhaus.”."
+   ]
+  },
+  {
+   "id": "de-w02-a13-s5",
+   "explanation": "Professor = professor (universidade)",
+   "example": {
+    "text": "Ich bin Professor.",
+    "translation": "Sou professor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sou professor.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "Professor"
+   ],
+   "answer": "Ich bin Professor"
+  },
+  {
+   "id": "de-w02-a13-s6",
+   "explanation": "Ehemann = marido",
+   "example": {
+    "text": "Mein Ehemann arbeitet im Krankenhaus.",
+    "translation": "Meu marido trabalha no hospital."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein ___ arbeitet im Krankenhaus. (Meu marido trabalha no hospital.)",
+   "answers": [
+    "Ehemann"
+   ]
+  },
+  {
+   "id": "de-w02-a13-s7",
+   "explanation": "wünschen = desejar",
+   "example": {
+    "text": "Was wünschen Sie?",
+    "translation": "Que deseja a senhora?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Was wünschen Sie?",
+   "rate": 0.8,
+   "options": [
+    "Prove-o para mim.",
+    "Me liga amanhã de tarde.",
+    "Que deseja a senhora?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Prove-o para mim.” se diz “Beweis es mir.”.",
+    "“Me liga amanhã de tarde.” se diz “Ruf mich morgen Nachmittag an.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w02-a13-s8",
+   "explanation": "Beweis = prova",
+   "example": {
+    "text": "Beweis es mir.",
+    "translation": "Prove-o para mim."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Prove-o para mim.”",
+   "tokens": [
+    "Beweis",
+    "es",
+    "mir"
+   ],
+   "answer": "Beweis es mir"
+  },
+  {
+   "id": "de-w02-a13-s9",
+   "explanation": "Nachmittag = tarde (período)",
+   "example": {
+    "text": "Ruf mich morgen Nachmittag an.",
+    "translation": "Me liga amanhã de tarde."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ruf mich morgen ___ an. (Me liga amanhã de tarde.)",
+   "answers": [
+    "Nachmittag"
+   ]
+  },
+  {
+   "id": "de-w02-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Menschen sind Tiere.",
+   "answers": [
+    "Menschen sind Tiere."
+   ],
+   "explanation": "Humanos são animais.",
+   "lang": "de",
+   "example": {
+    "text": "Menschen sind Tiere.",
+    "translation": "Humanos são animais."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w02-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Menschen sind Tiere.\nWas ist Freiheit?\nIch arbeite gerade.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w02-a13-v1",
+   "term": "Tiere",
+   "translation": "animais",
+   "example": "Menschen sind Tiere.",
+   "exampleTranslation": "Humanos são animais."
+  },
+  {
+   "id": "de-w02-a13-v2",
+   "term": "Freiheit",
+   "translation": "liberdade",
+   "example": "Was ist Freiheit?",
+   "exampleTranslation": "A liberdade o que é?"
+  },
+  {
+   "id": "de-w02-a13-v3",
+   "term": "gerade",
+   "translation": "agora mesmo",
+   "example": "Ich arbeite gerade.",
+   "exampleTranslation": "Estou trabalhando agora."
+  },
+  {
+   "id": "de-w02-a13-v4",
+   "term": "Baby",
+   "translation": "bebê",
+   "example": "Das Baby schläft.",
+   "exampleTranslation": "O bebê está dormindo."
+  },
+  {
+   "id": "de-w02-a13-v5",
+   "term": "Professor",
+   "translation": "professor (universidade)",
+   "example": "Ich bin Professor.",
+   "exampleTranslation": "Sou professor."
+  },
+  {
+   "id": "de-w02-a13-v6",
+   "term": "der Ehemann",
+   "translation": "marido",
+   "example": "Mein Ehemann arbeitet im Krankenhaus.",
+   "exampleTranslation": "Meu marido trabalha no hospital."
+  },
+  {
+   "id": "de-w02-a13-v7",
+   "term": "wünschen",
+   "translation": "desejar",
+   "example": "Was wünschen Sie?",
+   "exampleTranslation": "Que deseja a senhora?"
+  },
+  {
+   "id": "de-w02-a13-v8",
+   "term": "Beweis",
+   "translation": "prova",
+   "example": "Beweis es mir.",
+   "exampleTranslation": "Prove-o para mim."
+  },
+  {
+   "id": "de-w02-a13-v9",
+   "term": "Nachmittag",
+   "translation": "tarde (período)",
+   "example": "Ruf mich morgen Nachmittag an.",
+   "exampleTranslation": "Me liga amanhã de tarde."
+  }
+ ],
+ "sources": [
+  "10357203",
+  "9849987",
+  "9735239",
+  "626191",
+  "897646",
+  "1104131",
+  "1743344",
+  "3949660"
+ ]
+}

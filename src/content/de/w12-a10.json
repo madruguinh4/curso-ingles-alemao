@@ -1,0 +1,368 @@
+{
+ "id": "de-w12-a10",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Mais palavras, frases reais 4",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "das Amt",
+     "translation": "repartição pública"
+    },
+    {
+     "term": "der Krankenwagen",
+     "translation": "ambulância"
+    },
+    {
+     "term": "der Notfall",
+     "translation": "emergência"
+    },
+    {
+     "term": "der Dieb",
+     "translation": "ladrão"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Amt",
+     "translation": "repartição pública"
+    },
+    {
+     "term": "der Krankenwagen",
+     "translation": "ambulância"
+    },
+    {
+     "term": "der Notfall",
+     "translation": "emergência"
+    },
+    {
+     "term": "der Dieb",
+     "translation": "ladrão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "das Gesetz",
+     "translation": "lei"
+    },
+    {
+     "term": "das Gericht",
+     "translation": "tribunal, prato (comida)"
+    },
+    {
+     "term": "die Regierung",
+     "translation": "governo"
+    },
+    {
+     "term": "verändern",
+     "translation": "mudar, transformar"
+    },
+    {
+     "term": "die Umwelt",
+     "translation": "meio ambiente"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Gesetz",
+     "translation": "lei"
+    },
+    {
+     "term": "das Gericht",
+     "translation": "tribunal, prato (comida)"
+    },
+    {
+     "term": "die Regierung",
+     "translation": "governo"
+    },
+    {
+     "term": "verändern",
+     "translation": "mudar, transformar"
+    },
+    {
+     "term": "die Umwelt",
+     "translation": "meio ambiente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w12-a10-s1",
+   "explanation": "Amt = repartição pública",
+   "example": {
+    "text": "Das Amt öffnet um acht.",
+    "translation": "A repartição abre às oito."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das Amt öffnet um acht.",
+   "rate": 0.95,
+   "options": [
+    "Precisamos de uma ambulância!",
+    "É uma emergência!",
+    "A repartição abre às oito."
+   ],
+   "answer": 2,
+   "why": [
+    "“Precisamos de uma ambulância!” se diz “Wir brauchen einen Krankenwagen!”.",
+    "“É uma emergência!” se diz “Das ist ein Notfall!”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w12-a10-s2",
+   "explanation": "Krankenwagen = ambulância",
+   "example": {
+    "text": "Wir brauchen einen Krankenwagen!",
+    "translation": "Precisamos de uma ambulância!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Precisamos de uma ambulância!”",
+   "tokens": [
+    "Wir",
+    "brauchen",
+    "einen",
+    "Krankenwagen"
+   ],
+   "answer": "Wir brauchen einen Krankenwagen"
+  },
+  {
+   "id": "de-w12-a10-s3",
+   "explanation": "Notfall = emergência",
+   "example": {
+    "text": "Das ist ein Notfall!",
+    "translation": "É uma emergência!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist ein ___! (É uma emergência!)",
+   "answers": [
+    "Notfall"
+   ]
+  },
+  {
+   "id": "de-w12-a10-s4",
+   "explanation": "Dieb = ladrão",
+   "example": {
+    "text": "Der Dieb hat mein Fahrrad.",
+    "translation": "O ladrão está com a minha bicicleta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Dieb hat mein Fahrrad.",
+   "rate": 0.95,
+   "options": [
+    "A lei é nova.",
+    "O prato é muito gostoso.",
+    "O ladrão está com a minha bicicleta."
+   ],
+   "answer": 2,
+   "why": [
+    "“A lei é nova.” se diz “Das Gesetz ist neu.”.",
+    "“O prato é muito gostoso.” se diz “Das Gericht ist sehr lecker.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w12-a10-s5",
+   "explanation": "Gesetz = lei",
+   "example": {
+    "text": "Das Gesetz ist neu.",
+    "translation": "A lei é nova."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A lei é nova.”",
+   "tokens": [
+    "Das",
+    "Gesetz",
+    "ist",
+    "neu"
+   ],
+   "answer": "Das Gesetz ist neu"
+  },
+  {
+   "id": "de-w12-a10-s6",
+   "explanation": "Gericht = tribunal, prato (comida)",
+   "example": {
+    "text": "Das Gericht ist sehr lecker.",
+    "translation": "O prato é muito gostoso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist sehr lecker. (O prato é muito gostoso.)",
+   "answers": [
+    "Gericht"
+   ]
+  },
+  {
+   "id": "de-w12-a10-s7",
+   "explanation": "Regierung = governo",
+   "example": {
+    "text": "Die Regierung ist neu.",
+    "translation": "O governo é novo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Regierung ist neu.",
+   "rate": 0.95,
+   "options": [
+    "Você pode mudar o mundo.",
+    "O meio ambiente é importante para nós.",
+    "O governo é novo."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você pode mudar o mundo.” se diz “Du kannst die Welt verändern.”.",
+    "“O meio ambiente é importante para nós.” se diz “Die Umwelt ist uns wichtig.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w12-a10-s8",
+   "explanation": "verändern = mudar, transformar",
+   "example": {
+    "text": "Du kannst die Welt verändern.",
+    "translation": "Você pode mudar o mundo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode mudar o mundo.”",
+   "tokens": [
+    "Du",
+    "kannst",
+    "die",
+    "Welt",
+    "verändern"
+   ],
+   "answer": "Du kannst die Welt verändern"
+  },
+  {
+   "id": "de-w12-a10-s9",
+   "explanation": "Umwelt = meio ambiente",
+   "example": {
+    "text": "Die Umwelt ist uns wichtig.",
+    "translation": "O meio ambiente é importante para nós."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist uns wichtig. (O meio ambiente é importante para nós.)",
+   "answers": [
+    "Umwelt"
+   ]
+  },
+  {
+   "id": "de-w12-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Das Amt öffnet um acht.",
+   "answers": [
+    "Das Amt öffnet um acht."
+   ],
+   "explanation": "A repartição abre às oito.",
+   "lang": "de",
+   "example": {
+    "text": "Das Amt öffnet um acht.",
+    "translation": "A repartição abre às oito."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w12-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Das Amt öffnet um acht.\nWir brauchen einen Krankenwagen!\nDas ist ein Notfall!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w12-a10-v1",
+   "term": "das Amt",
+   "translation": "repartição pública",
+   "example": "Das Amt öffnet um acht.",
+   "exampleTranslation": "A repartição abre às oito."
+  },
+  {
+   "id": "de-w12-a10-v2",
+   "term": "der Krankenwagen",
+   "translation": "ambulância",
+   "example": "Wir brauchen einen Krankenwagen!",
+   "exampleTranslation": "Precisamos de uma ambulância!"
+  },
+  {
+   "id": "de-w12-a10-v3",
+   "term": "der Notfall",
+   "translation": "emergência",
+   "example": "Das ist ein Notfall!",
+   "exampleTranslation": "É uma emergência!"
+  },
+  {
+   "id": "de-w12-a10-v4",
+   "term": "der Dieb",
+   "translation": "ladrão",
+   "example": "Der Dieb hat mein Fahrrad.",
+   "exampleTranslation": "O ladrão está com a minha bicicleta."
+  },
+  {
+   "id": "de-w12-a10-v5",
+   "term": "das Gesetz",
+   "translation": "lei",
+   "example": "Das Gesetz ist neu.",
+   "exampleTranslation": "A lei é nova."
+  },
+  {
+   "id": "de-w12-a10-v6",
+   "term": "das Gericht",
+   "translation": "tribunal, prato (comida)",
+   "example": "Das Gericht ist sehr lecker.",
+   "exampleTranslation": "O prato é muito gostoso."
+  },
+  {
+   "id": "de-w12-a10-v7",
+   "term": "die Regierung",
+   "translation": "governo",
+   "example": "Die Regierung ist neu.",
+   "exampleTranslation": "O governo é novo."
+  },
+  {
+   "id": "de-w12-a10-v8",
+   "term": "verändern",
+   "translation": "mudar, transformar",
+   "example": "Du kannst die Welt verändern.",
+   "exampleTranslation": "Você pode mudar o mundo."
+  },
+  {
+   "id": "de-w12-a10-v9",
+   "term": "die Umwelt",
+   "translation": "meio ambiente",
+   "example": "Die Umwelt ist uns wichtig.",
+   "exampleTranslation": "O meio ambiente é importante para nós."
+  }
+ ],
+ "sources": []
+}

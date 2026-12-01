@@ -1,0 +1,381 @@
+{
+ "id": "en-w11-a14",
+ "weekId": "en-w11",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "tongue",
+     "translation": "língua (boca)"
+    },
+    {
+     "term": "chest",
+     "translation": "peito"
+    },
+    {
+     "term": "skin",
+     "translation": "pele"
+    },
+    {
+     "term": "belly",
+     "translation": "barriga"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "tongue",
+     "translation": "língua (boca)"
+    },
+    {
+     "term": "chest",
+     "translation": "peito"
+    },
+    {
+     "term": "skin",
+     "translation": "pele"
+    },
+    {
+     "term": "belly",
+     "translation": "barriga"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "finger",
+     "translation": "dedo"
+    },
+    {
+     "term": "cough",
+     "translation": "tosse"
+    },
+    {
+     "term": "flu",
+     "translation": "gripe"
+    },
+    {
+     "term": "ambulance",
+     "translation": "ambulância"
+    },
+    {
+     "term": "dentist",
+     "translation": "dentista"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "finger",
+     "translation": "dedo"
+    },
+    {
+     "term": "cough",
+     "translation": "tosse"
+    },
+    {
+     "term": "flu",
+     "translation": "gripe"
+    },
+    {
+     "term": "ambulance",
+     "translation": "ambulância"
+    },
+    {
+     "term": "dentist",
+     "translation": "dentista"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w11-a14-s1",
+   "explanation": "tongue = língua (boca)",
+   "example": {
+    "text": "What is your mother tongue?",
+    "translation": "Qual é a sua língua nativa?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What is your mother tongue?",
+   "rate": 0.95,
+   "options": [
+    "Estou com dor no peito.",
+    "Não como pele de galinha.",
+    "Qual é a sua língua nativa?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Estou com dor no peito.” se diz “I have a pain in my chest.”.",
+    "“Não como pele de galinha.” se diz “I don't eat chicken skin.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w11-a14-s2",
+   "explanation": "chest = peito",
+   "example": {
+    "text": "I have a pain in my chest.",
+    "translation": "Estou com dor no peito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou com dor no peito.”",
+   "tokens": [
+    "I",
+    "have",
+    "a",
+    "pain",
+    "in",
+    "my",
+    "chest"
+   ],
+   "answer": "I have a pain in my chest"
+  },
+  {
+   "id": "en-w11-a14-s3",
+   "explanation": "skin = pele",
+   "example": {
+    "text": "I don't eat chicken skin.",
+    "translation": "Não como pele de galinha."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't eat chicken ___. (Não como pele de galinha.)",
+   "answers": [
+    "skin"
+   ]
+  },
+  {
+   "id": "en-w11-a14-s4",
+   "explanation": "belly = barriga",
+   "example": {
+    "text": "Where does your belly hurt the most?",
+    "translation": "Onde a barriga mais dói?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Where does your belly hurt the most?",
+   "rate": 0.95,
+   "options": [
+    "Onde a barriga mais dói?",
+    "Foi meu dedo.",
+    "Estou com uma tosse seca."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Foi meu dedo.” se diz “That was my finger.”.",
+    "“Estou com uma tosse seca.” se diz “I have a dry cough.”."
+   ]
+  },
+  {
+   "id": "en-w11-a14-s5",
+   "explanation": "finger = dedo",
+   "example": {
+    "text": "That was my finger.",
+    "translation": "Foi meu dedo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Foi meu dedo.”",
+   "tokens": [
+    "That",
+    "was",
+    "my",
+    "finger"
+   ],
+   "answer": "That was my finger"
+  },
+  {
+   "id": "en-w11-a14-s6",
+   "explanation": "cough = tosse",
+   "example": {
+    "text": "I have a dry cough.",
+    "translation": "Estou com uma tosse seca."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have a dry ___. (Estou com uma tosse seca.)",
+   "answers": [
+    "cough"
+   ]
+  },
+  {
+   "id": "en-w11-a14-s7",
+   "explanation": "flu = gripe",
+   "example": {
+    "text": "He's in bed with the flu.",
+    "translation": "Ele está na cama com gripe."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "He's in bed with the flu.",
+   "rate": 0.95,
+   "options": [
+    "Ele está na cama com gripe.",
+    "Precisa de uma ambulância?",
+    "Ele foi ao dentista."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Precisa de uma ambulância?” se diz “Do you need an ambulance?”.",
+    "“Ele foi ao dentista.” se diz “He went to the dentist.”."
+   ]
+  },
+  {
+   "id": "en-w11-a14-s8",
+   "explanation": "ambulance = ambulância",
+   "example": {
+    "text": "Do you need an ambulance?",
+    "translation": "Precisa de uma ambulância?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Precisa de uma ambulância?”",
+   "tokens": [
+    "Do",
+    "you",
+    "need",
+    "an",
+    "ambulance"
+   ],
+   "answer": "Do you need an ambulance"
+  },
+  {
+   "id": "en-w11-a14-s9",
+   "explanation": "dentist = dentista",
+   "example": {
+    "text": "He went to the dentist.",
+    "translation": "Ele foi ao dentista."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He went to the ___. (Ele foi ao dentista.)",
+   "answers": [
+    "dentist"
+   ]
+  },
+  {
+   "id": "en-w11-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "What is your mother tongue?",
+   "answers": [
+    "What is your mother tongue?"
+   ],
+   "explanation": "Qual é a sua língua nativa?",
+   "lang": "en",
+   "example": {
+    "text": "What is your mother tongue?",
+    "translation": "Qual é a sua língua nativa?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w11-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "What is your mother tongue?\nI have a pain in my chest.\nI don't eat chicken skin.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w11-a14-v1",
+   "term": "tongue",
+   "translation": "língua (boca)",
+   "example": "What is your mother tongue?",
+   "exampleTranslation": "Qual é a sua língua nativa?"
+  },
+  {
+   "id": "en-w11-a14-v2",
+   "term": "chest",
+   "translation": "peito",
+   "example": "I have a pain in my chest.",
+   "exampleTranslation": "Estou com dor no peito."
+  },
+  {
+   "id": "en-w11-a14-v3",
+   "term": "skin",
+   "translation": "pele",
+   "example": "I don't eat chicken skin.",
+   "exampleTranslation": "Não como pele de galinha."
+  },
+  {
+   "id": "en-w11-a14-v4",
+   "term": "belly",
+   "translation": "barriga",
+   "example": "Where does your belly hurt the most?",
+   "exampleTranslation": "Onde a barriga mais dói?"
+  },
+  {
+   "id": "en-w11-a14-v5",
+   "term": "finger",
+   "translation": "dedo",
+   "example": "That was my finger.",
+   "exampleTranslation": "Foi meu dedo."
+  },
+  {
+   "id": "en-w11-a14-v6",
+   "term": "cough",
+   "translation": "tosse",
+   "example": "I have a dry cough.",
+   "exampleTranslation": "Estou com uma tosse seca."
+  },
+  {
+   "id": "en-w11-a14-v7",
+   "term": "flu",
+   "translation": "gripe",
+   "example": "He's in bed with the flu.",
+   "exampleTranslation": "Ele está na cama com gripe."
+  },
+  {
+   "id": "en-w11-a14-v8",
+   "term": "ambulance",
+   "translation": "ambulância",
+   "example": "Do you need an ambulance?",
+   "exampleTranslation": "Precisa de uma ambulância?"
+  },
+  {
+   "id": "en-w11-a14-v9",
+   "term": "dentist",
+   "translation": "dentista",
+   "example": "He went to the dentist.",
+   "exampleTranslation": "Ele foi ao dentista."
+  }
+ ],
+ "sources": [
+  "70402",
+  "436637",
+  "953420",
+  "3467353",
+  "1836278",
+  "63522",
+  "304680",
+  "19591",
+  "298299"
+ ]
+}

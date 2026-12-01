@@ -1,0 +1,376 @@
+{
+ "id": "de-w02-a12",
+ "weekId": "de-w02",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "lebe",
+     "translation": "(eu) vivo"
+    },
+    {
+     "term": "interessant",
+     "translation": "interessante"
+    },
+    {
+     "term": "London",
+     "translation": "Londres"
+    },
+    {
+     "term": "Freude",
+     "translation": "alegria"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "lebe",
+     "translation": "(eu) vivo"
+    },
+    {
+     "term": "interessant",
+     "translation": "interessante"
+    },
+    {
+     "term": "London",
+     "translation": "Londres"
+    },
+    {
+     "term": "Freude",
+     "translation": "alegria"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "verzeihen",
+     "translation": "perdoar"
+    },
+    {
+     "term": "zufrieden",
+     "translation": "satisfeito"
+    },
+    {
+     "term": "nachts",
+     "translation": "de noite"
+    },
+    {
+     "term": "Träume",
+     "translation": "sonhos"
+    },
+    {
+     "term": "schläft",
+     "translation": "(ele) dorme"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "verzeihen",
+     "translation": "perdoar"
+    },
+    {
+     "term": "zufrieden",
+     "translation": "satisfeito"
+    },
+    {
+     "term": "nachts",
+     "translation": "de noite"
+    },
+    {
+     "term": "Träume",
+     "translation": "sonhos"
+    },
+    {
+     "term": "schläft",
+     "translation": "(ele) dorme"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w02-a12-s1",
+   "explanation": "lebe = (eu) vivo",
+   "example": {
+    "text": "Ich lebe es.",
+    "translation": "Eu vivo isso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich lebe es.",
+   "rate": 0.8,
+   "options": [
+    "Eu vivo isso.",
+    "A vida é interessante.",
+    "Estou em Londres."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A vida é interessante.” se diz “Das Leben ist interessant.”.",
+    "“Estou em Londres.” se diz “Ich bin in London.”."
+   ]
+  },
+  {
+   "id": "de-w02-a12-s2",
+   "explanation": "interessant = interessante",
+   "example": {
+    "text": "Das Leben ist interessant.",
+    "translation": "A vida é interessante."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A vida é interessante.”",
+   "tokens": [
+    "Das",
+    "Leben",
+    "ist",
+    "interessant"
+   ],
+   "answer": "Das Leben ist interessant"
+  },
+  {
+   "id": "de-w02-a12-s3",
+   "explanation": "London = Londres",
+   "example": {
+    "text": "Ich bin in London.",
+    "translation": "Estou em Londres."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich bin in ___. (Estou em Londres.)",
+   "answers": [
+    "London"
+   ]
+  },
+  {
+   "id": "de-w02-a12-s4",
+   "explanation": "Freude = alegria",
+   "example": {
+    "text": "Was ist Freude?",
+    "translation": "O que é alegria?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Was ist Freude?",
+   "rate": 0.8,
+   "options": [
+    "O que é alegria?",
+    "Você pode me perdoar?",
+    "Estou satisfeito."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você pode me perdoar?” se diz “Kannst du mir verzeihen?”.",
+    "“Estou satisfeito.” se diz “Ich bin zufrieden.”."
+   ]
+  },
+  {
+   "id": "de-w02-a12-s5",
+   "explanation": "verzeihen = perdoar",
+   "example": {
+    "text": "Kannst du mir verzeihen?",
+    "translation": "Você pode me perdoar?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode me perdoar?”",
+   "tokens": [
+    "Kannst",
+    "du",
+    "mir",
+    "verzeihen"
+   ],
+   "answer": "Kannst du mir verzeihen"
+  },
+  {
+   "id": "de-w02-a12-s6",
+   "explanation": "zufrieden = satisfeito",
+   "example": {
+    "text": "Ich bin zufrieden.",
+    "translation": "Estou satisfeito."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich bin ___. (Estou satisfeito.)",
+   "answers": [
+    "zufrieden"
+   ]
+  },
+  {
+   "id": "de-w02-a12-s7",
+   "explanation": "nachts = de noite",
+   "example": {
+    "text": "Ich arbeite nachts.",
+    "translation": "Trabalho de noite."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich arbeite nachts.",
+   "rate": 0.8,
+   "options": [
+    "Trabalho de noite.",
+    "Viva seus sonhos!",
+    "Ele gosta de dormir."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Viva seus sonhos!” se diz “Lebe deine Träume!”.",
+    "“Ele gosta de dormir.” se diz “Er schläft gerne.”."
+   ]
+  },
+  {
+   "id": "de-w02-a12-s8",
+   "explanation": "Träume = sonhos",
+   "example": {
+    "text": "Lebe deine Träume!",
+    "translation": "Viva seus sonhos!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Viva seus sonhos!”",
+   "tokens": [
+    "Lebe",
+    "deine",
+    "Träume"
+   ],
+   "answer": "Lebe deine Träume"
+  },
+  {
+   "id": "de-w02-a12-s9",
+   "explanation": "schläft = (ele) dorme",
+   "example": {
+    "text": "Er schläft gerne.",
+    "translation": "Ele gosta de dormir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er ___ gerne. (Ele gosta de dormir.)",
+   "answers": [
+    "schläft"
+   ]
+  },
+  {
+   "id": "de-w02-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich lebe es.",
+   "answers": [
+    "Ich lebe es."
+   ],
+   "explanation": "Eu vivo isso.",
+   "lang": "de",
+   "example": {
+    "text": "Ich lebe es.",
+    "translation": "Eu vivo isso."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w02-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich lebe es.\nDas Leben ist interessant.\nIch bin in London.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w02-a12-v1",
+   "term": "lebe",
+   "translation": "(eu) vivo",
+   "example": "Ich lebe es.",
+   "exampleTranslation": "Eu vivo isso."
+  },
+  {
+   "id": "de-w02-a12-v2",
+   "term": "interessant",
+   "translation": "interessante",
+   "example": "Das Leben ist interessant.",
+   "exampleTranslation": "A vida é interessante."
+  },
+  {
+   "id": "de-w02-a12-v3",
+   "term": "London",
+   "translation": "Londres",
+   "example": "Ich bin in London.",
+   "exampleTranslation": "Estou em Londres."
+  },
+  {
+   "id": "de-w02-a12-v4",
+   "term": "Freude",
+   "translation": "alegria",
+   "example": "Was ist Freude?",
+   "exampleTranslation": "O que é alegria?"
+  },
+  {
+   "id": "de-w02-a12-v5",
+   "term": "verzeihen",
+   "translation": "perdoar",
+   "example": "Kannst du mir verzeihen?",
+   "exampleTranslation": "Você pode me perdoar?"
+  },
+  {
+   "id": "de-w02-a12-v6",
+   "term": "zufrieden",
+   "translation": "satisfeito",
+   "example": "Ich bin zufrieden.",
+   "exampleTranslation": "Estou satisfeito."
+  },
+  {
+   "id": "de-w02-a12-v7",
+   "term": "nachts",
+   "translation": "de noite",
+   "example": "Ich arbeite nachts.",
+   "exampleTranslation": "Trabalho de noite."
+  },
+  {
+   "id": "de-w02-a12-v8",
+   "term": "Träume",
+   "translation": "sonhos",
+   "example": "Lebe deine Träume!",
+   "exampleTranslation": "Viva seus sonhos!"
+  },
+  {
+   "id": "de-w02-a12-v9",
+   "term": "schläft",
+   "translation": "(ele) dorme",
+   "example": "Er schläft gerne.",
+   "exampleTranslation": "Ele gosta de dormir."
+  }
+ ],
+ "sources": [
+  "1527659",
+  "1045513",
+  "632958",
+  "10364108",
+  "737330",
+  "924669",
+  "1341582",
+  "677987",
+  "1678703"
+ ]
+}

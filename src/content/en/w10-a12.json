@@ -1,0 +1,381 @@
+{
+ "id": "en-w10-a12",
+ "weekId": "en-w10",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "illegal",
+     "translation": "ilegal"
+    },
+    {
+     "term": "fork",
+     "translation": "garfo"
+    },
+    {
+     "term": "chart",
+     "translation": "gráfico"
+    },
+    {
+     "term": "North",
+     "translation": "norte"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "illegal",
+     "translation": "ilegal"
+    },
+    {
+     "term": "fork",
+     "translation": "garfo"
+    },
+    {
+     "term": "chart",
+     "translation": "gráfico"
+    },
+    {
+     "term": "North",
+     "translation": "norte"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "space",
+     "translation": "espaço"
+    },
+    {
+     "term": "search",
+     "translation": "procurar"
+    },
+    {
+     "term": "shout",
+     "translation": "gritar"
+    },
+    {
+     "term": "position",
+     "translation": "posição"
+    },
+    {
+     "term": "direction",
+     "translation": "direção"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "space",
+     "translation": "espaço"
+    },
+    {
+     "term": "search",
+     "translation": "procurar"
+    },
+    {
+     "term": "shout",
+     "translation": "gritar"
+    },
+    {
+     "term": "position",
+     "translation": "posição"
+    },
+    {
+     "term": "direction",
+     "translation": "direção"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w10-a12-s1",
+   "explanation": "illegal = ilegal",
+   "example": {
+    "text": "What you did is illegal.",
+    "translation": "O que você fez é ilegal."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What you did is illegal.",
+   "rate": 0.95,
+   "options": [
+    "Um garfo está faltando.",
+    "O que você fez é ilegal.",
+    "Não entendo este esquema."
+   ],
+   "answer": 1,
+   "why": [
+    "“Um garfo está faltando.” se diz “There is a fork missing.”.",
+    "",
+    "“Não entendo este esquema.” se diz “I don't understand this chart.”."
+   ]
+  },
+  {
+   "id": "en-w10-a12-s2",
+   "explanation": "fork = garfo",
+   "example": {
+    "text": "There is a fork missing.",
+    "translation": "Um garfo está faltando."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Um garfo está faltando.”",
+   "tokens": [
+    "There",
+    "is",
+    "a",
+    "fork",
+    "missing"
+   ],
+   "answer": "There is a fork missing"
+  },
+  {
+   "id": "en-w10-a12-s3",
+   "explanation": "chart = gráfico",
+   "example": {
+    "text": "I don't understand this chart.",
+    "translation": "Não entendo este esquema."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't understand this ___. (Não entendo este esquema.)",
+   "answers": [
+    "chart"
+   ]
+  },
+  {
+   "id": "en-w10-a12-s4",
+   "explanation": "North = norte",
+   "example": {
+    "text": "The next three trains go to the North.",
+    "translation": "Os próximos três trens vão para o Norte."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "The next three trains go to the North.",
+   "rate": 0.95,
+   "options": [
+    "Não há ar no Espaço.",
+    "Os próximos três trens vão para o Norte.",
+    "Nós fomos em busca de um apartamento."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não há ar no Espaço.” se diz “There is no air in space.”.",
+    "",
+    "“Nós fomos em busca de um apartamento.” se diz “We went in search of an apartment.”."
+   ]
+  },
+  {
+   "id": "en-w10-a12-s5",
+   "explanation": "space = espaço",
+   "example": {
+    "text": "There is no air in space.",
+    "translation": "Não há ar no Espaço."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não há ar no Espaço.”",
+   "tokens": [
+    "There",
+    "is",
+    "no",
+    "air",
+    "in",
+    "space"
+   ],
+   "answer": "There is no air in space"
+  },
+  {
+   "id": "en-w10-a12-s6",
+   "explanation": "search = procurar",
+   "example": {
+    "text": "We went in search of an apartment.",
+    "translation": "Nós fomos em busca de um apartamento."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We went in ___ of an apartment. (Nós fomos em busca de um apartamento.)",
+   "answers": [
+    "search"
+   ]
+  },
+  {
+   "id": "en-w10-a12-s7",
+   "explanation": "shout = gritar",
+   "example": {
+    "text": "Don't shout at me.",
+    "translation": "Não grite comigo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Don't shout at me.",
+   "rate": 0.95,
+   "options": [
+    "Que cargo você ocupa?",
+    "Você não tem senso de direção.",
+    "Não grite comigo."
+   ],
+   "answer": 2,
+   "why": [
+    "“Que cargo você ocupa?” se diz “What position do you hold?”.",
+    "“Você não tem senso de direção.” se diz “You have no sense of direction.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w10-a12-s8",
+   "explanation": "position = posição",
+   "example": {
+    "text": "What position do you hold?",
+    "translation": "Que cargo você ocupa?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Que cargo você ocupa?”",
+   "tokens": [
+    "What",
+    "position",
+    "do",
+    "you",
+    "hold"
+   ],
+   "answer": "What position do you hold"
+  },
+  {
+   "id": "en-w10-a12-s9",
+   "explanation": "direction = direção",
+   "example": {
+    "text": "You have no sense of direction.",
+    "translation": "Você não tem senso de direção."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You have no sense of ___. (Você não tem senso de direção.)",
+   "answers": [
+    "direction"
+   ]
+  },
+  {
+   "id": "en-w10-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "What you did is illegal.",
+   "answers": [
+    "What you did is illegal."
+   ],
+   "explanation": "O que você fez é ilegal.",
+   "lang": "en",
+   "example": {
+    "text": "What you did is illegal.",
+    "translation": "O que você fez é ilegal."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w10-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "What you did is illegal.\nThere is a fork missing.\nI don't understand this chart.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w10-a12-v1",
+   "term": "illegal",
+   "translation": "ilegal",
+   "example": "What you did is illegal.",
+   "exampleTranslation": "O que você fez é ilegal."
+  },
+  {
+   "id": "en-w10-a12-v2",
+   "term": "fork",
+   "translation": "garfo",
+   "example": "There is a fork missing.",
+   "exampleTranslation": "Um garfo está faltando."
+  },
+  {
+   "id": "en-w10-a12-v3",
+   "term": "chart",
+   "translation": "gráfico",
+   "example": "I don't understand this chart.",
+   "exampleTranslation": "Não entendo este esquema."
+  },
+  {
+   "id": "en-w10-a12-v4",
+   "term": "North",
+   "translation": "norte",
+   "example": "The next three trains go to the North.",
+   "exampleTranslation": "Os próximos três trens vão para o Norte."
+  },
+  {
+   "id": "en-w10-a12-v5",
+   "term": "space",
+   "translation": "espaço",
+   "example": "There is no air in space.",
+   "exampleTranslation": "Não há ar no Espaço."
+  },
+  {
+   "id": "en-w10-a12-v6",
+   "term": "search",
+   "translation": "procurar",
+   "example": "We went in search of an apartment.",
+   "exampleTranslation": "Nós fomos em busca de um apartamento."
+  },
+  {
+   "id": "en-w10-a12-v7",
+   "term": "shout",
+   "translation": "gritar",
+   "example": "Don't shout at me.",
+   "exampleTranslation": "Não grite comigo."
+  },
+  {
+   "id": "en-w10-a12-v8",
+   "term": "position",
+   "translation": "posição",
+   "example": "What position do you hold?",
+   "exampleTranslation": "Que cargo você ocupa?"
+  },
+  {
+   "id": "en-w10-a12-v9",
+   "term": "direction",
+   "translation": "direção",
+   "example": "You have no sense of direction.",
+   "exampleTranslation": "Você não tem senso de direção."
+  }
+ ],
+ "sources": [
+  "8269211",
+  "34390",
+  "1671720",
+  "10772301",
+  "27030",
+  "247870",
+  "2271335",
+  "17075",
+  "8390"
+ ]
+}

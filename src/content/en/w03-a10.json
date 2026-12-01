@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "business",
-     "translation": "negócio"
+     "term": "map",
+     "translation": "mapa"
     },
     {
-     "term": "special",
-     "translation": "especial"
+     "term": "machine",
+     "translation": "máquina"
     },
     {
-     "term": "boring",
-     "translation": "chato"
+     "term": "sun",
+     "translation": "sol"
     },
     {
-     "term": "band",
-     "translation": "banda"
-    },
-    {
-     "term": "imagine",
-     "translation": "imaginar"
+     "term": "carefully",
+     "translation": "com cuidado"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "business",
-     "translation": "negócio"
+     "term": "map",
+     "translation": "mapa"
     },
     {
-     "term": "special",
-     "translation": "especial"
+     "term": "machine",
+     "translation": "máquina"
     },
     {
-     "term": "boring",
-     "translation": "chato"
+     "term": "sun",
+     "translation": "sol"
     },
     {
-     "term": "band",
-     "translation": "banda"
-    },
-    {
-     "term": "imagine",
-     "translation": "imaginar"
+     "term": "carefully",
+     "translation": "com cuidado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "pencil",
-     "translation": "lápis"
+     "term": "glass",
+     "translation": "vidro, copo"
     },
     {
-     "term": "hold",
-     "translation": "segurar"
+     "term": "mouse",
+     "translation": "rato"
     },
     {
-     "term": "pretty",
-     "translation": "bonito"
+     "term": "box",
+     "translation": "caixa"
     },
     {
-     "term": "movie",
-     "translation": "filme"
+     "term": "skirt",
+     "translation": "saia"
     },
     {
-     "term": "arm",
-     "translation": "braço"
+     "term": "subway",
+     "translation": "metrô"
     }
    ]
   },
@@ -91,232 +83,210 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "pencil",
-     "translation": "lápis"
+     "term": "glass",
+     "translation": "vidro, copo"
     },
     {
-     "term": "hold",
-     "translation": "segurar"
+     "term": "mouse",
+     "translation": "rato"
     },
     {
-     "term": "pretty",
-     "translation": "bonito"
+     "term": "box",
+     "translation": "caixa"
     },
     {
-     "term": "movie",
-     "translation": "filme"
+     "term": "skirt",
+     "translation": "saia"
     },
     {
-     "term": "arm",
-     "translation": "braço"
+     "term": "subway",
+     "translation": "metrô"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w03-a10-s1",
-   "explanation": "business = negócio",
+   "explanation": "map = mapa",
    "example": {
-    "text": "This is my business address.",
-    "translation": "Esse é o meu endereço comercial."
+    "text": "Here I have the map.",
+    "translation": "Aqui eu tenho um mapa."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is my business address.",
+   "text": "Here I have the map.",
    "rate": 0.8,
    "options": [
-    "Hoje é um dia muito especial.",
-    "Esse é o meu endereço comercial.",
-    "Não é chato; é legal."
+    "Você sabe como essa máquina funciona?",
+    "Aqui eu tenho um mapa.",
+    "Amo o sol."
    ],
    "answer": 1,
    "why": [
-    "“Hoje é um dia muito especial.” se diz “This is a very special day.”.",
+    "“Você sabe como essa máquina funciona?” se diz “Do you know how this machine works?”.",
     "",
-    "“Não é chato; é legal.” se diz “It's not boring. It's cool.”."
+    "“Amo o sol.” se diz “I love the sun.”."
    ]
   },
   {
    "id": "en-w03-a10-s2",
-   "explanation": "special = especial",
+   "explanation": "machine = máquina",
    "example": {
-    "text": "This is a very special day.",
-    "translation": "Hoje é um dia muito especial."
+    "text": "Do you know how this machine works?",
+    "translation": "Você sabe como essa máquina funciona?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Hoje é um dia muito especial.”",
+   "prompt": "Monte: “Você sabe como essa máquina funciona?”",
    "tokens": [
-    "This",
-    "is",
-    "a",
-    "very",
-    "special",
-    "day"
+    "Do",
+    "you",
+    "know",
+    "how",
+    "this",
+    "machine",
+    "works"
    ],
-   "answer": "This is a very special day"
+   "answer": "Do you know how this machine works"
   },
   {
    "id": "en-w03-a10-s3",
-   "explanation": "boring = chato",
+   "explanation": "sun = sol",
    "example": {
-    "text": "It's not boring. It's cool.",
-    "translation": "Não é chato; é legal."
+    "text": "I love the sun.",
+    "translation": "Amo o sol."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "It's not ___. It's cool. (Não é chato; é legal.)",
+   "prompt": "I love the ___. (Amo o sol.)",
    "answers": [
-    "boring"
+    "sun"
    ]
   },
   {
    "id": "en-w03-a10-s4",
-   "explanation": "band = banda",
+   "explanation": "carefully = com cuidado",
    "example": {
-    "text": "Do you have a band?",
-    "translation": "Você tem uma banda?"
+    "text": "Hold the baby very carefully.",
+    "translation": "Segure o bebê com muito cuidado."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Do you have a band?",
+   "text": "Hold the baby very carefully.",
    "rate": 0.8,
    "options": [
-    "Você pode imaginar isso?",
-    "Você tem uma banda?",
-    "Seu lápis é muito escuro."
+    "Não derrube esse copo.",
+    "Segure o bebê com muito cuidado.",
+    "Onde está o rato?"
    ],
    "answer": 1,
    "why": [
-    "“Você pode imaginar isso?” se diz “Can you imagine it?”.",
+    "“Não derrube esse copo.” se diz “Don't drop that glass.”.",
     "",
-    "“Seu lápis é muito escuro.” se diz “Your pencil is very dark.”."
+    "“Onde está o rato?” se diz “Where is the mouse?”."
    ]
   },
   {
    "id": "en-w03-a10-s5",
-   "explanation": "imagine = imaginar",
+   "explanation": "glass = vidro, copo",
    "example": {
-    "text": "Can you imagine it?",
-    "translation": "Você pode imaginar isso?"
+    "text": "Don't drop that glass.",
+    "translation": "Não derrube esse copo."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você pode imaginar isso?”",
+   "prompt": "Monte: “Não derrube esse copo.”",
    "tokens": [
-    "Can",
-    "you",
-    "imagine",
-    "it"
+    "Don't",
+    "drop",
+    "that",
+    "glass"
    ],
-   "answer": "Can you imagine it"
+   "answer": "Don't drop that glass"
   },
   {
    "id": "en-w03-a10-s6",
-   "explanation": "pencil = lápis",
+   "explanation": "mouse = rato",
    "example": {
-    "text": "Your pencil is very dark.",
-    "translation": "Seu lápis é muito escuro."
+    "text": "Where is the mouse?",
+    "translation": "Onde está o rato?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Your ___ is very dark. (Seu lápis é muito escuro.)",
+   "prompt": "Where is the ___? (Onde está o rato?)",
    "answers": [
-    "pencil"
+    "mouse"
    ]
   },
   {
    "id": "en-w03-a10-s7",
-   "explanation": "hold = segurar",
+   "explanation": "box = caixa",
    "example": {
-    "text": "Can I hold your hand?",
-    "translation": "Posso apertar sua mão?"
+    "text": "What is in this box?",
+    "translation": "O que há nesta caixa?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Can I hold your hand?",
+   "text": "What is in this box?",
    "rate": 0.8,
    "options": [
-    "Que linda é esta flor!",
-    "Você se lembra desse filme?",
-    "Posso apertar sua mão?"
+    "Essa saia não é muito curta?",
+    "Tem um mapa do metrô?",
+    "O que há nesta caixa?"
    ],
    "answer": 2,
    "why": [
-    "“Que linda é esta flor!” se diz “How pretty is this flower!”.",
-    "“Você se lembra desse filme?” se diz “Do you remember this movie?”.",
+    "“Essa saia não é muito curta?” se diz “Isn't that skirt too short?”.",
+    "“Tem um mapa do metrô?” se diz “Do you have a subway map?”.",
     ""
    ]
   },
   {
    "id": "en-w03-a10-s8",
-   "explanation": "pretty = bonito",
+   "explanation": "skirt = saia",
    "example": {
-    "text": "How pretty is this flower!",
-    "translation": "Que linda é esta flor!"
+    "text": "Isn't that skirt too short?",
+    "translation": "Essa saia não é muito curta?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Que linda é esta flor!”",
+   "prompt": "Monte: “Essa saia não é muito curta?”",
    "tokens": [
-    "How",
-    "pretty",
-    "is",
-    "this",
-    "flower"
+    "Isn't",
+    "that",
+    "skirt",
+    "too",
+    "short"
    ],
-   "answer": "How pretty is this flower"
+   "answer": "Isn't that skirt too short"
   },
   {
    "id": "en-w03-a10-s9",
-   "explanation": "movie = filme",
+   "explanation": "subway = metrô",
    "example": {
-    "text": "Do you remember this movie?",
-    "translation": "Você se lembra desse filme?"
+    "text": "Do you have a subway map?",
+    "translation": "Tem um mapa do metrô?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Do you remember this ___? (Você se lembra desse filme?)",
+   "prompt": "Do you have a ___ map? (Tem um mapa do metrô?)",
    "answers": [
-    "movie"
-   ]
-  },
-  {
-   "id": "en-w03-a10-s10",
-   "explanation": "arm = braço",
-   "example": {
-    "text": "Give me your arm.",
-    "translation": "Dê-me o seu braço."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Give me your arm.",
-   "rate": 0.8,
-   "options": [
-    "Esse é o meu endereço comercial.",
-    "Hoje é um dia muito especial.",
-    "Dê-me o seu braço."
-   ],
-   "answer": 2,
-   "why": [
-    "“Esse é o meu endereço comercial.” se diz “This is my business address.”.",
-    "“Hoje é um dia muito especial.” se diz “This is a very special day.”.",
-    ""
+    "subway"
    ]
   },
   {
    "id": "en-w03-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "This is my business address.",
+   "text": "Here I have the map.",
    "answers": [
-    "This is my business address."
+    "Here I have the map."
    ],
-   "explanation": "Esse é o meu endereço comercial.",
+   "explanation": "Aqui eu tenho um mapa.",
    "lang": "en",
    "example": {
-    "text": "This is my business address.",
-    "translation": "Esse é o meu endereço comercial."
+    "text": "Here I have the map.",
+    "translation": "Aqui eu tenho um mapa."
    }
   }
  ],
@@ -325,7 +295,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "This is my business address.\nThis is a very special day.\nIt's not boring. It's cool.",
+  "model": "Here I have the map.\nDo you know how this machine works?\nI love the sun.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +305,77 @@
  "vocabulary": [
   {
    "id": "en-w03-a10-v1",
-   "term": "business",
-   "translation": "negócio",
-   "example": "This is my business address.",
-   "exampleTranslation": "Esse é o meu endereço comercial."
+   "term": "map",
+   "translation": "mapa",
+   "example": "Here I have the map.",
+   "exampleTranslation": "Aqui eu tenho um mapa."
   },
   {
    "id": "en-w03-a10-v2",
-   "term": "special",
-   "translation": "especial",
-   "example": "This is a very special day.",
-   "exampleTranslation": "Hoje é um dia muito especial."
+   "term": "machine",
+   "translation": "máquina",
+   "example": "Do you know how this machine works?",
+   "exampleTranslation": "Você sabe como essa máquina funciona?"
   },
   {
    "id": "en-w03-a10-v3",
-   "term": "boring",
-   "translation": "chato",
-   "example": "It's not boring. It's cool.",
-   "exampleTranslation": "Não é chato; é legal."
+   "term": "sun",
+   "translation": "sol",
+   "example": "I love the sun.",
+   "exampleTranslation": "Amo o sol."
   },
   {
    "id": "en-w03-a10-v4",
-   "term": "band",
-   "translation": "banda",
-   "example": "Do you have a band?",
-   "exampleTranslation": "Você tem uma banda?"
+   "term": "carefully",
+   "translation": "com cuidado",
+   "example": "Hold the baby very carefully.",
+   "exampleTranslation": "Segure o bebê com muito cuidado."
   },
   {
    "id": "en-w03-a10-v5",
-   "term": "imagine",
-   "translation": "imaginar",
-   "example": "Can you imagine it?",
-   "exampleTranslation": "Você pode imaginar isso?"
+   "term": "glass",
+   "translation": "vidro, copo",
+   "example": "Don't drop that glass.",
+   "exampleTranslation": "Não derrube esse copo."
   },
   {
    "id": "en-w03-a10-v6",
-   "term": "pencil",
-   "translation": "lápis",
-   "example": "Your pencil is very dark.",
-   "exampleTranslation": "Seu lápis é muito escuro."
+   "term": "mouse",
+   "translation": "rato",
+   "example": "Where is the mouse?",
+   "exampleTranslation": "Onde está o rato?"
   },
   {
    "id": "en-w03-a10-v7",
-   "term": "hold",
-   "translation": "segurar",
-   "example": "Can I hold your hand?",
-   "exampleTranslation": "Posso apertar sua mão?"
+   "term": "box",
+   "translation": "caixa",
+   "example": "What is in this box?",
+   "exampleTranslation": "O que há nesta caixa?"
   },
   {
    "id": "en-w03-a10-v8",
-   "term": "pretty",
-   "translation": "bonito",
-   "example": "How pretty is this flower!",
-   "exampleTranslation": "Que linda é esta flor!"
+   "term": "skirt",
+   "translation": "saia",
+   "example": "Isn't that skirt too short?",
+   "exampleTranslation": "Essa saia não é muito curta?"
   },
   {
    "id": "en-w03-a10-v9",
-   "term": "movie",
-   "translation": "filme",
-   "example": "Do you remember this movie?",
-   "exampleTranslation": "Você se lembra desse filme?"
-  },
-  {
-   "id": "en-w03-a10-v10",
-   "term": "arm",
-   "translation": "braço",
-   "example": "Give me your arm.",
-   "exampleTranslation": "Dê-me o seu braço."
+   "term": "subway",
+   "translation": "metrô",
+   "example": "Do you have a subway map?",
+   "exampleTranslation": "Tem um mapa do metrô?"
   }
  ],
  "sources": [
-  "56209",
-  "3124781",
-  "6549812",
-  "2648152",
-  "11464692",
-  "1764757",
-  "3024531",
-  "60067",
-  "3340776",
-  "3151449"
+  "873633",
+  "2755721",
+  "567161",
+  "5109180",
+  "675419",
+  "9178536",
+  "57513",
+  "889780",
+  "277076"
  ]
 }

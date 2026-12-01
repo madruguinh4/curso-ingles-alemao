@@ -13,12 +13,20 @@
      "translation": "talvez"
     },
     {
+     "term": "einfach",
+     "translation": "simples"
+    },
+    {
+     "term": "Leben",
+     "translation": "viver"
+    },
+    {
      "term": "reden",
      "translation": "conversar"
     },
     {
-     "term": "sieht",
-     "translation": "(ele) vê"
+     "term": "Sag",
+     "translation": "diga"
     }
    ]
   },
@@ -33,12 +41,20 @@
      "translation": "talvez"
     },
     {
+     "term": "einfach",
+     "translation": "simples"
+    },
+    {
+     "term": "Leben",
+     "translation": "viver"
+    },
+    {
      "term": "reden",
      "translation": "conversar"
     },
     {
-     "term": "sieht",
-     "translation": "(ele) vê"
+     "term": "Sag",
+     "translation": "diga"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +63,24 @@
    "type": "words",
    "items": [
     {
+     "term": "gute",
+     "translation": "boa"
+    },
+    {
+     "term": "sieht",
+     "translation": "(ele) vê"
+    },
+    {
+     "term": "Mädchen",
+     "translation": "menina"
+    },
+    {
      "term": "Menschen",
      "translation": "pessoas"
     },
     {
-     "term": "essen",
-     "translation": "comer, comida"
-    },
-    {
-     "term": "brauche",
-     "translation": "(eu) preciso"
-    },
-    {
-     "term": "beide",
-     "translation": "ambos"
+     "term": "lernt",
+     "translation": "aprende"
     }
    ]
   },
@@ -71,62 +91,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "gute",
+     "translation": "boa"
+    },
+    {
+     "term": "sieht",
+     "translation": "(ele) vê"
+    },
+    {
+     "term": "Mädchen",
+     "translation": "menina"
+    },
+    {
      "term": "Menschen",
      "translation": "pessoas"
-    },
-    {
-     "term": "essen",
-     "translation": "comer, comida"
-    },
-    {
-     "term": "brauche",
-     "translation": "(eu) preciso"
-    },
-    {
-     "term": "beide",
-     "translation": "ambos"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "darüber",
-     "translation": "sobre isso"
-    },
-    {
-     "term": "eigentlich",
-     "translation": "na verdade"
-    },
-    {
-     "term": "meinst",
-     "translation": "(você) acha"
-    },
-    {
-     "term": "lernt",
-     "translation": "aprende"
-    }
-   ]
-  },
-  {
-   "id": "de-w02-a7-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "darüber",
-     "translation": "sobre isso"
-    },
-    {
-     "term": "eigentlich",
-     "translation": "na verdade"
-    },
-    {
-     "term": "meinst",
-     "translation": "(você) acha"
     },
     {
      "term": "lernt",
@@ -148,178 +126,154 @@
    "rate": 0.8,
    "options": [
     "Talvez ela venha amanhã.",
-    "Você pode falar.",
-    "Ela parece amistosa."
+    "Isso é fácil.",
+    "A vida é boa."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você pode falar.” se diz “Du kannst reden.”.",
-    "“Ela parece amistosa.” se diz “Sie sieht freundlich aus.”."
+    "“Isso é fácil.” se diz “Das ist einfach.”.",
+    "“A vida é boa.” se diz “Das Leben ist gut.”."
    ]
   },
   {
    "id": "de-w02-a7-s2",
+   "explanation": "einfach = simples",
+   "example": {
+    "text": "Das ist einfach.",
+    "translation": "Isso é fácil."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isso é fácil.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "einfach"
+   ],
+   "answer": "Das ist einfach"
+  },
+  {
+   "id": "de-w02-a7-s3",
+   "explanation": "Leben = viver",
+   "example": {
+    "text": "Das Leben ist gut.",
+    "translation": "A vida é boa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist gut. (A vida é boa.)",
+   "answers": [
+    "Leben"
+   ]
+  },
+  {
+   "id": "de-w02-a7-s4",
    "explanation": "reden = conversar",
    "example": {
     "text": "Du kannst reden.",
     "translation": "Você pode falar."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Você pode falar.”",
-   "tokens": [
-    "Du",
-    "kannst",
-    "reden"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du kannst reden.",
+   "rate": 0.8,
+   "options": [
+    "Diga-me.",
+    "Você pode falar.",
+    "Nós somos bons amigos."
    ],
-   "answer": "Du kannst reden"
+   "answer": 1,
+   "why": [
+    "“Diga-me.” se diz “Sag es mir.”.",
+    "",
+    "“Nós somos bons amigos.” se diz “Wir sind gute Freunde.”."
+   ]
   },
   {
-   "id": "de-w02-a7-s3",
+   "id": "de-w02-a7-s5",
+   "explanation": "Sag = diga",
+   "example": {
+    "text": "Sag es mir.",
+    "translation": "Diga-me."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Diga-me.”",
+   "tokens": [
+    "Sag",
+    "es",
+    "mir"
+   ],
+   "answer": "Sag es mir"
+  },
+  {
+   "id": "de-w02-a7-s6",
+   "explanation": "gute = boa",
+   "example": {
+    "text": "Wir sind gute Freunde.",
+    "translation": "Nós somos bons amigos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir sind ___ Freunde. (Nós somos bons amigos.)",
+   "answers": [
+    "gute"
+   ]
+  },
+  {
+   "id": "de-w02-a7-s7",
    "explanation": "sieht = (ele) vê",
    "example": {
     "text": "Sie sieht freundlich aus.",
     "translation": "Ela parece amistosa."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Sie ___ freundlich aus. (Ela parece amistosa.)",
-   "answers": [
-    "sieht"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie sieht freundlich aus.",
+   "rate": 0.8,
+   "options": [
+    "Eu conheço a menina.",
+    "Ela parece amistosa.",
+    "Pessoas são pessoas."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu conheço a menina.” se diz “Ich kenne das Mädchen.”.",
+    "",
+    "“Pessoas são pessoas.” se diz “Menschen sind Menschen.”."
    ]
   },
   {
-   "id": "de-w02-a7-s4",
+   "id": "de-w02-a7-s8",
+   "explanation": "Mädchen = menina",
+   "example": {
+    "text": "Ich kenne das Mädchen.",
+    "translation": "Eu conheço a menina."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu conheço a menina.”",
+   "tokens": [
+    "Ich",
+    "kenne",
+    "das",
+    "Mädchen"
+   ],
+   "answer": "Ich kenne das Mädchen"
+  },
+  {
+   "id": "de-w02-a7-s9",
    "explanation": "Menschen = pessoas",
    "example": {
     "text": "Menschen sind Menschen.",
     "translation": "Pessoas são pessoas."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Menschen sind Menschen.",
-   "rate": 0.8,
-   "options": [
-    "Onde podemos comer?",
-    "Pessoas são pessoas.",
-    "Do que eu preciso?"
-   ],
-   "answer": 1,
-   "why": [
-    "“Onde podemos comer?” se diz “Wo können wir essen?”.",
-    "",
-    "“Do que eu preciso?” se diz “Was brauche ich?”."
-   ]
-  },
-  {
-   "id": "de-w02-a7-s5",
-   "explanation": "essen = comer, comida",
-   "example": {
-    "text": "Wo können wir essen?",
-    "translation": "Onde podemos comer?"
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Onde podemos comer?”",
-   "tokens": [
-    "Wo",
-    "können",
-    "wir",
-    "essen"
-   ],
-   "answer": "Wo können wir essen"
-  },
-  {
-   "id": "de-w02-a7-s6",
-   "explanation": "brauche = (eu) preciso",
-   "example": {
-    "text": "Was brauche ich?",
-    "translation": "Do que eu preciso?"
-   },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Was ___ ich? (Do que eu preciso?)",
+   "prompt": "___ sind Menschen. (Pessoas são pessoas.)",
    "answers": [
-    "brauche"
-   ]
-  },
-  {
-   "id": "de-w02-a7-s7",
-   "explanation": "beide = ambos",
-   "example": {
-    "text": "Ich kenne sie beide.",
-    "translation": "Conheço ambos."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich kenne sie beide.",
-   "rate": 0.8,
-   "options": [
-    "Podemos falar a respeito?",
-    "Conheço ambos.",
-    "A propósito, quantos anos você tem?"
-   ],
-   "answer": 1,
-   "why": [
-    "“Podemos falar a respeito?” se diz “Können wir darüber reden?”.",
-    "",
-    "“A propósito, quantos anos você tem?” se diz “Wie alt bist du eigentlich?”."
-   ]
-  },
-  {
-   "id": "de-w02-a7-s8",
-   "explanation": "darüber = sobre isso",
-   "example": {
-    "text": "Können wir darüber reden?",
-    "translation": "Podemos falar a respeito?"
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Podemos falar a respeito?”",
-   "tokens": [
-    "Können",
-    "wir",
-    "darüber",
-    "reden"
-   ],
-   "answer": "Können wir darüber reden"
-  },
-  {
-   "id": "de-w02-a7-s9",
-   "explanation": "eigentlich = na verdade",
-   "example": {
-    "text": "Wie alt bist du eigentlich?",
-    "translation": "A propósito, quantos anos você tem?"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Wie alt bist du ___? (A propósito, quantos anos você tem?)",
-   "answers": [
-    "eigentlich"
-   ]
-  },
-  {
-   "id": "de-w02-a7-s10",
-   "explanation": "meinst = (você) acha",
-   "example": {
-    "text": "Was meinst du?",
-    "translation": "O que você quer dizer?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Was meinst du?",
-   "rate": 0.8,
-   "options": [
-    "Talvez ela venha amanhã.",
-    "Você pode falar.",
-    "O que você quer dizer?"
-   ],
-   "answer": 2,
-   "why": [
-    "“Talvez ela venha amanhã.” se diz “Sie kommt vielleicht morgen.”.",
-    "“Você pode falar.” se diz “Du kannst reden.”.",
-    ""
+    "Menschen"
    ]
   },
   {
@@ -387,7 +341,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Sie kommt vielleicht morgen.\nDu kannst reden.\nSie sieht freundlich aus.",
+  "model": "Sie kommt vielleicht morgen.\nDas ist einfach.\nDas Leben ist gut.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -404,66 +358,59 @@
   },
   {
    "id": "de-w02-a7-v2",
+   "term": "einfach",
+   "translation": "simples",
+   "example": "Das ist einfach.",
+   "exampleTranslation": "Isso é fácil."
+  },
+  {
+   "id": "de-w02-a7-v3",
+   "term": "Leben",
+   "translation": "viver",
+   "example": "Das Leben ist gut.",
+   "exampleTranslation": "A vida é boa."
+  },
+  {
+   "id": "de-w02-a7-v4",
    "term": "reden",
    "translation": "conversar",
    "example": "Du kannst reden.",
    "exampleTranslation": "Você pode falar."
   },
   {
-   "id": "de-w02-a7-v3",
+   "id": "de-w02-a7-v5",
+   "term": "Sag",
+   "translation": "diga",
+   "example": "Sag es mir.",
+   "exampleTranslation": "Diga-me."
+  },
+  {
+   "id": "de-w02-a7-v6",
+   "term": "gute",
+   "translation": "boa",
+   "example": "Wir sind gute Freunde.",
+   "exampleTranslation": "Nós somos bons amigos."
+  },
+  {
+   "id": "de-w02-a7-v7",
    "term": "sieht",
    "translation": "(ele) vê",
    "example": "Sie sieht freundlich aus.",
    "exampleTranslation": "Ela parece amistosa."
   },
   {
-   "id": "de-w02-a7-v4",
+   "id": "de-w02-a7-v8",
+   "term": "Mädchen",
+   "translation": "menina",
+   "example": "Ich kenne das Mädchen.",
+   "exampleTranslation": "Eu conheço a menina."
+  },
+  {
+   "id": "de-w02-a7-v9",
    "term": "Menschen",
    "translation": "pessoas",
    "example": "Menschen sind Menschen.",
    "exampleTranslation": "Pessoas são pessoas."
-  },
-  {
-   "id": "de-w02-a7-v5",
-   "term": "essen",
-   "translation": "comer, comida",
-   "example": "Wo können wir essen?",
-   "exampleTranslation": "Onde podemos comer?"
-  },
-  {
-   "id": "de-w02-a7-v6",
-   "term": "brauche",
-   "translation": "(eu) preciso",
-   "example": "Was brauche ich?",
-   "exampleTranslation": "Do que eu preciso?"
-  },
-  {
-   "id": "de-w02-a7-v7",
-   "term": "beide",
-   "translation": "ambos",
-   "example": "Ich kenne sie beide.",
-   "exampleTranslation": "Conheço ambos."
-  },
-  {
-   "id": "de-w02-a7-v8",
-   "term": "darüber",
-   "translation": "sobre isso",
-   "example": "Können wir darüber reden?",
-   "exampleTranslation": "Podemos falar a respeito?"
-  },
-  {
-   "id": "de-w02-a7-v9",
-   "term": "eigentlich",
-   "translation": "na verdade",
-   "example": "Wie alt bist du eigentlich?",
-   "exampleTranslation": "A propósito, quantos anos você tem?"
-  },
-  {
-   "id": "de-w02-a7-v10",
-   "term": "meinst",
-   "translation": "(você) acha",
-   "example": "Was meinst du?",
-   "exampleTranslation": "O que você quer dizer?"
   },
   {
    "id": "de-w02-a7-x1",
@@ -475,14 +422,13 @@
  ],
  "sources": [
   "511891",
+  "564337",
+  "8417827",
   "7798695",
+  "625795",
+  "501273",
   "636111",
-  "13713983",
-  "8483494",
-  "1166218",
-  "476105",
-  "2506143",
-  "561014",
-  "642273"
+  "360911",
+  "13713983"
  ]
 }

@@ -1,0 +1,378 @@
+{
+ "id": "en-w02-a11",
+ "weekId": "en-w02",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "hold",
+     "translation": "segurar"
+    },
+    {
+     "term": "movie",
+     "translation": "filme"
+    },
+    {
+     "term": "arm",
+     "translation": "braço"
+    },
+    {
+     "term": "eye",
+     "translation": "olho"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "hold",
+     "translation": "segurar"
+    },
+    {
+     "term": "movie",
+     "translation": "filme"
+    },
+    {
+     "term": "arm",
+     "translation": "braço"
+    },
+    {
+     "term": "eye",
+     "translation": "olho"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "list",
+     "translation": "lista"
+    },
+    {
+     "term": "memory",
+     "translation": "memória"
+    },
+    {
+     "term": "beef",
+     "translation": "carne bovina"
+    },
+    {
+     "term": "high",
+     "translation": "alto"
+    },
+    {
+     "term": "Spring",
+     "translation": "primavera"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "list",
+     "translation": "lista"
+    },
+    {
+     "term": "memory",
+     "translation": "memória"
+    },
+    {
+     "term": "beef",
+     "translation": "carne bovina"
+    },
+    {
+     "term": "high",
+     "translation": "alto"
+    },
+    {
+     "term": "Spring",
+     "translation": "primavera"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w02-a11-s1",
+   "explanation": "hold = segurar",
+   "example": {
+    "text": "Can I hold your hand?",
+    "translation": "Posso apertar sua mão?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Can I hold your hand?",
+   "rate": 0.8,
+   "options": [
+    "Posso apertar sua mão?",
+    "Eu adoro esse filme.",
+    "Dê-me o seu braço."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu adoro esse filme.” se diz “I love that movie.”.",
+    "“Dê-me o seu braço.” se diz “Give me your arm.”."
+   ]
+  },
+  {
+   "id": "en-w02-a11-s2",
+   "explanation": "movie = filme",
+   "example": {
+    "text": "I love that movie.",
+    "translation": "Eu adoro esse filme."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu adoro esse filme.”",
+   "tokens": [
+    "I",
+    "love",
+    "that",
+    "movie"
+   ],
+   "answer": "I love that movie"
+  },
+  {
+   "id": "en-w02-a11-s3",
+   "explanation": "arm = braço",
+   "example": {
+    "text": "Give me your arm.",
+    "translation": "Dê-me o seu braço."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Give me your ___. (Dê-me o seu braço.)",
+   "answers": [
+    "arm"
+   ]
+  },
+  {
+   "id": "en-w02-a11-s4",
+   "explanation": "eye = olho",
+   "example": {
+    "text": "I have something in my eye.",
+    "translation": "Tem alguma coisa no meu olho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have something in my eye.",
+   "rate": 0.8,
+   "options": [
+    "Tem alguma coisa no meu olho.",
+    "Você tem uma lista?",
+    "Você tem boa memória."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você tem uma lista?” se diz “Do you have a list?”.",
+    "“Você tem boa memória.” se diz “You have a good memory.”."
+   ]
+  },
+  {
+   "id": "en-w02-a11-s5",
+   "explanation": "list = lista",
+   "example": {
+    "text": "Do you have a list?",
+    "translation": "Você tem uma lista?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tem uma lista?”",
+   "tokens": [
+    "Do",
+    "you",
+    "have",
+    "a",
+    "list"
+   ],
+   "answer": "Do you have a list"
+  },
+  {
+   "id": "en-w02-a11-s6",
+   "explanation": "memory = memória",
+   "example": {
+    "text": "You have a good memory.",
+    "translation": "Você tem boa memória."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You have a good ___. (Você tem boa memória.)",
+   "answers": [
+    "memory"
+   ]
+  },
+  {
+   "id": "en-w02-a11-s7",
+   "explanation": "beef = carne bovina",
+   "example": {
+    "text": "I love beef.",
+    "translation": "Eu amo carne de boi."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I love beef.",
+   "rate": 0.8,
+   "options": [
+    "Quão alto?",
+    "Eu amo carne de boi.",
+    "A primavera é verde."
+   ],
+   "answer": 1,
+   "why": [
+    "“Quão alto?” se diz “How high is it?”.",
+    "",
+    "“A primavera é verde.” se diz “Spring is green.”."
+   ]
+  },
+  {
+   "id": "en-w02-a11-s8",
+   "explanation": "high = alto",
+   "example": {
+    "text": "How high is it?",
+    "translation": "Quão alto?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quão alto?”",
+   "tokens": [
+    "How",
+    "high",
+    "is",
+    "it"
+   ],
+   "answer": "How high is it"
+  },
+  {
+   "id": "en-w02-a11-s9",
+   "explanation": "Spring = primavera",
+   "example": {
+    "text": "Spring is green.",
+    "translation": "A primavera é verde."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ is green. (A primavera é verde.)",
+   "answers": [
+    "Spring"
+   ]
+  },
+  {
+   "id": "en-w02-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Can I hold your hand?",
+   "answers": [
+    "Can I hold your hand?"
+   ],
+   "explanation": "Posso apertar sua mão?",
+   "lang": "en",
+   "example": {
+    "text": "Can I hold your hand?",
+    "translation": "Posso apertar sua mão?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w02-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Can I hold your hand?\nI love that movie.\nGive me your arm.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w02-a11-v1",
+   "term": "hold",
+   "translation": "segurar",
+   "example": "Can I hold your hand?",
+   "exampleTranslation": "Posso apertar sua mão?"
+  },
+  {
+   "id": "en-w02-a11-v2",
+   "term": "movie",
+   "translation": "filme",
+   "example": "I love that movie.",
+   "exampleTranslation": "Eu adoro esse filme."
+  },
+  {
+   "id": "en-w02-a11-v3",
+   "term": "arm",
+   "translation": "braço",
+   "example": "Give me your arm.",
+   "exampleTranslation": "Dê-me o seu braço."
+  },
+  {
+   "id": "en-w02-a11-v4",
+   "term": "eye",
+   "translation": "olho",
+   "example": "I have something in my eye.",
+   "exampleTranslation": "Tem alguma coisa no meu olho."
+  },
+  {
+   "id": "en-w02-a11-v5",
+   "term": "list",
+   "translation": "lista",
+   "example": "Do you have a list?",
+   "exampleTranslation": "Você tem uma lista?"
+  },
+  {
+   "id": "en-w02-a11-v6",
+   "term": "memory",
+   "translation": "memória",
+   "example": "You have a good memory.",
+   "exampleTranslation": "Você tem boa memória."
+  },
+  {
+   "id": "en-w02-a11-v7",
+   "term": "beef",
+   "translation": "carne bovina",
+   "example": "I love beef.",
+   "exampleTranslation": "Eu amo carne de boi."
+  },
+  {
+   "id": "en-w02-a11-v8",
+   "term": "high",
+   "translation": "alto",
+   "example": "How high is it?",
+   "exampleTranslation": "Quão alto?"
+  },
+  {
+   "id": "en-w02-a11-v9",
+   "term": "Spring",
+   "translation": "primavera",
+   "example": "Spring is green.",
+   "exampleTranslation": "A primavera é verde."
+  }
+ ],
+ "sources": [
+  "3024531",
+  "1887551",
+  "3151449",
+  "436687",
+  "11936936",
+  "69506",
+  "4805128",
+  "37613",
+  "11167171"
+ ]
+}

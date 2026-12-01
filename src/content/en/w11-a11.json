@@ -1,0 +1,380 @@
+{
+ "id": "en-w11-a11",
+ "weekId": "en-w11",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "career",
+     "translation": "carreira"
+    },
+    {
+     "term": "proposal",
+     "translation": "proposta"
+    },
+    {
+     "term": "confidence",
+     "translation": "confiança"
+    },
+    {
+     "term": "efficient",
+     "translation": "eficiente"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "career",
+     "translation": "carreira"
+    },
+    {
+     "term": "proposal",
+     "translation": "proposta"
+    },
+    {
+     "term": "confidence",
+     "translation": "confiança"
+    },
+    {
+     "term": "efficient",
+     "translation": "eficiente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "invitation",
+     "translation": "convite"
+    },
+    {
+     "term": "distance",
+     "translation": "distância"
+    },
+    {
+     "term": "respect",
+     "translation": "respeito"
+    },
+    {
+     "term": "precious",
+     "translation": "precioso"
+    },
+    {
+     "term": "observe",
+     "translation": "observar"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "invitation",
+     "translation": "convite"
+    },
+    {
+     "term": "distance",
+     "translation": "distância"
+    },
+    {
+     "term": "respect",
+     "translation": "respeito"
+    },
+    {
+     "term": "precious",
+     "translation": "precioso"
+    },
+    {
+     "term": "observe",
+     "translation": "observar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w11-a11-s1",
+   "explanation": "career = carreira",
+   "example": {
+    "text": "Try to have a happy career.",
+    "translation": "Tente ter uma carreira feliz."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Try to have a happy career.",
+   "rate": 0.95,
+   "options": [
+    "Eu apoio a proposta.",
+    "Obrigado pela sua confiança.",
+    "Tente ter uma carreira feliz."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu apoio a proposta.” se diz “I support the proposal.”.",
+    "“Obrigado pela sua confiança.” se diz “Thank you for your confidence.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w11-a11-s2",
+   "explanation": "proposal = proposta",
+   "example": {
+    "text": "I support the proposal.",
+    "translation": "Eu apoio a proposta."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu apoio a proposta.”",
+   "tokens": [
+    "I",
+    "support",
+    "the",
+    "proposal"
+   ],
+   "answer": "I support the proposal"
+  },
+  {
+   "id": "en-w11-a11-s3",
+   "explanation": "confidence = confiança",
+   "example": {
+    "text": "Thank you for your confidence.",
+    "translation": "Obrigado pela sua confiança."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Thank you for your ___. (Obrigado pela sua confiança.)",
+   "answers": [
+    "confidence"
+   ]
+  },
+  {
+   "id": "en-w11-a11-s4",
+   "explanation": "efficient = eficiente",
+   "example": {
+    "text": "This is indeed very efficient.",
+    "translation": "Isto é mesmo muito eficaz."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is indeed very efficient.",
+   "rate": 0.95,
+   "options": [
+    "Ela não aceitou o convite.",
+    "Qual é a distância?",
+    "Isto é mesmo muito eficaz."
+   ],
+   "answer": 2,
+   "why": [
+    "“Ela não aceitou o convite.” se diz “She didn't accept the invitation.”.",
+    "“Qual é a distância?” se diz “What's the distance?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w11-a11-s5",
+   "explanation": "invitation = convite",
+   "example": {
+    "text": "She didn't accept the invitation.",
+    "translation": "Ela não aceitou o convite."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela não aceitou o convite.”",
+   "tokens": [
+    "She",
+    "didn't",
+    "accept",
+    "the",
+    "invitation"
+   ],
+   "answer": "She didn't accept the invitation"
+  },
+  {
+   "id": "en-w11-a11-s6",
+   "explanation": "distance = distância",
+   "example": {
+    "text": "What's the distance?",
+    "translation": "Qual é a distância?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What's the ___? (Qual é a distância?)",
+   "answers": [
+    "distance"
+   ]
+  },
+  {
+   "id": "en-w11-a11-s7",
+   "explanation": "respect = respeito",
+   "example": {
+    "text": "I respect people like that.",
+    "translation": "Eu respeito pessoas assim."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I respect people like that.",
+   "rate": 0.95,
+   "options": [
+    "Eu respeito pessoas assim.",
+    "Nada é tão precioso quanto a saúde.",
+    "Você vê, mas não observa."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Nada é tão precioso quanto a saúde.” se diz “Nothing is so precious as health.”.",
+    "“Você vê, mas não observa.” se diz “You see, but you do not observe.”."
+   ]
+  },
+  {
+   "id": "en-w11-a11-s8",
+   "explanation": "precious = precioso",
+   "example": {
+    "text": "Nothing is so precious as health.",
+    "translation": "Nada é tão precioso quanto a saúde."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nada é tão precioso quanto a saúde.”",
+   "tokens": [
+    "Nothing",
+    "is",
+    "so",
+    "precious",
+    "as",
+    "health"
+   ],
+   "answer": "Nothing is so precious as health"
+  },
+  {
+   "id": "en-w11-a11-s9",
+   "explanation": "observe = observar",
+   "example": {
+    "text": "You see, but you do not observe.",
+    "translation": "Você vê, mas não observa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You see, but you do not ___. (Você vê, mas não observa.)",
+   "answers": [
+    "observe"
+   ]
+  },
+  {
+   "id": "en-w11-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Try to have a happy career.",
+   "answers": [
+    "Try to have a happy career."
+   ],
+   "explanation": "Tente ter uma carreira feliz.",
+   "lang": "en",
+   "example": {
+    "text": "Try to have a happy career.",
+    "translation": "Tente ter uma carreira feliz."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w11-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Try to have a happy career.\nI support the proposal.\nThank you for your confidence.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w11-a11-v1",
+   "term": "career",
+   "translation": "carreira",
+   "example": "Try to have a happy career.",
+   "exampleTranslation": "Tente ter uma carreira feliz."
+  },
+  {
+   "id": "en-w11-a11-v2",
+   "term": "proposal",
+   "translation": "proposta",
+   "example": "I support the proposal.",
+   "exampleTranslation": "Eu apoio a proposta."
+  },
+  {
+   "id": "en-w11-a11-v3",
+   "term": "confidence",
+   "translation": "confiança",
+   "example": "Thank you for your confidence.",
+   "exampleTranslation": "Obrigado pela sua confiança."
+  },
+  {
+   "id": "en-w11-a11-v4",
+   "term": "efficient",
+   "translation": "eficiente",
+   "example": "This is indeed very efficient.",
+   "exampleTranslation": "Isto é mesmo muito eficaz."
+  },
+  {
+   "id": "en-w11-a11-v5",
+   "term": "invitation",
+   "translation": "convite",
+   "example": "She didn't accept the invitation.",
+   "exampleTranslation": "Ela não aceitou o convite."
+  },
+  {
+   "id": "en-w11-a11-v6",
+   "term": "distance",
+   "translation": "distância",
+   "example": "What's the distance?",
+   "exampleTranslation": "Qual é a distância?"
+  },
+  {
+   "id": "en-w11-a11-v7",
+   "term": "respect",
+   "translation": "respeito",
+   "example": "I respect people like that.",
+   "exampleTranslation": "Eu respeito pessoas assim."
+  },
+  {
+   "id": "en-w11-a11-v8",
+   "term": "precious",
+   "translation": "precioso",
+   "example": "Nothing is so precious as health.",
+   "exampleTranslation": "Nada é tão precioso quanto a saúde."
+  },
+  {
+   "id": "en-w11-a11-v9",
+   "term": "observe",
+   "translation": "observar",
+   "example": "You see, but you do not observe.",
+   "exampleTranslation": "Você vê, mas não observa."
+  }
+ ],
+ "sources": [
+  "10808105",
+  "1011300",
+  "3825594",
+  "9181836",
+  "726714",
+  "11955823",
+  "4987289",
+  "239002",
+  "2916466"
+ ]
+}

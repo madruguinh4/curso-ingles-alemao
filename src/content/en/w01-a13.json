@@ -1,0 +1,376 @@
+{
+ "id": "en-w01-a13",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "trip",
+     "translation": "viagem"
+    },
+    {
+     "term": "weekend",
+     "translation": "fim de semana"
+    },
+    {
+     "term": "remember",
+     "translation": "lembrar"
+    },
+    {
+     "term": "everybody",
+     "translation": "todo mundo"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "trip",
+     "translation": "viagem"
+    },
+    {
+     "term": "weekend",
+     "translation": "fim de semana"
+    },
+    {
+     "term": "remember",
+     "translation": "lembrar"
+    },
+    {
+     "term": "everybody",
+     "translation": "todo mundo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "present",
+     "translation": "presente"
+    },
+    {
+     "term": "singer",
+     "translation": "cantor"
+    },
+    {
+     "term": "Peace",
+     "translation": "paz"
+    },
+    {
+     "term": "behind",
+     "translation": "atrás"
+    },
+    {
+     "term": "hungry",
+     "translation": "com fome"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "present",
+     "translation": "presente"
+    },
+    {
+     "term": "singer",
+     "translation": "cantor"
+    },
+    {
+     "term": "Peace",
+     "translation": "paz"
+    },
+    {
+     "term": "behind",
+     "translation": "atrás"
+    },
+    {
+     "term": "hungry",
+     "translation": "com fome"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w01-a13-s1",
+   "explanation": "trip = viagem",
+   "example": {
+    "text": "Have a nice trip!",
+    "translation": "Faça boa viagem."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Have a nice trip!",
+   "rate": 0.8,
+   "options": [
+    "Faça boa viagem.",
+    "Bom fim de semana!",
+    "Eu me lembro disso bem."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Bom fim de semana!” se diz “Have a nice weekend.”.",
+    "“Eu me lembro disso bem.” se diz “I remember it well.”."
+   ]
+  },
+  {
+   "id": "en-w01-a13-s2",
+   "explanation": "weekend = fim de semana",
+   "example": {
+    "text": "Have a nice weekend.",
+    "translation": "Bom fim de semana!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Bom fim de semana!”",
+   "tokens": [
+    "Have",
+    "a",
+    "nice",
+    "weekend"
+   ],
+   "answer": "Have a nice weekend"
+  },
+  {
+   "id": "en-w01-a13-s3",
+   "explanation": "remember = lembrar",
+   "example": {
+    "text": "I remember it well.",
+    "translation": "Eu me lembro disso bem."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ it well. (Eu me lembro disso bem.)",
+   "answers": [
+    "remember"
+   ]
+  },
+  {
+   "id": "en-w01-a13-s4",
+   "explanation": "everybody = todo mundo",
+   "example": {
+    "text": "I know everybody here.",
+    "translation": "Eu conheço todo mundo aqui."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I know everybody here.",
+   "rate": 0.8,
+   "options": [
+    "Eu conheço todo mundo aqui.",
+    "Tom está presente.",
+    "Você é um cantor."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Tom está presente.” se diz “Tom is present.”.",
+    "“Você é um cantor.” se diz “You are a singer.”."
+   ]
+  },
+  {
+   "id": "en-w01-a13-s5",
+   "explanation": "present = presente",
+   "example": {
+    "text": "Tom is present.",
+    "translation": "Tom está presente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tom está presente.”",
+   "tokens": [
+    "Tom",
+    "is",
+    "present"
+   ],
+   "answer": "Tom is present"
+  },
+  {
+   "id": "en-w01-a13-s6",
+   "explanation": "singer = cantor",
+   "example": {
+    "text": "You are a singer.",
+    "translation": "Você é um cantor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You are a ___. (Você é um cantor.)",
+   "answers": [
+    "singer"
+   ]
+  },
+  {
+   "id": "en-w01-a13-s7",
+   "explanation": "Peace = paz",
+   "example": {
+    "text": "Love and Peace.",
+    "translation": "Amor e paz."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Love and Peace.",
+   "rate": 0.8,
+   "options": [
+    "Eles estão atrás de você.",
+    "Amor e paz.",
+    "Estou com um pouco de fome."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eles estão atrás de você.” se diz “They are behind you.”.",
+    "",
+    "“Estou com um pouco de fome.” se diz “I'm a little hungry.”."
+   ]
+  },
+  {
+   "id": "en-w01-a13-s8",
+   "explanation": "behind = atrás",
+   "example": {
+    "text": "They are behind you.",
+    "translation": "Eles estão atrás de você."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles estão atrás de você.”",
+   "tokens": [
+    "They",
+    "are",
+    "behind",
+    "you"
+   ],
+   "answer": "They are behind you"
+  },
+  {
+   "id": "en-w01-a13-s9",
+   "explanation": "hungry = com fome",
+   "example": {
+    "text": "I'm a little hungry.",
+    "translation": "Estou com um pouco de fome."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm a little ___. (Estou com um pouco de fome.)",
+   "answers": [
+    "hungry"
+   ]
+  },
+  {
+   "id": "en-w01-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Have a nice trip!",
+   "answers": [
+    "Have a nice trip!"
+   ],
+   "explanation": "Faça boa viagem.",
+   "lang": "en",
+   "example": {
+    "text": "Have a nice trip!",
+    "translation": "Faça boa viagem."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w01-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Have a nice trip!\nHave a nice weekend.\nI remember it well.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w01-a13-v1",
+   "term": "trip",
+   "translation": "viagem",
+   "example": "Have a nice trip!",
+   "exampleTranslation": "Faça boa viagem."
+  },
+  {
+   "id": "en-w01-a13-v2",
+   "term": "weekend",
+   "translation": "fim de semana",
+   "example": "Have a nice weekend.",
+   "exampleTranslation": "Bom fim de semana!"
+  },
+  {
+   "id": "en-w01-a13-v3",
+   "term": "remember",
+   "translation": "lembrar",
+   "example": "I remember it well.",
+   "exampleTranslation": "Eu me lembro disso bem."
+  },
+  {
+   "id": "en-w01-a13-v4",
+   "term": "everybody",
+   "translation": "todo mundo",
+   "example": "I know everybody here.",
+   "exampleTranslation": "Eu conheço todo mundo aqui."
+  },
+  {
+   "id": "en-w01-a13-v5",
+   "term": "present",
+   "translation": "presente",
+   "example": "Tom is present.",
+   "exampleTranslation": "Tom está presente."
+  },
+  {
+   "id": "en-w01-a13-v6",
+   "term": "singer",
+   "translation": "cantor",
+   "example": "You are a singer.",
+   "exampleTranslation": "Você é um cantor."
+  },
+  {
+   "id": "en-w01-a13-v7",
+   "term": "Peace",
+   "translation": "paz",
+   "example": "Love and Peace.",
+   "exampleTranslation": "Amor e paz."
+  },
+  {
+   "id": "en-w01-a13-v8",
+   "term": "behind",
+   "translation": "atrás",
+   "example": "They are behind you.",
+   "exampleTranslation": "Eles estão atrás de você."
+  },
+  {
+   "id": "en-w01-a13-v9",
+   "term": "hungry",
+   "translation": "com fome",
+   "example": "I'm a little hungry.",
+   "exampleTranslation": "Estou com um pouco de fome."
+  }
+ ],
+ "sources": [
+  "339238",
+  "21294",
+  "3658448",
+  "2094779",
+  "2236821",
+  "628352",
+  "28722",
+  "9971794",
+  "1048298"
+ ]
+}

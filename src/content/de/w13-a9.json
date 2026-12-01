@@ -9,16 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "Versprechen",
-     "translation": "prometer"
+     "term": "verbieten",
+     "translation": "proibir"
     },
     {
-     "term": "schuldig",
-     "translation": "culpado"
+     "term": "einladen",
+     "translation": "convidar"
     },
     {
-     "term": "normalerweise",
-     "translation": "normalmente"
+     "term": "mitnehmen",
+     "translation": "levar junto"
+    },
+    {
+     "term": "aufwachen",
+     "translation": "acordar"
     }
    ]
   },
@@ -29,16 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Versprechen",
-     "translation": "prometer"
+     "term": "verbieten",
+     "translation": "proibir"
     },
     {
-     "term": "schuldig",
-     "translation": "culpado"
+     "term": "einladen",
+     "translation": "convidar"
     },
     {
-     "term": "normalerweise",
-     "translation": "normalmente"
+     "term": "mitnehmen",
+     "translation": "levar junto"
+    },
+    {
+     "term": "aufwachen",
+     "translation": "acordar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "aufgeben",
-     "translation": "desistir"
+     "term": "schmutzig",
+     "translation": "sujo"
     },
     {
-     "term": "Schlange",
-     "translation": "cobra, fila"
+     "term": "weich",
+     "translation": "macio"
     },
     {
-     "term": "hässlich",
-     "translation": "feio"
+     "term": "schmal",
+     "translation": "estreito"
     },
     {
-     "term": "höflich",
-     "translation": "educado"
+     "term": "gefährlich",
+     "translation": "perigoso"
     }
    ]
   },
@@ -71,174 +79,300 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "aufgeben",
-     "translation": "desistir"
+     "term": "schmutzig",
+     "translation": "sujo"
     },
     {
-     "term": "Schlange",
-     "translation": "cobra, fila"
+     "term": "weich",
+     "translation": "macio"
     },
     {
-     "term": "hässlich",
-     "translation": "feio"
+     "term": "schmal",
+     "translation": "estreito"
     },
     {
-     "term": "höflich",
-     "translation": "educado"
+     "term": "gefährlich",
+     "translation": "perigoso"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "modern",
+     "translation": "moderno"
+    },
+    {
+     "term": "rat",
+     "translation": "conselho"
+    },
+    {
+     "term": "soll",
+     "translation": "(eu, ele) deve"
+    },
+    {
+     "term": "weniger",
+     "translation": "menos"
+    },
+    {
+     "term": "nur",
+     "translation": "só, apenas"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "modern",
+     "translation": "moderno"
+    },
+    {
+     "term": "rat",
+     "translation": "conselho"
+    },
+    {
+     "term": "soll",
+     "translation": "(eu, ele) deve"
+    },
+    {
+     "term": "weniger",
+     "translation": "menos"
+    },
+    {
+     "term": "nur",
+     "translation": "só, apenas"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w13-a9-s1",
-   "explanation": "Versprechen = prometer",
+   "explanation": "verbieten = proibir",
    "example": {
-    "text": "Halte dich an dein Versprechen.",
-    "translation": "Cumpra a sua palavra."
+    "text": "Man sollte das verbieten.",
+    "translation": "Deveriam proibir isso."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Halte dich an dein Versprechen.",
+   "text": "Man sollte das verbieten.",
    "rate": 0.95,
    "options": [
-    "Cumpra a sua palavra.",
-    "Me sinto culpado.",
-    "Apenas faça o que você faz normalmente."
+    "Deveriam proibir isso.",
+    "Quero convidar você.",
+    "Posso levar o cachorro junto?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Me sinto culpado.” se diz “Ich fühle mich schuldig.”.",
-    "“Apenas faça o que você faz normalmente.” se diz “Mach einfach, was du normalerweise tust.”."
+    "“Quero convidar você.” se diz “Ich möchte dich einladen.”.",
+    "“Posso levar o cachorro junto?” se diz “Darf ich den Hund mitnehmen?”."
    ]
   },
   {
    "id": "de-w13-a9-s2",
-   "explanation": "schuldig = culpado",
+   "explanation": "einladen = convidar",
    "example": {
-    "text": "Ich fühle mich schuldig.",
-    "translation": "Me sinto culpado."
+    "text": "Ich möchte dich einladen.",
+    "translation": "Quero convidar você."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Me sinto culpado.”",
+   "prompt": "Monte: “Quero convidar você.”",
    "tokens": [
     "Ich",
-    "fühle",
-    "mich",
-    "schuldig"
+    "möchte",
+    "dich",
+    "einladen"
    ],
-   "answer": "Ich fühle mich schuldig"
+   "answer": "Ich möchte dich einladen"
   },
   {
    "id": "de-w13-a9-s3",
-   "explanation": "normalerweise = normalmente",
+   "explanation": "mitnehmen = levar junto",
    "example": {
-    "text": "Mach einfach, was du normalerweise tust.",
-    "translation": "Apenas faça o que você faz normalmente."
+    "text": "Darf ich den Hund mitnehmen?",
+    "translation": "Posso levar o cachorro junto?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Mach einfach, was du ___ tust. (Apenas faça o que você faz normalmente.)",
+   "prompt": "Darf ich den Hund ___? (Posso levar o cachorro junto?)",
    "answers": [
-    "normalerweise"
+    "mitnehmen"
    ]
   },
   {
    "id": "de-w13-a9-s4",
-   "explanation": "aufgeben = desistir",
+   "explanation": "aufwachen = acordar",
    "example": {
-    "text": "Ich darf nicht aufgeben.",
-    "translation": "Eu não posso desistir."
+    "text": "Ich muss früh aufwachen.",
+    "translation": "Tenho que acordar cedo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich darf nicht aufgeben.",
+   "text": "Ich muss früh aufwachen.",
    "rate": 0.95,
    "options": [
-    "Eu não posso desistir.",
-    "Hoje eu vi uma cobra no jardim.",
-    "Eu me sinto feio!"
+    "Tenho que acordar cedo.",
+    "O prato está sujo.",
+    "A cama é muito macia."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Hoje eu vi uma cobra no jardim.” se diz “Heute habe ich eine Schlange im Garten gesehen.”.",
-    "“Eu me sinto feio!” se diz “Ich fühle mich hässlich!”."
+    "“O prato está sujo.” se diz “Der Teller ist schmutzig.”.",
+    "“A cama é muito macia.” se diz “Das Bett ist sehr weich.”."
    ]
   },
   {
    "id": "de-w13-a9-s5",
-   "explanation": "Schlange = cobra, fila",
+   "explanation": "schmutzig = sujo",
    "example": {
-    "text": "Heute habe ich eine Schlange im Garten gesehen.",
-    "translation": "Hoje eu vi uma cobra no jardim."
+    "text": "Der Teller ist schmutzig.",
+    "translation": "O prato está sujo."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Hoje eu vi uma cobra no jardim.”",
+   "prompt": "Monte: “O prato está sujo.”",
    "tokens": [
-    "Heute",
-    "habe",
-    "ich",
-    "eine",
-    "Schlange",
-    "im",
-    "Garten",
-    "gesehen"
+    "Der",
+    "Teller",
+    "ist",
+    "schmutzig"
    ],
-   "answer": "Heute habe ich eine Schlange im Garten gesehen"
+   "answer": "Der Teller ist schmutzig"
   },
   {
    "id": "de-w13-a9-s6",
-   "explanation": "hässlich = feio",
+   "explanation": "weich = macio",
    "example": {
-    "text": "Ich fühle mich hässlich!",
-    "translation": "Eu me sinto feio!"
+    "text": "Das Bett ist sehr weich.",
+    "translation": "A cama é muito macia."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich fühle mich ___! (Eu me sinto feio!)",
+   "prompt": "Das Bett ist sehr ___. (A cama é muito macia.)",
    "answers": [
-    "hässlich"
+    "weich"
    ]
   },
   {
    "id": "de-w13-a9-s7",
-   "explanation": "höflich = educado",
+   "explanation": "schmal = estreito",
    "example": {
-    "text": "Ihr seid beide sehr höflich.",
-    "translation": "Vocês dois são muito educados."
+    "text": "Der Weg ist sehr schmal.",
+    "translation": "O caminho é muito estreito."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ihr seid beide sehr höflich.",
+   "text": "Der Weg ist sehr schmal.",
    "rate": 0.95,
    "options": [
-    "Vocês dois são muito educados.",
-    "Cumpra a sua palavra.",
-    "Me sinto culpado."
+    "O caminho é muito estreito.",
+    "O caminho é perigoso.",
+    "O escritório é muito moderno."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Cumpra a sua palavra.” se diz “Halte dich an dein Versprechen.”.",
-    "“Me sinto culpado.” se diz “Ich fühle mich schuldig.”."
+    "“O caminho é perigoso.” se diz “Der Weg ist gefährlich.”.",
+    "“O escritório é muito moderno.” se diz “Das Büro ist sehr modern.”."
+   ]
+  },
+  {
+   "id": "de-w13-a9-s8",
+   "explanation": "gefährlich = perigoso",
+   "example": {
+    "text": "Der Weg ist gefährlich.",
+    "translation": "O caminho é perigoso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O caminho é perigoso.”",
+   "tokens": [
+    "Der",
+    "Weg",
+    "ist",
+    "gefährlich"
+   ],
+   "answer": "Der Weg ist gefährlich"
+  },
+  {
+   "id": "de-w13-a9-s9",
+   "explanation": "modern = moderno",
+   "example": {
+    "text": "Das Büro ist sehr modern.",
+    "translation": "O escritório é muito moderno."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Büro ist sehr ___. (O escritório é muito moderno.)",
+   "answers": [
+    "modern"
    ]
   },
   {
    "id": "de-w13-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Halte dich an dein Versprechen.",
+   "text": "Man sollte das verbieten.",
    "answers": [
-    "Halte dich an dein Versprechen."
+    "Man sollte das verbieten."
    ],
-   "explanation": "Cumpra a sua palavra.",
+   "explanation": "Deveriam proibir isso.",
    "lang": "de",
    "example": {
-    "text": "Halte dich an dein Versprechen.",
-    "translation": "Cumpra a sua palavra."
+    "text": "Man sollte das verbieten.",
+    "translation": "Deveriam proibir isso."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Ein guter Rat",
+   "sentences": [
+    {
+     "text": "Leo kann in der Nacht nicht schlafen.",
+     "translation": "Leo não consegue dormir à noite."
+    },
+    {
+     "text": "Seine Mutter sagt, er soll weniger Kaffee trinken.",
+     "translation": "A mãe diz que ele deve beber menos café."
+    },
+    {
+     "text": "Der Arzt sagt, er soll jeden Tag gehen.",
+     "translation": "O médico diz que ele deve andar todo dia."
+    },
+    {
+     "text": "Vielleicht sollte er nur sein Handy ausmachen!",
+     "translation": "Talvez ele devesse só desligar o celular!"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que o médico recomenda?",
+   "options": [
+    "Beber menos café",
+    "Desligar o celular",
+    "Andar todo dia"
+   ],
+   "answer": 2,
+   "explanation": "Andar todo dia.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Der Arzt sagt, er soll jeden Tag gehen.",
+    "translation": "O médico diz que ele deve andar todo dia."
    }
   }
  ],
@@ -247,7 +381,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Halte dich an dein Versprechen.\nIch fühle mich schuldig.\nMach einfach, was du normalerweise tust.",
+  "model": "Man sollte das verbieten.\nIch möchte dich einladen.\nDarf ich den Hund mitnehmen?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -257,61 +391,88 @@
  "vocabulary": [
   {
    "id": "de-w13-a9-v1",
-   "term": "Versprechen",
-   "translation": "prometer",
-   "example": "Halte dich an dein Versprechen.",
-   "exampleTranslation": "Cumpra a sua palavra."
+   "term": "verbieten",
+   "translation": "proibir",
+   "example": "Man sollte das verbieten.",
+   "exampleTranslation": "Deveriam proibir isso."
   },
   {
    "id": "de-w13-a9-v2",
-   "term": "schuldig",
-   "translation": "culpado",
-   "example": "Ich fühle mich schuldig.",
-   "exampleTranslation": "Me sinto culpado."
+   "term": "einladen",
+   "translation": "convidar",
+   "example": "Ich möchte dich einladen.",
+   "exampleTranslation": "Quero convidar você."
   },
   {
    "id": "de-w13-a9-v3",
-   "term": "normalerweise",
-   "translation": "normalmente",
-   "example": "Mach einfach, was du normalerweise tust.",
-   "exampleTranslation": "Apenas faça o que você faz normalmente."
+   "term": "mitnehmen",
+   "translation": "levar junto",
+   "example": "Darf ich den Hund mitnehmen?",
+   "exampleTranslation": "Posso levar o cachorro junto?"
   },
   {
    "id": "de-w13-a9-v4",
-   "term": "aufgeben",
-   "translation": "desistir",
-   "example": "Ich darf nicht aufgeben.",
-   "exampleTranslation": "Eu não posso desistir."
+   "term": "aufwachen",
+   "translation": "acordar",
+   "example": "Ich muss früh aufwachen.",
+   "exampleTranslation": "Tenho que acordar cedo."
   },
   {
    "id": "de-w13-a9-v5",
-   "term": "Schlange",
-   "translation": "cobra, fila",
-   "example": "Heute habe ich eine Schlange im Garten gesehen.",
-   "exampleTranslation": "Hoje eu vi uma cobra no jardim."
+   "term": "schmutzig",
+   "translation": "sujo",
+   "example": "Der Teller ist schmutzig.",
+   "exampleTranslation": "O prato está sujo."
   },
   {
    "id": "de-w13-a9-v6",
-   "term": "hässlich",
-   "translation": "feio",
-   "example": "Ich fühle mich hässlich!",
-   "exampleTranslation": "Eu me sinto feio!"
+   "term": "weich",
+   "translation": "macio",
+   "example": "Das Bett ist sehr weich.",
+   "exampleTranslation": "A cama é muito macia."
   },
   {
    "id": "de-w13-a9-v7",
-   "term": "höflich",
-   "translation": "educado",
-   "example": "Ihr seid beide sehr höflich.",
-   "exampleTranslation": "Vocês dois são muito educados."
+   "term": "schmal",
+   "translation": "estreito",
+   "example": "Der Weg ist sehr schmal.",
+   "exampleTranslation": "O caminho é muito estreito."
+  },
+  {
+   "id": "de-w13-a9-v8",
+   "term": "gefährlich",
+   "translation": "perigoso",
+   "example": "Der Weg ist gefährlich.",
+   "exampleTranslation": "O caminho é perigoso."
+  },
+  {
+   "id": "de-w13-a9-v9",
+   "term": "modern",
+   "translation": "moderno",
+   "example": "Das Büro ist sehr modern.",
+   "exampleTranslation": "O escritório é muito moderno."
+  },
+  {
+   "id": "de-w13-a9-x2",
+   "term": "soll",
+   "translation": "(eu, ele) deve",
+   "example": "Seine Mutter sagt, er soll weniger Kaffee trinken.",
+   "exampleTranslation": "A mãe diz que ele deve beber menos café."
+  },
+  {
+   "id": "de-w13-a9-x3",
+   "term": "weniger",
+   "translation": "menos",
+   "example": "Seine Mutter sagt, er soll weniger Kaffee trinken.",
+   "exampleTranslation": "A mãe diz que ele deve beber menos café."
+  },
+  {
+   "id": "de-w13-a9-x4",
+   "term": "nur",
+   "translation": "só, apenas",
+   "example": "Vielleicht sollte er nur sein Handy ausmachen!",
+   "exampleTranslation": "Talvez ele devesse só desligar o celular!"
   }
  ],
- "sources": [
-  "446626",
-  "659867",
-  "3826459",
-  "3379148",
-  "14020427",
-  "12935972",
-  "2779785"
- ]
+ "sources": []
 }

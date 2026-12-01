@@ -1,0 +1,378 @@
+{
+ "id": "en-w09-a14",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "license",
+     "translation": "licença"
+    },
+    {
+     "term": "Honey",
+     "translation": "mel"
+    },
+    {
+     "term": "magic",
+     "translation": "mágica"
+    },
+    {
+     "term": "pepper",
+     "translation": "pimenta"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "license",
+     "translation": "licença"
+    },
+    {
+     "term": "Honey",
+     "translation": "mel"
+    },
+    {
+     "term": "magic",
+     "translation": "mágica"
+    },
+    {
+     "term": "pepper",
+     "translation": "pimenta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "clearly",
+     "translation": "claramente"
+    },
+    {
+     "term": "State",
+     "translation": "estado"
+    },
+    {
+     "term": "perfectly",
+     "translation": "perfeitamente"
+    },
+    {
+     "term": "modern",
+     "translation": "moderno"
+    },
+    {
+     "term": "power",
+     "translation": "poder"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "clearly",
+     "translation": "claramente"
+    },
+    {
+     "term": "State",
+     "translation": "estado"
+    },
+    {
+     "term": "perfectly",
+     "translation": "perfeitamente"
+    },
+    {
+     "term": "modern",
+     "translation": "moderno"
+    },
+    {
+     "term": "power",
+     "translation": "poder"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w09-a14-s1",
+   "explanation": "license = licença",
+   "example": {
+    "text": "Where is the license?",
+    "translation": "Cadê a licença?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Where is the license?",
+   "rate": 0.95,
+   "options": [
+    "Carinho, posso explicar.",
+    "Você acredita em magia?",
+    "Cadê a licença?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Carinho, posso explicar.” se diz “Honey, I can explain.”.",
+    "“Você acredita em magia?” se diz “Do you believe in magic?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a14-s2",
+   "explanation": "Honey = mel",
+   "example": {
+    "text": "Honey, I can explain.",
+    "translation": "Carinho, posso explicar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Carinho, posso explicar.”",
+   "tokens": [
+    "Honey",
+    "I",
+    "can",
+    "explain"
+   ],
+   "answer": "Honey I can explain"
+  },
+  {
+   "id": "en-w09-a14-s3",
+   "explanation": "magic = mágica",
+   "example": {
+    "text": "Do you believe in magic?",
+    "translation": "Você acredita em magia?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you believe in ___? (Você acredita em magia?)",
+   "answers": [
+    "magic"
+   ]
+  },
+  {
+   "id": "en-w09-a14-s4",
+   "explanation": "pepper = pimenta",
+   "example": {
+    "text": "Do you like pepper?",
+    "translation": "Você gosta de pimenta?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you like pepper?",
+   "rate": 0.95,
+   "options": [
+    "Eu me lembro claramente desse dia.",
+    "O Estado sou eu!",
+    "Você gosta de pimenta?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu me lembro claramente desse dia.” se diz “I remember that day clearly.”.",
+    "“O Estado sou eu!” se diz “I am the State!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a14-s5",
+   "explanation": "clearly = claramente",
+   "example": {
+    "text": "I remember that day clearly.",
+    "translation": "Eu me lembro claramente desse dia."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu me lembro claramente desse dia.”",
+   "tokens": [
+    "I",
+    "remember",
+    "that",
+    "day",
+    "clearly"
+   ],
+   "answer": "I remember that day clearly"
+  },
+  {
+   "id": "en-w09-a14-s6",
+   "explanation": "State = estado",
+   "example": {
+    "text": "I am the State!",
+    "translation": "O Estado sou eu!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I am the ___! (O Estado sou eu!)",
+   "answers": [
+    "State"
+   ]
+  },
+  {
+   "id": "en-w09-a14-s7",
+   "explanation": "perfectly = perfeitamente",
+   "example": {
+    "text": "My plan is working perfectly.",
+    "translation": "O meu plano está funcionando perfeitamente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My plan is working perfectly.",
+   "rate": 0.95,
+   "options": [
+    "O meu plano está funcionando perfeitamente.",
+    "Eu prefiro mobília moderna.",
+    "Acredito no seu poder."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu prefiro mobília moderna.” se diz “I prefer modern furniture.”.",
+    "“Acredito no seu poder.” se diz “I believe in your power.”."
+   ]
+  },
+  {
+   "id": "en-w09-a14-s8",
+   "explanation": "modern = moderno",
+   "example": {
+    "text": "I prefer modern furniture.",
+    "translation": "Eu prefiro mobília moderna."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu prefiro mobília moderna.”",
+   "tokens": [
+    "I",
+    "prefer",
+    "modern",
+    "furniture"
+   ],
+   "answer": "I prefer modern furniture"
+  },
+  {
+   "id": "en-w09-a14-s9",
+   "explanation": "power = poder",
+   "example": {
+    "text": "I believe in your power.",
+    "translation": "Acredito no seu poder."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I believe in your ___. (Acredito no seu poder.)",
+   "answers": [
+    "power"
+   ]
+  },
+  {
+   "id": "en-w09-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Where is the license?",
+   "answers": [
+    "Where is the license?"
+   ],
+   "explanation": "Cadê a licença?",
+   "lang": "en",
+   "example": {
+    "text": "Where is the license?",
+    "translation": "Cadê a licença?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w09-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Where is the license?\nHoney, I can explain.\nDo you believe in magic?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w09-a14-v1",
+   "term": "license",
+   "translation": "licença",
+   "example": "Where is the license?",
+   "exampleTranslation": "Cadê a licença?"
+  },
+  {
+   "id": "en-w09-a14-v2",
+   "term": "Honey",
+   "translation": "mel",
+   "example": "Honey, I can explain.",
+   "exampleTranslation": "Carinho, posso explicar."
+  },
+  {
+   "id": "en-w09-a14-v3",
+   "term": "magic",
+   "translation": "mágica",
+   "example": "Do you believe in magic?",
+   "exampleTranslation": "Você acredita em magia?"
+  },
+  {
+   "id": "en-w09-a14-v4",
+   "term": "pepper",
+   "translation": "pimenta",
+   "example": "Do you like pepper?",
+   "exampleTranslation": "Você gosta de pimenta?"
+  },
+  {
+   "id": "en-w09-a14-v5",
+   "term": "clearly",
+   "translation": "claramente",
+   "example": "I remember that day clearly.",
+   "exampleTranslation": "Eu me lembro claramente desse dia."
+  },
+  {
+   "id": "en-w09-a14-v6",
+   "term": "State",
+   "translation": "estado",
+   "example": "I am the State!",
+   "exampleTranslation": "O Estado sou eu!"
+  },
+  {
+   "id": "en-w09-a14-v7",
+   "term": "perfectly",
+   "translation": "perfeitamente",
+   "example": "My plan is working perfectly.",
+   "exampleTranslation": "O meu plano está funcionando perfeitamente."
+  },
+  {
+   "id": "en-w09-a14-v8",
+   "term": "modern",
+   "translation": "moderno",
+   "example": "I prefer modern furniture.",
+   "exampleTranslation": "Eu prefiro mobília moderna."
+  },
+  {
+   "id": "en-w09-a14-v9",
+   "term": "power",
+   "translation": "poder",
+   "example": "I believe in your power.",
+   "exampleTranslation": "Acredito no seu poder."
+  }
+ ],
+ "sources": [
+  "5987359",
+  "1358653",
+  "1648612",
+  "8786460",
+  "4665786",
+  "435669",
+  "3831723",
+  "255804",
+  "2665553"
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "id": "de-w05-a13",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "kauft",
+     "translation": "(ele) compra"
+    },
+    {
+     "term": "kaufe",
+     "translation": "(eu) compro"
+    },
+    {
+     "term": "Sport",
+     "translation": "esporte"
+    },
+    {
+     "term": "Bär",
+     "translation": "urso"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "kauft",
+     "translation": "(ele) compra"
+    },
+    {
+     "term": "kaufe",
+     "translation": "(eu) compro"
+    },
+    {
+     "term": "Sport",
+     "translation": "esporte"
+    },
+    {
+     "term": "Bär",
+     "translation": "urso"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "notwendig",
+     "translation": "necessário"
+    },
+    {
+     "term": "Wohnzimmer",
+     "translation": "sala"
+    },
+    {
+     "term": "Religion",
+     "translation": "religião"
+    },
+    {
+     "term": "Saft",
+     "translation": "suco"
+    },
+    {
+     "term": "die Butter",
+     "translation": "manteiga"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "notwendig",
+     "translation": "necessário"
+    },
+    {
+     "term": "Wohnzimmer",
+     "translation": "sala"
+    },
+    {
+     "term": "Religion",
+     "translation": "religião"
+    },
+    {
+     "term": "Saft",
+     "translation": "suco"
+    },
+    {
+     "term": "die Butter",
+     "translation": "manteiga"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w05-a13-s1",
+   "explanation": "kauft = (ele) compra",
+   "example": {
+    "text": "Sie kauft immer Milch.",
+    "translation": "Ela sempre compra leite."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie kauft immer Milch.",
+   "rate": 0.8,
+   "options": [
+    "Ela sempre compra leite.",
+    "Estou comprando carne e verduras.",
+    "O futebol é um esporte."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Estou comprando carne e verduras.” se diz “Ich kaufe Fleisch und Gemüse.”.",
+    "“O futebol é um esporte.” se diz “Fußball ist ein Sport.”."
+   ]
+  },
+  {
+   "id": "de-w05-a13-s2",
+   "explanation": "kaufe = (eu) compro",
+   "example": {
+    "text": "Ich kaufe Fleisch und Gemüse.",
+    "translation": "Estou comprando carne e verduras."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou comprando carne e verduras.”",
+   "tokens": [
+    "Ich",
+    "kaufe",
+    "Fleisch",
+    "und",
+    "Gemüse"
+   ],
+   "answer": "Ich kaufe Fleisch und Gemüse"
+  },
+  {
+   "id": "de-w05-a13-s3",
+   "explanation": "Sport = esporte",
+   "example": {
+    "text": "Fußball ist ein Sport.",
+    "translation": "O futebol é um esporte."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Fußball ist ein ___. (O futebol é um esporte.)",
+   "answers": [
+    "Sport"
+   ]
+  },
+  {
+   "id": "de-w05-a13-s4",
+   "explanation": "Bär = urso",
+   "example": {
+    "text": "Er ist dick wie ein Bär.",
+    "translation": "Ele é gordo como um urso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er ist dick wie ein Bär.",
+   "rate": 0.8,
+   "options": [
+    "Não é necessário marcar hora.",
+    "Ele é gordo como um urso.",
+    "Temos uma sala de estar."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não é necessário marcar hora.” se diz “Ein Termin ist nicht notwendig.”.",
+    "",
+    "“Temos uma sala de estar.” se diz “Wir haben ein Wohnzimmer.”."
+   ]
+  },
+  {
+   "id": "de-w05-a13-s5",
+   "explanation": "notwendig = necessário",
+   "example": {
+    "text": "Ein Termin ist nicht notwendig.",
+    "translation": "Não é necessário marcar hora."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não é necessário marcar hora.”",
+   "tokens": [
+    "Ein",
+    "Termin",
+    "ist",
+    "nicht",
+    "notwendig"
+   ],
+   "answer": "Ein Termin ist nicht notwendig"
+  },
+  {
+   "id": "de-w05-a13-s6",
+   "explanation": "Wohnzimmer = sala",
+   "example": {
+    "text": "Wir haben ein Wohnzimmer.",
+    "translation": "Temos uma sala de estar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir haben ein ___. (Temos uma sala de estar.)",
+   "answers": [
+    "Wohnzimmer"
+   ]
+  },
+  {
+   "id": "de-w05-a13-s7",
+   "explanation": "Religion = religião",
+   "example": {
+    "text": "Ist Religion notwendig?",
+    "translation": "A religião é necessária?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ist Religion notwendig?",
+   "rate": 0.8,
+   "options": [
+    "Tom está tomando suco.",
+    "A religião é necessária?",
+    "Como pão com manteiga."
+   ],
+   "answer": 1,
+   "why": [
+    "“Tom está tomando suco.” se diz “Tom trinkt Saft.”.",
+    "",
+    "“Como pão com manteiga.” se diz “Ich esse Brot mit Butter.”."
+   ]
+  },
+  {
+   "id": "de-w05-a13-s8",
+   "explanation": "Saft = suco",
+   "example": {
+    "text": "Tom trinkt Saft.",
+    "translation": "Tom está tomando suco."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tom está tomando suco.”",
+   "tokens": [
+    "Tom",
+    "trinkt",
+    "Saft"
+   ],
+   "answer": "Tom trinkt Saft"
+  },
+  {
+   "id": "de-w05-a13-s9",
+   "explanation": "Butter = manteiga",
+   "example": {
+    "text": "Ich esse Brot mit Butter.",
+    "translation": "Como pão com manteiga."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich esse Brot mit ___. (Como pão com manteiga.)",
+   "answers": [
+    "Butter"
+   ]
+  },
+  {
+   "id": "de-w05-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sie kauft immer Milch.",
+   "answers": [
+    "Sie kauft immer Milch."
+   ],
+   "explanation": "Ela sempre compra leite.",
+   "lang": "de",
+   "example": {
+    "text": "Sie kauft immer Milch.",
+    "translation": "Ela sempre compra leite."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w05-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Sie kauft immer Milch.\nIch kaufe Fleisch und Gemüse.\nFußball ist ein Sport.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w05-a13-v1",
+   "term": "kauft",
+   "translation": "(ele) compra",
+   "example": "Sie kauft immer Milch.",
+   "exampleTranslation": "Ela sempre compra leite."
+  },
+  {
+   "id": "de-w05-a13-v2",
+   "term": "kaufe",
+   "translation": "(eu) compro",
+   "example": "Ich kaufe Fleisch und Gemüse.",
+   "exampleTranslation": "Estou comprando carne e verduras."
+  },
+  {
+   "id": "de-w05-a13-v3",
+   "term": "Sport",
+   "translation": "esporte",
+   "example": "Fußball ist ein Sport.",
+   "exampleTranslation": "O futebol é um esporte."
+  },
+  {
+   "id": "de-w05-a13-v4",
+   "term": "Bär",
+   "translation": "urso",
+   "example": "Er ist dick wie ein Bär.",
+   "exampleTranslation": "Ele é gordo como um urso."
+  },
+  {
+   "id": "de-w05-a13-v5",
+   "term": "notwendig",
+   "translation": "necessário",
+   "example": "Ein Termin ist nicht notwendig.",
+   "exampleTranslation": "Não é necessário marcar hora."
+  },
+  {
+   "id": "de-w05-a13-v6",
+   "term": "Wohnzimmer",
+   "translation": "sala",
+   "example": "Wir haben ein Wohnzimmer.",
+   "exampleTranslation": "Temos uma sala de estar."
+  },
+  {
+   "id": "de-w05-a13-v7",
+   "term": "Religion",
+   "translation": "religião",
+   "example": "Ist Religion notwendig?",
+   "exampleTranslation": "A religião é necessária?"
+  },
+  {
+   "id": "de-w05-a13-v8",
+   "term": "Saft",
+   "translation": "suco",
+   "example": "Tom trinkt Saft.",
+   "exampleTranslation": "Tom está tomando suco."
+  },
+  {
+   "id": "de-w05-a13-v9",
+   "term": "die Butter",
+   "translation": "manteiga",
+   "example": "Ich esse Brot mit Butter.",
+   "exampleTranslation": "Como pão com manteiga."
+  }
+ ],
+ "sources": [
+  "758260",
+  "674681",
+  "3257265",
+  "1193162",
+  "6284458",
+  "1724142",
+  "1661266"
+ ]
+}

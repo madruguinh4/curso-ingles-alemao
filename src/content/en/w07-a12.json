@@ -1,0 +1,380 @@
+{
+ "id": "en-w07-a12",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "reach",
+     "translation": "alcançar"
+    },
+    {
+     "term": "noisy",
+     "translation": "barulhento"
+    },
+    {
+     "term": "lock",
+     "translation": "trancar"
+    },
+    {
+     "term": "cash",
+     "translation": "dinheiro vivo"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "reach",
+     "translation": "alcançar"
+    },
+    {
+     "term": "noisy",
+     "translation": "barulhento"
+    },
+    {
+     "term": "lock",
+     "translation": "trancar"
+    },
+    {
+     "term": "cash",
+     "translation": "dinheiro vivo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "dessert",
+     "translation": "sobremesa"
+    },
+    {
+     "term": "possible",
+     "translation": "possível"
+    },
+    {
+     "term": "support",
+     "translation": "apoiar"
+    },
+    {
+     "term": "joke",
+     "translation": "piada"
+    },
+    {
+     "term": "probably",
+     "translation": "provavelmente"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dessert",
+     "translation": "sobremesa"
+    },
+    {
+     "term": "possible",
+     "translation": "possível"
+    },
+    {
+     "term": "support",
+     "translation": "apoiar"
+    },
+    {
+     "term": "joke",
+     "translation": "piada"
+    },
+    {
+     "term": "probably",
+     "translation": "provavelmente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w07-a12-s1",
+   "explanation": "reach = alcançar",
+   "example": {
+    "text": "How can I reach you?",
+    "translation": "Como posso contatá-lo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How can I reach you?",
+   "rate": 0.8,
+   "options": [
+    "A música dele é barulhenta demais.",
+    "Me dê a chave dessa fechadura!",
+    "Como posso contatá-lo?"
+   ],
+   "answer": 2,
+   "why": [
+    "“A música dele é barulhenta demais.” se diz “His music is too noisy.”.",
+    "“Me dê a chave dessa fechadura!” se diz “Give me the key to this lock!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w07-a12-s2",
+   "explanation": "noisy = barulhento",
+   "example": {
+    "text": "His music is too noisy.",
+    "translation": "A música dele é barulhenta demais."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A música dele é barulhenta demais.”",
+   "tokens": [
+    "His",
+    "music",
+    "is",
+    "too",
+    "noisy"
+   ],
+   "answer": "His music is too noisy"
+  },
+  {
+   "id": "en-w07-a12-s3",
+   "explanation": "lock = trancar",
+   "example": {
+    "text": "Give me the key to this lock!",
+    "translation": "Me dê a chave dessa fechadura!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Give me the key to this ___! (Me dê a chave dessa fechadura!)",
+   "answers": [
+    "lock"
+   ]
+  },
+  {
+   "id": "en-w07-a12-s4",
+   "explanation": "cash = dinheiro vivo",
+   "example": {
+    "text": "I don't have any cash.",
+    "translation": "Eu não tenho dinheiro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't have any cash.",
+   "rate": 0.8,
+   "options": [
+    "Eu normalmente não como sobremesa.",
+    "Duvido que seja possível.",
+    "Eu não tenho dinheiro."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu normalmente não como sobremesa.” se diz “I don't usually eat dessert.”.",
+    "“Duvido que seja possível.” se diz “I doubt that it's possible.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w07-a12-s5",
+   "explanation": "dessert = sobremesa",
+   "example": {
+    "text": "I don't usually eat dessert.",
+    "translation": "Eu normalmente não como sobremesa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu normalmente não como sobremesa.”",
+   "tokens": [
+    "I",
+    "don't",
+    "usually",
+    "eat",
+    "dessert"
+   ],
+   "answer": "I don't usually eat dessert"
+  },
+  {
+   "id": "en-w07-a12-s6",
+   "explanation": "possible = possível",
+   "example": {
+    "text": "I doubt that it's possible.",
+    "translation": "Duvido que seja possível."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I doubt that it's ___. (Duvido que seja possível.)",
+   "answers": [
+    "possible"
+   ]
+  },
+  {
+   "id": "en-w07-a12-s7",
+   "explanation": "support = apoiar",
+   "example": {
+    "text": "Thank you for your support.",
+    "translation": "Obrigado pelo seu apoio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Thank you for your support.",
+   "rate": 0.8,
+   "options": [
+    "Era só uma brincadeira.",
+    "Você provavelmente não se lembra de mim.",
+    "Obrigado pelo seu apoio."
+   ],
+   "answer": 2,
+   "why": [
+    "“Era só uma brincadeira.” se diz “It was only a joke.”.",
+    "“Você provavelmente não se lembra de mim.” se diz “You probably don't remember me.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w07-a12-s8",
+   "explanation": "joke = piada",
+   "example": {
+    "text": "It was only a joke.",
+    "translation": "Era só uma brincadeira."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Era só uma brincadeira.”",
+   "tokens": [
+    "It",
+    "was",
+    "only",
+    "a",
+    "joke"
+   ],
+   "answer": "It was only a joke"
+  },
+  {
+   "id": "en-w07-a12-s9",
+   "explanation": "probably = provavelmente",
+   "example": {
+    "text": "You probably don't remember me.",
+    "translation": "Você provavelmente não se lembra de mim."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You ___ don't remember me. (Você provavelmente não se lembra de mim.)",
+   "answers": [
+    "probably"
+   ]
+  },
+  {
+   "id": "en-w07-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "How can I reach you?",
+   "answers": [
+    "How can I reach you?"
+   ],
+   "explanation": "Como posso contatá-lo?",
+   "lang": "en",
+   "example": {
+    "text": "How can I reach you?",
+    "translation": "Como posso contatá-lo?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w07-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "How can I reach you?\nHis music is too noisy.\nGive me the key to this lock!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w07-a12-v1",
+   "term": "reach",
+   "translation": "alcançar",
+   "example": "How can I reach you?",
+   "exampleTranslation": "Como posso contatá-lo?"
+  },
+  {
+   "id": "en-w07-a12-v2",
+   "term": "noisy",
+   "translation": "barulhento",
+   "example": "His music is too noisy.",
+   "exampleTranslation": "A música dele é barulhenta demais."
+  },
+  {
+   "id": "en-w07-a12-v3",
+   "term": "lock",
+   "translation": "trancar",
+   "example": "Give me the key to this lock!",
+   "exampleTranslation": "Me dê a chave dessa fechadura!"
+  },
+  {
+   "id": "en-w07-a12-v4",
+   "term": "cash",
+   "translation": "dinheiro vivo",
+   "example": "I don't have any cash.",
+   "exampleTranslation": "Eu não tenho dinheiro."
+  },
+  {
+   "id": "en-w07-a12-v5",
+   "term": "dessert",
+   "translation": "sobremesa",
+   "example": "I don't usually eat dessert.",
+   "exampleTranslation": "Eu normalmente não como sobremesa."
+  },
+  {
+   "id": "en-w07-a12-v6",
+   "term": "possible",
+   "translation": "possível",
+   "example": "I doubt that it's possible.",
+   "exampleTranslation": "Duvido que seja possível."
+  },
+  {
+   "id": "en-w07-a12-v7",
+   "term": "support",
+   "translation": "apoiar",
+   "example": "Thank you for your support.",
+   "exampleTranslation": "Obrigado pelo seu apoio."
+  },
+  {
+   "id": "en-w07-a12-v8",
+   "term": "joke",
+   "translation": "piada",
+   "example": "It was only a joke.",
+   "exampleTranslation": "Era só uma brincadeira."
+  },
+  {
+   "id": "en-w07-a12-v9",
+   "term": "probably",
+   "translation": "provavelmente",
+   "example": "You probably don't remember me.",
+   "exampleTranslation": "Você provavelmente não se lembra de mim."
+  }
+ ],
+ "sources": [
+  "38605",
+  "285644",
+  "371760",
+  "2574440",
+  "6264902",
+  "6973445",
+  "2644069",
+  "357215",
+  "2283696"
+ ]
+}

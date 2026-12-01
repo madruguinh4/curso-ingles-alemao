@@ -1,0 +1,381 @@
+{
+ "id": "en-w16-a14",
+ "weekId": "en-w16",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "benefit",
+     "translation": "benefício"
+    },
+    {
+     "term": "Safety",
+     "translation": "segurança"
+    },
+    {
+     "term": "result",
+     "translation": "resultado"
+    },
+    {
+     "term": "quarter",
+     "translation": "quarto"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "benefit",
+     "translation": "benefício"
+    },
+    {
+     "term": "Safety",
+     "translation": "segurança"
+    },
+    {
+     "term": "result",
+     "translation": "resultado"
+    },
+    {
+     "term": "quarter",
+     "translation": "quarto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "dozen",
+     "translation": "dúzia"
+    },
+    {
+     "term": "several",
+     "translation": "vários"
+    },
+    {
+     "term": "weight",
+     "translation": "peso"
+    },
+    {
+     "term": "height",
+     "translation": "altura"
+    },
+    {
+     "term": "length",
+     "translation": "comprimento"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dozen",
+     "translation": "dúzia"
+    },
+    {
+     "term": "several",
+     "translation": "vários"
+    },
+    {
+     "term": "weight",
+     "translation": "peso"
+    },
+    {
+     "term": "height",
+     "translation": "altura"
+    },
+    {
+     "term": "length",
+     "translation": "comprimento"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w16-a14-s1",
+   "explanation": "benefit = benefício",
+   "example": {
+    "text": "This law will benefit the poor.",
+    "translation": "Esta lei beneficiará os pobres."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This law will benefit the poor.",
+   "rate": 1.05,
+   "options": [
+    "Segurança é a coisa mais importante.",
+    "Esta lei beneficiará os pobres.",
+    "Eu estou satisfeito com o resultado."
+   ],
+   "answer": 1,
+   "why": [
+    "“Segurança é a coisa mais importante.” se diz “Safety is the most important thing.”.",
+    "",
+    "“Eu estou satisfeito com o resultado.” se diz “I'm pleased with the result.”."
+   ]
+  },
+  {
+   "id": "en-w16-a14-s2",
+   "explanation": "Safety = segurança",
+   "example": {
+    "text": "Safety is the most important thing.",
+    "translation": "Segurança é a coisa mais importante."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Segurança é a coisa mais importante.”",
+   "tokens": [
+    "Safety",
+    "is",
+    "the",
+    "most",
+    "important",
+    "thing"
+   ],
+   "answer": "Safety is the most important thing"
+  },
+  {
+   "id": "en-w16-a14-s3",
+   "explanation": "result = resultado",
+   "example": {
+    "text": "I'm pleased with the result.",
+    "translation": "Eu estou satisfeito com o resultado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm pleased with the ___. (Eu estou satisfeito com o resultado.)",
+   "answers": [
+    "result"
+   ]
+  },
+  {
+   "id": "en-w16-a14-s4",
+   "explanation": "quarter = quarto",
+   "example": {
+    "text": "It's a quarter past nine.",
+    "translation": "São nove horas e quinze minutos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's a quarter past nine.",
+   "rate": 1.05,
+   "options": [
+    "Ela comprou duas dúzias de ovos.",
+    "São nove horas e quinze minutos.",
+    "Ela me deu vários livros."
+   ],
+   "answer": 1,
+   "why": [
+    "“Ela comprou duas dúzias de ovos.” se diz “She bought two dozen eggs.”.",
+    "",
+    "“Ela me deu vários livros.” se diz “She gave me several books.”."
+   ]
+  },
+  {
+   "id": "en-w16-a14-s5",
+   "explanation": "dozen = dúzia",
+   "example": {
+    "text": "She bought two dozen eggs.",
+    "translation": "Ela comprou duas dúzias de ovos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela comprou duas dúzias de ovos.”",
+   "tokens": [
+    "She",
+    "bought",
+    "two",
+    "dozen",
+    "eggs"
+   ],
+   "answer": "She bought two dozen eggs"
+  },
+  {
+   "id": "en-w16-a14-s6",
+   "explanation": "several = vários",
+   "example": {
+    "text": "She gave me several books.",
+    "translation": "Ela me deu vários livros."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She gave me ___ books. (Ela me deu vários livros.)",
+   "answers": [
+    "several"
+   ]
+  },
+  {
+   "id": "en-w16-a14-s7",
+   "explanation": "weight = peso",
+   "example": {
+    "text": "I want to lose weight.",
+    "translation": "Eu quero emagrecer."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I want to lose weight.",
+   "rate": 1.05,
+   "options": [
+    "Nós temos quase a mesma altura.",
+    "Qual o comprimento?",
+    "Eu quero emagrecer."
+   ],
+   "answer": 2,
+   "why": [
+    "“Nós temos quase a mesma altura.” se diz “We're about the same height.”.",
+    "“Qual o comprimento?” se diz “What length is it?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w16-a14-s8",
+   "explanation": "height = altura",
+   "example": {
+    "text": "We're about the same height.",
+    "translation": "Nós temos quase a mesma altura."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós temos quase a mesma altura.”",
+   "tokens": [
+    "We're",
+    "about",
+    "the",
+    "same",
+    "height"
+   ],
+   "answer": "We're about the same height"
+  },
+  {
+   "id": "en-w16-a14-s9",
+   "explanation": "length = comprimento",
+   "example": {
+    "text": "What length is it?",
+    "translation": "Qual o comprimento?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What ___ is it? (Qual o comprimento?)",
+   "answers": [
+    "length"
+   ]
+  },
+  {
+   "id": "en-w16-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This law will benefit the poor.",
+   "answers": [
+    "This law will benefit the poor."
+   ],
+   "explanation": "Esta lei beneficiará os pobres.",
+   "lang": "en",
+   "example": {
+    "text": "This law will benefit the poor.",
+    "translation": "Esta lei beneficiará os pobres."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w16-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "This law will benefit the poor.\nSafety is the most important thing.\nI'm pleased with the result.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w16-a14-v1",
+   "term": "benefit",
+   "translation": "benefício",
+   "example": "This law will benefit the poor.",
+   "exampleTranslation": "Esta lei beneficiará os pobres."
+  },
+  {
+   "id": "en-w16-a14-v2",
+   "term": "Safety",
+   "translation": "segurança",
+   "example": "Safety is the most important thing.",
+   "exampleTranslation": "Segurança é a coisa mais importante."
+  },
+  {
+   "id": "en-w16-a14-v3",
+   "term": "result",
+   "translation": "resultado",
+   "example": "I'm pleased with the result.",
+   "exampleTranslation": "Eu estou satisfeito com o resultado."
+  },
+  {
+   "id": "en-w16-a14-v4",
+   "term": "quarter",
+   "translation": "quarto",
+   "example": "It's a quarter past nine.",
+   "exampleTranslation": "São nove horas e quinze minutos."
+  },
+  {
+   "id": "en-w16-a14-v5",
+   "term": "dozen",
+   "translation": "dúzia",
+   "example": "She bought two dozen eggs.",
+   "exampleTranslation": "Ela comprou duas dúzias de ovos."
+  },
+  {
+   "id": "en-w16-a14-v6",
+   "term": "several",
+   "translation": "vários",
+   "example": "She gave me several books.",
+   "exampleTranslation": "Ela me deu vários livros."
+  },
+  {
+   "id": "en-w16-a14-v7",
+   "term": "weight",
+   "translation": "peso",
+   "example": "I want to lose weight.",
+   "exampleTranslation": "Eu quero emagrecer."
+  },
+  {
+   "id": "en-w16-a14-v8",
+   "term": "height",
+   "translation": "altura",
+   "example": "We're about the same height.",
+   "exampleTranslation": "Nós temos quase a mesma altura."
+  },
+  {
+   "id": "en-w16-a14-v9",
+   "term": "length",
+   "translation": "comprimento",
+   "example": "What length is it?",
+   "exampleTranslation": "Qual o comprimento?"
+  }
+ ],
+ "sources": [
+  "57136",
+  "795023",
+  "5850935",
+  "72293",
+  "310133",
+  "261026",
+  "259295",
+  "4649594",
+  "10617916"
+ ]
+}

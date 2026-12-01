@@ -1,0 +1,379 @@
+{
+ "id": "en-w14-a11",
+ "weekId": "en-w14",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "employee",
+     "translation": "funcionário"
+    },
+    {
+     "term": "colleague",
+     "translation": "colega de trabalho"
+    },
+    {
+     "term": "secretary",
+     "translation": "secretário"
+    },
+    {
+     "term": "contract",
+     "translation": "contrato"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "employee",
+     "translation": "funcionário"
+    },
+    {
+     "term": "colleague",
+     "translation": "colega de trabalho"
+    },
+    {
+     "term": "secretary",
+     "translation": "secretário"
+    },
+    {
+     "term": "contract",
+     "translation": "contrato"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "retire",
+     "translation": "aposentar-se"
+    },
+    {
+     "term": "hire",
+     "translation": "contratar"
+    },
+    {
+     "term": "Strike",
+     "translation": "greve"
+    },
+    {
+     "term": "tax",
+     "translation": "imposto"
+    },
+    {
+     "term": "profit",
+     "translation": "lucro"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "retire",
+     "translation": "aposentar-se"
+    },
+    {
+     "term": "hire",
+     "translation": "contratar"
+    },
+    {
+     "term": "Strike",
+     "translation": "greve"
+    },
+    {
+     "term": "tax",
+     "translation": "imposto"
+    },
+    {
+     "term": "profit",
+     "translation": "lucro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w14-a11-s1",
+   "explanation": "employee = funcionário",
+   "example": {
+    "text": "You're a good employee.",
+    "translation": "Você é um bom empregado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You're a good employee.",
+   "rate": 0.95,
+   "options": [
+    "Ele é meu colega.",
+    "A secretária dele não virá.",
+    "Você é um bom empregado."
+   ],
+   "answer": 2,
+   "why": [
+    "“Ele é meu colega.” se diz “He is my colleague.”.",
+    "“A secretária dele não virá.” se diz “His secretary is not coming.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w14-a11-s2",
+   "explanation": "colleague = colega de trabalho",
+   "example": {
+    "text": "He is my colleague.",
+    "translation": "Ele é meu colega."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele é meu colega.”",
+   "tokens": [
+    "He",
+    "is",
+    "my",
+    "colleague"
+   ],
+   "answer": "He is my colleague"
+  },
+  {
+   "id": "en-w14-a11-s3",
+   "explanation": "secretary = secretário",
+   "example": {
+    "text": "His secretary is not coming.",
+    "translation": "A secretária dele não virá."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "His ___ is not coming. (A secretária dele não virá.)",
+   "answers": [
+    "secretary"
+   ]
+  },
+  {
+   "id": "en-w14-a11-s4",
+   "explanation": "contract = contrato",
+   "example": {
+    "text": "Did you sign the contract?",
+    "translation": "Você assinou o contrato?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Did you sign the contract?",
+   "rate": 0.95,
+   "options": [
+    "Você assinou o contrato?",
+    "Não quero me aposentar nunca.",
+    "Por que devo contratá-lo?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não quero me aposentar nunca.” se diz “I never want to retire.”.",
+    "“Por que devo contratá-lo?” se diz “Why should I hire you?”."
+   ]
+  },
+  {
+   "id": "en-w14-a11-s5",
+   "explanation": "retire = aposentar-se",
+   "example": {
+    "text": "I never want to retire.",
+    "translation": "Não quero me aposentar nunca."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não quero me aposentar nunca.”",
+   "tokens": [
+    "I",
+    "never",
+    "want",
+    "to",
+    "retire"
+   ],
+   "answer": "I never want to retire"
+  },
+  {
+   "id": "en-w14-a11-s6",
+   "explanation": "hire = contratar",
+   "example": {
+    "text": "Why should I hire you?",
+    "translation": "Por que devo contratá-lo?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Why should I ___ you? (Por que devo contratá-lo?)",
+   "answers": [
+    "hire"
+   ]
+  },
+  {
+   "id": "en-w14-a11-s7",
+   "explanation": "Strike = greve",
+   "example": {
+    "text": "Strike his name from the list.",
+    "translation": "Retire o nome dele da lista."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Strike his name from the list.",
+   "rate": 0.95,
+   "options": [
+    "Retire o nome dele da lista.",
+    "De quanto é o imposto?",
+    "Tente lucrar em toda oportunidade."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“De quanto é o imposto?” se diz “How much is the tax?”.",
+    "“Tente lucrar em toda oportunidade.” se diz “Try to profit from every opportunity.”."
+   ]
+  },
+  {
+   "id": "en-w14-a11-s8",
+   "explanation": "tax = imposto",
+   "example": {
+    "text": "How much is the tax?",
+    "translation": "De quanto é o imposto?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “De quanto é o imposto?”",
+   "tokens": [
+    "How",
+    "much",
+    "is",
+    "the",
+    "tax"
+   ],
+   "answer": "How much is the tax"
+  },
+  {
+   "id": "en-w14-a11-s9",
+   "explanation": "profit = lucro",
+   "example": {
+    "text": "Try to profit from every opportunity.",
+    "translation": "Tente lucrar em toda oportunidade."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Try to ___ from every opportunity. (Tente lucrar em toda oportunidade.)",
+   "answers": [
+    "profit"
+   ]
+  },
+  {
+   "id": "en-w14-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "You're a good employee.",
+   "answers": [
+    "You're a good employee."
+   ],
+   "explanation": "Você é um bom empregado.",
+   "lang": "en",
+   "example": {
+    "text": "You're a good employee.",
+    "translation": "Você é um bom empregado."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w14-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "You're a good employee.\nHe is my colleague.\nHis secretary is not coming.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w14-a11-v1",
+   "term": "employee",
+   "translation": "funcionário",
+   "example": "You're a good employee.",
+   "exampleTranslation": "Você é um bom empregado."
+  },
+  {
+   "id": "en-w14-a11-v2",
+   "term": "colleague",
+   "translation": "colega de trabalho",
+   "example": "He is my colleague.",
+   "exampleTranslation": "Ele é meu colega."
+  },
+  {
+   "id": "en-w14-a11-v3",
+   "term": "secretary",
+   "translation": "secretário",
+   "example": "His secretary is not coming.",
+   "exampleTranslation": "A secretária dele não virá."
+  },
+  {
+   "id": "en-w14-a11-v4",
+   "term": "contract",
+   "translation": "contrato",
+   "example": "Did you sign the contract?",
+   "exampleTranslation": "Você assinou o contrato?"
+  },
+  {
+   "id": "en-w14-a11-v5",
+   "term": "retire",
+   "translation": "aposentar-se",
+   "example": "I never want to retire.",
+   "exampleTranslation": "Não quero me aposentar nunca."
+  },
+  {
+   "id": "en-w14-a11-v6",
+   "term": "hire",
+   "translation": "contratar",
+   "example": "Why should I hire you?",
+   "exampleTranslation": "Por que devo contratá-lo?"
+  },
+  {
+   "id": "en-w14-a11-v7",
+   "term": "Strike",
+   "translation": "greve",
+   "example": "Strike his name from the list.",
+   "exampleTranslation": "Retire o nome dele da lista."
+  },
+  {
+   "id": "en-w14-a11-v8",
+   "term": "tax",
+   "translation": "imposto",
+   "example": "How much is the tax?",
+   "exampleTranslation": "De quanto é o imposto?"
+  },
+  {
+   "id": "en-w14-a11-v9",
+   "term": "profit",
+   "translation": "lucro",
+   "example": "Try to profit from every opportunity.",
+   "exampleTranslation": "Tente lucrar em toda oportunidade."
+  }
+ ],
+ "sources": [
+  "6271107",
+  "1700362",
+  "8319037",
+  "3334032",
+  "1898363",
+  "1886455",
+  "29697",
+  "5000888",
+  "5136562"
+ ]
+}

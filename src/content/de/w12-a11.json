@@ -1,0 +1,368 @@
+{
+ "id": "de-w12-a11",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "schützen",
+     "translation": "proteger"
+    },
+    {
+     "term": "die Energie",
+     "translation": "energia"
+    },
+    {
+     "term": "der Strom",
+     "translation": "eletricidade"
+    },
+    {
+     "term": "die Luft",
+     "translation": "ar"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "schützen",
+     "translation": "proteger"
+    },
+    {
+     "term": "die Energie",
+     "translation": "energia"
+    },
+    {
+     "term": "der Strom",
+     "translation": "eletricidade"
+    },
+    {
+     "term": "die Luft",
+     "translation": "ar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "rund",
+     "translation": "redondo"
+    },
+    {
+     "term": "das Beispiel",
+     "translation": "exemplo"
+    },
+    {
+     "term": "der Vorteil",
+     "translation": "vantagem"
+    },
+    {
+     "term": "der Nachteil",
+     "translation": "desvantagem"
+    },
+    {
+     "term": "die Entwicklung",
+     "translation": "desenvolvimento"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "rund",
+     "translation": "redondo"
+    },
+    {
+     "term": "das Beispiel",
+     "translation": "exemplo"
+    },
+    {
+     "term": "der Vorteil",
+     "translation": "vantagem"
+    },
+    {
+     "term": "der Nachteil",
+     "translation": "desvantagem"
+    },
+    {
+     "term": "die Entwicklung",
+     "translation": "desenvolvimento"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w12-a11-s1",
+   "explanation": "schützen = proteger",
+   "example": {
+    "text": "Wir müssen die Umwelt schützen.",
+    "translation": "Temos que proteger o meio ambiente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir müssen die Umwelt schützen.",
+   "rate": 0.95,
+   "options": [
+    "Temos que proteger o meio ambiente.",
+    "A energia está ficando cara.",
+    "Estamos sem eletricidade hoje."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A energia está ficando cara.” se diz “Die Energie wird teuer.”.",
+    "“Estamos sem eletricidade hoje.” se diz “Wir haben heute keinen Strom.”."
+   ]
+  },
+  {
+   "id": "de-w12-a11-s2",
+   "explanation": "Energie = energia",
+   "example": {
+    "text": "Die Energie wird teuer.",
+    "translation": "A energia está ficando cara."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A energia está ficando cara.”",
+   "tokens": [
+    "Die",
+    "Energie",
+    "wird",
+    "teuer"
+   ],
+   "answer": "Die Energie wird teuer"
+  },
+  {
+   "id": "de-w12-a11-s3",
+   "explanation": "Strom = eletricidade",
+   "example": {
+    "text": "Wir haben heute keinen Strom.",
+    "translation": "Estamos sem eletricidade hoje."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir haben heute keinen ___. (Estamos sem eletricidade hoje.)",
+   "answers": [
+    "Strom"
+   ]
+  },
+  {
+   "id": "de-w12-a11-s4",
+   "explanation": "Luft = ar",
+   "example": {
+    "text": "Die Luft ist hier sehr gut.",
+    "translation": "O ar aqui é muito bom."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Luft ist hier sehr gut.",
+   "rate": 0.95,
+   "options": [
+    "O ar aqui é muito bom.",
+    "A mesa é redonda.",
+    "É um bom exemplo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A mesa é redonda.” se diz “Der Tisch ist rund.”.",
+    "“É um bom exemplo.” se diz “Das ist ein gutes Beispiel.”."
+   ]
+  },
+  {
+   "id": "de-w12-a11-s5",
+   "explanation": "rund = redondo",
+   "example": {
+    "text": "Der Tisch ist rund.",
+    "translation": "A mesa é redonda."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A mesa é redonda.”",
+   "tokens": [
+    "Der",
+    "Tisch",
+    "ist",
+    "rund"
+   ],
+   "answer": "Der Tisch ist rund"
+  },
+  {
+   "id": "de-w12-a11-s6",
+   "explanation": "Beispiel = exemplo",
+   "example": {
+    "text": "Das ist ein gutes Beispiel.",
+    "translation": "É um bom exemplo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist ein gutes ___. (É um bom exemplo.)",
+   "answers": [
+    "Beispiel"
+   ]
+  },
+  {
+   "id": "de-w12-a11-s7",
+   "explanation": "Vorteil = vantagem",
+   "example": {
+    "text": "Das ist ein großer Vorteil.",
+    "translation": "É uma grande vantagem."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das ist ein großer Vorteil.",
+   "rate": 0.95,
+   "options": [
+    "É uma grande vantagem.",
+    "É uma grande desvantagem.",
+    "O desenvolvimento é muito bom."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“É uma grande desvantagem.” se diz “Das ist ein großer Nachteil.”.",
+    "“O desenvolvimento é muito bom.” se diz “Die Entwicklung ist sehr gut.”."
+   ]
+  },
+  {
+   "id": "de-w12-a11-s8",
+   "explanation": "Nachteil = desvantagem",
+   "example": {
+    "text": "Das ist ein großer Nachteil.",
+    "translation": "É uma grande desvantagem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É uma grande desvantagem.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "ein",
+    "großer",
+    "Nachteil"
+   ],
+   "answer": "Das ist ein großer Nachteil"
+  },
+  {
+   "id": "de-w12-a11-s9",
+   "explanation": "Entwicklung = desenvolvimento",
+   "example": {
+    "text": "Die Entwicklung ist sehr gut.",
+    "translation": "O desenvolvimento é muito bom."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist sehr gut. (O desenvolvimento é muito bom.)",
+   "answers": [
+    "Entwicklung"
+   ]
+  },
+  {
+   "id": "de-w12-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wir müssen die Umwelt schützen.",
+   "answers": [
+    "Wir müssen die Umwelt schützen."
+   ],
+   "explanation": "Temos que proteger o meio ambiente.",
+   "lang": "de",
+   "example": {
+    "text": "Wir müssen die Umwelt schützen.",
+    "translation": "Temos que proteger o meio ambiente."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w12-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Wir müssen die Umwelt schützen.\nDie Energie wird teuer.\nWir haben heute keinen Strom.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w12-a11-v1",
+   "term": "schützen",
+   "translation": "proteger",
+   "example": "Wir müssen die Umwelt schützen.",
+   "exampleTranslation": "Temos que proteger o meio ambiente."
+  },
+  {
+   "id": "de-w12-a11-v2",
+   "term": "die Energie",
+   "translation": "energia",
+   "example": "Die Energie wird teuer.",
+   "exampleTranslation": "A energia está ficando cara."
+  },
+  {
+   "id": "de-w12-a11-v3",
+   "term": "der Strom",
+   "translation": "eletricidade",
+   "example": "Wir haben heute keinen Strom.",
+   "exampleTranslation": "Estamos sem eletricidade hoje."
+  },
+  {
+   "id": "de-w12-a11-v4",
+   "term": "die Luft",
+   "translation": "ar",
+   "example": "Die Luft ist hier sehr gut.",
+   "exampleTranslation": "O ar aqui é muito bom."
+  },
+  {
+   "id": "de-w12-a11-v5",
+   "term": "rund",
+   "translation": "redondo",
+   "example": "Der Tisch ist rund.",
+   "exampleTranslation": "A mesa é redonda."
+  },
+  {
+   "id": "de-w12-a11-v6",
+   "term": "das Beispiel",
+   "translation": "exemplo",
+   "example": "Das ist ein gutes Beispiel.",
+   "exampleTranslation": "É um bom exemplo."
+  },
+  {
+   "id": "de-w12-a11-v7",
+   "term": "der Vorteil",
+   "translation": "vantagem",
+   "example": "Das ist ein großer Vorteil.",
+   "exampleTranslation": "É uma grande vantagem."
+  },
+  {
+   "id": "de-w12-a11-v8",
+   "term": "der Nachteil",
+   "translation": "desvantagem",
+   "example": "Das ist ein großer Nachteil.",
+   "exampleTranslation": "É uma grande desvantagem."
+  },
+  {
+   "id": "de-w12-a11-v9",
+   "term": "die Entwicklung",
+   "translation": "desenvolvimento",
+   "example": "Die Entwicklung ist sehr gut.",
+   "exampleTranslation": "O desenvolvimento é muito bom."
+  }
+ ],
+ "sources": []
+}

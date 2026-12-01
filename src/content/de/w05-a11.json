@@ -1,0 +1,381 @@
+{
+ "id": "de-w05-a11",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Kamera",
+     "translation": "câmera"
+    },
+    {
+     "term": "danken",
+     "translation": "agradecer"
+    },
+    {
+     "term": "der Erfolg",
+     "translation": "sucesso"
+    },
+    {
+     "term": "sprach",
+     "translation": "falava"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Kamera",
+     "translation": "câmera"
+    },
+    {
+     "term": "danken",
+     "translation": "agradecer"
+    },
+    {
+     "term": "der Erfolg",
+     "translation": "sucesso"
+    },
+    {
+     "term": "sprach",
+     "translation": "falava"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "erklärt",
+     "translation": "explicado"
+    },
+    {
+     "term": "geschlossen",
+     "translation": "fechado"
+    },
+    {
+     "term": "redet",
+     "translation": "(ele) conversa"
+    },
+    {
+     "term": "Vergnügen",
+     "translation": "prazer"
+    },
+    {
+     "term": "Engel",
+     "translation": "anjo"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "erklärt",
+     "translation": "explicado"
+    },
+    {
+     "term": "geschlossen",
+     "translation": "fechado"
+    },
+    {
+     "term": "redet",
+     "translation": "(ele) conversa"
+    },
+    {
+     "term": "Vergnügen",
+     "translation": "prazer"
+    },
+    {
+     "term": "Engel",
+     "translation": "anjo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w05-a11-s1",
+   "explanation": "Kamera = câmera",
+   "example": {
+    "text": "Ich habe meine Kamera verloren.",
+    "translation": "Perdi a minha câmera."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich habe meine Kamera verloren.",
+   "rate": 0.8,
+   "options": [
+    "Você não tem que me agradecer.",
+    "Perdi a minha câmera.",
+    "Desejamos muito sucesso ao senhor."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você não tem que me agradecer.” se diz “Sie brauchen mir nicht zu danken.”.",
+    "",
+    "“Desejamos muito sucesso ao senhor.” se diz “Wir wünschen Ihnen viel Erfolg.”."
+   ]
+  },
+  {
+   "id": "de-w05-a11-s2",
+   "explanation": "danken = agradecer",
+   "example": {
+    "text": "Sie brauchen mir nicht zu danken.",
+    "translation": "Você não tem que me agradecer."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você não tem que me agradecer.”",
+   "tokens": [
+    "Sie",
+    "brauchen",
+    "mir",
+    "nicht",
+    "zu",
+    "danken"
+   ],
+   "answer": "Sie brauchen mir nicht zu danken"
+  },
+  {
+   "id": "de-w05-a11-s3",
+   "explanation": "Erfolg = sucesso",
+   "example": {
+    "text": "Wir wünschen Ihnen viel Erfolg.",
+    "translation": "Desejamos muito sucesso ao senhor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir wünschen Ihnen viel ___. (Desejamos muito sucesso ao senhor.)",
+   "answers": [
+    "Erfolg"
+   ]
+  },
+  {
+   "id": "de-w05-a11-s4",
+   "explanation": "sprach = falava",
+   "example": {
+    "text": "Sie sprach mich auf Spanisch an.",
+    "translation": "Falou comigo em espanhol."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie sprach mich auf Spanisch an.",
+   "rate": 0.8,
+   "options": [
+    "Já expliquei tudo isso.",
+    "Falou comigo em espanhol.",
+    "No domingo tudo fica fechado."
+   ],
+   "answer": 1,
+   "why": [
+    "“Já expliquei tudo isso.” se diz “Ich habe das alles erklärt.”.",
+    "",
+    "“No domingo tudo fica fechado.” se diz “Am Sonntag ist alles geschlossen.”."
+   ]
+  },
+  {
+   "id": "de-w05-a11-s5",
+   "explanation": "erklärt = explicado",
+   "example": {
+    "text": "Ich habe das alles erklärt.",
+    "translation": "Já expliquei tudo isso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Já expliquei tudo isso.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "das",
+    "alles",
+    "erklärt"
+   ],
+   "answer": "Ich habe das alles erklärt"
+  },
+  {
+   "id": "de-w05-a11-s6",
+   "explanation": "geschlossen = fechado",
+   "example": {
+    "text": "Am Sonntag ist alles geschlossen.",
+    "translation": "No domingo tudo fica fechado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Am Sonntag ist alles ___. (No domingo tudo fica fechado.)",
+   "answers": [
+    "geschlossen"
+   ]
+  },
+  {
+   "id": "de-w05-a11-s7",
+   "explanation": "redet = (ele) conversa",
+   "example": {
+    "text": "Mein Freund redet viel.",
+    "translation": "Meu amigo fala muito."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mein Freund redet viel.",
+   "rate": 0.8,
+   "options": [
+    "É um prazer, meu amigo.",
+    "Você é um anjo!",
+    "Meu amigo fala muito."
+   ],
+   "answer": 2,
+   "why": [
+    "“É um prazer, meu amigo.” se diz “Es ist mir ein Vergnügen, mein Freund.”.",
+    "“Você é um anjo!” se diz “Du bist ein Engel!”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w05-a11-s8",
+   "explanation": "Vergnügen = prazer",
+   "example": {
+    "text": "Es ist mir ein Vergnügen, mein Freund.",
+    "translation": "É um prazer, meu amigo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É um prazer, meu amigo.”",
+   "tokens": [
+    "Es",
+    "ist",
+    "mir",
+    "ein",
+    "Vergnügen",
+    "mein",
+    "Freund"
+   ],
+   "answer": "Es ist mir ein Vergnügen mein Freund"
+  },
+  {
+   "id": "de-w05-a11-s9",
+   "explanation": "Engel = anjo",
+   "example": {
+    "text": "Du bist ein Engel!",
+    "translation": "Você é um anjo!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du bist ein ___! (Você é um anjo!)",
+   "answers": [
+    "Engel"
+   ]
+  },
+  {
+   "id": "de-w05-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich habe meine Kamera verloren.",
+   "answers": [
+    "Ich habe meine Kamera verloren."
+   ],
+   "explanation": "Perdi a minha câmera.",
+   "lang": "de",
+   "example": {
+    "text": "Ich habe meine Kamera verloren.",
+    "translation": "Perdi a minha câmera."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w05-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich habe meine Kamera verloren.\nSie brauchen mir nicht zu danken.\nWir wünschen Ihnen viel Erfolg.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w05-a11-v1",
+   "term": "Kamera",
+   "translation": "câmera",
+   "example": "Ich habe meine Kamera verloren.",
+   "exampleTranslation": "Perdi a minha câmera."
+  },
+  {
+   "id": "de-w05-a11-v2",
+   "term": "danken",
+   "translation": "agradecer",
+   "example": "Sie brauchen mir nicht zu danken.",
+   "exampleTranslation": "Você não tem que me agradecer."
+  },
+  {
+   "id": "de-w05-a11-v3",
+   "term": "der Erfolg",
+   "translation": "sucesso",
+   "example": "Wir wünschen Ihnen viel Erfolg.",
+   "exampleTranslation": "Desejamos muito sucesso ao senhor."
+  },
+  {
+   "id": "de-w05-a11-v4",
+   "term": "sprach",
+   "translation": "falava",
+   "example": "Sie sprach mich auf Spanisch an.",
+   "exampleTranslation": "Falou comigo em espanhol."
+  },
+  {
+   "id": "de-w05-a11-v5",
+   "term": "erklärt",
+   "translation": "explicado",
+   "example": "Ich habe das alles erklärt.",
+   "exampleTranslation": "Já expliquei tudo isso."
+  },
+  {
+   "id": "de-w05-a11-v6",
+   "term": "geschlossen",
+   "translation": "fechado",
+   "example": "Am Sonntag ist alles geschlossen.",
+   "exampleTranslation": "No domingo tudo fica fechado."
+  },
+  {
+   "id": "de-w05-a11-v7",
+   "term": "redet",
+   "translation": "(ele) conversa",
+   "example": "Mein Freund redet viel.",
+   "exampleTranslation": "Meu amigo fala muito."
+  },
+  {
+   "id": "de-w05-a11-v8",
+   "term": "Vergnügen",
+   "translation": "prazer",
+   "example": "Es ist mir ein Vergnügen, mein Freund.",
+   "exampleTranslation": "É um prazer, meu amigo."
+  },
+  {
+   "id": "de-w05-a11-v9",
+   "term": "Engel",
+   "translation": "anjo",
+   "example": "Du bist ein Engel!",
+   "exampleTranslation": "Você é um anjo!"
+  }
+ ],
+ "sources": [
+  "396503",
+  "1907365",
+  "966156",
+  "12553153",
+  "4849300",
+  "3238559",
+  "361"
+ ]
+}

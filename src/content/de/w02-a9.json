@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "wach",
-     "translation": "acordado"
+     "term": "fast",
+     "translation": "quase"
     },
     {
-     "term": "arm",
-     "translation": "pobre, braço"
+     "term": "vorbei",
+     "translation": "terminado"
     },
     {
-     "term": "zuhause",
-     "translation": "em casa"
+     "term": "gerne",
+     "translation": "com prazer"
     },
     {
-     "term": "London",
-     "translation": "Londres"
-    },
-    {
-     "term": "verzeihen",
-     "translation": "perdoar"
+     "term": "die Tochter",
+     "translation": "filha"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "wach",
-     "translation": "acordado"
+     "term": "fast",
+     "translation": "quase"
     },
     {
-     "term": "arm",
-     "translation": "pobre, braço"
+     "term": "vorbei",
+     "translation": "terminado"
     },
     {
-     "term": "zuhause",
-     "translation": "em casa"
+     "term": "gerne",
+     "translation": "com prazer"
     },
     {
-     "term": "London",
-     "translation": "Londres"
-    },
-    {
-     "term": "verzeihen",
-     "translation": "perdoar"
+     "term": "die Tochter",
+     "translation": "filha"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "zufrieden",
-     "translation": "satisfeito"
+     "term": "versuchen",
+     "translation": "tentar"
     },
     {
-     "term": "nachts",
-     "translation": "de noite"
+     "term": "Schatz",
+     "translation": "tesouro, querido"
     },
     {
-     "term": "schläft",
-     "translation": "(ele) dorme"
+     "term": "endlich",
+     "translation": "finalmente"
     },
     {
-     "term": "Tiere",
-     "translation": "animais"
+     "term": "Freundin",
+     "translation": "amiga, namorada"
     },
     {
-     "term": "gerade",
-     "translation": "agora mesmo"
+     "term": "Papa",
+     "translation": "papai"
     }
    ]
   },
@@ -91,227 +83,248 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "zufrieden",
-     "translation": "satisfeito"
+     "term": "versuchen",
+     "translation": "tentar"
     },
     {
-     "term": "nachts",
-     "translation": "de noite"
+     "term": "Schatz",
+     "translation": "tesouro, querido"
     },
     {
-     "term": "schläft",
-     "translation": "(ele) dorme"
+     "term": "endlich",
+     "translation": "finalmente"
     },
     {
-     "term": "Tiere",
-     "translation": "animais"
+     "term": "Freundin",
+     "translation": "amiga, namorada"
     },
     {
-     "term": "gerade",
-     "translation": "agora mesmo"
+     "term": "Papa",
+     "translation": "papai"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w02-a9-s1",
-   "explanation": "wach = acordado",
+   "explanation": "fast = quase",
    "example": {
-    "text": "Ich bin wach.",
-    "translation": "Estou acordado."
+    "text": "Ich bin fast fertig.",
+    "translation": "Estou quase pronta."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich bin wach.",
+   "text": "Ich bin fast fertig.",
    "rate": 0.8,
    "options": [
-    "Sou pobre.",
-    "Queira ligar para casa, senhor!",
-    "Estou acordado."
+    "Isso passa!",
+    "Eu gosto de trabalhar.",
+    "Estou quase pronta."
    ],
    "answer": 2,
    "why": [
-    "“Sou pobre.” se diz “Ich bin arm.”.",
-    "“Queira ligar para casa, senhor!” se diz “Rufen Sie zuhause an!”.",
+    "“Isso passa!” se diz “Das geht vorbei.”.",
+    "“Eu gosto de trabalhar.” se diz “Ich arbeite gerne.”.",
     ""
    ]
   },
   {
    "id": "de-w02-a9-s2",
-   "explanation": "arm = pobre, braço",
+   "explanation": "vorbei = terminado",
    "example": {
-    "text": "Ich bin arm.",
-    "translation": "Sou pobre."
+    "text": "Das geht vorbei.",
+    "translation": "Isso passa!"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Sou pobre.”",
+   "prompt": "Monte: “Isso passa!”",
    "tokens": [
-    "Ich",
-    "bin",
-    "arm"
+    "Das",
+    "geht",
+    "vorbei"
    ],
-   "answer": "Ich bin arm"
+   "answer": "Das geht vorbei"
   },
   {
    "id": "de-w02-a9-s3",
-   "explanation": "zuhause = em casa",
+   "explanation": "gerne = com prazer",
    "example": {
-    "text": "Rufen Sie zuhause an!",
-    "translation": "Queira ligar para casa, senhor!"
+    "text": "Ich arbeite gerne.",
+    "translation": "Eu gosto de trabalhar."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Rufen Sie ___ an! (Queira ligar para casa, senhor!)",
+   "prompt": "Ich arbeite ___. (Eu gosto de trabalhar.)",
    "answers": [
-    "zuhause"
+    "gerne"
    ]
   },
   {
    "id": "de-w02-a9-s4",
-   "explanation": "London = Londres",
+   "explanation": "Tochter = filha",
    "example": {
-    "text": "Ich bin in London.",
-    "translation": "Estou em Londres."
+    "text": "Meine Tochter ist achtzehn.",
+    "translation": "Minha filha tem dezoito anos."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich bin in London.",
+   "text": "Meine Tochter ist achtzehn.",
    "rate": 0.8,
    "options": [
-    "Estou em Londres.",
-    "Você pode me perdoar?",
-    "Estou satisfeito."
+    "Minha filha tem dezoito anos.",
+    "Nós tentamos.",
+    "Onde você está, minha querida?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você pode me perdoar?” se diz “Kannst du mir verzeihen?”.",
-    "“Estou satisfeito.” se diz “Ich bin zufrieden.”."
+    "“Nós tentamos.” se diz “Wir versuchen es.”.",
+    "“Onde você está, minha querida?” se diz “Wo bist du, mein Schatz?”."
    ]
   },
   {
    "id": "de-w02-a9-s5",
-   "explanation": "verzeihen = perdoar",
+   "explanation": "versuchen = tentar",
    "example": {
-    "text": "Kannst du mir verzeihen?",
-    "translation": "Você pode me perdoar?"
+    "text": "Wir versuchen es.",
+    "translation": "Nós tentamos."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você pode me perdoar?”",
+   "prompt": "Monte: “Nós tentamos.”",
    "tokens": [
-    "Kannst",
-    "du",
-    "mir",
-    "verzeihen"
+    "Wir",
+    "versuchen",
+    "es"
    ],
-   "answer": "Kannst du mir verzeihen"
+   "answer": "Wir versuchen es"
   },
   {
    "id": "de-w02-a9-s6",
-   "explanation": "zufrieden = satisfeito",
+   "explanation": "Schatz = tesouro, querido",
    "example": {
-    "text": "Ich bin zufrieden.",
-    "translation": "Estou satisfeito."
+    "text": "Wo bist du, mein Schatz?",
+    "translation": "Onde você está, minha querida?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich bin ___. (Estou satisfeito.)",
+   "prompt": "Wo bist du, mein ___? (Onde você está, minha querida?)",
    "answers": [
-    "zufrieden"
+    "Schatz"
    ]
   },
   {
    "id": "de-w02-a9-s7",
-   "explanation": "nachts = de noite",
+   "explanation": "endlich = finalmente",
    "example": {
-    "text": "Ich arbeite nachts.",
-    "translation": "Trabalho de noite."
+    "text": "Es ist endlich vorbei.",
+    "translation": "Finalmente acabou."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich arbeite nachts.",
+   "text": "Es ist endlich vorbei.",
    "rate": 0.8,
    "options": [
-    "Trabalho de noite.",
-    "Ele gosta de dormir.",
-    "Humanos são animais."
+    "Finalmente acabou.",
+    "Esta é minha amiga.",
+    "Onde está papai?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Ele gosta de dormir.” se diz “Er schläft gerne.”.",
-    "“Humanos são animais.” se diz “Menschen sind Tiere.”."
+    "“Esta é minha amiga.” se diz “Sie ist meine Freundin.”.",
+    "“Onde está papai?” se diz “Wo ist Papa?”."
    ]
   },
   {
    "id": "de-w02-a9-s8",
-   "explanation": "schläft = (ele) dorme",
+   "explanation": "Freundin = amiga, namorada",
    "example": {
-    "text": "Er schläft gerne.",
-    "translation": "Ele gosta de dormir."
+    "text": "Sie ist meine Freundin.",
+    "translation": "Esta é minha amiga."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Ele gosta de dormir.”",
+   "prompt": "Monte: “Esta é minha amiga.”",
    "tokens": [
-    "Er",
-    "schläft",
-    "gerne"
+    "Sie",
+    "ist",
+    "meine",
+    "Freundin"
    ],
-   "answer": "Er schläft gerne"
+   "answer": "Sie ist meine Freundin"
   },
   {
    "id": "de-w02-a9-s9",
-   "explanation": "Tiere = animais",
+   "explanation": "Papa = papai",
    "example": {
-    "text": "Menschen sind Tiere.",
-    "translation": "Humanos são animais."
+    "text": "Wo ist Papa?",
+    "translation": "Onde está papai?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Menschen sind ___. (Humanos são animais.)",
+   "prompt": "Wo ist ___? (Onde está papai?)",
    "answers": [
-    "Tiere"
-   ]
-  },
-  {
-   "id": "de-w02-a9-s10",
-   "explanation": "gerade = agora mesmo",
-   "example": {
-    "text": "Ich arbeite gerade.",
-    "translation": "Estou trabalhando agora."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich arbeite gerade.",
-   "rate": 0.8,
-   "options": [
-    "Estou acordado.",
-    "Estou trabalhando agora.",
-    "Sou pobre."
-   ],
-   "answer": 1,
-   "why": [
-    "“Estou acordado.” se diz “Ich bin wach.”.",
-    "",
-    "“Sou pobre.” se diz “Ich bin arm.”."
+    "Papa"
    ]
   },
   {
    "id": "de-w02-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich bin wach.",
+   "text": "Ich bin fast fertig.",
    "answers": [
-    "Ich bin wach."
+    "Ich bin fast fertig."
    ],
-   "explanation": "Estou acordado.",
+   "explanation": "Estou quase pronta.",
    "lang": "de",
    "example": {
-    "text": "Ich bin wach.",
-    "translation": "Estou acordado."
+    "text": "Ich bin fast fertig.",
+    "translation": "Estou quase pronta."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Leo",
+   "sentences": [
+    {
+     "text": "Das ist Leo.",
+     "translation": "Este é o Leo."
+    },
+    {
+     "text": "Er ist zwanzig Jahre alt und kommt aus Japan.",
+     "translation": "Ele tem vinte anos e vem do Japão."
+    },
+    {
+     "text": "Er ist Student und lernt Deutsch.",
+     "translation": "Ele é estudante e aprende alemão."
+    },
+    {
+     "text": "Wie alt bist du?",
+     "translation": "Quantos anos você tem?"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Leo aprende?",
+   "options": [
+    "Português",
+    "Japonês",
+    "Alemão"
+   ],
+   "answer": 2,
+   "explanation": "Alemão.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Er ist Student und lernt Deutsch.",
+    "translation": "Ele é estudante e aprende alemão."
    }
   }
  ],
@@ -320,7 +333,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich bin wach.\nIch bin arm.\nRufen Sie zuhause an!",
+  "model": "Ich bin fast fertig.\nDas geht vorbei.\nIch arbeite gerne.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -330,85 +343,76 @@
  "vocabulary": [
   {
    "id": "de-w02-a9-v1",
-   "term": "wach",
-   "translation": "acordado",
-   "example": "Ich bin wach.",
-   "exampleTranslation": "Estou acordado."
+   "term": "fast",
+   "translation": "quase",
+   "example": "Ich bin fast fertig.",
+   "exampleTranslation": "Estou quase pronta."
   },
   {
    "id": "de-w02-a9-v2",
-   "term": "arm",
-   "translation": "pobre, braço",
-   "example": "Ich bin arm.",
-   "exampleTranslation": "Sou pobre."
+   "term": "vorbei",
+   "translation": "terminado",
+   "example": "Das geht vorbei.",
+   "exampleTranslation": "Isso passa!"
   },
   {
    "id": "de-w02-a9-v3",
-   "term": "zuhause",
-   "translation": "em casa",
-   "example": "Rufen Sie zuhause an!",
-   "exampleTranslation": "Queira ligar para casa, senhor!"
+   "term": "gerne",
+   "translation": "com prazer",
+   "example": "Ich arbeite gerne.",
+   "exampleTranslation": "Eu gosto de trabalhar."
   },
   {
    "id": "de-w02-a9-v4",
-   "term": "London",
-   "translation": "Londres",
-   "example": "Ich bin in London.",
-   "exampleTranslation": "Estou em Londres."
+   "term": "die Tochter",
+   "translation": "filha",
+   "example": "Meine Tochter ist achtzehn.",
+   "exampleTranslation": "Minha filha tem dezoito anos."
   },
   {
    "id": "de-w02-a9-v5",
-   "term": "verzeihen",
-   "translation": "perdoar",
-   "example": "Kannst du mir verzeihen?",
-   "exampleTranslation": "Você pode me perdoar?"
+   "term": "versuchen",
+   "translation": "tentar",
+   "example": "Wir versuchen es.",
+   "exampleTranslation": "Nós tentamos."
   },
   {
    "id": "de-w02-a9-v6",
-   "term": "zufrieden",
-   "translation": "satisfeito",
-   "example": "Ich bin zufrieden.",
-   "exampleTranslation": "Estou satisfeito."
+   "term": "Schatz",
+   "translation": "tesouro, querido",
+   "example": "Wo bist du, mein Schatz?",
+   "exampleTranslation": "Onde você está, minha querida?"
   },
   {
    "id": "de-w02-a9-v7",
-   "term": "nachts",
-   "translation": "de noite",
-   "example": "Ich arbeite nachts.",
-   "exampleTranslation": "Trabalho de noite."
+   "term": "endlich",
+   "translation": "finalmente",
+   "example": "Es ist endlich vorbei.",
+   "exampleTranslation": "Finalmente acabou."
   },
   {
    "id": "de-w02-a9-v8",
-   "term": "schläft",
-   "translation": "(ele) dorme",
-   "example": "Er schläft gerne.",
-   "exampleTranslation": "Ele gosta de dormir."
+   "term": "Freundin",
+   "translation": "amiga, namorada",
+   "example": "Sie ist meine Freundin.",
+   "exampleTranslation": "Esta é minha amiga."
   },
   {
    "id": "de-w02-a9-v9",
-   "term": "Tiere",
-   "translation": "animais",
-   "example": "Menschen sind Tiere.",
-   "exampleTranslation": "Humanos são animais."
-  },
-  {
-   "id": "de-w02-a9-v10",
-   "term": "gerade",
-   "translation": "agora mesmo",
-   "example": "Ich arbeite gerade.",
-   "exampleTranslation": "Estou trabalhando agora."
+   "term": "Papa",
+   "translation": "papai",
+   "example": "Wo ist Papa?",
+   "exampleTranslation": "Onde está papai?"
   }
  ],
  "sources": [
-  "1313714",
-  "435635",
-  "1958630",
-  "632958",
-  "737330",
-  "924669",
-  "1341582",
-  "1678703",
-  "10357203",
-  "9735239"
+  "831",
+  "1222765",
+  "362810",
+  "1300435",
+  "7061760",
+  "9940852",
+  "632489",
+  "595502"
  ]
 }

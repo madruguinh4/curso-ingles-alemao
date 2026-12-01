@@ -1,0 +1,377 @@
+{
+ "id": "en-w01-a14",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Food",
+     "translation": "comida"
+    },
+    {
+     "term": "sad",
+     "translation": "triste"
+    },
+    {
+     "term": "lazy",
+     "translation": "preguiçoso"
+    },
+    {
+     "term": "special",
+     "translation": "especial"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Food",
+     "translation": "comida"
+    },
+    {
+     "term": "sad",
+     "translation": "triste"
+    },
+    {
+     "term": "lazy",
+     "translation": "preguiçoso"
+    },
+    {
+     "term": "special",
+     "translation": "especial"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "boring",
+     "translation": "chato"
+    },
+    {
+     "term": "pencil",
+     "translation": "lápis"
+    },
+    {
+     "term": "pretty",
+     "translation": "bonito"
+    },
+    {
+     "term": "word",
+     "translation": "palavra"
+    },
+    {
+     "term": "radio",
+     "translation": "rádio"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "boring",
+     "translation": "chato"
+    },
+    {
+     "term": "pencil",
+     "translation": "lápis"
+    },
+    {
+     "term": "pretty",
+     "translation": "bonito"
+    },
+    {
+     "term": "word",
+     "translation": "palavra"
+    },
+    {
+     "term": "radio",
+     "translation": "rádio"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w01-a14-s1",
+   "explanation": "Food = comida",
+   "example": {
+    "text": "Food is not love.",
+    "translation": "Comida não é amor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Food is not love.",
+   "rate": 0.8,
+   "options": [
+    "Você está triste?",
+    "Comida não é amor.",
+    "Você é preguiçoso!"
+   ],
+   "answer": 1,
+   "why": [
+    "“Você está triste?” se diz “Are you sad?”.",
+    "",
+    "“Você é preguiçoso!” se diz “You are lazy!”."
+   ]
+  },
+  {
+   "id": "en-w01-a14-s2",
+   "explanation": "sad = triste",
+   "example": {
+    "text": "Are you sad?",
+    "translation": "Você está triste?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você está triste?”",
+   "tokens": [
+    "Are",
+    "you",
+    "sad"
+   ],
+   "answer": "Are you sad"
+  },
+  {
+   "id": "en-w01-a14-s3",
+   "explanation": "lazy = preguiçoso",
+   "example": {
+    "text": "You are lazy!",
+    "translation": "Você é preguiçoso!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You are ___! (Você é preguiçoso!)",
+   "answers": [
+    "lazy"
+   ]
+  },
+  {
+   "id": "en-w01-a14-s4",
+   "explanation": "special = especial",
+   "example": {
+    "text": "You are special.",
+    "translation": "Você é especial."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You are special.",
+   "rate": 0.8,
+   "options": [
+    "Eu sei que Tom é chato.",
+    "Você é especial.",
+    "Onde está o meu lápis?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu sei que Tom é chato.” se diz “I know Tom is boring.”.",
+    "",
+    "“Onde está o meu lápis?” se diz “Where is my pencil?”."
+   ]
+  },
+  {
+   "id": "en-w01-a14-s5",
+   "explanation": "boring = chato",
+   "example": {
+    "text": "I know Tom is boring.",
+    "translation": "Eu sei que Tom é chato."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sei que Tom é chato.”",
+   "tokens": [
+    "I",
+    "know",
+    "Tom",
+    "is",
+    "boring"
+   ],
+   "answer": "I know Tom is boring"
+  },
+  {
+   "id": "en-w01-a14-s6",
+   "explanation": "pencil = lápis",
+   "example": {
+    "text": "Where is my pencil?",
+    "translation": "Onde está o meu lápis?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Where is my ___? (Onde está o meu lápis?)",
+   "answers": [
+    "pencil"
+   ]
+  },
+  {
+   "id": "en-w01-a14-s7",
+   "explanation": "pretty = bonito",
+   "example": {
+    "text": "She is a pretty girl.",
+    "translation": "Ela é uma garota bonita."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She is a pretty girl.",
+   "rate": 0.8,
+   "options": [
+    "Vocês têm a minha palavra.",
+    "Eu tenho um rádio.",
+    "Ela é uma garota bonita."
+   ],
+   "answer": 2,
+   "why": [
+    "“Vocês têm a minha palavra.” se diz “You have my word.”.",
+    "“Eu tenho um rádio.” se diz “I have a radio.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w01-a14-s8",
+   "explanation": "word = palavra",
+   "example": {
+    "text": "You have my word.",
+    "translation": "Vocês têm a minha palavra."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vocês têm a minha palavra.”",
+   "tokens": [
+    "You",
+    "have",
+    "my",
+    "word"
+   ],
+   "answer": "You have my word"
+  },
+  {
+   "id": "en-w01-a14-s9",
+   "explanation": "radio = rádio",
+   "example": {
+    "text": "I have a radio.",
+    "translation": "Eu tenho um rádio."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have a ___. (Eu tenho um rádio.)",
+   "answers": [
+    "radio"
+   ]
+  },
+  {
+   "id": "en-w01-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Food is not love.",
+   "answers": [
+    "Food is not love."
+   ],
+   "explanation": "Comida não é amor.",
+   "lang": "en",
+   "example": {
+    "text": "Food is not love.",
+    "translation": "Comida não é amor."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w01-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Food is not love.\nAre you sad?\nYou are lazy!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w01-a14-v1",
+   "term": "Food",
+   "translation": "comida",
+   "example": "Food is not love.",
+   "exampleTranslation": "Comida não é amor."
+  },
+  {
+   "id": "en-w01-a14-v2",
+   "term": "sad",
+   "translation": "triste",
+   "example": "Are you sad?",
+   "exampleTranslation": "Você está triste?"
+  },
+  {
+   "id": "en-w01-a14-v3",
+   "term": "lazy",
+   "translation": "preguiçoso",
+   "example": "You are lazy!",
+   "exampleTranslation": "Você é preguiçoso!"
+  },
+  {
+   "id": "en-w01-a14-v4",
+   "term": "special",
+   "translation": "especial",
+   "example": "You are special.",
+   "exampleTranslation": "Você é especial."
+  },
+  {
+   "id": "en-w01-a14-v5",
+   "term": "boring",
+   "translation": "chato",
+   "example": "I know Tom is boring.",
+   "exampleTranslation": "Eu sei que Tom é chato."
+  },
+  {
+   "id": "en-w01-a14-v6",
+   "term": "pencil",
+   "translation": "lápis",
+   "example": "Where is my pencil?",
+   "exampleTranslation": "Onde está o meu lápis?"
+  },
+  {
+   "id": "en-w01-a14-v7",
+   "term": "pretty",
+   "translation": "bonito",
+   "example": "She is a pretty girl.",
+   "exampleTranslation": "Ela é uma garota bonita."
+  },
+  {
+   "id": "en-w01-a14-v8",
+   "term": "word",
+   "translation": "palavra",
+   "example": "You have my word.",
+   "exampleTranslation": "Vocês têm a minha palavra."
+  },
+  {
+   "id": "en-w01-a14-v9",
+   "term": "radio",
+   "translation": "rádio",
+   "example": "I have a radio.",
+   "exampleTranslation": "Eu tenho um rádio."
+  }
+ ],
+ "sources": [
+  "1535313",
+  "1755584",
+  "1444955",
+  "1475782",
+  "6838598",
+  "2548476",
+  "310694",
+  "1638261",
+  "5852103"
+ ]
+}

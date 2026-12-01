@@ -1,0 +1,370 @@
+{
+ "id": "de-w10-a14",
+ "weekId": "de-w10",
+ "language": "de",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Beziehung",
+     "translation": "relacionamento"
+    },
+    {
+     "term": "die Freundschaft",
+     "translation": "amizade"
+    },
+    {
+     "term": "streiten",
+     "translation": "brigar, discutir"
+    },
+    {
+     "term": "blond",
+     "translation": "loiro"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Beziehung",
+     "translation": "relacionamento"
+    },
+    {
+     "term": "die Freundschaft",
+     "translation": "amizade"
+    },
+    {
+     "term": "streiten",
+     "translation": "brigar, discutir"
+    },
+    {
+     "term": "blond",
+     "translation": "loiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "schlank",
+     "translation": "magro"
+    },
+    {
+     "term": "klug",
+     "translation": "inteligente"
+    },
+    {
+     "term": "fleißig",
+     "translation": "esforçado"
+    },
+    {
+     "term": "frech",
+     "translation": "atrevido"
+    },
+    {
+     "term": "mutig",
+     "translation": "corajoso"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "schlank",
+     "translation": "magro"
+    },
+    {
+     "term": "klug",
+     "translation": "inteligente"
+    },
+    {
+     "term": "fleißig",
+     "translation": "esforçado"
+    },
+    {
+     "term": "frech",
+     "translation": "atrevido"
+    },
+    {
+     "term": "mutig",
+     "translation": "corajoso"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w10-a14-s1",
+   "explanation": "Beziehung = relacionamento",
+   "example": {
+    "text": "Die Beziehung ist nicht leicht.",
+    "translation": "O relacionamento não é fácil."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Beziehung ist nicht leicht.",
+   "rate": 0.95,
+   "options": [
+    "A amizade é importante para mim.",
+    "As crianças brigam muito.",
+    "O relacionamento não é fácil."
+   ],
+   "answer": 2,
+   "why": [
+    "“A amizade é importante para mim.” se diz “Die Freundschaft ist mir wichtig.”.",
+    "“As crianças brigam muito.” se diz “Die Kinder streiten oft.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w10-a14-s2",
+   "explanation": "Freundschaft = amizade",
+   "example": {
+    "text": "Die Freundschaft ist mir wichtig.",
+    "translation": "A amizade é importante para mim."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A amizade é importante para mim.”",
+   "tokens": [
+    "Die",
+    "Freundschaft",
+    "ist",
+    "mir",
+    "wichtig"
+   ],
+   "answer": "Die Freundschaft ist mir wichtig"
+  },
+  {
+   "id": "de-w10-a14-s3",
+   "explanation": "streiten = brigar, discutir",
+   "example": {
+    "text": "Die Kinder streiten oft.",
+    "translation": "As crianças brigam muito."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Kinder ___ oft. (As crianças brigam muito.)",
+   "answers": [
+    "streiten"
+   ]
+  },
+  {
+   "id": "de-w10-a14-s4",
+   "explanation": "blond = loiro",
+   "example": {
+    "text": "Meine Schwester ist blond.",
+    "translation": "Minha irmã é loira."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Meine Schwester ist blond.",
+   "rate": 0.95,
+   "options": [
+    "Meu irmão é muito magro.",
+    "A criança é muito inteligente.",
+    "Minha irmã é loira."
+   ],
+   "answer": 2,
+   "why": [
+    "“Meu irmão é muito magro.” se diz “Mein Bruder ist sehr schlank.”.",
+    "“A criança é muito inteligente.” se diz “Das Kind ist sehr klug.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w10-a14-s5",
+   "explanation": "schlank = magro",
+   "example": {
+    "text": "Mein Bruder ist sehr schlank.",
+    "translation": "Meu irmão é muito magro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu irmão é muito magro.”",
+   "tokens": [
+    "Mein",
+    "Bruder",
+    "ist",
+    "sehr",
+    "schlank"
+   ],
+   "answer": "Mein Bruder ist sehr schlank"
+  },
+  {
+   "id": "de-w10-a14-s6",
+   "explanation": "klug = inteligente",
+   "example": {
+    "text": "Das Kind ist sehr klug.",
+    "translation": "A criança é muito inteligente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Kind ist sehr ___. (A criança é muito inteligente.)",
+   "answers": [
+    "klug"
+   ]
+  },
+  {
+   "id": "de-w10-a14-s7",
+   "explanation": "fleißig = esforçado",
+   "example": {
+    "text": "Die Schülerin ist sehr fleißig.",
+    "translation": "A aluna é muito esforçada."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Schülerin ist sehr fleißig.",
+   "rate": 0.95,
+   "options": [
+    "A aluna é muito esforçada.",
+    "A criança é muito atrevida.",
+    "O menino é muito corajoso."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A criança é muito atrevida.” se diz “Das Kind ist sehr frech.”.",
+    "“O menino é muito corajoso.” se diz “Der Junge ist sehr mutig.”."
+   ]
+  },
+  {
+   "id": "de-w10-a14-s8",
+   "explanation": "frech = atrevido",
+   "example": {
+    "text": "Das Kind ist sehr frech.",
+    "translation": "A criança é muito atrevida."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A criança é muito atrevida.”",
+   "tokens": [
+    "Das",
+    "Kind",
+    "ist",
+    "sehr",
+    "frech"
+   ],
+   "answer": "Das Kind ist sehr frech"
+  },
+  {
+   "id": "de-w10-a14-s9",
+   "explanation": "mutig = corajoso",
+   "example": {
+    "text": "Der Junge ist sehr mutig.",
+    "translation": "O menino é muito corajoso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Junge ist sehr ___. (O menino é muito corajoso.)",
+   "answers": [
+    "mutig"
+   ]
+  },
+  {
+   "id": "de-w10-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Die Beziehung ist nicht leicht.",
+   "answers": [
+    "Die Beziehung ist nicht leicht."
+   ],
+   "explanation": "O relacionamento não é fácil.",
+   "lang": "de",
+   "example": {
+    "text": "Die Beziehung ist nicht leicht.",
+    "translation": "O relacionamento não é fácil."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w10-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Die Beziehung ist nicht leicht.\nDie Freundschaft ist mir wichtig.\nDie Kinder streiten oft.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w10-a14-v1",
+   "term": "die Beziehung",
+   "translation": "relacionamento",
+   "example": "Die Beziehung ist nicht leicht.",
+   "exampleTranslation": "O relacionamento não é fácil."
+  },
+  {
+   "id": "de-w10-a14-v2",
+   "term": "die Freundschaft",
+   "translation": "amizade",
+   "example": "Die Freundschaft ist mir wichtig.",
+   "exampleTranslation": "A amizade é importante para mim."
+  },
+  {
+   "id": "de-w10-a14-v3",
+   "term": "streiten",
+   "translation": "brigar, discutir",
+   "example": "Die Kinder streiten oft.",
+   "exampleTranslation": "As crianças brigam muito."
+  },
+  {
+   "id": "de-w10-a14-v4",
+   "term": "blond",
+   "translation": "loiro",
+   "example": "Meine Schwester ist blond.",
+   "exampleTranslation": "Minha irmã é loira."
+  },
+  {
+   "id": "de-w10-a14-v5",
+   "term": "schlank",
+   "translation": "magro",
+   "example": "Mein Bruder ist sehr schlank.",
+   "exampleTranslation": "Meu irmão é muito magro."
+  },
+  {
+   "id": "de-w10-a14-v6",
+   "term": "klug",
+   "translation": "inteligente",
+   "example": "Das Kind ist sehr klug.",
+   "exampleTranslation": "A criança é muito inteligente."
+  },
+  {
+   "id": "de-w10-a14-v7",
+   "term": "fleißig",
+   "translation": "esforçado",
+   "example": "Die Schülerin ist sehr fleißig.",
+   "exampleTranslation": "A aluna é muito esforçada."
+  },
+  {
+   "id": "de-w10-a14-v8",
+   "term": "frech",
+   "translation": "atrevido",
+   "example": "Das Kind ist sehr frech.",
+   "exampleTranslation": "A criança é muito atrevida."
+  },
+  {
+   "id": "de-w10-a14-v9",
+   "term": "mutig",
+   "translation": "corajoso",
+   "example": "Der Junge ist sehr mutig.",
+   "exampleTranslation": "O menino é muito corajoso."
+  }
+ ],
+ "sources": []
+}

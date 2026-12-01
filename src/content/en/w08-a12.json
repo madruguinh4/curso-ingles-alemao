@@ -1,0 +1,380 @@
+{
+ "id": "en-w08-a12",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Pretend",
+     "translation": "fingir"
+    },
+    {
+     "term": "natural",
+     "translation": "natural"
+    },
+    {
+     "term": "explain",
+     "translation": "explicar"
+    },
+    {
+     "term": "emergency",
+     "translation": "emergência"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Pretend",
+     "translation": "fingir"
+    },
+    {
+     "term": "natural",
+     "translation": "natural"
+    },
+    {
+     "term": "explain",
+     "translation": "explicar"
+    },
+    {
+     "term": "emergency",
+     "translation": "emergência"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wedding",
+     "translation": "casamento"
+    },
+    {
+     "term": "wet",
+     "translation": "molhado"
+    },
+    {
+     "term": "unusual",
+     "translation": "incomum"
+    },
+    {
+     "term": "childhood",
+     "translation": "infância"
+    },
+    {
+     "term": "shoot",
+     "translation": "atirar, filmar"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wedding",
+     "translation": "casamento"
+    },
+    {
+     "term": "wet",
+     "translation": "molhado"
+    },
+    {
+     "term": "unusual",
+     "translation": "incomum"
+    },
+    {
+     "term": "childhood",
+     "translation": "infância"
+    },
+    {
+     "term": "shoot",
+     "translation": "atirar, filmar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w08-a12-s1",
+   "explanation": "Pretend = fingir",
+   "example": {
+    "text": "Pretend you didn't see me.",
+    "translation": "Finja que não me viu."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Pretend you didn't see me.",
+   "rate": 0.8,
+   "options": [
+    "É uma frase boa e natural.",
+    "Finja que não me viu.",
+    "Como você explica isso?"
+   ],
+   "answer": 1,
+   "why": [
+    "“É uma frase boa e natural.” se diz “It's a good and natural sentence.”.",
+    "",
+    "“Como você explica isso?” se diz “How do you explain this?”."
+   ]
+  },
+  {
+   "id": "en-w08-a12-s2",
+   "explanation": "natural = natural",
+   "example": {
+    "text": "It's a good and natural sentence.",
+    "translation": "É uma frase boa e natural."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É uma frase boa e natural.”",
+   "tokens": [
+    "It's",
+    "a",
+    "good",
+    "and",
+    "natural",
+    "sentence"
+   ],
+   "answer": "It's a good and natural sentence"
+  },
+  {
+   "id": "en-w08-a12-s3",
+   "explanation": "explain = explicar",
+   "example": {
+    "text": "How do you explain this?",
+    "translation": "Como você explica isso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How do you ___ this? (Como você explica isso?)",
+   "answers": [
+    "explain"
+   ]
+  },
+  {
+   "id": "en-w08-a12-s4",
+   "explanation": "emergency = emergência",
+   "example": {
+    "text": "This is an emergency.",
+    "translation": "Esta é uma emergência."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is an emergency.",
+   "rate": 0.8,
+   "options": [
+    "Como foi o casamento?",
+    "Esta é uma emergência.",
+    "Eu estava com frio e molhado."
+   ],
+   "answer": 1,
+   "why": [
+    "“Como foi o casamento?” se diz “How was the wedding?”.",
+    "",
+    "“Eu estava com frio e molhado.” se diz “I was cold and wet.”."
+   ]
+  },
+  {
+   "id": "en-w08-a12-s5",
+   "explanation": "wedding = casamento",
+   "example": {
+    "text": "How was the wedding?",
+    "translation": "Como foi o casamento?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Como foi o casamento?”",
+   "tokens": [
+    "How",
+    "was",
+    "the",
+    "wedding"
+   ],
+   "answer": "How was the wedding"
+  },
+  {
+   "id": "en-w08-a12-s6",
+   "explanation": "wet = molhado",
+   "example": {
+    "text": "I was cold and wet.",
+    "translation": "Eu estava com frio e molhado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I was cold and ___. (Eu estava com frio e molhado.)",
+   "answers": [
+    "wet"
+   ]
+  },
+  {
+   "id": "en-w08-a12-s7",
+   "explanation": "unusual = incomum",
+   "example": {
+    "text": "It's not that unusual.",
+    "translation": "Não é tão incomum."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's not that unusual.",
+   "rate": 0.8,
+   "options": [
+    "Eu lembro bem a minha infância.",
+    "Não é tão incomum.",
+    "Eu vou atirar em você!"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu lembro bem a minha infância.” se diz “I remember my childhood well.”.",
+    "",
+    "“Eu vou atirar em você!” se diz “I'll shoot you.”."
+   ]
+  },
+  {
+   "id": "en-w08-a12-s8",
+   "explanation": "childhood = infância",
+   "example": {
+    "text": "I remember my childhood well.",
+    "translation": "Eu lembro bem a minha infância."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu lembro bem a minha infância.”",
+   "tokens": [
+    "I",
+    "remember",
+    "my",
+    "childhood",
+    "well"
+   ],
+   "answer": "I remember my childhood well"
+  },
+  {
+   "id": "en-w08-a12-s9",
+   "explanation": "shoot = atirar, filmar",
+   "example": {
+    "text": "I'll shoot you.",
+    "translation": "Eu vou atirar em você!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'll ___ you. (Eu vou atirar em você!)",
+   "answers": [
+    "shoot"
+   ]
+  },
+  {
+   "id": "en-w08-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Pretend you didn't see me.",
+   "answers": [
+    "Pretend you didn't see me."
+   ],
+   "explanation": "Finja que não me viu.",
+   "lang": "en",
+   "example": {
+    "text": "Pretend you didn't see me.",
+    "translation": "Finja que não me viu."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w08-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Pretend you didn't see me.\nIt's a good and natural sentence.\nHow do you explain this?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w08-a12-v1",
+   "term": "Pretend",
+   "translation": "fingir",
+   "example": "Pretend you didn't see me.",
+   "exampleTranslation": "Finja que não me viu."
+  },
+  {
+   "id": "en-w08-a12-v2",
+   "term": "natural",
+   "translation": "natural",
+   "example": "It's a good and natural sentence.",
+   "exampleTranslation": "É uma frase boa e natural."
+  },
+  {
+   "id": "en-w08-a12-v3",
+   "term": "explain",
+   "translation": "explicar",
+   "example": "How do you explain this?",
+   "exampleTranslation": "Como você explica isso?"
+  },
+  {
+   "id": "en-w08-a12-v4",
+   "term": "emergency",
+   "translation": "emergência",
+   "example": "This is an emergency.",
+   "exampleTranslation": "Esta é uma emergência."
+  },
+  {
+   "id": "en-w08-a12-v5",
+   "term": "wedding",
+   "translation": "casamento",
+   "example": "How was the wedding?",
+   "exampleTranslation": "Como foi o casamento?"
+  },
+  {
+   "id": "en-w08-a12-v6",
+   "term": "wet",
+   "translation": "molhado",
+   "example": "I was cold and wet.",
+   "exampleTranslation": "Eu estava com frio e molhado."
+  },
+  {
+   "id": "en-w08-a12-v7",
+   "term": "unusual",
+   "translation": "incomum",
+   "example": "It's not that unusual.",
+   "exampleTranslation": "Não é tão incomum."
+  },
+  {
+   "id": "en-w08-a12-v8",
+   "term": "childhood",
+   "translation": "infância",
+   "example": "I remember my childhood well.",
+   "exampleTranslation": "Eu lembro bem a minha infância."
+  },
+  {
+   "id": "en-w08-a12-v9",
+   "term": "shoot",
+   "translation": "atirar, filmar",
+   "example": "I'll shoot you.",
+   "exampleTranslation": "Eu vou atirar em você!"
+  }
+ ],
+ "sources": [
+  "5469215",
+  "8880304",
+  "1078156",
+  "236828",
+  "2182526",
+  "2978039",
+  "6372287",
+  "697698",
+  "1890929"
+ ]
+}

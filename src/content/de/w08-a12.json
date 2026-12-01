@@ -1,0 +1,369 @@
+{
+ "id": "de-w08-a12",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Ecke",
+     "translation": "esquina"
+    },
+    {
+     "term": "die U-Bahn",
+     "translation": "metrô"
+    },
+    {
+     "term": "die Grenze",
+     "translation": "fronteira"
+    },
+    {
+     "term": "die Jugendherberge",
+     "translation": "albergue"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Ecke",
+     "translation": "esquina"
+    },
+    {
+     "term": "die U-Bahn",
+     "translation": "metrô"
+    },
+    {
+     "term": "die Grenze",
+     "translation": "fronteira"
+    },
+    {
+     "term": "die Jugendherberge",
+     "translation": "albergue"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der See",
+     "translation": "lago"
+    },
+    {
+     "term": "das Feld",
+     "translation": "campo"
+    },
+    {
+     "term": "der Wind",
+     "translation": "vento"
+    },
+    {
+     "term": "die Wolke",
+     "translation": "nuvem"
+    },
+    {
+     "term": "der Nebel",
+     "translation": "neblina"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der See",
+     "translation": "lago"
+    },
+    {
+     "term": "das Feld",
+     "translation": "campo"
+    },
+    {
+     "term": "der Wind",
+     "translation": "vento"
+    },
+    {
+     "term": "die Wolke",
+     "translation": "nuvem"
+    },
+    {
+     "term": "der Nebel",
+     "translation": "neblina"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w08-a12-s1",
+   "explanation": "Ecke = esquina",
+   "example": {
+    "text": "Die Bank ist an der Ecke.",
+    "translation": "O banco fica na esquina."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Bank ist an der Ecke.",
+   "rate": 0.8,
+   "options": [
+    "Eu vou de metrô.",
+    "Estamos na fronteira.",
+    "O banco fica na esquina."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu vou de metrô.” se diz “Ich fahre mit der U-Bahn.”.",
+    "“Estamos na fronteira.” se diz “Wir sind an der Grenze.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w08-a12-s2",
+   "explanation": "U-Bahn = metrô",
+   "example": {
+    "text": "Ich fahre mit der U-Bahn.",
+    "translation": "Eu vou de metrô."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu vou de metrô.”",
+   "tokens": [
+    "Ich",
+    "fahre",
+    "mit",
+    "der",
+    "U-Bahn"
+   ],
+   "answer": "Ich fahre mit der U-Bahn"
+  },
+  {
+   "id": "de-w08-a12-s3",
+   "explanation": "Grenze = fronteira",
+   "example": {
+    "text": "Wir sind an der Grenze.",
+    "translation": "Estamos na fronteira."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir sind an der ___. (Estamos na fronteira.)",
+   "answers": [
+    "Grenze"
+   ]
+  },
+  {
+   "id": "de-w08-a12-s4",
+   "explanation": "Jugendherberge = albergue",
+   "example": {
+    "text": "Wir schlafen in der Jugendherberge.",
+    "translation": "Dormimos no albergue."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir schlafen in der Jugendherberge.",
+   "rate": 0.8,
+   "options": [
+    "Dormimos no albergue.",
+    "Gostamos de nadar no lago.",
+    "O campo está verde."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Gostamos de nadar no lago.” se diz “Wir schwimmen gern im See.”.",
+    "“O campo está verde.” se diz “Das Feld ist grün.”."
+   ]
+  },
+  {
+   "id": "de-w08-a12-s5",
+   "explanation": "See = lago",
+   "example": {
+    "text": "Wir schwimmen gern im See.",
+    "translation": "Gostamos de nadar no lago."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Gostamos de nadar no lago.”",
+   "tokens": [
+    "Wir",
+    "schwimmen",
+    "gern",
+    "im",
+    "See"
+   ],
+   "answer": "Wir schwimmen gern im See"
+  },
+  {
+   "id": "de-w08-a12-s6",
+   "explanation": "Feld = campo",
+   "example": {
+    "text": "Das Feld ist grün.",
+    "translation": "O campo está verde."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist grün. (O campo está verde.)",
+   "answers": [
+    "Feld"
+   ]
+  },
+  {
+   "id": "de-w08-a12-s7",
+   "explanation": "Wind = vento",
+   "example": {
+    "text": "Der Wind ist heute kalt.",
+    "translation": "O vento está frio hoje."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Wind ist heute kalt.",
+   "rate": 0.8,
+   "options": [
+    "O vento está frio hoje.",
+    "A nuvem está preta.",
+    "No inverno há neblina com frequência."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A nuvem está preta.” se diz “Die Wolke ist schwarz.”.",
+    "“No inverno há neblina com frequência.” se diz “Im Winter gibt es oft Nebel.”."
+   ]
+  },
+  {
+   "id": "de-w08-a12-s8",
+   "explanation": "Wolke = nuvem",
+   "example": {
+    "text": "Die Wolke ist schwarz.",
+    "translation": "A nuvem está preta."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A nuvem está preta.”",
+   "tokens": [
+    "Die",
+    "Wolke",
+    "ist",
+    "schwarz"
+   ],
+   "answer": "Die Wolke ist schwarz"
+  },
+  {
+   "id": "de-w08-a12-s9",
+   "explanation": "Nebel = neblina",
+   "example": {
+    "text": "Im Winter gibt es oft Nebel.",
+    "translation": "No inverno há neblina com frequência."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Im Winter gibt es oft ___. (No inverno há neblina com frequência.)",
+   "answers": [
+    "Nebel"
+   ]
+  },
+  {
+   "id": "de-w08-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Die Bank ist an der Ecke.",
+   "answers": [
+    "Die Bank ist an der Ecke."
+   ],
+   "explanation": "O banco fica na esquina.",
+   "lang": "de",
+   "example": {
+    "text": "Die Bank ist an der Ecke.",
+    "translation": "O banco fica na esquina."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w08-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Die Bank ist an der Ecke.\nIch fahre mit der U-Bahn.\nWir sind an der Grenze.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w08-a12-v1",
+   "term": "die Ecke",
+   "translation": "esquina",
+   "example": "Die Bank ist an der Ecke.",
+   "exampleTranslation": "O banco fica na esquina."
+  },
+  {
+   "id": "de-w08-a12-v2",
+   "term": "die U-Bahn",
+   "translation": "metrô",
+   "example": "Ich fahre mit der U-Bahn.",
+   "exampleTranslation": "Eu vou de metrô."
+  },
+  {
+   "id": "de-w08-a12-v3",
+   "term": "die Grenze",
+   "translation": "fronteira",
+   "example": "Wir sind an der Grenze.",
+   "exampleTranslation": "Estamos na fronteira."
+  },
+  {
+   "id": "de-w08-a12-v4",
+   "term": "die Jugendherberge",
+   "translation": "albergue",
+   "example": "Wir schlafen in der Jugendherberge.",
+   "exampleTranslation": "Dormimos no albergue."
+  },
+  {
+   "id": "de-w08-a12-v5",
+   "term": "der See",
+   "translation": "lago",
+   "example": "Wir schwimmen gern im See.",
+   "exampleTranslation": "Gostamos de nadar no lago."
+  },
+  {
+   "id": "de-w08-a12-v6",
+   "term": "das Feld",
+   "translation": "campo",
+   "example": "Das Feld ist grün.",
+   "exampleTranslation": "O campo está verde."
+  },
+  {
+   "id": "de-w08-a12-v7",
+   "term": "der Wind",
+   "translation": "vento",
+   "example": "Der Wind ist heute kalt.",
+   "exampleTranslation": "O vento está frio hoje."
+  },
+  {
+   "id": "de-w08-a12-v8",
+   "term": "die Wolke",
+   "translation": "nuvem",
+   "example": "Die Wolke ist schwarz.",
+   "exampleTranslation": "A nuvem está preta."
+  },
+  {
+   "id": "de-w08-a12-v9",
+   "term": "der Nebel",
+   "translation": "neblina",
+   "example": "Im Winter gibt es oft Nebel.",
+   "exampleTranslation": "No inverno há neblina com frequência."
+  }
+ ],
+ "sources": []
+}

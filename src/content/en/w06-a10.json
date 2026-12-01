@@ -2,31 +2,27 @@
  "id": "en-w06-a10",
  "weekId": "en-w06",
  "language": "en",
- "title": "Mais palavras, frases reais 4",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "pocket",
-     "translation": "bolso"
+     "term": "surprised",
+     "translation": "surpreso"
     },
     {
-     "term": "Choose",
-     "translation": "escolher"
+     "term": "blame",
+     "translation": "culpar"
     },
     {
-     "term": "mail",
-     "translation": "correio"
+     "term": "Allow",
+     "translation": "permitir"
     },
     {
-     "term": "ring",
-     "translation": "anel"
-    },
-    {
-     "term": "grandfather",
-     "translation": "avô"
+     "term": "accident",
+     "translation": "acidente"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "pocket",
-     "translation": "bolso"
+     "term": "surprised",
+     "translation": "surpreso"
     },
     {
-     "term": "Choose",
-     "translation": "escolher"
+     "term": "blame",
+     "translation": "culpar"
     },
     {
-     "term": "mail",
-     "translation": "correio"
+     "term": "Allow",
+     "translation": "permitir"
     },
     {
-     "term": "ring",
-     "translation": "anel"
-    },
-    {
-     "term": "grandfather",
-     "translation": "avô"
+     "term": "accident",
+     "translation": "acidente"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "join",
-     "translation": "juntar-se a"
+     "term": "chance",
+     "translation": "chance"
     },
     {
-     "term": "lesson",
-     "translation": "lição"
+     "term": "air",
+     "translation": "ar"
     },
     {
-     "term": "chicken",
-     "translation": "frango"
+     "term": "happiness",
+     "translation": "felicidade"
     },
     {
-     "term": "face",
-     "translation": "rosto"
+     "term": "recently",
+     "translation": "recentemente"
     },
     {
-     "term": "rabbit",
-     "translation": "coelho"
+     "term": "mirror",
+     "translation": "espelho"
     }
    ]
   },
@@ -91,232 +83,253 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "join",
-     "translation": "juntar-se a"
+     "term": "chance",
+     "translation": "chance"
     },
     {
-     "term": "lesson",
-     "translation": "lição"
+     "term": "air",
+     "translation": "ar"
     },
     {
-     "term": "chicken",
-     "translation": "frango"
+     "term": "happiness",
+     "translation": "felicidade"
     },
     {
-     "term": "face",
-     "translation": "rosto"
+     "term": "recently",
+     "translation": "recentemente"
     },
     {
-     "term": "rabbit",
-     "translation": "coelho"
+     "term": "mirror",
+     "translation": "espelho"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w06-a10-s1",
-   "explanation": "pocket = bolso",
+   "explanation": "surprised = surpreso",
    "example": {
-    "text": "It's in my jacket pocket.",
-    "translation": "Está no bolso da minha jaqueta."
+    "text": "I was a little surprised.",
+    "translation": "Estava um pouco surpresa."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "It's in my jacket pocket.",
+   "text": "I was a little surprised.",
    "rate": 0.8,
    "options": [
-    "Está no bolso da minha jaqueta.",
-    "Escolha um vestido de que goste.",
-    "Onde está minha correspondência?"
+    "Estava um pouco surpresa.",
+    "Não me culpe por isso.",
+    "Permita que eu vá."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Escolha um vestido de que goste.” se diz “Choose a dress you like.”.",
-    "“Onde está minha correspondência?” se diz “Where is my mail?”."
+    "“Não me culpe por isso.” se diz “Don't blame this on me.”.",
+    "“Permita que eu vá.” se diz “Allow me to go.”."
    ]
   },
   {
    "id": "en-w06-a10-s2",
-   "explanation": "Choose = escolher",
+   "explanation": "blame = culpar",
    "example": {
-    "text": "Choose a dress you like.",
-    "translation": "Escolha um vestido de que goste."
+    "text": "Don't blame this on me.",
+    "translation": "Não me culpe por isso."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Escolha um vestido de que goste.”",
+   "prompt": "Monte: “Não me culpe por isso.”",
    "tokens": [
-    "Choose",
-    "a",
-    "dress",
-    "you",
-    "like"
+    "Don't",
+    "blame",
+    "this",
+    "on",
+    "me"
    ],
-   "answer": "Choose a dress you like"
+   "answer": "Don't blame this on me"
   },
   {
    "id": "en-w06-a10-s3",
-   "explanation": "mail = correio",
+   "explanation": "Allow = permitir",
    "example": {
-    "text": "Where is my mail?",
-    "translation": "Onde está minha correspondência?"
+    "text": "Allow me to go.",
+    "translation": "Permita que eu vá."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Where is my ___? (Onde está minha correspondência?)",
+   "prompt": "___ me to go. (Permita que eu vá.)",
    "answers": [
-    "mail"
+    "Allow"
    ]
   },
   {
    "id": "en-w06-a10-s4",
-   "explanation": "ring = anel",
+   "explanation": "accident = acidente",
    "example": {
-    "text": "How much is this ring?",
-    "translation": "Quanto custa este anel?"
+    "text": "There was an accident.",
+    "translation": "Houve um acidente."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "How much is this ring?",
+   "text": "There was an accident.",
    "rate": 0.8,
    "options": [
-    "Quantos anos tem seu avô?",
-    "Quanto custa este anel?",
-    "Quer juntar-se a mim?"
+    "Dê-me uma segunda chance.",
+    "Houve um acidente.",
+    "O ar aqui é limpo."
    ],
    "answer": 1,
    "why": [
-    "“Quantos anos tem seu avô?” se diz “How old is your grandfather?”.",
+    "“Dê-me uma segunda chance.” se diz “Give me a second chance.”.",
     "",
-    "“Quer juntar-se a mim?” se diz “Do you want to join me?”."
+    "“O ar aqui é limpo.” se diz “The air here is clean.”."
    ]
   },
   {
    "id": "en-w06-a10-s5",
-   "explanation": "grandfather = avô",
+   "explanation": "chance = chance",
    "example": {
-    "text": "How old is your grandfather?",
-    "translation": "Quantos anos tem seu avô?"
+    "text": "Give me a second chance.",
+    "translation": "Dê-me uma segunda chance."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Quantos anos tem seu avô?”",
+   "prompt": "Monte: “Dê-me uma segunda chance.”",
    "tokens": [
-    "How",
-    "old",
-    "is",
-    "your",
-    "grandfather"
+    "Give",
+    "me",
+    "a",
+    "second",
+    "chance"
    ],
-   "answer": "How old is your grandfather"
+   "answer": "Give me a second chance"
   },
   {
    "id": "en-w06-a10-s6",
-   "explanation": "join = juntar-se a",
+   "explanation": "air = ar",
    "example": {
-    "text": "Do you want to join me?",
-    "translation": "Quer juntar-se a mim?"
+    "text": "The air here is clean.",
+    "translation": "O ar aqui é limpo."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Do you want to ___ me? (Quer juntar-se a mim?)",
+   "prompt": "The ___ here is clean. (O ar aqui é limpo.)",
    "answers": [
-    "join"
+    "air"
    ]
   },
   {
    "id": "en-w06-a10-s7",
-   "explanation": "lesson = lição",
+   "explanation": "happiness = felicidade",
    "example": {
-    "text": "You need to teach her a lesson!",
-    "translation": "Você precisa ensinar-lhe uma lição!"
+    "text": "What is happiness?",
+    "translation": "O que é a felicidade?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "You need to teach her a lesson!",
+   "text": "What is happiness?",
    "rate": 0.8,
    "options": [
-    "A sua sopa de galinha é ótima.",
-    "Você precisa ensinar-lhe uma lição!",
-    "Ela tem uma cara engraçada."
+    "Eu estive aí recentemente.",
+    "O que é a felicidade?",
+    "O espelho está muito sujo."
    ],
    "answer": 1,
    "why": [
-    "“A sua sopa de galinha é ótima.” se diz “Your chicken soup is great.”.",
+    "“Eu estive aí recentemente.” se diz “I was there recently.”.",
     "",
-    "“Ela tem uma cara engraçada.” se diz “She has a funny face.”."
+    "“O espelho está muito sujo.” se diz “The mirror is very dirty.”."
    ]
   },
   {
    "id": "en-w06-a10-s8",
-   "explanation": "chicken = frango",
+   "explanation": "recently = recentemente",
    "example": {
-    "text": "Your chicken soup is great.",
-    "translation": "A sua sopa de galinha é ótima."
+    "text": "I was there recently.",
+    "translation": "Eu estive aí recentemente."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “A sua sopa de galinha é ótima.”",
+   "prompt": "Monte: “Eu estive aí recentemente.”",
    "tokens": [
-    "Your",
-    "chicken",
-    "soup",
-    "is",
-    "great"
+    "I",
+    "was",
+    "there",
+    "recently"
    ],
-   "answer": "Your chicken soup is great"
+   "answer": "I was there recently"
   },
   {
    "id": "en-w06-a10-s9",
-   "explanation": "face = rosto",
+   "explanation": "mirror = espelho",
    "example": {
-    "text": "She has a funny face.",
-    "translation": "Ela tem uma cara engraçada."
+    "text": "The mirror is very dirty.",
+    "translation": "O espelho está muito sujo."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "She has a funny ___. (Ela tem uma cara engraçada.)",
+   "prompt": "The ___ is very dirty. (O espelho está muito sujo.)",
    "answers": [
-    "face"
-   ]
-  },
-  {
-   "id": "en-w06-a10-s10",
-   "explanation": "rabbit = coelho",
-   "example": {
-    "text": "We have a rabbit.",
-    "translation": "Nós temos um coelho."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "We have a rabbit.",
-   "rate": 0.8,
-   "options": [
-    "Nós temos um coelho.",
-    "Está no bolso da minha jaqueta.",
-    "Escolha um vestido de que goste."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Está no bolso da minha jaqueta.” se diz “It's in my jacket pocket.”.",
-    "“Escolha um vestido de que goste.” se diz “Choose a dress you like.”."
+    "mirror"
    ]
   },
   {
    "id": "en-w06-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "It's in my jacket pocket.",
+   "text": "I was a little surprised.",
    "answers": [
-    "It's in my jacket pocket."
+    "I was a little surprised."
    ],
-   "explanation": "Está no bolso da minha jaqueta.",
+   "explanation": "Estava um pouco surpresa.",
    "lang": "en",
    "example": {
-    "text": "It's in my jacket pocket.",
-    "translation": "Está no bolso da minha jaqueta."
+    "text": "I was a little surprised.",
+    "translation": "Estava um pouco surpresa."
+   }
+  },
+  {
+   "id": "en-w06-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Man",
+   "line": {
+    "text": "Excuse me, where is the station?",
+    "translation": "Com licença, onde fica a estação?"
+   },
+   "options": [
+    {
+     "text": "Go straight ahead and turn left.",
+     "translation": "Siga em frente e vire à esquerda.",
+     "ok": true,
+     "reply": {
+      "text": "Thank you very much!",
+      "translation": "Muito obrigado!"
+     }
+    },
+    {
+     "text": "Sorry, I'm not from here.",
+     "translation": "Desculpe, não sou daqui.",
+     "ok": true,
+     "reply": {
+      "text": "No problem. Thanks!",
+      "translation": "Sem problema. Obrigado!"
+     }
+    },
+    {
+     "text": "A ticket to London, please.",
+     "translation": "Uma passagem para Londres, por favor.",
+     "ok": false,
+     "reply": {
+      "text": "Sorry?",
+      "translation": "Como?"
+     },
+     "why": "Ele está pedindo informação. Essa frase serve para comprar passagem."
+    }
+   ],
+   "example": {
+    "text": "Go straight ahead and turn left.",
+    "translation": "Siga em frente e vire à esquerda."
    }
   }
  ],
@@ -325,7 +338,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "It's in my jacket pocket.\nChoose a dress you like.\nWhere is my mail?",
+  "model": "I was a little surprised.\nDon't blame this on me.\nAllow me to go.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +348,77 @@
  "vocabulary": [
   {
    "id": "en-w06-a10-v1",
-   "term": "pocket",
-   "translation": "bolso",
-   "example": "It's in my jacket pocket.",
-   "exampleTranslation": "Está no bolso da minha jaqueta."
+   "term": "surprised",
+   "translation": "surpreso",
+   "example": "I was a little surprised.",
+   "exampleTranslation": "Estava um pouco surpresa."
   },
   {
    "id": "en-w06-a10-v2",
-   "term": "Choose",
-   "translation": "escolher",
-   "example": "Choose a dress you like.",
-   "exampleTranslation": "Escolha um vestido de que goste."
+   "term": "blame",
+   "translation": "culpar",
+   "example": "Don't blame this on me.",
+   "exampleTranslation": "Não me culpe por isso."
   },
   {
    "id": "en-w06-a10-v3",
-   "term": "mail",
-   "translation": "correio",
-   "example": "Where is my mail?",
-   "exampleTranslation": "Onde está minha correspondência?"
+   "term": "Allow",
+   "translation": "permitir",
+   "example": "Allow me to go.",
+   "exampleTranslation": "Permita que eu vá."
   },
   {
    "id": "en-w06-a10-v4",
-   "term": "ring",
-   "translation": "anel",
-   "example": "How much is this ring?",
-   "exampleTranslation": "Quanto custa este anel?"
+   "term": "accident",
+   "translation": "acidente",
+   "example": "There was an accident.",
+   "exampleTranslation": "Houve um acidente."
   },
   {
    "id": "en-w06-a10-v5",
-   "term": "grandfather",
-   "translation": "avô",
-   "example": "How old is your grandfather?",
-   "exampleTranslation": "Quantos anos tem seu avô?"
+   "term": "chance",
+   "translation": "chance",
+   "example": "Give me a second chance.",
+   "exampleTranslation": "Dê-me uma segunda chance."
   },
   {
    "id": "en-w06-a10-v6",
-   "term": "join",
-   "translation": "juntar-se a",
-   "example": "Do you want to join me?",
-   "exampleTranslation": "Quer juntar-se a mim?"
+   "term": "air",
+   "translation": "ar",
+   "example": "The air here is clean.",
+   "exampleTranslation": "O ar aqui é limpo."
   },
   {
    "id": "en-w06-a10-v7",
-   "term": "lesson",
-   "translation": "lição",
-   "example": "You need to teach her a lesson!",
-   "exampleTranslation": "Você precisa ensinar-lhe uma lição!"
+   "term": "happiness",
+   "translation": "felicidade",
+   "example": "What is happiness?",
+   "exampleTranslation": "O que é a felicidade?"
   },
   {
    "id": "en-w06-a10-v8",
-   "term": "chicken",
-   "translation": "frango",
-   "example": "Your chicken soup is great.",
-   "exampleTranslation": "A sua sopa de galinha é ótima."
+   "term": "recently",
+   "translation": "recentemente",
+   "example": "I was there recently.",
+   "exampleTranslation": "Eu estive aí recentemente."
   },
   {
    "id": "en-w06-a10-v9",
-   "term": "face",
-   "translation": "rosto",
-   "example": "She has a funny face.",
-   "exampleTranslation": "Ela tem uma cara engraçada."
-  },
-  {
-   "id": "en-w06-a10-v10",
-   "term": "rabbit",
-   "translation": "coelho",
-   "example": "We have a rabbit.",
-   "exampleTranslation": "Nós temos um coelho."
+   "term": "mirror",
+   "translation": "espelho",
+   "example": "The mirror is very dirty.",
+   "exampleTranslation": "O espelho está muito sujo."
   }
  ],
  "sources": [
-  "42363",
-  "70890",
-  "11475936",
-  "4356239",
-  "71000",
-  "3333951",
-  "437831",
-  "3831478",
-  "310570",
-  "10025496"
+  "258665",
+  "3911266",
+  "433651",
+  "773004",
+  "31490",
+  "3734734",
+  "404565",
+  "2547907",
+  "6818615"
  ]
 }

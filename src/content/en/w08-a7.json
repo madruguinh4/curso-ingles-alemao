@@ -9,20 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "meal",
-     "translation": "refeição"
-    },
-    {
-     "term": "sun",
-     "translation": "sol"
-    },
-    {
-     "term": "cream",
-     "translation": "creme"
-    },
-    {
      "term": "kick",
      "translation": "chutar"
+    },
+    {
+     "term": "design",
+     "translation": "projeto"
+    },
+    {
+     "term": "knock",
+     "translation": "bater (na porta)"
     }
    ]
   },
@@ -33,20 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "meal",
-     "translation": "refeição"
-    },
-    {
-     "term": "sun",
-     "translation": "sol"
-    },
-    {
-     "term": "cream",
-     "translation": "creme"
-    },
-    {
      "term": "kick",
      "translation": "chutar"
+    },
+    {
+     "term": "design",
+     "translation": "projeto"
+    },
+    {
+     "term": "knock",
+     "translation": "bater (na porta)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,20 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "foreign",
-     "translation": "estrangeiro"
+     "term": "realize",
+     "translation": "perceber"
     },
     {
-     "term": "Thursday",
-     "translation": "quinta-feira"
+     "term": "basket",
+     "translation": "cesta"
     },
     {
-     "term": "nose",
-     "translation": "nariz"
+     "term": "nervous",
+     "translation": "nervoso"
     },
     {
-     "term": "example",
-     "translation": "exemplo"
+     "term": "sweater",
+     "translation": "suéter"
     }
    ]
   },
@@ -79,20 +71,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "foreign",
-     "translation": "estrangeiro"
+     "term": "realize",
+     "translation": "perceber"
     },
     {
-     "term": "Thursday",
-     "translation": "quinta-feira"
+     "term": "basket",
+     "translation": "cesta"
     },
     {
-     "term": "nose",
-     "translation": "nariz"
+     "term": "nervous",
+     "translation": "nervoso"
     },
     {
-     "term": "example",
-     "translation": "exemplo"
+     "term": "sweater",
+     "translation": "suéter"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -101,12 +93,12 @@
    "type": "words",
    "items": [
     {
-     "term": "birth",
-     "translation": "nascimento"
+     "term": "spoon",
+     "translation": "colher"
     },
     {
-     "term": "conversation",
-     "translation": "conversa"
+     "term": "stranger",
+     "translation": "desconhecido"
     },
     {
      "term": "week",
@@ -125,12 +117,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "birth",
-     "translation": "nascimento"
+     "term": "spoon",
+     "translation": "colher"
     },
     {
-     "term": "conversation",
-     "translation": "conversa"
+     "term": "stranger",
+     "translation": "desconhecido"
     },
     {
      "term": "week",
@@ -145,61 +137,6 @@
   },
   {
    "id": "en-w08-a7-s1",
-   "explanation": "meal = refeição",
-   "example": {
-    "text": "We ate a good meal.",
-    "translation": "Comemos uma boa refeição."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "We ate a good meal.",
-   "rate": 0.8,
-   "options": [
-    "Comemos uma boa refeição.",
-    "Ontem houve sol.",
-    "Eu amo sorvete de chocolate!"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Ontem houve sol.” se diz “Yesterday there was sun.”.",
-    "“Eu amo sorvete de chocolate!” se diz “I like chocolate ice cream!”."
-   ]
-  },
-  {
-   "id": "en-w08-a7-s2",
-   "explanation": "sun = sol",
-   "example": {
-    "text": "Yesterday there was sun.",
-    "translation": "Ontem houve sol."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Ontem houve sol.”",
-   "tokens": [
-    "Yesterday",
-    "there",
-    "was",
-    "sun"
-   ],
-   "answer": "Yesterday there was sun"
-  },
-  {
-   "id": "en-w08-a7-s3",
-   "explanation": "cream = creme",
-   "example": {
-    "text": "I like chocolate ice cream!",
-    "translation": "Eu amo sorvete de chocolate!"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "I like chocolate ice ___! (Eu amo sorvete de chocolate!)",
-   "answers": [
-    "cream"
-   ]
-  },
-  {
-   "id": "en-w08-a7-s4",
    "explanation": "kick = chutar",
    "example": {
     "text": "I hope this horse doesn't kick.",
@@ -210,143 +147,175 @@
    "text": "I hope this horse doesn't kick.",
    "rate": 0.8,
    "options": [
-    "Você estuda alguma língua estrangeira?",
     "Espero que este cavalo não dê coice.",
-    "Ontem foi quinta-feira."
-   ],
-   "answer": 1,
-   "why": [
-    "“Você estuda alguma língua estrangeira?” se diz “Do you study any foreign language?”.",
-    "",
-    "“Ontem foi quinta-feira.” se diz “Yesterday was Thursday.”."
-   ]
-  },
-  {
-   "id": "en-w08-a7-s5",
-   "explanation": "foreign = estrangeiro",
-   "example": {
-    "text": "Do you study any foreign language?",
-    "translation": "Você estuda alguma língua estrangeira?"
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Você estuda alguma língua estrangeira?”",
-   "tokens": [
-    "Do",
-    "you",
-    "study",
-    "any",
-    "foreign",
-    "language"
-   ],
-   "answer": "Do you study any foreign language"
-  },
-  {
-   "id": "en-w08-a7-s6",
-   "explanation": "Thursday = quinta-feira",
-   "example": {
-    "text": "Yesterday was Thursday.",
-    "translation": "Ontem foi quinta-feira."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Yesterday was ___. (Ontem foi quinta-feira.)",
-   "answers": [
-    "Thursday"
-   ]
-  },
-  {
-   "id": "en-w08-a7-s7",
-   "explanation": "nose = nariz",
-   "example": {
-    "text": "You have a big nose.",
-    "translation": "Você tem um narigão."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "You have a big nose.",
-   "rate": 0.8,
-   "options": [
-    "Foi um bom exemplo.",
-    "Você tem um narigão.",
-    "Qual é sua data de nascimento?"
-   ],
-   "answer": 1,
-   "why": [
-    "“Foi um bom exemplo.” se diz “It was a good example.”.",
-    "",
-    "“Qual é sua data de nascimento?” se diz “What's your date of birth?”."
-   ]
-  },
-  {
-   "id": "en-w08-a7-s8",
-   "explanation": "example = exemplo",
-   "example": {
-    "text": "It was a good example.",
-    "translation": "Foi um bom exemplo."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Foi um bom exemplo.”",
-   "tokens": [
-    "It",
-    "was",
-    "a",
-    "good",
-    "example"
-   ],
-   "answer": "It was a good example"
-  },
-  {
-   "id": "en-w08-a7-s9",
-   "explanation": "birth = nascimento",
-   "example": {
-    "text": "What's your date of birth?",
-    "translation": "Qual é sua data de nascimento?"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "What's your date of ___? (Qual é sua data de nascimento?)",
-   "answers": [
-    "birth"
-   ]
-  },
-  {
-   "id": "en-w08-a7-s10",
-   "explanation": "conversation = conversa",
-   "example": {
-    "text": "We have a conversation.",
-    "translation": "Temos uma conversa."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "We have a conversation.",
-   "rate": 0.8,
-   "options": [
-    "Temos uma conversa.",
-    "Comemos uma boa refeição.",
-    "Ontem houve sol."
+    "Você projetou isto?",
+    "Ouviu uma batida?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Comemos uma boa refeição.” se diz “We ate a good meal.”.",
-    "“Ontem houve sol.” se diz “Yesterday there was sun.”."
+    "“Você projetou isto?” se diz “Did you design this?”.",
+    "“Ouviu uma batida?” se diz “Did you hear a knock?”."
+   ]
+  },
+  {
+   "id": "en-w08-a7-s2",
+   "explanation": "design = projeto",
+   "example": {
+    "text": "Did you design this?",
+    "translation": "Você projetou isto?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você projetou isto?”",
+   "tokens": [
+    "Did",
+    "you",
+    "design",
+    "this"
+   ],
+   "answer": "Did you design this"
+  },
+  {
+   "id": "en-w08-a7-s3",
+   "explanation": "knock = bater (na porta)",
+   "example": {
+    "text": "Did you hear a knock?",
+    "translation": "Ouviu uma batida?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Did you hear a ___? (Ouviu uma batida?)",
+   "answers": [
+    "knock"
+   ]
+  },
+  {
+   "id": "en-w08-a7-s4",
+   "explanation": "realize = perceber",
+   "example": {
+    "text": "Only then did I realize it.",
+    "translation": "Só então me dei conta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Only then did I realize it.",
+   "rate": 0.8,
+   "options": [
+    "A minha cesta está debaixo da mesa.",
+    "Só então me dei conta.",
+    "Eu não estou nervoso de forma alguma."
+   ],
+   "answer": 1,
+   "why": [
+    "“A minha cesta está debaixo da mesa.” se diz “My basket is under the table.”.",
+    "",
+    "“Eu não estou nervoso de forma alguma.” se diz “I'm not nervous at all.”."
+   ]
+  },
+  {
+   "id": "en-w08-a7-s5",
+   "explanation": "basket = cesta",
+   "example": {
+    "text": "My basket is under the table.",
+    "translation": "A minha cesta está debaixo da mesa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A minha cesta está debaixo da mesa.”",
+   "tokens": [
+    "My",
+    "basket",
+    "is",
+    "under",
+    "the",
+    "table"
+   ],
+   "answer": "My basket is under the table"
+  },
+  {
+   "id": "en-w08-a7-s6",
+   "explanation": "nervous = nervoso",
+   "example": {
+    "text": "I'm not nervous at all.",
+    "translation": "Eu não estou nervoso de forma alguma."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm not ___ at all. (Eu não estou nervoso de forma alguma.)",
+   "answers": [
+    "nervous"
+   ]
+  },
+  {
+   "id": "en-w08-a7-s7",
+   "explanation": "sweater = suéter",
+   "example": {
+    "text": "I don't like this sweater.",
+    "translation": "Eu não gosto deste suéter."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't like this sweater.",
+   "rate": 0.8,
+   "options": [
+    "Está faltando uma colher.",
+    "Eu não gosto deste suéter.",
+    "Lamento, eu sou um estranho aqui."
+   ],
+   "answer": 1,
+   "why": [
+    "“Está faltando uma colher.” se diz “There is a spoon missing.”.",
+    "",
+    "“Lamento, eu sou um estranho aqui.” se diz “Sorry, I'm a stranger here.”."
+   ]
+  },
+  {
+   "id": "en-w08-a7-s8",
+   "explanation": "spoon = colher",
+   "example": {
+    "text": "There is a spoon missing.",
+    "translation": "Está faltando uma colher."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Está faltando uma colher.”",
+   "tokens": [
+    "There",
+    "is",
+    "a",
+    "spoon",
+    "missing"
+   ],
+   "answer": "There is a spoon missing"
+  },
+  {
+   "id": "en-w08-a7-s9",
+   "explanation": "stranger = desconhecido",
+   "example": {
+    "text": "Sorry, I'm a stranger here.",
+    "translation": "Lamento, eu sou um estranho aqui."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sorry, I'm a ___ here. (Lamento, eu sou um estranho aqui.)",
+   "answers": [
+    "stranger"
    ]
   },
   {
    "id": "en-w08-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "We ate a good meal.",
+   "text": "I hope this horse doesn't kick.",
    "answers": [
-    "We ate a good meal."
+    "I hope this horse doesn't kick."
    ],
-   "explanation": "Comemos uma boa refeição.",
+   "explanation": "Espero que este cavalo não dê coice.",
    "lang": "en",
    "example": {
-    "text": "We ate a good meal.",
-    "translation": "Comemos uma boa refeição."
+    "text": "I hope this horse doesn't kick.",
+    "translation": "Espero que este cavalo não dê coice."
    }
   },
   {
@@ -399,7 +368,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "We ate a good meal.\nYesterday there was sun.\nI like chocolate ice cream!",
+  "model": "I hope this horse doesn't kick.\nDid you design this?\nDid you hear a knock?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -409,73 +378,66 @@
  "vocabulary": [
   {
    "id": "en-w08-a7-v1",
-   "term": "meal",
-   "translation": "refeição",
-   "example": "We ate a good meal.",
-   "exampleTranslation": "Comemos uma boa refeição."
-  },
-  {
-   "id": "en-w08-a7-v2",
-   "term": "sun",
-   "translation": "sol",
-   "example": "Yesterday there was sun.",
-   "exampleTranslation": "Ontem houve sol."
-  },
-  {
-   "id": "en-w08-a7-v3",
-   "term": "cream",
-   "translation": "creme",
-   "example": "I like chocolate ice cream!",
-   "exampleTranslation": "Eu amo sorvete de chocolate!"
-  },
-  {
-   "id": "en-w08-a7-v4",
    "term": "kick",
    "translation": "chutar",
    "example": "I hope this horse doesn't kick.",
    "exampleTranslation": "Espero que este cavalo não dê coice."
   },
   {
+   "id": "en-w08-a7-v2",
+   "term": "design",
+   "translation": "projeto",
+   "example": "Did you design this?",
+   "exampleTranslation": "Você projetou isto?"
+  },
+  {
+   "id": "en-w08-a7-v3",
+   "term": "knock",
+   "translation": "bater (na porta)",
+   "example": "Did you hear a knock?",
+   "exampleTranslation": "Ouviu uma batida?"
+  },
+  {
+   "id": "en-w08-a7-v4",
+   "term": "realize",
+   "translation": "perceber",
+   "example": "Only then did I realize it.",
+   "exampleTranslation": "Só então me dei conta."
+  },
+  {
    "id": "en-w08-a7-v5",
-   "term": "foreign",
-   "translation": "estrangeiro",
-   "example": "Do you study any foreign language?",
-   "exampleTranslation": "Você estuda alguma língua estrangeira?"
+   "term": "basket",
+   "translation": "cesta",
+   "example": "My basket is under the table.",
+   "exampleTranslation": "A minha cesta está debaixo da mesa."
   },
   {
    "id": "en-w08-a7-v6",
-   "term": "Thursday",
-   "translation": "quinta-feira",
-   "example": "Yesterday was Thursday.",
-   "exampleTranslation": "Ontem foi quinta-feira."
+   "term": "nervous",
+   "translation": "nervoso",
+   "example": "I'm not nervous at all.",
+   "exampleTranslation": "Eu não estou nervoso de forma alguma."
   },
   {
    "id": "en-w08-a7-v7",
-   "term": "nose",
-   "translation": "nariz",
-   "example": "You have a big nose.",
-   "exampleTranslation": "Você tem um narigão."
+   "term": "sweater",
+   "translation": "suéter",
+   "example": "I don't like this sweater.",
+   "exampleTranslation": "Eu não gosto deste suéter."
   },
   {
    "id": "en-w08-a7-v8",
-   "term": "example",
-   "translation": "exemplo",
-   "example": "It was a good example.",
-   "exampleTranslation": "Foi um bom exemplo."
+   "term": "spoon",
+   "translation": "colher",
+   "example": "There is a spoon missing.",
+   "exampleTranslation": "Está faltando uma colher."
   },
   {
    "id": "en-w08-a7-v9",
-   "term": "birth",
-   "translation": "nascimento",
-   "example": "What's your date of birth?",
-   "exampleTranslation": "Qual é sua data de nascimento?"
-  },
-  {
-   "id": "en-w08-a7-v10",
-   "term": "conversation",
-   "translation": "conversa",
-   "example": "We have a conversation.",
-   "exampleTranslation": "Temos uma conversa."
+   "term": "stranger",
+   "translation": "desconhecido",
+   "example": "Sorry, I'm a stranger here.",
+   "exampleTranslation": "Lamento, eu sou um estranho aqui."
   },
   {
    "id": "en-w08-a7-x1",
@@ -493,15 +455,14 @@
   }
  ],
  "sources": [
-  "11748026",
-  "10717821",
-  "855364",
   "2751057",
-  "935321",
-  "528533",
-  "1898983",
-  "2167391",
-  "3730767",
-  "10700937"
+  "3573719",
+  "2751081",
+  "50183",
+  "250281",
+  "2546547",
+  "60946",
+  "51818",
+  "52424"
  ]
 }

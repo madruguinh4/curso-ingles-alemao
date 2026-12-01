@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "versucht",
-     "translation": "tentado"
+     "term": "höre",
+     "translation": "(eu) ouço"
     },
     {
-     "term": "tust",
-     "translation": "(você) faz"
+     "term": "möchtest",
+     "translation": "(você) gostaria"
     },
     {
-     "term": "erinnere",
-     "translation": "(me) lembro"
+     "term": "das Ziel",
+     "translation": "objetivo"
     },
     {
-     "term": "Vermisst",
-     "translation": "sente falta"
-    },
-    {
-     "term": "redet",
-     "translation": "(ele) conversa"
+     "term": "süß",
+     "translation": "doce, fofo"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "versucht",
-     "translation": "tentado"
+     "term": "höre",
+     "translation": "(eu) ouço"
     },
     {
-     "term": "tust",
-     "translation": "(você) faz"
+     "term": "möchtest",
+     "translation": "(você) gostaria"
     },
     {
-     "term": "erinnere",
-     "translation": "(me) lembro"
+     "term": "das Ziel",
+     "translation": "objetivo"
     },
     {
-     "term": "Vermisst",
-     "translation": "sente falta"
-    },
-    {
-     "term": "redet",
-     "translation": "(ele) conversa"
+     "term": "süß",
+     "translation": "doce, fofo"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "Nachrichten",
-     "translation": "notícias"
+     "term": "Gleiche",
+     "translation": "mesma"
     },
     {
-     "term": "Stimmen",
-     "translation": "estar certo"
+     "term": "gelernt",
+     "translation": "aprendido"
     },
     {
-     "term": "Neuigkeiten",
-     "translation": "novidades"
+     "term": "gehabt",
+     "translation": "tido"
     },
     {
-     "term": "Engel",
-     "translation": "anjo"
+     "term": "Wunder",
+     "translation": "milagre"
     },
     {
-     "term": "lüge",
-     "translation": "mentira"
+     "term": "Fuß",
+     "translation": "pé"
     }
    ]
   },
@@ -91,230 +83,207 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Nachrichten",
-     "translation": "notícias"
+     "term": "Gleiche",
+     "translation": "mesma"
     },
     {
-     "term": "Stimmen",
-     "translation": "estar certo"
+     "term": "gelernt",
+     "translation": "aprendido"
     },
     {
-     "term": "Neuigkeiten",
-     "translation": "novidades"
+     "term": "gehabt",
+     "translation": "tido"
     },
     {
-     "term": "Engel",
-     "translation": "anjo"
+     "term": "Wunder",
+     "translation": "milagre"
     },
     {
-     "term": "lüge",
-     "translation": "mentira"
+     "term": "Fuß",
+     "translation": "pé"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w05-a10-s1",
-   "explanation": "versucht = tentado",
+   "explanation": "höre = (eu) ouço",
    "example": {
-    "text": "Wir haben es versucht.",
-    "translation": "Nós tentamos."
+    "text": "Ich höre alles.",
+    "translation": "Eu ouço tudo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Wir haben es versucht.",
+   "text": "Ich höre alles.",
    "rate": 0.8,
    "options": [
-    "Nós tentamos.",
-    "Você sempre entende o que faz?",
-    "Não me lembro!"
+    "Eu ouço tudo.",
+    "Bom dia. O que deseja?",
+    "Meu objetivo é aprender alemão."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você sempre entende o que faz?” se diz “Verstehst du immer, was du tust?”.",
-    "“Não me lembro!” se diz “Ich erinnere mich nicht!”."
+    "“Bom dia. O que deseja?” se diz “Guten Tag, was möchtest du?”.",
+    "“Meu objetivo é aprender alemão.” se diz “Mein Ziel ist es, Deutsch zu lernen.”."
    ]
   },
   {
    "id": "de-w05-a10-s2",
-   "explanation": "tust = (você) faz",
+   "explanation": "möchtest = (você) gostaria",
    "example": {
-    "text": "Verstehst du immer, was du tust?",
-    "translation": "Você sempre entende o que faz?"
+    "text": "Guten Tag, was möchtest du?",
+    "translation": "Bom dia. O que deseja?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você sempre entende o que faz?”",
+   "prompt": "Monte: “Bom dia. O que deseja?”",
    "tokens": [
-    "Verstehst",
-    "du",
-    "immer",
+    "Guten",
+    "Tag",
     "was",
-    "du",
-    "tust"
+    "möchtest",
+    "du"
    ],
-   "answer": "Verstehst du immer was du tust"
+   "answer": "Guten Tag was möchtest du"
   },
   {
    "id": "de-w05-a10-s3",
-   "explanation": "erinnere = (me) lembro",
+   "explanation": "Ziel = objetivo",
    "example": {
-    "text": "Ich erinnere mich nicht!",
-    "translation": "Não me lembro!"
+    "text": "Mein Ziel ist es, Deutsch zu lernen.",
+    "translation": "Meu objetivo é aprender alemão."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich ___ mich nicht! (Não me lembro!)",
+   "prompt": "Mein ___ ist es, Deutsch zu lernen. (Meu objetivo é aprender alemão.)",
    "answers": [
-    "erinnere"
+    "Ziel"
    ]
   },
   {
    "id": "de-w05-a10-s4",
-   "explanation": "Vermisst = sente falta",
+   "explanation": "süß = doce, fofo",
    "example": {
-    "text": "Vermisst du Tom nicht?",
-    "translation": "Você não sente saudade do Tom?"
+    "text": "Zucker ist süß.",
+    "translation": "O açúcar é doce."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Vermisst du Tom nicht?",
+   "text": "Zucker ist süß.",
    "rate": 0.8,
    "options": [
-    "Você não sente saudade do Tom?",
-    "Meu amigo fala muito.",
-    "Tenho uma notícia muito boa."
+    "O açúcar é doce.",
+    "Todo dia é a mesma coisa!",
+    "Onde aprendeste espanhol?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Meu amigo fala muito.” se diz “Mein Freund redet viel.”.",
-    "“Tenho uma notícia muito boa.” se diz “Ich habe sehr gute Nachrichten!”."
+    "“Todo dia é a mesma coisa!” se diz “Jeden Tag das Gleiche!”.",
+    "“Onde aprendeste espanhol?” se diz “Wo hast du Spanisch gelernt?”."
    ]
   },
   {
    "id": "de-w05-a10-s5",
-   "explanation": "redet = (ele) conversa",
+   "explanation": "Gleiche = mesma",
    "example": {
-    "text": "Mein Freund redet viel.",
-    "translation": "Meu amigo fala muito."
+    "text": "Jeden Tag das Gleiche!",
+    "translation": "Todo dia é a mesma coisa!"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Meu amigo fala muito.”",
+   "prompt": "Monte: “Todo dia é a mesma coisa!”",
    "tokens": [
-    "Mein",
-    "Freund",
-    "redet",
-    "viel"
+    "Jeden",
+    "Tag",
+    "das",
+    "Gleiche"
    ],
-   "answer": "Mein Freund redet viel"
+   "answer": "Jeden Tag das Gleiche"
   },
   {
    "id": "de-w05-a10-s6",
-   "explanation": "Nachrichten = notícias",
+   "explanation": "gelernt = aprendido",
    "example": {
-    "text": "Ich habe sehr gute Nachrichten!",
-    "translation": "Tenho uma notícia muito boa."
+    "text": "Wo hast du Spanisch gelernt?",
+    "translation": "Onde aprendeste espanhol?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich habe sehr gute ___! (Tenho uma notícia muito boa.)",
+   "prompt": "Wo hast du Spanisch ___? (Onde aprendeste espanhol?)",
    "answers": [
-    "Nachrichten"
+    "gelernt"
    ]
   },
   {
    "id": "de-w05-a10-s7",
-   "explanation": "Stimmen = estar certo",
+   "explanation": "gehabt = tido",
    "example": {
-    "text": "Ich höre Stimmen in meinem Kopf.",
-    "translation": "Escuto vozes na minha cabeça."
+    "text": "Alles wie gehabt.",
+    "translation": "Tudo como antes."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich höre Stimmen in meinem Kopf.",
+   "text": "Alles wie gehabt.",
    "rate": 0.8,
    "options": [
-    "Eu tenho novidades.",
-    "Escuto vozes na minha cabeça.",
-    "Você é um anjo!"
+    "É um milagre.",
+    "Tudo como antes.",
+    "Meu pé adormeceu de novo!"
    ],
    "answer": 1,
    "why": [
-    "“Eu tenho novidades.” se diz “Ich habe Neuigkeiten.”.",
+    "“É um milagre.” se diz “Es ist ein Wunder.”.",
     "",
-    "“Você é um anjo!” se diz “Du bist ein Engel!”."
+    "“Meu pé adormeceu de novo!” se diz “Mein Fuß schläft wieder ein!”."
    ]
   },
   {
    "id": "de-w05-a10-s8",
-   "explanation": "Neuigkeiten = novidades",
+   "explanation": "Wunder = milagre",
    "example": {
-    "text": "Ich habe Neuigkeiten.",
-    "translation": "Eu tenho novidades."
+    "text": "Es ist ein Wunder.",
+    "translation": "É um milagre."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu tenho novidades.”",
+   "prompt": "Monte: “É um milagre.”",
    "tokens": [
-    "Ich",
-    "habe",
-    "Neuigkeiten"
+    "Es",
+    "ist",
+    "ein",
+    "Wunder"
    ],
-   "answer": "Ich habe Neuigkeiten"
+   "answer": "Es ist ein Wunder"
   },
   {
    "id": "de-w05-a10-s9",
-   "explanation": "Engel = anjo",
+   "explanation": "Fuß = pé",
    "example": {
-    "text": "Du bist ein Engel!",
-    "translation": "Você é um anjo!"
+    "text": "Mein Fuß schläft wieder ein!",
+    "translation": "Meu pé adormeceu de novo!"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Du bist ein ___! (Você é um anjo!)",
+   "prompt": "Mein ___ schläft wieder ein! (Meu pé adormeceu de novo!)",
    "answers": [
-    "Engel"
-   ]
-  },
-  {
-   "id": "de-w05-a10-s10",
-   "explanation": "lüge = mentira",
-   "example": {
-    "text": "Ich lüge nicht.",
-    "translation": "Eu não minto."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich lüge nicht.",
-   "rate": 0.8,
-   "options": [
-    "Nós tentamos.",
-    "Você sempre entende o que faz?",
-    "Eu não minto."
-   ],
-   "answer": 2,
-   "why": [
-    "“Nós tentamos.” se diz “Wir haben es versucht.”.",
-    "“Você sempre entende o que faz?” se diz “Verstehst du immer, was du tust?”.",
-    ""
+    "Fuß"
    ]
   },
   {
    "id": "de-w05-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Wir haben es versucht.",
+   "text": "Ich höre alles.",
    "answers": [
-    "Wir haben es versucht."
+    "Ich höre alles."
    ],
-   "explanation": "Nós tentamos.",
+   "explanation": "Eu ouço tudo.",
    "lang": "de",
    "example": {
-    "text": "Wir haben es versucht.",
-    "translation": "Nós tentamos."
+    "text": "Ich höre alles.",
+    "translation": "Eu ouço tudo."
    }
   }
  ],
@@ -323,7 +292,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Wir haben es versucht.\nVerstehst du immer, was du tust?\nIch erinnere mich nicht!",
+  "model": "Ich höre alles.\nGuten Tag, was möchtest du?\nMein Ziel ist es, Deutsch zu lernen.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -333,85 +302,76 @@
  "vocabulary": [
   {
    "id": "de-w05-a10-v1",
-   "term": "versucht",
-   "translation": "tentado",
-   "example": "Wir haben es versucht.",
-   "exampleTranslation": "Nós tentamos."
+   "term": "höre",
+   "translation": "(eu) ouço",
+   "example": "Ich höre alles.",
+   "exampleTranslation": "Eu ouço tudo."
   },
   {
    "id": "de-w05-a10-v2",
-   "term": "tust",
-   "translation": "(você) faz",
-   "example": "Verstehst du immer, was du tust?",
-   "exampleTranslation": "Você sempre entende o que faz?"
+   "term": "möchtest",
+   "translation": "(você) gostaria",
+   "example": "Guten Tag, was möchtest du?",
+   "exampleTranslation": "Bom dia. O que deseja?"
   },
   {
    "id": "de-w05-a10-v3",
-   "term": "erinnere",
-   "translation": "(me) lembro",
-   "example": "Ich erinnere mich nicht!",
-   "exampleTranslation": "Não me lembro!"
+   "term": "das Ziel",
+   "translation": "objetivo",
+   "example": "Mein Ziel ist es, Deutsch zu lernen.",
+   "exampleTranslation": "Meu objetivo é aprender alemão."
   },
   {
    "id": "de-w05-a10-v4",
-   "term": "Vermisst",
-   "translation": "sente falta",
-   "example": "Vermisst du Tom nicht?",
-   "exampleTranslation": "Você não sente saudade do Tom?"
+   "term": "süß",
+   "translation": "doce, fofo",
+   "example": "Zucker ist süß.",
+   "exampleTranslation": "O açúcar é doce."
   },
   {
    "id": "de-w05-a10-v5",
-   "term": "redet",
-   "translation": "(ele) conversa",
-   "example": "Mein Freund redet viel.",
-   "exampleTranslation": "Meu amigo fala muito."
+   "term": "Gleiche",
+   "translation": "mesma",
+   "example": "Jeden Tag das Gleiche!",
+   "exampleTranslation": "Todo dia é a mesma coisa!"
   },
   {
    "id": "de-w05-a10-v6",
-   "term": "Nachrichten",
-   "translation": "notícias",
-   "example": "Ich habe sehr gute Nachrichten!",
-   "exampleTranslation": "Tenho uma notícia muito boa."
+   "term": "gelernt",
+   "translation": "aprendido",
+   "example": "Wo hast du Spanisch gelernt?",
+   "exampleTranslation": "Onde aprendeste espanhol?"
   },
   {
    "id": "de-w05-a10-v7",
-   "term": "Stimmen",
-   "translation": "estar certo",
-   "example": "Ich höre Stimmen in meinem Kopf.",
-   "exampleTranslation": "Escuto vozes na minha cabeça."
+   "term": "gehabt",
+   "translation": "tido",
+   "example": "Alles wie gehabt.",
+   "exampleTranslation": "Tudo como antes."
   },
   {
    "id": "de-w05-a10-v8",
-   "term": "Neuigkeiten",
-   "translation": "novidades",
-   "example": "Ich habe Neuigkeiten.",
-   "exampleTranslation": "Eu tenho novidades."
+   "term": "Wunder",
+   "translation": "milagre",
+   "example": "Es ist ein Wunder.",
+   "exampleTranslation": "É um milagre."
   },
   {
    "id": "de-w05-a10-v9",
-   "term": "Engel",
-   "translation": "anjo",
-   "example": "Du bist ein Engel!",
-   "exampleTranslation": "Você é um anjo!"
-  },
-  {
-   "id": "de-w05-a10-v10",
-   "term": "lüge",
-   "translation": "mentira",
-   "example": "Ich lüge nicht.",
-   "exampleTranslation": "Eu não minto."
+   "term": "Fuß",
+   "translation": "pé",
+   "example": "Mein Fuß schläft wieder ein!",
+   "exampleTranslation": "Meu pé adormeceu de novo!"
   }
  ],
  "sources": [
-  "3213581",
-  "1439951",
-  "383834",
-  "1848859",
-  "4849300",
-  "2190012",
-  "1987769",
-  "2867769",
-  "361",
-  "2556811"
+  "7798693",
+  "714345",
+  "1960328",
+  "5961362",
+  "9996836",
+  "6368149",
+  "5817382",
+  "862962"
  ]
 }

@@ -1,0 +1,382 @@
+{
+ "id": "en-w03-a11",
+ "weekId": "en-w03",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "difference",
+     "translation": "diferença"
+    },
+    {
+     "term": "stand",
+     "translation": "ficar de pé"
+    },
+    {
+     "term": "Smile",
+     "translation": "sorriso"
+    },
+    {
+     "term": "toilet",
+     "translation": "vaso sanitário, banheiro"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "difference",
+     "translation": "diferença"
+    },
+    {
+     "term": "stand",
+     "translation": "ficar de pé"
+    },
+    {
+     "term": "Smile",
+     "translation": "sorriso"
+    },
+    {
+     "term": "toilet",
+     "translation": "vaso sanitário, banheiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "moon",
+     "translation": "lua"
+    },
+    {
+     "term": "cute",
+     "translation": "fofo"
+    },
+    {
+     "term": "building",
+     "translation": "prédio"
+    },
+    {
+     "term": "notebook",
+     "translation": "caderno"
+    },
+    {
+     "term": "club",
+     "translation": "clube"
+    }
+   ]
+  },
+  {
+   "id": "en-w03-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "moon",
+     "translation": "lua"
+    },
+    {
+     "term": "cute",
+     "translation": "fofo"
+    },
+    {
+     "term": "building",
+     "translation": "prédio"
+    },
+    {
+     "term": "notebook",
+     "translation": "caderno"
+    },
+    {
+     "term": "club",
+     "translation": "clube"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w03-a11-s1",
+   "explanation": "difference = diferença",
+   "example": {
+    "text": "What is the difference?",
+    "translation": "Qual é a diferença?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "What is the difference?",
+   "rate": 0.8,
+   "options": [
+    "Como você suporta esse frio?",
+    "Sorria para a câmera, por favor!",
+    "Qual é a diferença?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Como você suporta esse frio?” se diz “How do you stand this cold?”.",
+    "“Sorria para a câmera, por favor!” se diz “Smile at the camera, please!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w03-a11-s2",
+   "explanation": "stand = ficar de pé",
+   "example": {
+    "text": "How do you stand this cold?",
+    "translation": "Como você suporta esse frio?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Como você suporta esse frio?”",
+   "tokens": [
+    "How",
+    "do",
+    "you",
+    "stand",
+    "this",
+    "cold"
+   ],
+   "answer": "How do you stand this cold"
+  },
+  {
+   "id": "en-w03-a11-s3",
+   "explanation": "Smile = sorriso",
+   "example": {
+    "text": "Smile at the camera, please!",
+    "translation": "Sorria para a câmera, por favor!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ at the camera, please! (Sorria para a câmera, por favor!)",
+   "answers": [
+    "Smile"
+   ]
+  },
+  {
+   "id": "en-w03-a11-s4",
+   "explanation": "toilet = vaso sanitário, banheiro",
+   "example": {
+    "text": "Where is the toilet?",
+    "translation": "Onde é o banheiro?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Where is the toilet?",
+   "rate": 0.8,
+   "options": [
+    "A lua está no céu.",
+    "Que menininho fofo!",
+    "Onde é o banheiro?"
+   ],
+   "answer": 2,
+   "why": [
+    "“A lua está no céu.” se diz “The moon is in the sky.”.",
+    "“Que menininho fofo!” se diz “What a cute little boy!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w03-a11-s5",
+   "explanation": "moon = lua",
+   "example": {
+    "text": "The moon is in the sky.",
+    "translation": "A lua está no céu."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A lua está no céu.”",
+   "tokens": [
+    "The",
+    "moon",
+    "is",
+    "in",
+    "the",
+    "sky"
+   ],
+   "answer": "The moon is in the sky"
+  },
+  {
+   "id": "en-w03-a11-s6",
+   "explanation": "cute = fofo",
+   "example": {
+    "text": "What a cute little boy!",
+    "translation": "Que menininho fofo!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What a ___ little boy! (Que menininho fofo!)",
+   "answers": [
+    "cute"
+   ]
+  },
+  {
+   "id": "en-w03-a11-s7",
+   "explanation": "building = prédio",
+   "example": {
+    "text": "How high is that building?",
+    "translation": "Quão alto é aquele imóvel?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How high is that building?",
+   "rate": 0.8,
+   "options": [
+    "Quão alto é aquele imóvel?",
+    "Esse é um caderno verde.",
+    "Estou no clube de tênis."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Esse é um caderno verde.” se diz “This is a green notebook.”.",
+    "“Estou no clube de tênis.” se diz “I'm in the tennis club.”."
+   ]
+  },
+  {
+   "id": "en-w03-a11-s8",
+   "explanation": "notebook = caderno",
+   "example": {
+    "text": "This is a green notebook.",
+    "translation": "Esse é um caderno verde."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esse é um caderno verde.”",
+   "tokens": [
+    "This",
+    "is",
+    "a",
+    "green",
+    "notebook"
+   ],
+   "answer": "This is a green notebook"
+  },
+  {
+   "id": "en-w03-a11-s9",
+   "explanation": "club = clube",
+   "example": {
+    "text": "I'm in the tennis club.",
+    "translation": "Estou no clube de tênis."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm in the tennis ___. (Estou no clube de tênis.)",
+   "answers": [
+    "club"
+   ]
+  },
+  {
+   "id": "en-w03-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "What is the difference?",
+   "answers": [
+    "What is the difference?"
+   ],
+   "explanation": "Qual é a diferença?",
+   "lang": "en",
+   "example": {
+    "text": "What is the difference?",
+    "translation": "Qual é a diferença?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w03-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "What is the difference?\nHow do you stand this cold?\nSmile at the camera, please!",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w03-a11-v1",
+   "term": "difference",
+   "translation": "diferença",
+   "example": "What is the difference?",
+   "exampleTranslation": "Qual é a diferença?"
+  },
+  {
+   "id": "en-w03-a11-v2",
+   "term": "stand",
+   "translation": "ficar de pé",
+   "example": "How do you stand this cold?",
+   "exampleTranslation": "Como você suporta esse frio?"
+  },
+  {
+   "id": "en-w03-a11-v3",
+   "term": "Smile",
+   "translation": "sorriso",
+   "example": "Smile at the camera, please!",
+   "exampleTranslation": "Sorria para a câmera, por favor!"
+  },
+  {
+   "id": "en-w03-a11-v4",
+   "term": "toilet",
+   "translation": "vaso sanitário, banheiro",
+   "example": "Where is the toilet?",
+   "exampleTranslation": "Onde é o banheiro?"
+  },
+  {
+   "id": "en-w03-a11-v5",
+   "term": "moon",
+   "translation": "lua",
+   "example": "The moon is in the sky.",
+   "exampleTranslation": "A lua está no céu."
+  },
+  {
+   "id": "en-w03-a11-v6",
+   "term": "cute",
+   "translation": "fofo",
+   "example": "What a cute little boy!",
+   "exampleTranslation": "Que menininho fofo!"
+  },
+  {
+   "id": "en-w03-a11-v7",
+   "term": "building",
+   "translation": "prédio",
+   "example": "How high is that building?",
+   "exampleTranslation": "Quão alto é aquele imóvel?"
+  },
+  {
+   "id": "en-w03-a11-v8",
+   "term": "notebook",
+   "translation": "caderno",
+   "example": "This is a green notebook.",
+   "exampleTranslation": "Esse é um caderno verde."
+  },
+  {
+   "id": "en-w03-a11-v9",
+   "term": "club",
+   "translation": "clube",
+   "example": "I'm in the tennis club.",
+   "exampleTranslation": "Estou no clube de tênis."
+  }
+ ],
+ "sources": [
+  "3446739",
+  "3592248",
+  "63563",
+  "38937",
+  "2971717",
+  "3732151",
+  "68630",
+  "55374",
+  "254155"
+ ]
+}

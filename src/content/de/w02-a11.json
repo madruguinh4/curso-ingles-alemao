@@ -1,0 +1,377 @@
+{
+ "id": "de-w02-a11",
+ "weekId": "de-w02",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Traum",
+     "translation": "sonho"
+    },
+    {
+     "term": "Gefahr",
+     "translation": "perigo"
+    },
+    {
+     "term": "Hilf",
+     "translation": "ajude"
+    },
+    {
+     "term": "wach",
+     "translation": "acordado"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Traum",
+     "translation": "sonho"
+    },
+    {
+     "term": "Gefahr",
+     "translation": "perigo"
+    },
+    {
+     "term": "Hilf",
+     "translation": "ajude"
+    },
+    {
+     "term": "wach",
+     "translation": "acordado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "zuhause",
+     "translation": "em casa"
+    },
+    {
+     "term": "normal",
+     "translation": "normal"
+    },
+    {
+     "term": "Pferd",
+     "translation": "cavalo"
+    },
+    {
+     "term": "Frieden",
+     "translation": "paz"
+    },
+    {
+     "term": "Weihnachten",
+     "translation": "Natal"
+    }
+   ]
+  },
+  {
+   "id": "de-w02-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "zuhause",
+     "translation": "em casa"
+    },
+    {
+     "term": "normal",
+     "translation": "normal"
+    },
+    {
+     "term": "Pferd",
+     "translation": "cavalo"
+    },
+    {
+     "term": "Frieden",
+     "translation": "paz"
+    },
+    {
+     "term": "Weihnachten",
+     "translation": "Natal"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w02-a11-s1",
+   "explanation": "Traum = sonho",
+   "example": {
+    "text": "Das ist mein Traum.",
+    "translation": "Este é o meu sonho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das ist mein Traum.",
+   "rate": 0.8,
+   "options": [
+    "Nós estamos em perigo.",
+    "Por favor me ajude.",
+    "Este é o meu sonho."
+   ],
+   "answer": 2,
+   "why": [
+    "“Nós estamos em perigo.” se diz “Wir sind in Gefahr.”.",
+    "“Por favor me ajude.” se diz “Hilf mir, bitte.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w02-a11-s2",
+   "explanation": "Gefahr = perigo",
+   "example": {
+    "text": "Wir sind in Gefahr.",
+    "translation": "Nós estamos em perigo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós estamos em perigo.”",
+   "tokens": [
+    "Wir",
+    "sind",
+    "in",
+    "Gefahr"
+   ],
+   "answer": "Wir sind in Gefahr"
+  },
+  {
+   "id": "de-w02-a11-s3",
+   "explanation": "Hilf = ajude",
+   "example": {
+    "text": "Hilf mir, bitte.",
+    "translation": "Por favor me ajude."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ mir, bitte. (Por favor me ajude.)",
+   "answers": [
+    "Hilf"
+   ]
+  },
+  {
+   "id": "de-w02-a11-s4",
+   "explanation": "wach = acordado",
+   "example": {
+    "text": "Ich bin wach.",
+    "translation": "Estou acordado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin wach.",
+   "rate": 0.8,
+   "options": [
+    "Queira ligar para casa, senhor!",
+    "Isto é normal.",
+    "Estou acordado."
+   ],
+   "answer": 2,
+   "why": [
+    "“Queira ligar para casa, senhor!” se diz “Rufen Sie zuhause an!”.",
+    "“Isto é normal.” se diz “Das ist normal.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w02-a11-s5",
+   "explanation": "zuhause = em casa",
+   "example": {
+    "text": "Rufen Sie zuhause an!",
+    "translation": "Queira ligar para casa, senhor!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Queira ligar para casa, senhor!”",
+   "tokens": [
+    "Rufen",
+    "Sie",
+    "zuhause",
+    "an"
+   ],
+   "answer": "Rufen Sie zuhause an"
+  },
+  {
+   "id": "de-w02-a11-s6",
+   "explanation": "normal = normal",
+   "example": {
+    "text": "Das ist normal.",
+    "translation": "Isto é normal."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist ___. (Isto é normal.)",
+   "answers": [
+    "normal"
+   ]
+  },
+  {
+   "id": "de-w02-a11-s7",
+   "explanation": "Pferd = cavalo",
+   "example": {
+    "text": "Es ist mein Pferd.",
+    "translation": "É meu cavalo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Es ist mein Pferd.",
+   "rate": 0.8,
+   "options": [
+    "Vivemos em paz.",
+    "Amanhã é Natal.",
+    "É meu cavalo."
+   ],
+   "answer": 2,
+   "why": [
+    "“Vivemos em paz.” se diz “Wir leben in Frieden.”.",
+    "“Amanhã é Natal.” se diz “Morgen ist Weihnachten.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w02-a11-s8",
+   "explanation": "Frieden = paz",
+   "example": {
+    "text": "Wir leben in Frieden.",
+    "translation": "Vivemos em paz."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vivemos em paz.”",
+   "tokens": [
+    "Wir",
+    "leben",
+    "in",
+    "Frieden"
+   ],
+   "answer": "Wir leben in Frieden"
+  },
+  {
+   "id": "de-w02-a11-s9",
+   "explanation": "Weihnachten = Natal",
+   "example": {
+    "text": "Morgen ist Weihnachten.",
+    "translation": "Amanhã é Natal."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Morgen ist ___. (Amanhã é Natal.)",
+   "answers": [
+    "Weihnachten"
+   ]
+  },
+  {
+   "id": "de-w02-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Das ist mein Traum.",
+   "answers": [
+    "Das ist mein Traum."
+   ],
+   "explanation": "Este é o meu sonho.",
+   "lang": "de",
+   "example": {
+    "text": "Das ist mein Traum.",
+    "translation": "Este é o meu sonho."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w02-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Das ist mein Traum.\nWir sind in Gefahr.\nHilf mir, bitte.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w02-a11-v1",
+   "term": "Traum",
+   "translation": "sonho",
+   "example": "Das ist mein Traum.",
+   "exampleTranslation": "Este é o meu sonho."
+  },
+  {
+   "id": "de-w02-a11-v2",
+   "term": "Gefahr",
+   "translation": "perigo",
+   "example": "Wir sind in Gefahr.",
+   "exampleTranslation": "Nós estamos em perigo."
+  },
+  {
+   "id": "de-w02-a11-v3",
+   "term": "Hilf",
+   "translation": "ajude",
+   "example": "Hilf mir, bitte.",
+   "exampleTranslation": "Por favor me ajude."
+  },
+  {
+   "id": "de-w02-a11-v4",
+   "term": "wach",
+   "translation": "acordado",
+   "example": "Ich bin wach.",
+   "exampleTranslation": "Estou acordado."
+  },
+  {
+   "id": "de-w02-a11-v5",
+   "term": "zuhause",
+   "translation": "em casa",
+   "example": "Rufen Sie zuhause an!",
+   "exampleTranslation": "Queira ligar para casa, senhor!"
+  },
+  {
+   "id": "de-w02-a11-v6",
+   "term": "normal",
+   "translation": "normal",
+   "example": "Das ist normal.",
+   "exampleTranslation": "Isto é normal."
+  },
+  {
+   "id": "de-w02-a11-v7",
+   "term": "Pferd",
+   "translation": "cavalo",
+   "example": "Es ist mein Pferd.",
+   "exampleTranslation": "É meu cavalo."
+  },
+  {
+   "id": "de-w02-a11-v8",
+   "term": "Frieden",
+   "translation": "paz",
+   "example": "Wir leben in Frieden.",
+   "exampleTranslation": "Vivemos em paz."
+  },
+  {
+   "id": "de-w02-a11-v9",
+   "term": "Weihnachten",
+   "translation": "Natal",
+   "example": "Morgen ist Weihnachten.",
+   "exampleTranslation": "Amanhã é Natal."
+  }
+ ],
+ "sources": [
+  "2152067",
+  "1654379",
+  "344445",
+  "1313714",
+  "1958630",
+  "3131693",
+  "715879",
+  "1476135",
+  "338269"
+ ]
+}

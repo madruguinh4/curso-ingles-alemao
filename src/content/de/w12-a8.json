@@ -2,27 +2,31 @@
  "id": "de-w12-a8",
  "weekId": "de-w12",
  "language": "de",
- "title": "Mais palavras e conversa",
+ "title": "Mais palavras, frases reais 2",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "vielen",
-     "translation": "muitos (depois de von, mit)"
+     "term": "Tiger",
+     "translation": "tigre"
     },
     {
-     "term": "schönes",
-     "translation": "bonito"
+     "term": "repariert",
+     "translation": "consertado"
     },
     {
-     "term": "Kuss",
-     "translation": "beijo"
+     "term": "der Keller",
+     "translation": "porão"
     },
     {
-     "term": "gaben",
-     "translation": "deram"
+     "term": "die Bluse",
+     "translation": "blusa"
+    },
+    {
+     "term": "der September",
+     "translation": "setembro"
     }
    ]
   },
@@ -33,20 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "vielen",
-     "translation": "muitos (depois de von, mit)"
+     "term": "Tiger",
+     "translation": "tigre"
     },
     {
-     "term": "schönes",
-     "translation": "bonito"
+     "term": "repariert",
+     "translation": "consertado"
     },
     {
-     "term": "Kuss",
-     "translation": "beijo"
+     "term": "der Keller",
+     "translation": "porão"
     },
     {
-     "term": "gaben",
-     "translation": "deram"
+     "term": "die Bluse",
+     "translation": "blusa"
+    },
+    {
+     "term": "der September",
+     "translation": "setembro"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,20 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "Brille",
-     "translation": "óculos"
+     "term": "der Mechaniker",
+     "translation": "mecânico"
     },
     {
-     "term": "Geschenke",
-     "translation": "presentes"
+     "term": "geschieden",
+     "translation": "divorciado"
     },
     {
-     "term": "Tiger",
-     "translation": "tigre"
+     "term": "kostenlos",
+     "translation": "grátis"
     },
     {
-     "term": "nimm",
-     "translation": "pegue, tome"
+     "term": "günstig",
+     "translation": "em conta"
+    },
+    {
+     "term": "Monat",
+     "translation": "mês"
     }
    ]
   },
@@ -79,140 +91,30 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Brille",
-     "translation": "óculos"
+     "term": "der Mechaniker",
+     "translation": "mecânico"
     },
     {
-     "term": "Geschenke",
-     "translation": "presentes"
+     "term": "geschieden",
+     "translation": "divorciado"
     },
     {
-     "term": "Tiger",
-     "translation": "tigre"
+     "term": "kostenlos",
+     "translation": "grátis"
     },
     {
-     "term": "nimm",
-     "translation": "pegue, tome"
+     "term": "günstig",
+     "translation": "em conta"
+    },
+    {
+     "term": "Monat",
+     "translation": "mês"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w12-a8-s1",
-   "explanation": "vielen = muitos (depois de von, mit)",
-   "example": {
-    "text": "Ich kenne sie seit vielen Jahren.",
-    "translation": "Eu os conheço há vários anos."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich kenne sie seit vielen Jahren.",
-   "rate": 0.95,
-   "options": [
-    "Eu os conheço há vários anos.",
-    "Ela me deu um bom par de sapatos.",
-    "Você me dá um beijo?"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Ela me deu um bom par de sapatos.” se diz “Sie gab mir ein schönes Paar Schuhe.”.",
-    "“Você me dá um beijo?” se diz “Willst du mir einen Kuss geben?”."
-   ]
-  },
-  {
-   "id": "de-w12-a8-s2",
-   "explanation": "schönes = bonito",
-   "example": {
-    "text": "Sie gab mir ein schönes Paar Schuhe.",
-    "translation": "Ela me deu um bom par de sapatos."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Ela me deu um bom par de sapatos.”",
-   "tokens": [
-    "Sie",
-    "gab",
-    "mir",
-    "ein",
-    "schönes",
-    "Paar",
-    "Schuhe"
-   ],
-   "answer": "Sie gab mir ein schönes Paar Schuhe"
-  },
-  {
-   "id": "de-w12-a8-s3",
-   "explanation": "Kuss = beijo",
-   "example": {
-    "text": "Willst du mir einen Kuss geben?",
-    "translation": "Você me dá um beijo?"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Willst du mir einen ___ geben? (Você me dá um beijo?)",
-   "answers": [
-    "Kuss"
-   ]
-  },
-  {
-   "id": "de-w12-a8-s4",
-   "explanation": "gaben = deram",
-   "example": {
-    "text": "Wir gaben ihm einen Apfel.",
-    "translation": "Nós lhe demos uma maçã."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Wir gaben ihm einen Apfel.",
-   "rate": 0.95,
-   "options": [
-    "Por favor, me dê meus óculos.",
-    "Nós lhe demos uma maçã.",
-    "E se eles não gostarem do meu presente?"
-   ],
-   "answer": 1,
-   "why": [
-    "“Por favor, me dê meus óculos.” se diz “Gib mir bitte meine Brille.”.",
-    "",
-    "“E se eles não gostarem do meu presente?” se diz “Und wenn ihnen meine Geschenke nicht gefallen?”."
-   ]
-  },
-  {
-   "id": "de-w12-a8-s5",
-   "explanation": "Brille = óculos",
-   "example": {
-    "text": "Gib mir bitte meine Brille.",
-    "translation": "Por favor, me dê meus óculos."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Por favor, me dê meus óculos.”",
-   "tokens": [
-    "Gib",
-    "mir",
-    "bitte",
-    "meine",
-    "Brille"
-   ],
-   "answer": "Gib mir bitte meine Brille"
-  },
-  {
-   "id": "de-w12-a8-s6",
-   "explanation": "Geschenke = presentes",
-   "example": {
-    "text": "Und wenn ihnen meine Geschenke nicht gefallen?",
-    "translation": "E se eles não gostarem do meu presente?"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Und wenn ihnen meine ___ nicht gefallen? (E se eles não gostarem do meu presente?)",
-   "answers": [
-    "Geschenke"
-   ]
-  },
-  {
-   "id": "de-w12-a8-s7",
    "explanation": "Tiger = tigre",
    "example": {
     "text": "Ihm gefallen Tiger.",
@@ -223,75 +125,220 @@
    "text": "Ihm gefallen Tiger.",
    "rate": 0.95,
    "options": [
-    "Eu os conheço há vários anos.",
     "Ele gosta de tigres.",
-    "Ela me deu um bom par de sapatos."
+    "Consertei a bicicleta ontem.",
+    "A bicicleta está no porão."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Consertei a bicicleta ontem.” se diz “Ich habe das Fahrrad gestern repariert.”.",
+    "“A bicicleta está no porão.” se diz “Das Fahrrad ist im Keller.”."
+   ]
+  },
+  {
+   "id": "de-w12-a8-s2",
+   "explanation": "repariert = consertado",
+   "example": {
+    "text": "Ich habe das Fahrrad gestern repariert.",
+    "translation": "Consertei a bicicleta ontem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Consertei a bicicleta ontem.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "das",
+    "Fahrrad",
+    "gestern",
+    "repariert"
+   ],
+   "answer": "Ich habe das Fahrrad gestern repariert"
+  },
+  {
+   "id": "de-w12-a8-s3",
+   "explanation": "Keller = porão",
+   "example": {
+    "text": "Das Fahrrad ist im Keller.",
+    "translation": "A bicicleta está no porão."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Fahrrad ist im ___. (A bicicleta está no porão.)",
+   "answers": [
+    "Keller"
+   ]
+  },
+  {
+   "id": "de-w12-a8-s4",
+   "explanation": "Bluse = blusa",
+   "example": {
+    "text": "Die Bluse passt mir nicht.",
+    "translation": "A blusa não me serve."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Bluse passt mir nicht.",
+   "rate": 0.95,
+   "options": [
+    "Em setembro começam as aulas.",
+    "A blusa não me serve.",
+    "O mecânico conserta o carro."
    ],
    "answer": 1,
    "why": [
-    "“Eu os conheço há vários anos.” se diz “Ich kenne sie seit vielen Jahren.”.",
+    "“Em setembro começam as aulas.” se diz “Im September beginnt die Schule.”.",
     "",
-    "“Ela me deu um bom par de sapatos.” se diz “Sie gab mir ein schönes Paar Schuhe.”."
+    "“O mecânico conserta o carro.” se diz “Der Mechaniker repariert das Auto.”."
+   ]
+  },
+  {
+   "id": "de-w12-a8-s5",
+   "explanation": "September = setembro",
+   "example": {
+    "text": "Im September beginnt die Schule.",
+    "translation": "Em setembro começam as aulas."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Em setembro começam as aulas.”",
+   "tokens": [
+    "Im",
+    "September",
+    "beginnt",
+    "die",
+    "Schule"
+   ],
+   "answer": "Im September beginnt die Schule"
+  },
+  {
+   "id": "de-w12-a8-s6",
+   "explanation": "Mechaniker = mecânico",
+   "example": {
+    "text": "Der Mechaniker repariert das Auto.",
+    "translation": "O mecânico conserta o carro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ repariert das Auto. (O mecânico conserta o carro.)",
+   "answers": [
+    "Mechaniker"
+   ]
+  },
+  {
+   "id": "de-w12-a8-s7",
+   "explanation": "geschieden = divorciado",
+   "example": {
+    "text": "Meine Eltern sind geschieden.",
+    "translation": "Meus pais são divorciados."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Meine Eltern sind geschieden.",
+   "rate": 0.95,
+   "options": [
+    "O museu é grátis hoje.",
+    "Meus pais são divorciados.",
+    "O quarto está bem em conta."
+   ],
+   "answer": 1,
+   "why": [
+    "“O museu é grátis hoje.” se diz “Das Museum ist heute kostenlos.”.",
+    "",
+    "“O quarto está bem em conta.” se diz “Das Zimmer ist sehr günstig.”."
+   ]
+  },
+  {
+   "id": "de-w12-a8-s8",
+   "explanation": "kostenlos = grátis",
+   "example": {
+    "text": "Das Museum ist heute kostenlos.",
+    "translation": "O museu é grátis hoje."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O museu é grátis hoje.”",
+   "tokens": [
+    "Das",
+    "Museum",
+    "ist",
+    "heute",
+    "kostenlos"
+   ],
+   "answer": "Das Museum ist heute kostenlos"
+  },
+  {
+   "id": "de-w12-a8-s9",
+   "explanation": "günstig = em conta",
+   "example": {
+    "text": "Das Zimmer ist sehr günstig.",
+    "translation": "O quarto está bem em conta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Zimmer ist sehr ___. (O quarto está bem em conta.)",
+   "answers": [
+    "günstig"
    ]
   },
   {
    "id": "de-w12-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich kenne sie seit vielen Jahren.",
+   "text": "Ihm gefallen Tiger.",
    "answers": [
-    "Ich kenne sie seit vielen Jahren."
+    "Ihm gefallen Tiger."
    ],
-   "explanation": "Eu os conheço há vários anos.",
+   "explanation": "Ele gosta de tigres.",
    "lang": "de",
    "example": {
-    "text": "Ich kenne sie seit vielen Jahren.",
-    "translation": "Eu os conheço há vários anos."
+    "text": "Ihm gefallen Tiger.",
+    "translation": "Ele gosta de tigres."
    }
   },
   {
-   "id": "de-w12-a8-chat",
-   "type": "chat",
-   "skill": "reading",
-   "explanation": "Responda ao que a pessoa disse.",
-   "speaker": "Tom",
-   "line": {
-    "text": "Gefällt dir die Jacke?",
-    "translation": "Você gosta da jaqueta?"
-   },
-   "options": [
+   "type": "reading",
+   "title": "Ein neues Leben",
+   "sentences": [
     {
-     "text": "Ja, sie gefällt mir sehr.",
-     "translation": "Sim, gosto muito dela.",
-     "ok": true,
-     "reply": {
-      "text": "Dann nimm sie!",
-      "translation": "Então leve!"
-     }
+     "text": "Julia wohnt seit einem Monat in Wien.",
+     "translation": "Julia mora em Viena há um mês."
     },
     {
-     "text": "Ja, aber sie passt mir nicht.",
-     "translation": "Sim, mas não me serve.",
-     "ok": true,
-     "reply": {
-      "text": "Ich suche eine andere.",
-      "translation": "Vou procurar outra."
-     }
+     "text": "Sie arbeitet bei einer kleinen Firma.",
+     "translation": "Ela trabalha em uma pequena empresa."
     },
     {
-     "text": "Ja, ich gefalle die Jacke.",
-     "translation": "(frase com erro)",
-     "ok": false,
-     "reply": {
-      "text": "Wie bitte?",
-      "translation": "Como?"
-     },
-     "why": "É a jaqueta que agrada a mim: Die Jacke gefällt mir."
+     "text": "Sie wohnt noch bei einer Freundin, weil sie keine Wohnung hat.",
+     "translation": "Ela ainda mora com uma amiga, porque não tem apartamento."
+    },
+    {
+     "text": "Die Stadt gefällt ihr sehr.",
+     "translation": "Ela gosta muito da cidade."
     }
+   ]
+  },
+  {
+   "id": "de-w12-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Julia ainda não tem?",
+   "options": [
+    "Um apartamento",
+    "Um emprego",
+    "Uma amiga"
+   ],
+   "answer": 0,
+   "explanation": "Um apartamento.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
    ],
    "example": {
-    "text": "Ja, sie gefällt mir sehr.",
-    "translation": "Sim, gosto muito dela."
+    "text": "Sie wohnt noch bei einer Freundin, weil sie keine Wohnung hat.",
+    "translation": "Ela ainda mora com uma amiga, porque não tem apartamento."
    }
   }
  ],
@@ -300,7 +347,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich kenne sie seit vielen Jahren.\nSie gab mir ein schönes Paar Schuhe.\nWillst du mir einen Kuss geben?",
+  "model": "Ihm gefallen Tiger.\nIch habe das Fahrrad gestern repariert.\nDas Fahrrad ist im Keller.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -310,68 +357,77 @@
  "vocabulary": [
   {
    "id": "de-w12-a8-v1",
-   "term": "vielen",
-   "translation": "muitos (depois de von, mit)",
-   "example": "Ich kenne sie seit vielen Jahren.",
-   "exampleTranslation": "Eu os conheço há vários anos."
-  },
-  {
-   "id": "de-w12-a8-v2",
-   "term": "schönes",
-   "translation": "bonito",
-   "example": "Sie gab mir ein schönes Paar Schuhe.",
-   "exampleTranslation": "Ela me deu um bom par de sapatos."
-  },
-  {
-   "id": "de-w12-a8-v3",
-   "term": "Kuss",
-   "translation": "beijo",
-   "example": "Willst du mir einen Kuss geben?",
-   "exampleTranslation": "Você me dá um beijo?"
-  },
-  {
-   "id": "de-w12-a8-v4",
-   "term": "gaben",
-   "translation": "deram",
-   "example": "Wir gaben ihm einen Apfel.",
-   "exampleTranslation": "Nós lhe demos uma maçã."
-  },
-  {
-   "id": "de-w12-a8-v5",
-   "term": "Brille",
-   "translation": "óculos",
-   "example": "Gib mir bitte meine Brille.",
-   "exampleTranslation": "Por favor, me dê meus óculos."
-  },
-  {
-   "id": "de-w12-a8-v6",
-   "term": "Geschenke",
-   "translation": "presentes",
-   "example": "Und wenn ihnen meine Geschenke nicht gefallen?",
-   "exampleTranslation": "E se eles não gostarem do meu presente?"
-  },
-  {
-   "id": "de-w12-a8-v7",
    "term": "Tiger",
    "translation": "tigre",
    "example": "Ihm gefallen Tiger.",
    "exampleTranslation": "Ele gosta de tigres."
   },
   {
+   "id": "de-w12-a8-v2",
+   "term": "repariert",
+   "translation": "consertado",
+   "example": "Ich habe das Fahrrad gestern repariert.",
+   "exampleTranslation": "Consertei a bicicleta ontem."
+  },
+  {
+   "id": "de-w12-a8-v3",
+   "term": "der Keller",
+   "translation": "porão",
+   "example": "Das Fahrrad ist im Keller.",
+   "exampleTranslation": "A bicicleta está no porão."
+  },
+  {
+   "id": "de-w12-a8-v4",
+   "term": "die Bluse",
+   "translation": "blusa",
+   "example": "Die Bluse passt mir nicht.",
+   "exampleTranslation": "A blusa não me serve."
+  },
+  {
+   "id": "de-w12-a8-v5",
+   "term": "der September",
+   "translation": "setembro",
+   "example": "Im September beginnt die Schule.",
+   "exampleTranslation": "Em setembro começam as aulas."
+  },
+  {
+   "id": "de-w12-a8-v6",
+   "term": "der Mechaniker",
+   "translation": "mecânico",
+   "example": "Der Mechaniker repariert das Auto.",
+   "exampleTranslation": "O mecânico conserta o carro."
+  },
+  {
+   "id": "de-w12-a8-v7",
+   "term": "geschieden",
+   "translation": "divorciado",
+   "example": "Meine Eltern sind geschieden.",
+   "exampleTranslation": "Meus pais são divorciados."
+  },
+  {
+   "id": "de-w12-a8-v8",
+   "term": "kostenlos",
+   "translation": "grátis",
+   "example": "Das Museum ist heute kostenlos.",
+   "exampleTranslation": "O museu é grátis hoje."
+  },
+  {
+   "id": "de-w12-a8-v9",
+   "term": "günstig",
+   "translation": "em conta",
+   "example": "Das Zimmer ist sehr günstig.",
+   "exampleTranslation": "O quarto está bem em conta."
+  },
+  {
    "id": "de-w12-a8-x1",
-   "term": "nimm",
-   "translation": "pegue, tome",
-   "example": "Dann nimm sie!",
-   "exampleTranslation": "Então leve!"
+   "term": "Monat",
+   "translation": "mês",
+   "example": "Julia wohnt seit einem Monat in Wien.",
+   "exampleTranslation": "Julia mora em Viena há um mês."
   }
  ],
  "sources": [
-  "10824347",
-  "817921",
-  "4481222",
-  "3570174",
-  "6052671",
-  "7412599",
-  "3208444"
+  "3208444",
+  "529477"
  ]
 }

@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "yellow",
-     "translation": "amarelo"
+     "term": "fresh",
+     "translation": "fresco"
     },
     {
-     "term": "handsome",
-     "translation": "bonito (homem)"
+     "term": "popular",
+     "translation": "popular"
     },
     {
-     "term": "tooth",
-     "translation": "dente"
+     "term": "battery",
+     "translation": "bateria"
     },
     {
-     "term": "leader",
-     "translation": "líder"
-    },
-    {
-     "term": "real",
-     "translation": "real"
+     "term": "value",
+     "translation": "valor"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "yellow",
-     "translation": "amarelo"
+     "term": "fresh",
+     "translation": "fresco"
     },
     {
-     "term": "handsome",
-     "translation": "bonito (homem)"
+     "term": "popular",
+     "translation": "popular"
     },
     {
-     "term": "tooth",
-     "translation": "dente"
+     "term": "battery",
+     "translation": "bateria"
     },
     {
-     "term": "leader",
-     "translation": "líder"
-    },
-    {
-     "term": "real",
-     "translation": "real"
+     "term": "value",
+     "translation": "valor"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "kiss",
-     "translation": "beijo"
+     "term": "opportunity",
+     "translation": "oportunidade"
     },
     {
-     "term": "article",
-     "translation": "artigo"
+     "term": "tie",
+     "translation": "gravata"
     },
     {
-     "term": "slow",
-     "translation": "lento"
+     "term": "cost",
+     "translation": "custar"
     },
     {
-     "term": "monkey",
-     "translation": "macaco"
-    },
-    {
-     "term": "banana",
-     "translation": "banana"
+     "term": "sauce",
+     "translation": "molho"
     }
    ]
   },
@@ -91,230 +79,301 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "kiss",
-     "translation": "beijo"
+     "term": "opportunity",
+     "translation": "oportunidade"
     },
     {
-     "term": "article",
-     "translation": "artigo"
+     "term": "tie",
+     "translation": "gravata"
     },
     {
-     "term": "slow",
-     "translation": "lento"
+     "term": "cost",
+     "translation": "custar"
     },
     {
-     "term": "monkey",
-     "translation": "macaco"
+     "term": "sauce",
+     "translation": "molho"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "accept",
+     "translation": "aceitar"
     },
     {
-     "term": "banana",
-     "translation": "banana"
+     "term": "tom's",
+     "translation": "do Tom"
+    },
+    {
+     "term": "plans",
+     "translation": "planos"
+    },
+    {
+     "term": "so",
+     "translation": "tão, então"
+    },
+    {
+     "term": "hopes",
+     "translation": "espera (esperança)"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "accept",
+     "translation": "aceitar"
+    },
+    {
+     "term": "tom's",
+     "translation": "do Tom"
+    },
+    {
+     "term": "plans",
+     "translation": "planos"
+    },
+    {
+     "term": "so",
+     "translation": "tão, então"
+    },
+    {
+     "term": "hopes",
+     "translation": "espera (esperança)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w08-a9-s1",
-   "explanation": "yellow = amarelo",
+   "explanation": "fresh = fresco",
    "example": {
-    "text": "My heart is green and yellow.",
-    "translation": "Meu coração é verde e amarelo."
+    "text": "These apples look very fresh.",
+    "translation": "Essas maçãs parecem muito frescas."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "My heart is green and yellow.",
+   "text": "These apples look very fresh.",
    "rate": 0.8,
    "options": [
-    "Você não é tão bonito assim.",
-    "Isto é um dente de leite.",
-    "Meu coração é verde e amarelo."
+    "Ele é popular entre os alunos.",
+    "Isto é uma bateria.",
+    "Essas maçãs parecem muito frescas."
    ],
    "answer": 2,
    "why": [
-    "“Você não é tão bonito assim.” se diz “You're not that handsome.”.",
-    "“Isto é um dente de leite.” se diz “This is a baby tooth.”.",
+    "“Ele é popular entre os alunos.” se diz “He's popular with the students.”.",
+    "“Isto é uma bateria.” se diz “This is a battery.”.",
     ""
    ]
   },
   {
    "id": "en-w08-a9-s2",
-   "explanation": "handsome = bonito (homem)",
+   "explanation": "popular = popular",
    "example": {
-    "text": "You're not that handsome.",
-    "translation": "Você não é tão bonito assim."
+    "text": "He's popular with the students.",
+    "translation": "Ele é popular entre os alunos."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você não é tão bonito assim.”",
+   "prompt": "Monte: “Ele é popular entre os alunos.”",
    "tokens": [
-    "You're",
-    "not",
-    "that",
-    "handsome"
+    "He's",
+    "popular",
+    "with",
+    "the",
+    "students"
    ],
-   "answer": "You're not that handsome"
+   "answer": "He's popular with the students"
   },
   {
    "id": "en-w08-a9-s3",
-   "explanation": "tooth = dente",
+   "explanation": "battery = bateria",
    "example": {
-    "text": "This is a baby tooth.",
-    "translation": "Isto é um dente de leite."
+    "text": "This is a battery.",
+    "translation": "Isto é uma bateria."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "This is a baby ___. (Isto é um dente de leite.)",
+   "prompt": "This is a ___. (Isto é uma bateria.)",
    "answers": [
-    "tooth"
+    "battery"
    ]
   },
   {
    "id": "en-w08-a9-s4",
-   "explanation": "leader = líder",
+   "explanation": "value = valor",
    "example": {
-    "text": "Take me to your leader.",
-    "translation": "Leve me ao seu líder."
+    "text": "This watch is of great value.",
+    "translation": "Este relógio é de grande valor."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Take me to your leader.",
+   "text": "This watch is of great value.",
    "rate": 0.8,
    "options": [
-    "Leve me ao seu líder.",
-    "É tudo de verdade?",
-    "Apenas nos beijamos."
+    "Este relógio é de grande valor.",
+    "Era uma boa oportunidade.",
+    "Quanto custa essa gravata?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“É tudo de verdade?” se diz “Is this all for real?”.",
-    "“Apenas nos beijamos.” se diz “All we did was kiss.”."
+    "“Era uma boa oportunidade.” se diz “It was a good opportunity.”.",
+    "“Quanto custa essa gravata?” se diz “How much is this tie?”."
    ]
   },
   {
    "id": "en-w08-a9-s5",
-   "explanation": "real = real",
+   "explanation": "opportunity = oportunidade",
    "example": {
-    "text": "Is this all for real?",
-    "translation": "É tudo de verdade?"
+    "text": "It was a good opportunity.",
+    "translation": "Era uma boa oportunidade."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “É tudo de verdade?”",
+   "prompt": "Monte: “Era uma boa oportunidade.”",
    "tokens": [
-    "Is",
-    "this",
-    "all",
-    "for",
-    "real"
+    "It",
+    "was",
+    "a",
+    "good",
+    "opportunity"
    ],
-   "answer": "Is this all for real"
+   "answer": "It was a good opportunity"
   },
   {
    "id": "en-w08-a9-s6",
-   "explanation": "kiss = beijo",
+   "explanation": "tie = gravata",
    "example": {
-    "text": "All we did was kiss.",
-    "translation": "Apenas nos beijamos."
+    "text": "How much is this tie?",
+    "translation": "Quanto custa essa gravata?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "All we did was ___. (Apenas nos beijamos.)",
+   "prompt": "How much is this ___? (Quanto custa essa gravata?)",
    "answers": [
-    "kiss"
+    "tie"
    ]
   },
   {
    "id": "en-w08-a9-s7",
-   "explanation": "article = artigo",
+   "explanation": "cost = custar",
    "example": {
-    "text": "I’ll give you that article.",
-    "translation": "Eu vou lhe passar aquele artigo."
+    "text": "How much does that cost?",
+    "translation": "Quanto custa isso?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I’ll give you that article.",
+   "text": "How much does that cost?",
    "rate": 0.8,
    "options": [
-    "Eu vou lhe passar aquele artigo.",
-    "Aquele relógio está lento.",
-    "Você parece um macaco."
+    "Quanto custa isso?",
+    "Experimenta este molho.",
+    "Vocês aceitam este cartão?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Aquele relógio está lento.” se diz “That clock is slow.”.",
-    "“Você parece um macaco.” se diz “You look like a monkey.”."
+    "“Experimenta este molho.” se diz “Try this sauce.”.",
+    "“Vocês aceitam este cartão?” se diz “Do you accept this card?”."
    ]
   },
   {
    "id": "en-w08-a9-s8",
-   "explanation": "slow = lento",
+   "explanation": "sauce = molho",
    "example": {
-    "text": "That clock is slow.",
-    "translation": "Aquele relógio está lento."
+    "text": "Try this sauce.",
+    "translation": "Experimenta este molho."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Aquele relógio está lento.”",
+   "prompt": "Monte: “Experimenta este molho.”",
    "tokens": [
-    "That",
-    "clock",
-    "is",
-    "slow"
+    "Try",
+    "this",
+    "sauce"
    ],
-   "answer": "That clock is slow"
+   "answer": "Try this sauce"
   },
   {
    "id": "en-w08-a9-s9",
-   "explanation": "monkey = macaco",
+   "explanation": "accept = aceitar",
    "example": {
-    "text": "You look like a monkey.",
-    "translation": "Você parece um macaco."
+    "text": "Do you accept this card?",
+    "translation": "Vocês aceitam este cartão?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "You look like a ___. (Você parece um macaco.)",
+   "prompt": "Do you ___ this card? (Vocês aceitam este cartão?)",
    "answers": [
-    "monkey"
-   ]
-  },
-  {
-   "id": "en-w08-a9-s10",
-   "explanation": "banana = banana",
-   "example": {
-    "text": "Do you want a banana?",
-    "translation": "Você quer banana?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Do you want a banana?",
-   "rate": 0.8,
-   "options": [
-    "Meu coração é verde e amarelo.",
-    "Você não é tão bonito assim.",
-    "Você quer banana?"
-   ],
-   "answer": 2,
-   "why": [
-    "“Meu coração é verde e amarelo.” se diz “My heart is green and yellow.”.",
-    "“Você não é tão bonito assim.” se diz “You're not that handsome.”.",
-    ""
+    "accept"
    ]
   },
   {
    "id": "en-w08-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "My heart is green and yellow.",
+   "text": "These apples look very fresh.",
    "answers": [
-    "My heart is green and yellow."
+    "These apples look very fresh."
    ],
-   "explanation": "Meu coração é verde e amarelo.",
+   "explanation": "Essas maçãs parecem muito frescas.",
    "lang": "en",
    "example": {
-    "text": "My heart is green and yellow.",
-    "translation": "Meu coração é verde e amarelo."
+    "text": "These apples look very fresh.",
+    "translation": "Essas maçãs parecem muito frescas."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Tom's plans",
+   "sentences": [
+    {
+     "text": "Tom was tired yesterday, so he didn't go to the party.",
+     "translation": "Tom estava cansado ontem, então não foi à festa."
+    },
+    {
+     "text": "He watched a film and ate an apple.",
+     "translation": "Ele viu um filme e comeu uma maçã."
+    },
+    {
+     "text": "Tomorrow he is going to buy a car.",
+     "translation": "Amanhã ele vai comprar um carro."
+    },
+    {
+     "text": "He hopes to travel soon.",
+     "translation": "Ele espera viajar em breve."
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Tom vai fazer amanhã?",
+   "options": [
+    "Comprar um carro",
+    "Ver um filme",
+    "Ir a uma festa"
+   ],
+   "answer": 0,
+   "explanation": "Comprar um carro.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Tomorrow he is going to buy a car.",
+    "translation": "Amanhã ele vai comprar um carro."
    }
   }
  ],
@@ -323,7 +382,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "My heart is green and yellow.\nYou're not that handsome.\nThis is a baby tooth.",
+  "model": "These apples look very fresh.\nHe's popular with the students.\nThis is a battery.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -333,85 +392,91 @@
  "vocabulary": [
   {
    "id": "en-w08-a9-v1",
-   "term": "yellow",
-   "translation": "amarelo",
-   "example": "My heart is green and yellow.",
-   "exampleTranslation": "Meu coração é verde e amarelo."
+   "term": "fresh",
+   "translation": "fresco",
+   "example": "These apples look very fresh.",
+   "exampleTranslation": "Essas maçãs parecem muito frescas."
   },
   {
    "id": "en-w08-a9-v2",
-   "term": "handsome",
-   "translation": "bonito (homem)",
-   "example": "You're not that handsome.",
-   "exampleTranslation": "Você não é tão bonito assim."
+   "term": "popular",
+   "translation": "popular",
+   "example": "He's popular with the students.",
+   "exampleTranslation": "Ele é popular entre os alunos."
   },
   {
    "id": "en-w08-a9-v3",
-   "term": "tooth",
-   "translation": "dente",
-   "example": "This is a baby tooth.",
-   "exampleTranslation": "Isto é um dente de leite."
+   "term": "battery",
+   "translation": "bateria",
+   "example": "This is a battery.",
+   "exampleTranslation": "Isto é uma bateria."
   },
   {
    "id": "en-w08-a9-v4",
-   "term": "leader",
-   "translation": "líder",
-   "example": "Take me to your leader.",
-   "exampleTranslation": "Leve me ao seu líder."
+   "term": "value",
+   "translation": "valor",
+   "example": "This watch is of great value.",
+   "exampleTranslation": "Este relógio é de grande valor."
   },
   {
    "id": "en-w08-a9-v5",
-   "term": "real",
-   "translation": "real",
-   "example": "Is this all for real?",
-   "exampleTranslation": "É tudo de verdade?"
+   "term": "opportunity",
+   "translation": "oportunidade",
+   "example": "It was a good opportunity.",
+   "exampleTranslation": "Era uma boa oportunidade."
   },
   {
    "id": "en-w08-a9-v6",
-   "term": "kiss",
-   "translation": "beijo",
-   "example": "All we did was kiss.",
-   "exampleTranslation": "Apenas nos beijamos."
+   "term": "tie",
+   "translation": "gravata",
+   "example": "How much is this tie?",
+   "exampleTranslation": "Quanto custa essa gravata?"
   },
   {
    "id": "en-w08-a9-v7",
-   "term": "article",
-   "translation": "artigo",
-   "example": "I’ll give you that article.",
-   "exampleTranslation": "Eu vou lhe passar aquele artigo."
+   "term": "cost",
+   "translation": "custar",
+   "example": "How much does that cost?",
+   "exampleTranslation": "Quanto custa isso?"
   },
   {
    "id": "en-w08-a9-v8",
-   "term": "slow",
-   "translation": "lento",
-   "example": "That clock is slow.",
-   "exampleTranslation": "Aquele relógio está lento."
+   "term": "sauce",
+   "translation": "molho",
+   "example": "Try this sauce.",
+   "exampleTranslation": "Experimenta este molho."
   },
   {
    "id": "en-w08-a9-v9",
-   "term": "monkey",
-   "translation": "macaco",
-   "example": "You look like a monkey.",
-   "exampleTranslation": "Você parece um macaco."
+   "term": "accept",
+   "translation": "aceitar",
+   "example": "Do you accept this card?",
+   "exampleTranslation": "Vocês aceitam este cartão?"
   },
   {
-   "id": "en-w08-a9-v10",
-   "term": "banana",
-   "translation": "banana",
-   "example": "Do you want a banana?",
-   "exampleTranslation": "Você quer banana?"
+   "id": "en-w08-a9-x3",
+   "term": "so",
+   "translation": "tão, então",
+   "example": "Tom was tired yesterday, so he didn't go to the party.",
+   "exampleTranslation": "Tom estava cansado ontem, então não foi à festa."
+  },
+  {
+   "id": "en-w08-a9-x4",
+   "term": "hopes",
+   "translation": "espera (esperança)",
+   "example": "He hopes to travel soon.",
+   "exampleTranslation": "Ele espera viajar em breve."
   }
  ],
  "sources": [
-  "1065000",
-  "11540846",
-  "9133557",
-  "426003",
-  "1886891",
-  "6458117",
-  "871608",
-  "3409229",
-  "3348067",
-  "5147541"
+  "682172",
+  "294856",
+  "11867334",
+  "58911",
+  "2258962",
+  "60733",
+  "403115",
+  "60931",
+  "61255"
  ]
 }

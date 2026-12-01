@@ -9,24 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "moon",
-     "translation": "lua"
+     "term": "bottom",
+     "translation": "fundo"
     },
     {
-     "term": "culture",
-     "translation": "cultura"
+     "term": "sausage",
+     "translation": "linguiça"
     },
     {
-     "term": "knock",
-     "translation": "bater (na porta)"
-    },
-    {
-     "term": "reach",
-     "translation": "alcançar"
-    },
-    {
-     "term": "noisy",
-     "translation": "barulhento"
+     "term": "bathtub",
+     "translation": "banheira"
     }
    ]
   },
@@ -37,24 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "moon",
-     "translation": "lua"
+     "term": "bottom",
+     "translation": "fundo"
     },
     {
-     "term": "culture",
-     "translation": "cultura"
+     "term": "sausage",
+     "translation": "linguiça"
     },
     {
-     "term": "knock",
-     "translation": "bater (na porta)"
-    },
-    {
-     "term": "reach",
-     "translation": "alcançar"
-    },
-    {
-     "term": "noisy",
-     "translation": "barulhento"
+     "term": "bathtub",
+     "translation": "banheira"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "lock",
-     "translation": "trancar"
+     "term": "toothbrush",
+     "translation": "escova de dentes"
     },
     {
-     "term": "cash",
-     "translation": "dinheiro vivo"
+     "term": "shampoo",
+     "translation": "xampu"
     },
     {
-     "term": "dessert",
-     "translation": "sobremesa"
+     "term": "paint",
+     "translation": "pintar"
     },
     {
-     "term": "possible",
-     "translation": "possível"
-    },
-    {
-     "term": "support",
-     "translation": "apoiar"
+     "term": "scarf",
+     "translation": "cachecol"
     }
    ]
   },
@@ -91,24 +71,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "lock",
-     "translation": "trancar"
+     "term": "toothbrush",
+     "translation": "escova de dentes"
     },
     {
-     "term": "cash",
-     "translation": "dinheiro vivo"
+     "term": "shampoo",
+     "translation": "xampu"
     },
     {
-     "term": "dessert",
-     "translation": "sobremesa"
+     "term": "paint",
+     "translation": "pintar"
     },
     {
-     "term": "possible",
-     "translation": "possível"
-    },
-    {
-     "term": "support",
-     "translation": "apoiar"
+     "term": "scarf",
+     "translation": "cachecol"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -117,12 +93,12 @@
    "type": "words",
    "items": [
     {
-     "term": "new",
-     "translation": "novo"
+     "term": "glove",
+     "translation": "luva"
     },
     {
-     "term": "job",
-     "translation": "emprego"
+     "term": "Jeans",
+     "translation": "jeans"
     },
     {
      "term": "started",
@@ -131,10 +107,6 @@
     {
      "term": "get",
      "translation": "(get up) levantar-se"
-    },
-    {
-     "term": "told",
-     "translation": "contou, disse a"
     }
    ]
   },
@@ -145,12 +117,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "new",
-     "translation": "novo"
+     "term": "glove",
+     "translation": "luva"
     },
     {
-     "term": "job",
-     "translation": "emprego"
+     "term": "Jeans",
+     "translation": "jeans"
     },
     {
      "term": "started",
@@ -159,221 +131,196 @@
     {
      "term": "get",
      "translation": "(get up) levantar-se"
-    },
-    {
-     "term": "told",
-     "translation": "contou, disse a"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w13-a7-s1",
-   "explanation": "moon = lua",
+   "explanation": "bottom = fundo",
    "example": {
-    "text": "There was a moon that night.",
-    "translation": "Havia lua naquela noite."
+    "text": "Sign at the bottom, please.",
+    "translation": "Assine embaixo, por favor."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "There was a moon that night.",
+   "text": "Sign at the bottom, please.",
    "rate": 0.95,
    "options": [
-    "A dança é uma parte muito bonita de toda cultura.",
-    "Havia lua naquela noite.",
-    "Ouviu uma batida?"
+    "Ele deixou a salsicha cair no chão.",
+    "Assine embaixo, por favor.",
+    "Não durma na banheira."
    ],
    "answer": 1,
    "why": [
-    "“A dança é uma parte muito bonita de toda cultura.” se diz “Dance is a beautiful part of every culture.”.",
+    "“Ele deixou a salsicha cair no chão.” se diz “He let the sausage fall to the floor.”.",
     "",
-    "“Ouviu uma batida?” se diz “Did you hear a knock?”."
+    "“Não durma na banheira.” se diz “Don't sleep in the bathtub.”."
    ]
   },
   {
    "id": "en-w13-a7-s2",
-   "explanation": "culture = cultura",
+   "explanation": "sausage = linguiça",
    "example": {
-    "text": "Dance is a beautiful part of every culture.",
-    "translation": "A dança é uma parte muito bonita de toda cultura."
+    "text": "He let the sausage fall to the floor.",
+    "translation": "Ele deixou a salsicha cair no chão."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “A dança é uma parte muito bonita de toda cultura.”",
+   "prompt": "Monte: “Ele deixou a salsicha cair no chão.”",
    "tokens": [
-    "Dance",
-    "is",
-    "a",
-    "beautiful",
-    "part",
-    "of",
-    "every",
-    "culture"
+    "He",
+    "let",
+    "the",
+    "sausage",
+    "fall",
+    "to",
+    "the",
+    "floor"
    ],
-   "answer": "Dance is a beautiful part of every culture"
+   "answer": "He let the sausage fall to the floor"
   },
   {
    "id": "en-w13-a7-s3",
-   "explanation": "knock = bater (na porta)",
+   "explanation": "bathtub = banheira",
    "example": {
-    "text": "Did you hear a knock?",
-    "translation": "Ouviu uma batida?"
+    "text": "Don't sleep in the bathtub.",
+    "translation": "Não durma na banheira."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Did you hear a ___? (Ouviu uma batida?)",
+   "prompt": "Don't sleep in the ___. (Não durma na banheira.)",
    "answers": [
-    "knock"
+    "bathtub"
    ]
   },
   {
    "id": "en-w13-a7-s4",
-   "explanation": "reach = alcançar",
+   "explanation": "toothbrush = escova de dentes",
    "example": {
-    "text": "How can I reach you?",
-    "translation": "Como posso contatá-lo?"
+    "text": "I need a new toothbrush.",
+    "translation": "Preciso de uma escova de dente nova."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "How can I reach you?",
+   "text": "I need a new toothbrush.",
    "rate": 0.95,
    "options": [
-    "Não faça tanto barulho, por favor.",
-    "Como posso contatá-lo?",
-    "Podemos trancar essa porta?"
+    "Nós usamos todo o shampoo.",
+    "Preciso de uma escova de dente nova.",
+    "Por favor, pinte a porta de branco."
    ],
    "answer": 1,
    "why": [
-    "“Não faça tanto barulho, por favor.” se diz “Don't be so noisy, please.”.",
+    "“Nós usamos todo o shampoo.” se diz “We used up the shampoo.”.",
     "",
-    "“Podemos trancar essa porta?” se diz “Can we lock this door?”."
+    "“Por favor, pinte a porta de branco.” se diz “Please paint the door white.”."
    ]
   },
   {
    "id": "en-w13-a7-s5",
-   "explanation": "noisy = barulhento",
+   "explanation": "shampoo = xampu",
    "example": {
-    "text": "Don't be so noisy, please.",
-    "translation": "Não faça tanto barulho, por favor."
+    "text": "We used up the shampoo.",
+    "translation": "Nós usamos todo o shampoo."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Não faça tanto barulho, por favor.”",
+   "prompt": "Monte: “Nós usamos todo o shampoo.”",
    "tokens": [
-    "Don't",
-    "be",
-    "so",
-    "noisy",
-    "please"
+    "We",
+    "used",
+    "up",
+    "the",
+    "shampoo"
    ],
-   "answer": "Don't be so noisy please"
+   "answer": "We used up the shampoo"
   },
   {
    "id": "en-w13-a7-s6",
-   "explanation": "lock = trancar",
+   "explanation": "paint = pintar",
    "example": {
-    "text": "Can we lock this door?",
-    "translation": "Podemos trancar essa porta?"
+    "text": "Please paint the door white.",
+    "translation": "Por favor, pinte a porta de branco."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Can we ___ this door? (Podemos trancar essa porta?)",
+   "prompt": "Please ___ the door white. (Por favor, pinte a porta de branco.)",
    "answers": [
-    "lock"
+    "paint"
    ]
   },
   {
    "id": "en-w13-a7-s7",
-   "explanation": "cash = dinheiro vivo",
+   "explanation": "scarf = cachecol",
    "example": {
-    "text": "I don't have any cash.",
-    "translation": "Eu não tenho dinheiro."
+    "text": "You can keep the scarf.",
+    "translation": "Você pode ficar com o lenço."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I don't have any cash.",
+   "text": "You can keep the scarf.",
    "rate": 0.95,
    "options": [
-    "Eu ainda não comi a sobremesa.",
-    "Eu não tenho dinheiro.",
-    "Anda o mais rápido possível."
+    "Vamos comprar uma luva de baseball para Tom.",
+    "Você pode ficar com o lenço.",
+    "O jeans leva a vida inteira para secar."
    ],
    "answer": 1,
    "why": [
-    "“Eu ainda não comi a sobremesa.” se diz “I haven't had dessert yet.”.",
+    "“Vamos comprar uma luva de baseball para Tom.” se diz “Let's buy a baseball glove for Tom.”.",
     "",
-    "“Anda o mais rápido possível.” se diz “Walk as fast as possible.”."
+    "“O jeans leva a vida inteira para secar.” se diz “Jeans take forever to dry.”."
    ]
   },
   {
    "id": "en-w13-a7-s8",
-   "explanation": "dessert = sobremesa",
+   "explanation": "glove = luva",
    "example": {
-    "text": "I haven't had dessert yet.",
-    "translation": "Eu ainda não comi a sobremesa."
+    "text": "Let's buy a baseball glove for Tom.",
+    "translation": "Vamos comprar uma luva de baseball para Tom."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu ainda não comi a sobremesa.”",
+   "prompt": "Monte: “Vamos comprar uma luva de baseball para Tom.”",
    "tokens": [
-    "I",
-    "haven't",
-    "had",
-    "dessert",
-    "yet"
+    "Let's",
+    "buy",
+    "a",
+    "baseball",
+    "glove",
+    "for",
+    "Tom"
    ],
-   "answer": "I haven't had dessert yet"
+   "answer": "Let's buy a baseball glove for Tom"
   },
   {
    "id": "en-w13-a7-s9",
-   "explanation": "possible = possível",
+   "explanation": "Jeans = jeans",
    "example": {
-    "text": "Walk as fast as possible.",
-    "translation": "Anda o mais rápido possível."
+    "text": "Jeans take forever to dry.",
+    "translation": "O jeans leva a vida inteira para secar."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Walk as fast as ___. (Anda o mais rápido possível.)",
+   "prompt": "___ take forever to dry. (O jeans leva a vida inteira para secar.)",
    "answers": [
-    "possible"
-   ]
-  },
-  {
-   "id": "en-w13-a7-s10",
-   "explanation": "support = apoiar",
-   "example": {
-    "text": "Thank you for your support.",
-    "translation": "Obrigado pelo seu apoio."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Thank you for your support.",
-   "rate": 0.95,
-   "options": [
-    "Havia lua naquela noite.",
-    "Obrigado pelo seu apoio.",
-    "A dança é uma parte muito bonita de toda cultura."
-   ],
-   "answer": 1,
-   "why": [
-    "“Havia lua naquela noite.” se diz “There was a moon that night.”.",
-    "",
-    "“A dança é uma parte muito bonita de toda cultura.” se diz “Dance is a beautiful part of every culture.”."
+    "Jeans"
    ]
   },
   {
    "id": "en-w13-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "There was a moon that night.",
+   "text": "Sign at the bottom, please.",
    "answers": [
-    "There was a moon that night."
+    "Sign at the bottom, please."
    ],
-   "explanation": "Havia lua naquela noite.",
+   "explanation": "Assine embaixo, por favor.",
    "lang": "en",
    "example": {
-    "text": "There was a moon that night.",
-    "translation": "Havia lua naquela noite."
+    "text": "Sign at the bottom, please.",
+    "translation": "Assine embaixo, por favor."
    }
   },
   {
@@ -426,7 +373,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "There was a moon that night.\nDance is a beautiful part of every culture.\nDid you hear a knock?",
+  "model": "Sign at the bottom, please.\nHe let the sausage fall to the floor.\nDon't sleep in the bathtub.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -436,120 +383,91 @@
  "vocabulary": [
   {
    "id": "en-w13-a7-v1",
-   "term": "moon",
-   "translation": "lua",
-   "example": "There was a moon that night.",
-   "exampleTranslation": "Havia lua naquela noite."
+   "term": "bottom",
+   "translation": "fundo",
+   "example": "Sign at the bottom, please.",
+   "exampleTranslation": "Assine embaixo, por favor."
   },
   {
    "id": "en-w13-a7-v2",
-   "term": "culture",
-   "translation": "cultura",
-   "example": "Dance is a beautiful part of every culture.",
-   "exampleTranslation": "A dança é uma parte muito bonita de toda cultura."
+   "term": "sausage",
+   "translation": "linguiça",
+   "example": "He let the sausage fall to the floor.",
+   "exampleTranslation": "Ele deixou a salsicha cair no chão."
   },
   {
    "id": "en-w13-a7-v3",
-   "term": "knock",
-   "translation": "bater (na porta)",
-   "example": "Did you hear a knock?",
-   "exampleTranslation": "Ouviu uma batida?"
+   "term": "bathtub",
+   "translation": "banheira",
+   "example": "Don't sleep in the bathtub.",
+   "exampleTranslation": "Não durma na banheira."
   },
   {
    "id": "en-w13-a7-v4",
-   "term": "reach",
-   "translation": "alcançar",
-   "example": "How can I reach you?",
-   "exampleTranslation": "Como posso contatá-lo?"
+   "term": "toothbrush",
+   "translation": "escova de dentes",
+   "example": "I need a new toothbrush.",
+   "exampleTranslation": "Preciso de uma escova de dente nova."
   },
   {
    "id": "en-w13-a7-v5",
-   "term": "noisy",
-   "translation": "barulhento",
-   "example": "Don't be so noisy, please.",
-   "exampleTranslation": "Não faça tanto barulho, por favor."
+   "term": "shampoo",
+   "translation": "xampu",
+   "example": "We used up the shampoo.",
+   "exampleTranslation": "Nós usamos todo o shampoo."
   },
   {
    "id": "en-w13-a7-v6",
-   "term": "lock",
-   "translation": "trancar",
-   "example": "Can we lock this door?",
-   "exampleTranslation": "Podemos trancar essa porta?"
+   "term": "paint",
+   "translation": "pintar",
+   "example": "Please paint the door white.",
+   "exampleTranslation": "Por favor, pinte a porta de branco."
   },
   {
    "id": "en-w13-a7-v7",
-   "term": "cash",
-   "translation": "dinheiro vivo",
-   "example": "I don't have any cash.",
-   "exampleTranslation": "Eu não tenho dinheiro."
+   "term": "scarf",
+   "translation": "cachecol",
+   "example": "You can keep the scarf.",
+   "exampleTranslation": "Você pode ficar com o lenço."
   },
   {
    "id": "en-w13-a7-v8",
-   "term": "dessert",
-   "translation": "sobremesa",
-   "example": "I haven't had dessert yet.",
-   "exampleTranslation": "Eu ainda não comi a sobremesa."
+   "term": "glove",
+   "translation": "luva",
+   "example": "Let's buy a baseball glove for Tom.",
+   "exampleTranslation": "Vamos comprar uma luva de baseball para Tom."
   },
   {
    "id": "en-w13-a7-v9",
-   "term": "possible",
-   "translation": "possível",
-   "example": "Walk as fast as possible.",
-   "exampleTranslation": "Anda o mais rápido possível."
-  },
-  {
-   "id": "en-w13-a7-v10",
-   "term": "support",
-   "translation": "apoiar",
-   "example": "Thank you for your support.",
-   "exampleTranslation": "Obrigado pelo seu apoio."
+   "term": "Jeans",
+   "translation": "jeans",
+   "example": "Jeans take forever to dry.",
+   "exampleTranslation": "O jeans leva a vida inteira para secar."
   },
   {
    "id": "en-w13-a7-x1",
-   "term": "new",
-   "translation": "novo",
-   "example": "Tom has just started a new job.",
-   "exampleTranslation": "Tom acabou de começar um novo emprego."
-  },
-  {
-   "id": "en-w13-a7-x2",
-   "term": "job",
-   "translation": "emprego",
-   "example": "Tom has just started a new job.",
-   "exampleTranslation": "Tom acabou de começar um novo emprego."
-  },
-  {
-   "id": "en-w13-a7-x3",
    "term": "started",
    "translation": "começou",
    "example": "Tom has just started a new job.",
    "exampleTranslation": "Tom acabou de começar um novo emprego."
   },
   {
-   "id": "en-w13-a7-x4",
+   "id": "en-w13-a7-x2",
    "term": "get",
    "translation": "(get up) levantar-se",
    "example": "He has to get up early, but he doesn't have to wear a uniform.",
    "exampleTranslation": "Ele tem que levantar cedo, mas não precisa usar uniforme."
-  },
-  {
-   "id": "en-w13-a7-x5",
-   "term": "told",
-   "translation": "contou, disse a",
-   "example": "His boss told him he shouldn't worry.",
-   "exampleTranslation": "O chefe disse que ele não deveria se preocupar."
   }
  ],
  "sources": [
-  "44408",
-  "680612",
-  "2751081",
-  "38605",
-  "38875",
-  "3327801",
-  "2574440",
-  "5494874",
-  "39509",
-  "2644069"
+  "25379",
+  "9431613",
+  "1860417",
+  "5207762",
+  "53040",
+  "38995",
+  "9396596",
+  "6430673",
+  "2694055"
  ]
 }

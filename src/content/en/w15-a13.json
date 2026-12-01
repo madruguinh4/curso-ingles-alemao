@@ -1,0 +1,378 @@
+{
+ "id": "en-w15-a13",
+ "weekId": "en-w15",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "swear",
+     "translation": "jurar"
+    },
+    {
+     "term": "argue",
+     "translation": "discutir"
+    },
+    {
+     "term": "fight",
+     "translation": "lutar"
+    },
+    {
+     "term": "quarrel",
+     "translation": "briga"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "swear",
+     "translation": "jurar"
+    },
+    {
+     "term": "argue",
+     "translation": "discutir"
+    },
+    {
+     "term": "fight",
+     "translation": "lutar"
+    },
+    {
+     "term": "quarrel",
+     "translation": "briga"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "persuade",
+     "translation": "persuadir"
+    },
+    {
+     "term": "convince",
+     "translation": "convencer"
+    },
+    {
+     "term": "Encourage",
+     "translation": "encorajar"
+    },
+    {
+     "term": "threaten",
+     "translation": "ameaçar"
+    },
+    {
+     "term": "obey",
+     "translation": "obedecer"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "persuade",
+     "translation": "persuadir"
+    },
+    {
+     "term": "convince",
+     "translation": "convencer"
+    },
+    {
+     "term": "Encourage",
+     "translation": "encorajar"
+    },
+    {
+     "term": "threaten",
+     "translation": "ameaçar"
+    },
+    {
+     "term": "obey",
+     "translation": "obedecer"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w15-a13-s1",
+   "explanation": "swear = jurar",
+   "example": {
+    "text": "I swear it wasn't me.",
+    "translation": "Eu juro que não fui eu."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I swear it wasn't me.",
+   "rate": 1.05,
+   "options": [
+    "Estou cansado demais para argumentar.",
+    "Eu juro que não fui eu.",
+    "Eu não quero brigar."
+   ],
+   "answer": 1,
+   "why": [
+    "“Estou cansado demais para argumentar.” se diz “I'm too tired to argue.”.",
+    "",
+    "“Eu não quero brigar.” se diz “I don't want to fight.”."
+   ]
+  },
+  {
+   "id": "en-w15-a13-s2",
+   "explanation": "argue = discutir",
+   "example": {
+    "text": "I'm too tired to argue.",
+    "translation": "Estou cansado demais para argumentar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou cansado demais para argumentar.”",
+   "tokens": [
+    "I'm",
+    "too",
+    "tired",
+    "to",
+    "argue"
+   ],
+   "answer": "I'm too tired to argue"
+  },
+  {
+   "id": "en-w15-a13-s3",
+   "explanation": "fight = lutar",
+   "example": {
+    "text": "I don't want to fight.",
+    "translation": "Eu não quero brigar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't want to ___. (Eu não quero brigar.)",
+   "answers": [
+    "fight"
+   ]
+  },
+  {
+   "id": "en-w15-a13-s4",
+   "explanation": "quarrel = briga",
+   "example": {
+    "text": "Brothers should not quarrel.",
+    "translation": "Irmãos não devem brigar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Brothers should not quarrel.",
+   "rate": 1.05,
+   "options": [
+    "Tentamos convencê-lo.",
+    "Irmãos não devem brigar.",
+    "Como posso convencê-lo?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Tentamos convencê-lo.” se diz “We tried to persuade him.”.",
+    "",
+    "“Como posso convencê-lo?” se diz “How can I convince you?”."
+   ]
+  },
+  {
+   "id": "en-w15-a13-s5",
+   "explanation": "persuade = persuadir",
+   "example": {
+    "text": "We tried to persuade him.",
+    "translation": "Tentamos convencê-lo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tentamos convencê-lo.”",
+   "tokens": [
+    "We",
+    "tried",
+    "to",
+    "persuade",
+    "him"
+   ],
+   "answer": "We tried to persuade him"
+  },
+  {
+   "id": "en-w15-a13-s6",
+   "explanation": "convince = convencer",
+   "example": {
+    "text": "How can I convince you?",
+    "translation": "Como posso convencê-lo?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How can I ___ you? (Como posso convencê-lo?)",
+   "answers": [
+    "convince"
+   ]
+  },
+  {
+   "id": "en-w15-a13-s7",
+   "explanation": "Encourage = encorajar",
+   "example": {
+    "text": "Encourage him to do it.",
+    "translation": "Anime-o a fazê-lo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Encourage him to do it.",
+   "rate": 1.05,
+   "options": [
+    "Não me ameace.",
+    "Anime-o a fazê-lo.",
+    "Obedeça sempre a seu pai."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não me ameace.” se diz “Don't threaten me.”.",
+    "",
+    "“Obedeça sempre a seu pai.” se diz “Always obey your father.”."
+   ]
+  },
+  {
+   "id": "en-w15-a13-s8",
+   "explanation": "threaten = ameaçar",
+   "example": {
+    "text": "Don't threaten me.",
+    "translation": "Não me ameace."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não me ameace.”",
+   "tokens": [
+    "Don't",
+    "threaten",
+    "me"
+   ],
+   "answer": "Don't threaten me"
+  },
+  {
+   "id": "en-w15-a13-s9",
+   "explanation": "obey = obedecer",
+   "example": {
+    "text": "Always obey your father.",
+    "translation": "Obedeça sempre a seu pai."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Always ___ your father. (Obedeça sempre a seu pai.)",
+   "answers": [
+    "obey"
+   ]
+  },
+  {
+   "id": "en-w15-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I swear it wasn't me.",
+   "answers": [
+    "I swear it wasn't me."
+   ],
+   "explanation": "Eu juro que não fui eu.",
+   "lang": "en",
+   "example": {
+    "text": "I swear it wasn't me.",
+    "translation": "Eu juro que não fui eu."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w15-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I swear it wasn't me.\nI'm too tired to argue.\nI don't want to fight.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w15-a13-v1",
+   "term": "swear",
+   "translation": "jurar",
+   "example": "I swear it wasn't me.",
+   "exampleTranslation": "Eu juro que não fui eu."
+  },
+  {
+   "id": "en-w15-a13-v2",
+   "term": "argue",
+   "translation": "discutir",
+   "example": "I'm too tired to argue.",
+   "exampleTranslation": "Estou cansado demais para argumentar."
+  },
+  {
+   "id": "en-w15-a13-v3",
+   "term": "fight",
+   "translation": "lutar",
+   "example": "I don't want to fight.",
+   "exampleTranslation": "Eu não quero brigar."
+  },
+  {
+   "id": "en-w15-a13-v4",
+   "term": "quarrel",
+   "translation": "briga",
+   "example": "Brothers should not quarrel.",
+   "exampleTranslation": "Irmãos não devem brigar."
+  },
+  {
+   "id": "en-w15-a13-v5",
+   "term": "persuade",
+   "translation": "persuadir",
+   "example": "We tried to persuade him.",
+   "exampleTranslation": "Tentamos convencê-lo."
+  },
+  {
+   "id": "en-w15-a13-v6",
+   "term": "convince",
+   "translation": "convencer",
+   "example": "How can I convince you?",
+   "exampleTranslation": "Como posso convencê-lo?"
+  },
+  {
+   "id": "en-w15-a13-v7",
+   "term": "Encourage",
+   "translation": "encorajar",
+   "example": "Encourage him to do it.",
+   "exampleTranslation": "Anime-o a fazê-lo."
+  },
+  {
+   "id": "en-w15-a13-v8",
+   "term": "threaten",
+   "translation": "ameaçar",
+   "example": "Don't threaten me.",
+   "exampleTranslation": "Não me ameace."
+  },
+  {
+   "id": "en-w15-a13-v9",
+   "term": "obey",
+   "translation": "obedecer",
+   "example": "Always obey your father.",
+   "exampleTranslation": "Obedeça sempre a seu pai."
+  }
+ ],
+ "sources": [
+  "2407149",
+  "2546493",
+  "2011648",
+  "237899",
+  "272518",
+  "3818096",
+  "2258210",
+  "718898",
+  "268478"
+ ]
+}

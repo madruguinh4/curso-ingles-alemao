@@ -1,0 +1,376 @@
+{
+ "id": "en-w01-a11",
+ "weekId": "en-w01",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "hear",
+     "translation": "ouvir"
+    },
+    {
+     "term": "sing",
+     "translation": "cantar"
+    },
+    {
+     "term": "correct",
+     "translation": "correto"
+    },
+    {
+     "term": "birthday",
+     "translation": "aniversário"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "hear",
+     "translation": "ouvir"
+    },
+    {
+     "term": "sing",
+     "translation": "cantar"
+    },
+    {
+     "term": "correct",
+     "translation": "correto"
+    },
+    {
+     "term": "birthday",
+     "translation": "aniversário"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "seat",
+     "translation": "assento"
+    },
+    {
+     "term": "cake",
+     "translation": "bolo"
+    },
+    {
+     "term": "uncle",
+     "translation": "tio"
+    },
+    {
+     "term": "guess",
+     "translation": "adivinhar"
+    },
+    {
+     "term": "strange",
+     "translation": "estranho"
+    }
+   ]
+  },
+  {
+   "id": "en-w01-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "seat",
+     "translation": "assento"
+    },
+    {
+     "term": "cake",
+     "translation": "bolo"
+    },
+    {
+     "term": "uncle",
+     "translation": "tio"
+    },
+    {
+     "term": "guess",
+     "translation": "adivinhar"
+    },
+    {
+     "term": "strange",
+     "translation": "estranho"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w01-a11-s1",
+   "explanation": "hear = ouvir",
+   "example": {
+    "text": "I hear something.",
+    "translation": "Escuto algo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I hear something.",
+   "rate": 0.8,
+   "options": [
+    "Eu canto bem.",
+    "Escuto algo.",
+    "Como é correto?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu canto bem.” se diz “I sing well.”.",
+    "",
+    "“Como é correto?” se diz “How is it correct?”."
+   ]
+  },
+  {
+   "id": "en-w01-a11-s2",
+   "explanation": "sing = cantar",
+   "example": {
+    "text": "I sing well.",
+    "translation": "Eu canto bem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu canto bem.”",
+   "tokens": [
+    "I",
+    "sing",
+    "well"
+   ],
+   "answer": "I sing well"
+  },
+  {
+   "id": "en-w01-a11-s3",
+   "explanation": "correct = correto",
+   "example": {
+    "text": "How is it correct?",
+    "translation": "Como é correto?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How is it ___? (Como é correto?)",
+   "answers": [
+    "correct"
+   ]
+  },
+  {
+   "id": "en-w01-a11-s4",
+   "explanation": "birthday = aniversário",
+   "example": {
+    "text": "Happy birthday, Tom.",
+    "translation": "Feliz aniversário, Tom!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Happy birthday, Tom.",
+   "rate": 0.8,
+   "options": [
+    "Onde está o meu assento?",
+    "Feliz aniversário, Tom!",
+    "Eu adoro bolo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Onde está o meu assento?” se diz “Where is my seat?”.",
+    "",
+    "“Eu adoro bolo.” se diz “I love cake.”."
+   ]
+  },
+  {
+   "id": "en-w01-a11-s5",
+   "explanation": "seat = assento",
+   "example": {
+    "text": "Where is my seat?",
+    "translation": "Onde está o meu assento?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Onde está o meu assento?”",
+   "tokens": [
+    "Where",
+    "is",
+    "my",
+    "seat"
+   ],
+   "answer": "Where is my seat"
+  },
+  {
+   "id": "en-w01-a11-s6",
+   "explanation": "cake = bolo",
+   "example": {
+    "text": "I love cake.",
+    "translation": "Eu adoro bolo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I love ___. (Eu adoro bolo.)",
+   "answers": [
+    "cake"
+   ]
+  },
+  {
+   "id": "en-w01-a11-s7",
+   "explanation": "uncle = tio",
+   "example": {
+    "text": "Tom is my uncle.",
+    "translation": "Tom é meu tio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom is my uncle.",
+   "rate": 0.8,
+   "options": [
+    "Eu acho que estou errado.",
+    "Tom é meu tio.",
+    "Meu nome é estranho."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu acho que estou errado.” se diz “I guess I'm wrong.”.",
+    "",
+    "“Meu nome é estranho.” se diz “My name is strange.”."
+   ]
+  },
+  {
+   "id": "en-w01-a11-s8",
+   "explanation": "guess = adivinhar",
+   "example": {
+    "text": "I guess I'm wrong.",
+    "translation": "Eu acho que estou errado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu acho que estou errado.”",
+   "tokens": [
+    "I",
+    "guess",
+    "I'm",
+    "wrong"
+   ],
+   "answer": "I guess I'm wrong"
+  },
+  {
+   "id": "en-w01-a11-s9",
+   "explanation": "strange = estranho",
+   "example": {
+    "text": "My name is strange.",
+    "translation": "Meu nome é estranho."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My name is ___. (Meu nome é estranho.)",
+   "answers": [
+    "strange"
+   ]
+  },
+  {
+   "id": "en-w01-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I hear something.",
+   "answers": [
+    "I hear something."
+   ],
+   "explanation": "Escuto algo.",
+   "lang": "en",
+   "example": {
+    "text": "I hear something.",
+    "translation": "Escuto algo."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w01-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I hear something.\nI sing well.\nHow is it correct?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w01-a11-v1",
+   "term": "hear",
+   "translation": "ouvir",
+   "example": "I hear something.",
+   "exampleTranslation": "Escuto algo."
+  },
+  {
+   "id": "en-w01-a11-v2",
+   "term": "sing",
+   "translation": "cantar",
+   "example": "I sing well.",
+   "exampleTranslation": "Eu canto bem."
+  },
+  {
+   "id": "en-w01-a11-v3",
+   "term": "correct",
+   "translation": "correto",
+   "example": "How is it correct?",
+   "exampleTranslation": "Como é correto?"
+  },
+  {
+   "id": "en-w01-a11-v4",
+   "term": "birthday",
+   "translation": "aniversário",
+   "example": "Happy birthday, Tom.",
+   "exampleTranslation": "Feliz aniversário, Tom!"
+  },
+  {
+   "id": "en-w01-a11-v5",
+   "term": "seat",
+   "translation": "assento",
+   "example": "Where is my seat?",
+   "exampleTranslation": "Onde está o meu assento?"
+  },
+  {
+   "id": "en-w01-a11-v6",
+   "term": "cake",
+   "translation": "bolo",
+   "example": "I love cake.",
+   "exampleTranslation": "Eu adoro bolo."
+  },
+  {
+   "id": "en-w01-a11-v7",
+   "term": "uncle",
+   "translation": "tio",
+   "example": "Tom is my uncle.",
+   "exampleTranslation": "Tom é meu tio."
+  },
+  {
+   "id": "en-w01-a11-v8",
+   "term": "guess",
+   "translation": "adivinhar",
+   "example": "I guess I'm wrong.",
+   "exampleTranslation": "Eu acho que estou errado."
+  },
+  {
+   "id": "en-w01-a11-v9",
+   "term": "strange",
+   "translation": "estranho",
+   "example": "My name is strange.",
+   "exampleTranslation": "Meu nome é estranho."
+  }
+ ],
+ "sources": [
+  "481844",
+  "3685178",
+  "9152281",
+  "6662978",
+  "251304",
+  "3825948",
+  "3171306",
+  "3818401",
+  "3761266"
+ ]
+}

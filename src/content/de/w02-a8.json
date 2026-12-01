@@ -2,23 +2,27 @@
  "id": "de-w02-a8",
  "weekId": "de-w02",
  "language": "de",
- "title": "Mais palavras e conversa",
+ "title": "Mais palavras, frases reais 2",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "Minuten",
-     "translation": "minutos"
+     "term": "essen",
+     "translation": "comer, comida"
     },
     {
-     "term": "gerne",
-     "translation": "com prazer"
+     "term": "brauche",
+     "translation": "(eu) preciso"
     },
     {
-     "term": "Tochter",
-     "translation": "filha"
+     "term": "fertig",
+     "translation": "pronto"
+    },
+    {
+     "term": "allein",
+     "translation": "sozinho"
     }
    ]
   },
@@ -29,16 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Minuten",
-     "translation": "minutos"
+     "term": "essen",
+     "translation": "comer, comida"
     },
     {
-     "term": "gerne",
-     "translation": "com prazer"
+     "term": "brauche",
+     "translation": "(eu) preciso"
     },
     {
-     "term": "Tochter",
-     "translation": "filha"
+     "term": "fertig",
+     "translation": "pronto"
+    },
+    {
+     "term": "allein",
+     "translation": "sozinho"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "ruhig",
-     "translation": "calmo"
+     "term": "beide",
+     "translation": "ambos"
     },
     {
-     "term": "Schatz",
-     "translation": "tesouro, querido"
+     "term": "darüber",
+     "translation": "sobre isso"
     },
     {
-     "term": "rufen",
-     "translation": "chamar"
+     "term": "mache",
+     "translation": "(eu) faço"
     },
     {
-     "term": "hart",
-     "translation": "duro"
+     "term": "meinst",
+     "translation": "(você) acha"
+    },
+    {
+     "term": "Minuten",
+     "translation": "minutos"
     }
    ]
   },
@@ -71,317 +83,248 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "ruhig",
-     "translation": "calmo"
+     "term": "beide",
+     "translation": "ambos"
     },
     {
-     "term": "Schatz",
-     "translation": "tesouro, querido"
+     "term": "darüber",
+     "translation": "sobre isso"
     },
     {
-     "term": "rufen",
-     "translation": "chamar"
+     "term": "mache",
+     "translation": "(eu) faço"
     },
     {
-     "term": "hart",
-     "translation": "duro"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "Zeig",
-     "translation": "mostre"
+     "term": "meinst",
+     "translation": "(você) acha"
     },
     {
-     "term": "Gefahr",
-     "translation": "perigo"
-    },
-    {
-     "term": "Hilf",
-     "translation": "ajude"
-    },
-    {
-     "term": "lernst",
-     "translation": "(você) aprende"
-    }
-   ]
-  },
-  {
-   "id": "de-w02-a8-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "Zeig",
-     "translation": "mostre"
-    },
-    {
-     "term": "Gefahr",
-     "translation": "perigo"
-    },
-    {
-     "term": "Hilf",
-     "translation": "ajude"
-    },
-    {
-     "term": "lernst",
-     "translation": "(você) aprende"
+     "term": "Minuten",
+     "translation": "minutos"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w02-a8-s1",
-   "explanation": "Minuten = minutos",
+   "explanation": "essen = comer, comida",
    "example": {
-    "text": "Ich brauche dreißig Minuten.",
-    "translation": "Eu preciso de 30 minutos."
+    "text": "Wo können wir essen?",
+    "translation": "Onde podemos comer?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich brauche dreißig Minuten.",
+   "text": "Wo können wir essen?",
    "rate": 0.8,
    "options": [
-    "Eu gosto de trabalhar.",
-    "Eu preciso de 30 minutos.",
-    "Como se chama a sua filha?"
+    "Do que eu preciso?",
+    "Onde podemos comer?",
+    "Está pronto."
    ],
    "answer": 1,
    "why": [
-    "“Eu gosto de trabalhar.” se diz “Ich arbeite gerne.”.",
+    "“Do que eu preciso?” se diz “Was brauche ich?”.",
     "",
-    "“Como se chama a sua filha?” se diz “Wie heißt deine Tochter?”."
+    "“Está pronto.” se diz “Es ist fertig.”."
    ]
   },
   {
    "id": "de-w02-a8-s2",
-   "explanation": "gerne = com prazer",
+   "explanation": "brauche = (eu) preciso",
    "example": {
-    "text": "Ich arbeite gerne.",
-    "translation": "Eu gosto de trabalhar."
+    "text": "Was brauche ich?",
+    "translation": "Do que eu preciso?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu gosto de trabalhar.”",
+   "prompt": "Monte: “Do que eu preciso?”",
    "tokens": [
-    "Ich",
-    "arbeite",
-    "gerne"
+    "Was",
+    "brauche",
+    "ich"
    ],
-   "answer": "Ich arbeite gerne"
+   "answer": "Was brauche ich"
   },
   {
    "id": "de-w02-a8-s3",
-   "explanation": "Tochter = filha",
+   "explanation": "fertig = pronto",
    "example": {
-    "text": "Wie heißt deine Tochter?",
-    "translation": "Como se chama a sua filha?"
+    "text": "Es ist fertig.",
+    "translation": "Está pronto."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Wie heißt deine ___? (Como se chama a sua filha?)",
+   "prompt": "Es ist ___. (Está pronto.)",
    "answers": [
-    "Tochter"
+    "fertig"
    ]
   },
   {
    "id": "de-w02-a8-s4",
-   "explanation": "ruhig = calmo",
+   "explanation": "allein = sozinho",
    "example": {
-    "text": "Ich bin ruhig.",
-    "translation": "Eu estou calmo."
+    "text": "Ist Tom allein?",
+    "translation": "O Tom está sozinho?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich bin ruhig.",
+   "text": "Ist Tom allein?",
    "rate": 0.8,
    "options": [
-    "Onde você está, minha querida?",
-    "Nós ligamos.",
-    "Eu estou calmo."
+    "Conheço ambos.",
+    "Podemos falar a respeito?",
+    "O Tom está sozinho?"
    ],
    "answer": 2,
    "why": [
-    "“Onde você está, minha querida?” se diz “Wo bist du, mein Schatz?”.",
-    "“Nós ligamos.” se diz “Wir rufen an.”.",
+    "“Conheço ambos.” se diz “Ich kenne sie beide.”.",
+    "“Podemos falar a respeito?” se diz “Können wir darüber reden?”.",
     ""
    ]
   },
   {
    "id": "de-w02-a8-s5",
-   "explanation": "Schatz = tesouro, querido",
+   "explanation": "beide = ambos",
    "example": {
-    "text": "Wo bist du, mein Schatz?",
-    "translation": "Onde você está, minha querida?"
+    "text": "Ich kenne sie beide.",
+    "translation": "Conheço ambos."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Onde você está, minha querida?”",
+   "prompt": "Monte: “Conheço ambos.”",
    "tokens": [
-    "Wo",
-    "bist",
-    "du",
-    "mein",
-    "Schatz"
+    "Ich",
+    "kenne",
+    "sie",
+    "beide"
    ],
-   "answer": "Wo bist du mein Schatz"
+   "answer": "Ich kenne sie beide"
   },
   {
    "id": "de-w02-a8-s6",
-   "explanation": "rufen = chamar",
+   "explanation": "darüber = sobre isso",
    "example": {
-    "text": "Wir rufen an.",
-    "translation": "Nós ligamos."
+    "text": "Können wir darüber reden?",
+    "translation": "Podemos falar a respeito?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Wir ___ an. (Nós ligamos.)",
+   "prompt": "Können wir ___ reden? (Podemos falar a respeito?)",
    "answers": [
-    "rufen"
+    "darüber"
    ]
   },
   {
    "id": "de-w02-a8-s7",
-   "explanation": "hart = duro",
+   "explanation": "mache = (eu) faço",
    "example": {
-    "text": "Tom arbeitet hart.",
-    "translation": "Tom é um trabalhador dedicado."
+    "text": "Ich mache das.",
+    "translation": "Farei isto."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Tom arbeitet hart.",
+   "text": "Ich mache das.",
    "rate": 0.8,
    "options": [
-    "Me mostre do que você é capaz.",
-    "Nós estamos em perigo.",
-    "Tom é um trabalhador dedicado."
+    "O que você quer dizer?",
+    "Eu preciso de 30 minutos.",
+    "Farei isto."
    ],
    "answer": 2,
    "why": [
-    "“Me mostre do que você é capaz.” se diz “Zeig mir, was du kannst.”.",
-    "“Nós estamos em perigo.” se diz “Wir sind in Gefahr.”.",
+    "“O que você quer dizer?” se diz “Was meinst du?”.",
+    "“Eu preciso de 30 minutos.” se diz “Ich brauche dreißig Minuten.”.",
     ""
    ]
   },
   {
    "id": "de-w02-a8-s8",
-   "explanation": "Zeig = mostre",
+   "explanation": "meinst = (você) acha",
    "example": {
-    "text": "Zeig mir, was du kannst.",
-    "translation": "Me mostre do que você é capaz."
+    "text": "Was meinst du?",
+    "translation": "O que você quer dizer?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Me mostre do que você é capaz.”",
+   "prompt": "Monte: “O que você quer dizer?”",
    "tokens": [
-    "Zeig",
-    "mir",
-    "was",
-    "du",
-    "kannst"
+    "Was",
+    "meinst",
+    "du"
    ],
-   "answer": "Zeig mir was du kannst"
+   "answer": "Was meinst du"
   },
   {
    "id": "de-w02-a8-s9",
-   "explanation": "Gefahr = perigo",
+   "explanation": "Minuten = minutos",
    "example": {
-    "text": "Wir sind in Gefahr.",
-    "translation": "Nós estamos em perigo."
+    "text": "Ich brauche dreißig Minuten.",
+    "translation": "Eu preciso de 30 minutos."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Wir sind in ___. (Nós estamos em perigo.)",
+   "prompt": "Ich brauche dreißig ___. (Eu preciso de 30 minutos.)",
    "answers": [
-    "Gefahr"
-   ]
-  },
-  {
-   "id": "de-w02-a8-s10",
-   "explanation": "Hilf = ajude",
-   "example": {
-    "text": "Hilf mir, bitte.",
-    "translation": "Por favor me ajude."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Hilf mir, bitte.",
-   "rate": 0.8,
-   "options": [
-    "Por favor me ajude.",
-    "Eu preciso de 30 minutos.",
-    "Eu gosto de trabalhar."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu preciso de 30 minutos.” se diz “Ich brauche dreißig Minuten.”.",
-    "“Eu gosto de trabalhar.” se diz “Ich arbeite gerne.”."
+    "Minuten"
    ]
   },
   {
    "id": "de-w02-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich brauche dreißig Minuten.",
+   "text": "Wo können wir essen?",
    "answers": [
-    "Ich brauche dreißig Minuten."
+    "Wo können wir essen?"
    ],
-   "explanation": "Eu preciso de 30 minutos.",
+   "explanation": "Onde podemos comer?",
    "lang": "de",
    "example": {
-    "text": "Ich brauche dreißig Minuten.",
-    "translation": "Eu preciso de 30 minutos."
+    "text": "Wo können wir essen?",
+    "translation": "Onde podemos comer?"
    }
   },
   {
-   "id": "de-w02-a8-chat",
-   "type": "chat",
-   "skill": "reading",
-   "explanation": "Responda ao que a pessoa disse.",
-   "speaker": "Tom",
-   "line": {
-    "text": "Was machst du beruflich?",
-    "translation": "O que você faz profissionalmente?"
-   },
-   "options": [
+   "type": "reading",
+   "title": "Meine Lehrerin",
+   "sentences": [
     {
-     "text": "Ich bin Lehrerin.",
-     "translation": "Eu sou professora.",
-     "ok": true,
-     "reply": {
-      "text": "Toll! Ich arbeite im Krankenhaus.",
-      "translation": "Que legal! Eu trabalho no hospital."
-     }
+     "text": "Das ist meine Lehrerin.",
+     "translation": "Esta é a minha professora."
     },
     {
-     "text": "Ich bin Student.",
-     "translation": "Eu sou estudante.",
-     "ok": true,
-     "reply": {
-      "text": "Was lernst du?",
-      "translation": "O que você estuda?"
-     }
+     "text": "Sie ist dreißig Jahre alt.",
+     "translation": "Ela tem trinta anos."
     },
     {
-     "text": "Ich bin zwanzig Jahre alt.",
-     "translation": "Eu tenho vinte anos.",
-     "ok": false,
-     "reply": {
-      "text": "Und was machst du?",
-      "translation": "E o que você faz?"
-     },
-     "why": "Ele perguntou o que você faz, não a sua idade."
+     "text": "Sie arbeitet im Krankenhaus und lernt Deutsch.",
+     "translation": "Ela trabalha no hospital e aprende alemão."
+    },
+    {
+     "text": "Meine Nummer ist fünf, zwei, neun.",
+     "translation": "Meu número é cinco, dois, nove."
     }
+   ]
+  },
+  {
+   "id": "de-w02-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde ela trabalha?",
+   "options": [
+    "Em casa",
+    "No hospital",
+    "Na escola"
+   ],
+   "answer": 1,
+   "explanation": "No hospital.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
    ],
    "example": {
-    "text": "Ich bin Lehrerin.",
-    "translation": "Eu sou professora."
+    "text": "Sie arbeitet im Krankenhaus und lernt Deutsch.",
+    "translation": "Ela trabalha no hospital e aprende alemão."
    }
   }
  ],
@@ -390,7 +333,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich brauche dreißig Minuten.\nIch arbeite gerne.\nWie heißt deine Tochter?",
+  "model": "Wo können wir essen?\nWas brauche ich?\nEs ist fertig.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -400,92 +343,77 @@
  "vocabulary": [
   {
    "id": "de-w02-a8-v1",
+   "term": "essen",
+   "translation": "comer, comida",
+   "example": "Wo können wir essen?",
+   "exampleTranslation": "Onde podemos comer?"
+  },
+  {
+   "id": "de-w02-a8-v2",
+   "term": "brauche",
+   "translation": "(eu) preciso",
+   "example": "Was brauche ich?",
+   "exampleTranslation": "Do que eu preciso?"
+  },
+  {
+   "id": "de-w02-a8-v3",
+   "term": "fertig",
+   "translation": "pronto",
+   "example": "Es ist fertig.",
+   "exampleTranslation": "Está pronto."
+  },
+  {
+   "id": "de-w02-a8-v4",
+   "term": "allein",
+   "translation": "sozinho",
+   "example": "Ist Tom allein?",
+   "exampleTranslation": "O Tom está sozinho?"
+  },
+  {
+   "id": "de-w02-a8-v5",
+   "term": "beide",
+   "translation": "ambos",
+   "example": "Ich kenne sie beide.",
+   "exampleTranslation": "Conheço ambos."
+  },
+  {
+   "id": "de-w02-a8-v6",
+   "term": "darüber",
+   "translation": "sobre isso",
+   "example": "Können wir darüber reden?",
+   "exampleTranslation": "Podemos falar a respeito?"
+  },
+  {
+   "id": "de-w02-a8-v7",
+   "term": "mache",
+   "translation": "(eu) faço",
+   "example": "Ich mache das.",
+   "exampleTranslation": "Farei isto."
+  },
+  {
+   "id": "de-w02-a8-v8",
+   "term": "meinst",
+   "translation": "(você) acha",
+   "example": "Was meinst du?",
+   "exampleTranslation": "O que você quer dizer?"
+  },
+  {
+   "id": "de-w02-a8-v9",
    "term": "Minuten",
    "translation": "minutos",
    "example": "Ich brauche dreißig Minuten.",
    "exampleTranslation": "Eu preciso de 30 minutos."
-  },
-  {
-   "id": "de-w02-a8-v2",
-   "term": "gerne",
-   "translation": "com prazer",
-   "example": "Ich arbeite gerne.",
-   "exampleTranslation": "Eu gosto de trabalhar."
-  },
-  {
-   "id": "de-w02-a8-v3",
-   "term": "Tochter",
-   "translation": "filha",
-   "example": "Wie heißt deine Tochter?",
-   "exampleTranslation": "Como se chama a sua filha?"
-  },
-  {
-   "id": "de-w02-a8-v4",
-   "term": "ruhig",
-   "translation": "calmo",
-   "example": "Ich bin ruhig.",
-   "exampleTranslation": "Eu estou calmo."
-  },
-  {
-   "id": "de-w02-a8-v5",
-   "term": "Schatz",
-   "translation": "tesouro, querido",
-   "example": "Wo bist du, mein Schatz?",
-   "exampleTranslation": "Onde você está, minha querida?"
-  },
-  {
-   "id": "de-w02-a8-v6",
-   "term": "rufen",
-   "translation": "chamar",
-   "example": "Wir rufen an.",
-   "exampleTranslation": "Nós ligamos."
-  },
-  {
-   "id": "de-w02-a8-v7",
-   "term": "hart",
-   "translation": "duro",
-   "example": "Tom arbeitet hart.",
-   "exampleTranslation": "Tom é um trabalhador dedicado."
-  },
-  {
-   "id": "de-w02-a8-v8",
-   "term": "Zeig",
-   "translation": "mostre",
-   "example": "Zeig mir, was du kannst.",
-   "exampleTranslation": "Me mostre do que você é capaz."
-  },
-  {
-   "id": "de-w02-a8-v9",
-   "term": "Gefahr",
-   "translation": "perigo",
-   "example": "Wir sind in Gefahr.",
-   "exampleTranslation": "Nós estamos em perigo."
-  },
-  {
-   "id": "de-w02-a8-v10",
-   "term": "Hilf",
-   "translation": "ajude",
-   "example": "Hilf mir, bitte.",
-   "exampleTranslation": "Por favor me ajude."
-  },
-  {
-   "id": "de-w02-a8-x1",
-   "term": "lernst",
-   "translation": "(você) aprende",
-   "example": "Was lernst du?",
-   "exampleTranslation": "O que você estuda?"
   }
  ],
  "sources": [
-  "7451799",
-  "362810",
-  "606941",
-  "1495669",
-  "7061760",
-  "9941854",
-  "4453842",
-  "9960378",
-  "1654379",
-  "344445"
+  "8483494",
+  "1166218",
+  "7413266",
+  "2682137",
+  "476105",
+  "2506143",
+  "2872562",
+  "642273",
+  "7451799"
  ]
 }

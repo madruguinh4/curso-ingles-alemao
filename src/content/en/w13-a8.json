@@ -9,24 +9,24 @@
    "type": "words",
    "items": [
     {
-     "term": "joke",
-     "translation": "piada"
+     "term": "sleeve",
+     "translation": "manga"
     },
     {
-     "term": "probably",
-     "translation": "provavelmente"
+     "term": "jewelry",
+     "translation": "joias"
     },
     {
-     "term": "trouble",
-     "translation": "problema"
+     "term": "necklace",
+     "translation": "colar"
     },
     {
-     "term": "diet",
-     "translation": "dieta"
+     "term": "bracelet",
+     "translation": "pulseira"
     },
     {
-     "term": "exactly",
-     "translation": "exatamente"
+     "term": "earring",
+     "translation": "brinco"
     }
    ]
   },
@@ -37,24 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "joke",
-     "translation": "piada"
+     "term": "sleeve",
+     "translation": "manga"
     },
     {
-     "term": "probably",
-     "translation": "provavelmente"
+     "term": "jewelry",
+     "translation": "joias"
     },
     {
-     "term": "trouble",
-     "translation": "problema"
+     "term": "necklace",
+     "translation": "colar"
     },
     {
-     "term": "diet",
-     "translation": "dieta"
+     "term": "bracelet",
+     "translation": "pulseira"
     },
     {
-     "term": "exactly",
-     "translation": "exatamente"
+     "term": "earring",
+     "translation": "brinco"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "surprising",
-     "translation": "surpreendente"
+     "term": "tight",
+     "translation": "apertado"
     },
     {
-     "term": "wise",
-     "translation": "sábio"
+     "term": "loose",
+     "translation": "folgado"
     },
     {
-     "term": "hit",
-     "translation": "bater em"
+     "term": "fit",
+     "translation": "caber, servir"
     },
     {
-     "term": "include",
-     "translation": "incluir"
+     "term": "highway",
+     "translation": "rodovia"
     },
     {
-     "term": "receive",
-     "translation": "receber"
+     "term": "before",
+     "translation": "antes"
     }
    ]
   },
@@ -91,232 +91,252 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "surprising",
-     "translation": "surpreendente"
+     "term": "tight",
+     "translation": "apertado"
     },
     {
-     "term": "wise",
-     "translation": "sábio"
+     "term": "loose",
+     "translation": "folgado"
     },
     {
-     "term": "hit",
-     "translation": "bater em"
+     "term": "fit",
+     "translation": "caber, servir"
     },
     {
-     "term": "include",
-     "translation": "incluir"
+     "term": "highway",
+     "translation": "rodovia"
     },
     {
-     "term": "receive",
-     "translation": "receber"
+     "term": "before",
+     "translation": "antes"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w13-a8-s1",
-   "explanation": "joke = piada",
+   "explanation": "sleeve = manga",
    "example": {
-    "text": "It was just a joke.",
-    "translation": "Só foi uma piada."
+    "text": "I have a card up my sleeve.",
+    "translation": "Eu tenho uma carta na manga."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "It was just a joke.",
+   "text": "I have a card up my sleeve.",
    "rate": 0.95,
    "options": [
-    "Você provavelmente não se lembra de mim.",
-    "Nós não tivemos muitos problemas.",
-    "Só foi uma piada."
+    "Normalmente não uso joias.",
+    "O seu colar é lindo.",
+    "Eu tenho uma carta na manga."
    ],
    "answer": 2,
    "why": [
-    "“Você provavelmente não se lembra de mim.” se diz “You probably don't remember me.”.",
-    "“Nós não tivemos muitos problemas.” se diz “We didn't have much trouble.”.",
+    "“Normalmente não uso joias.” se diz “I don't usually wear jewelry.”.",
+    "“O seu colar é lindo.” se diz “Your necklace is beautiful.”.",
     ""
    ]
   },
   {
    "id": "en-w13-a8-s2",
-   "explanation": "probably = provavelmente",
+   "explanation": "jewelry = joias",
    "example": {
-    "text": "You probably don't remember me.",
-    "translation": "Você provavelmente não se lembra de mim."
+    "text": "I don't usually wear jewelry.",
+    "translation": "Normalmente não uso joias."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você provavelmente não se lembra de mim.”",
+   "prompt": "Monte: “Normalmente não uso joias.”",
    "tokens": [
-    "You",
-    "probably",
+    "I",
     "don't",
-    "remember",
-    "me"
+    "usually",
+    "wear",
+    "jewelry"
    ],
-   "answer": "You probably don't remember me"
+   "answer": "I don't usually wear jewelry"
   },
   {
    "id": "en-w13-a8-s3",
-   "explanation": "trouble = problema",
+   "explanation": "necklace = colar",
    "example": {
-    "text": "We didn't have much trouble.",
-    "translation": "Nós não tivemos muitos problemas."
+    "text": "Your necklace is beautiful.",
+    "translation": "O seu colar é lindo."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "We didn't have much ___. (Nós não tivemos muitos problemas.)",
+   "prompt": "Your ___ is beautiful. (O seu colar é lindo.)",
    "answers": [
-    "trouble"
+    "necklace"
    ]
   },
   {
    "id": "en-w13-a8-s4",
-   "explanation": "diet = dieta",
+   "explanation": "bracelet = pulseira",
    "example": {
-    "text": "She is on a diet.",
-    "translation": "Ela está de dieta."
+    "text": "We can't sell that bracelet.",
+    "translation": "Não podemos vender aquele bracelete."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "She is on a diet.",
+   "text": "We can't sell that bracelet.",
    "rate": 0.95,
    "options": [
-    "O que isso significa exatamente?",
-    "Isso é surpreendente.",
-    "Ela está de dieta."
+    "Eu perdi um brinco.",
+    "Boa noite e durma bem!",
+    "Não podemos vender aquele bracelete."
    ],
    "answer": 2,
    "why": [
-    "“O que isso significa exatamente?” se diz “What exactly does that mean?”.",
-    "“Isso é surpreendente.” se diz “That is surprising.”.",
+    "“Eu perdi um brinco.” se diz “I lost an earring.”.",
+    "“Boa noite e durma bem!” se diz “Good night and sleep tight!”.",
     ""
    ]
   },
   {
    "id": "en-w13-a8-s5",
-   "explanation": "exactly = exatamente",
+   "explanation": "earring = brinco",
    "example": {
-    "text": "What exactly does that mean?",
-    "translation": "O que isso significa exatamente?"
+    "text": "I lost an earring.",
+    "translation": "Eu perdi um brinco."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O que isso significa exatamente?”",
+   "prompt": "Monte: “Eu perdi um brinco.”",
    "tokens": [
-    "What",
-    "exactly",
-    "does",
-    "that",
-    "mean"
+    "I",
+    "lost",
+    "an",
+    "earring"
    ],
-   "answer": "What exactly does that mean"
+   "answer": "I lost an earring"
   },
   {
    "id": "en-w13-a8-s6",
-   "explanation": "surprising = surpreendente",
+   "explanation": "tight = apertado",
    "example": {
-    "text": "That is surprising.",
-    "translation": "Isso é surpreendente."
+    "text": "Good night and sleep tight!",
+    "translation": "Boa noite e durma bem!"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "That is ___. (Isso é surpreendente.)",
+   "prompt": "Good night and sleep ___! (Boa noite e durma bem!)",
    "answers": [
-    "surprising"
+    "tight"
    ]
   },
   {
    "id": "en-w13-a8-s7",
-   "explanation": "wise = sábio",
+   "explanation": "loose = folgado",
    "example": {
-    "text": "Don't grow old, grow wise!",
-    "translation": "Não envelheça, fique mais experiente!"
+    "text": "This button is loose.",
+    "translation": "Este botão está solto."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Don't grow old, grow wise!",
+   "text": "This button is loose.",
    "rate": 0.95,
    "options": [
-    "Não envelheça, fique mais experiente!",
-    "Ela bateu em mim, não nele.",
-    "Isso inclui tudo?"
+    "Este botão está solto.",
+    "Este tamanho não cabe em mim.",
+    "Há um engarrafamento na autoestrada."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Ela bateu em mim, não nele.” se diz “She hit me, not him.”.",
-    "“Isso inclui tudo?” se diz “Does that include everything?”."
+    "“Este tamanho não cabe em mim.” se diz “This size doesn't fit me.”.",
+    "“Há um engarrafamento na autoestrada.” se diz “There is a traffic jam on the highway.”."
    ]
   },
   {
    "id": "en-w13-a8-s8",
-   "explanation": "hit = bater em",
+   "explanation": "fit = caber, servir",
    "example": {
-    "text": "She hit me, not him.",
-    "translation": "Ela bateu em mim, não nele."
+    "text": "This size doesn't fit me.",
+    "translation": "Este tamanho não cabe em mim."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Ela bateu em mim, não nele.”",
+   "prompt": "Monte: “Este tamanho não cabe em mim.”",
    "tokens": [
-    "She",
-    "hit",
-    "me",
-    "not",
-    "him"
+    "This",
+    "size",
+    "doesn't",
+    "fit",
+    "me"
    ],
-   "answer": "She hit me not him"
+   "answer": "This size doesn't fit me"
   },
   {
    "id": "en-w13-a8-s9",
-   "explanation": "include = incluir",
+   "explanation": "highway = rodovia",
    "example": {
-    "text": "Does that include everything?",
-    "translation": "Isso inclui tudo?"
+    "text": "There is a traffic jam on the highway.",
+    "translation": "Há um engarrafamento na autoestrada."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Does that ___ everything? (Isso inclui tudo?)",
+   "prompt": "There is a traffic jam on the ___. (Há um engarrafamento na autoestrada.)",
    "answers": [
-    "include"
-   ]
-  },
-  {
-   "id": "en-w13-a8-s10",
-   "explanation": "receive = receber",
-   "example": {
-    "text": "Did you receive my message?",
-    "translation": "Você recebeu a minha mensagem?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Did you receive my message?",
-   "rate": 0.95,
-   "options": [
-    "Só foi uma piada.",
-    "Você provavelmente não se lembra de mim.",
-    "Você recebeu a minha mensagem?"
-   ],
-   "answer": 2,
-   "why": [
-    "“Só foi uma piada.” se diz “It was just a joke.”.",
-    "“Você provavelmente não se lembra de mim.” se diz “You probably don't remember me.”.",
-    ""
+    "highway"
    ]
   },
   {
    "id": "en-w13-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "It was just a joke.",
+   "text": "I have a card up my sleeve.",
    "answers": [
-    "It was just a joke."
+    "I have a card up my sleeve."
    ],
-   "explanation": "Só foi uma piada.",
+   "explanation": "Eu tenho uma carta na manga.",
    "lang": "en",
    "example": {
-    "text": "It was just a joke.",
-    "translation": "Só foi uma piada."
+    "text": "I have a card up my sleeve.",
+    "translation": "Eu tenho uma carta na manga."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "House rules",
+   "sentences": [
+    {
+     "text": "In my house you have to arrive before eleven.",
+     "translation": "Na minha casa você tem que chegar antes das onze."
+    },
+    {
+     "text": "You mustn't smoke, but you can cook.",
+     "translation": "Não pode fumar, mas pode cozinhar."
+    },
+    {
+     "text": "You don't have to pay for breakfast.",
+     "translation": "Não precisa pagar pelo café da manhã."
+    },
+    {
+     "text": "If you are late, you might have to wait outside.",
+     "translation": "Se você se atrasar, talvez tenha que esperar do lado de fora."
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que é de graça?",
+   "options": [
+    "O café da manhã",
+    "O quarto",
+    "O jantar"
+   ],
+   "answer": 0,
+   "explanation": "O café da manhã.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "You don't have to pay for breakfast.",
+    "translation": "Não precisa pagar pelo café da manhã."
    }
   }
  ],
@@ -325,7 +345,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "It was just a joke.\nYou probably don't remember me.\nWe didn't have much trouble.",
+  "model": "I have a card up my sleeve.\nI don't usually wear jewelry.\nYour necklace is beautiful.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +355,84 @@
  "vocabulary": [
   {
    "id": "en-w13-a8-v1",
-   "term": "joke",
-   "translation": "piada",
-   "example": "It was just a joke.",
-   "exampleTranslation": "Só foi uma piada."
+   "term": "sleeve",
+   "translation": "manga",
+   "example": "I have a card up my sleeve.",
+   "exampleTranslation": "Eu tenho uma carta na manga."
   },
   {
    "id": "en-w13-a8-v2",
-   "term": "probably",
-   "translation": "provavelmente",
-   "example": "You probably don't remember me.",
-   "exampleTranslation": "Você provavelmente não se lembra de mim."
+   "term": "jewelry",
+   "translation": "joias",
+   "example": "I don't usually wear jewelry.",
+   "exampleTranslation": "Normalmente não uso joias."
   },
   {
    "id": "en-w13-a8-v3",
-   "term": "trouble",
-   "translation": "problema",
-   "example": "We didn't have much trouble.",
-   "exampleTranslation": "Nós não tivemos muitos problemas."
+   "term": "necklace",
+   "translation": "colar",
+   "example": "Your necklace is beautiful.",
+   "exampleTranslation": "O seu colar é lindo."
   },
   {
    "id": "en-w13-a8-v4",
-   "term": "diet",
-   "translation": "dieta",
-   "example": "She is on a diet.",
-   "exampleTranslation": "Ela está de dieta."
+   "term": "bracelet",
+   "translation": "pulseira",
+   "example": "We can't sell that bracelet.",
+   "exampleTranslation": "Não podemos vender aquele bracelete."
   },
   {
    "id": "en-w13-a8-v5",
-   "term": "exactly",
-   "translation": "exatamente",
-   "example": "What exactly does that mean?",
-   "exampleTranslation": "O que isso significa exatamente?"
+   "term": "earring",
+   "translation": "brinco",
+   "example": "I lost an earring.",
+   "exampleTranslation": "Eu perdi um brinco."
   },
   {
    "id": "en-w13-a8-v6",
-   "term": "surprising",
-   "translation": "surpreendente",
-   "example": "That is surprising.",
-   "exampleTranslation": "Isso é surpreendente."
+   "term": "tight",
+   "translation": "apertado",
+   "example": "Good night and sleep tight!",
+   "exampleTranslation": "Boa noite e durma bem!"
   },
   {
    "id": "en-w13-a8-v7",
-   "term": "wise",
-   "translation": "sábio",
-   "example": "Don't grow old, grow wise!",
-   "exampleTranslation": "Não envelheça, fique mais experiente!"
+   "term": "loose",
+   "translation": "folgado",
+   "example": "This button is loose.",
+   "exampleTranslation": "Este botão está solto."
   },
   {
    "id": "en-w13-a8-v8",
-   "term": "hit",
-   "translation": "bater em",
-   "example": "She hit me, not him.",
-   "exampleTranslation": "Ela bateu em mim, não nele."
+   "term": "fit",
+   "translation": "caber, servir",
+   "example": "This size doesn't fit me.",
+   "exampleTranslation": "Este tamanho não cabe em mim."
   },
   {
    "id": "en-w13-a8-v9",
-   "term": "include",
-   "translation": "incluir",
-   "example": "Does that include everything?",
-   "exampleTranslation": "Isso inclui tudo?"
+   "term": "highway",
+   "translation": "rodovia",
+   "example": "There is a traffic jam on the highway.",
+   "exampleTranslation": "Há um engarrafamento na autoestrada."
   },
   {
-   "id": "en-w13-a8-v10",
-   "term": "receive",
-   "translation": "receber",
-   "example": "Did you receive my message?",
-   "exampleTranslation": "Você recebeu a minha mensagem?"
+   "id": "en-w13-a8-x1",
+   "term": "before",
+   "translation": "antes",
+   "example": "In my house you have to arrive before eleven.",
+   "exampleTranslation": "Na minha casa você tem que chegar antes das onze."
   }
  ],
  "sources": [
-  "40063",
-  "2283696",
-  "41223",
-  "315104",
-  "42281",
-  "42511",
-  "328064",
-  "887216",
-  "45248",
-  "2951632"
+  "25545",
+  "6062315",
+  "3831423",
+  "1893908",
+  "1887545",
+  "4597870",
+  "60508",
+  "55925",
+  "435623"
  ]
 }

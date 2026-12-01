@@ -1,0 +1,379 @@
+{
+ "id": "en-w10-a11",
+ "weekId": "en-w10",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "attack",
+     "translation": "atacar"
+    },
+    {
+     "term": "member",
+     "translation": "membro"
+    },
+    {
+     "term": "Climbing",
+     "translation": "escalada"
+    },
+    {
+     "term": "planet",
+     "translation": "planeta"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "attack",
+     "translation": "atacar"
+    },
+    {
+     "term": "member",
+     "translation": "membro"
+    },
+    {
+     "term": "Climbing",
+     "translation": "escalada"
+    },
+    {
+     "term": "planet",
+     "translation": "planeta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "pull",
+     "translation": "puxar"
+    },
+    {
+     "term": "panic",
+     "translation": "pânico"
+    },
+    {
+     "term": "joy",
+     "translation": "alegria"
+    },
+    {
+     "term": "Silver",
+     "translation": "prata"
+    },
+    {
+     "term": "model",
+     "translation": "modelo"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "pull",
+     "translation": "puxar"
+    },
+    {
+     "term": "panic",
+     "translation": "pânico"
+    },
+    {
+     "term": "joy",
+     "translation": "alegria"
+    },
+    {
+     "term": "Silver",
+     "translation": "prata"
+    },
+    {
+     "term": "model",
+     "translation": "modelo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w10-a11-s1",
+   "explanation": "attack = atacar",
+   "example": {
+    "text": "I had a heart attack.",
+    "translation": "Eu tive um ataque cardíaco."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I had a heart attack.",
+   "rate": 0.95,
+   "options": [
+    "Eu tive um ataque cardíaco.",
+    "Você é membro, não é?",
+    "Escalar esta montanha é muito difícil."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você é membro, não é?” se diz “You're a member, aren't you?”.",
+    "“Escalar esta montanha é muito difícil.” se diz “Climbing this mountain is very difficult.”."
+   ]
+  },
+  {
+   "id": "en-w10-a11-s2",
+   "explanation": "member = membro",
+   "example": {
+    "text": "You're a member, aren't you?",
+    "translation": "Você é membro, não é?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você é membro, não é?”",
+   "tokens": [
+    "You're",
+    "a",
+    "member",
+    "aren't",
+    "you"
+   ],
+   "answer": "You're a member aren't you"
+  },
+  {
+   "id": "en-w10-a11-s3",
+   "explanation": "Climbing = escalada",
+   "example": {
+    "text": "Climbing this mountain is very difficult.",
+    "translation": "Escalar esta montanha é muito difícil."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ this mountain is very difficult. (Escalar esta montanha é muito difícil.)",
+   "answers": [
+    "Climbing"
+   ]
+  },
+  {
+   "id": "en-w10-a11-s4",
+   "explanation": "planet = planeta",
+   "example": {
+    "text": "Earth is a beautiful planet.",
+    "translation": "A Terra é um belo planeta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Earth is a beautiful planet.",
+   "rate": 0.95,
+   "options": [
+    "A Terra é um belo planeta.",
+    "Não brinque comigo!",
+    "Eu não quero que você entre em pânico."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não brinque comigo!” se diz “Don't pull my leg!”.",
+    "“Eu não quero que você entre em pânico.” se diz “I don't want you to panic.”."
+   ]
+  },
+  {
+   "id": "en-w10-a11-s5",
+   "explanation": "pull = puxar",
+   "example": {
+    "text": "Don't pull my leg!",
+    "translation": "Não brinque comigo!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não brinque comigo!”",
+   "tokens": [
+    "Don't",
+    "pull",
+    "my",
+    "leg"
+   ],
+   "answer": "Don't pull my leg"
+  },
+  {
+   "id": "en-w10-a11-s6",
+   "explanation": "panic = pânico",
+   "example": {
+    "text": "I don't want you to panic.",
+    "translation": "Eu não quero que você entre em pânico."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't want you to ___. (Eu não quero que você entre em pânico.)",
+   "answers": [
+    "panic"
+   ]
+  },
+  {
+   "id": "en-w10-a11-s7",
+   "explanation": "joy = alegria",
+   "example": {
+    "text": "Let's drink and sing with joy.",
+    "translation": "Bebamos e cantemos com alegria."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Let's drink and sing with joy.",
+   "rate": 0.95,
+   "options": [
+    "Bebamos e cantemos com alegria.",
+    "A prata é mais barata do que o ouro.",
+    "Este é o novo modelo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A prata é mais barata do que o ouro.” se diz “Silver is cheaper than gold.”.",
+    "“Este é o novo modelo.” se diz “This is the new model.”."
+   ]
+  },
+  {
+   "id": "en-w10-a11-s8",
+   "explanation": "Silver = prata",
+   "example": {
+    "text": "Silver is cheaper than gold.",
+    "translation": "A prata é mais barata do que o ouro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A prata é mais barata do que o ouro.”",
+   "tokens": [
+    "Silver",
+    "is",
+    "cheaper",
+    "than",
+    "gold"
+   ],
+   "answer": "Silver is cheaper than gold"
+  },
+  {
+   "id": "en-w10-a11-s9",
+   "explanation": "model = modelo",
+   "example": {
+    "text": "This is the new model.",
+    "translation": "Este é o novo modelo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This is the new ___. (Este é o novo modelo.)",
+   "answers": [
+    "model"
+   ]
+  },
+  {
+   "id": "en-w10-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I had a heart attack.",
+   "answers": [
+    "I had a heart attack."
+   ],
+   "explanation": "Eu tive um ataque cardíaco.",
+   "lang": "en",
+   "example": {
+    "text": "I had a heart attack.",
+    "translation": "Eu tive um ataque cardíaco."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w10-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I had a heart attack.\nYou're a member, aren't you?\nClimbing this mountain is very difficult.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w10-a11-v1",
+   "term": "attack",
+   "translation": "atacar",
+   "example": "I had a heart attack.",
+   "exampleTranslation": "Eu tive um ataque cardíaco."
+  },
+  {
+   "id": "en-w10-a11-v2",
+   "term": "member",
+   "translation": "membro",
+   "example": "You're a member, aren't you?",
+   "exampleTranslation": "Você é membro, não é?"
+  },
+  {
+   "id": "en-w10-a11-v3",
+   "term": "Climbing",
+   "translation": "escalada",
+   "example": "Climbing this mountain is very difficult.",
+   "exampleTranslation": "Escalar esta montanha é muito difícil."
+  },
+  {
+   "id": "en-w10-a11-v4",
+   "term": "planet",
+   "translation": "planeta",
+   "example": "Earth is a beautiful planet.",
+   "exampleTranslation": "A Terra é um belo planeta."
+  },
+  {
+   "id": "en-w10-a11-v5",
+   "term": "pull",
+   "translation": "puxar",
+   "example": "Don't pull my leg!",
+   "exampleTranslation": "Não brinque comigo!"
+  },
+  {
+   "id": "en-w10-a11-v6",
+   "term": "panic",
+   "translation": "pânico",
+   "example": "I don't want you to panic.",
+   "exampleTranslation": "Eu não quero que você entre em pânico."
+  },
+  {
+   "id": "en-w10-a11-v7",
+   "term": "joy",
+   "translation": "alegria",
+   "example": "Let's drink and sing with joy.",
+   "exampleTranslation": "Bebamos e cantemos com alegria."
+  },
+  {
+   "id": "en-w10-a11-v8",
+   "term": "Silver",
+   "translation": "prata",
+   "example": "Silver is cheaper than gold.",
+   "exampleTranslation": "A prata é mais barata do que o ouro."
+  },
+  {
+   "id": "en-w10-a11-v9",
+   "term": "model",
+   "translation": "modelo",
+   "example": "This is the new model.",
+   "exampleTranslation": "Este é o novo modelo."
+  }
+ ],
+ "sources": [
+  "269006",
+  "2543266",
+  "59181",
+  "473816",
+  "268459",
+  "2012438",
+  "2846111",
+  "6330639",
+  "4732296"
+ ]
+}

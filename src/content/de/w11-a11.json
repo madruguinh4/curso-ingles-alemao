@@ -1,0 +1,370 @@
+{
+ "id": "de-w11-a11",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "eifersüchtig",
+     "translation": "ciumento"
+    },
+    {
+     "term": "das Gefühl",
+     "translation": "sentimento"
+    },
+    {
+     "term": "weinen",
+     "translation": "chorar"
+    },
+    {
+     "term": "schreien",
+     "translation": "gritar"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "eifersüchtig",
+     "translation": "ciumento"
+    },
+    {
+     "term": "das Gefühl",
+     "translation": "sentimento"
+    },
+    {
+     "term": "weinen",
+     "translation": "chorar"
+    },
+    {
+     "term": "schreien",
+     "translation": "gritar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "träumen",
+     "translation": "sonhar"
+    },
+    {
+     "term": "das Hobby",
+     "translation": "passatempo"
+    },
+    {
+     "term": "die Freizeit",
+     "translation": "tempo livre"
+    },
+    {
+     "term": "das Tor",
+     "translation": "gol, portão"
+    },
+    {
+     "term": "das Schwimmbad",
+     "translation": "piscina pública"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "träumen",
+     "translation": "sonhar"
+    },
+    {
+     "term": "das Hobby",
+     "translation": "passatempo"
+    },
+    {
+     "term": "die Freizeit",
+     "translation": "tempo livre"
+    },
+    {
+     "term": "das Tor",
+     "translation": "gol, portão"
+    },
+    {
+     "term": "das Schwimmbad",
+     "translation": "piscina pública"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w11-a11-s1",
+   "explanation": "eifersüchtig = ciumento",
+   "example": {
+    "text": "Er ist sehr eifersüchtig.",
+    "translation": "Ele é muito ciumento."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er ist sehr eifersüchtig.",
+   "rate": 0.95,
+   "options": [
+    "É um sentimento bom.",
+    "Ele é muito ciumento.",
+    "Por que a criança está chorando?"
+   ],
+   "answer": 1,
+   "why": [
+    "“É um sentimento bom.” se diz “Das ist ein schönes Gefühl.”.",
+    "",
+    "“Por que a criança está chorando?” se diz “Warum muss das Kind weinen?”."
+   ]
+  },
+  {
+   "id": "de-w11-a11-s2",
+   "explanation": "Gefühl = sentimento",
+   "example": {
+    "text": "Das ist ein schönes Gefühl.",
+    "translation": "É um sentimento bom."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É um sentimento bom.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "ein",
+    "schönes",
+    "Gefühl"
+   ],
+   "answer": "Das ist ein schönes Gefühl"
+  },
+  {
+   "id": "de-w11-a11-s3",
+   "explanation": "weinen = chorar",
+   "example": {
+    "text": "Warum muss das Kind weinen?",
+    "translation": "Por que a criança está chorando?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Warum muss das Kind ___? (Por que a criança está chorando?)",
+   "answers": [
+    "weinen"
+   ]
+  },
+  {
+   "id": "de-w11-a11-s4",
+   "explanation": "schreien = gritar",
+   "example": {
+    "text": "Du musst nicht schreien.",
+    "translation": "Você não precisa gritar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du musst nicht schreien.",
+   "rate": 0.95,
+   "options": [
+    "Não consigo mais sonhar.",
+    "Você não precisa gritar.",
+    "Meu passatempo é xadrez."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não consigo mais sonhar.” se diz “Ich kann nicht mehr träumen.”.",
+    "",
+    "“Meu passatempo é xadrez.” se diz “Mein Hobby ist Schach.”."
+   ]
+  },
+  {
+   "id": "de-w11-a11-s5",
+   "explanation": "träumen = sonhar",
+   "example": {
+    "text": "Ich kann nicht mehr träumen.",
+    "translation": "Não consigo mais sonhar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não consigo mais sonhar.”",
+   "tokens": [
+    "Ich",
+    "kann",
+    "nicht",
+    "mehr",
+    "träumen"
+   ],
+   "answer": "Ich kann nicht mehr träumen"
+  },
+  {
+   "id": "de-w11-a11-s6",
+   "explanation": "Hobby = passatempo",
+   "example": {
+    "text": "Mein Hobby ist Schach.",
+    "translation": "Meu passatempo é xadrez."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein ___ ist Schach. (Meu passatempo é xadrez.)",
+   "answers": [
+    "Hobby"
+   ]
+  },
+  {
+   "id": "de-w11-a11-s7",
+   "explanation": "Freizeit = tempo livre",
+   "example": {
+    "text": "In der Freizeit lese ich gern.",
+    "translation": "No tempo livre gosto de ler."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "In der Freizeit lese ich gern.",
+   "rate": 0.95,
+   "options": [
+    "Foi um belo gol!",
+    "No tempo livre gosto de ler.",
+    "A piscina está fechada hoje."
+   ],
+   "answer": 1,
+   "why": [
+    "“Foi um belo gol!” se diz “Das war ein schönes Tor!”.",
+    "",
+    "“A piscina está fechada hoje.” se diz “Das Schwimmbad ist heute zu.”."
+   ]
+  },
+  {
+   "id": "de-w11-a11-s8",
+   "explanation": "Tor = gol, portão",
+   "example": {
+    "text": "Das war ein schönes Tor!",
+    "translation": "Foi um belo gol!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Foi um belo gol!”",
+   "tokens": [
+    "Das",
+    "war",
+    "ein",
+    "schönes",
+    "Tor"
+   ],
+   "answer": "Das war ein schönes Tor"
+  },
+  {
+   "id": "de-w11-a11-s9",
+   "explanation": "Schwimmbad = piscina pública",
+   "example": {
+    "text": "Das Schwimmbad ist heute zu.",
+    "translation": "A piscina está fechada hoje."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist heute zu. (A piscina está fechada hoje.)",
+   "answers": [
+    "Schwimmbad"
+   ]
+  },
+  {
+   "id": "de-w11-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Er ist sehr eifersüchtig.",
+   "answers": [
+    "Er ist sehr eifersüchtig."
+   ],
+   "explanation": "Ele é muito ciumento.",
+   "lang": "de",
+   "example": {
+    "text": "Er ist sehr eifersüchtig.",
+    "translation": "Ele é muito ciumento."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w11-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Er ist sehr eifersüchtig.\nDas ist ein schönes Gefühl.\nWarum muss das Kind weinen?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w11-a11-v1",
+   "term": "eifersüchtig",
+   "translation": "ciumento",
+   "example": "Er ist sehr eifersüchtig.",
+   "exampleTranslation": "Ele é muito ciumento."
+  },
+  {
+   "id": "de-w11-a11-v2",
+   "term": "das Gefühl",
+   "translation": "sentimento",
+   "example": "Das ist ein schönes Gefühl.",
+   "exampleTranslation": "É um sentimento bom."
+  },
+  {
+   "id": "de-w11-a11-v3",
+   "term": "weinen",
+   "translation": "chorar",
+   "example": "Warum muss das Kind weinen?",
+   "exampleTranslation": "Por que a criança está chorando?"
+  },
+  {
+   "id": "de-w11-a11-v4",
+   "term": "schreien",
+   "translation": "gritar",
+   "example": "Du musst nicht schreien.",
+   "exampleTranslation": "Você não precisa gritar."
+  },
+  {
+   "id": "de-w11-a11-v5",
+   "term": "träumen",
+   "translation": "sonhar",
+   "example": "Ich kann nicht mehr träumen.",
+   "exampleTranslation": "Não consigo mais sonhar."
+  },
+  {
+   "id": "de-w11-a11-v6",
+   "term": "das Hobby",
+   "translation": "passatempo",
+   "example": "Mein Hobby ist Schach.",
+   "exampleTranslation": "Meu passatempo é xadrez."
+  },
+  {
+   "id": "de-w11-a11-v7",
+   "term": "die Freizeit",
+   "translation": "tempo livre",
+   "example": "In der Freizeit lese ich gern.",
+   "exampleTranslation": "No tempo livre gosto de ler."
+  },
+  {
+   "id": "de-w11-a11-v8",
+   "term": "das Tor",
+   "translation": "gol, portão",
+   "example": "Das war ein schönes Tor!",
+   "exampleTranslation": "Foi um belo gol!"
+  },
+  {
+   "id": "de-w11-a11-v9",
+   "term": "das Schwimmbad",
+   "translation": "piscina pública",
+   "example": "Das Schwimmbad ist heute zu.",
+   "exampleTranslation": "A piscina está fechada hoje."
+  }
+ ],
+ "sources": []
+}

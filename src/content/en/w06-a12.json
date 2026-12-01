@@ -1,0 +1,380 @@
+{
+ "id": "en-w06-a12",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "common",
+     "translation": "comum"
+    },
+    {
+     "term": "error",
+     "translation": "erro"
+    },
+    {
+     "term": "flight",
+     "translation": "voo"
+    },
+    {
+     "term": "follow",
+     "translation": "seguir"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "common",
+     "translation": "comum"
+    },
+    {
+     "term": "error",
+     "translation": "erro"
+    },
+    {
+     "term": "flight",
+     "translation": "voo"
+    },
+    {
+     "term": "follow",
+     "translation": "seguir"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "comb",
+     "translation": "pente"
+    },
+    {
+     "term": "offer",
+     "translation": "oferecer"
+    },
+    {
+     "term": "novel",
+     "translation": "romance (livro)"
+    },
+    {
+     "term": "friendship",
+     "translation": "amizade"
+    },
+    {
+     "term": "fail",
+     "translation": "falhar"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "comb",
+     "translation": "pente"
+    },
+    {
+     "term": "offer",
+     "translation": "oferecer"
+    },
+    {
+     "term": "novel",
+     "translation": "romance (livro)"
+    },
+    {
+     "term": "friendship",
+     "translation": "amizade"
+    },
+    {
+     "term": "fail",
+     "translation": "falhar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w06-a12-s1",
+   "explanation": "common = comum",
+   "example": {
+    "text": "Is that a common name?",
+    "translation": "Aquele é um nome comum?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Is that a common name?",
+   "rate": 0.8,
+   "options": [
+    "Isto não é um erro.",
+    "A que horas é o voo?",
+    "Aquele é um nome comum?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Isto não é um erro.” se diz “This is not an error.”.",
+    "“A que horas é o voo?” se diz “What time is the flight?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w06-a12-s2",
+   "explanation": "error = erro",
+   "example": {
+    "text": "This is not an error.",
+    "translation": "Isto não é um erro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isto não é um erro.”",
+   "tokens": [
+    "This",
+    "is",
+    "not",
+    "an",
+    "error"
+   ],
+   "answer": "This is not an error"
+  },
+  {
+   "id": "en-w06-a12-s3",
+   "explanation": "flight = voo",
+   "example": {
+    "text": "What time is the flight?",
+    "translation": "A que horas é o voo?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What time is the ___? (A que horas é o voo?)",
+   "answers": [
+    "flight"
+   ]
+  },
+  {
+   "id": "en-w06-a12-s4",
+   "explanation": "follow = seguir",
+   "example": {
+    "text": "I'm sorry, I don't follow.",
+    "translation": "Desculpe. Não estou conseguindo acompanhar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm sorry, I don't follow.",
+   "rate": 0.8,
+   "options": [
+    "Desculpe. Não estou conseguindo acompanhar.",
+    "Tenho que pentear o cabelo.",
+    "Gosto de sua oferta."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Tenho que pentear o cabelo.” se diz “I have to comb my hair.”.",
+    "“Gosto de sua oferta.” se diz “I like your offer.”."
+   ]
+  },
+  {
+   "id": "en-w06-a12-s5",
+   "explanation": "comb = pente",
+   "example": {
+    "text": "I have to comb my hair.",
+    "translation": "Tenho que pentear o cabelo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenho que pentear o cabelo.”",
+   "tokens": [
+    "I",
+    "have",
+    "to",
+    "comb",
+    "my",
+    "hair"
+   ],
+   "answer": "I have to comb my hair"
+  },
+  {
+   "id": "en-w06-a12-s6",
+   "explanation": "offer = oferecer",
+   "example": {
+    "text": "I like your offer.",
+    "translation": "Gosto de sua oferta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I like your ___. (Gosto de sua oferta.)",
+   "answers": [
+    "offer"
+   ]
+  },
+  {
+   "id": "en-w06-a12-s7",
+   "explanation": "novel = romance (livro)",
+   "example": {
+    "text": "This novel is difficult to understand.",
+    "translation": "Este romance é difícil de entender."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This novel is difficult to understand.",
+   "rate": 0.8,
+   "options": [
+    "Este romance é difícil de entender.",
+    "Acredito na amizade.",
+    "Não quero ser reprovado em meu exame."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Acredito na amizade.” se diz “I believe in friendship.”.",
+    "“Não quero ser reprovado em meu exame.” se diz “I don't want to fail the test.”."
+   ]
+  },
+  {
+   "id": "en-w06-a12-s8",
+   "explanation": "friendship = amizade",
+   "example": {
+    "text": "I believe in friendship.",
+    "translation": "Acredito na amizade."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Acredito na amizade.”",
+   "tokens": [
+    "I",
+    "believe",
+    "in",
+    "friendship"
+   ],
+   "answer": "I believe in friendship"
+  },
+  {
+   "id": "en-w06-a12-s9",
+   "explanation": "fail = falhar",
+   "example": {
+    "text": "I don't want to fail the test.",
+    "translation": "Não quero ser reprovado em meu exame."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't want to ___ the test. (Não quero ser reprovado em meu exame.)",
+   "answers": [
+    "fail"
+   ]
+  },
+  {
+   "id": "en-w06-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Is that a common name?",
+   "answers": [
+    "Is that a common name?"
+   ],
+   "explanation": "Aquele é um nome comum?",
+   "lang": "en",
+   "example": {
+    "text": "Is that a common name?",
+    "translation": "Aquele é um nome comum?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w06-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Is that a common name?\nThis is not an error.\nWhat time is the flight?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w06-a12-v1",
+   "term": "common",
+   "translation": "comum",
+   "example": "Is that a common name?",
+   "exampleTranslation": "Aquele é um nome comum?"
+  },
+  {
+   "id": "en-w06-a12-v2",
+   "term": "error",
+   "translation": "erro",
+   "example": "This is not an error.",
+   "exampleTranslation": "Isto não é um erro."
+  },
+  {
+   "id": "en-w06-a12-v3",
+   "term": "flight",
+   "translation": "voo",
+   "example": "What time is the flight?",
+   "exampleTranslation": "A que horas é o voo?"
+  },
+  {
+   "id": "en-w06-a12-v4",
+   "term": "follow",
+   "translation": "seguir",
+   "example": "I'm sorry, I don't follow.",
+   "exampleTranslation": "Desculpe. Não estou conseguindo acompanhar."
+  },
+  {
+   "id": "en-w06-a12-v5",
+   "term": "comb",
+   "translation": "pente",
+   "example": "I have to comb my hair.",
+   "exampleTranslation": "Tenho que pentear o cabelo."
+  },
+  {
+   "id": "en-w06-a12-v6",
+   "term": "offer",
+   "translation": "oferecer",
+   "example": "I like your offer.",
+   "exampleTranslation": "Gosto de sua oferta."
+  },
+  {
+   "id": "en-w06-a12-v7",
+   "term": "novel",
+   "translation": "romance (livro)",
+   "example": "This novel is difficult to understand.",
+   "exampleTranslation": "Este romance é difícil de entender."
+  },
+  {
+   "id": "en-w06-a12-v8",
+   "term": "friendship",
+   "translation": "amizade",
+   "example": "I believe in friendship.",
+   "exampleTranslation": "Acredito na amizade."
+  },
+  {
+   "id": "en-w06-a12-v9",
+   "term": "fail",
+   "translation": "falhar",
+   "example": "I don't want to fail the test.",
+   "exampleTranslation": "Não quero ser reprovado em meu exame."
+  }
+ ],
+ "sources": [
+  "42798",
+  "3942760",
+  "5588395",
+  "869381",
+  "282714",
+  "1807342",
+  "58469",
+  "262035",
+  "897665"
+ ]
+}

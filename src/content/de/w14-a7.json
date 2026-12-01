@@ -9,16 +9,20 @@
    "type": "words",
    "items": [
     {
+     "term": "halten",
+     "translation": "segurar, parar"
+    },
+    {
+     "term": "Fühlen",
+     "translation": "sentir"
+    },
+    {
+     "term": "der Unterschied",
+     "translation": "diferença"
+    },
+    {
      "term": "Maschine",
      "translation": "máquina"
-    },
-    {
-     "term": "verdienen",
-     "translation": "ganhar (dinheiro)"
-    },
-    {
-     "term": "beantworten",
-     "translation": "responder a"
     }
    ]
   },
@@ -29,16 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "halten",
+     "translation": "segurar, parar"
+    },
+    {
+     "term": "Fühlen",
+     "translation": "sentir"
+    },
+    {
+     "term": "der Unterschied",
+     "translation": "diferença"
+    },
+    {
      "term": "Maschine",
      "translation": "máquina"
-    },
-    {
-     "term": "verdienen",
-     "translation": "ganhar (dinheiro)"
-    },
-    {
-     "term": "beantworten",
-     "translation": "responder a"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,16 +55,20 @@
    "type": "words",
    "items": [
     {
+     "term": "enttäuscht",
+     "translation": "decepcionado"
+    },
+    {
+     "term": "Briefe",
+     "translation": "cartas"
+    },
+    {
      "term": "Ausland",
      "translation": "exterior"
     },
     {
      "term": "Zoo",
      "translation": "zoológico"
-    },
-    {
-     "term": "viele",
-     "translation": "muitos"
     }
    ]
   },
@@ -67,12 +79,70 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "enttäuscht",
+     "translation": "decepcionado"
+    },
+    {
+     "term": "Briefe",
+     "translation": "cartas"
+    },
+    {
      "term": "Ausland",
      "translation": "exterior"
     },
     {
      "term": "Zoo",
      "translation": "zoológico"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Aufzug",
+     "translation": "elevador"
+    },
+    {
+     "term": "letzte",
+     "translation": "última, passada"
+    },
+    {
+     "term": "Woche",
+     "translation": "semana"
+    },
+    {
+     "term": "angerufen",
+     "translation": "ligado (telefone)"
+    },
+    {
+     "term": "viele",
+     "translation": "muitos"
+    }
+   ]
+  },
+  {
+   "id": "de-w14-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Aufzug",
+     "translation": "elevador"
+    },
+    {
+     "term": "letzte",
+     "translation": "última, passada"
+    },
+    {
+     "term": "Woche",
+     "translation": "semana"
+    },
+    {
+     "term": "angerufen",
+     "translation": "ligado (telefone)"
     },
     {
      "term": "viele",
@@ -83,6 +153,61 @@
   },
   {
    "id": "de-w14-a7-s1",
+   "explanation": "halten = segurar, parar",
+   "example": {
+    "text": "Könnten Sie bitte dort an der Ecke halten?",
+    "translation": "Você poderia parar ali na esquina, por favor?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Könnten Sie bitte dort an der Ecke halten?",
+   "rate": 0.95,
+   "options": [
+    "Você está se sentindo doente?",
+    "A diferença é muito pequena.",
+    "Você poderia parar ali na esquina, por favor?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Você está se sentindo doente?” se diz “Fühlen Sie sich krank?”.",
+    "“A diferença é muito pequena.” se diz “Der Unterschied ist sehr klein.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w14-a7-s2",
+   "explanation": "Fühlen = sentir",
+   "example": {
+    "text": "Fühlen Sie sich krank?",
+    "translation": "Você está se sentindo doente?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você está se sentindo doente?”",
+   "tokens": [
+    "Fühlen",
+    "Sie",
+    "sich",
+    "krank"
+   ],
+   "answer": "Fühlen Sie sich krank"
+  },
+  {
+   "id": "de-w14-a7-s3",
+   "explanation": "Unterschied = diferença",
+   "example": {
+    "text": "Der Unterschied ist sehr klein.",
+    "translation": "A diferença é muito pequena."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ ist sehr klein. (A diferença é muito pequena.)",
+   "answers": [
+    "Unterschied"
+   ]
+  },
+  {
+   "id": "de-w14-a7-s4",
    "explanation": "Maschine = máquina",
    "example": {
     "text": "Ich bin überrascht, dass diese Maschine noch funktioniert.",
@@ -93,52 +218,51 @@
    "text": "Ich bin überrascht, dass diese Maschine noch funktioniert.",
    "rate": 0.95,
    "options": [
-    "Quer ganhar muito dinheiro?",
-    "Eu não sei responder à sua pergunta.",
+    "Meu chefe está decepcionado.",
+    "Há correspondência para mim hoje?",
     "Estou surpreso que esta máquina ainda funcione."
    ],
    "answer": 2,
    "why": [
-    "“Quer ganhar muito dinheiro?” se diz “Wollen Sie viel Geld verdienen?”.",
-    "“Eu não sei responder à sua pergunta.” se diz “Ich kann deine Frage nicht beantworten.”.",
+    "“Meu chefe está decepcionado.” se diz “Mein Chef ist enttäuscht.”.",
+    "“Há correspondência para mim hoje?” se diz “Sind heute Briefe für mich in der Post?”.",
     ""
    ]
   },
   {
-   "id": "de-w14-a7-s2",
-   "explanation": "verdienen = ganhar (dinheiro)",
+   "id": "de-w14-a7-s5",
+   "explanation": "enttäuscht = decepcionado",
    "example": {
-    "text": "Wollen Sie viel Geld verdienen?",
-    "translation": "Quer ganhar muito dinheiro?"
+    "text": "Mein Chef ist enttäuscht.",
+    "translation": "Meu chefe está decepcionado."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Quer ganhar muito dinheiro?”",
+   "prompt": "Monte: “Meu chefe está decepcionado.”",
    "tokens": [
-    "Wollen",
-    "Sie",
-    "viel",
-    "Geld",
-    "verdienen"
+    "Mein",
+    "Chef",
+    "ist",
+    "enttäuscht"
    ],
-   "answer": "Wollen Sie viel Geld verdienen"
+   "answer": "Mein Chef ist enttäuscht"
   },
   {
-   "id": "de-w14-a7-s3",
-   "explanation": "beantworten = responder a",
+   "id": "de-w14-a7-s6",
+   "explanation": "Briefe = cartas",
    "example": {
-    "text": "Ich kann deine Frage nicht beantworten.",
-    "translation": "Eu não sei responder à sua pergunta."
+    "text": "Sind heute Briefe für mich in der Post?",
+    "translation": "Há correspondência para mim hoje?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich kann deine Frage nicht ___. (Eu não sei responder à sua pergunta.)",
+   "prompt": "Sind heute ___ für mich in der Post? (Há correspondência para mim hoje?)",
    "answers": [
-    "beantworten"
+    "Briefe"
    ]
   },
   {
-   "id": "de-w14-a7-s4",
+   "id": "de-w14-a7-s7",
    "explanation": "Ausland = exterior",
    "example": {
     "text": "Ich will im Ausland studieren.",
@@ -150,18 +274,18 @@
    "rate": 0.95,
    "options": [
     "Nós fomos ao zoológico.",
-    "Estou surpreso que esta máquina ainda funcione.",
+    "O elevador não funciona.",
     "Eu quero estudar no exterior."
    ],
    "answer": 2,
    "why": [
     "“Nós fomos ao zoológico.” se diz “Wir sind in den Zoo gegangen.”.",
-    "“Estou surpreso que esta máquina ainda funcione.” se diz “Ich bin überrascht, dass diese Maschine noch funktioniert.”.",
+    "“O elevador não funciona.” se diz “Der Aufzug funktioniert nicht.”.",
     ""
    ]
   },
   {
-   "id": "de-w14-a7-s5",
+   "id": "de-w14-a7-s8",
    "explanation": "Zoo = zoológico",
    "example": {
     "text": "Wir sind in den Zoo gegangen.",
@@ -181,18 +305,76 @@
    "answer": "Wir sind in den Zoo gegangen"
   },
   {
+   "id": "de-w14-a7-s9",
+   "explanation": "Aufzug = elevador",
+   "example": {
+    "text": "Der Aufzug funktioniert nicht.",
+    "translation": "O elevador não funciona."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ funktioniert nicht. (O elevador não funciona.)",
+   "answers": [
+    "Aufzug"
+   ]
+  },
+  {
    "id": "de-w14-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich bin überrascht, dass diese Maschine noch funktioniert.",
+   "text": "Könnten Sie bitte dort an der Ecke halten?",
    "answers": [
-    "Ich bin überrascht, dass diese Maschine noch funktioniert."
+    "Könnten Sie bitte dort an der Ecke halten?"
    ],
-   "explanation": "Estou surpreso que esta máquina ainda funcione.",
+   "explanation": "Você poderia parar ali na esquina, por favor?",
    "lang": "de",
    "example": {
-    "text": "Ich bin überrascht, dass diese Maschine noch funktioniert.",
-    "translation": "Estou surpreso que esta máquina ainda funcione."
+    "text": "Könnten Sie bitte dort an der Ecke halten?",
+    "translation": "Você poderia parar ali na esquina, por favor?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Das Auto",
+   "sentences": [
+    {
+     "text": "Letzte Woche hat mein Auto nicht funktioniert.",
+     "translation": "Na semana passada meu carro não funcionou."
+    },
+    {
+     "text": "Ich wusste nicht, wer es reparieren kann.",
+     "translation": "Eu não sabia quem podia consertá-lo."
+    },
+    {
+     "text": "Mein Nachbar hat eine Frau angerufen, um mir zu helfen.",
+     "translation": "Meu vizinho ligou para uma mulher para me ajudar."
+    },
+    {
+     "text": "Sie hat das Auto in einer Stunde repariert!",
+     "translation": "Ela consertou o carro em uma hora!"
+    }
+   ]
+  },
+  {
+   "id": "de-w14-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quem consertou o carro?",
+   "options": [
+    "O vizinho",
+    "Uma mulher",
+    "A própria pessoa"
+   ],
+   "answer": 1,
+   "explanation": "Uma mulher.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Sie hat das Auto in einer Stunde repariert!",
+    "translation": "Ela consertou o carro em uma hora!"
    }
   },
   {
@@ -246,7 +428,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich bin überrascht, dass diese Maschine noch funktioniert.\nWollen Sie viel Geld verdienen?\nIch kann deine Frage nicht beantworten.",
+  "model": "Könnten Sie bitte dort an der Ecke halten?\nFühlen Sie sich krank?\nDer Unterschied ist sehr klein.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -256,41 +438,90 @@
  "vocabulary": [
   {
    "id": "de-w14-a7-v1",
+   "term": "halten",
+   "translation": "segurar, parar",
+   "example": "Könnten Sie bitte dort an der Ecke halten?",
+   "exampleTranslation": "Você poderia parar ali na esquina, por favor?"
+  },
+  {
+   "id": "de-w14-a7-v2",
+   "term": "Fühlen",
+   "translation": "sentir",
+   "example": "Fühlen Sie sich krank?",
+   "exampleTranslation": "Você está se sentindo doente?"
+  },
+  {
+   "id": "de-w14-a7-v3",
+   "term": "der Unterschied",
+   "translation": "diferença",
+   "example": "Der Unterschied ist sehr klein.",
+   "exampleTranslation": "A diferença é muito pequena."
+  },
+  {
+   "id": "de-w14-a7-v4",
    "term": "Maschine",
    "translation": "máquina",
    "example": "Ich bin überrascht, dass diese Maschine noch funktioniert.",
    "exampleTranslation": "Estou surpreso que esta máquina ainda funcione."
   },
   {
-   "id": "de-w14-a7-v2",
-   "term": "verdienen",
-   "translation": "ganhar (dinheiro)",
-   "example": "Wollen Sie viel Geld verdienen?",
-   "exampleTranslation": "Quer ganhar muito dinheiro?"
+   "id": "de-w14-a7-v5",
+   "term": "enttäuscht",
+   "translation": "decepcionado",
+   "example": "Mein Chef ist enttäuscht.",
+   "exampleTranslation": "Meu chefe está decepcionado."
   },
   {
-   "id": "de-w14-a7-v3",
-   "term": "beantworten",
-   "translation": "responder a",
-   "example": "Ich kann deine Frage nicht beantworten.",
-   "exampleTranslation": "Eu não sei responder à sua pergunta."
+   "id": "de-w14-a7-v6",
+   "term": "Briefe",
+   "translation": "cartas",
+   "example": "Sind heute Briefe für mich in der Post?",
+   "exampleTranslation": "Há correspondência para mim hoje?"
   },
   {
-   "id": "de-w14-a7-v4",
+   "id": "de-w14-a7-v7",
    "term": "Ausland",
    "translation": "exterior",
    "example": "Ich will im Ausland studieren.",
    "exampleTranslation": "Eu quero estudar no exterior."
   },
   {
-   "id": "de-w14-a7-v5",
+   "id": "de-w14-a7-v8",
    "term": "Zoo",
    "translation": "zoológico",
    "example": "Wir sind in den Zoo gegangen.",
    "exampleTranslation": "Nós fomos ao zoológico."
   },
   {
+   "id": "de-w14-a7-v9",
+   "term": "der Aufzug",
+   "translation": "elevador",
+   "example": "Der Aufzug funktioniert nicht.",
+   "exampleTranslation": "O elevador não funciona."
+  },
+  {
    "id": "de-w14-a7-x1",
+   "term": "letzte",
+   "translation": "última, passada",
+   "example": "Letzte Woche hat mein Auto nicht funktioniert.",
+   "exampleTranslation": "Na semana passada meu carro não funcionou."
+  },
+  {
+   "id": "de-w14-a7-x2",
+   "term": "Woche",
+   "translation": "semana",
+   "example": "Letzte Woche hat mein Auto nicht funktioniert.",
+   "exampleTranslation": "Na semana passada meu carro não funcionou."
+  },
+  {
+   "id": "de-w14-a7-x3",
+   "term": "angerufen",
+   "translation": "ligado (telefone)",
+   "example": "Mein Nachbar hat eine Frau angerufen, um mir zu helfen.",
+   "exampleTranslation": "Meu vizinho ligou para uma mulher para me ajudar."
+  },
+  {
+   "id": "de-w14-a7-x4",
    "term": "viele",
    "translation": "muitos",
    "example": "Gern. Für wie viele Tage?",
@@ -298,9 +529,10 @@
   }
  ],
  "sources": [
+  "5173025",
+  "576342",
   "11796718",
-  "11230058",
-  "342485",
+  "6315143",
   "360759",
   "4057734"
  ]

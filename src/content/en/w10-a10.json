@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "private",
-     "translation": "particular"
+     "term": "continue",
+     "translation": "continuar"
     },
     {
-     "term": "surprised",
-     "translation": "surpreso"
+     "term": "detail",
+     "translation": "detalhe"
     },
     {
-     "term": "blame",
-     "translation": "culpar"
+     "term": "survive",
+     "translation": "sobreviver"
     },
     {
-     "term": "allow",
-     "translation": "permitir"
-    },
-    {
-     "term": "accident",
-     "translation": "acidente"
+     "term": "unfair",
+     "translation": "injusto"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "private",
-     "translation": "particular"
+     "term": "continue",
+     "translation": "continuar"
     },
     {
-     "term": "surprised",
-     "translation": "surpreso"
+     "term": "detail",
+     "translation": "detalhe"
     },
     {
-     "term": "blame",
-     "translation": "culpar"
+     "term": "survive",
+     "translation": "sobreviver"
     },
     {
-     "term": "allow",
-     "translation": "permitir"
-    },
-    {
-     "term": "accident",
-     "translation": "acidente"
+     "term": "unfair",
+     "translation": "injusto"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "chance",
-     "translation": "chance"
+     "term": "coin",
+     "translation": "moeda"
     },
     {
-     "term": "air",
-     "translation": "ar"
+     "term": "Unfortunately",
+     "translation": "infelizmente"
     },
     {
-     "term": "happiness",
-     "translation": "felicidade"
+     "term": "evidence",
+     "translation": "prova (evidência)"
     },
     {
-     "term": "recently",
-     "translation": "recentemente"
+     "term": "hug",
+     "translation": "abraçar"
     },
     {
-     "term": "mirror",
-     "translation": "espelho"
+     "term": "Click",
+     "translation": "clicar"
     }
    ]
   },
@@ -91,232 +83,208 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "chance",
-     "translation": "chance"
+     "term": "coin",
+     "translation": "moeda"
     },
     {
-     "term": "air",
-     "translation": "ar"
+     "term": "Unfortunately",
+     "translation": "infelizmente"
     },
     {
-     "term": "happiness",
-     "translation": "felicidade"
+     "term": "evidence",
+     "translation": "prova (evidência)"
     },
     {
-     "term": "recently",
-     "translation": "recentemente"
+     "term": "hug",
+     "translation": "abraçar"
     },
     {
-     "term": "mirror",
-     "translation": "espelho"
+     "term": "Click",
+     "translation": "clicar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w10-a10-s1",
-   "explanation": "private = particular",
+   "explanation": "continue = continuar",
    "example": {
-    "text": "I have a private teacher.",
-    "translation": "Eu tenho um professor particular."
+    "text": "Please continue with your story.",
+    "translation": "Por favor, continue a sua história."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I have a private teacher.",
+   "text": "Please continue with your story.",
    "rate": 0.95,
    "options": [
-    "Estava um pouco surpresa.",
-    "Não me culpe por isso.",
-    "Eu tenho um professor particular."
+    "Por favor, explique detalhadamente.",
+    "Tenho esperança de sobrevivermos.",
+    "Por favor, continue a sua história."
    ],
    "answer": 2,
    "why": [
-    "“Estava um pouco surpresa.” se diz “I was a little surprised.”.",
-    "“Não me culpe por isso.” se diz “Don't blame me for this.”.",
+    "“Por favor, explique detalhadamente.” se diz “Please explain in detail.”.",
+    "“Tenho esperança de sobrevivermos.” se diz “I hope we survive.”.",
     ""
    ]
   },
   {
    "id": "en-w10-a10-s2",
-   "explanation": "surprised = surpreso",
+   "explanation": "detail = detalhe",
    "example": {
-    "text": "I was a little surprised.",
-    "translation": "Estava um pouco surpresa."
+    "text": "Please explain in detail.",
+    "translation": "Por favor, explique detalhadamente."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Estava um pouco surpresa.”",
+   "prompt": "Monte: “Por favor, explique detalhadamente.”",
    "tokens": [
-    "I",
-    "was",
-    "a",
-    "little",
-    "surprised"
+    "Please",
+    "explain",
+    "in",
+    "detail"
    ],
-   "answer": "I was a little surprised"
+   "answer": "Please explain in detail"
   },
   {
    "id": "en-w10-a10-s3",
-   "explanation": "blame = culpar",
+   "explanation": "survive = sobreviver",
    "example": {
-    "text": "Don't blame me for this.",
-    "translation": "Não me culpe por isso."
+    "text": "I hope we survive.",
+    "translation": "Tenho esperança de sobrevivermos."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Don't ___ me for this. (Não me culpe por isso.)",
+   "prompt": "I hope we ___. (Tenho esperança de sobrevivermos.)",
    "answers": [
-    "blame"
+    "survive"
    ]
   },
   {
    "id": "en-w10-a10-s4",
-   "explanation": "allow = permitir",
+   "explanation": "unfair = injusto",
    "example": {
-    "text": "I'll allow you to go.",
-    "translation": "Eu vou deixar você ir."
+    "text": "This is so unfair.",
+    "translation": "Isto é tão injusto."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I'll allow you to go.",
+   "text": "This is so unfair.",
    "rate": 0.95,
    "options": [
-    "Você esteve em um acidente?",
-    "Dê-me uma segunda chance.",
-    "Eu vou deixar você ir."
+    "Você tem uma moeda?",
+    "Infelizmente, meu cachorro está doente.",
+    "Isto é tão injusto."
    ],
    "answer": 2,
    "why": [
-    "“Você esteve em um acidente?” se diz “Were you in an accident?”.",
-    "“Dê-me uma segunda chance.” se diz “Give me a second chance.”.",
+    "“Você tem uma moeda?” se diz “Do you have a coin?”.",
+    "“Infelizmente, meu cachorro está doente.” se diz “Unfortunately, my dog ​​is sick.”.",
     ""
    ]
   },
   {
    "id": "en-w10-a10-s5",
-   "explanation": "accident = acidente",
+   "explanation": "coin = moeda",
    "example": {
-    "text": "Were you in an accident?",
-    "translation": "Você esteve em um acidente?"
+    "text": "Do you have a coin?",
+    "translation": "Você tem uma moeda?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você esteve em um acidente?”",
+   "prompt": "Monte: “Você tem uma moeda?”",
    "tokens": [
-    "Were",
+    "Do",
     "you",
-    "in",
-    "an",
-    "accident"
+    "have",
+    "a",
+    "coin"
    ],
-   "answer": "Were you in an accident"
+   "answer": "Do you have a coin"
   },
   {
    "id": "en-w10-a10-s6",
-   "explanation": "chance = chance",
+   "explanation": "Unfortunately = infelizmente",
    "example": {
-    "text": "Give me a second chance.",
-    "translation": "Dê-me uma segunda chance."
+    "text": "Unfortunately, my dog ​​is sick.",
+    "translation": "Infelizmente, meu cachorro está doente."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Give me a second ___. (Dê-me uma segunda chance.)",
+   "prompt": "___, my dog ​​is sick. (Infelizmente, meu cachorro está doente.)",
    "answers": [
-    "chance"
+    "Unfortunately"
    ]
   },
   {
    "id": "en-w10-a10-s7",
-   "explanation": "air = ar",
+   "explanation": "evidence = prova (evidência)",
    "example": {
-    "text": "All people breathe air.",
-    "translation": "Todas as pessoas respiram ar."
+    "text": "Do you have any evidence?",
+    "translation": "Você tem alguma prova?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "All people breathe air.",
+   "text": "Do you have any evidence?",
    "rate": 0.95,
    "options": [
-    "A felicidade não se compra.",
-    "Fui lá recentemente.",
-    "Todas as pessoas respiram ar."
+    "Quer um abraço?",
+    "Clica no botão OK.",
+    "Você tem alguma prova?"
    ],
    "answer": 2,
    "why": [
-    "“A felicidade não se compra.” se diz “One does not buy happiness.”.",
-    "“Fui lá recentemente.” se diz “I went there recently.”.",
+    "“Quer um abraço?” se diz “Do you want a hug?”.",
+    "“Clica no botão OK.” se diz “Click the OK button.”.",
     ""
    ]
   },
   {
    "id": "en-w10-a10-s8",
-   "explanation": "happiness = felicidade",
+   "explanation": "hug = abraçar",
    "example": {
-    "text": "One does not buy happiness.",
-    "translation": "A felicidade não se compra."
+    "text": "Do you want a hug?",
+    "translation": "Quer um abraço?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “A felicidade não se compra.”",
+   "prompt": "Monte: “Quer um abraço?”",
    "tokens": [
-    "One",
-    "does",
-    "not",
-    "buy",
-    "happiness"
+    "Do",
+    "you",
+    "want",
+    "a",
+    "hug"
    ],
-   "answer": "One does not buy happiness"
+   "answer": "Do you want a hug"
   },
   {
    "id": "en-w10-a10-s9",
-   "explanation": "recently = recentemente",
+   "explanation": "Click = clicar",
    "example": {
-    "text": "I went there recently.",
-    "translation": "Fui lá recentemente."
+    "text": "Click the OK button.",
+    "translation": "Clica no botão OK."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I went there ___. (Fui lá recentemente.)",
+   "prompt": "___ the OK button. (Clica no botão OK.)",
    "answers": [
-    "recently"
-   ]
-  },
-  {
-   "id": "en-w10-a10-s10",
-   "explanation": "mirror = espelho",
-   "example": {
-    "text": "Doesn't it look like a mirror?",
-    "translation": "Não parece um espelho?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Doesn't it look like a mirror?",
-   "rate": 0.95,
-   "options": [
-    "Eu tenho um professor particular.",
-    "Não parece um espelho?",
-    "Estava um pouco surpresa."
-   ],
-   "answer": 1,
-   "why": [
-    "“Eu tenho um professor particular.” se diz “I have a private teacher.”.",
-    "",
-    "“Estava um pouco surpresa.” se diz “I was a little surprised.”."
+    "Click"
    ]
   },
   {
    "id": "en-w10-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I have a private teacher.",
+   "text": "Please continue with your story.",
    "answers": [
-    "I have a private teacher."
+    "Please continue with your story."
    ],
-   "explanation": "Eu tenho um professor particular.",
+   "explanation": "Por favor, continue a sua história.",
    "lang": "en",
    "example": {
-    "text": "I have a private teacher.",
-    "translation": "Eu tenho um professor particular."
+    "text": "Please continue with your story.",
+    "translation": "Por favor, continue a sua história."
    }
   }
  ],
@@ -325,7 +293,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I have a private teacher.\nI was a little surprised.\nDon't blame me for this.",
+  "model": "Please continue with your story.\nPlease explain in detail.\nI hope we survive.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +303,77 @@
  "vocabulary": [
   {
    "id": "en-w10-a10-v1",
-   "term": "private",
-   "translation": "particular",
-   "example": "I have a private teacher.",
-   "exampleTranslation": "Eu tenho um professor particular."
+   "term": "continue",
+   "translation": "continuar",
+   "example": "Please continue with your story.",
+   "exampleTranslation": "Por favor, continue a sua história."
   },
   {
    "id": "en-w10-a10-v2",
-   "term": "surprised",
-   "translation": "surpreso",
-   "example": "I was a little surprised.",
-   "exampleTranslation": "Estava um pouco surpresa."
+   "term": "detail",
+   "translation": "detalhe",
+   "example": "Please explain in detail.",
+   "exampleTranslation": "Por favor, explique detalhadamente."
   },
   {
    "id": "en-w10-a10-v3",
-   "term": "blame",
-   "translation": "culpar",
-   "example": "Don't blame me for this.",
-   "exampleTranslation": "Não me culpe por isso."
+   "term": "survive",
+   "translation": "sobreviver",
+   "example": "I hope we survive.",
+   "exampleTranslation": "Tenho esperança de sobrevivermos."
   },
   {
    "id": "en-w10-a10-v4",
-   "term": "allow",
-   "translation": "permitir",
-   "example": "I'll allow you to go.",
-   "exampleTranslation": "Eu vou deixar você ir."
+   "term": "unfair",
+   "translation": "injusto",
+   "example": "This is so unfair.",
+   "exampleTranslation": "Isto é tão injusto."
   },
   {
    "id": "en-w10-a10-v5",
-   "term": "accident",
-   "translation": "acidente",
-   "example": "Were you in an accident?",
-   "exampleTranslation": "Você esteve em um acidente?"
+   "term": "coin",
+   "translation": "moeda",
+   "example": "Do you have a coin?",
+   "exampleTranslation": "Você tem uma moeda?"
   },
   {
    "id": "en-w10-a10-v6",
-   "term": "chance",
-   "translation": "chance",
-   "example": "Give me a second chance.",
-   "exampleTranslation": "Dê-me uma segunda chance."
+   "term": "Unfortunately",
+   "translation": "infelizmente",
+   "example": "Unfortunately, my dog ​​is sick.",
+   "exampleTranslation": "Infelizmente, meu cachorro está doente."
   },
   {
    "id": "en-w10-a10-v7",
-   "term": "air",
-   "translation": "ar",
-   "example": "All people breathe air.",
-   "exampleTranslation": "Todas as pessoas respiram ar."
+   "term": "evidence",
+   "translation": "prova (evidência)",
+   "example": "Do you have any evidence?",
+   "exampleTranslation": "Você tem alguma prova?"
   },
   {
    "id": "en-w10-a10-v8",
-   "term": "happiness",
-   "translation": "felicidade",
-   "example": "One does not buy happiness.",
-   "exampleTranslation": "A felicidade não se compra."
+   "term": "hug",
+   "translation": "abraçar",
+   "example": "Do you want a hug?",
+   "exampleTranslation": "Quer um abraço?"
   },
   {
    "id": "en-w10-a10-v9",
-   "term": "recently",
-   "translation": "recentemente",
-   "example": "I went there recently.",
-   "exampleTranslation": "Fui lá recentemente."
-  },
-  {
-   "id": "en-w10-a10-v10",
-   "term": "mirror",
-   "translation": "espelho",
-   "example": "Doesn't it look like a mirror?",
-   "exampleTranslation": "Não parece um espelho?"
+   "term": "Click",
+   "translation": "clicar",
+   "example": "Click the OK button.",
+   "exampleTranslation": "Clica no botão OK."
   }
  ],
  "sources": [
-  "2915019",
-  "258665",
-  "2057786",
-  "1851350",
-  "2645207",
-  "31490",
-  "51725",
-  "454068",
-  "808715",
-  "713226"
+  "1892798",
+  "327715",
+  "1838312",
+  "1797654",
+  "1158069",
+  "14080305",
+  "3824869",
+  "2549166",
+  "4496212"
  ]
 }

@@ -1,0 +1,380 @@
+{
+ "id": "en-w04-a13",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "star",
+     "translation": "estrela"
+    },
+    {
+     "term": "player",
+     "translation": "jogador"
+    },
+    {
+     "term": "excited",
+     "translation": "animado"
+    },
+    {
+     "term": "February",
+     "translation": "fevereiro"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "star",
+     "translation": "estrela"
+    },
+    {
+     "term": "player",
+     "translation": "jogador"
+    },
+    {
+     "term": "excited",
+     "translation": "animado"
+    },
+    {
+     "term": "February",
+     "translation": "fevereiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "horse",
+     "translation": "cavalo"
+    },
+    {
+     "term": "example",
+     "translation": "exemplo"
+    },
+    {
+     "term": "conversation",
+     "translation": "conversa"
+    },
+    {
+     "term": "basketball",
+     "translation": "basquete"
+    },
+    {
+     "term": "lonely",
+     "translation": "solitário"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "horse",
+     "translation": "cavalo"
+    },
+    {
+     "term": "example",
+     "translation": "exemplo"
+    },
+    {
+     "term": "conversation",
+     "translation": "conversa"
+    },
+    {
+     "term": "basketball",
+     "translation": "basquete"
+    },
+    {
+     "term": "lonely",
+     "translation": "solitário"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w04-a13-s1",
+   "explanation": "star = estrela",
+   "example": {
+    "text": "You're a star.",
+    "translation": "Você é uma estrela!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You're a star.",
+   "rate": 0.8,
+   "options": [
+    "Você é jogador de tênis.",
+    "Estou muito animado para dormir.",
+    "Você é uma estrela!"
+   ],
+   "answer": 2,
+   "why": [
+    "“Você é jogador de tênis.” se diz “You are a tennis player.”.",
+    "“Estou muito animado para dormir.” se diz “I'm too excited to sleep.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w04-a13-s2",
+   "explanation": "player = jogador",
+   "example": {
+    "text": "You are a tennis player.",
+    "translation": "Você é jogador de tênis."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você é jogador de tênis.”",
+   "tokens": [
+    "You",
+    "are",
+    "a",
+    "tennis",
+    "player"
+   ],
+   "answer": "You are a tennis player"
+  },
+  {
+   "id": "en-w04-a13-s3",
+   "explanation": "excited = animado",
+   "example": {
+    "text": "I'm too excited to sleep.",
+    "translation": "Estou muito animado para dormir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm too ___ to sleep. (Estou muito animado para dormir.)",
+   "answers": [
+    "excited"
+   ]
+  },
+  {
+   "id": "en-w04-a13-s4",
+   "explanation": "February = fevereiro",
+   "example": {
+    "text": "It's very cold here in February.",
+    "translation": "Faz muito frio aqui em fevereiro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's very cold here in February.",
+   "rate": 0.8,
+   "options": [
+    "Faz muito frio aqui em fevereiro.",
+    "Um cavalo é um animal.",
+    "Você poderia me dar um exemplo?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Um cavalo é um animal.” se diz “A horse is an animal.”.",
+    "“Você poderia me dar um exemplo?” se diz “Can you give me an example?”."
+   ]
+  },
+  {
+   "id": "en-w04-a13-s5",
+   "explanation": "horse = cavalo",
+   "example": {
+    "text": "A horse is an animal.",
+    "translation": "Um cavalo é um animal."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Um cavalo é um animal.”",
+   "tokens": [
+    "A",
+    "horse",
+    "is",
+    "an",
+    "animal"
+   ],
+   "answer": "A horse is an animal"
+  },
+  {
+   "id": "en-w04-a13-s6",
+   "explanation": "example = exemplo",
+   "example": {
+    "text": "Can you give me an example?",
+    "translation": "Você poderia me dar um exemplo?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Can you give me an ___? (Você poderia me dar um exemplo?)",
+   "answers": [
+    "example"
+   ]
+  },
+  {
+   "id": "en-w04-a13-s7",
+   "explanation": "conversation = conversa",
+   "example": {
+    "text": "We have a conversation.",
+    "translation": "Temos uma conversa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We have a conversation.",
+   "rate": 0.8,
+   "options": [
+    "Temos uma conversa.",
+    "Você joga basquete bem?",
+    "Sei que se sente sozinho."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você joga basquete bem?” se diz “Do you play basketball well?”.",
+    "“Sei que se sente sozinho.” se diz “I know you feel lonely.”."
+   ]
+  },
+  {
+   "id": "en-w04-a13-s8",
+   "explanation": "basketball = basquete",
+   "example": {
+    "text": "Do you play basketball well?",
+    "translation": "Você joga basquete bem?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você joga basquete bem?”",
+   "tokens": [
+    "Do",
+    "you",
+    "play",
+    "basketball",
+    "well"
+   ],
+   "answer": "Do you play basketball well"
+  },
+  {
+   "id": "en-w04-a13-s9",
+   "explanation": "lonely = solitário",
+   "example": {
+    "text": "I know you feel lonely.",
+    "translation": "Sei que se sente sozinho."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I know you feel ___. (Sei que se sente sozinho.)",
+   "answers": [
+    "lonely"
+   ]
+  },
+  {
+   "id": "en-w04-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "You're a star.",
+   "answers": [
+    "You're a star."
+   ],
+   "explanation": "Você é uma estrela!",
+   "lang": "en",
+   "example": {
+    "text": "You're a star.",
+    "translation": "Você é uma estrela!"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w04-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "You're a star.\nYou are a tennis player.\nI'm too excited to sleep.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w04-a13-v1",
+   "term": "star",
+   "translation": "estrela",
+   "example": "You're a star.",
+   "exampleTranslation": "Você é uma estrela!"
+  },
+  {
+   "id": "en-w04-a13-v2",
+   "term": "player",
+   "translation": "jogador",
+   "example": "You are a tennis player.",
+   "exampleTranslation": "Você é jogador de tênis."
+  },
+  {
+   "id": "en-w04-a13-v3",
+   "term": "excited",
+   "translation": "animado",
+   "example": "I'm too excited to sleep.",
+   "exampleTranslation": "Estou muito animado para dormir."
+  },
+  {
+   "id": "en-w04-a13-v4",
+   "term": "February",
+   "translation": "fevereiro",
+   "example": "It's very cold here in February.",
+   "exampleTranslation": "Faz muito frio aqui em fevereiro."
+  },
+  {
+   "id": "en-w04-a13-v5",
+   "term": "horse",
+   "translation": "cavalo",
+   "example": "A horse is an animal.",
+   "exampleTranslation": "Um cavalo é um animal."
+  },
+  {
+   "id": "en-w04-a13-v6",
+   "term": "example",
+   "translation": "exemplo",
+   "example": "Can you give me an example?",
+   "exampleTranslation": "Você poderia me dar um exemplo?"
+  },
+  {
+   "id": "en-w04-a13-v7",
+   "term": "conversation",
+   "translation": "conversa",
+   "example": "We have a conversation.",
+   "exampleTranslation": "Temos uma conversa."
+  },
+  {
+   "id": "en-w04-a13-v8",
+   "term": "basketball",
+   "translation": "basquete",
+   "example": "Do you play basketball well?",
+   "exampleTranslation": "Você joga basquete bem?"
+  },
+  {
+   "id": "en-w04-a13-v9",
+   "term": "lonely",
+   "translation": "solitário",
+   "example": "I know you feel lonely.",
+   "exampleTranslation": "Sei que se sente sozinho."
+  }
+ ],
+ "sources": [
+  "2218041",
+  "20127",
+  "2545268",
+  "280013",
+  "282388",
+  "490674",
+  "10700937",
+  "69204",
+  "2376546"
+ ]
+}

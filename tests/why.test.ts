@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { closest, explainError } from '../src/lib/why'
+import { closest, explainError, understood } from '../src/lib/why'
 import { LESSONS, exercisesOf, glossOf } from '../src/lib/content'
 
 describe('explaining a mistake', () => {
@@ -14,6 +14,14 @@ describe('explaining a mistake', () => {
     expect(explainError("i'm a teacher", "I'm a teacher.")).toEqual([])
     expect(explainError('xyz', "I'm a teacher.").length).toBeGreaterThan(0)
     expect(explainError('', 'Hallo')).toEqual(['Faltou responder.'])
+  })
+})
+
+describe('how much was understood', () => {
+  it('counts the words heard in order', () => {
+    expect(understood("I'm teacher", "I'm a teacher.")).toBe(2)
+    expect(understood('nada a ver', 'Hallo!')).toBe(0)
+    expect(understood('Hallo', 'Hallo!')).toBe(1)
   })
 })
 

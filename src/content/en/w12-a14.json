@@ -1,0 +1,380 @@
+{
+ "id": "en-w12-a14",
+ "weekId": "en-w12",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "hall",
+     "translation": "corredor"
+    },
+    {
+     "term": "shelf",
+     "translation": "prateleira"
+    },
+    {
+     "term": "drawer",
+     "translation": "gaveta"
+    },
+    {
+     "term": "closet",
+     "translation": "armário"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "hall",
+     "translation": "corredor"
+    },
+    {
+     "term": "shelf",
+     "translation": "prateleira"
+    },
+    {
+     "term": "drawer",
+     "translation": "gaveta"
+    },
+    {
+     "term": "closet",
+     "translation": "armário"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "curtain",
+     "translation": "cortina"
+    },
+    {
+     "term": "carpet",
+     "translation": "tapete"
+    },
+    {
+     "term": "pillow",
+     "translation": "travesseiro"
+    },
+    {
+     "term": "mattress",
+     "translation": "colchão"
+    },
+    {
+     "term": "sink",
+     "translation": "pia"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "curtain",
+     "translation": "cortina"
+    },
+    {
+     "term": "carpet",
+     "translation": "tapete"
+    },
+    {
+     "term": "pillow",
+     "translation": "travesseiro"
+    },
+    {
+     "term": "mattress",
+     "translation": "colchão"
+    },
+    {
+     "term": "sink",
+     "translation": "pia"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w12-a14-s1",
+   "explanation": "hall = corredor",
+   "example": {
+    "text": "Where is the city hall?",
+    "translation": "Onde fica a prefeitura?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Where is the city hall?",
+   "rate": 0.95,
+   "options": [
+    "Isto é daquela prateleira.",
+    "Onde fica a prefeitura?",
+    "A gaveta da mesa está aberta."
+   ],
+   "answer": 1,
+   "why": [
+    "“Isto é daquela prateleira.” se diz “This is from that shelf.”.",
+    "",
+    "“A gaveta da mesa está aberta.” se diz “The desk drawer is open.”."
+   ]
+  },
+  {
+   "id": "en-w12-a14-s2",
+   "explanation": "shelf = prateleira",
+   "example": {
+    "text": "This is from that shelf.",
+    "translation": "Isto é daquela prateleira."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isto é daquela prateleira.”",
+   "tokens": [
+    "This",
+    "is",
+    "from",
+    "that",
+    "shelf"
+   ],
+   "answer": "This is from that shelf"
+  },
+  {
+   "id": "en-w12-a14-s3",
+   "explanation": "drawer = gaveta",
+   "example": {
+    "text": "The desk drawer is open.",
+    "translation": "A gaveta da mesa está aberta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The desk ___ is open. (A gaveta da mesa está aberta.)",
+   "answers": [
+    "drawer"
+   ]
+  },
+  {
+   "id": "en-w12-a14-s4",
+   "explanation": "closet = armário",
+   "example": {
+    "text": "The clothes are in the closet.",
+    "translation": "As roupas estão no armário."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "The clothes are in the closet.",
+   "rate": 0.95,
+   "options": [
+    "Escondamo-nos atrás da cortina.",
+    "Queremos um tapete novo.",
+    "As roupas estão no armário."
+   ],
+   "answer": 2,
+   "why": [
+    "“Escondamo-nos atrás da cortina.” se diz “Let's hide behind the curtain.”.",
+    "“Queremos um tapete novo.” se diz “We want a new carpet.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w12-a14-s5",
+   "explanation": "curtain = cortina",
+   "example": {
+    "text": "Let's hide behind the curtain.",
+    "translation": "Escondamo-nos atrás da cortina."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Escondamo-nos atrás da cortina.”",
+   "tokens": [
+    "Let's",
+    "hide",
+    "behind",
+    "the",
+    "curtain"
+   ],
+   "answer": "Let's hide behind the curtain"
+  },
+  {
+   "id": "en-w12-a14-s6",
+   "explanation": "carpet = tapete",
+   "example": {
+    "text": "We want a new carpet.",
+    "translation": "Queremos um tapete novo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We want a new ___. (Queremos um tapete novo.)",
+   "answers": [
+    "carpet"
+   ]
+  },
+  {
+   "id": "en-w12-a14-s7",
+   "explanation": "pillow = travesseiro",
+   "example": {
+    "text": "My pillow is so soft!",
+    "translation": "Meu travesseiro é tão macio!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My pillow is so soft!",
+   "rate": 0.95,
+   "options": [
+    "Preciso de um colchão novo.",
+    "A pia é cor-de-rosa.",
+    "Meu travesseiro é tão macio!"
+   ],
+   "answer": 2,
+   "why": [
+    "“Preciso de um colchão novo.” se diz “I need a new mattress.”.",
+    "“A pia é cor-de-rosa.” se diz “The sink is pink.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w12-a14-s8",
+   "explanation": "mattress = colchão",
+   "example": {
+    "text": "I need a new mattress.",
+    "translation": "Preciso de um colchão novo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Preciso de um colchão novo.”",
+   "tokens": [
+    "I",
+    "need",
+    "a",
+    "new",
+    "mattress"
+   ],
+   "answer": "I need a new mattress"
+  },
+  {
+   "id": "en-w12-a14-s9",
+   "explanation": "sink = pia",
+   "example": {
+    "text": "The sink is pink.",
+    "translation": "A pia é cor-de-rosa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The ___ is pink. (A pia é cor-de-rosa.)",
+   "answers": [
+    "sink"
+   ]
+  },
+  {
+   "id": "en-w12-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Where is the city hall?",
+   "answers": [
+    "Where is the city hall?"
+   ],
+   "explanation": "Onde fica a prefeitura?",
+   "lang": "en",
+   "example": {
+    "text": "Where is the city hall?",
+    "translation": "Onde fica a prefeitura?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w12-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Where is the city hall?\nThis is from that shelf.\nThe desk drawer is open.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w12-a14-v1",
+   "term": "hall",
+   "translation": "corredor",
+   "example": "Where is the city hall?",
+   "exampleTranslation": "Onde fica a prefeitura?"
+  },
+  {
+   "id": "en-w12-a14-v2",
+   "term": "shelf",
+   "translation": "prateleira",
+   "example": "This is from that shelf.",
+   "exampleTranslation": "Isto é daquela prateleira."
+  },
+  {
+   "id": "en-w12-a14-v3",
+   "term": "drawer",
+   "translation": "gaveta",
+   "example": "The desk drawer is open.",
+   "exampleTranslation": "A gaveta da mesa está aberta."
+  },
+  {
+   "id": "en-w12-a14-v4",
+   "term": "closet",
+   "translation": "armário",
+   "example": "The clothes are in the closet.",
+   "exampleTranslation": "As roupas estão no armário."
+  },
+  {
+   "id": "en-w12-a14-v5",
+   "term": "curtain",
+   "translation": "cortina",
+   "example": "Let's hide behind the curtain.",
+   "exampleTranslation": "Escondamo-nos atrás da cortina."
+  },
+  {
+   "id": "en-w12-a14-v6",
+   "term": "carpet",
+   "translation": "tapete",
+   "example": "We want a new carpet.",
+   "exampleTranslation": "Queremos um tapete novo."
+  },
+  {
+   "id": "en-w12-a14-v7",
+   "term": "pillow",
+   "translation": "travesseiro",
+   "example": "My pillow is so soft!",
+   "exampleTranslation": "Meu travesseiro é tão macio!"
+  },
+  {
+   "id": "en-w12-a14-v8",
+   "term": "mattress",
+   "translation": "colchão",
+   "example": "I need a new mattress.",
+   "exampleTranslation": "Preciso de um colchão novo."
+  },
+  {
+   "id": "en-w12-a14-v9",
+   "term": "sink",
+   "translation": "pia",
+   "example": "The sink is pink.",
+   "exampleTranslation": "A pia é cor-de-rosa."
+  }
+ ],
+ "sources": [
+  "510565",
+  "3733664",
+  "20590",
+  "12173700",
+  "63829",
+  "269074",
+  "736846",
+  "6392873",
+  "11174631"
+ ]
+}

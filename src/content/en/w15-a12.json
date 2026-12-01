@@ -1,0 +1,378 @@
+{
+ "id": "en-w15-a12",
+ "weekId": "en-w15",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "crawl",
+     "translation": "engatinhar"
+    },
+    {
+     "term": "kneel",
+     "translation": "ajoelhar"
+    },
+    {
+     "term": "bow",
+     "translation": "curvar-se"
+    },
+    {
+     "term": "lean",
+     "translation": "apoiar-se"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "crawl",
+     "translation": "engatinhar"
+    },
+    {
+     "term": "kneel",
+     "translation": "ajoelhar"
+    },
+    {
+     "term": "bow",
+     "translation": "curvar-se"
+    },
+    {
+     "term": "lean",
+     "translation": "apoiar-se"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "shake",
+     "translation": "sacudir"
+    },
+    {
+     "term": "introduce",
+     "translation": "apresentar"
+    },
+    {
+     "term": "invite",
+     "translation": "convidar"
+    },
+    {
+     "term": "greet",
+     "translation": "cumprimentar"
+    },
+    {
+     "term": "forgive",
+     "translation": "perdoar"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "shake",
+     "translation": "sacudir"
+    },
+    {
+     "term": "introduce",
+     "translation": "apresentar"
+    },
+    {
+     "term": "invite",
+     "translation": "convidar"
+    },
+    {
+     "term": "greet",
+     "translation": "cumprimentar"
+    },
+    {
+     "term": "forgive",
+     "translation": "perdoar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w15-a12-s1",
+   "explanation": "crawl = engatinhar",
+   "example": {
+    "text": "She knows how to do the crawl.",
+    "translation": "Ela sabe nadar estilo crawl."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She knows how to do the crawl.",
+   "rate": 1.05,
+   "options": [
+    "Você se ajoelhará.",
+    "Isto é um arco.",
+    "Ela sabe nadar estilo crawl."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você se ajoelhará.” se diz “You will kneel.”.",
+    "“Isto é um arco.” se diz “This is a bow.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w15-a12-s2",
+   "explanation": "kneel = ajoelhar",
+   "example": {
+    "text": "You will kneel.",
+    "translation": "Você se ajoelhará."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você se ajoelhará.”",
+   "tokens": [
+    "You",
+    "will",
+    "kneel"
+   ],
+   "answer": "You will kneel"
+  },
+  {
+   "id": "en-w15-a12-s3",
+   "explanation": "bow = curvar-se",
+   "example": {
+    "text": "This is a bow.",
+    "translation": "Isto é um arco."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This is a ___. (Isto é um arco.)",
+   "answers": [
+    "bow"
+   ]
+  },
+  {
+   "id": "en-w15-a12-s4",
+   "explanation": "lean = apoiar-se",
+   "example": {
+    "text": "You can lean on me.",
+    "translation": "Você pode confiar em mim."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You can lean on me.",
+   "rate": 1.05,
+   "options": [
+    "Você pode confiar em mim.",
+    "Posso apertar a sua mão?",
+    "Me apresente pra ela, por favor."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Posso apertar a sua mão?” se diz “Can I shake your hand?”.",
+    "“Me apresente pra ela, por favor.” se diz “Please introduce me to her.”."
+   ]
+  },
+  {
+   "id": "en-w15-a12-s5",
+   "explanation": "shake = sacudir",
+   "example": {
+    "text": "Can I shake your hand?",
+    "translation": "Posso apertar a sua mão?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Posso apertar a sua mão?”",
+   "tokens": [
+    "Can",
+    "I",
+    "shake",
+    "your",
+    "hand"
+   ],
+   "answer": "Can I shake your hand"
+  },
+  {
+   "id": "en-w15-a12-s6",
+   "explanation": "introduce = apresentar",
+   "example": {
+    "text": "Please introduce me to her.",
+    "translation": "Me apresente pra ela, por favor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Please ___ me to her. (Me apresente pra ela, por favor.)",
+   "answers": [
+    "introduce"
+   ]
+  },
+  {
+   "id": "en-w15-a12-s7",
+   "explanation": "invite = convidar",
+   "example": {
+    "text": "You can invite other people.",
+    "translation": "Você pode convidar outras pessoas."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You can invite other people.",
+   "rate": 1.05,
+   "options": [
+    "Você pode convidar outras pessoas.",
+    "Ele veio me cumprimentar.‎",
+    "Ele vai, algum dia, me perdoar?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ele veio me cumprimentar.‎” se diz “He came to greet me.”.",
+    "“Ele vai, algum dia, me perdoar?” se diz “Will he ever forgive me?”."
+   ]
+  },
+  {
+   "id": "en-w15-a12-s8",
+   "explanation": "greet = cumprimentar",
+   "example": {
+    "text": "He came to greet me.",
+    "translation": "Ele veio me cumprimentar.‎"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele veio me cumprimentar.‎”",
+   "tokens": [
+    "He",
+    "came",
+    "to",
+    "greet",
+    "me"
+   ],
+   "answer": "He came to greet me"
+  },
+  {
+   "id": "en-w15-a12-s9",
+   "explanation": "forgive = perdoar",
+   "example": {
+    "text": "Will he ever forgive me?",
+    "translation": "Ele vai, algum dia, me perdoar?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Will he ever ___ me? (Ele vai, algum dia, me perdoar?)",
+   "answers": [
+    "forgive"
+   ]
+  },
+  {
+   "id": "en-w15-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "She knows how to do the crawl.",
+   "answers": [
+    "She knows how to do the crawl."
+   ],
+   "explanation": "Ela sabe nadar estilo crawl.",
+   "lang": "en",
+   "example": {
+    "text": "She knows how to do the crawl.",
+    "translation": "Ela sabe nadar estilo crawl."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w15-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "She knows how to do the crawl.\nYou will kneel.\nThis is a bow.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w15-a12-v1",
+   "term": "crawl",
+   "translation": "engatinhar",
+   "example": "She knows how to do the crawl.",
+   "exampleTranslation": "Ela sabe nadar estilo crawl."
+  },
+  {
+   "id": "en-w15-a12-v2",
+   "term": "kneel",
+   "translation": "ajoelhar",
+   "example": "You will kneel.",
+   "exampleTranslation": "Você se ajoelhará."
+  },
+  {
+   "id": "en-w15-a12-v3",
+   "term": "bow",
+   "translation": "curvar-se",
+   "example": "This is a bow.",
+   "exampleTranslation": "Isto é um arco."
+  },
+  {
+   "id": "en-w15-a12-v4",
+   "term": "lean",
+   "translation": "apoiar-se",
+   "example": "You can lean on me.",
+   "exampleTranslation": "Você pode confiar em mim."
+  },
+  {
+   "id": "en-w15-a12-v5",
+   "term": "shake",
+   "translation": "sacudir",
+   "example": "Can I shake your hand?",
+   "exampleTranslation": "Posso apertar a sua mão?"
+  },
+  {
+   "id": "en-w15-a12-v6",
+   "term": "introduce",
+   "translation": "apresentar",
+   "example": "Please introduce me to her.",
+   "exampleTranslation": "Me apresente pra ela, por favor."
+  },
+  {
+   "id": "en-w15-a12-v7",
+   "term": "invite",
+   "translation": "convidar",
+   "example": "You can invite other people.",
+   "exampleTranslation": "Você pode convidar outras pessoas."
+  },
+  {
+   "id": "en-w15-a12-v8",
+   "term": "greet",
+   "translation": "cumprimentar",
+   "example": "He came to greet me.",
+   "exampleTranslation": "Ele veio me cumprimentar.‎"
+  },
+  {
+   "id": "en-w15-a12-v9",
+   "term": "forgive",
+   "translation": "perdoar",
+   "example": "Will he ever forgive me?",
+   "exampleTranslation": "Ele vai, algum dia, me perdoar?"
+  }
+ ],
+ "sources": [
+  "310778",
+  "11540130",
+  "8280995",
+  "3331012",
+  "3327798",
+  "38860",
+  "1627315",
+  "5902098",
+  "2284301"
+ ]
+}

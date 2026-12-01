@@ -9,20 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "doch",
-     "translation": "sim, mas"
+     "term": "paar",
+     "translation": "(ein paar) alguns"
     },
     {
      "term": "anderen",
      "translation": "outros"
     },
     {
-     "term": "diesem",
-     "translation": "este (depois de in, mit)"
+     "term": "ganze",
+     "translation": "inteira"
     },
     {
-     "term": "Welt",
-     "translation": "mundo"
+     "term": "denken",
+     "translation": "pensar"
     }
    ]
   },
@@ -33,20 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "doch",
-     "translation": "sim, mas"
+     "term": "paar",
+     "translation": "(ein paar) alguns"
     },
     {
      "term": "anderen",
      "translation": "outros"
     },
     {
-     "term": "diesem",
-     "translation": "este (depois de in, mit)"
+     "term": "ganze",
+     "translation": "inteira"
     },
     {
-     "term": "Welt",
-     "translation": "mundo"
+     "term": "denken",
+     "translation": "pensar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,24 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "sage",
-     "translation": "(eu) digo"
-    },
-    {
-     "term": "braucht",
-     "translation": "(ele) precisa"
+     "term": "hinter",
+     "translation": "atrás"
     },
     {
      "term": "bringt",
      "translation": "(ele) traz"
     },
     {
-     "term": "verlassen",
-     "translation": "deixar, abandonar"
+     "term": "alten",
+     "translation": "velhos"
     },
     {
-     "term": "Doktor",
-     "translation": "doutor"
+     "term": "direkt",
+     "translation": "direto"
     }
    ]
   },
@@ -83,48 +79,98 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "sage",
-     "translation": "(eu) digo"
-    },
-    {
-     "term": "braucht",
-     "translation": "(ele) precisa"
+     "term": "hinter",
+     "translation": "atrás"
     },
     {
      "term": "bringt",
      "translation": "(ele) traz"
     },
     {
-     "term": "verlassen",
-     "translation": "deixar, abandonar"
+     "term": "alten",
+     "translation": "velhos"
     },
     {
-     "term": "Doktor",
-     "translation": "doutor"
+     "term": "direkt",
+     "translation": "direto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "böse",
+     "translation": "mau, bravo"
+    },
+    {
+     "term": "schönste",
+     "translation": "a mais bonita"
+    },
+    {
+     "term": "Wetter",
+     "translation": "tempo (clima)"
+    },
+    {
+     "term": "schlechter",
+     "translation": "pior"
+    },
+    {
+     "term": "liebsten",
+     "translation": "(am liebsten) de preferência"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "böse",
+     "translation": "mau, bravo"
+    },
+    {
+     "term": "schönste",
+     "translation": "a mais bonita"
+    },
+    {
+     "term": "Wetter",
+     "translation": "tempo (clima)"
+    },
+    {
+     "term": "schlechter",
+     "translation": "pior"
+    },
+    {
+     "term": "liebsten",
+     "translation": "(am liebsten) de preferência"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w10-a7-s1",
-   "explanation": "doch = sim, mas",
+   "explanation": "paar = (ein paar) alguns",
    "example": {
-    "text": "Wir sind doch Freunde, oder?",
-    "translation": "Nós somos amigos, não é?"
+    "text": "Tom ist ein paar Jahre älter als ich.",
+    "translation": "Tom é um pouco mais velho que eu."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Wir sind doch Freunde, oder?",
+   "text": "Tom ist ein paar Jahre älter als ich.",
    "rate": 0.95,
    "options": [
     "Ela mora em outra cidade.",
-    "Meu amigo mora nesta casa.",
-    "Nós somos amigos, não é?"
+    "Todos os sábados limpamos a casa inteira.",
+    "Tom é um pouco mais velho que eu."
    ],
    "answer": 2,
    "why": [
     "“Ela mora em outra cidade.” se diz “Sie lebt in einer anderen Stadt.”.",
-    "“Meu amigo mora nesta casa.” se diz “Mein Freund wohnt in diesem Haus.”.",
+    "“Todos os sábados limpamos a casa inteira.” se diz “Wir putzen jeden Samstag das ganze Haus.”.",
     ""
    ]
   },
@@ -150,143 +196,187 @@
   },
   {
    "id": "de-w10-a7-s3",
-   "explanation": "diesem = este (depois de in, mit)",
+   "explanation": "ganze = inteira",
    "example": {
-    "text": "Mein Freund wohnt in diesem Haus.",
-    "translation": "Meu amigo mora nesta casa."
+    "text": "Wir putzen jeden Samstag das ganze Haus.",
+    "translation": "Todos os sábados limpamos a casa inteira."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Mein Freund wohnt in ___ Haus. (Meu amigo mora nesta casa.)",
+   "prompt": "Wir putzen jeden Samstag das ___ Haus. (Todos os sábados limpamos a casa inteira.)",
    "answers": [
-    "diesem"
+    "ganze"
    ]
   },
   {
    "id": "de-w10-a7-s4",
-   "explanation": "Welt = mundo",
+   "explanation": "denken = pensar",
    "example": {
-    "text": "Bin ich in dieser Welt allein?",
-    "translation": "Eu estou sozinho neste mundo?"
+    "text": "Anders kann ich nicht denken.",
+    "translation": "Não consigo pensar de outra maneira."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Bin ich in dieser Welt allein?",
+   "text": "Anders kann ich nicht denken.",
    "rate": 0.95,
    "options": [
-    "Você ouve o que eu digo?",
-    "Vocês não precisam esperar.",
-    "Eu estou sozinho neste mundo?"
+    "Estou atrás de você.",
+    "Minha mulher vai me matar.",
+    "Não consigo pensar de outra maneira."
    ],
    "answer": 2,
    "why": [
-    "“Você ouve o que eu digo?” se diz “Hörst du, was ich sage?”.",
-    "“Vocês não precisam esperar.” se diz “Ihr braucht nicht zu warten.”.",
+    "“Estou atrás de você.” se diz “Ich bin hinter dir.”.",
+    "“Minha mulher vai me matar.” se diz “Meine Frau bringt mich noch um.”.",
     ""
    ]
   },
   {
    "id": "de-w10-a7-s5",
-   "explanation": "sage = (eu) digo",
+   "explanation": "hinter = atrás",
    "example": {
-    "text": "Hörst du, was ich sage?",
-    "translation": "Você ouve o que eu digo?"
+    "text": "Ich bin hinter dir.",
+    "translation": "Estou atrás de você."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você ouve o que eu digo?”",
+   "prompt": "Monte: “Estou atrás de você.”",
    "tokens": [
-    "Hörst",
-    "du",
-    "was",
-    "ich",
-    "sage"
+    "Ich",
+    "bin",
+    "hinter",
+    "dir"
    ],
-   "answer": "Hörst du was ich sage"
+   "answer": "Ich bin hinter dir"
   },
   {
    "id": "de-w10-a7-s6",
-   "explanation": "braucht = (ele) precisa",
-   "example": {
-    "text": "Ihr braucht nicht zu warten.",
-    "translation": "Vocês não precisam esperar."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ihr ___ nicht zu warten. (Vocês não precisam esperar.)",
-   "answers": [
-    "braucht"
-   ]
-  },
-  {
-   "id": "de-w10-a7-s7",
    "explanation": "bringt = (ele) traz",
    "example": {
     "text": "Meine Frau bringt mich noch um.",
     "translation": "Minha mulher vai me matar."
    },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Meine Frau ___ mich noch um. (Minha mulher vai me matar.)",
+   "answers": [
+    "bringt"
+   ]
+  },
+  {
+   "id": "de-w10-a7-s7",
+   "explanation": "alten = velhos",
+   "example": {
+    "text": "Ich wohne in einem alten Haus.",
+    "translation": "Eu moro em uma casa velha."
+   },
    "type": "listen",
    "skill": "listening",
-   "text": "Meine Frau bringt mich noch um.",
+   "text": "Ich wohne in einem alten Haus.",
    "rate": 0.95,
    "options": [
-    "Minha mulher vai me matar.",
-    "O Tom deixou sua esposa.",
-    "Olá, doutora!"
+    "Eu moro em uma casa velha.",
+    "Minha casa fica de frente para a praia.",
+    "Ele está muito zangado com você."
    ],
    "answer": 0,
    "why": [
     "",
-    "“O Tom deixou sua esposa.” se diz “Tom hat seine Frau verlassen.”.",
-    "“Olá, doutora!” se diz “Hallo, Frau Doktor!”."
+    "“Minha casa fica de frente para a praia.” se diz “Mein Haus liegt direkt am Meer.”.",
+    "“Ele está muito zangado com você.” se diz “Er ist dir sehr böse.”."
    ]
   },
   {
    "id": "de-w10-a7-s8",
-   "explanation": "verlassen = deixar, abandonar",
+   "explanation": "direkt = direto",
    "example": {
-    "text": "Tom hat seine Frau verlassen.",
-    "translation": "O Tom deixou sua esposa."
+    "text": "Mein Haus liegt direkt am Meer.",
+    "translation": "Minha casa fica de frente para a praia."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O Tom deixou sua esposa.”",
+   "prompt": "Monte: “Minha casa fica de frente para a praia.”",
    "tokens": [
-    "Tom",
-    "hat",
-    "seine",
-    "Frau",
-    "verlassen"
+    "Mein",
+    "Haus",
+    "liegt",
+    "direkt",
+    "am",
+    "Meer"
    ],
-   "answer": "Tom hat seine Frau verlassen"
+   "answer": "Mein Haus liegt direkt am Meer"
   },
   {
    "id": "de-w10-a7-s9",
-   "explanation": "Doktor = doutor",
+   "explanation": "böse = mau, bravo",
    "example": {
-    "text": "Hallo, Frau Doktor!",
-    "translation": "Olá, doutora!"
+    "text": "Er ist dir sehr böse.",
+    "translation": "Ele está muito zangado com você."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Hallo, Frau ___! (Olá, doutora!)",
+   "prompt": "Er ist dir sehr ___. (Ele está muito zangado com você.)",
    "answers": [
-    "Doktor"
+    "böse"
    ]
   },
   {
    "id": "de-w10-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Wir sind doch Freunde, oder?",
+   "text": "Tom ist ein paar Jahre älter als ich.",
    "answers": [
-    "Wir sind doch Freunde, oder?"
+    "Tom ist ein paar Jahre älter als ich."
    ],
-   "explanation": "Nós somos amigos, não é?",
+   "explanation": "Tom é um pouco mais velho que eu.",
    "lang": "de",
    "example": {
-    "text": "Wir sind doch Freunde, oder?",
-    "translation": "Nós somos amigos, não é?"
+    "text": "Tom ist ein paar Jahre älter als ich.",
+    "translation": "Tom é um pouco mais velho que eu."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Drei Städte",
+   "sentences": [
+    {
+     "text": "Berlin ist größer als Bonn, aber Bonn ist billiger.",
+     "translation": "Berlim é maior que Bonn, mas Bonn é mais barata."
+    },
+    {
+     "text": "Wien ist die schönste Stadt, die ich kenne.",
+     "translation": "Viena é a cidade mais bonita que conheço."
+    },
+    {
+     "text": "In Berlin ist das Wetter schlechter als in Wien.",
+     "translation": "Em Berlim o clima é pior que em Viena."
+    },
+    {
+     "text": "Am liebsten wohne ich in Wien.",
+     "translation": "O que mais gosto é de morar em Viena."
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual cidade é mais barata que Berlim?",
+   "options": [
+    "Bonn",
+    "Viena",
+    "Nenhuma"
+   ],
+   "answer": 0,
+   "explanation": "Bonn.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Berlin ist größer als Bonn, aber Bonn ist billiger.",
+    "translation": "Berlim é maior que Bonn, mas Bonn é mais barata."
    }
   }
  ],
@@ -295,7 +385,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Wir sind doch Freunde, oder?\nSie lebt in einer anderen Stadt.\nMein Freund wohnt in diesem Haus.",
+  "model": "Tom ist ein paar Jahre älter als ich.\nSie lebt in einer anderen Stadt.\nWir putzen jeden Samstag das ganze Haus.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -305,10 +395,10 @@
  "vocabulary": [
   {
    "id": "de-w10-a7-v1",
-   "term": "doch",
-   "translation": "sim, mas",
-   "example": "Wir sind doch Freunde, oder?",
-   "exampleTranslation": "Nós somos amigos, não é?"
+   "term": "paar",
+   "translation": "(ein paar) alguns",
+   "example": "Tom ist ein paar Jahre älter als ich.",
+   "exampleTranslation": "Tom é um pouco mais velho que eu."
   },
   {
    "id": "de-w10-a7-v2",
@@ -319,63 +409,91 @@
   },
   {
    "id": "de-w10-a7-v3",
-   "term": "diesem",
-   "translation": "este (depois de in, mit)",
-   "example": "Mein Freund wohnt in diesem Haus.",
-   "exampleTranslation": "Meu amigo mora nesta casa."
+   "term": "ganze",
+   "translation": "inteira",
+   "example": "Wir putzen jeden Samstag das ganze Haus.",
+   "exampleTranslation": "Todos os sábados limpamos a casa inteira."
   },
   {
    "id": "de-w10-a7-v4",
-   "term": "Welt",
-   "translation": "mundo",
-   "example": "Bin ich in dieser Welt allein?",
-   "exampleTranslation": "Eu estou sozinho neste mundo?"
+   "term": "denken",
+   "translation": "pensar",
+   "example": "Anders kann ich nicht denken.",
+   "exampleTranslation": "Não consigo pensar de outra maneira."
   },
   {
    "id": "de-w10-a7-v5",
-   "term": "sage",
-   "translation": "(eu) digo",
-   "example": "Hörst du, was ich sage?",
-   "exampleTranslation": "Você ouve o que eu digo?"
+   "term": "hinter",
+   "translation": "atrás",
+   "example": "Ich bin hinter dir.",
+   "exampleTranslation": "Estou atrás de você."
   },
   {
    "id": "de-w10-a7-v6",
-   "term": "braucht",
-   "translation": "(ele) precisa",
-   "example": "Ihr braucht nicht zu warten.",
-   "exampleTranslation": "Vocês não precisam esperar."
-  },
-  {
-   "id": "de-w10-a7-v7",
    "term": "bringt",
    "translation": "(ele) traz",
    "example": "Meine Frau bringt mich noch um.",
    "exampleTranslation": "Minha mulher vai me matar."
   },
   {
+   "id": "de-w10-a7-v7",
+   "term": "alten",
+   "translation": "velhos",
+   "example": "Ich wohne in einem alten Haus.",
+   "exampleTranslation": "Eu moro em uma casa velha."
+  },
+  {
    "id": "de-w10-a7-v8",
-   "term": "verlassen",
-   "translation": "deixar, abandonar",
-   "example": "Tom hat seine Frau verlassen.",
-   "exampleTranslation": "O Tom deixou sua esposa."
+   "term": "direkt",
+   "translation": "direto",
+   "example": "Mein Haus liegt direkt am Meer.",
+   "exampleTranslation": "Minha casa fica de frente para a praia."
   },
   {
    "id": "de-w10-a7-v9",
-   "term": "Doktor",
-   "translation": "doutor",
-   "example": "Hallo, Frau Doktor!",
-   "exampleTranslation": "Olá, doutora!"
+   "term": "böse",
+   "translation": "mau, bravo",
+   "example": "Er ist dir sehr böse.",
+   "exampleTranslation": "Ele está muito zangado com você."
+  },
+  {
+   "id": "de-w10-a7-x1",
+   "term": "schönste",
+   "translation": "a mais bonita",
+   "example": "Wien ist die schönste Stadt, die ich kenne.",
+   "exampleTranslation": "Viena é a cidade mais bonita que conheço."
+  },
+  {
+   "id": "de-w10-a7-x2",
+   "term": "Wetter",
+   "translation": "tempo (clima)",
+   "example": "In Berlin ist das Wetter schlechter als in Wien.",
+   "exampleTranslation": "Em Berlim o clima é pior que em Viena."
+  },
+  {
+   "id": "de-w10-a7-x3",
+   "term": "schlechter",
+   "translation": "pior",
+   "example": "In Berlin ist das Wetter schlechter als in Wien.",
+   "exampleTranslation": "Em Berlim o clima é pior que em Viena."
+  },
+  {
+   "id": "de-w10-a7-x4",
+   "term": "liebsten",
+   "translation": "(am liebsten) de preferência",
+   "example": "Am liebsten wohne ich in Wien.",
+   "exampleTranslation": "O que mais gosto é de morar em Viena."
   }
  ],
  "sources": [
-  "8918363",
+  "7552643",
   "6314215",
-  "1333159",
-  "13813471",
-  "2515633",
-  "6373370",
+  "683132",
+  "1774736",
+  "3670395",
   "1699388",
-  "5698119",
-  "9940887"
+  "1719374",
+  "7668658",
+  "2696750"
  ]
 }

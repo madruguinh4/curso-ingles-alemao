@@ -1,0 +1,369 @@
+{
+ "id": "de-w12-a13",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "bestellen",
+     "translation": "pedir, encomendar"
+    },
+    {
+     "term": "absagen",
+     "translation": "cancelar (compromisso)"
+    },
+    {
+     "term": "verschieben",
+     "translation": "adiar"
+    },
+    {
+     "term": "verpassen",
+     "translation": "perder (trem, chance)"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bestellen",
+     "translation": "pedir, encomendar"
+    },
+    {
+     "term": "absagen",
+     "translation": "cancelar (compromisso)"
+    },
+    {
+     "term": "verschieben",
+     "translation": "adiar"
+    },
+    {
+     "term": "verpassen",
+     "translation": "perder (trem, chance)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "aussteigen",
+     "translation": "descer (do ônibus)"
+    },
+    {
+     "term": "einsteigen",
+     "translation": "subir (no ônibus)"
+    },
+    {
+     "term": "abholen",
+     "translation": "buscar (alguém)"
+    },
+    {
+     "term": "zurückkommen",
+     "translation": "voltar"
+    },
+    {
+     "term": "springen",
+     "translation": "pular"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "aussteigen",
+     "translation": "descer (do ônibus)"
+    },
+    {
+     "term": "einsteigen",
+     "translation": "subir (no ônibus)"
+    },
+    {
+     "term": "abholen",
+     "translation": "buscar (alguém)"
+    },
+    {
+     "term": "zurückkommen",
+     "translation": "voltar"
+    },
+    {
+     "term": "springen",
+     "translation": "pular"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w12-a13-s1",
+   "explanation": "bestellen = pedir, encomendar",
+   "example": {
+    "text": "Ich möchte einen Kaffee bestellen.",
+    "translation": "Quero pedir um café."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich möchte einen Kaffee bestellen.",
+   "rate": 0.95,
+   "options": [
+    "Infelizmente tenho que cancelar o compromisso.",
+    "Podemos adiar o compromisso?",
+    "Quero pedir um café."
+   ],
+   "answer": 2,
+   "why": [
+    "“Infelizmente tenho que cancelar o compromisso.” se diz “Ich muss den Termin leider absagen.”.",
+    "“Podemos adiar o compromisso?” se diz “Können wir den Termin verschieben?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w12-a13-s2",
+   "explanation": "absagen = cancelar (compromisso)",
+   "example": {
+    "text": "Ich muss den Termin leider absagen.",
+    "translation": "Infelizmente tenho que cancelar o compromisso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Infelizmente tenho que cancelar o compromisso.”",
+   "tokens": [
+    "Ich",
+    "muss",
+    "den",
+    "Termin",
+    "leider",
+    "absagen"
+   ],
+   "answer": "Ich muss den Termin leider absagen"
+  },
+  {
+   "id": "de-w12-a13-s3",
+   "explanation": "verschieben = adiar",
+   "example": {
+    "text": "Können wir den Termin verschieben?",
+    "translation": "Podemos adiar o compromisso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Können wir den Termin ___? (Podemos adiar o compromisso?)",
+   "answers": [
+    "verschieben"
+   ]
+  },
+  {
+   "id": "de-w12-a13-s4",
+   "explanation": "verpassen = perder (trem, chance)",
+   "example": {
+    "text": "Du wirst den Zug verpassen!",
+    "translation": "Você vai perder o trem!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du wirst den Zug verpassen!",
+   "rate": 0.95,
+   "options": [
+    "Temos que descer aqui.",
+    "Subam rápido, por favor!",
+    "Você vai perder o trem!"
+   ],
+   "answer": 2,
+   "why": [
+    "“Temos que descer aqui.” se diz “Wir müssen hier aussteigen.”.",
+    "“Subam rápido, por favor!” se diz “Bitte schnell einsteigen!”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w12-a13-s5",
+   "explanation": "aussteigen = descer (do ônibus)",
+   "example": {
+    "text": "Wir müssen hier aussteigen.",
+    "translation": "Temos que descer aqui."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Temos que descer aqui.”",
+   "tokens": [
+    "Wir",
+    "müssen",
+    "hier",
+    "aussteigen"
+   ],
+   "answer": "Wir müssen hier aussteigen"
+  },
+  {
+   "id": "de-w12-a13-s6",
+   "explanation": "einsteigen = subir (no ônibus)",
+   "example": {
+    "text": "Bitte schnell einsteigen!",
+    "translation": "Subam rápido, por favor!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Bitte schnell ___! (Subam rápido, por favor!)",
+   "answers": [
+    "einsteigen"
+   ]
+  },
+  {
+   "id": "de-w12-a13-s7",
+   "explanation": "abholen = buscar (alguém)",
+   "example": {
+    "text": "Kannst du mich heute abholen?",
+    "translation": "Você pode me buscar hoje?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Kannst du mich heute abholen?",
+   "rate": 0.95,
+   "options": [
+    "Você pode me buscar hoje?",
+    "Quando você pode voltar?",
+    "O cavalo consegue pular alto."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Quando você pode voltar?” se diz “Wann kannst du zurückkommen?”.",
+    "“O cavalo consegue pular alto.” se diz “Das Pferd kann hoch springen.”."
+   ]
+  },
+  {
+   "id": "de-w12-a13-s8",
+   "explanation": "zurückkommen = voltar",
+   "example": {
+    "text": "Wann kannst du zurückkommen?",
+    "translation": "Quando você pode voltar?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quando você pode voltar?”",
+   "tokens": [
+    "Wann",
+    "kannst",
+    "du",
+    "zurückkommen"
+   ],
+   "answer": "Wann kannst du zurückkommen"
+  },
+  {
+   "id": "de-w12-a13-s9",
+   "explanation": "springen = pular",
+   "example": {
+    "text": "Das Pferd kann hoch springen.",
+    "translation": "O cavalo consegue pular alto."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Pferd kann hoch ___. (O cavalo consegue pular alto.)",
+   "answers": [
+    "springen"
+   ]
+  },
+  {
+   "id": "de-w12-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich möchte einen Kaffee bestellen.",
+   "answers": [
+    "Ich möchte einen Kaffee bestellen."
+   ],
+   "explanation": "Quero pedir um café.",
+   "lang": "de",
+   "example": {
+    "text": "Ich möchte einen Kaffee bestellen.",
+    "translation": "Quero pedir um café."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w12-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich möchte einen Kaffee bestellen.\nIch muss den Termin leider absagen.\nKönnen wir den Termin verschieben?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w12-a13-v1",
+   "term": "bestellen",
+   "translation": "pedir, encomendar",
+   "example": "Ich möchte einen Kaffee bestellen.",
+   "exampleTranslation": "Quero pedir um café."
+  },
+  {
+   "id": "de-w12-a13-v2",
+   "term": "absagen",
+   "translation": "cancelar (compromisso)",
+   "example": "Ich muss den Termin leider absagen.",
+   "exampleTranslation": "Infelizmente tenho que cancelar o compromisso."
+  },
+  {
+   "id": "de-w12-a13-v3",
+   "term": "verschieben",
+   "translation": "adiar",
+   "example": "Können wir den Termin verschieben?",
+   "exampleTranslation": "Podemos adiar o compromisso?"
+  },
+  {
+   "id": "de-w12-a13-v4",
+   "term": "verpassen",
+   "translation": "perder (trem, chance)",
+   "example": "Du wirst den Zug verpassen!",
+   "exampleTranslation": "Você vai perder o trem!"
+  },
+  {
+   "id": "de-w12-a13-v5",
+   "term": "aussteigen",
+   "translation": "descer (do ônibus)",
+   "example": "Wir müssen hier aussteigen.",
+   "exampleTranslation": "Temos que descer aqui."
+  },
+  {
+   "id": "de-w12-a13-v6",
+   "term": "einsteigen",
+   "translation": "subir (no ônibus)",
+   "example": "Bitte schnell einsteigen!",
+   "exampleTranslation": "Subam rápido, por favor!"
+  },
+  {
+   "id": "de-w12-a13-v7",
+   "term": "abholen",
+   "translation": "buscar (alguém)",
+   "example": "Kannst du mich heute abholen?",
+   "exampleTranslation": "Você pode me buscar hoje?"
+  },
+  {
+   "id": "de-w12-a13-v8",
+   "term": "zurückkommen",
+   "translation": "voltar",
+   "example": "Wann kannst du zurückkommen?",
+   "exampleTranslation": "Quando você pode voltar?"
+  },
+  {
+   "id": "de-w12-a13-v9",
+   "term": "springen",
+   "translation": "pular",
+   "example": "Das Pferd kann hoch springen.",
+   "exampleTranslation": "O cavalo consegue pular alto."
+  }
+ ],
+ "sources": []
+}

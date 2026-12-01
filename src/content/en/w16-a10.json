@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "herself",
-     "translation": "ela mesma"
+     "term": "defeat",
+     "translation": "derrota"
     },
     {
-     "term": "upset",
-     "translation": "chateado"
+     "term": "religion",
+     "translation": "religião"
     },
     {
-     "term": "request",
-     "translation": "pedido"
+     "term": "prayer",
+     "translation": "oração"
     },
     {
-     "term": "deep",
-     "translation": "fundo"
-    },
-    {
-     "term": "couple",
-     "translation": "casal"
+     "term": "pray",
+     "translation": "rezar"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "herself",
-     "translation": "ela mesma"
+     "term": "defeat",
+     "translation": "derrota"
     },
     {
-     "term": "upset",
-     "translation": "chateado"
+     "term": "religion",
+     "translation": "religião"
     },
     {
-     "term": "request",
-     "translation": "pedido"
+     "term": "prayer",
+     "translation": "oração"
     },
     {
-     "term": "deep",
-     "translation": "fundo"
-    },
-    {
-     "term": "couple",
-     "translation": "casal"
+     "term": "pray",
+     "translation": "rezar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "envelope",
-     "translation": "envelope"
+     "term": "soul",
+     "translation": "alma"
     },
     {
-     "term": "blanket",
-     "translation": "cobertor"
+     "term": "spirit",
+     "translation": "espírito"
     },
     {
-     "term": "alarm",
-     "translation": "alarme"
+     "term": "heaven",
+     "translation": "céu"
     },
     {
-     "term": "Mix",
-     "translation": "misturar"
+     "term": "hell",
+     "translation": "inferno"
     },
     {
-     "term": "meaning",
-     "translation": "significado"
+     "term": "angel",
+     "translation": "anjo"
     }
    ]
   },
@@ -91,232 +83,209 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "envelope",
-     "translation": "envelope"
+     "term": "soul",
+     "translation": "alma"
     },
     {
-     "term": "blanket",
-     "translation": "cobertor"
+     "term": "spirit",
+     "translation": "espírito"
     },
     {
-     "term": "alarm",
-     "translation": "alarme"
+     "term": "heaven",
+     "translation": "céu"
     },
     {
-     "term": "Mix",
-     "translation": "misturar"
+     "term": "hell",
+     "translation": "inferno"
     },
     {
-     "term": "meaning",
-     "translation": "significado"
+     "term": "angel",
+     "translation": "anjo"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w16-a10-s1",
-   "explanation": "herself = ela mesma",
+   "explanation": "defeat = derrota",
    "example": {
-    "text": "She hurt herself this morning.",
-    "translation": "Ela se machucou esta manhã."
+    "text": "I'm going to defeat you.",
+    "translation": "Eu vou derrotar você."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "She hurt herself this morning.",
+   "text": "I'm going to defeat you.",
    "rate": 1.05,
    "options": [
-    "Ele está nervoso por causa disso.",
-    "Tenho um pedido.",
-    "Ela se machucou esta manhã."
+    "Eu não acredito em religião.",
+    "É um pouco tarde para rezar.",
+    "Eu vou derrotar você."
    ],
    "answer": 2,
    "why": [
-    "“Ele está nervoso por causa disso.” se diz “He's very upset by this.”.",
-    "“Tenho um pedido.” se diz “I have a request.”.",
+    "“Eu não acredito em religião.” se diz “I don't believe in religion.”.",
+    "“É um pouco tarde para rezar.” se diz “It's a little late for prayer.”.",
     ""
    ]
   },
   {
    "id": "en-w16-a10-s2",
-   "explanation": "upset = chateado",
+   "explanation": "religion = religião",
    "example": {
-    "text": "He's very upset by this.",
-    "translation": "Ele está nervoso por causa disso."
+    "text": "I don't believe in religion.",
+    "translation": "Eu não acredito em religião."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Ele está nervoso por causa disso.”",
+   "prompt": "Monte: “Eu não acredito em religião.”",
    "tokens": [
-    "He's",
-    "very",
-    "upset",
-    "by",
-    "this"
+    "I",
+    "don't",
+    "believe",
+    "in",
+    "religion"
    ],
-   "answer": "He's very upset by this"
+   "answer": "I don't believe in religion"
   },
   {
    "id": "en-w16-a10-s3",
-   "explanation": "request = pedido",
+   "explanation": "prayer = oração",
    "example": {
-    "text": "I have a request.",
-    "translation": "Tenho um pedido."
+    "text": "It's a little late for prayer.",
+    "translation": "É um pouco tarde para rezar."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I have a ___. (Tenho um pedido.)",
+   "prompt": "It's a little late for ___. (É um pouco tarde para rezar.)",
    "answers": [
-    "request"
+    "prayer"
    ]
   },
   {
    "id": "en-w16-a10-s4",
-   "explanation": "deep = fundo",
+   "explanation": "pray = rezar",
    "example": {
-    "text": "How deep is this well?",
-    "translation": "Quão profundo é este poço?"
+    "text": "I pray for your success.",
+    "translation": "Rezo pelo seu sucesso."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "How deep is this well?",
+   "text": "I pray for your success.",
    "rate": 1.05,
    "options": [
-    "Quão profundo é este poço?",
-    "A gente era um casal perfeito.",
-    "Você precisa de um envelope?"
+    "Rezo pelo seu sucesso.",
+    "Ninguém tem alma.",
+    "Tenho o espírito livre."
    ],
    "answer": 0,
    "why": [
     "",
-    "“A gente era um casal perfeito.” se diz “We were a perfect couple.”.",
-    "“Você precisa de um envelope?” se diz “Do you need an envelope?”."
+    "“Ninguém tem alma.” se diz “No one has a soul.”.",
+    "“Tenho o espírito livre.” se diz “I have a free spirit.”."
    ]
   },
   {
    "id": "en-w16-a10-s5",
-   "explanation": "couple = casal",
+   "explanation": "soul = alma",
    "example": {
-    "text": "We were a perfect couple.",
-    "translation": "A gente era um casal perfeito."
+    "text": "No one has a soul.",
+    "translation": "Ninguém tem alma."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “A gente era um casal perfeito.”",
+   "prompt": "Monte: “Ninguém tem alma.”",
    "tokens": [
-    "We",
-    "were",
+    "No",
+    "one",
+    "has",
     "a",
-    "perfect",
-    "couple"
+    "soul"
    ],
-   "answer": "We were a perfect couple"
+   "answer": "No one has a soul"
   },
   {
    "id": "en-w16-a10-s6",
-   "explanation": "envelope = envelope",
+   "explanation": "spirit = espírito",
    "example": {
-    "text": "Do you need an envelope?",
-    "translation": "Você precisa de um envelope?"
+    "text": "I have a free spirit.",
+    "translation": "Tenho o espírito livre."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Do you need an ___? (Você precisa de um envelope?)",
+   "prompt": "I have a free ___. (Tenho o espírito livre.)",
    "answers": [
-    "envelope"
+    "spirit"
    ]
   },
   {
    "id": "en-w16-a10-s7",
-   "explanation": "blanket = cobertor",
+   "explanation": "heaven = céu",
    "example": {
-    "text": "They have only one blanket.",
-    "translation": "Eles só têm um cobertor."
+    "text": "How can I get to heaven?",
+    "translation": "Como posso ir ao céu?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "They have only one blanket.",
+   "text": "How can I get to heaven?",
    "rate": 1.05,
    "options": [
-    "Eles só têm um cobertor.",
-    "Este carro tem um alarme.",
-    "Misture dois ovos e uma xícara de açúcar."
+    "Como posso ir ao céu?",
+    "O que diabo é isso?",
+    "Você canta como um anjo."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Este carro tem um alarme.” se diz “This car has an alarm.”.",
-    "“Misture dois ovos e uma xícara de açúcar.” se diz “Mix three eggs and a cup of sugar.”."
+    "“O que diabo é isso?” se diz “What the hell is this?”.",
+    "“Você canta como um anjo.” se diz “You sing like an angel.”."
    ]
   },
   {
    "id": "en-w16-a10-s8",
-   "explanation": "alarm = alarme",
+   "explanation": "hell = inferno",
    "example": {
-    "text": "This car has an alarm.",
-    "translation": "Este carro tem um alarme."
+    "text": "What the hell is this?",
+    "translation": "O que diabo é isso?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Este carro tem um alarme.”",
+   "prompt": "Monte: “O que diabo é isso?”",
    "tokens": [
-    "This",
-    "car",
-    "has",
-    "an",
-    "alarm"
+    "What",
+    "the",
+    "hell",
+    "is",
+    "this"
    ],
-   "answer": "This car has an alarm"
+   "answer": "What the hell is this"
   },
   {
    "id": "en-w16-a10-s9",
-   "explanation": "Mix = misturar",
+   "explanation": "angel = anjo",
    "example": {
-    "text": "Mix three eggs and a cup of sugar.",
-    "translation": "Misture dois ovos e uma xícara de açúcar."
+    "text": "You sing like an angel.",
+    "translation": "Você canta como um anjo."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "___ three eggs and a cup of sugar. (Misture dois ovos e uma xícara de açúcar.)",
+   "prompt": "You sing like an ___. (Você canta como um anjo.)",
    "answers": [
-    "Mix"
-   ]
-  },
-  {
-   "id": "en-w16-a10-s10",
-   "explanation": "meaning = significado",
-   "example": {
-    "text": "Every dream has meaning.",
-    "translation": "Todo sonho tem um sentido."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Every dream has meaning.",
-   "rate": 1.05,
-   "options": [
-    "Ela se machucou esta manhã.",
-    "Todo sonho tem um sentido.",
-    "Ele está nervoso por causa disso."
-   ],
-   "answer": 1,
-   "why": [
-    "“Ela se machucou esta manhã.” se diz “She hurt herself this morning.”.",
-    "",
-    "“Ele está nervoso por causa disso.” se diz “He's very upset by this.”."
+    "angel"
    ]
   },
   {
    "id": "en-w16-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "She hurt herself this morning.",
+   "text": "I'm going to defeat you.",
    "answers": [
-    "She hurt herself this morning."
+    "I'm going to defeat you."
    ],
-   "explanation": "Ela se machucou esta manhã.",
+   "explanation": "Eu vou derrotar você.",
    "lang": "en",
    "example": {
-    "text": "She hurt herself this morning.",
-    "translation": "Ela se machucou esta manhã."
+    "text": "I'm going to defeat you.",
+    "translation": "Eu vou derrotar você."
    }
   }
  ],
@@ -325,7 +294,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "She hurt herself this morning.\nHe's very upset by this.\nI have a request.",
+  "model": "I'm going to defeat you.\nI don't believe in religion.\nIt's a little late for prayer.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +304,77 @@
  "vocabulary": [
   {
    "id": "en-w16-a10-v1",
-   "term": "herself",
-   "translation": "ela mesma",
-   "example": "She hurt herself this morning.",
-   "exampleTranslation": "Ela se machucou esta manhã."
+   "term": "defeat",
+   "translation": "derrota",
+   "example": "I'm going to defeat you.",
+   "exampleTranslation": "Eu vou derrotar você."
   },
   {
    "id": "en-w16-a10-v2",
-   "term": "upset",
-   "translation": "chateado",
-   "example": "He's very upset by this.",
-   "exampleTranslation": "Ele está nervoso por causa disso."
+   "term": "religion",
+   "translation": "religião",
+   "example": "I don't believe in religion.",
+   "exampleTranslation": "Eu não acredito em religião."
   },
   {
    "id": "en-w16-a10-v3",
-   "term": "request",
-   "translation": "pedido",
-   "example": "I have a request.",
-   "exampleTranslation": "Tenho um pedido."
+   "term": "prayer",
+   "translation": "oração",
+   "example": "It's a little late for prayer.",
+   "exampleTranslation": "É um pouco tarde para rezar."
   },
   {
    "id": "en-w16-a10-v4",
-   "term": "deep",
-   "translation": "fundo",
-   "example": "How deep is this well?",
-   "exampleTranslation": "Quão profundo é este poço?"
+   "term": "pray",
+   "translation": "rezar",
+   "example": "I pray for your success.",
+   "exampleTranslation": "Rezo pelo seu sucesso."
   },
   {
    "id": "en-w16-a10-v5",
-   "term": "couple",
-   "translation": "casal",
-   "example": "We were a perfect couple.",
-   "exampleTranslation": "A gente era um casal perfeito."
+   "term": "soul",
+   "translation": "alma",
+   "example": "No one has a soul.",
+   "exampleTranslation": "Ninguém tem alma."
   },
   {
    "id": "en-w16-a10-v6",
-   "term": "envelope",
-   "translation": "envelope",
-   "example": "Do you need an envelope?",
-   "exampleTranslation": "Você precisa de um envelope?"
+   "term": "spirit",
+   "translation": "espírito",
+   "example": "I have a free spirit.",
+   "exampleTranslation": "Tenho o espírito livre."
   },
   {
    "id": "en-w16-a10-v7",
-   "term": "blanket",
-   "translation": "cobertor",
-   "example": "They have only one blanket.",
-   "exampleTranslation": "Eles só têm um cobertor."
+   "term": "heaven",
+   "translation": "céu",
+   "example": "How can I get to heaven?",
+   "exampleTranslation": "Como posso ir ao céu?"
   },
   {
    "id": "en-w16-a10-v8",
-   "term": "alarm",
-   "translation": "alarme",
-   "example": "This car has an alarm.",
-   "exampleTranslation": "Este carro tem um alarme."
+   "term": "hell",
+   "translation": "inferno",
+   "example": "What the hell is this?",
+   "exampleTranslation": "O que diabo é isso?"
   },
   {
    "id": "en-w16-a10-v9",
-   "term": "Mix",
-   "translation": "misturar",
-   "example": "Mix three eggs and a cup of sugar.",
-   "exampleTranslation": "Misture dois ovos e uma xícara de açúcar."
-  },
-  {
-   "id": "en-w16-a10-v10",
-   "term": "meaning",
-   "translation": "significado",
-   "example": "Every dream has meaning.",
-   "exampleTranslation": "Todo sonho tem um sentido."
+   "term": "angel",
+   "translation": "anjo",
+   "example": "You sing like an angel.",
+   "exampleTranslation": "Você canta como um anjo."
   }
  ],
  "sources": [
-  "7383154",
-  "1370209",
-  "2358799",
-  "3818573",
-  "2511831",
-  "1037336",
-  "1572804",
-  "3826832",
-  "325209",
-  "5237052"
+  "5186981",
+  "266309",
+  "1120375",
+  "559685",
+  "6003998",
+  "4621886",
+  "38602",
+  "380257",
+  "2954783"
  ]
 }

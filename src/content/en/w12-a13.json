@@ -1,0 +1,380 @@
+{
+ "id": "en-w12-a13",
+ "weekId": "en-w12",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "taste",
+     "translation": "gosto"
+    },
+    {
+     "term": "soda",
+     "translation": "refrigerante"
+    },
+    {
+     "term": "roof",
+     "translation": "telhado"
+    },
+    {
+     "term": "ceiling",
+     "translation": "teto"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "taste",
+     "translation": "gosto"
+    },
+    {
+     "term": "soda",
+     "translation": "refrigerante"
+    },
+    {
+     "term": "roof",
+     "translation": "telhado"
+    },
+    {
+     "term": "ceiling",
+     "translation": "teto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "stairs",
+     "translation": "escada"
+    },
+    {
+     "term": "yard",
+     "translation": "quintal"
+    },
+    {
+     "term": "balcony",
+     "translation": "varanda"
+    },
+    {
+     "term": "basement",
+     "translation": "porão"
+    },
+    {
+     "term": "attic",
+     "translation": "sótão"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "stairs",
+     "translation": "escada"
+    },
+    {
+     "term": "yard",
+     "translation": "quintal"
+    },
+    {
+     "term": "balcony",
+     "translation": "varanda"
+    },
+    {
+     "term": "basement",
+     "translation": "porão"
+    },
+    {
+     "term": "attic",
+     "translation": "sótão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w12-a13-s1",
+   "explanation": "taste = gosto",
+   "example": {
+    "text": "It's a question of taste.",
+    "translation": "É uma questão de gosto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's a question of taste.",
+   "rate": 0.95,
+   "options": [
+    "É uma questão de gosto.",
+    "Quer um refrigerante?",
+    "O telhado está pegando fogo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Quer um refrigerante?” se diz “Do you want a soda?”.",
+    "“O telhado está pegando fogo.” se diz “The roof is on fire.”."
+   ]
+  },
+  {
+   "id": "en-w12-a13-s2",
+   "explanation": "soda = refrigerante",
+   "example": {
+    "text": "Do you want a soda?",
+    "translation": "Quer um refrigerante?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quer um refrigerante?”",
+   "tokens": [
+    "Do",
+    "you",
+    "want",
+    "a",
+    "soda"
+   ],
+   "answer": "Do you want a soda"
+  },
+  {
+   "id": "en-w12-a13-s3",
+   "explanation": "roof = telhado",
+   "example": {
+    "text": "The roof is on fire.",
+    "translation": "O telhado está pegando fogo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The ___ is on fire. (O telhado está pegando fogo.)",
+   "answers": [
+    "roof"
+   ]
+  },
+  {
+   "id": "en-w12-a13-s4",
+   "explanation": "ceiling = teto",
+   "example": {
+    "text": "Can you reach the ceiling?",
+    "translation": "Você alcança o teto?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Can you reach the ceiling?",
+   "rate": 0.95,
+   "options": [
+    "Eles subiram as escadas.",
+    "Você alcança o teto?",
+    "Não no meu quintal."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eles subiram as escadas.” se diz “They went up the stairs.”.",
+    "",
+    "“Não no meu quintal.” se diz “Not in my back yard.”."
+   ]
+  },
+  {
+   "id": "en-w12-a13-s5",
+   "explanation": "stairs = escada",
+   "example": {
+    "text": "They went up the stairs.",
+    "translation": "Eles subiram as escadas."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles subiram as escadas.”",
+   "tokens": [
+    "They",
+    "went",
+    "up",
+    "the",
+    "stairs"
+   ],
+   "answer": "They went up the stairs"
+  },
+  {
+   "id": "en-w12-a13-s6",
+   "explanation": "yard = quintal",
+   "example": {
+    "text": "Not in my back yard.",
+    "translation": "Não no meu quintal."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Not in my back ___. (Não no meu quintal.)",
+   "answers": [
+    "yard"
+   ]
+  },
+  {
+   "id": "en-w12-a13-s7",
+   "explanation": "balcony = varanda",
+   "example": {
+    "text": "I'm on the balcony.",
+    "translation": "Estou no balcão."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm on the balcony.",
+   "rate": 0.95,
+   "options": [
+    "Estava no porão.",
+    "Estou no balcão.",
+    "Estou no sótão."
+   ],
+   "answer": 1,
+   "why": [
+    "“Estava no porão.” se diz “It was in the basement.”.",
+    "",
+    "“Estou no sótão.” se diz “I'm in the attic.”."
+   ]
+  },
+  {
+   "id": "en-w12-a13-s8",
+   "explanation": "basement = porão",
+   "example": {
+    "text": "It was in the basement.",
+    "translation": "Estava no porão."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estava no porão.”",
+   "tokens": [
+    "It",
+    "was",
+    "in",
+    "the",
+    "basement"
+   ],
+   "answer": "It was in the basement"
+  },
+  {
+   "id": "en-w12-a13-s9",
+   "explanation": "attic = sótão",
+   "example": {
+    "text": "I'm in the attic.",
+    "translation": "Estou no sótão."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm in the ___. (Estou no sótão.)",
+   "answers": [
+    "attic"
+   ]
+  },
+  {
+   "id": "en-w12-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "It's a question of taste.",
+   "answers": [
+    "It's a question of taste."
+   ],
+   "explanation": "É uma questão de gosto.",
+   "lang": "en",
+   "example": {
+    "text": "It's a question of taste.",
+    "translation": "É uma questão de gosto."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w12-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "It's a question of taste.\nDo you want a soda?\nThe roof is on fire.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w12-a13-v1",
+   "term": "taste",
+   "translation": "gosto",
+   "example": "It's a question of taste.",
+   "exampleTranslation": "É uma questão de gosto."
+  },
+  {
+   "id": "en-w12-a13-v2",
+   "term": "soda",
+   "translation": "refrigerante",
+   "example": "Do you want a soda?",
+   "exampleTranslation": "Quer um refrigerante?"
+  },
+  {
+   "id": "en-w12-a13-v3",
+   "term": "roof",
+   "translation": "telhado",
+   "example": "The roof is on fire.",
+   "exampleTranslation": "O telhado está pegando fogo."
+  },
+  {
+   "id": "en-w12-a13-v4",
+   "term": "ceiling",
+   "translation": "teto",
+   "example": "Can you reach the ceiling?",
+   "exampleTranslation": "Você alcança o teto?"
+  },
+  {
+   "id": "en-w12-a13-v5",
+   "term": "stairs",
+   "translation": "escada",
+   "example": "They went up the stairs.",
+   "exampleTranslation": "Eles subiram as escadas."
+  },
+  {
+   "id": "en-w12-a13-v6",
+   "term": "yard",
+   "translation": "quintal",
+   "example": "Not in my back yard.",
+   "exampleTranslation": "Não no meu quintal."
+  },
+  {
+   "id": "en-w12-a13-v7",
+   "term": "balcony",
+   "translation": "varanda",
+   "example": "I'm on the balcony.",
+   "exampleTranslation": "Estou no balcão."
+  },
+  {
+   "id": "en-w12-a13-v8",
+   "term": "basement",
+   "translation": "porão",
+   "example": "It was in the basement.",
+   "exampleTranslation": "Estava no porão."
+  },
+  {
+   "id": "en-w12-a13-v9",
+   "term": "attic",
+   "translation": "sótão",
+   "example": "I'm in the attic.",
+   "exampleTranslation": "Estou no sótão."
+  }
+ ],
+ "sources": [
+  "575650",
+  "3382710",
+  "6670001",
+  "278785",
+  "1507268",
+  "8089606",
+  "33902",
+  "4494502",
+  "1891005"
+ ]
+}

@@ -9,16 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "vorbei",
-     "translation": "terminado"
+     "term": "der Computer",
+     "translation": "computador"
     },
     {
-     "term": "Endlich",
-     "translation": "finalmente"
+     "term": "Bilder",
+     "translation": "imagens"
     },
     {
-     "term": "fällt",
-     "translation": "(ele) cai"
+     "term": "Thema",
+     "translation": "tema"
+    },
+    {
+     "term": "Minister",
+     "translation": "ministro"
     }
    ]
   },
@@ -29,16 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "vorbei",
-     "translation": "terminado"
+     "term": "der Computer",
+     "translation": "computador"
     },
     {
-     "term": "Endlich",
-     "translation": "finalmente"
+     "term": "Bilder",
+     "translation": "imagens"
     },
     {
-     "term": "fällt",
-     "translation": "(ele) cai"
+     "term": "Thema",
+     "translation": "tema"
+    },
+    {
+     "term": "Minister",
+     "translation": "ministro"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,16 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "Thema",
-     "translation": "tema"
+     "term": "Fabrik",
+     "translation": "fábrica"
     },
     {
-     "term": "Seele",
-     "translation": "alma"
+     "term": "gemütlich",
+     "translation": "aconchegante"
     },
     {
-     "term": "entschieden",
-     "translation": "decidido"
+     "term": "letztes",
+     "translation": "passado, último"
+    },
+    {
+     "term": "dahin",
+     "translation": "(bis dahin) até lá"
     }
    ]
   },
@@ -67,144 +79,239 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Thema",
-     "translation": "tema"
+     "term": "Fabrik",
+     "translation": "fábrica"
     },
     {
-     "term": "Seele",
-     "translation": "alma"
+     "term": "gemütlich",
+     "translation": "aconchegante"
     },
     {
-     "term": "entschieden",
-     "translation": "decidido"
+     "term": "letztes",
+     "translation": "passado, último"
+    },
+    {
+     "term": "dahin",
+     "translation": "(bis dahin) até lá"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w17-a7-s1",
-   "explanation": "vorbei = terminado",
+   "explanation": "Computer = computador",
    "example": {
-    "text": "Lassen Sie mich vorbei!",
-    "translation": "Deixem-me passar!"
+    "text": "Der Computer ist kaputt.",
+    "translation": "O computador está quebrado."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Lassen Sie mich vorbei!",
+   "text": "Der Computer ist kaputt.",
    "rate": 1.05,
    "options": [
-    "Deixem-me passar!",
-    "Finalmente falamos.",
-    "O Natal cai num domingo este ano."
+    "O computador está quebrado.",
+    "Este livro tem muitas imagens.",
+    "Não vou falar com eles sobre esse assunto."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Finalmente falamos.” se diz “Endlich haben wir gesprochen.”.",
-    "“O Natal cai num domingo este ano.” se diz “Dieses Jahr fällt Weihnachten auf einen Sonntag.”."
+    "“Este livro tem muitas imagens.” se diz “Dieses Buch hat viele Bilder.”.",
+    "“Não vou falar com eles sobre esse assunto.” se diz “Ich spreche mit ihnen nicht über dieses Thema.”."
    ]
   },
   {
    "id": "de-w17-a7-s2",
-   "explanation": "Endlich = finalmente",
+   "explanation": "Bilder = imagens",
    "example": {
-    "text": "Endlich haben wir gesprochen.",
-    "translation": "Finalmente falamos."
+    "text": "Dieses Buch hat viele Bilder.",
+    "translation": "Este livro tem muitas imagens."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Finalmente falamos.”",
+   "prompt": "Monte: “Este livro tem muitas imagens.”",
    "tokens": [
-    "Endlich",
-    "haben",
-    "wir",
-    "gesprochen"
+    "Dieses",
+    "Buch",
+    "hat",
+    "viele",
+    "Bilder"
    ],
-   "answer": "Endlich haben wir gesprochen"
+   "answer": "Dieses Buch hat viele Bilder"
   },
   {
    "id": "de-w17-a7-s3",
-   "explanation": "fällt = (ele) cai",
-   "example": {
-    "text": "Dieses Jahr fällt Weihnachten auf einen Sonntag.",
-    "translation": "O Natal cai num domingo este ano."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Dieses Jahr ___ Weihnachten auf einen Sonntag. (O Natal cai num domingo este ano.)",
-   "answers": [
-    "fällt"
-   ]
-  },
-  {
-   "id": "de-w17-a7-s4",
    "explanation": "Thema = tema",
    "example": {
     "text": "Ich spreche mit ihnen nicht über dieses Thema.",
     "translation": "Não vou falar com eles sobre esse assunto."
    },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich spreche mit ihnen nicht über dieses ___. (Não vou falar com eles sobre esse assunto.)",
+   "answers": [
+    "Thema"
+   ]
+  },
+  {
+   "id": "de-w17-a7-s4",
+   "explanation": "Minister = ministro",
+   "example": {
+    "text": "Tom wurde Minister.",
+    "translation": "Tom se tornou ministro."
+   },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich spreche mit ihnen nicht über dieses Thema.",
+   "text": "Tom wurde Minister.",
    "rate": 1.05,
    "options": [
-    "Não vou falar com eles sobre esse assunto.",
-    "Ele vendeu sua alma.",
-    "O que foi decidido?"
+    "Tom se tornou ministro.",
+    "Tom trabalha em uma grande fábrica.",
+    "Esta cama é muito confortável."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Ele vendeu sua alma.” se diz “Er hat seine Seele verkauft.”.",
-    "“O que foi decidido?” se diz “Was wurde entschieden?”."
+    "“Tom trabalha em uma grande fábrica.” se diz “Tom arbeitet in einer großen Fabrik.”.",
+    "“Esta cama é muito confortável.” se diz “Dieses Bett ist sehr gemütlich.”."
    ]
   },
   {
    "id": "de-w17-a7-s5",
-   "explanation": "Seele = alma",
+   "explanation": "Fabrik = fábrica",
    "example": {
-    "text": "Er hat seine Seele verkauft.",
-    "translation": "Ele vendeu sua alma."
+    "text": "Tom arbeitet in einer großen Fabrik.",
+    "translation": "Tom trabalha em uma grande fábrica."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Ele vendeu sua alma.”",
+   "prompt": "Monte: “Tom trabalha em uma grande fábrica.”",
    "tokens": [
-    "Er",
-    "hat",
-    "seine",
-    "Seele",
-    "verkauft"
+    "Tom",
+    "arbeitet",
+    "in",
+    "einer",
+    "großen",
+    "Fabrik"
    ],
-   "answer": "Er hat seine Seele verkauft"
+   "answer": "Tom arbeitet in einer großen Fabrik"
   },
   {
    "id": "de-w17-a7-s6",
-   "explanation": "entschieden = decidido",
+   "explanation": "gemütlich = aconchegante",
    "example": {
-    "text": "Was wurde entschieden?",
-    "translation": "O que foi decidido?"
+    "text": "Dieses Bett ist sehr gemütlich.",
+    "translation": "Esta cama é muito confortável."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Was wurde ___? (O que foi decidido?)",
+   "prompt": "Dieses Bett ist sehr ___. (Esta cama é muito confortável.)",
    "answers": [
-    "entschieden"
+    "gemütlich"
    ]
   },
   {
    "id": "de-w17-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Lassen Sie mich vorbei!",
+   "text": "Der Computer ist kaputt.",
    "answers": [
-    "Lassen Sie mich vorbei!"
+    "Der Computer ist kaputt."
    ],
-   "explanation": "Deixem-me passar!",
+   "explanation": "O computador está quebrado.",
    "lang": "de",
    "example": {
-    "text": "Lassen Sie mich vorbei!",
-    "translation": "Deixem-me passar!"
+    "text": "Der Computer ist kaputt.",
+    "translation": "O computador está quebrado."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Die Brücke",
+   "sentences": [
+    {
+     "text": "Die alte Brücke wurde 1890 gebaut.",
+     "translation": "Em 1890 foi construída a ponte antiga."
+    },
+    {
+     "text": "Letztes Jahr wurde sie geschlossen, weil sie kaputt war.",
+     "translation": "No ano passado foi fechada porque estava quebrada."
+    },
+    {
+     "text": "Jetzt wird sie repariert und im Mai wird sie wieder geöffnet.",
+     "translation": "Agora está sendo consertada e em maio será reaberta."
+    },
+    {
+     "text": "Bis dahin muss man mit dem Boot fahren.",
+     "translation": "Até lá é preciso ir de barco."
+    }
+   ]
+  },
+  {
+   "id": "de-w17-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Por que a ponte foi fechada?",
+   "options": [
+    "Era velha",
+    "Faltava dinheiro",
+    "Estava quebrada"
+   ],
+   "answer": 2,
+   "explanation": "Estava quebrada.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Letztes Jahr wurde sie geschlossen, weil sie kaputt war.",
+    "translation": "No ano passado foi fechada porque estava quebrada."
+   }
+  },
+  {
+   "id": "de-w17-a7-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Wo ist dein Fahrrad?",
+    "translation": "Onde está sua bicicleta?"
+   },
+   "options": [
+    {
+     "text": "Es wurde gestern gestohlen.",
+     "translation": "Foi roubada ontem.",
+     "ok": true,
+     "reply": {
+      "text": "Das ist schade!",
+      "translation": "Que pena!"
+     }
+    },
+    {
+     "text": "Es wird gerade repariert.",
+     "translation": "Está sendo consertada.",
+     "ok": true,
+     "reply": {
+      "text": "Wann ist es fertig?",
+      "translation": "Quando fica pronta?"
+     }
+    },
+    {
+     "text": "Es hat gestohlen.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "A bicicleta não roubou nada, ela foi roubada: Es wurde gestohlen."
+    }
+   ],
+   "example": {
+    "text": "Es wurde gestern gestohlen.",
+    "translation": "Foi roubada ontem."
    }
   }
  ],
@@ -213,7 +320,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Lassen Sie mich vorbei!\nEndlich haben wir gesprochen.\nDieses Jahr fällt Weihnachten auf einen Sonntag.",
+  "model": "Der Computer ist kaputt.\nDieses Buch hat viele Bilder.\nIch spreche mit ihnen nicht über dieses Thema.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -223,53 +330,66 @@
  "vocabulary": [
   {
    "id": "de-w17-a7-v1",
-   "term": "vorbei",
-   "translation": "terminado",
-   "example": "Lassen Sie mich vorbei!",
-   "exampleTranslation": "Deixem-me passar!"
+   "term": "der Computer",
+   "translation": "computador",
+   "example": "Der Computer ist kaputt.",
+   "exampleTranslation": "O computador está quebrado."
   },
   {
    "id": "de-w17-a7-v2",
-   "term": "Endlich",
-   "translation": "finalmente",
-   "example": "Endlich haben wir gesprochen.",
-   "exampleTranslation": "Finalmente falamos."
+   "term": "Bilder",
+   "translation": "imagens",
+   "example": "Dieses Buch hat viele Bilder.",
+   "exampleTranslation": "Este livro tem muitas imagens."
   },
   {
    "id": "de-w17-a7-v3",
-   "term": "fällt",
-   "translation": "(ele) cai",
-   "example": "Dieses Jahr fällt Weihnachten auf einen Sonntag.",
-   "exampleTranslation": "O Natal cai num domingo este ano."
-  },
-  {
-   "id": "de-w17-a7-v4",
    "term": "Thema",
    "translation": "tema",
    "example": "Ich spreche mit ihnen nicht über dieses Thema.",
    "exampleTranslation": "Não vou falar com eles sobre esse assunto."
   },
   {
+   "id": "de-w17-a7-v4",
+   "term": "Minister",
+   "translation": "ministro",
+   "example": "Tom wurde Minister.",
+   "exampleTranslation": "Tom se tornou ministro."
+  },
+  {
    "id": "de-w17-a7-v5",
-   "term": "Seele",
-   "translation": "alma",
-   "example": "Er hat seine Seele verkauft.",
-   "exampleTranslation": "Ele vendeu sua alma."
+   "term": "Fabrik",
+   "translation": "fábrica",
+   "example": "Tom arbeitet in einer großen Fabrik.",
+   "exampleTranslation": "Tom trabalha em uma grande fábrica."
   },
   {
    "id": "de-w17-a7-v6",
-   "term": "entschieden",
-   "translation": "decidido",
-   "example": "Was wurde entschieden?",
-   "exampleTranslation": "O que foi decidido?"
+   "term": "gemütlich",
+   "translation": "aconchegante",
+   "example": "Dieses Bett ist sehr gemütlich.",
+   "exampleTranslation": "Esta cama é muito confortável."
+  },
+  {
+   "id": "de-w17-a7-x1",
+   "term": "letztes",
+   "translation": "passado, último",
+   "example": "Letztes Jahr wurde sie geschlossen, weil sie kaputt war.",
+   "exampleTranslation": "No ano passado foi fechada porque estava quebrada."
+  },
+  {
+   "id": "de-w17-a7-x2",
+   "term": "dahin",
+   "translation": "(bis dahin) até lá",
+   "example": "Bis dahin muss man mit dem Boot fahren.",
+   "exampleTranslation": "Até lá é preciso ir de barco."
   }
  ],
  "sources": [
-  "383848",
-  "9941868",
-  "963158",
+  "1176559",
   "4627607",
-  "2888070",
-  "13440920"
+  "6471578",
+  "5309573",
+  "4905205"
  ]
 }

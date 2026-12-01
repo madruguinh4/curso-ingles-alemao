@@ -1,0 +1,428 @@
+{
+ "id": "de-w13-a10",
+ "weekId": "de-w13",
+ "language": "de",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "praktisch",
+     "translation": "prático"
+    },
+    {
+     "term": "fremd",
+     "translation": "estranho, de fora"
+    },
+    {
+     "term": "öffentlich",
+     "translation": "público"
+    },
+    {
+     "term": "drinnen",
+     "translation": "dentro"
+    },
+    {
+     "term": "oben",
+     "translation": "em cima"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "praktisch",
+     "translation": "prático"
+    },
+    {
+     "term": "fremd",
+     "translation": "estranho, de fora"
+    },
+    {
+     "term": "öffentlich",
+     "translation": "público"
+    },
+    {
+     "term": "drinnen",
+     "translation": "dentro"
+    },
+    {
+     "term": "oben",
+     "translation": "em cima"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "unten",
+     "translation": "embaixo"
+    },
+    {
+     "term": "hinten",
+     "translation": "atrás"
+    },
+    {
+     "term": "nirgends",
+     "translation": "em lugar nenhum"
+    },
+    {
+     "term": "irgendwo",
+     "translation": "em algum lugar"
+    },
+    {
+     "term": "recht",
+     "translation": "razão, certo"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "unten",
+     "translation": "embaixo"
+    },
+    {
+     "term": "hinten",
+     "translation": "atrás"
+    },
+    {
+     "term": "nirgends",
+     "translation": "em lugar nenhum"
+    },
+    {
+     "term": "irgendwo",
+     "translation": "em algum lugar"
+    },
+    {
+     "term": "recht",
+     "translation": "razão, certo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w13-a10-s1",
+   "explanation": "praktisch = prático",
+   "example": {
+    "text": "Die Tasche ist sehr praktisch.",
+    "translation": "A bolsa é muito prática."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Tasche ist sehr praktisch.",
+   "rate": 0.95,
+   "options": [
+    "Não sou daqui.",
+    "A bolsa é muito prática.",
+    "O parque é público."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não sou daqui.” se diz “Ich bin hier fremd.”.",
+    "",
+    "“O parque é público.” se diz “Der Park ist öffentlich.”."
+   ]
+  },
+  {
+   "id": "de-w13-a10-s2",
+   "explanation": "fremd = estranho, de fora",
+   "example": {
+    "text": "Ich bin hier fremd.",
+    "translation": "Não sou daqui."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não sou daqui.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "hier",
+    "fremd"
+   ],
+   "answer": "Ich bin hier fremd"
+  },
+  {
+   "id": "de-w13-a10-s3",
+   "explanation": "öffentlich = público",
+   "example": {
+    "text": "Der Park ist öffentlich.",
+    "translation": "O parque é público."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Park ist ___. (O parque é público.)",
+   "answers": [
+    "öffentlich"
+   ]
+  },
+  {
+   "id": "de-w13-a10-s4",
+   "explanation": "drinnen = dentro",
+   "example": {
+    "text": "Drinnen ist es warm.",
+    "translation": "Dentro está quente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Drinnen ist es warm.",
+   "rate": 0.95,
+   "options": [
+    "Meu quarto fica em cima.",
+    "Dentro está quente.",
+    "A cozinha fica embaixo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Meu quarto fica em cima.” se diz “Mein Zimmer ist oben.”.",
+    "",
+    "“A cozinha fica embaixo.” se diz “Die Küche ist unten.”."
+   ]
+  },
+  {
+   "id": "de-w13-a10-s5",
+   "explanation": "oben = em cima",
+   "example": {
+    "text": "Mein Zimmer ist oben.",
+    "translation": "Meu quarto fica em cima."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu quarto fica em cima.”",
+   "tokens": [
+    "Mein",
+    "Zimmer",
+    "ist",
+    "oben"
+   ],
+   "answer": "Mein Zimmer ist oben"
+  },
+  {
+   "id": "de-w13-a10-s6",
+   "explanation": "unten = embaixo",
+   "example": {
+    "text": "Die Küche ist unten.",
+    "translation": "A cozinha fica embaixo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Küche ist ___. (A cozinha fica embaixo.)",
+   "answers": [
+    "unten"
+   ]
+  },
+  {
+   "id": "de-w13-a10-s7",
+   "explanation": "hinten = atrás",
+   "example": {
+    "text": "Die Kinder sitzen hinten.",
+    "translation": "As crianças estão sentadas atrás."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Kinder sitzen hinten.",
+   "rate": 0.95,
+   "options": [
+    "Não acho minha chave em lugar nenhum.",
+    "As crianças estão sentadas atrás.",
+    "A chave tem que estar em algum lugar."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não acho minha chave em lugar nenhum.” se diz “Ich finde meinen Schlüssel nirgends.”.",
+    "",
+    "“A chave tem que estar em algum lugar.” se diz “Der Schlüssel muss irgendwo sein.”."
+   ]
+  },
+  {
+   "id": "de-w13-a10-s8",
+   "explanation": "nirgends = em lugar nenhum",
+   "example": {
+    "text": "Ich finde meinen Schlüssel nirgends.",
+    "translation": "Não acho minha chave em lugar nenhum."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não acho minha chave em lugar nenhum.”",
+   "tokens": [
+    "Ich",
+    "finde",
+    "meinen",
+    "Schlüssel",
+    "nirgends"
+   ],
+   "answer": "Ich finde meinen Schlüssel nirgends"
+  },
+  {
+   "id": "de-w13-a10-s9",
+   "explanation": "irgendwo = em algum lugar",
+   "example": {
+    "text": "Der Schlüssel muss irgendwo sein.",
+    "translation": "A chave tem que estar em algum lugar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Schlüssel muss ___ sein. (A chave tem que estar em algum lugar.)",
+   "answers": [
+    "irgendwo"
+   ]
+  },
+  {
+   "id": "de-w13-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Die Tasche ist sehr praktisch.",
+   "answers": [
+    "Die Tasche ist sehr praktisch."
+   ],
+   "explanation": "A bolsa é muito prática.",
+   "lang": "de",
+   "example": {
+    "text": "Die Tasche ist sehr praktisch.",
+    "translation": "A bolsa é muito prática."
+   }
+  },
+  {
+   "id": "de-w13-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Ich fühle mich schlecht.",
+    "translation": "Estou me sentindo mal."
+   },
+   "options": [
+    {
+     "text": "Du solltest zum Arzt gehen.",
+     "translation": "Você deveria ir ao médico.",
+     "ok": true,
+     "reply": {
+      "text": "Du hast recht.",
+      "translation": "Você tem razão."
+     }
+    },
+    {
+     "text": "Nimm eine Tablette und schlaf!",
+     "translation": "Tome um comprimido e durma!",
+     "ok": true,
+     "reply": {
+      "text": "Danke, das mache ich.",
+      "translation": "Obrigada, vou fazer isso."
+     }
+    },
+    {
+     "text": "Ich freue mich!",
+     "translation": "Que alegria!",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "Ela disse que está mal; Ich freue mich quer dizer \"fico feliz\"."
+    }
+   ],
+   "example": {
+    "text": "Du solltest zum Arzt gehen.",
+    "translation": "Você deveria ir ao médico."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w13-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Die Tasche ist sehr praktisch.\nIch bin hier fremd.\nDer Park ist öffentlich.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w13-a10-v1",
+   "term": "praktisch",
+   "translation": "prático",
+   "example": "Die Tasche ist sehr praktisch.",
+   "exampleTranslation": "A bolsa é muito prática."
+  },
+  {
+   "id": "de-w13-a10-v2",
+   "term": "fremd",
+   "translation": "estranho, de fora",
+   "example": "Ich bin hier fremd.",
+   "exampleTranslation": "Não sou daqui."
+  },
+  {
+   "id": "de-w13-a10-v3",
+   "term": "öffentlich",
+   "translation": "público",
+   "example": "Der Park ist öffentlich.",
+   "exampleTranslation": "O parque é público."
+  },
+  {
+   "id": "de-w13-a10-v4",
+   "term": "drinnen",
+   "translation": "dentro",
+   "example": "Drinnen ist es warm.",
+   "exampleTranslation": "Dentro está quente."
+  },
+  {
+   "id": "de-w13-a10-v5",
+   "term": "oben",
+   "translation": "em cima",
+   "example": "Mein Zimmer ist oben.",
+   "exampleTranslation": "Meu quarto fica em cima."
+  },
+  {
+   "id": "de-w13-a10-v6",
+   "term": "unten",
+   "translation": "embaixo",
+   "example": "Die Küche ist unten.",
+   "exampleTranslation": "A cozinha fica embaixo."
+  },
+  {
+   "id": "de-w13-a10-v7",
+   "term": "hinten",
+   "translation": "atrás",
+   "example": "Die Kinder sitzen hinten.",
+   "exampleTranslation": "As crianças estão sentadas atrás."
+  },
+  {
+   "id": "de-w13-a10-v8",
+   "term": "nirgends",
+   "translation": "em lugar nenhum",
+   "example": "Ich finde meinen Schlüssel nirgends.",
+   "exampleTranslation": "Não acho minha chave em lugar nenhum."
+  },
+  {
+   "id": "de-w13-a10-v9",
+   "term": "irgendwo",
+   "translation": "em algum lugar",
+   "example": "Der Schlüssel muss irgendwo sein.",
+   "exampleTranslation": "A chave tem que estar em algum lugar."
+  },
+  {
+   "id": "de-w13-a10-x1",
+   "term": "recht",
+   "translation": "razão, certo",
+   "example": "Du hast recht.",
+   "exampleTranslation": "Você tem razão."
+  }
+ ],
+ "sources": []
+}

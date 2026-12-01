@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "negative",
-     "translation": "negativo"
+     "term": "against",
+     "translation": "contra"
     },
     {
-     "term": "weak",
-     "translation": "fraco"
+     "term": "except",
+     "translation": "exceto"
     },
     {
-     "term": "path",
-     "translation": "caminho"
+     "term": "Otherwise",
+     "translation": "senão"
     },
     {
-     "term": "land",
-     "translation": "terra"
-    },
-    {
-     "term": "government",
-     "translation": "governo"
+     "term": "therefore",
+     "translation": "portanto"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "negative",
-     "translation": "negativo"
+     "term": "against",
+     "translation": "contra"
     },
     {
-     "term": "weak",
-     "translation": "fraco"
+     "term": "except",
+     "translation": "exceto"
     },
     {
-     "term": "path",
-     "translation": "caminho"
+     "term": "Otherwise",
+     "translation": "senão"
     },
     {
-     "term": "land",
-     "translation": "terra"
-    },
-    {
-     "term": "government",
-     "translation": "governo"
+     "term": "therefore",
+     "translation": "portanto"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "exist",
-     "translation": "existir"
+     "term": "Besides",
+     "translation": "além disso"
     },
     {
-     "term": "awful",
-     "translation": "horrível"
+     "term": "Certainly",
+     "translation": "certamente"
     },
     {
-     "term": "familiar",
-     "translation": "familiar"
+     "term": "definitely",
+     "translation": "com certeza"
     },
     {
-     "term": "trap",
-     "translation": "armadilha"
+     "term": "obviously",
+     "translation": "obviamente"
     },
     {
-     "term": "ancient",
-     "translation": "antigo"
+     "term": "Apparently",
+     "translation": "aparentemente"
     }
    ]
   },
@@ -91,232 +83,256 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "exist",
-     "translation": "existir"
+     "term": "Besides",
+     "translation": "além disso"
     },
     {
-     "term": "awful",
-     "translation": "horrível"
+     "term": "Certainly",
+     "translation": "certamente"
     },
     {
-     "term": "familiar",
-     "translation": "familiar"
+     "term": "definitely",
+     "translation": "com certeza"
     },
     {
-     "term": "trap",
-     "translation": "armadilha"
+     "term": "obviously",
+     "translation": "obviamente"
     },
     {
-     "term": "ancient",
-     "translation": "antigo"
+     "term": "Apparently",
+     "translation": "aparentemente"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w17-a9-s1",
-   "explanation": "negative = negativo",
+   "explanation": "against = contra",
    "example": {
-    "text": "My reply was negative.",
-    "translation": "Minha resposta foi negativa."
+    "text": "Don't lean against the wall.",
+    "translation": "Não se apoie no muro."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "My reply was negative.",
+   "text": "Don't lean against the wall.",
    "rate": 1.05,
    "options": [
-    "Eu gosto de café fraco.",
-    "Siga seu caminho.",
-    "Minha resposta foi negativa."
+    "Todo mundo está ocupado, exceto eu.",
+    "Aliás, a ideia era brilhante.",
+    "Não se apoie no muro."
    ],
    "answer": 2,
    "why": [
-    "“Eu gosto de café fraco.” se diz “I like my coffee weak.”.",
-    "“Siga seu caminho.” se diz “Follow your path.”.",
+    "“Todo mundo está ocupado, exceto eu.” se diz “Everybody is busy except me.”.",
+    "“Aliás, a ideia era brilhante.” se diz “Otherwise, the idea was brilliant.”.",
     ""
    ]
   },
   {
    "id": "en-w17-a9-s2",
-   "explanation": "weak = fraco",
+   "explanation": "except = exceto",
    "example": {
-    "text": "I like my coffee weak.",
-    "translation": "Eu gosto de café fraco."
+    "text": "Everybody is busy except me.",
+    "translation": "Todo mundo está ocupado, exceto eu."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu gosto de café fraco.”",
+   "prompt": "Monte: “Todo mundo está ocupado, exceto eu.”",
    "tokens": [
-    "I",
-    "like",
-    "my",
-    "coffee",
-    "weak"
+    "Everybody",
+    "is",
+    "busy",
+    "except",
+    "me"
    ],
-   "answer": "I like my coffee weak"
+   "answer": "Everybody is busy except me"
   },
   {
    "id": "en-w17-a9-s3",
-   "explanation": "path = caminho",
+   "explanation": "Otherwise = senão",
    "example": {
-    "text": "Follow your path.",
-    "translation": "Siga seu caminho."
+    "text": "Otherwise, the idea was brilliant.",
+    "translation": "Aliás, a ideia era brilhante."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Follow your ___. (Siga seu caminho.)",
+   "prompt": "___, the idea was brilliant. (Aliás, a ideia era brilhante.)",
    "answers": [
-    "path"
+    "Otherwise"
    ]
   },
   {
    "id": "en-w17-a9-s4",
-   "explanation": "land = terra",
+   "explanation": "therefore = portanto",
    "example": {
-    "text": "I don't work your land.",
-    "translation": "Não trabalho na sua terra."
+    "text": "I think, therefore I am.",
+    "translation": "Penso, logo existo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I don't work your land.",
+   "text": "I think, therefore I am.",
    "rate": 1.05,
    "options": [
-    "Não trabalho na sua terra.",
-    "Cada estado tem seu governo.",
-    "Amizade verdadeira não existe."
+    "Penso, logo existo.",
+    "Queremos frutas e também sorvete.",
+    "Certo. O que eu posso fazer?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Cada estado tem seu governo.” se diz “Every state has a government.”.",
-    "“Amizade verdadeira não existe.” se diz “True friendship does not exist.”."
+    "“Queremos frutas e também sorvete.” se diz “Besides fruit, we're going to have ice cream.”.",
+    "“Certo. O que eu posso fazer?” se diz “Certainly. What can I do?”."
    ]
   },
   {
    "id": "en-w17-a9-s5",
-   "explanation": "government = governo",
+   "explanation": "Besides = além disso",
    "example": {
-    "text": "Every state has a government.",
-    "translation": "Cada estado tem seu governo."
+    "text": "Besides fruit, we're going to have ice cream.",
+    "translation": "Queremos frutas e também sorvete."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Cada estado tem seu governo.”",
+   "prompt": "Monte: “Queremos frutas e também sorvete.”",
    "tokens": [
-    "Every",
-    "state",
-    "has",
-    "a",
-    "government"
+    "Besides",
+    "fruit",
+    "we're",
+    "going",
+    "to",
+    "have",
+    "ice",
+    "cream"
    ],
-   "answer": "Every state has a government"
+   "answer": "Besides fruit we're going to have ice cream"
   },
   {
    "id": "en-w17-a9-s6",
-   "explanation": "exist = existir",
+   "explanation": "Certainly = certamente",
    "example": {
-    "text": "True friendship does not exist.",
-    "translation": "Amizade verdadeira não existe."
+    "text": "Certainly. What can I do?",
+    "translation": "Certo. O que eu posso fazer?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "True friendship does not ___. (Amizade verdadeira não existe.)",
+   "prompt": "___. What can I do? (Certo. O que eu posso fazer?)",
    "answers": [
-    "exist"
+    "Certainly"
    ]
   },
   {
    "id": "en-w17-a9-s7",
-   "explanation": "awful = horrível",
+   "explanation": "definitely = com certeza",
    "example": {
-    "text": "I had an awful day.",
-    "translation": "Passei por um péssimo dia."
+    "text": "We're definitely not a couple.",
+    "translation": "Nós definitivamente não somos um casal."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I had an awful day.",
+   "text": "We're definitely not a couple.",
    "rate": 1.05,
    "options": [
-    "Passei por um péssimo dia.",
-    "Aquele carro não parece familiar?",
-    "Poderia ser armadilha."
+    "Nós definitivamente não somos um casal.",
+    "Obviamente, você não mora aqui.",
+    "Aparentemente, o ônibus está atrasado."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Aquele carro não parece familiar?” se diz “Doesn't that car look familiar?”.",
-    "“Poderia ser armadilha.” se diz “It might be a trap.”."
+    "“Obviamente, você não mora aqui.” se diz “You obviously don't live here.”.",
+    "“Aparentemente, o ônibus está atrasado.” se diz “Apparently, the bus is late.”."
    ]
   },
   {
    "id": "en-w17-a9-s8",
-   "explanation": "familiar = familiar",
+   "explanation": "obviously = obviamente",
    "example": {
-    "text": "Doesn't that car look familiar?",
-    "translation": "Aquele carro não parece familiar?"
+    "text": "You obviously don't live here.",
+    "translation": "Obviamente, você não mora aqui."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Aquele carro não parece familiar?”",
+   "prompt": "Monte: “Obviamente, você não mora aqui.”",
    "tokens": [
-    "Doesn't",
-    "that",
-    "car",
-    "look",
-    "familiar"
+    "You",
+    "obviously",
+    "don't",
+    "live",
+    "here"
    ],
-   "answer": "Doesn't that car look familiar"
+   "answer": "You obviously don't live here"
   },
   {
    "id": "en-w17-a9-s9",
-   "explanation": "trap = armadilha",
+   "explanation": "Apparently = aparentemente",
    "example": {
-    "text": "It might be a trap.",
-    "translation": "Poderia ser armadilha."
+    "text": "Apparently, the bus is late.",
+    "translation": "Aparentemente, o ônibus está atrasado."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "It might be a ___. (Poderia ser armadilha.)",
+   "prompt": "___, the bus is late. (Aparentemente, o ônibus está atrasado.)",
    "answers": [
-    "trap"
-   ]
-  },
-  {
-   "id": "en-w17-a9-s10",
-   "explanation": "ancient = antigo",
-   "example": {
-    "text": "This joke is ancient!",
-    "translation": "Essa piada é velha!"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "This joke is ancient!",
-   "rate": 1.05,
-   "options": [
-    "Minha resposta foi negativa.",
-    "Eu gosto de café fraco.",
-    "Essa piada é velha!"
-   ],
-   "answer": 2,
-   "why": [
-    "“Minha resposta foi negativa.” se diz “My reply was negative.”.",
-    "“Eu gosto de café fraco.” se diz “I like my coffee weak.”.",
-    ""
+    "Apparently"
    ]
   },
   {
    "id": "en-w17-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "My reply was negative.",
+   "text": "Don't lean against the wall.",
    "answers": [
-    "My reply was negative."
+    "Don't lean against the wall."
    ],
-   "explanation": "Minha resposta foi negativa.",
+   "explanation": "Não se apoie no muro.",
    "lang": "en",
    "example": {
-    "text": "My reply was negative.",
-    "translation": "Minha resposta foi negativa."
+    "text": "Don't lean against the wall.",
+    "translation": "Não se apoie no muro."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "How bread is made",
+   "sentences": [
+    {
+     "text": "Bread is made in every country of the world.",
+     "translation": "O pão é feito em todos os países do mundo."
+    },
+    {
+     "text": "First, water and flour are put together.",
+     "translation": "Primeiro, água e farinha são misturadas."
+    },
+    {
+     "text": "Then it must be left for an hour.",
+     "translation": "Depois a massa tem que descansar por uma hora."
+    },
+    {
+     "text": "Finally, it can be cooked in a hot oven.",
+     "translation": "Por fim, pode ser assada em um forno quente."
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quanto tempo a massa descansa?",
+   "options": [
+    "Uma hora",
+    "Um dia",
+    "Dez minutos"
+   ],
+   "answer": 0,
+   "explanation": "Uma hora.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Then it must be left for an hour.",
+    "translation": "Depois a massa tem que descansar por uma hora."
    }
   }
  ],
@@ -325,7 +341,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "My reply was negative.\nI like my coffee weak.\nFollow your path.",
+  "model": "Don't lean against the wall.\nEverybody is busy except me.\nOtherwise, the idea was brilliant.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +351,77 @@
  "vocabulary": [
   {
    "id": "en-w17-a9-v1",
-   "term": "negative",
-   "translation": "negativo",
-   "example": "My reply was negative.",
-   "exampleTranslation": "Minha resposta foi negativa."
+   "term": "against",
+   "translation": "contra",
+   "example": "Don't lean against the wall.",
+   "exampleTranslation": "Não se apoie no muro."
   },
   {
    "id": "en-w17-a9-v2",
-   "term": "weak",
-   "translation": "fraco",
-   "example": "I like my coffee weak.",
-   "exampleTranslation": "Eu gosto de café fraco."
+   "term": "except",
+   "translation": "exceto",
+   "example": "Everybody is busy except me.",
+   "exampleTranslation": "Todo mundo está ocupado, exceto eu."
   },
   {
    "id": "en-w17-a9-v3",
-   "term": "path",
-   "translation": "caminho",
-   "example": "Follow your path.",
-   "exampleTranslation": "Siga seu caminho."
+   "term": "Otherwise",
+   "translation": "senão",
+   "example": "Otherwise, the idea was brilliant.",
+   "exampleTranslation": "Aliás, a ideia era brilhante."
   },
   {
    "id": "en-w17-a9-v4",
-   "term": "land",
-   "translation": "terra",
-   "example": "I don't work your land.",
-   "exampleTranslation": "Não trabalho na sua terra."
+   "term": "therefore",
+   "translation": "portanto",
+   "example": "I think, therefore I am.",
+   "exampleTranslation": "Penso, logo existo."
   },
   {
    "id": "en-w17-a9-v5",
-   "term": "government",
-   "translation": "governo",
-   "example": "Every state has a government.",
-   "exampleTranslation": "Cada estado tem seu governo."
+   "term": "Besides",
+   "translation": "além disso",
+   "example": "Besides fruit, we're going to have ice cream.",
+   "exampleTranslation": "Queremos frutas e também sorvete."
   },
   {
    "id": "en-w17-a9-v6",
-   "term": "exist",
-   "translation": "existir",
-   "example": "True friendship does not exist.",
-   "exampleTranslation": "Amizade verdadeira não existe."
+   "term": "Certainly",
+   "translation": "certamente",
+   "example": "Certainly. What can I do?",
+   "exampleTranslation": "Certo. O que eu posso fazer?"
   },
   {
    "id": "en-w17-a9-v7",
-   "term": "awful",
-   "translation": "horrível",
-   "example": "I had an awful day.",
-   "exampleTranslation": "Passei por um péssimo dia."
+   "term": "definitely",
+   "translation": "com certeza",
+   "example": "We're definitely not a couple.",
+   "exampleTranslation": "Nós definitivamente não somos um casal."
   },
   {
    "id": "en-w17-a9-v8",
-   "term": "familiar",
-   "translation": "familiar",
-   "example": "Doesn't that car look familiar?",
-   "exampleTranslation": "Aquele carro não parece familiar?"
+   "term": "obviously",
+   "translation": "obviamente",
+   "example": "You obviously don't live here.",
+   "exampleTranslation": "Obviamente, você não mora aqui."
   },
   {
    "id": "en-w17-a9-v9",
-   "term": "trap",
-   "translation": "armadilha",
-   "example": "It might be a trap.",
-   "exampleTranslation": "Poderia ser armadilha."
-  },
-  {
-   "id": "en-w17-a9-v10",
-   "term": "ancient",
-   "translation": "antigo",
-   "example": "This joke is ancient!",
-   "exampleTranslation": "Essa piada é velha!"
+   "term": "Apparently",
+   "translation": "aparentemente",
+   "example": "Apparently, the bus is late.",
+   "exampleTranslation": "Aparentemente, o ônibus está atrasado."
   }
  ],
  "sources": [
-  "251803",
-  "2229624",
-  "8192123",
-  "3888095",
-  "11517721",
-  "6017304",
-  "2331644",
-  "2395973",
-  "1556021",
-  "4275805"
+  "44088",
+  "262462",
+  "9141852",
+  "454514",
+  "2258128",
+  "29200",
+  "2542143",
+  "2283694",
+  "498010"
  ]
 }

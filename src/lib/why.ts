@@ -48,3 +48,12 @@ export function explainError(given: string, expected: string, gloss: Gloss = () 
     return `Sobrou “${from}”${meaning(from!, gloss)}.`
   })
 }
+
+/** Quantas palavras do certo apareceram, na ordem: mede se deu para entender, não o sotaque. */
+export function understood(heard: string, expected: string): number {
+  const a = normalize(heard).split(' ').filter(Boolean)
+  const b = normalize(expected).split(' ').filter(Boolean)
+  const t = Array.from({ length: a.length + 1 }, () => new Array<number>(b.length + 1).fill(0))
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) t[i][j] = a[i - 1] === b[j - 1] ? t[i - 1][j - 1] + 1 : Math.max(t[i - 1][j], t[i][j - 1])
+  return t[a.length][b.length]
+}

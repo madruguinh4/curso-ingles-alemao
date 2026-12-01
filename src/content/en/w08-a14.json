@@ -1,0 +1,382 @@
+{
+ "id": "en-w08-a14",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "effort",
+     "translation": "esforço"
+    },
+    {
+     "term": "admit",
+     "translation": "admitir"
+    },
+    {
+     "term": "soft",
+     "translation": "macio"
+    },
+    {
+     "term": "assistant",
+     "translation": "assistente"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "effort",
+     "translation": "esforço"
+    },
+    {
+     "term": "admit",
+     "translation": "admitir"
+    },
+    {
+     "term": "soft",
+     "translation": "macio"
+    },
+    {
+     "term": "assistant",
+     "translation": "assistente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "provide",
+     "translation": "fornecer"
+    },
+    {
+     "term": "escape",
+     "translation": "escapar"
+    },
+    {
+     "term": "society",
+     "translation": "sociedade"
+    },
+    {
+     "term": "remain",
+     "translation": "permanecer"
+    },
+    {
+     "term": "prepare",
+     "translation": "preparar"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "provide",
+     "translation": "fornecer"
+    },
+    {
+     "term": "escape",
+     "translation": "escapar"
+    },
+    {
+     "term": "society",
+     "translation": "sociedade"
+    },
+    {
+     "term": "remain",
+     "translation": "permanecer"
+    },
+    {
+     "term": "prepare",
+     "translation": "preparar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w08-a14-s1",
+   "explanation": "effort = esforço",
+   "example": {
+    "text": "It was a group effort.",
+    "translation": "Foi um trabalho de equipe."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It was a group effort.",
+   "rate": 0.8,
+   "options": [
+    "Foi um trabalho de equipe.",
+    "Eu admito ter ficado surpreso.",
+    "Eu só compro papel higiênico macio."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu admito ter ficado surpreso.” se diz “I admit I was surprised.”.",
+    "“Eu só compro papel higiênico macio.” se diz “I only buy soft toilet paper.”."
+   ]
+  },
+  {
+   "id": "en-w08-a14-s2",
+   "explanation": "admit = admitir",
+   "example": {
+    "text": "I admit I was surprised.",
+    "translation": "Eu admito ter ficado surpreso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu admito ter ficado surpreso.”",
+   "tokens": [
+    "I",
+    "admit",
+    "I",
+    "was",
+    "surprised"
+   ],
+   "answer": "I admit I was surprised"
+  },
+  {
+   "id": "en-w08-a14-s3",
+   "explanation": "soft = macio",
+   "example": {
+    "text": "I only buy soft toilet paper.",
+    "translation": "Eu só compro papel higiênico macio."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I only buy ___ toilet paper. (Eu só compro papel higiênico macio.)",
+   "answers": [
+    "soft"
+   ]
+  },
+  {
+   "id": "en-w08-a14-s4",
+   "explanation": "assistant = assistente",
+   "example": {
+    "text": "Are you the new assistant?",
+    "translation": "Você é o novo assistente?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Are you the new assistant?",
+   "rate": 0.8,
+   "options": [
+    "Você é o novo assistente?",
+    "Eu providencio ajuda para os pobres.",
+    "Não deixe ninguém escapar."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu providencio ajuda para os pobres.” se diz “I provide help to the poor.”.",
+    "“Não deixe ninguém escapar.” se diz “Let no one escape.”."
+   ]
+  },
+  {
+   "id": "en-w08-a14-s5",
+   "explanation": "provide = fornecer",
+   "example": {
+    "text": "I provide help to the poor.",
+    "translation": "Eu providencio ajuda para os pobres."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu providencio ajuda para os pobres.”",
+   "tokens": [
+    "I",
+    "provide",
+    "help",
+    "to",
+    "the",
+    "poor"
+   ],
+   "answer": "I provide help to the poor"
+  },
+  {
+   "id": "en-w08-a14-s6",
+   "explanation": "escape = escapar",
+   "example": {
+    "text": "Let no one escape.",
+    "translation": "Não deixe ninguém escapar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Let no one ___. (Não deixe ninguém escapar.)",
+   "answers": [
+    "escape"
+   ]
+  },
+  {
+   "id": "en-w08-a14-s7",
+   "explanation": "society = sociedade",
+   "example": {
+    "text": "We live in a society.",
+    "translation": "Vivemos em uma sociedade."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We live in a society.",
+   "rate": 0.8,
+   "options": [
+    "Nós queremos permanecer assim.",
+    "Vivemos em uma sociedade.",
+    "Quer que eu faça café?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Nós queremos permanecer assim.” se diz “We want to remain like this.”.",
+    "",
+    "“Quer que eu faça café?” se diz “Should I prepare the coffee?”."
+   ]
+  },
+  {
+   "id": "en-w08-a14-s8",
+   "explanation": "remain = permanecer",
+   "example": {
+    "text": "We want to remain like this.",
+    "translation": "Nós queremos permanecer assim."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nós queremos permanecer assim.”",
+   "tokens": [
+    "We",
+    "want",
+    "to",
+    "remain",
+    "like",
+    "this"
+   ],
+   "answer": "We want to remain like this"
+  },
+  {
+   "id": "en-w08-a14-s9",
+   "explanation": "prepare = preparar",
+   "example": {
+    "text": "Should I prepare the coffee?",
+    "translation": "Quer que eu faça café?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Should I ___ the coffee? (Quer que eu faça café?)",
+   "answers": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "en-w08-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "It was a group effort.",
+   "answers": [
+    "It was a group effort."
+   ],
+   "explanation": "Foi um trabalho de equipe.",
+   "lang": "en",
+   "example": {
+    "text": "It was a group effort.",
+    "translation": "Foi um trabalho de equipe."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w08-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "It was a group effort.\nI admit I was surprised.\nI only buy soft toilet paper.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w08-a14-v1",
+   "term": "effort",
+   "translation": "esforço",
+   "example": "It was a group effort.",
+   "exampleTranslation": "Foi um trabalho de equipe."
+  },
+  {
+   "id": "en-w08-a14-v2",
+   "term": "admit",
+   "translation": "admitir",
+   "example": "I admit I was surprised.",
+   "exampleTranslation": "Eu admito ter ficado surpreso."
+  },
+  {
+   "id": "en-w08-a14-v3",
+   "term": "soft",
+   "translation": "macio",
+   "example": "I only buy soft toilet paper.",
+   "exampleTranslation": "Eu só compro papel higiênico macio."
+  },
+  {
+   "id": "en-w08-a14-v4",
+   "term": "assistant",
+   "translation": "assistente",
+   "example": "Are you the new assistant?",
+   "exampleTranslation": "Você é o novo assistente?"
+  },
+  {
+   "id": "en-w08-a14-v5",
+   "term": "provide",
+   "translation": "fornecer",
+   "example": "I provide help to the poor.",
+   "exampleTranslation": "Eu providencio ajuda para os pobres."
+  },
+  {
+   "id": "en-w08-a14-v6",
+   "term": "escape",
+   "translation": "escapar",
+   "example": "Let no one escape.",
+   "exampleTranslation": "Não deixe ninguém escapar."
+  },
+  {
+   "id": "en-w08-a14-v7",
+   "term": "society",
+   "translation": "sociedade",
+   "example": "We live in a society.",
+   "exampleTranslation": "Vivemos em uma sociedade."
+  },
+  {
+   "id": "en-w08-a14-v8",
+   "term": "remain",
+   "translation": "permanecer",
+   "example": "We want to remain like this.",
+   "exampleTranslation": "Nós queremos permanecer assim."
+  },
+  {
+   "id": "en-w08-a14-v9",
+   "term": "prepare",
+   "translation": "preparar",
+   "example": "Should I prepare the coffee?",
+   "exampleTranslation": "Quer que eu faça café?"
+  }
+ ],
+ "sources": [
+  "3518551",
+  "2291589",
+  "2468916",
+  "3264713",
+  "6996390",
+  "1955988",
+  "7958052",
+  "2661847",
+  "4907921"
+ ]
+}

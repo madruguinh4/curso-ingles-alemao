@@ -1,0 +1,383 @@
+{
+ "id": "en-w10-a13",
+ "weekId": "en-w10",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "native",
+     "translation": "nativo"
+    },
+    {
+     "term": "title",
+     "translation": "título"
+    },
+    {
+     "term": "original",
+     "translation": "original"
+    },
+    {
+     "term": "blonde",
+     "translation": "loiro"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "native",
+     "translation": "nativo"
+    },
+    {
+     "term": "title",
+     "translation": "título"
+    },
+    {
+     "term": "original",
+     "translation": "original"
+    },
+    {
+     "term": "blonde",
+     "translation": "loiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "scale",
+     "translation": "escala"
+    },
+    {
+     "term": "soap",
+     "translation": "sabão"
+    },
+    {
+     "term": "duck",
+     "translation": "pato"
+    },
+    {
+     "term": "attempt",
+     "translation": "tentativa"
+    },
+    {
+     "term": "discover",
+     "translation": "descobrir"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "scale",
+     "translation": "escala"
+    },
+    {
+     "term": "soap",
+     "translation": "sabão"
+    },
+    {
+     "term": "duck",
+     "translation": "pato"
+    },
+    {
+     "term": "attempt",
+     "translation": "tentativa"
+    },
+    {
+     "term": "discover",
+     "translation": "descobrir"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w10-a13-s1",
+   "explanation": "native = nativo",
+   "example": {
+    "text": "You're better than a native!",
+    "translation": "Você é melhor que um nativo!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "You're better than a native!",
+   "rate": 0.95,
+   "options": [
+    "Você não se lembra do título?",
+    "Minha frase é original.",
+    "Você é melhor que um nativo!"
+   ],
+   "answer": 2,
+   "why": [
+    "“Você não se lembra do título?” se diz “Don't you remember the title?”.",
+    "“Minha frase é original.” se diz “My sentence is original.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w10-a13-s2",
+   "explanation": "title = título",
+   "example": {
+    "text": "Don't you remember the title?",
+    "translation": "Você não se lembra do título?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você não se lembra do título?”",
+   "tokens": [
+    "Don't",
+    "you",
+    "remember",
+    "the",
+    "title"
+   ],
+   "answer": "Don't you remember the title"
+  },
+  {
+   "id": "en-w10-a13-s3",
+   "explanation": "original = original",
+   "example": {
+    "text": "My sentence is original.",
+    "translation": "Minha frase é original."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My sentence is ___. (Minha frase é original.)",
+   "answers": [
+    "original"
+   ]
+  },
+  {
+   "id": "en-w10-a13-s4",
+   "explanation": "blonde = loiro",
+   "example": {
+    "text": "I am blonde, of course.",
+    "translation": "É claro que sou loura."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I am blonde, of course.",
+   "rate": 0.95,
+   "options": [
+    "Qual é a escala desse mapa?",
+    "Onde você comprou esse sabão?",
+    "É claro que sou loura."
+   ],
+   "answer": 2,
+   "why": [
+    "“Qual é a escala desse mapa?” se diz “What's the scale of this map?”.",
+    "“Onde você comprou esse sabão?” se diz “Where did you buy that soap?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w10-a13-s5",
+   "explanation": "scale = escala",
+   "example": {
+    "text": "What's the scale of this map?",
+    "translation": "Qual é a escala desse mapa?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Qual é a escala desse mapa?”",
+   "tokens": [
+    "What's",
+    "the",
+    "scale",
+    "of",
+    "this",
+    "map"
+   ],
+   "answer": "What's the scale of this map"
+  },
+  {
+   "id": "en-w10-a13-s6",
+   "explanation": "soap = sabão",
+   "example": {
+    "text": "Where did you buy that soap?",
+    "translation": "Onde você comprou esse sabão?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Where did you buy that ___? (Onde você comprou esse sabão?)",
+   "answers": [
+    "soap"
+   ]
+  },
+  {
+   "id": "en-w10-a13-s7",
+   "explanation": "duck = pato",
+   "example": {
+    "text": "It looks like a duck.",
+    "translation": "Parece um pato."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It looks like a duck.",
+   "rate": 0.95,
+   "options": [
+    "Parece um pato.",
+    "Tom nem sequer tentou beijar Maria.",
+    "Como você descobriu isso?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Tom nem sequer tentou beijar Maria.” se diz “Tom didn't even attempt to kiss Mary.”.",
+    "“Como você descobriu isso?” se diz “How did you discover that?”."
+   ]
+  },
+  {
+   "id": "en-w10-a13-s8",
+   "explanation": "attempt = tentativa",
+   "example": {
+    "text": "Tom didn't even attempt to kiss Mary.",
+    "translation": "Tom nem sequer tentou beijar Maria."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tom nem sequer tentou beijar Maria.”",
+   "tokens": [
+    "Tom",
+    "didn't",
+    "even",
+    "attempt",
+    "to",
+    "kiss",
+    "Mary"
+   ],
+   "answer": "Tom didn't even attempt to kiss Mary"
+  },
+  {
+   "id": "en-w10-a13-s9",
+   "explanation": "discover = descobrir",
+   "example": {
+    "text": "How did you discover that?",
+    "translation": "Como você descobriu isso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How did you ___ that? (Como você descobriu isso?)",
+   "answers": [
+    "discover"
+   ]
+  },
+  {
+   "id": "en-w10-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "You're better than a native!",
+   "answers": [
+    "You're better than a native!"
+   ],
+   "explanation": "Você é melhor que um nativo!",
+   "lang": "en",
+   "example": {
+    "text": "You're better than a native!",
+    "translation": "Você é melhor que um nativo!"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w10-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "You're better than a native!\nDon't you remember the title?\nMy sentence is original.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w10-a13-v1",
+   "term": "native",
+   "translation": "nativo",
+   "example": "You're better than a native!",
+   "exampleTranslation": "Você é melhor que um nativo!"
+  },
+  {
+   "id": "en-w10-a13-v2",
+   "term": "title",
+   "translation": "título",
+   "example": "Don't you remember the title?",
+   "exampleTranslation": "Você não se lembra do título?"
+  },
+  {
+   "id": "en-w10-a13-v3",
+   "term": "original",
+   "translation": "original",
+   "example": "My sentence is original.",
+   "exampleTranslation": "Minha frase é original."
+  },
+  {
+   "id": "en-w10-a13-v4",
+   "term": "blonde",
+   "translation": "loiro",
+   "example": "I am blonde, of course.",
+   "exampleTranslation": "É claro que sou loura."
+  },
+  {
+   "id": "en-w10-a13-v5",
+   "term": "scale",
+   "translation": "escala",
+   "example": "What's the scale of this map?",
+   "exampleTranslation": "Qual é a escala desse mapa?"
+  },
+  {
+   "id": "en-w10-a13-v6",
+   "term": "soap",
+   "translation": "sabão",
+   "example": "Where did you buy that soap?",
+   "exampleTranslation": "Onde você comprou esse sabão?"
+  },
+  {
+   "id": "en-w10-a13-v7",
+   "term": "duck",
+   "translation": "pato",
+   "example": "It looks like a duck.",
+   "exampleTranslation": "Parece um pato."
+  },
+  {
+   "id": "en-w10-a13-v8",
+   "term": "attempt",
+   "translation": "tentativa",
+   "example": "Tom didn't even attempt to kiss Mary.",
+   "exampleTranslation": "Tom nem sequer tentou beijar Maria."
+  },
+  {
+   "id": "en-w10-a13-v9",
+   "term": "discover",
+   "translation": "descobrir",
+   "example": "How did you discover that?",
+   "exampleTranslation": "Como você descobriu isso?"
+  }
+ ],
+ "sources": [
+  "3444887",
+  "5190602",
+  "8821122",
+  "3806064",
+  "2270157",
+  "3150480",
+  "67766",
+  "3737474",
+  "3763362"
+ ]
+}

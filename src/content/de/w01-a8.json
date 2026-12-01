@@ -9,6 +9,10 @@
    "type": "words",
    "items": [
     {
+     "term": "traurig",
+     "translation": "triste"
+    },
+    {
      "term": "witzig",
      "translation": "engraçado"
     },
@@ -19,14 +23,6 @@
     {
      "term": "kannte",
      "translation": "conhecia"
-    },
-    {
-     "term": "arbeitest",
-     "translation": "(você) trabalha"
-    },
-    {
-     "term": "freundlich",
-     "translation": "amável"
     }
    ]
   },
@@ -37,6 +33,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "traurig",
+     "translation": "triste"
+    },
+    {
      "term": "witzig",
      "translation": "engraçado"
     },
@@ -47,14 +47,6 @@
     {
      "term": "kannte",
      "translation": "conhecia"
-    },
-    {
-     "term": "arbeitest",
-     "translation": "(você) trabalha"
-    },
-    {
-     "term": "freundlich",
-     "translation": "amável"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,8 +55,12 @@
    "type": "words",
    "items": [
     {
-     "term": "faul",
-     "translation": "preguiçoso"
+     "term": "arbeitest",
+     "translation": "(você) trabalha"
+    },
+    {
+     "term": "freundlich",
+     "translation": "amável"
     },
     {
      "term": "jetzt",
@@ -73,14 +69,6 @@
     {
      "term": "wieder",
      "translation": "de novo"
-    },
-    {
-     "term": "Sitzt",
-     "translation": "(ele) está sentado"
-    },
-    {
-     "term": "erwachsen",
-     "translation": "adulto"
     }
    ]
   },
@@ -91,8 +79,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "faul",
-     "translation": "preguiçoso"
+     "term": "arbeitest",
+     "translation": "(você) trabalha"
+    },
+    {
+     "term": "freundlich",
+     "translation": "amável"
     },
     {
      "term": "jetzt",
@@ -101,7 +93,13 @@
     {
      "term": "wieder",
      "translation": "de novo"
-    },
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
     {
      "term": "Sitzt",
      "translation": "(ele) está sentado"
@@ -109,116 +107,148 @@
     {
      "term": "erwachsen",
      "translation": "adulto"
+    },
+    {
+     "term": "es",
+     "translation": "isso, ele, ela (neutro)"
+    },
+    {
+     "term": "geht",
+     "translation": "vai"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Sitzt",
+     "translation": "(ele) está sentado"
+    },
+    {
+     "term": "erwachsen",
+     "translation": "adulto"
+    },
+    {
+     "term": "es",
+     "translation": "isso, ele, ela (neutro)"
+    },
+    {
+     "term": "geht",
+     "translation": "vai"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w01-a8-s1",
+   "explanation": "traurig = triste",
+   "example": {
+    "text": "Bist du traurig?",
+    "translation": "Você está triste?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Bist du traurig?",
+   "rate": 0.8,
+   "options": [
+    "Você está triste?",
+    "Você é engraçado.",
+    "Você está nervoso."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você é engraçado.” se diz “Du bist witzig.”.",
+    "“Você está nervoso.” se diz “Du bist nervös.”."
+   ]
+  },
+  {
+   "id": "de-w01-a8-s2",
    "explanation": "witzig = engraçado",
    "example": {
     "text": "Du bist witzig.",
     "translation": "Você é engraçado."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Du bist witzig.",
-   "rate": 0.8,
-   "options": [
-    "Você é engraçado.",
-    "Você está nervoso.",
-    "Eu conhecia bem o Tom."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você é engraçado.”",
+   "tokens": [
+    "Du",
+    "bist",
+    "witzig"
    ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Você está nervoso.” se diz “Du bist nervös.”.",
-    "“Eu conhecia bem o Tom.” se diz “Ich kannte Tom gut.”."
-   ]
+   "answer": "Du bist witzig"
   },
   {
-   "id": "de-w01-a8-s2",
+   "id": "de-w01-a8-s3",
    "explanation": "nervös = nervoso",
    "example": {
     "text": "Du bist nervös.",
     "translation": "Você está nervoso."
    },
-   "type": "order",
+   "type": "gap",
    "skill": "writing",
-   "prompt": "Monte: “Você está nervoso.”",
-   "tokens": [
-    "Du",
-    "bist",
+   "prompt": "Du bist ___. (Você está nervoso.)",
+   "answers": [
     "nervös"
-   ],
-   "answer": "Du bist nervös"
+   ]
   },
   {
-   "id": "de-w01-a8-s3",
+   "id": "de-w01-a8-s4",
    "explanation": "kannte = conhecia",
    "example": {
     "text": "Ich kannte Tom gut.",
     "translation": "Eu conhecia bem o Tom."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich ___ Tom gut. (Eu conhecia bem o Tom.)",
-   "answers": [
-    "kannte"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich kannte Tom gut.",
+   "rate": 0.8,
+   "options": [
+    "Onde você trabalha?",
+    "Eu conhecia bem o Tom.",
+    "Você é gentil?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Onde você trabalha?” se diz “Wo arbeitest du?”.",
+    "",
+    "“Você é gentil?” se diz “Bist du freundlich?”."
    ]
   },
   {
-   "id": "de-w01-a8-s4",
+   "id": "de-w01-a8-s5",
    "explanation": "arbeitest = (você) trabalha",
    "example": {
     "text": "Wo arbeitest du?",
     "translation": "Onde você trabalha?"
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Wo arbeitest du?",
-   "rate": 0.8,
-   "options": [
-    "Você é gentil?",
-    "Onde você trabalha?",
-    "Como você é preguiçoso!"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Onde você trabalha?”",
+   "tokens": [
+    "Wo",
+    "arbeitest",
+    "du"
    ],
-   "answer": 1,
-   "why": [
-    "“Você é gentil?” se diz “Bist du freundlich?”.",
-    "",
-    "“Como você é preguiçoso!” se diz “Wie faul du bist!”."
-   ]
+   "answer": "Wo arbeitest du"
   },
   {
-   "id": "de-w01-a8-s5",
+   "id": "de-w01-a8-s6",
    "explanation": "freundlich = amável",
    "example": {
     "text": "Bist du freundlich?",
     "translation": "Você é gentil?"
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Você é gentil?”",
-   "tokens": [
-    "Bist",
-    "du",
-    "freundlich"
-   ],
-   "answer": "Bist du freundlich"
-  },
-  {
-   "id": "de-w01-a8-s6",
-   "explanation": "faul = preguiçoso",
-   "example": {
-    "text": "Wie faul du bist!",
-    "translation": "Como você é preguiçoso!"
-   },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Wie ___ du bist! (Como você é preguiçoso!)",
+   "prompt": "Bist du ___? (Você é gentil?)",
    "answers": [
-    "faul"
+    "freundlich"
    ]
   },
   {
@@ -288,30 +318,74 @@
    "text": "Du bist jetzt erwachsen.",
    "rate": 0.8,
    "options": [
-    "Você é engraçado.",
+    "Você está triste?",
     "Agora você é adulto.",
-    "Você está nervoso."
+    "Você é engraçado."
    ],
    "answer": 1,
    "why": [
-    "“Você é engraçado.” se diz “Du bist witzig.”.",
+    "“Você está triste?” se diz “Bist du traurig?”.",
     "",
-    "“Você está nervoso.” se diz “Du bist nervös.”."
+    "“Você é engraçado.” se diz “Du bist witzig.”."
    ]
   },
   {
    "id": "de-w01-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Du bist witzig.",
+   "text": "Bist du traurig?",
    "answers": [
-    "Du bist witzig."
+    "Bist du traurig?"
    ],
-   "explanation": "Você é engraçado.",
+   "explanation": "Você está triste?",
    "lang": "de",
    "example": {
-    "text": "Du bist witzig.",
-    "translation": "Você é engraçado."
+    "text": "Bist du traurig?",
+    "translation": "Você está triste?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Guten Morgen",
+   "sentences": [
+    {
+     "text": "Guten Morgen!",
+     "translation": "Bom dia!"
+    },
+    {
+     "text": "Ich heiße Leo und ich komme aus Japan.",
+     "translation": "Eu me chamo Leo e venho do Japão."
+    },
+    {
+     "text": "Es geht mir gut, danke.",
+     "translation": "Estou bem, obrigado."
+    },
+    {
+     "text": "Wie geht es Ihnen?",
+     "translation": "Como vai o senhor?"
+    }
+   ]
+  },
+  {
+   "id": "de-w01-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "De onde vem Leo?",
+   "options": [
+    "Do Japão",
+    "Do Brasil",
+    "Da Alemanha"
+   ],
+   "answer": 0,
+   "explanation": "Do Japão.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Ich heiße Leo und ich komme aus Japan.",
+    "translation": "Eu me chamo Leo e venho do Japão."
    }
   }
  ],
@@ -320,7 +394,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Du bist witzig.\nDu bist nervös.\nIch kannte Tom gut.",
+  "model": "Bist du traurig?\nDu bist witzig.\nDu bist nervös.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -330,45 +404,45 @@
  "vocabulary": [
   {
    "id": "de-w01-a8-v1",
+   "term": "traurig",
+   "translation": "triste",
+   "example": "Bist du traurig?",
+   "exampleTranslation": "Você está triste?"
+  },
+  {
+   "id": "de-w01-a8-v2",
    "term": "witzig",
    "translation": "engraçado",
    "example": "Du bist witzig.",
    "exampleTranslation": "Você é engraçado."
   },
   {
-   "id": "de-w01-a8-v2",
+   "id": "de-w01-a8-v3",
    "term": "nervös",
    "translation": "nervoso",
    "example": "Du bist nervös.",
    "exampleTranslation": "Você está nervoso."
   },
   {
-   "id": "de-w01-a8-v3",
+   "id": "de-w01-a8-v4",
    "term": "kannte",
    "translation": "conhecia",
    "example": "Ich kannte Tom gut.",
    "exampleTranslation": "Eu conhecia bem o Tom."
   },
   {
-   "id": "de-w01-a8-v4",
+   "id": "de-w01-a8-v5",
    "term": "arbeitest",
    "translation": "(você) trabalha",
    "example": "Wo arbeitest du?",
    "exampleTranslation": "Onde você trabalha?"
   },
   {
-   "id": "de-w01-a8-v5",
+   "id": "de-w01-a8-v6",
    "term": "freundlich",
    "translation": "amável",
    "example": "Bist du freundlich?",
    "exampleTranslation": "Você é gentil?"
-  },
-  {
-   "id": "de-w01-a8-v6",
-   "term": "faul",
-   "translation": "preguiçoso",
-   "example": "Wie faul du bist!",
-   "exampleTranslation": "Como você é preguiçoso!"
   },
   {
    "id": "de-w01-a8-v7",
@@ -397,15 +471,29 @@
    "translation": "adulto",
    "example": "Du bist jetzt erwachsen.",
    "exampleTranslation": "Agora você é adulto."
+  },
+  {
+   "id": "de-w01-a8-x1",
+   "term": "es",
+   "translation": "isso, ele, ela (neutro)",
+   "example": "Es geht mir gut, danke.",
+   "exampleTranslation": "Estou bem, obrigado."
+  },
+  {
+   "id": "de-w01-a8-x2",
+   "term": "geht",
+   "translation": "vai",
+   "example": "Es geht mir gut, danke.",
+   "exampleTranslation": "Estou bem, obrigado."
   }
  ],
  "sources": [
+  "1872025",
   "7645325",
   "2927389",
   "3879286",
   "410316",
   "3173445",
-  "766819",
   "6319493",
   "6307172",
   "3453725",

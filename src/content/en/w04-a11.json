@@ -1,0 +1,380 @@
+{
+ "id": "en-w04-a11",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "everywhere",
+     "translation": "em todo lugar"
+    },
+    {
+     "term": "jump",
+     "translation": "pular"
+    },
+    {
+     "term": "Cover",
+     "translation": "cobrir"
+    },
+    {
+     "term": "newspaper",
+     "translation": "jornal"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "everywhere",
+     "translation": "em todo lugar"
+    },
+    {
+     "term": "jump",
+     "translation": "pular"
+    },
+    {
+     "term": "Cover",
+     "translation": "cobrir"
+    },
+    {
+     "term": "newspaper",
+     "translation": "jornal"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "chocolate",
+     "translation": "chocolate"
+    },
+    {
+     "term": "pool",
+     "translation": "piscina"
+    },
+    {
+     "term": "classmate",
+     "translation": "colega de classe"
+    },
+    {
+     "term": "writer",
+     "translation": "escritor"
+    },
+    {
+     "term": "girlfriend",
+     "translation": "namorada"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "chocolate",
+     "translation": "chocolate"
+    },
+    {
+     "term": "pool",
+     "translation": "piscina"
+    },
+    {
+     "term": "classmate",
+     "translation": "colega de classe"
+    },
+    {
+     "term": "writer",
+     "translation": "escritor"
+    },
+    {
+     "term": "girlfriend",
+     "translation": "namorada"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w04-a11-s1",
+   "explanation": "everywhere = em todo lugar",
+   "example": {
+    "text": "I go everywhere.",
+    "translation": "Eu vou a todo lugar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I go everywhere.",
+   "rate": 0.8,
+   "options": [
+    "Eu vou a todo lugar.",
+    "A que altura você consegue pular?",
+    "Cubra o seu olho dessa maneira, por favor."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A que altura você consegue pular?” se diz “How high can you jump?”.",
+    "“Cubra o seu olho dessa maneira, por favor.” se diz “Cover your eye like this please.”."
+   ]
+  },
+  {
+   "id": "en-w04-a11-s2",
+   "explanation": "jump = pular",
+   "example": {
+    "text": "How high can you jump?",
+    "translation": "A que altura você consegue pular?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A que altura você consegue pular?”",
+   "tokens": [
+    "How",
+    "high",
+    "can",
+    "you",
+    "jump"
+   ],
+   "answer": "How high can you jump"
+  },
+  {
+   "id": "en-w04-a11-s3",
+   "explanation": "Cover = cobrir",
+   "example": {
+    "text": "Cover your eye like this please.",
+    "translation": "Cubra o seu olho dessa maneira, por favor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ your eye like this please. (Cubra o seu olho dessa maneira, por favor.)",
+   "answers": [
+    "Cover"
+   ]
+  },
+  {
+   "id": "en-w04-a11-s4",
+   "explanation": "newspaper = jornal",
+   "example": {
+    "text": "The boy has a newspaper.",
+    "translation": "O menino tem um jornal."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "The boy has a newspaper.",
+   "rate": 0.8,
+   "options": [
+    "O menino tem um jornal.",
+    "Você gosta de chocolate branco?",
+    "Nós não temos piscina."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você gosta de chocolate branco?” se diz “Do you like white chocolate?”.",
+    "“Nós não temos piscina.” se diz “We don't have a pool.”."
+   ]
+  },
+  {
+   "id": "en-w04-a11-s5",
+   "explanation": "chocolate = chocolate",
+   "example": {
+    "text": "Do you like white chocolate?",
+    "translation": "Você gosta de chocolate branco?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você gosta de chocolate branco?”",
+   "tokens": [
+    "Do",
+    "you",
+    "like",
+    "white",
+    "chocolate"
+   ],
+   "answer": "Do you like white chocolate"
+  },
+  {
+   "id": "en-w04-a11-s6",
+   "explanation": "pool = piscina",
+   "example": {
+    "text": "We don't have a pool.",
+    "translation": "Nós não temos piscina."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We don't have a ___. (Nós não temos piscina.)",
+   "answers": [
+    "pool"
+   ]
+  },
+  {
+   "id": "en-w04-a11-s7",
+   "explanation": "classmate = colega de classe",
+   "example": {
+    "text": "He is my classmate.",
+    "translation": "Ele é meu colega de classe."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "He is my classmate.",
+   "rate": 0.8,
+   "options": [
+    "Ele é um bom escritor.",
+    "Ele é meu colega de classe.",
+    "Você tem namorada?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Ele é um bom escritor.” se diz “He is a good writer.”.",
+    "",
+    "“Você tem namorada?” se diz “Do you have a girlfriend?”."
+   ]
+  },
+  {
+   "id": "en-w04-a11-s8",
+   "explanation": "writer = escritor",
+   "example": {
+    "text": "He is a good writer.",
+    "translation": "Ele é um bom escritor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele é um bom escritor.”",
+   "tokens": [
+    "He",
+    "is",
+    "a",
+    "good",
+    "writer"
+   ],
+   "answer": "He is a good writer"
+  },
+  {
+   "id": "en-w04-a11-s9",
+   "explanation": "girlfriend = namorada",
+   "example": {
+    "text": "Do you have a girlfriend?",
+    "translation": "Você tem namorada?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you have a ___? (Você tem namorada?)",
+   "answers": [
+    "girlfriend"
+   ]
+  },
+  {
+   "id": "en-w04-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I go everywhere.",
+   "answers": [
+    "I go everywhere."
+   ],
+   "explanation": "Eu vou a todo lugar.",
+   "lang": "en",
+   "example": {
+    "text": "I go everywhere.",
+    "translation": "Eu vou a todo lugar."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w04-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I go everywhere.\nHow high can you jump?\nCover your eye like this please.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w04-a11-v1",
+   "term": "everywhere",
+   "translation": "em todo lugar",
+   "example": "I go everywhere.",
+   "exampleTranslation": "Eu vou a todo lugar."
+  },
+  {
+   "id": "en-w04-a11-v2",
+   "term": "jump",
+   "translation": "pular",
+   "example": "How high can you jump?",
+   "exampleTranslation": "A que altura você consegue pular?"
+  },
+  {
+   "id": "en-w04-a11-v3",
+   "term": "Cover",
+   "translation": "cobrir",
+   "example": "Cover your eye like this please.",
+   "exampleTranslation": "Cubra o seu olho dessa maneira, por favor."
+  },
+  {
+   "id": "en-w04-a11-v4",
+   "term": "newspaper",
+   "translation": "jornal",
+   "example": "The boy has a newspaper.",
+   "exampleTranslation": "O menino tem um jornal."
+  },
+  {
+   "id": "en-w04-a11-v5",
+   "term": "chocolate",
+   "translation": "chocolate",
+   "example": "Do you like white chocolate?",
+   "exampleTranslation": "Você gosta de chocolate branco?"
+  },
+  {
+   "id": "en-w04-a11-v6",
+   "term": "pool",
+   "translation": "piscina",
+   "example": "We don't have a pool.",
+   "exampleTranslation": "Nós não temos piscina."
+  },
+  {
+   "id": "en-w04-a11-v7",
+   "term": "classmate",
+   "translation": "colega de classe",
+   "example": "He is my classmate.",
+   "exampleTranslation": "Ele é meu colega de classe."
+  },
+  {
+   "id": "en-w04-a11-v8",
+   "term": "writer",
+   "translation": "escritor",
+   "example": "He is a good writer.",
+   "exampleTranslation": "Ele é um bom escritor."
+  },
+  {
+   "id": "en-w04-a11-v9",
+   "term": "girlfriend",
+   "translation": "namorada",
+   "example": "Do you have a girlfriend?",
+   "exampleTranslation": "Você tem namorada?"
+  }
+ ],
+ "sources": [
+  "9357078",
+  "16471",
+  "9853877",
+  "879598",
+  "568748",
+  "5205857",
+  "297810",
+  "303504",
+  "1096514"
+ ]
+}

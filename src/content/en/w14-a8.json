@@ -2,31 +2,27 @@
  "id": "en-w14-a8",
  "weekId": "en-w14",
  "language": "en",
- "title": "Mais palavras e conversa",
+ "title": "Mais palavras, frases reais 2",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "habit",
-     "translation": "hábito"
+     "term": "seldom",
+     "translation": "raramente"
     },
     {
-     "term": "tie",
-     "translation": "gravata"
+     "term": "rarely",
+     "translation": "raramente"
     },
     {
-     "term": "cost",
-     "translation": "custar"
+     "term": "weekly",
+     "translation": "semanal"
     },
     {
-     "term": "sauce",
-     "translation": "molho"
-    },
-    {
-     "term": "accept",
-     "translation": "aceitar"
+     "term": "monthly",
+     "translation": "mensal"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "habit",
-     "translation": "hábito"
+     "term": "seldom",
+     "translation": "raramente"
     },
     {
-     "term": "tie",
-     "translation": "gravata"
+     "term": "rarely",
+     "translation": "raramente"
     },
     {
-     "term": "cost",
-     "translation": "custar"
+     "term": "weekly",
+     "translation": "semanal"
     },
     {
-     "term": "sauce",
-     "translation": "molho"
-    },
-    {
-     "term": "accept",
-     "translation": "aceitar"
+     "term": "monthly",
+     "translation": "mensal"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "permission",
-     "translation": "permissão"
+     "term": "yearly",
+     "translation": "anual"
     },
     {
-     "term": "dangerous",
-     "translation": "perigoso"
+     "term": "classroom",
+     "translation": "sala de aula"
     },
     {
-     "term": "mention",
-     "translation": "mencionar"
+     "term": "blackboard",
+     "translation": "quadro-negro"
     },
     {
-     "term": "appointment",
-     "translation": "hora marcada"
+     "term": "ruler",
+     "translation": "régua"
     },
     {
-     "term": "pleased",
-     "translation": "satisfeito"
+     "term": "grade",
+     "translation": "nota"
     }
    ]
   },
@@ -91,277 +83,253 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "permission",
-     "translation": "permissão"
+     "term": "yearly",
+     "translation": "anual"
     },
     {
-     "term": "dangerous",
-     "translation": "perigoso"
+     "term": "classroom",
+     "translation": "sala de aula"
     },
     {
-     "term": "mention",
-     "translation": "mencionar"
+     "term": "blackboard",
+     "translation": "quadro-negro"
     },
     {
-     "term": "appointment",
-     "translation": "hora marcada"
+     "term": "ruler",
+     "translation": "régua"
     },
     {
-     "term": "pleased",
-     "translation": "satisfeito"
+     "term": "grade",
+     "translation": "nota"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w14-a8-s1",
-   "explanation": "habit = hábito",
+   "explanation": "seldom = raramente",
    "example": {
-    "text": "This is already a habit.",
-    "translation": "Isso já se tornou um hábito."
+    "text": "I seldom eat at home.",
+    "translation": "Eu raramente como em casa."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is already a habit.",
+   "text": "I seldom eat at home.",
    "rate": 0.95,
    "options": [
-    "Isso já se tornou um hábito.",
-    "Quanto custa essa gravata?",
-    "Quanto custa isso?"
+    "Eu raramente como em casa.",
+    "Meus filhos raramente saem.",
+    "Comprei uma revista semanal."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Quanto custa essa gravata?” se diz “How much is this tie?”.",
-    "“Quanto custa isso?” se diz “How much does that cost?”."
+    "“Meus filhos raramente saem.” se diz “My children rarely go outside.”.",
+    "“Comprei uma revista semanal.” se diz “I bought a weekly magazine.”."
    ]
   },
   {
    "id": "en-w14-a8-s2",
-   "explanation": "tie = gravata",
+   "explanation": "rarely = raramente",
    "example": {
-    "text": "How much is this tie?",
-    "translation": "Quanto custa essa gravata?"
+    "text": "My children rarely go outside.",
+    "translation": "Meus filhos raramente saem."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Quanto custa essa gravata?”",
+   "prompt": "Monte: “Meus filhos raramente saem.”",
    "tokens": [
-    "How",
-    "much",
-    "is",
-    "this",
-    "tie"
+    "My",
+    "children",
+    "rarely",
+    "go",
+    "outside"
    ],
-   "answer": "How much is this tie"
+   "answer": "My children rarely go outside"
   },
   {
    "id": "en-w14-a8-s3",
-   "explanation": "cost = custar",
+   "explanation": "weekly = semanal",
    "example": {
-    "text": "How much does that cost?",
-    "translation": "Quanto custa isso?"
+    "text": "I bought a weekly magazine.",
+    "translation": "Comprei uma revista semanal."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "How much does that ___? (Quanto custa isso?)",
+   "prompt": "I bought a ___ magazine. (Comprei uma revista semanal.)",
    "answers": [
-    "cost"
+    "weekly"
    ]
   },
   {
    "id": "en-w14-a8-s4",
-   "explanation": "sauce = molho",
+   "explanation": "monthly = mensal",
    "example": {
-    "text": "Is tomato sauce healthy?",
-    "translation": "O molho de tomate é saudável?"
+    "text": "She isn't paid monthly, but daily.",
+    "translation": "Ela não é paga por mês, mas por dia."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Is tomato sauce healthy?",
+   "text": "She isn't paid monthly, but daily.",
    "rate": 0.95,
    "options": [
-    "O molho de tomate é saudável?",
-    "Vocês aceitam este cartão?",
-    "Eu não preciso da sua permissão."
+    "Ela não é paga por mês, mas por dia.",
+    "Eu visito a cidade anualmente.",
+    "Estou na sala de aula."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Vocês aceitam este cartão?” se diz “Do you accept this card?”.",
-    "“Eu não preciso da sua permissão.” se diz “I don't need your permission.”."
+    "“Eu visito a cidade anualmente.” se diz “I visit the city yearly.”.",
+    "“Estou na sala de aula.” se diz “I am in the classroom.”."
    ]
   },
   {
    "id": "en-w14-a8-s5",
-   "explanation": "accept = aceitar",
+   "explanation": "yearly = anual",
    "example": {
-    "text": "Do you accept this card?",
-    "translation": "Vocês aceitam este cartão?"
+    "text": "I visit the city yearly.",
+    "translation": "Eu visito a cidade anualmente."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Vocês aceitam este cartão?”",
+   "prompt": "Monte: “Eu visito a cidade anualmente.”",
    "tokens": [
-    "Do",
-    "you",
-    "accept",
-    "this",
-    "card"
+    "I",
+    "visit",
+    "the",
+    "city",
+    "yearly"
    ],
-   "answer": "Do you accept this card"
+   "answer": "I visit the city yearly"
   },
   {
    "id": "en-w14-a8-s6",
-   "explanation": "permission = permissão",
+   "explanation": "classroom = sala de aula",
    "example": {
-    "text": "I don't need your permission.",
-    "translation": "Eu não preciso da sua permissão."
+    "text": "I am in the classroom.",
+    "translation": "Estou na sala de aula."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I don't need your ___. (Eu não preciso da sua permissão.)",
+   "prompt": "I am in the ___. (Estou na sala de aula.)",
    "answers": [
-    "permission"
+    "classroom"
    ]
   },
   {
    "id": "en-w14-a8-s7",
-   "explanation": "dangerous = perigoso",
+   "explanation": "blackboard = quadro-negro",
    "example": {
-    "text": "She is beautiful, but dangerous.",
-    "translation": "Ela é bonita, mas perigosa."
+    "text": "Look at the blackboard.",
+    "translation": "Olhe para o quadro."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "She is beautiful, but dangerous.",
+   "text": "Look at the blackboard.",
    "rate": 0.95,
    "options": [
-    "Você mencionou o meu livro?",
-    "Ela é bonita, mas perigosa.",
-    "Você tem compromisso?"
+    "Você tem uma régua?",
+    "Olhe para o quadro.",
+    "Em que série você está?"
    ],
    "answer": 1,
    "why": [
-    "“Você mencionou o meu livro?” se diz “Did you mention my book?”.",
+    "“Você tem uma régua?” se diz “Do you have a ruler?”.",
     "",
-    "“Você tem compromisso?” se diz “Do you have an appointment?”."
+    "“Em que série você está?” se diz “What grade are you in?”."
    ]
   },
   {
    "id": "en-w14-a8-s8",
-   "explanation": "mention = mencionar",
+   "explanation": "ruler = régua",
    "example": {
-    "text": "Did you mention my book?",
-    "translation": "Você mencionou o meu livro?"
+    "text": "Do you have a ruler?",
+    "translation": "Você tem uma régua?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você mencionou o meu livro?”",
+   "prompt": "Monte: “Você tem uma régua?”",
    "tokens": [
-    "Did",
+    "Do",
     "you",
-    "mention",
-    "my",
-    "book"
+    "have",
+    "a",
+    "ruler"
    ],
-   "answer": "Did you mention my book"
+   "answer": "Do you have a ruler"
   },
   {
    "id": "en-w14-a8-s9",
-   "explanation": "appointment = hora marcada",
+   "explanation": "grade = nota",
    "example": {
-    "text": "Do you have an appointment?",
-    "translation": "Você tem compromisso?"
+    "text": "What grade are you in?",
+    "translation": "Em que série você está?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Do you have an ___? (Você tem compromisso?)",
+   "prompt": "What ___ are you in? (Em que série você está?)",
    "answers": [
-    "appointment"
-   ]
-  },
-  {
-   "id": "en-w14-a8-s10",
-   "explanation": "pleased = satisfeito",
-   "example": {
-    "text": "I'm pleased to meet you.",
-    "translation": "Estou encantado em conhecê-la."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I'm pleased to meet you.",
-   "rate": 0.95,
-   "options": [
-    "Isso já se tornou um hábito.",
-    "Estou encantado em conhecê-la.",
-    "Quanto custa essa gravata?"
-   ],
-   "answer": 1,
-   "why": [
-    "“Isso já se tornou um hábito.” se diz “This is already a habit.”.",
-    "",
-    "“Quanto custa essa gravata?” se diz “How much is this tie?”."
+    "grade"
    ]
   },
   {
    "id": "en-w14-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "This is already a habit.",
+   "text": "I seldom eat at home.",
    "answers": [
-    "This is already a habit."
+    "I seldom eat at home."
    ],
-   "explanation": "Isso já se tornou um hábito.",
+   "explanation": "Eu raramente como em casa.",
    "lang": "en",
    "example": {
-    "text": "This is already a habit.",
-    "translation": "Isso já se tornou um hábito."
+    "text": "I seldom eat at home.",
+    "translation": "Eu raramente como em casa."
    }
   },
   {
-   "id": "en-w14-a8-chat",
-   "type": "chat",
-   "skill": "reading",
-   "explanation": "Responda ao que a pessoa disse.",
-   "speaker": "Man",
-   "line": {
-    "text": "Good evening. How can I help you?",
-    "translation": "Boa noite. Como posso ajudar?"
-   },
-   "options": [
+   "type": "reading",
+   "title": "The lost glasses",
+   "sentences": [
     {
-     "text": "The shower doesn't work.",
-     "translation": "O chuveiro não funciona.",
-     "ok": true,
-     "reply": {
-      "text": "I'm very sorry. We'll change your room.",
-      "translation": "Sinto muito. Vamos trocar o seu quarto."
-     }
+     "text": "I was looking for my glasses all morning.",
+     "translation": "Procurei meus óculos a manhã toda."
     },
     {
-     "text": "I'd like to book a room.",
-     "translation": "Eu gostaria de reservar um quarto.",
-     "ok": true,
-     "reply": {
-      "text": "Of course. For how many days?",
-      "translation": "Claro. Para quantos dias?"
-     }
+     "text": "I looked in the kitchen, where I usually leave them.",
+     "translation": "Olhei na cozinha, onde geralmente os deixo."
     },
     {
-     "text": "Give me a room now!",
-     "translation": "Me dê um quarto agora!",
-     "ok": false,
-     "reply": {
-      "text": "Excuse me?",
-      "translation": "Como é?"
-     },
-     "why": "A frase se entende, mas é grosseira. Use I'd like to… ou Could I…"
+     "text": "Then I called the friend who was with me yesterday.",
+     "translation": "Depois liguei para a amiga que estava comigo ontem."
+    },
+    {
+     "text": "She told me they were on my head.",
+     "translation": "Ela me disse que estavam na minha cabeça."
     }
+   ]
+  },
+  {
+   "id": "en-w14-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde estavam os óculos?",
+   "options": [
+    "Na cozinha",
+    "Com a amiga",
+    "Na cabeça"
+   ],
+   "answer": 2,
+   "explanation": "Na cabeça.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
    ],
    "example": {
-    "text": "The shower doesn't work.",
-    "translation": "O chuveiro não funciona."
+    "text": "She told me they were on my head.",
+    "translation": "Ela me disse que estavam na minha cabeça."
    }
   }
  ],
@@ -370,7 +338,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "This is already a habit.\nHow much is this tie?\nHow much does that cost?",
+  "model": "I seldom eat at home.\nMy children rarely go outside.\nI bought a weekly magazine.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -380,85 +348,77 @@
  "vocabulary": [
   {
    "id": "en-w14-a8-v1",
-   "term": "habit",
-   "translation": "hábito",
-   "example": "This is already a habit.",
-   "exampleTranslation": "Isso já se tornou um hábito."
+   "term": "seldom",
+   "translation": "raramente",
+   "example": "I seldom eat at home.",
+   "exampleTranslation": "Eu raramente como em casa."
   },
   {
    "id": "en-w14-a8-v2",
-   "term": "tie",
-   "translation": "gravata",
-   "example": "How much is this tie?",
-   "exampleTranslation": "Quanto custa essa gravata?"
+   "term": "rarely",
+   "translation": "raramente",
+   "example": "My children rarely go outside.",
+   "exampleTranslation": "Meus filhos raramente saem."
   },
   {
    "id": "en-w14-a8-v3",
-   "term": "cost",
-   "translation": "custar",
-   "example": "How much does that cost?",
-   "exampleTranslation": "Quanto custa isso?"
+   "term": "weekly",
+   "translation": "semanal",
+   "example": "I bought a weekly magazine.",
+   "exampleTranslation": "Comprei uma revista semanal."
   },
   {
    "id": "en-w14-a8-v4",
-   "term": "sauce",
-   "translation": "molho",
-   "example": "Is tomato sauce healthy?",
-   "exampleTranslation": "O molho de tomate é saudável?"
+   "term": "monthly",
+   "translation": "mensal",
+   "example": "She isn't paid monthly, but daily.",
+   "exampleTranslation": "Ela não é paga por mês, mas por dia."
   },
   {
    "id": "en-w14-a8-v5",
-   "term": "accept",
-   "translation": "aceitar",
-   "example": "Do you accept this card?",
-   "exampleTranslation": "Vocês aceitam este cartão?"
+   "term": "yearly",
+   "translation": "anual",
+   "example": "I visit the city yearly.",
+   "exampleTranslation": "Eu visito a cidade anualmente."
   },
   {
    "id": "en-w14-a8-v6",
-   "term": "permission",
-   "translation": "permissão",
-   "example": "I don't need your permission.",
-   "exampleTranslation": "Eu não preciso da sua permissão."
+   "term": "classroom",
+   "translation": "sala de aula",
+   "example": "I am in the classroom.",
+   "exampleTranslation": "Estou na sala de aula."
   },
   {
    "id": "en-w14-a8-v7",
-   "term": "dangerous",
-   "translation": "perigoso",
-   "example": "She is beautiful, but dangerous.",
-   "exampleTranslation": "Ela é bonita, mas perigosa."
+   "term": "blackboard",
+   "translation": "quadro-negro",
+   "example": "Look at the blackboard.",
+   "exampleTranslation": "Olhe para o quadro."
   },
   {
    "id": "en-w14-a8-v8",
-   "term": "mention",
-   "translation": "mencionar",
-   "example": "Did you mention my book?",
-   "exampleTranslation": "Você mencionou o meu livro?"
+   "term": "ruler",
+   "translation": "régua",
+   "example": "Do you have a ruler?",
+   "exampleTranslation": "Você tem uma régua?"
   },
   {
    "id": "en-w14-a8-v9",
-   "term": "appointment",
-   "translation": "hora marcada",
-   "example": "Do you have an appointment?",
-   "exampleTranslation": "Você tem compromisso?"
-  },
-  {
-   "id": "en-w14-a8-v10",
-   "term": "pleased",
-   "translation": "satisfeito",
-   "example": "I'm pleased to meet you.",
-   "exampleTranslation": "Estou encantado em conhecê-la."
+   "term": "grade",
+   "translation": "nota",
+   "example": "What grade are you in?",
+   "exampleTranslation": "Em que série você está?"
   }
  ],
  "sources": [
-  "6130949",
-  "60733",
-  "403115",
-  "10109812",
-  "61255",
-  "1625171",
-  "1009228",
-  "321546",
-  "324736",
-  "63898"
+  "5851453",
+  "1699377",
+  "258507",
+  "1540768",
+  "259888",
+  "436381",
+  "241500",
+  "10679604",
+  "16248"
  ]
 }

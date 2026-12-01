@@ -1,0 +1,380 @@
+{
+ "id": "en-w04-a12",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "boyfriend",
+     "translation": "namorado"
+    },
+    {
+     "term": "borrow",
+     "translation": "pegar emprestado"
+    },
+    {
+     "term": "excellent",
+     "translation": "excelente"
+    },
+    {
+     "term": "autumn",
+     "translation": "outono"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "boyfriend",
+     "translation": "namorado"
+    },
+    {
+     "term": "borrow",
+     "translation": "pegar emprestado"
+    },
+    {
+     "term": "excellent",
+     "translation": "excelente"
+    },
+    {
+     "term": "autumn",
+     "translation": "outono"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "clever",
+     "translation": "inteligente"
+    },
+    {
+     "term": "history",
+     "translation": "história (matéria)"
+    },
+    {
+     "term": "grass",
+     "translation": "grama"
+    },
+    {
+     "term": "animal",
+     "translation": "animal"
+    },
+    {
+     "term": "ice",
+     "translation": "gelo"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "clever",
+     "translation": "inteligente"
+    },
+    {
+     "term": "history",
+     "translation": "história (matéria)"
+    },
+    {
+     "term": "grass",
+     "translation": "grama"
+    },
+    {
+     "term": "animal",
+     "translation": "animal"
+    },
+    {
+     "term": "ice",
+     "translation": "gelo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w04-a12-s1",
+   "explanation": "boyfriend = namorado",
+   "example": {
+    "text": "Do you have a boyfriend?",
+    "translation": "Você tem namorado?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you have a boyfriend?",
+   "rate": 0.8,
+   "options": [
+    "Posso pegar a sua caneta emprestada?",
+    "Você tem namorado?",
+    "Ela é uma excelente estudante."
+   ],
+   "answer": 1,
+   "why": [
+    "“Posso pegar a sua caneta emprestada?” se diz “Can I borrow your pen?”.",
+    "",
+    "“Ela é uma excelente estudante.” se diz “She is an excellent student.”."
+   ]
+  },
+  {
+   "id": "en-w04-a12-s2",
+   "explanation": "borrow = pegar emprestado",
+   "example": {
+    "text": "Can I borrow your pen?",
+    "translation": "Posso pegar a sua caneta emprestada?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Posso pegar a sua caneta emprestada?”",
+   "tokens": [
+    "Can",
+    "I",
+    "borrow",
+    "your",
+    "pen"
+   ],
+   "answer": "Can I borrow your pen"
+  },
+  {
+   "id": "en-w04-a12-s3",
+   "explanation": "excellent = excelente",
+   "example": {
+    "text": "She is an excellent student.",
+    "translation": "Ela é uma excelente estudante."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She is an ___ student. (Ela é uma excelente estudante.)",
+   "answers": [
+    "excellent"
+   ]
+  },
+  {
+   "id": "en-w04-a12-s4",
+   "explanation": "autumn = outono",
+   "example": {
+    "text": "Dogs like the autumn.",
+    "translation": "Os cães gostam do outono."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Dogs like the autumn.",
+   "rate": 0.8,
+   "options": [
+    "Eu sei que você é inteligente.",
+    "Estamos muito interessados na história.",
+    "Os cães gostam do outono."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu sei que você é inteligente.” se diz “I know you are clever.”.",
+    "“Estamos muito interessados na história.” se diz “We are very interested in the history.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w04-a12-s5",
+   "explanation": "clever = inteligente",
+   "example": {
+    "text": "I know you are clever.",
+    "translation": "Eu sei que você é inteligente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sei que você é inteligente.”",
+   "tokens": [
+    "I",
+    "know",
+    "you",
+    "are",
+    "clever"
+   ],
+   "answer": "I know you are clever"
+  },
+  {
+   "id": "en-w04-a12-s6",
+   "explanation": "history = história (matéria)",
+   "example": {
+    "text": "We are very interested in the history.",
+    "translation": "Estamos muito interessados na história."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We are very interested in the ___. (Estamos muito interessados na história.)",
+   "answers": [
+    "history"
+   ]
+  },
+  {
+   "id": "en-w04-a12-s7",
+   "explanation": "grass = grama",
+   "example": {
+    "text": "My dog sometimes eats grass.",
+    "translation": "Meu cachorro às vezes come mato."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My dog sometimes eats grass.",
+   "rate": 0.8,
+   "options": [
+    "Este animal é muito inteligente.",
+    "Você anda no gelo.",
+    "Meu cachorro às vezes come mato."
+   ],
+   "answer": 2,
+   "why": [
+    "“Este animal é muito inteligente.” se diz “This animal is very clever.”.",
+    "“Você anda no gelo.” se diz “You walk on the ice.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w04-a12-s8",
+   "explanation": "animal = animal",
+   "example": {
+    "text": "This animal is very clever.",
+    "translation": "Este animal é muito inteligente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este animal é muito inteligente.”",
+   "tokens": [
+    "This",
+    "animal",
+    "is",
+    "very",
+    "clever"
+   ],
+   "answer": "This animal is very clever"
+  },
+  {
+   "id": "en-w04-a12-s9",
+   "explanation": "ice = gelo",
+   "example": {
+    "text": "You walk on the ice.",
+    "translation": "Você anda no gelo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You walk on the ___. (Você anda no gelo.)",
+   "answers": [
+    "ice"
+   ]
+  },
+  {
+   "id": "en-w04-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Do you have a boyfriend?",
+   "answers": [
+    "Do you have a boyfriend?"
+   ],
+   "explanation": "Você tem namorado?",
+   "lang": "en",
+   "example": {
+    "text": "Do you have a boyfriend?",
+    "translation": "Você tem namorado?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w04-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Do you have a boyfriend?\nCan I borrow your pen?\nShe is an excellent student.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w04-a12-v1",
+   "term": "boyfriend",
+   "translation": "namorado",
+   "example": "Do you have a boyfriend?",
+   "exampleTranslation": "Você tem namorado?"
+  },
+  {
+   "id": "en-w04-a12-v2",
+   "term": "borrow",
+   "translation": "pegar emprestado",
+   "example": "Can I borrow your pen?",
+   "exampleTranslation": "Posso pegar a sua caneta emprestada?"
+  },
+  {
+   "id": "en-w04-a12-v3",
+   "term": "excellent",
+   "translation": "excelente",
+   "example": "She is an excellent student.",
+   "exampleTranslation": "Ela é uma excelente estudante."
+  },
+  {
+   "id": "en-w04-a12-v4",
+   "term": "autumn",
+   "translation": "outono",
+   "example": "Dogs like the autumn.",
+   "exampleTranslation": "Os cães gostam do outono."
+  },
+  {
+   "id": "en-w04-a12-v5",
+   "term": "clever",
+   "translation": "inteligente",
+   "example": "I know you are clever.",
+   "exampleTranslation": "Eu sei que você é inteligente."
+  },
+  {
+   "id": "en-w04-a12-v6",
+   "term": "history",
+   "translation": "história (matéria)",
+   "example": "We are very interested in the history.",
+   "exampleTranslation": "Estamos muito interessados na história."
+  },
+  {
+   "id": "en-w04-a12-v7",
+   "term": "grass",
+   "translation": "grama",
+   "example": "My dog sometimes eats grass.",
+   "exampleTranslation": "Meu cachorro às vezes come mato."
+  },
+  {
+   "id": "en-w04-a12-v8",
+   "term": "animal",
+   "translation": "animal",
+   "example": "This animal is very clever.",
+   "exampleTranslation": "Este animal é muito inteligente."
+  },
+  {
+   "id": "en-w04-a12-v9",
+   "term": "ice",
+   "translation": "gelo",
+   "example": "You walk on the ice.",
+   "exampleTranslation": "Você anda no gelo."
+  }
+ ],
+ "sources": [
+  "540088",
+  "33772",
+  "317255",
+  "2743752",
+  "71467",
+  "22629",
+  "954186",
+  "57637",
+  "1098104"
+ ]
+}

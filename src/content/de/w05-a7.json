@@ -9,20 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "ganz",
-     "translation": "bem, todo"
+     "term": "Ordnung",
+     "translation": "ordem"
     },
     {
-     "term": "dafür",
-     "translation": "para isso"
+     "term": "diesem",
+     "translation": "este (depois de in, mit)"
     },
     {
-     "term": "Junge",
-     "translation": "menino, jovem"
-    },
-    {
-     "term": "bereit",
-     "translation": "pronto, disposto"
+     "term": "Unser",
+     "translation": "nosso"
     }
    ]
   },
@@ -33,20 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "ganz",
-     "translation": "bem, todo"
+     "term": "Ordnung",
+     "translation": "ordem"
     },
     {
-     "term": "dafür",
-     "translation": "para isso"
+     "term": "diesem",
+     "translation": "este (depois de in, mit)"
     },
     {
-     "term": "Junge",
-     "translation": "menino, jovem"
-    },
-    {
-     "term": "bereit",
-     "translation": "pronto, disposto"
+     "term": "Unser",
+     "translation": "nosso"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,20 +47,20 @@
    "type": "words",
    "items": [
     {
+     "term": "Junge",
+     "translation": "menino, jovem"
+    },
+    {
+     "term": "deinem",
+     "translation": "seu (depois de mit, in)"
+    },
+    {
      "term": "bisschen",
      "translation": "(ein bisschen) um pouco"
     },
     {
      "term": "hört",
      "translation": "(ele) ouve"
-    },
-    {
-     "term": "verstanden",
-     "translation": "entendido"
-    },
-    {
-     "term": "denkst",
-     "translation": "(você) pensa"
     }
    ]
   },
@@ -79,20 +71,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "Junge",
+     "translation": "menino, jovem"
+    },
+    {
+     "term": "deinem",
+     "translation": "seu (depois de mit, in)"
+    },
+    {
      "term": "bisschen",
      "translation": "(ein bisschen) um pouco"
     },
     {
      "term": "hört",
      "translation": "(ele) ouve"
-    },
-    {
-     "term": "verstanden",
-     "translation": "entendido"
-    },
-    {
-     "term": "denkst",
-     "translation": "(você) pensa"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -101,12 +93,12 @@
    "type": "words",
    "items": [
     {
-     "term": "bedeutet",
-     "translation": "significa"
+     "term": "verstanden",
+     "translation": "entendido"
     },
     {
-     "term": "Freundin",
-     "translation": "amiga, namorada"
+     "term": "verloren",
+     "translation": "perdido"
     },
     {
      "term": "Café",
@@ -125,12 +117,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "bedeutet",
-     "translation": "significa"
+     "term": "verstanden",
+     "translation": "entendido"
     },
     {
-     "term": "Freundin",
-     "translation": "amiga, namorada"
+     "term": "verloren",
+     "translation": "perdido"
     },
     {
      "term": "Café",
@@ -145,207 +137,185 @@
   },
   {
    "id": "de-w05-a7-s1",
-   "explanation": "ganz = bem, todo",
+   "explanation": "Ordnung = ordem",
    "example": {
-    "text": "Ich bin noch nicht ganz wach.",
-    "translation": "Eu ainda não estou completamente acordado."
+    "text": "Es ist alles in Ordnung.",
+    "translation": "Está tudo certo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich bin noch nicht ganz wach.",
+   "text": "Es ist alles in Ordnung.",
    "rate": 0.8,
    "options": [
-    "Não tenho tempo para isto.",
-    "Sou menino.",
-    "Eu ainda não estou completamente acordado."
+    "O que você está vendo nessa imagem?",
+    "Nossa vida está em jogo.",
+    "Está tudo certo."
    ],
    "answer": 2,
    "why": [
-    "“Não tenho tempo para isto.” se diz “Ich habe keine Zeit dafür.”.",
-    "“Sou menino.” se diz “Ich bin ein Junge.”.",
+    "“O que você está vendo nessa imagem?” se diz “Was siehst du auf diesem Bild?”.",
+    "“Nossa vida está em jogo.” se diz “Unser Leben steht auf dem Spiel.”.",
     ""
    ]
   },
   {
    "id": "de-w05-a7-s2",
-   "explanation": "dafür = para isso",
+   "explanation": "diesem = este (depois de in, mit)",
    "example": {
-    "text": "Ich habe keine Zeit dafür.",
-    "translation": "Não tenho tempo para isto."
+    "text": "Was siehst du auf diesem Bild?",
+    "translation": "O que você está vendo nessa imagem?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Não tenho tempo para isto.”",
+   "prompt": "Monte: “O que você está vendo nessa imagem?”",
    "tokens": [
-    "Ich",
-    "habe",
-    "keine",
-    "Zeit",
-    "dafür"
+    "Was",
+    "siehst",
+    "du",
+    "auf",
+    "diesem",
+    "Bild"
    ],
-   "answer": "Ich habe keine Zeit dafür"
+   "answer": "Was siehst du auf diesem Bild"
   },
   {
    "id": "de-w05-a7-s3",
+   "explanation": "Unser = nosso",
+   "example": {
+    "text": "Unser Leben steht auf dem Spiel.",
+    "translation": "Nossa vida está em jogo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ Leben steht auf dem Spiel. (Nossa vida está em jogo.)",
+   "answers": [
+    "Unser"
+   ]
+  },
+  {
+   "id": "de-w05-a7-s4",
    "explanation": "Junge = menino, jovem",
    "example": {
     "text": "Ich bin ein Junge.",
     "translation": "Sou menino."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich bin ein ___. (Sou menino.)",
-   "answers": [
-    "Junge"
-   ]
-  },
-  {
-   "id": "de-w05-a7-s4",
-   "explanation": "bereit = pronto, disposto",
-   "example": {
-    "text": "Sind wir bereit dafür?",
-    "translation": "Estamos prontos para isso?"
-   },
    "type": "listen",
    "skill": "listening",
-   "text": "Sind wir bereit dafür?",
+   "text": "Ich bin ein Junge.",
    "rate": 0.8,
    "options": [
-    "Preciso de um pouco de café.",
-    "Ele não para de falar.",
-    "Estamos prontos para isso?"
+    "Não conte para o seu pai!",
+    "Falo um pouco de espanhol.",
+    "Sou menino."
    ],
    "answer": 2,
    "why": [
-    "“Preciso de um pouco de café.” se diz “Ich brauche ein bisschen Kaffee.”.",
-    "“Ele não para de falar.” se diz “Er hört nicht auf zu reden.”.",
+    "“Não conte para o seu pai!” se diz “Sage es nicht deinem Vater!”.",
+    "“Falo um pouco de espanhol.” se diz “Ich spreche ein bisschen Spanisch.”.",
     ""
    ]
   },
   {
    "id": "de-w05-a7-s5",
-   "explanation": "bisschen = (ein bisschen) um pouco",
+   "explanation": "deinem = seu (depois de mit, in)",
    "example": {
-    "text": "Ich brauche ein bisschen Kaffee.",
-    "translation": "Preciso de um pouco de café."
+    "text": "Sage es nicht deinem Vater!",
+    "translation": "Não conte para o seu pai!"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Preciso de um pouco de café.”",
+   "prompt": "Monte: “Não conte para o seu pai!”",
    "tokens": [
-    "Ich",
-    "brauche",
-    "ein",
-    "bisschen",
-    "Kaffee"
+    "Sage",
+    "es",
+    "nicht",
+    "deinem",
+    "Vater"
    ],
-   "answer": "Ich brauche ein bisschen Kaffee"
+   "answer": "Sage es nicht deinem Vater"
   },
   {
    "id": "de-w05-a7-s6",
+   "explanation": "bisschen = (ein bisschen) um pouco",
+   "example": {
+    "text": "Ich spreche ein bisschen Spanisch.",
+    "translation": "Falo um pouco de espanhol."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich spreche ein ___ Spanisch. (Falo um pouco de espanhol.)",
+   "answers": [
+    "bisschen"
+   ]
+  },
+  {
+   "id": "de-w05-a7-s7",
    "explanation": "hört = (ele) ouve",
    "example": {
     "text": "Er hört nicht auf zu reden.",
     "translation": "Ele não para de falar."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Er ___ nicht auf zu reden. (Ele não para de falar.)",
-   "answers": [
-    "hört"
-   ]
-  },
-  {
-   "id": "de-w05-a7-s7",
-   "explanation": "verstanden = entendido",
-   "example": {
-    "text": "Ich habe alles verstanden.",
-    "translation": "Eu entendi tudo."
-   },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich habe alles verstanden.",
+   "text": "Er hört nicht auf zu reden.",
    "rate": 0.8,
    "options": [
-    "Você pensa demais.",
-    "Isso significa muito para mim.",
-    "Eu entendi tudo."
+    "Eu entendi tudo.",
+    "Você perdeu muito sangue.",
+    "Ele não para de falar."
    ],
    "answer": 2,
    "why": [
-    "“Você pensa demais.” se diz “Du denkst zu viel.”.",
-    "“Isso significa muito para mim.” se diz “Es bedeutet mir viel.”.",
+    "“Eu entendi tudo.” se diz “Ich habe alles verstanden.”.",
+    "“Você perdeu muito sangue.” se diz “Du hast viel Blut verloren.”.",
     ""
    ]
   },
   {
    "id": "de-w05-a7-s8",
-   "explanation": "denkst = (você) pensa",
+   "explanation": "verstanden = entendido",
    "example": {
-    "text": "Du denkst zu viel.",
-    "translation": "Você pensa demais."
+    "text": "Ich habe alles verstanden.",
+    "translation": "Eu entendi tudo."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você pensa demais.”",
+   "prompt": "Monte: “Eu entendi tudo.”",
    "tokens": [
-    "Du",
-    "denkst",
-    "zu",
-    "viel"
+    "Ich",
+    "habe",
+    "alles",
+    "verstanden"
    ],
-   "answer": "Du denkst zu viel"
+   "answer": "Ich habe alles verstanden"
   },
   {
    "id": "de-w05-a7-s9",
-   "explanation": "bedeutet = significa",
+   "explanation": "verloren = perdido",
    "example": {
-    "text": "Es bedeutet mir viel.",
-    "translation": "Isso significa muito para mim."
+    "text": "Du hast viel Blut verloren.",
+    "translation": "Você perdeu muito sangue."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Es ___ mir viel. (Isso significa muito para mim.)",
+   "prompt": "Du hast viel Blut ___. (Você perdeu muito sangue.)",
    "answers": [
-    "bedeutet"
-   ]
-  },
-  {
-   "id": "de-w05-a7-s10",
-   "explanation": "Freundin = amiga, namorada",
-   "example": {
-    "text": "Er hat keine Freundin.",
-    "translation": "Ele não tem namorada."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Er hat keine Freundin.",
-   "rate": 0.8,
-   "options": [
-    "Eu ainda não estou completamente acordado.",
-    "Não tenho tempo para isto.",
-    "Ele não tem namorada."
-   ],
-   "answer": 2,
-   "why": [
-    "“Eu ainda não estou completamente acordado.” se diz “Ich bin noch nicht ganz wach.”.",
-    "“Não tenho tempo para isto.” se diz “Ich habe keine Zeit dafür.”.",
-    ""
+    "verloren"
    ]
   },
   {
    "id": "de-w05-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich bin noch nicht ganz wach.",
+   "text": "Es ist alles in Ordnung.",
    "answers": [
-    "Ich bin noch nicht ganz wach."
+    "Es ist alles in Ordnung."
    ],
-   "explanation": "Eu ainda não estou completamente acordado.",
+   "explanation": "Está tudo certo.",
    "lang": "de",
    "example": {
-    "text": "Ich bin noch nicht ganz wach.",
-    "translation": "Eu ainda não estou completamente acordado."
+    "text": "Es ist alles in Ordnung.",
+    "translation": "Está tudo certo."
    }
   },
   {
@@ -398,7 +368,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich bin noch nicht ganz wach.\nIch habe keine Zeit dafür.\nIch bin ein Junge.",
+  "model": "Es ist alles in Ordnung.\nWas siehst du auf diesem Bild?\nUnser Leben steht auf dem Spiel.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -408,73 +378,66 @@
  "vocabulary": [
   {
    "id": "de-w05-a7-v1",
-   "term": "ganz",
-   "translation": "bem, todo",
-   "example": "Ich bin noch nicht ganz wach.",
-   "exampleTranslation": "Eu ainda não estou completamente acordado."
+   "term": "Ordnung",
+   "translation": "ordem",
+   "example": "Es ist alles in Ordnung.",
+   "exampleTranslation": "Está tudo certo."
   },
   {
    "id": "de-w05-a7-v2",
-   "term": "dafür",
-   "translation": "para isso",
-   "example": "Ich habe keine Zeit dafür.",
-   "exampleTranslation": "Não tenho tempo para isto."
+   "term": "diesem",
+   "translation": "este (depois de in, mit)",
+   "example": "Was siehst du auf diesem Bild?",
+   "exampleTranslation": "O que você está vendo nessa imagem?"
   },
   {
    "id": "de-w05-a7-v3",
+   "term": "Unser",
+   "translation": "nosso",
+   "example": "Unser Leben steht auf dem Spiel.",
+   "exampleTranslation": "Nossa vida está em jogo."
+  },
+  {
+   "id": "de-w05-a7-v4",
    "term": "Junge",
    "translation": "menino, jovem",
    "example": "Ich bin ein Junge.",
    "exampleTranslation": "Sou menino."
   },
   {
-   "id": "de-w05-a7-v4",
-   "term": "bereit",
-   "translation": "pronto, disposto",
-   "example": "Sind wir bereit dafür?",
-   "exampleTranslation": "Estamos prontos para isso?"
-  },
-  {
    "id": "de-w05-a7-v5",
-   "term": "bisschen",
-   "translation": "(ein bisschen) um pouco",
-   "example": "Ich brauche ein bisschen Kaffee.",
-   "exampleTranslation": "Preciso de um pouco de café."
+   "term": "deinem",
+   "translation": "seu (depois de mit, in)",
+   "example": "Sage es nicht deinem Vater!",
+   "exampleTranslation": "Não conte para o seu pai!"
   },
   {
    "id": "de-w05-a7-v6",
+   "term": "bisschen",
+   "translation": "(ein bisschen) um pouco",
+   "example": "Ich spreche ein bisschen Spanisch.",
+   "exampleTranslation": "Falo um pouco de espanhol."
+  },
+  {
+   "id": "de-w05-a7-v7",
    "term": "hört",
    "translation": "(ele) ouve",
    "example": "Er hört nicht auf zu reden.",
    "exampleTranslation": "Ele não para de falar."
   },
   {
-   "id": "de-w05-a7-v7",
+   "id": "de-w05-a7-v8",
    "term": "verstanden",
    "translation": "entendido",
    "example": "Ich habe alles verstanden.",
    "exampleTranslation": "Eu entendi tudo."
   },
   {
-   "id": "de-w05-a7-v8",
-   "term": "denkst",
-   "translation": "(você) pensa",
-   "example": "Du denkst zu viel.",
-   "exampleTranslation": "Você pensa demais."
-  },
-  {
    "id": "de-w05-a7-v9",
-   "term": "bedeutet",
-   "translation": "significa",
-   "example": "Es bedeutet mir viel.",
-   "exampleTranslation": "Isso significa muito para mim."
-  },
-  {
-   "id": "de-w05-a7-v10",
-   "term": "Freundin",
-   "translation": "amiga, namorada",
-   "example": "Er hat keine Freundin.",
-   "exampleTranslation": "Ele não tem namorada."
+   "term": "verloren",
+   "translation": "perdido",
+   "example": "Du hast viel Blut verloren.",
+   "exampleTranslation": "Você perdeu muito sangue."
   },
   {
    "id": "de-w05-a7-x1",
@@ -492,15 +455,14 @@
   }
  ],
  "sources": [
-  "2489269",
-  "1688253",
+  "923969",
+  "656749",
+  "5167117",
   "360793",
-  "3609911",
-  "2063726",
+  "1743549",
+  "352794",
   "10010919",
   "5609027",
-  "404228",
-  "2770976",
-  "424758"
+  "3359210"
  ]
 }

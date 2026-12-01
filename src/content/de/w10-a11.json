@@ -1,0 +1,371 @@
+{
+ "id": "de-w10-a11",
+ "weekId": "de-w10",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Miete",
+     "translation": "aluguel"
+    },
+    {
+     "term": "der Vermieter",
+     "translation": "dono do imóvel"
+    },
+    {
+     "term": "die Krawatte",
+     "translation": "gravata"
+    },
+    {
+     "term": "die Unterwäsche",
+     "translation": "roupa íntima"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Miete",
+     "translation": "aluguel"
+    },
+    {
+     "term": "der Vermieter",
+     "translation": "dono do imóvel"
+    },
+    {
+     "term": "die Krawatte",
+     "translation": "gravata"
+    },
+    {
+     "term": "die Unterwäsche",
+     "translation": "roupa íntima"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Schmuck",
+     "translation": "joias"
+    },
+    {
+     "term": "die Ampel",
+     "translation": "semáforo"
+    },
+    {
+     "term": "das Benzin",
+     "translation": "gasolina"
+    },
+    {
+     "term": "die Temperatur",
+     "translation": "temperatura"
+    },
+    {
+     "term": "vorgestern",
+     "translation": "anteontem"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Schmuck",
+     "translation": "joias"
+    },
+    {
+     "term": "die Ampel",
+     "translation": "semáforo"
+    },
+    {
+     "term": "das Benzin",
+     "translation": "gasolina"
+    },
+    {
+     "term": "die Temperatur",
+     "translation": "temperatura"
+    },
+    {
+     "term": "vorgestern",
+     "translation": "anteontem"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w10-a11-s1",
+   "explanation": "Miete = aluguel",
+   "example": {
+    "text": "Die Miete ist zu teuer.",
+    "translation": "O aluguel é caro demais."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Miete ist zu teuer.",
+   "rate": 0.95,
+   "options": [
+    "O dono do imóvel mora no primeiro andar.",
+    "O aluguel é caro demais.",
+    "Ele usa uma gravata vermelha."
+   ],
+   "answer": 1,
+   "why": [
+    "“O dono do imóvel mora no primeiro andar.” se diz “Der Vermieter wohnt im ersten Stock.”.",
+    "",
+    "“Ele usa uma gravata vermelha.” se diz “Er trägt eine rote Krawatte.”."
+   ]
+  },
+  {
+   "id": "de-w10-a11-s2",
+   "explanation": "Vermieter = dono do imóvel",
+   "example": {
+    "text": "Der Vermieter wohnt im ersten Stock.",
+    "translation": "O dono do imóvel mora no primeiro andar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O dono do imóvel mora no primeiro andar.”",
+   "tokens": [
+    "Der",
+    "Vermieter",
+    "wohnt",
+    "im",
+    "ersten",
+    "Stock"
+   ],
+   "answer": "Der Vermieter wohnt im ersten Stock"
+  },
+  {
+   "id": "de-w10-a11-s3",
+   "explanation": "Krawatte = gravata",
+   "example": {
+    "text": "Er trägt eine rote Krawatte.",
+    "translation": "Ele usa uma gravata vermelha."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er trägt eine rote ___. (Ele usa uma gravata vermelha.)",
+   "answers": [
+    "Krawatte"
+   ]
+  },
+  {
+   "id": "de-w10-a11-s4",
+   "explanation": "Unterwäsche = roupa íntima",
+   "example": {
+    "text": "Die Unterwäsche ist neu.",
+    "translation": "A roupa íntima é nova."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Unterwäsche ist neu.",
+   "rate": 0.95,
+   "options": [
+    "As joias são muito caras.",
+    "O semáforo está vermelho.",
+    "A roupa íntima é nova."
+   ],
+   "answer": 2,
+   "why": [
+    "“As joias são muito caras.” se diz “Der Schmuck ist sehr teuer.”.",
+    "“O semáforo está vermelho.” se diz “Die Ampel ist rot.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w10-a11-s5",
+   "explanation": "Schmuck = joias",
+   "example": {
+    "text": "Der Schmuck ist sehr teuer.",
+    "translation": "As joias são muito caras."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “As joias são muito caras.”",
+   "tokens": [
+    "Der",
+    "Schmuck",
+    "ist",
+    "sehr",
+    "teuer"
+   ],
+   "answer": "Der Schmuck ist sehr teuer"
+  },
+  {
+   "id": "de-w10-a11-s6",
+   "explanation": "Ampel = semáforo",
+   "example": {
+    "text": "Die Ampel ist rot.",
+    "translation": "O semáforo está vermelho."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist rot. (O semáforo está vermelho.)",
+   "answers": [
+    "Ampel"
+   ]
+  },
+  {
+   "id": "de-w10-a11-s7",
+   "explanation": "Benzin = gasolina",
+   "example": {
+    "text": "Das Benzin ist sehr teuer.",
+    "translation": "A gasolina está muito cara."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das Benzin ist sehr teuer.",
+   "rate": 0.95,
+   "options": [
+    "A temperatura está muito alta.",
+    "Anteontem eu estava doente.",
+    "A gasolina está muito cara."
+   ],
+   "answer": 2,
+   "why": [
+    "“A temperatura está muito alta.” se diz “Die Temperatur ist sehr hoch.”.",
+    "“Anteontem eu estava doente.” se diz “Vorgestern war ich krank.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w10-a11-s8",
+   "explanation": "Temperatur = temperatura",
+   "example": {
+    "text": "Die Temperatur ist sehr hoch.",
+    "translation": "A temperatura está muito alta."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A temperatura está muito alta.”",
+   "tokens": [
+    "Die",
+    "Temperatur",
+    "ist",
+    "sehr",
+    "hoch"
+   ],
+   "answer": "Die Temperatur ist sehr hoch"
+  },
+  {
+   "id": "de-w10-a11-s9",
+   "explanation": "vorgestern = anteontem",
+   "example": {
+    "text": "Vorgestern war ich krank.",
+    "translation": "Anteontem eu estava doente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ war ich krank. (Anteontem eu estava doente.)",
+   "answers": [
+    "Vorgestern"
+   ]
+  },
+  {
+   "id": "de-w10-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Die Miete ist zu teuer.",
+   "answers": [
+    "Die Miete ist zu teuer."
+   ],
+   "explanation": "O aluguel é caro demais.",
+   "lang": "de",
+   "example": {
+    "text": "Die Miete ist zu teuer.",
+    "translation": "O aluguel é caro demais."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w10-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Die Miete ist zu teuer.\nDer Vermieter wohnt im ersten Stock.\nEr trägt eine rote Krawatte.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w10-a11-v1",
+   "term": "die Miete",
+   "translation": "aluguel",
+   "example": "Die Miete ist zu teuer.",
+   "exampleTranslation": "O aluguel é caro demais."
+  },
+  {
+   "id": "de-w10-a11-v2",
+   "term": "der Vermieter",
+   "translation": "dono do imóvel",
+   "example": "Der Vermieter wohnt im ersten Stock.",
+   "exampleTranslation": "O dono do imóvel mora no primeiro andar."
+  },
+  {
+   "id": "de-w10-a11-v3",
+   "term": "die Krawatte",
+   "translation": "gravata",
+   "example": "Er trägt eine rote Krawatte.",
+   "exampleTranslation": "Ele usa uma gravata vermelha."
+  },
+  {
+   "id": "de-w10-a11-v4",
+   "term": "die Unterwäsche",
+   "translation": "roupa íntima",
+   "example": "Die Unterwäsche ist neu.",
+   "exampleTranslation": "A roupa íntima é nova."
+  },
+  {
+   "id": "de-w10-a11-v5",
+   "term": "der Schmuck",
+   "translation": "joias",
+   "example": "Der Schmuck ist sehr teuer.",
+   "exampleTranslation": "As joias são muito caras."
+  },
+  {
+   "id": "de-w10-a11-v6",
+   "term": "die Ampel",
+   "translation": "semáforo",
+   "example": "Die Ampel ist rot.",
+   "exampleTranslation": "O semáforo está vermelho."
+  },
+  {
+   "id": "de-w10-a11-v7",
+   "term": "das Benzin",
+   "translation": "gasolina",
+   "example": "Das Benzin ist sehr teuer.",
+   "exampleTranslation": "A gasolina está muito cara."
+  },
+  {
+   "id": "de-w10-a11-v8",
+   "term": "die Temperatur",
+   "translation": "temperatura",
+   "example": "Die Temperatur ist sehr hoch.",
+   "exampleTranslation": "A temperatura está muito alta."
+  },
+  {
+   "id": "de-w10-a11-v9",
+   "term": "vorgestern",
+   "translation": "anteontem",
+   "example": "Vorgestern war ich krank.",
+   "exampleTranslation": "Anteontem eu estava doente."
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,370 @@
+{
+ "id": "de-w09-a14",
+ "weekId": "de-w09",
+ "language": "de",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "übersetzen",
+     "translation": "traduzir"
+    },
+    {
+     "term": "buchstabieren",
+     "translation": "soletrar"
+    },
+    {
+     "term": "die Chefin",
+     "translation": "chefe (mulher)"
+    },
+    {
+     "term": "die Besprechung",
+     "translation": "reunião"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "übersetzen",
+     "translation": "traduzir"
+    },
+    {
+     "term": "buchstabieren",
+     "translation": "soletrar"
+    },
+    {
+     "term": "die Chefin",
+     "translation": "chefe (mulher)"
+    },
+    {
+     "term": "die Besprechung",
+     "translation": "reunião"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Vertrag",
+     "translation": "contrato"
+    },
+    {
+     "term": "arbeitslos",
+     "translation": "desempregado"
+    },
+    {
+     "term": "kündigen",
+     "translation": "pedir demissão, cancelar"
+    },
+    {
+     "term": "der Ingenieur",
+     "translation": "engenheiro"
+    },
+    {
+     "term": "der Koch",
+     "translation": "cozinheiro"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Vertrag",
+     "translation": "contrato"
+    },
+    {
+     "term": "arbeitslos",
+     "translation": "desempregado"
+    },
+    {
+     "term": "kündigen",
+     "translation": "pedir demissão, cancelar"
+    },
+    {
+     "term": "der Ingenieur",
+     "translation": "engenheiro"
+    },
+    {
+     "term": "der Koch",
+     "translation": "cozinheiro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w09-a14-s1",
+   "explanation": "übersetzen = traduzir",
+   "example": {
+    "text": "Kannst du das übersetzen?",
+    "translation": "Você pode traduzir isso?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Kannst du das übersetzen?",
+   "rate": 0.95,
+   "options": [
+    "O senhor pode soletrar, por favor?",
+    "Você pode traduzir isso?",
+    "Minha chefe é muito simpática."
+   ],
+   "answer": 1,
+   "why": [
+    "“O senhor pode soletrar, por favor?” se diz “Können Sie das bitte buchstabieren?”.",
+    "",
+    "“Minha chefe é muito simpática.” se diz “Meine Chefin ist sehr nett.”."
+   ]
+  },
+  {
+   "id": "de-w09-a14-s2",
+   "explanation": "buchstabieren = soletrar",
+   "example": {
+    "text": "Können Sie das bitte buchstabieren?",
+    "translation": "O senhor pode soletrar, por favor?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O senhor pode soletrar, por favor?”",
+   "tokens": [
+    "Können",
+    "Sie",
+    "das",
+    "bitte",
+    "buchstabieren"
+   ],
+   "answer": "Können Sie das bitte buchstabieren"
+  },
+  {
+   "id": "de-w09-a14-s3",
+   "explanation": "Chefin = chefe (mulher)",
+   "example": {
+    "text": "Meine Chefin ist sehr nett.",
+    "translation": "Minha chefe é muito simpática."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Meine ___ ist sehr nett. (Minha chefe é muito simpática.)",
+   "answers": [
+    "Chefin"
+   ]
+  },
+  {
+   "id": "de-w09-a14-s4",
+   "explanation": "Besprechung = reunião",
+   "example": {
+    "text": "Die Besprechung beginnt um neun.",
+    "translation": "A reunião começa às nove."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Besprechung beginnt um neun.",
+   "rate": 0.95,
+   "options": [
+    "O contrato está em cima da mesa.",
+    "A reunião começa às nove.",
+    "Meu irmão está desempregado."
+   ],
+   "answer": 1,
+   "why": [
+    "“O contrato está em cima da mesa.” se diz “Der Vertrag liegt auf dem Tisch.”.",
+    "",
+    "“Meu irmão está desempregado.” se diz “Mein Bruder ist arbeitslos.”."
+   ]
+  },
+  {
+   "id": "de-w09-a14-s5",
+   "explanation": "Vertrag = contrato",
+   "example": {
+    "text": "Der Vertrag liegt auf dem Tisch.",
+    "translation": "O contrato está em cima da mesa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O contrato está em cima da mesa.”",
+   "tokens": [
+    "Der",
+    "Vertrag",
+    "liegt",
+    "auf",
+    "dem",
+    "Tisch"
+   ],
+   "answer": "Der Vertrag liegt auf dem Tisch"
+  },
+  {
+   "id": "de-w09-a14-s6",
+   "explanation": "arbeitslos = desempregado",
+   "example": {
+    "text": "Mein Bruder ist arbeitslos.",
+    "translation": "Meu irmão está desempregado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein Bruder ist ___. (Meu irmão está desempregado.)",
+   "answers": [
+    "arbeitslos"
+   ]
+  },
+  {
+   "id": "de-w09-a14-s7",
+   "explanation": "kündigen = pedir demissão, cancelar",
+   "example": {
+    "text": "Ich will nicht kündigen.",
+    "translation": "Não quero pedir demissão."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich will nicht kündigen.",
+   "rate": 0.95,
+   "options": [
+    "Meu pai é engenheiro.",
+    "O cozinheiro é muito bom.",
+    "Não quero pedir demissão."
+   ],
+   "answer": 2,
+   "why": [
+    "“Meu pai é engenheiro.” se diz “Mein Vater ist Ingenieur.”.",
+    "“O cozinheiro é muito bom.” se diz “Der Koch ist sehr gut.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w09-a14-s8",
+   "explanation": "Ingenieur = engenheiro",
+   "example": {
+    "text": "Mein Vater ist Ingenieur.",
+    "translation": "Meu pai é engenheiro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu pai é engenheiro.”",
+   "tokens": [
+    "Mein",
+    "Vater",
+    "ist",
+    "Ingenieur"
+   ],
+   "answer": "Mein Vater ist Ingenieur"
+  },
+  {
+   "id": "de-w09-a14-s9",
+   "explanation": "Koch = cozinheiro",
+   "example": {
+    "text": "Der Koch ist sehr gut.",
+    "translation": "O cozinheiro é muito bom."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ ist sehr gut. (O cozinheiro é muito bom.)",
+   "answers": [
+    "Koch"
+   ]
+  },
+  {
+   "id": "de-w09-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Kannst du das übersetzen?",
+   "answers": [
+    "Kannst du das übersetzen?"
+   ],
+   "explanation": "Você pode traduzir isso?",
+   "lang": "de",
+   "example": {
+    "text": "Kannst du das übersetzen?",
+    "translation": "Você pode traduzir isso?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w09-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Kannst du das übersetzen?\nKönnen Sie das bitte buchstabieren?\nMeine Chefin ist sehr nett.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w09-a14-v1",
+   "term": "übersetzen",
+   "translation": "traduzir",
+   "example": "Kannst du das übersetzen?",
+   "exampleTranslation": "Você pode traduzir isso?"
+  },
+  {
+   "id": "de-w09-a14-v2",
+   "term": "buchstabieren",
+   "translation": "soletrar",
+   "example": "Können Sie das bitte buchstabieren?",
+   "exampleTranslation": "O senhor pode soletrar, por favor?"
+  },
+  {
+   "id": "de-w09-a14-v3",
+   "term": "die Chefin",
+   "translation": "chefe (mulher)",
+   "example": "Meine Chefin ist sehr nett.",
+   "exampleTranslation": "Minha chefe é muito simpática."
+  },
+  {
+   "id": "de-w09-a14-v4",
+   "term": "die Besprechung",
+   "translation": "reunião",
+   "example": "Die Besprechung beginnt um neun.",
+   "exampleTranslation": "A reunião começa às nove."
+  },
+  {
+   "id": "de-w09-a14-v5",
+   "term": "der Vertrag",
+   "translation": "contrato",
+   "example": "Der Vertrag liegt auf dem Tisch.",
+   "exampleTranslation": "O contrato está em cima da mesa."
+  },
+  {
+   "id": "de-w09-a14-v6",
+   "term": "arbeitslos",
+   "translation": "desempregado",
+   "example": "Mein Bruder ist arbeitslos.",
+   "exampleTranslation": "Meu irmão está desempregado."
+  },
+  {
+   "id": "de-w09-a14-v7",
+   "term": "kündigen",
+   "translation": "pedir demissão, cancelar",
+   "example": "Ich will nicht kündigen.",
+   "exampleTranslation": "Não quero pedir demissão."
+  },
+  {
+   "id": "de-w09-a14-v8",
+   "term": "der Ingenieur",
+   "translation": "engenheiro",
+   "example": "Mein Vater ist Ingenieur.",
+   "exampleTranslation": "Meu pai é engenheiro."
+  },
+  {
+   "id": "de-w09-a14-v9",
+   "term": "der Koch",
+   "translation": "cozinheiro",
+   "example": "Der Koch ist sehr gut.",
+   "exampleTranslation": "O cozinheiro é muito bom."
+  }
+ ],
+ "sources": []
+}

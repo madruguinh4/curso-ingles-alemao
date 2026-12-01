@@ -1,0 +1,380 @@
+{
+ "id": "en-w14-a14",
+ "weekId": "en-w14",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "nephew",
+     "translation": "sobrinho"
+    },
+    {
+     "term": "niece",
+     "translation": "sobrinha"
+    },
+    {
+     "term": "grandson",
+     "translation": "neto"
+    },
+    {
+     "term": "twin",
+     "translation": "gêmeo"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "nephew",
+     "translation": "sobrinho"
+    },
+    {
+     "term": "niece",
+     "translation": "sobrinha"
+    },
+    {
+     "term": "grandson",
+     "translation": "neto"
+    },
+    {
+     "term": "twin",
+     "translation": "gêmeo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "bride",
+     "translation": "noiva"
+    },
+    {
+     "term": "marriage",
+     "translation": "casamento"
+    },
+    {
+     "term": "divorce",
+     "translation": "divórcio"
+    },
+    {
+     "term": "relative",
+     "translation": "parente"
+    },
+    {
+     "term": "guy",
+     "translation": "cara (pessoa)"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bride",
+     "translation": "noiva"
+    },
+    {
+     "term": "marriage",
+     "translation": "casamento"
+    },
+    {
+     "term": "divorce",
+     "translation": "divórcio"
+    },
+    {
+     "term": "relative",
+     "translation": "parente"
+    },
+    {
+     "term": "guy",
+     "translation": "cara (pessoa)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w14-a14-s1",
+   "explanation": "nephew = sobrinho",
+   "example": {
+    "text": "He isn't her son, but her nephew.",
+    "translation": "Ele não é filho dela, mas sobrinho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "He isn't her son, but her nephew.",
+   "rate": 0.95,
+   "options": [
+    "Ele não é filho dela, mas sobrinho.",
+    "Eu não tenho sobrinha.",
+    "Meu neto ainda é um bebê."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu não tenho sobrinha.” se diz “I don't have a niece.”.",
+    "“Meu neto ainda é um bebê.” se diz “My grandson is still a baby.”."
+   ]
+  },
+  {
+   "id": "en-w14-a14-s2",
+   "explanation": "niece = sobrinha",
+   "example": {
+    "text": "I don't have a niece.",
+    "translation": "Eu não tenho sobrinha."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não tenho sobrinha.”",
+   "tokens": [
+    "I",
+    "don't",
+    "have",
+    "a",
+    "niece"
+   ],
+   "answer": "I don't have a niece"
+  },
+  {
+   "id": "en-w14-a14-s3",
+   "explanation": "grandson = neto",
+   "example": {
+    "text": "My grandson is still a baby.",
+    "translation": "Meu neto ainda é um bebê."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My ___ is still a baby. (Meu neto ainda é um bebê.)",
+   "answers": [
+    "grandson"
+   ]
+  },
+  {
+   "id": "en-w14-a14-s4",
+   "explanation": "twin = gêmeo",
+   "example": {
+    "text": "I have a twin sister.",
+    "translation": "Eu tenho uma irmã gêmea."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have a twin sister.",
+   "rate": 0.95,
+   "options": [
+    "Eu tenho uma irmã gêmea.",
+    "A noiva parecia muito bonita.",
+    "Estamos trabalhando em nosso matrimônio."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A noiva parecia muito bonita.” se diz “The bride looked very beautiful.”.",
+    "“Estamos trabalhando em nosso matrimônio.” se diz “We're working on our marriage.”."
+   ]
+  },
+  {
+   "id": "en-w14-a14-s5",
+   "explanation": "bride = noiva",
+   "example": {
+    "text": "The bride looked very beautiful.",
+    "translation": "A noiva parecia muito bonita."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A noiva parecia muito bonita.”",
+   "tokens": [
+    "The",
+    "bride",
+    "looked",
+    "very",
+    "beautiful"
+   ],
+   "answer": "The bride looked very beautiful"
+  },
+  {
+   "id": "en-w14-a14-s6",
+   "explanation": "marriage = casamento",
+   "example": {
+    "text": "We're working on our marriage.",
+    "translation": "Estamos trabalhando em nosso matrimônio."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "We're working on our ___. (Estamos trabalhando em nosso matrimônio.)",
+   "answers": [
+    "marriage"
+   ]
+  },
+  {
+   "id": "en-w14-a14-s7",
+   "explanation": "divorce = divórcio",
+   "example": {
+    "text": "Nothing should prevent divorce.",
+    "translation": "Nada deveria impedir o divórcio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Nothing should prevent divorce.",
+   "rate": 0.95,
+   "options": [
+    "Nada deveria impedir o divórcio.",
+    "Você não é meu parente.",
+    "Esse é o novo cara?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você não é meu parente.” se diz “You are not my relative.”.",
+    "“Esse é o novo cara?” se diz “Is that the new guy?”."
+   ]
+  },
+  {
+   "id": "en-w14-a14-s8",
+   "explanation": "relative = parente",
+   "example": {
+    "text": "You are not my relative.",
+    "translation": "Você não é meu parente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você não é meu parente.”",
+   "tokens": [
+    "You",
+    "are",
+    "not",
+    "my",
+    "relative"
+   ],
+   "answer": "You are not my relative"
+  },
+  {
+   "id": "en-w14-a14-s9",
+   "explanation": "guy = cara (pessoa)",
+   "example": {
+    "text": "Is that the new guy?",
+    "translation": "Esse é o novo cara?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Is that the new ___? (Esse é o novo cara?)",
+   "answers": [
+    "guy"
+   ]
+  },
+  {
+   "id": "en-w14-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "He isn't her son, but her nephew.",
+   "answers": [
+    "He isn't her son, but her nephew."
+   ],
+   "explanation": "Ele não é filho dela, mas sobrinho.",
+   "lang": "en",
+   "example": {
+    "text": "He isn't her son, but her nephew.",
+    "translation": "Ele não é filho dela, mas sobrinho."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w14-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "He isn't her son, but her nephew.\nI don't have a niece.\nMy grandson is still a baby.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w14-a14-v1",
+   "term": "nephew",
+   "translation": "sobrinho",
+   "example": "He isn't her son, but her nephew.",
+   "exampleTranslation": "Ele não é filho dela, mas sobrinho."
+  },
+  {
+   "id": "en-w14-a14-v2",
+   "term": "niece",
+   "translation": "sobrinha",
+   "example": "I don't have a niece.",
+   "exampleTranslation": "Eu não tenho sobrinha."
+  },
+  {
+   "id": "en-w14-a14-v3",
+   "term": "grandson",
+   "translation": "neto",
+   "example": "My grandson is still a baby.",
+   "exampleTranslation": "Meu neto ainda é um bebê."
+  },
+  {
+   "id": "en-w14-a14-v4",
+   "term": "twin",
+   "translation": "gêmeo",
+   "example": "I have a twin sister.",
+   "exampleTranslation": "Eu tenho uma irmã gêmea."
+  },
+  {
+   "id": "en-w14-a14-v5",
+   "term": "bride",
+   "translation": "noiva",
+   "example": "The bride looked very beautiful.",
+   "exampleTranslation": "A noiva parecia muito bonita."
+  },
+  {
+   "id": "en-w14-a14-v6",
+   "term": "marriage",
+   "translation": "casamento",
+   "example": "We're working on our marriage.",
+   "exampleTranslation": "Estamos trabalhando em nosso matrimônio."
+  },
+  {
+   "id": "en-w14-a14-v7",
+   "term": "divorce",
+   "translation": "divórcio",
+   "example": "Nothing should prevent divorce.",
+   "exampleTranslation": "Nada deveria impedir o divórcio."
+  },
+  {
+   "id": "en-w14-a14-v8",
+   "term": "relative",
+   "translation": "parente",
+   "example": "You are not my relative.",
+   "exampleTranslation": "Você não é meu parente."
+  },
+  {
+   "id": "en-w14-a14-v9",
+   "term": "guy",
+   "translation": "cara (pessoa)",
+   "example": "Is that the new guy?",
+   "exampleTranslation": "Esse é o novo cara?"
+  }
+ ],
+ "sources": [
+  "8525354",
+  "2361186",
+  "814624",
+  "1541447",
+  "23732",
+  "1126731",
+  "1181126",
+  "11130642",
+  "1886901"
+ ]
+}

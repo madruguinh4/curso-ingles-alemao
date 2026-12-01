@@ -2,31 +2,27 @@
  "id": "en-w16-a9",
  "weekId": "en-w16",
  "language": "en",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "significant",
-     "translation": "significativo"
+     "term": "rush",
+     "translation": "correria"
     },
     {
-     "term": "Speed",
-     "translation": "velocidade"
+     "term": "Pause",
+     "translation": "pausa"
     },
     {
-     "term": "south",
-     "translation": "sul"
+     "term": "thief",
+     "translation": "ladrão"
     },
     {
-     "term": "unhappy",
-     "translation": "infeliz"
-    },
-    {
-     "term": "adventure",
-     "translation": "aventura"
+     "term": "election",
+     "translation": "eleição"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "significant",
-     "translation": "significativo"
+     "term": "rush",
+     "translation": "correria"
     },
     {
-     "term": "Speed",
-     "translation": "velocidade"
+     "term": "Pause",
+     "translation": "pausa"
     },
     {
-     "term": "south",
-     "translation": "sul"
+     "term": "thief",
+     "translation": "ladrão"
     },
     {
-     "term": "unhappy",
-     "translation": "infeliz"
-    },
-    {
-     "term": "adventure",
-     "translation": "aventura"
+     "term": "election",
+     "translation": "eleição"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "blood",
-     "translation": "sangue"
+     "term": "vote",
+     "translation": "votar"
     },
     {
-     "term": "increase",
-     "translation": "aumentar"
+     "term": "citizen",
+     "translation": "cidadão"
     },
     {
-     "term": "confused",
-     "translation": "confuso"
+     "term": "army",
+     "translation": "exército"
     },
     {
-     "term": "brilliant",
-     "translation": "brilhante"
+     "term": "weapon",
+     "translation": "arma"
     },
     {
-     "term": "beauty",
-     "translation": "beleza"
+     "term": "Victory",
+     "translation": "vitória"
     }
    ]
   },
@@ -91,230 +83,252 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "blood",
-     "translation": "sangue"
+     "term": "vote",
+     "translation": "votar"
     },
     {
-     "term": "increase",
-     "translation": "aumentar"
+     "term": "citizen",
+     "translation": "cidadão"
     },
     {
-     "term": "confused",
-     "translation": "confuso"
+     "term": "army",
+     "translation": "exército"
     },
     {
-     "term": "brilliant",
-     "translation": "brilhante"
+     "term": "weapon",
+     "translation": "arma"
     },
     {
-     "term": "beauty",
-     "translation": "beleza"
+     "term": "Victory",
+     "translation": "vitória"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w16-a9-s1",
-   "explanation": "significant = significativo",
+   "explanation": "rush = correria",
    "example": {
-    "text": "Do you think that's significant?",
-    "translation": "Você acha que isso é significativo?"
+    "text": "Yes, I'm in a rush.",
+    "translation": "Sim, estou com pressa."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Do you think that's significant?",
+   "text": "Yes, I'm in a rush.",
    "rate": 1.05,
    "options": [
-    "Velocidade não é tudo.",
-    "Você acha que isso é significativo?",
-    "Para que lado fica o sul?"
+    "Pausa o jogo.",
+    "Sim, estou com pressa.",
+    "Sabemos que você é o ladrão."
    ],
    "answer": 1,
    "why": [
-    "“Velocidade não é tudo.” se diz “Speed isn't everything.”.",
+    "“Pausa o jogo.” se diz “Pause the game.”.",
     "",
-    "“Para que lado fica o sul?” se diz “Which way is south?”."
+    "“Sabemos que você é o ladrão.” se diz “We know you're the thief.”."
    ]
   },
   {
    "id": "en-w16-a9-s2",
-   "explanation": "Speed = velocidade",
+   "explanation": "Pause = pausa",
    "example": {
-    "text": "Speed isn't everything.",
-    "translation": "Velocidade não é tudo."
+    "text": "Pause the game.",
+    "translation": "Pausa o jogo."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Velocidade não é tudo.”",
+   "prompt": "Monte: “Pausa o jogo.”",
    "tokens": [
-    "Speed",
-    "isn't",
-    "everything"
+    "Pause",
+    "the",
+    "game"
    ],
-   "answer": "Speed isn't everything"
+   "answer": "Pause the game"
   },
   {
    "id": "en-w16-a9-s3",
-   "explanation": "south = sul",
+   "explanation": "thief = ladrão",
    "example": {
-    "text": "Which way is south?",
-    "translation": "Para que lado fica o sul?"
+    "text": "We know you're the thief.",
+    "translation": "Sabemos que você é o ladrão."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Which way is ___? (Para que lado fica o sul?)",
+   "prompt": "We know you're the ___. (Sabemos que você é o ladrão.)",
    "answers": [
-    "south"
+    "thief"
    ]
   },
   {
    "id": "en-w16-a9-s4",
-   "explanation": "unhappy = infeliz",
+   "explanation": "election = eleição",
    "example": {
-    "text": "She lived an unhappy life.",
-    "translation": "Ela vivia uma vida infeliz."
+    "text": "He won the next election.",
+    "translation": "Ele ganhou a eleição seguinte."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "She lived an unhappy life.",
+   "text": "He won the next election.",
    "rate": 1.05,
    "options": [
-    "Cada viagem é uma aventura.",
-    "Eu não vejo sangue.",
-    "Ela vivia uma vida infeliz."
+    "Em quem eu deveria votar?",
+    "Sou um cidadão da Terra.",
+    "Ele ganhou a eleição seguinte."
    ],
    "answer": 2,
    "why": [
-    "“Cada viagem é uma aventura.” se diz “Every trip is an adventure.”.",
-    "“Eu não vejo sangue.” se diz “I don't see any blood.”.",
+    "“Em quem eu deveria votar?” se diz “Who should I vote for?”.",
+    "“Sou um cidadão da Terra.” se diz “I'm a citizen of Earth.”.",
     ""
    ]
   },
   {
    "id": "en-w16-a9-s5",
-   "explanation": "adventure = aventura",
+   "explanation": "vote = votar",
    "example": {
-    "text": "Every trip is an adventure.",
-    "translation": "Cada viagem é uma aventura."
+    "text": "Who should I vote for?",
+    "translation": "Em quem eu deveria votar?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Cada viagem é uma aventura.”",
+   "prompt": "Monte: “Em quem eu deveria votar?”",
    "tokens": [
-    "Every",
-    "trip",
-    "is",
-    "an",
-    "adventure"
+    "Who",
+    "should",
+    "I",
+    "vote",
+    "for"
    ],
-   "answer": "Every trip is an adventure"
+   "answer": "Who should I vote for"
   },
   {
    "id": "en-w16-a9-s6",
-   "explanation": "blood = sangue",
+   "explanation": "citizen = cidadão",
    "example": {
-    "text": "I don't see any blood.",
-    "translation": "Eu não vejo sangue."
+    "text": "I'm a citizen of Earth.",
+    "translation": "Sou um cidadão da Terra."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I don't see any ___. (Eu não vejo sangue.)",
+   "prompt": "I'm a ___ of Earth. (Sou um cidadão da Terra.)",
    "answers": [
-    "blood"
+    "citizen"
    ]
   },
   {
    "id": "en-w16-a9-s7",
-   "explanation": "increase = aumentar",
+   "explanation": "army = exército",
    "example": {
-    "text": "They asked for an increase of salary.",
-    "translation": "Eles solicitaram um aumento de salário."
+    "text": "I was in the army.",
+    "translation": "Eu servi no exército."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "They asked for an increase of salary.",
+   "text": "I was in the army.",
    "rate": 1.05,
    "options": [
-    "Eles estão confusos, não estão?",
-    "Ela tem um futuro brilhante.",
-    "Eles solicitaram um aumento de salário."
+    "Nós não encontramos nenhuma arma.",
+    "A vitória está do nosso lado.",
+    "Eu servi no exército."
    ],
    "answer": 2,
    "why": [
-    "“Eles estão confusos, não estão?” se diz “They are confused, aren't they?”.",
-    "“Ela tem um futuro brilhante.” se diz “She has a brilliant future.”.",
+    "“Nós não encontramos nenhuma arma.” se diz “We didn't find a weapon.”.",
+    "“A vitória está do nosso lado.” se diz “Victory is on our side.”.",
     ""
    ]
   },
   {
    "id": "en-w16-a9-s8",
-   "explanation": "confused = confuso",
+   "explanation": "weapon = arma",
    "example": {
-    "text": "They are confused, aren't they?",
-    "translation": "Eles estão confusos, não estão?"
+    "text": "We didn't find a weapon.",
+    "translation": "Nós não encontramos nenhuma arma."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eles estão confusos, não estão?”",
+   "prompt": "Monte: “Nós não encontramos nenhuma arma.”",
    "tokens": [
-    "They",
-    "are",
-    "confused",
-    "aren't",
-    "they"
+    "We",
+    "didn't",
+    "find",
+    "a",
+    "weapon"
    ],
-   "answer": "They are confused aren't they"
+   "answer": "We didn't find a weapon"
   },
   {
    "id": "en-w16-a9-s9",
-   "explanation": "brilliant = brilhante",
+   "explanation": "Victory = vitória",
    "example": {
-    "text": "She has a brilliant future.",
-    "translation": "Ela tem um futuro brilhante."
+    "text": "Victory is on our side.",
+    "translation": "A vitória está do nosso lado."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "She has a ___ future. (Ela tem um futuro brilhante.)",
+   "prompt": "___ is on our side. (A vitória está do nosso lado.)",
    "answers": [
-    "brilliant"
-   ]
-  },
-  {
-   "id": "en-w16-a9-s10",
-   "explanation": "beauty = beleza",
-   "example": {
-    "text": "Truth is more important than beauty.",
-    "translation": "A verdade é mais importante do que a beleza."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Truth is more important than beauty.",
-   "rate": 1.05,
-   "options": [
-    "A verdade é mais importante do que a beleza.",
-    "Você acha que isso é significativo?",
-    "Velocidade não é tudo."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Você acha que isso é significativo?” se diz “Do you think that's significant?”.",
-    "“Velocidade não é tudo.” se diz “Speed isn't everything.”."
+    "Victory"
    ]
   },
   {
    "id": "en-w16-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Do you think that's significant?",
+   "text": "Yes, I'm in a rush.",
    "answers": [
-    "Do you think that's significant?"
+    "Yes, I'm in a rush."
    ],
-   "explanation": "Você acha que isso é significativo?",
+   "explanation": "Sim, estou com pressa.",
    "lang": "en",
    "example": {
-    "text": "Do you think that's significant?",
-    "translation": "Você acha que isso é significativo?"
+    "text": "Yes, I'm in a rush.",
+    "translation": "Sim, estou com pressa."
+   }
+  },
+  {
+   "id": "en-w16-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "I lost my job. What would you do?",
+    "translation": "Perdi meu emprego. O que você faria?"
+   },
+   "options": [
+    {
+     "text": "If I were you, I'd rest first.",
+     "translation": "Se eu fosse você, descansaria primeiro.",
+     "ok": true,
+     "reply": {
+      "text": "Thanks. I'm really tired.",
+      "translation": "Obrigada. Estou muito cansada."
+     }
+    },
+    {
+     "text": "I'd look for a new job.",
+     "translation": "Eu procuraria um novo emprego.",
+     "ok": true,
+     "reply": {
+      "text": "You're right. I'll start tomorrow.",
+      "translation": "Você tem razão. Começo amanhã."
+     }
+    },
+    {
+     "text": "You should have been better.",
+     "translation": "Você deveria ter sido melhor.",
+     "ok": false,
+     "reply": {
+      "text": "Oh. Thanks a lot.",
+      "translation": "Ah. Muito obrigada."
+     },
+     "why": "A frase está certa, mas culpa a pessoa. Para apoiar, dê um conselho: If I were you…"
+    }
+   ],
+   "example": {
+    "text": "If I were you, I'd rest first.",
+    "translation": "Se eu fosse você, descansaria primeiro."
    }
   }
  ],
@@ -323,7 +337,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Do you think that's significant?\nSpeed isn't everything.\nWhich way is south?",
+  "model": "Yes, I'm in a rush.\nPause the game.\nWe know you're the thief.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -333,85 +347,77 @@
  "vocabulary": [
   {
    "id": "en-w16-a9-v1",
-   "term": "significant",
-   "translation": "significativo",
-   "example": "Do you think that's significant?",
-   "exampleTranslation": "Você acha que isso é significativo?"
+   "term": "rush",
+   "translation": "correria",
+   "example": "Yes, I'm in a rush.",
+   "exampleTranslation": "Sim, estou com pressa."
   },
   {
    "id": "en-w16-a9-v2",
-   "term": "Speed",
-   "translation": "velocidade",
-   "example": "Speed isn't everything.",
-   "exampleTranslation": "Velocidade não é tudo."
+   "term": "Pause",
+   "translation": "pausa",
+   "example": "Pause the game.",
+   "exampleTranslation": "Pausa o jogo."
   },
   {
    "id": "en-w16-a9-v3",
-   "term": "south",
-   "translation": "sul",
-   "example": "Which way is south?",
-   "exampleTranslation": "Para que lado fica o sul?"
+   "term": "thief",
+   "translation": "ladrão",
+   "example": "We know you're the thief.",
+   "exampleTranslation": "Sabemos que você é o ladrão."
   },
   {
    "id": "en-w16-a9-v4",
-   "term": "unhappy",
-   "translation": "infeliz",
-   "example": "She lived an unhappy life.",
-   "exampleTranslation": "Ela vivia uma vida infeliz."
+   "term": "election",
+   "translation": "eleição",
+   "example": "He won the next election.",
+   "exampleTranslation": "Ele ganhou a eleição seguinte."
   },
   {
    "id": "en-w16-a9-v5",
-   "term": "adventure",
-   "translation": "aventura",
-   "example": "Every trip is an adventure.",
-   "exampleTranslation": "Cada viagem é uma aventura."
+   "term": "vote",
+   "translation": "votar",
+   "example": "Who should I vote for?",
+   "exampleTranslation": "Em quem eu deveria votar?"
   },
   {
    "id": "en-w16-a9-v6",
-   "term": "blood",
-   "translation": "sangue",
-   "example": "I don't see any blood.",
-   "exampleTranslation": "Eu não vejo sangue."
+   "term": "citizen",
+   "translation": "cidadão",
+   "example": "I'm a citizen of Earth.",
+   "exampleTranslation": "Sou um cidadão da Terra."
   },
   {
    "id": "en-w16-a9-v7",
-   "term": "increase",
-   "translation": "aumentar",
-   "example": "They asked for an increase of salary.",
-   "exampleTranslation": "Eles solicitaram um aumento de salário."
+   "term": "army",
+   "translation": "exército",
+   "example": "I was in the army.",
+   "exampleTranslation": "Eu servi no exército."
   },
   {
    "id": "en-w16-a9-v8",
-   "term": "confused",
-   "translation": "confuso",
-   "example": "They are confused, aren't they?",
-   "exampleTranslation": "Eles estão confusos, não estão?"
+   "term": "weapon",
+   "translation": "arma",
+   "example": "We didn't find a weapon.",
+   "exampleTranslation": "Nós não encontramos nenhuma arma."
   },
   {
    "id": "en-w16-a9-v9",
-   "term": "brilliant",
-   "translation": "brilhante",
-   "example": "She has a brilliant future.",
-   "exampleTranslation": "Ela tem um futuro brilhante."
-  },
-  {
-   "id": "en-w16-a9-v10",
-   "term": "beauty",
-   "translation": "beleza",
-   "example": "Truth is more important than beauty.",
-   "exampleTranslation": "A verdade é mais importante do que a beleza."
+   "term": "Victory",
+   "translation": "vitória",
+   "example": "Victory is on our side.",
+   "exampleTranslation": "A vitória está do nosso lado."
   }
  ],
  "sources": [
-  "1096503",
-  "2249998",
-  "7733767",
-  "316725",
-  "11373246",
-  "2276187",
-  "306355",
-  "306582",
-  "308737",
-  "269571"
+  "958868",
+  "621439",
+  "1056887",
+  "802951",
+  "1951926",
+  "573386",
+  "5858698",
+  "2281747",
+  "506177"
  ]
 }

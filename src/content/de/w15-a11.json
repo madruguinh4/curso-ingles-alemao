@@ -1,0 +1,370 @@
+{
+ "id": "de-w15-a11",
+ "weekId": "de-w15",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "hassen",
+     "translation": "odiar"
+    },
+    {
+     "term": "wandern",
+     "translation": "fazer trilha"
+    },
+    {
+     "term": "klettern",
+     "translation": "escalar"
+    },
+    {
+     "term": "die Schulden",
+     "translation": "dívidas"
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "hassen",
+     "translation": "odiar"
+    },
+    {
+     "term": "wandern",
+     "translation": "fazer trilha"
+    },
+    {
+     "term": "klettern",
+     "translation": "escalar"
+    },
+    {
+     "term": "die Schulden",
+     "translation": "dívidas"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "das Kaufhaus",
+     "translation": "loja de departamentos"
+    },
+    {
+     "term": "vorschlagen",
+     "translation": "sugerir"
+    },
+    {
+     "term": "breit",
+     "translation": "largo"
+    },
+    {
+     "term": "besetzt",
+     "translation": "ocupado (lugar)"
+    },
+    {
+     "term": "fallen",
+     "translation": "cair"
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Kaufhaus",
+     "translation": "loja de departamentos"
+    },
+    {
+     "term": "vorschlagen",
+     "translation": "sugerir"
+    },
+    {
+     "term": "breit",
+     "translation": "largo"
+    },
+    {
+     "term": "besetzt",
+     "translation": "ocupado (lugar)"
+    },
+    {
+     "term": "fallen",
+     "translation": "cair"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w15-a11-s1",
+   "explanation": "hassen = odiar",
+   "example": {
+    "text": "Viele Kinder hassen Gemüse.",
+    "translation": "Muitas crianças odeiam legumes."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Viele Kinder hassen Gemüse.",
+   "rate": 1.05,
+   "options": [
+    "Muitas crianças odeiam legumes.",
+    "Gostamos de fazer trilha na floresta.",
+    "As crianças sobem na árvore."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Gostamos de fazer trilha na floresta.” se diz “Wir wandern gern im Wald.”.",
+    "“As crianças sobem na árvore.” se diz “Die Kinder klettern auf den Baum.”."
+   ]
+  },
+  {
+   "id": "de-w15-a11-s2",
+   "explanation": "wandern = fazer trilha",
+   "example": {
+    "text": "Wir wandern gern im Wald.",
+    "translation": "Gostamos de fazer trilha na floresta."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Gostamos de fazer trilha na floresta.”",
+   "tokens": [
+    "Wir",
+    "wandern",
+    "gern",
+    "im",
+    "Wald"
+   ],
+   "answer": "Wir wandern gern im Wald"
+  },
+  {
+   "id": "de-w15-a11-s3",
+   "explanation": "klettern = escalar",
+   "example": {
+    "text": "Die Kinder klettern auf den Baum.",
+    "translation": "As crianças sobem na árvore."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Kinder ___ auf den Baum. (As crianças sobem na árvore.)",
+   "answers": [
+    "klettern"
+   ]
+  },
+  {
+   "id": "de-w15-a11-s4",
+   "explanation": "Schulden = dívidas",
+   "example": {
+    "text": "Er hat viele Schulden.",
+    "translation": "Ele tem muitas dívidas."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er hat viele Schulden.",
+   "rate": 1.05,
+   "options": [
+    "Ele tem muitas dívidas.",
+    "A loja de departamentos fica na praça.",
+    "Posso sugerir algo?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A loja de departamentos fica na praça.” se diz “Das Kaufhaus ist am Platz.”.",
+    "“Posso sugerir algo?” se diz “Darf ich etwas vorschlagen?”."
+   ]
+  },
+  {
+   "id": "de-w15-a11-s5",
+   "explanation": "Kaufhaus = loja de departamentos",
+   "example": {
+    "text": "Das Kaufhaus ist am Platz.",
+    "translation": "A loja de departamentos fica na praça."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A loja de departamentos fica na praça.”",
+   "tokens": [
+    "Das",
+    "Kaufhaus",
+    "ist",
+    "am",
+    "Platz"
+   ],
+   "answer": "Das Kaufhaus ist am Platz"
+  },
+  {
+   "id": "de-w15-a11-s6",
+   "explanation": "vorschlagen = sugerir",
+   "example": {
+    "text": "Darf ich etwas vorschlagen?",
+    "translation": "Posso sugerir algo?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Darf ich etwas ___? (Posso sugerir algo?)",
+   "answers": [
+    "vorschlagen"
+   ]
+  },
+  {
+   "id": "de-w15-a11-s7",
+   "explanation": "breit = largo",
+   "example": {
+    "text": "Die Straße ist sehr breit.",
+    "translation": "A rua é muito larga."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Straße ist sehr breit.",
+   "rate": 1.05,
+   "options": [
+    "O lugar infelizmente está ocupado.",
+    "A rua é muito larga.",
+    "O copo não pode cair."
+   ],
+   "answer": 1,
+   "why": [
+    "“O lugar infelizmente está ocupado.” se diz “Der Platz ist leider besetzt.”.",
+    "",
+    "“O copo não pode cair.” se diz “Das Glas darf nicht fallen.”."
+   ]
+  },
+  {
+   "id": "de-w15-a11-s8",
+   "explanation": "besetzt = ocupado (lugar)",
+   "example": {
+    "text": "Der Platz ist leider besetzt.",
+    "translation": "O lugar infelizmente está ocupado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O lugar infelizmente está ocupado.”",
+   "tokens": [
+    "Der",
+    "Platz",
+    "ist",
+    "leider",
+    "besetzt"
+   ],
+   "answer": "Der Platz ist leider besetzt"
+  },
+  {
+   "id": "de-w15-a11-s9",
+   "explanation": "fallen = cair",
+   "example": {
+    "text": "Das Glas darf nicht fallen.",
+    "translation": "O copo não pode cair."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Glas darf nicht ___. (O copo não pode cair.)",
+   "answers": [
+    "fallen"
+   ]
+  },
+  {
+   "id": "de-w15-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Viele Kinder hassen Gemüse.",
+   "answers": [
+    "Viele Kinder hassen Gemüse."
+   ],
+   "explanation": "Muitas crianças odeiam legumes.",
+   "lang": "de",
+   "example": {
+    "text": "Viele Kinder hassen Gemüse.",
+    "translation": "Muitas crianças odeiam legumes."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w15-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Viele Kinder hassen Gemüse.\nWir wandern gern im Wald.\nDie Kinder klettern auf den Baum.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w15-a11-v1",
+   "term": "hassen",
+   "translation": "odiar",
+   "example": "Viele Kinder hassen Gemüse.",
+   "exampleTranslation": "Muitas crianças odeiam legumes."
+  },
+  {
+   "id": "de-w15-a11-v2",
+   "term": "wandern",
+   "translation": "fazer trilha",
+   "example": "Wir wandern gern im Wald.",
+   "exampleTranslation": "Gostamos de fazer trilha na floresta."
+  },
+  {
+   "id": "de-w15-a11-v3",
+   "term": "klettern",
+   "translation": "escalar",
+   "example": "Die Kinder klettern auf den Baum.",
+   "exampleTranslation": "As crianças sobem na árvore."
+  },
+  {
+   "id": "de-w15-a11-v4",
+   "term": "die Schulden",
+   "translation": "dívidas",
+   "example": "Er hat viele Schulden.",
+   "exampleTranslation": "Ele tem muitas dívidas."
+  },
+  {
+   "id": "de-w15-a11-v5",
+   "term": "das Kaufhaus",
+   "translation": "loja de departamentos",
+   "example": "Das Kaufhaus ist am Platz.",
+   "exampleTranslation": "A loja de departamentos fica na praça."
+  },
+  {
+   "id": "de-w15-a11-v6",
+   "term": "vorschlagen",
+   "translation": "sugerir",
+   "example": "Darf ich etwas vorschlagen?",
+   "exampleTranslation": "Posso sugerir algo?"
+  },
+  {
+   "id": "de-w15-a11-v7",
+   "term": "breit",
+   "translation": "largo",
+   "example": "Die Straße ist sehr breit.",
+   "exampleTranslation": "A rua é muito larga."
+  },
+  {
+   "id": "de-w15-a11-v8",
+   "term": "besetzt",
+   "translation": "ocupado (lugar)",
+   "example": "Der Platz ist leider besetzt.",
+   "exampleTranslation": "O lugar infelizmente está ocupado."
+  },
+  {
+   "id": "de-w15-a11-v9",
+   "term": "fallen",
+   "translation": "cair",
+   "example": "Das Glas darf nicht fallen.",
+   "exampleTranslation": "O copo não pode cair."
+  }
+ ],
+ "sources": []
+}

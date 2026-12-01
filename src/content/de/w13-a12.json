@@ -1,0 +1,368 @@
+{
+ "id": "de-w13-a12",
+ "weekId": "de-w13",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Hälfte",
+     "translation": "metade"
+    },
+    {
+     "term": "das Viertel",
+     "translation": "quarto (um quarto)"
+    },
+    {
+     "term": "die Zahl",
+     "translation": "número"
+    },
+    {
+     "term": "das Kilo",
+     "translation": "quilo"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Hälfte",
+     "translation": "metade"
+    },
+    {
+     "term": "das Viertel",
+     "translation": "quarto (um quarto)"
+    },
+    {
+     "term": "die Zahl",
+     "translation": "número"
+    },
+    {
+     "term": "das Kilo",
+     "translation": "quilo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Liter",
+     "translation": "litro"
+    },
+    {
+     "term": "der Meter",
+     "translation": "metro"
+    },
+    {
+     "term": "die Dose",
+     "translation": "lata"
+    },
+    {
+     "term": "die Schachtel",
+     "translation": "caixa (pequena)"
+    },
+    {
+     "term": "die Packung",
+     "translation": "pacote"
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Liter",
+     "translation": "litro"
+    },
+    {
+     "term": "der Meter",
+     "translation": "metro"
+    },
+    {
+     "term": "die Dose",
+     "translation": "lata"
+    },
+    {
+     "term": "die Schachtel",
+     "translation": "caixa (pequena)"
+    },
+    {
+     "term": "die Packung",
+     "translation": "pacote"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w13-a12-s1",
+   "explanation": "Hälfte = metade",
+   "example": {
+    "text": "Die Hälfte ist für dich.",
+    "translation": "A metade é para você."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Hälfte ist für dich.",
+   "rate": 0.95,
+   "options": [
+    "A metade é para você.",
+    "Um quarto ainda está aí.",
+    "O número é grande demais."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Um quarto ainda está aí.” se diz “Ein Viertel ist noch da.”.",
+    "“O número é grande demais.” se diz “Die Zahl ist zu groß.”."
+   ]
+  },
+  {
+   "id": "de-w13-a12-s2",
+   "explanation": "Viertel = quarto (um quarto)",
+   "example": {
+    "text": "Ein Viertel ist noch da.",
+    "translation": "Um quarto ainda está aí."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Um quarto ainda está aí.”",
+   "tokens": [
+    "Ein",
+    "Viertel",
+    "ist",
+    "noch",
+    "da"
+   ],
+   "answer": "Ein Viertel ist noch da"
+  },
+  {
+   "id": "de-w13-a12-s3",
+   "explanation": "Zahl = número",
+   "example": {
+    "text": "Die Zahl ist zu groß.",
+    "translation": "O número é grande demais."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist zu groß. (O número é grande demais.)",
+   "answers": [
+    "Zahl"
+   ]
+  },
+  {
+   "id": "de-w13-a12-s4",
+   "explanation": "Kilo = quilo",
+   "example": {
+    "text": "Ein Kilo Äpfel, bitte.",
+    "translation": "Um quilo de maçãs, por favor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ein Kilo Äpfel, bitte.",
+   "rate": 0.95,
+   "options": [
+    "Um quilo de maçãs, por favor.",
+    "Um litro de leite, por favor.",
+    "A mesa tem dois metros de comprimento."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Um litro de leite, por favor.” se diz “Ein Liter Milch, bitte.”.",
+    "“A mesa tem dois metros de comprimento.” se diz “Der Tisch ist zwei Meter lang.”."
+   ]
+  },
+  {
+   "id": "de-w13-a12-s5",
+   "explanation": "Liter = litro",
+   "example": {
+    "text": "Ein Liter Milch, bitte.",
+    "translation": "Um litro de leite, por favor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Um litro de leite, por favor.”",
+   "tokens": [
+    "Ein",
+    "Liter",
+    "Milch",
+    "bitte"
+   ],
+   "answer": "Ein Liter Milch bitte"
+  },
+  {
+   "id": "de-w13-a12-s6",
+   "explanation": "Meter = metro",
+   "example": {
+    "text": "Der Tisch ist zwei Meter lang.",
+    "translation": "A mesa tem dois metros de comprimento."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Tisch ist zwei ___ lang. (A mesa tem dois metros de comprimento.)",
+   "answers": [
+    "Meter"
+   ]
+  },
+  {
+   "id": "de-w13-a12-s7",
+   "explanation": "Dose = lata",
+   "example": {
+    "text": "Die Dose ist leer.",
+    "translation": "A lata está vazia."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Dose ist leer.",
+   "rate": 0.95,
+   "options": [
+    "A caixa está vazia.",
+    "A lata está vazia.",
+    "Um pacote de macarrão, por favor."
+   ],
+   "answer": 1,
+   "why": [
+    "“A caixa está vazia.” se diz “Die Schachtel ist leer.”.",
+    "",
+    "“Um pacote de macarrão, por favor.” se diz “Eine Packung Nudeln, bitte.”."
+   ]
+  },
+  {
+   "id": "de-w13-a12-s8",
+   "explanation": "Schachtel = caixa (pequena)",
+   "example": {
+    "text": "Die Schachtel ist leer.",
+    "translation": "A caixa está vazia."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A caixa está vazia.”",
+   "tokens": [
+    "Die",
+    "Schachtel",
+    "ist",
+    "leer"
+   ],
+   "answer": "Die Schachtel ist leer"
+  },
+  {
+   "id": "de-w13-a12-s9",
+   "explanation": "Packung = pacote",
+   "example": {
+    "text": "Eine Packung Nudeln, bitte.",
+    "translation": "Um pacote de macarrão, por favor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Eine ___ Nudeln, bitte. (Um pacote de macarrão, por favor.)",
+   "answers": [
+    "Packung"
+   ]
+  },
+  {
+   "id": "de-w13-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Die Hälfte ist für dich.",
+   "answers": [
+    "Die Hälfte ist für dich."
+   ],
+   "explanation": "A metade é para você.",
+   "lang": "de",
+   "example": {
+    "text": "Die Hälfte ist für dich.",
+    "translation": "A metade é para você."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w13-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Die Hälfte ist für dich.\nEin Viertel ist noch da.\nDie Zahl ist zu groß.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w13-a12-v1",
+   "term": "die Hälfte",
+   "translation": "metade",
+   "example": "Die Hälfte ist für dich.",
+   "exampleTranslation": "A metade é para você."
+  },
+  {
+   "id": "de-w13-a12-v2",
+   "term": "das Viertel",
+   "translation": "quarto (um quarto)",
+   "example": "Ein Viertel ist noch da.",
+   "exampleTranslation": "Um quarto ainda está aí."
+  },
+  {
+   "id": "de-w13-a12-v3",
+   "term": "die Zahl",
+   "translation": "número",
+   "example": "Die Zahl ist zu groß.",
+   "exampleTranslation": "O número é grande demais."
+  },
+  {
+   "id": "de-w13-a12-v4",
+   "term": "das Kilo",
+   "translation": "quilo",
+   "example": "Ein Kilo Äpfel, bitte.",
+   "exampleTranslation": "Um quilo de maçãs, por favor."
+  },
+  {
+   "id": "de-w13-a12-v5",
+   "term": "der Liter",
+   "translation": "litro",
+   "example": "Ein Liter Milch, bitte.",
+   "exampleTranslation": "Um litro de leite, por favor."
+  },
+  {
+   "id": "de-w13-a12-v6",
+   "term": "der Meter",
+   "translation": "metro",
+   "example": "Der Tisch ist zwei Meter lang.",
+   "exampleTranslation": "A mesa tem dois metros de comprimento."
+  },
+  {
+   "id": "de-w13-a12-v7",
+   "term": "die Dose",
+   "translation": "lata",
+   "example": "Die Dose ist leer.",
+   "exampleTranslation": "A lata está vazia."
+  },
+  {
+   "id": "de-w13-a12-v8",
+   "term": "die Schachtel",
+   "translation": "caixa (pequena)",
+   "example": "Die Schachtel ist leer.",
+   "exampleTranslation": "A caixa está vazia."
+  },
+  {
+   "id": "de-w13-a12-v9",
+   "term": "die Packung",
+   "translation": "pacote",
+   "example": "Eine Packung Nudeln, bitte.",
+   "exampleTranslation": "Um pacote de macarrão, por favor."
+  }
+ ],
+ "sources": []
+}

@@ -2,23 +2,27 @@
  "id": "en-w12-a8",
  "weekId": "en-w12",
  "language": "en",
- "title": "Mais palavras e conversa",
+ "title": "Mais palavras, frases reais 2",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "polite",
-     "translation": "educado"
+     "term": "allergic",
+     "translation": "alérgico"
     },
     {
-     "term": "less",
-     "translation": "menos"
+     "term": "dizzy",
+     "translation": "tonto"
     },
     {
-     "term": "trust",
-     "translation": "confiar"
+     "term": "toothache",
+     "translation": "dor de dente"
+    },
+    {
+     "term": "patience",
+     "translation": "paciência"
     }
    ]
   },
@@ -29,16 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "polite",
-     "translation": "educado"
+     "term": "allergic",
+     "translation": "alérgico"
     },
     {
-     "term": "less",
-     "translation": "menos"
+     "term": "dizzy",
+     "translation": "tonto"
     },
     {
-     "term": "trust",
-     "translation": "confiar"
+     "term": "toothache",
+     "translation": "dor de dente"
+    },
+    {
+     "term": "patience",
+     "translation": "paciência"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "fear",
-     "translation": "medo"
+     "term": "treatment",
+     "translation": "tratamento"
     },
     {
-     "term": "menu",
-     "translation": "cardápio"
+     "term": "sweat",
+     "translation": "suor"
     },
     {
-     "term": "boss",
-     "translation": "chefe"
+     "term": "tears",
+     "translation": "lágrimas"
     },
     {
-     "term": "seriously",
-     "translation": "a sério"
+     "term": "oven",
+     "translation": "forno"
     }
    ]
   },
@@ -71,20 +79,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "fear",
-     "translation": "medo"
+     "term": "treatment",
+     "translation": "tratamento"
     },
     {
-     "term": "menu",
-     "translation": "cardápio"
+     "term": "sweat",
+     "translation": "suor"
     },
     {
-     "term": "boss",
-     "translation": "chefe"
+     "term": "tears",
+     "translation": "lágrimas"
     },
     {
-     "term": "seriously",
-     "translation": "a sério"
+     "term": "oven",
+     "translation": "forno"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -93,20 +101,20 @@
    "type": "words",
    "items": [
     {
-     "term": "indeed",
-     "translation": "de fato"
+     "term": "fridge",
+     "translation": "geladeira"
     },
     {
-     "term": "scene",
-     "translation": "cena"
+     "term": "found",
+     "translation": "encontrou"
     },
     {
-     "term": "public",
-     "translation": "público"
+     "term": "job",
+     "translation": "emprego"
     },
     {
-     "term": "why",
-     "translation": "por que"
+     "term": "March",
+     "translation": "março"
     }
    ]
   },
@@ -117,274 +125,250 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "indeed",
-     "translation": "de fato"
+     "term": "fridge",
+     "translation": "geladeira"
     },
     {
-     "term": "scene",
-     "translation": "cena"
+     "term": "found",
+     "translation": "encontrou"
     },
     {
-     "term": "public",
-     "translation": "público"
+     "term": "job",
+     "translation": "emprego"
     },
     {
-     "term": "why",
-     "translation": "por que"
+     "term": "March",
+     "translation": "março"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w12-a8-s1",
-   "explanation": "polite = educado",
+   "explanation": "allergic = alérgico",
    "example": {
-    "text": "She wasn't polite to him.",
-    "translation": "Ela não foi educada com ele."
+    "text": "Are you allergic to anything?",
+    "translation": "Você é alérgico a alguma coisa?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "She wasn't polite to him.",
+   "text": "Are you allergic to anything?",
    "rate": 0.95,
    "options": [
-    "Beba menos e durma mais.",
-    "Ela não foi educada com ele.",
-    "Você não deveria confiar nele."
+    "Eu estou um pouco tonto.",
+    "Você é alérgico a alguma coisa?",
+    "O meu filho está com dor de dente."
    ],
    "answer": 1,
    "why": [
-    "“Beba menos e durma mais.” se diz “Drink less and sleep more.”.",
+    "“Eu estou um pouco tonto.” se diz “I'm still a little dizzy.”.",
     "",
-    "“Você não deveria confiar nele.” se diz “You should not trust him.”."
+    "“O meu filho está com dor de dente.” se diz “My son has a toothache.”."
    ]
   },
   {
    "id": "en-w12-a8-s2",
-   "explanation": "less = menos",
+   "explanation": "dizzy = tonto",
    "example": {
-    "text": "Drink less and sleep more.",
-    "translation": "Beba menos e durma mais."
+    "text": "I'm still a little dizzy.",
+    "translation": "Eu estou um pouco tonto."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Beba menos e durma mais.”",
+   "prompt": "Monte: “Eu estou um pouco tonto.”",
    "tokens": [
-    "Drink",
-    "less",
-    "and",
-    "sleep",
-    "more"
+    "I'm",
+    "still",
+    "a",
+    "little",
+    "dizzy"
    ],
-   "answer": "Drink less and sleep more"
+   "answer": "I'm still a little dizzy"
   },
   {
    "id": "en-w12-a8-s3",
-   "explanation": "trust = confiar",
+   "explanation": "toothache = dor de dente",
    "example": {
-    "text": "You should not trust him.",
-    "translation": "Você não deveria confiar nele."
+    "text": "My son has a toothache.",
+    "translation": "O meu filho está com dor de dente."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "You should not ___ him. (Você não deveria confiar nele.)",
+   "prompt": "My son has a ___. (O meu filho está com dor de dente.)",
    "answers": [
-    "trust"
+    "toothache"
    ]
   },
   {
    "id": "en-w12-a8-s4",
-   "explanation": "fear = medo",
+   "explanation": "patience = paciência",
    "example": {
-    "text": "You have nothing to fear.",
-    "translation": "Você não tem nada a temer."
+    "text": "We should not lose patience.",
+    "translation": "Não devemos perder a paciência."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "You have nothing to fear.",
+   "text": "We should not lose patience.",
    "rate": 0.95,
    "options": [
-    "Poderia ver o menu, por favor?",
-    "Você não tem nada a temer.",
-    "Você gosta do diretor?"
+    "Eu não espero nenhum tipo de tratamento especial.",
+    "Não devemos perder a paciência.",
+    "Eu suo muito."
    ],
    "answer": 1,
    "why": [
-    "“Poderia ver o menu, por favor?” se diz “May I see a menu, please?”.",
+    "“Eu não espero nenhum tipo de tratamento especial.” se diz “I don't expect any special treatment.”.",
     "",
-    "“Você gosta do diretor?” se diz “Do you like your boss?”."
+    "“Eu suo muito.” se diz “I sweat a lot.”."
    ]
   },
   {
    "id": "en-w12-a8-s5",
-   "explanation": "menu = cardápio",
+   "explanation": "treatment = tratamento",
    "example": {
-    "text": "May I see a menu, please?",
-    "translation": "Poderia ver o menu, por favor?"
+    "text": "I don't expect any special treatment.",
+    "translation": "Eu não espero nenhum tipo de tratamento especial."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Poderia ver o menu, por favor?”",
+   "prompt": "Monte: “Eu não espero nenhum tipo de tratamento especial.”",
    "tokens": [
-    "May",
     "I",
-    "see",
-    "a",
-    "menu",
-    "please"
+    "don't",
+    "expect",
+    "any",
+    "special",
+    "treatment"
    ],
-   "answer": "May I see a menu please"
+   "answer": "I don't expect any special treatment"
   },
   {
    "id": "en-w12-a8-s6",
-   "explanation": "boss = chefe",
+   "explanation": "sweat = suor",
    "example": {
-    "text": "Do you like your boss?",
-    "translation": "Você gosta do diretor?"
+    "text": "I sweat a lot.",
+    "translation": "Eu suo muito."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Do you like your ___? (Você gosta do diretor?)",
+   "prompt": "I ___ a lot. (Eu suo muito.)",
    "answers": [
-    "boss"
+    "sweat"
    ]
   },
   {
    "id": "en-w12-a8-s7",
-   "explanation": "seriously = a sério",
+   "explanation": "tears = lágrimas",
    "example": {
-    "text": "I take my health seriously.",
-    "translation": "Eu levo minha saúde a sério."
+    "text": "My mother was in tears.",
+    "translation": "Minha mãe estava em prantos."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I take my health seriously.",
+   "text": "My mother was in tears.",
    "rate": 0.95,
    "options": [
-    "Na verdade, poderia estar errado.",
-    "Eu levo minha saúde a sério.",
-    "Que cena bonita!"
+    "Eu quero um novo forno.",
+    "Minha mãe estava em prantos.",
+    "A pequena geladeira está suja."
    ],
    "answer": 1,
    "why": [
-    "“Na verdade, poderia estar errado.” se diz “I may indeed be wrong.”.",
+    "“Eu quero um novo forno.” se diz “I want a new oven.”.",
     "",
-    "“Que cena bonita!” se diz “What a beautiful scene!”."
+    "“A pequena geladeira está suja.” se diz “The little fridge is dirty.”."
    ]
   },
   {
    "id": "en-w12-a8-s8",
-   "explanation": "indeed = de fato",
+   "explanation": "oven = forno",
    "example": {
-    "text": "I may indeed be wrong.",
-    "translation": "Na verdade, poderia estar errado."
+    "text": "I want a new oven.",
+    "translation": "Eu quero um novo forno."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Na verdade, poderia estar errado.”",
+   "prompt": "Monte: “Eu quero um novo forno.”",
    "tokens": [
     "I",
-    "may",
-    "indeed",
-    "be",
-    "wrong"
+    "want",
+    "a",
+    "new",
+    "oven"
    ],
-   "answer": "I may indeed be wrong"
+   "answer": "I want a new oven"
   },
   {
    "id": "en-w12-a8-s9",
-   "explanation": "scene = cena",
+   "explanation": "fridge = geladeira",
    "example": {
-    "text": "What a beautiful scene!",
-    "translation": "Que cena bonita!"
+    "text": "The little fridge is dirty.",
+    "translation": "A pequena geladeira está suja."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "What a beautiful ___! (Que cena bonita!)",
+   "prompt": "The little ___ is dirty. (A pequena geladeira está suja.)",
    "answers": [
-    "scene"
-   ]
-  },
-  {
-   "id": "en-w12-a8-s10",
-   "explanation": "public = público",
-   "example": {
-    "text": "This is a public place.",
-    "translation": "Isto é um lugar público."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "This is a public place.",
-   "rate": 0.95,
-   "options": [
-    "Isto é um lugar público.",
-    "Ela não foi educada com ele.",
-    "Beba menos e durma mais."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Ela não foi educada com ele.” se diz “She wasn't polite to him.”.",
-    "“Beba menos e durma mais.” se diz “Drink less and sleep more.”."
+    "fridge"
    ]
   },
   {
    "id": "en-w12-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "She wasn't polite to him.",
+   "text": "Are you allergic to anything?",
    "answers": [
-    "She wasn't polite to him."
+    "Are you allergic to anything?"
    ],
-   "explanation": "Ela não foi educada com ele.",
+   "explanation": "Você é alérgico a alguma coisa?",
    "lang": "en",
    "example": {
-    "text": "She wasn't polite to him.",
-    "translation": "Ela não foi educada com ele."
+    "text": "Are you allergic to anything?",
+    "translation": "Você é alérgico a alguma coisa?"
    }
   },
   {
-   "id": "en-w12-a8-chat",
-   "type": "chat",
-   "skill": "reading",
-   "explanation": "Responda ao que a pessoa disse.",
-   "speaker": "Tom",
-   "line": {
-    "text": "Have you ever been to London?",
-    "translation": "Você já esteve em Londres?"
-   },
-   "options": [
+   "type": "reading",
+   "title": "A new life",
+   "sentences": [
     {
-     "text": "Yes, I went there last year.",
-     "translation": "Sim, fui lá no ano passado.",
-     "ok": true,
-     "reply": {
-      "text": "Did you like it?",
-      "translation": "Você gostou?"
-     }
+     "text": "Julia has just moved to another country.",
+     "translation": "Julia acabou de se mudar para outro país."
     },
     {
-     "text": "No, I've never been there.",
-     "translation": "Não, nunca estive lá.",
-     "ok": true,
-     "reply": {
-      "text": "Why don't we go together?",
-      "translation": "Por que não vamos juntos?"
-     }
+     "text": "She has already found a job, but she hasn't found a flat yet.",
+     "translation": "Ela já encontrou um emprego, mas ainda não encontrou um apartamento."
     },
     {
-     "text": "Yes, I've been there last year.",
-     "translation": "(frase com erro)",
-     "ok": false,
-     "reply": {
-      "text": "When?",
-      "translation": "Quando?"
-     },
-     "why": "Com data (last year), use o passado simples: I went there last year."
+     "text": "She has lived with a friend since March.",
+     "translation": "Ela mora com uma amiga desde março."
+    },
+    {
+     "text": "She has never been so happy.",
+     "translation": "Ela nunca esteve tão feliz."
     }
+   ]
+  },
+  {
+   "id": "en-w12-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Julia ainda não encontrou?",
+   "options": [
+    "Um emprego",
+    "Uma amiga",
+    "Um apartamento"
+   ],
+   "answer": 2,
+   "explanation": "Um apartamento.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
    ],
    "example": {
-    "text": "Yes, I went there last year.",
-    "translation": "Sim, fui lá no ano passado."
+    "text": "She has already found a job, but she hasn't found a flat yet.",
+    "translation": "Ela já encontrou um emprego, mas ainda não encontrou um apartamento."
    }
   }
  ],
@@ -393,7 +377,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "She wasn't polite to him.\nDrink less and sleep more.\nYou should not trust him.",
+  "model": "Are you allergic to anything?\nI'm still a little dizzy.\nMy son has a toothache.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -403,92 +387,98 @@
  "vocabulary": [
   {
    "id": "en-w12-a8-v1",
-   "term": "polite",
-   "translation": "educado",
-   "example": "She wasn't polite to him.",
-   "exampleTranslation": "Ela não foi educada com ele."
+   "term": "allergic",
+   "translation": "alérgico",
+   "example": "Are you allergic to anything?",
+   "exampleTranslation": "Você é alérgico a alguma coisa?"
   },
   {
    "id": "en-w12-a8-v2",
-   "term": "less",
-   "translation": "menos",
-   "example": "Drink less and sleep more.",
-   "exampleTranslation": "Beba menos e durma mais."
+   "term": "dizzy",
+   "translation": "tonto",
+   "example": "I'm still a little dizzy.",
+   "exampleTranslation": "Eu estou um pouco tonto."
   },
   {
    "id": "en-w12-a8-v3",
-   "term": "trust",
-   "translation": "confiar",
-   "example": "You should not trust him.",
-   "exampleTranslation": "Você não deveria confiar nele."
+   "term": "toothache",
+   "translation": "dor de dente",
+   "example": "My son has a toothache.",
+   "exampleTranslation": "O meu filho está com dor de dente."
   },
   {
    "id": "en-w12-a8-v4",
-   "term": "fear",
-   "translation": "medo",
-   "example": "You have nothing to fear.",
-   "exampleTranslation": "Você não tem nada a temer."
+   "term": "patience",
+   "translation": "paciência",
+   "example": "We should not lose patience.",
+   "exampleTranslation": "Não devemos perder a paciência."
   },
   {
    "id": "en-w12-a8-v5",
-   "term": "menu",
-   "translation": "cardápio",
-   "example": "May I see a menu, please?",
-   "exampleTranslation": "Poderia ver o menu, por favor?"
+   "term": "treatment",
+   "translation": "tratamento",
+   "example": "I don't expect any special treatment.",
+   "exampleTranslation": "Eu não espero nenhum tipo de tratamento especial."
   },
   {
    "id": "en-w12-a8-v6",
-   "term": "boss",
-   "translation": "chefe",
-   "example": "Do you like your boss?",
-   "exampleTranslation": "Você gosta do diretor?"
+   "term": "sweat",
+   "translation": "suor",
+   "example": "I sweat a lot.",
+   "exampleTranslation": "Eu suo muito."
   },
   {
    "id": "en-w12-a8-v7",
-   "term": "seriously",
-   "translation": "a sério",
-   "example": "I take my health seriously.",
-   "exampleTranslation": "Eu levo minha saúde a sério."
+   "term": "tears",
+   "translation": "lágrimas",
+   "example": "My mother was in tears.",
+   "exampleTranslation": "Minha mãe estava em prantos."
   },
   {
    "id": "en-w12-a8-v8",
-   "term": "indeed",
-   "translation": "de fato",
-   "example": "I may indeed be wrong.",
-   "exampleTranslation": "Na verdade, poderia estar errado."
+   "term": "oven",
+   "translation": "forno",
+   "example": "I want a new oven.",
+   "exampleTranslation": "Eu quero um novo forno."
   },
   {
    "id": "en-w12-a8-v9",
-   "term": "scene",
-   "translation": "cena",
-   "example": "What a beautiful scene!",
-   "exampleTranslation": "Que cena bonita!"
-  },
-  {
-   "id": "en-w12-a8-v10",
-   "term": "public",
-   "translation": "público",
-   "example": "This is a public place.",
-   "exampleTranslation": "Isto é um lugar público."
+   "term": "fridge",
+   "translation": "geladeira",
+   "example": "The little fridge is dirty.",
+   "exampleTranslation": "A pequena geladeira está suja."
   },
   {
    "id": "en-w12-a8-x1",
-   "term": "why",
-   "translation": "por que",
-   "example": "Why don't we go together?",
-   "exampleTranslation": "Por que não vamos juntos?"
+   "term": "found",
+   "translation": "encontrou",
+   "example": "She has already found a job, but she hasn't found a flat yet.",
+   "exampleTranslation": "Ela já encontrou um emprego, mas ainda não encontrou um apartamento."
+  },
+  {
+   "id": "en-w12-a8-x2",
+   "term": "job",
+   "translation": "emprego",
+   "example": "She has already found a job, but she hasn't found a flat yet.",
+   "exampleTranslation": "Ela já encontrou um emprego, mas ainda não encontrou um apartamento."
+  },
+  {
+   "id": "en-w12-a8-x3",
+   "term": "March",
+   "translation": "março",
+   "example": "She has lived with a friend since March.",
+   "exampleTranslation": "Ela mora com uma amiga desde março."
   }
  ],
  "sources": [
-  "887572",
-  "266120",
-  "307857",
-  "24803",
-  "31787",
-  "1098243",
-  "257225",
-  "36245",
-  "1913095",
-  "3732700"
+  "2835703",
+  "1543635",
+  "881874",
+  "1685238",
+  "4902887",
+  "5853199",
+  "320707",
+  "258783",
+  "468774"
  ]
 }

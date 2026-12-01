@@ -1,0 +1,369 @@
+{
+ "id": "de-w06-a14",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Tankstelle",
+     "translation": "posto de gasolina"
+    },
+    {
+     "term": "die Abfahrt",
+     "translation": "partida"
+    },
+    {
+     "term": "die Ankunft",
+     "translation": "chegada"
+    },
+    {
+     "term": "der Ausweis",
+     "translation": "documento de identidade"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Tankstelle",
+     "translation": "posto de gasolina"
+    },
+    {
+     "term": "die Abfahrt",
+     "translation": "partida"
+    },
+    {
+     "term": "die Ankunft",
+     "translation": "chegada"
+    },
+    {
+     "term": "der Ausweis",
+     "translation": "documento de identidade"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Ausflug",
+     "translation": "passeio"
+    },
+    {
+     "term": "der Stadtplan",
+     "translation": "mapa da cidade"
+    },
+    {
+     "term": "das Schloss",
+     "translation": "castelo"
+    },
+    {
+     "term": "das Blatt",
+     "translation": "folha"
+    },
+    {
+     "term": "das Gras",
+     "translation": "grama"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Ausflug",
+     "translation": "passeio"
+    },
+    {
+     "term": "der Stadtplan",
+     "translation": "mapa da cidade"
+    },
+    {
+     "term": "das Schloss",
+     "translation": "castelo"
+    },
+    {
+     "term": "das Blatt",
+     "translation": "folha"
+    },
+    {
+     "term": "das Gras",
+     "translation": "grama"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w06-a14-s1",
+   "explanation": "Tankstelle = posto de gasolina",
+   "example": {
+    "text": "Wo ist die Tankstelle?",
+    "translation": "Onde fica o posto de gasolina?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wo ist die Tankstelle?",
+   "rate": 0.8,
+   "options": [
+    "Onde fica o posto de gasolina?",
+    "A partida é às dez horas.",
+    "A chegada é às onze horas."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A partida é às dez horas.” se diz “Die Abfahrt ist um zehn Uhr.”.",
+    "“A chegada é às onze horas.” se diz “Die Ankunft ist um elf Uhr.”."
+   ]
+  },
+  {
+   "id": "de-w06-a14-s2",
+   "explanation": "Abfahrt = partida",
+   "example": {
+    "text": "Die Abfahrt ist um zehn Uhr.",
+    "translation": "A partida é às dez horas."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A partida é às dez horas.”",
+   "tokens": [
+    "Die",
+    "Abfahrt",
+    "ist",
+    "um",
+    "zehn",
+    "Uhr"
+   ],
+   "answer": "Die Abfahrt ist um zehn Uhr"
+  },
+  {
+   "id": "de-w06-a14-s3",
+   "explanation": "Ankunft = chegada",
+   "example": {
+    "text": "Die Ankunft ist um elf Uhr.",
+    "translation": "A chegada é às onze horas."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist um elf Uhr. (A chegada é às onze horas.)",
+   "answers": [
+    "Ankunft"
+   ]
+  },
+  {
+   "id": "de-w06-a14-s4",
+   "explanation": "Ausweis = documento de identidade",
+   "example": {
+    "text": "Haben Sie einen Ausweis?",
+    "translation": "O senhor tem um documento?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Haben Sie einen Ausweis?",
+   "rate": 0.8,
+   "options": [
+    "Vamos fazer um passeio.",
+    "O senhor tem um documento?",
+    "O senhor tem um mapa da cidade?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Vamos fazer um passeio.” se diz “Wir machen einen Ausflug.”.",
+    "",
+    "“O senhor tem um mapa da cidade?” se diz “Haben Sie einen Stadtplan?”."
+   ]
+  },
+  {
+   "id": "de-w06-a14-s5",
+   "explanation": "Ausflug = passeio",
+   "example": {
+    "text": "Wir machen einen Ausflug.",
+    "translation": "Vamos fazer um passeio."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vamos fazer um passeio.”",
+   "tokens": [
+    "Wir",
+    "machen",
+    "einen",
+    "Ausflug"
+   ],
+   "answer": "Wir machen einen Ausflug"
+  },
+  {
+   "id": "de-w06-a14-s6",
+   "explanation": "Stadtplan = mapa da cidade",
+   "example": {
+    "text": "Haben Sie einen Stadtplan?",
+    "translation": "O senhor tem um mapa da cidade?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Haben Sie einen ___? (O senhor tem um mapa da cidade?)",
+   "answers": [
+    "Stadtplan"
+   ]
+  },
+  {
+   "id": "de-w06-a14-s7",
+   "explanation": "Schloss = castelo",
+   "example": {
+    "text": "Das Schloss ist sehr alt.",
+    "translation": "O castelo é muito antigo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das Schloss ist sehr alt.",
+   "rate": 0.8,
+   "options": [
+    "A folha está amarela.",
+    "O castelo é muito antigo.",
+    "A grama ainda está molhada."
+   ],
+   "answer": 1,
+   "why": [
+    "“A folha está amarela.” se diz “Das Blatt ist gelb.”.",
+    "",
+    "“A grama ainda está molhada.” se diz “Das Gras ist noch nass.”."
+   ]
+  },
+  {
+   "id": "de-w06-a14-s8",
+   "explanation": "Blatt = folha",
+   "example": {
+    "text": "Das Blatt ist gelb.",
+    "translation": "A folha está amarela."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A folha está amarela.”",
+   "tokens": [
+    "Das",
+    "Blatt",
+    "ist",
+    "gelb"
+   ],
+   "answer": "Das Blatt ist gelb"
+  },
+  {
+   "id": "de-w06-a14-s9",
+   "explanation": "Gras = grama",
+   "example": {
+    "text": "Das Gras ist noch nass.",
+    "translation": "A grama ainda está molhada."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist noch nass. (A grama ainda está molhada.)",
+   "answers": [
+    "Gras"
+   ]
+  },
+  {
+   "id": "de-w06-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wo ist die Tankstelle?",
+   "answers": [
+    "Wo ist die Tankstelle?"
+   ],
+   "explanation": "Onde fica o posto de gasolina?",
+   "lang": "de",
+   "example": {
+    "text": "Wo ist die Tankstelle?",
+    "translation": "Onde fica o posto de gasolina?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w06-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Wo ist die Tankstelle?\nDie Abfahrt ist um zehn Uhr.\nDie Ankunft ist um elf Uhr.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w06-a14-v1",
+   "term": "die Tankstelle",
+   "translation": "posto de gasolina",
+   "example": "Wo ist die Tankstelle?",
+   "exampleTranslation": "Onde fica o posto de gasolina?"
+  },
+  {
+   "id": "de-w06-a14-v2",
+   "term": "die Abfahrt",
+   "translation": "partida",
+   "example": "Die Abfahrt ist um zehn Uhr.",
+   "exampleTranslation": "A partida é às dez horas."
+  },
+  {
+   "id": "de-w06-a14-v3",
+   "term": "die Ankunft",
+   "translation": "chegada",
+   "example": "Die Ankunft ist um elf Uhr.",
+   "exampleTranslation": "A chegada é às onze horas."
+  },
+  {
+   "id": "de-w06-a14-v4",
+   "term": "der Ausweis",
+   "translation": "documento de identidade",
+   "example": "Haben Sie einen Ausweis?",
+   "exampleTranslation": "O senhor tem um documento?"
+  },
+  {
+   "id": "de-w06-a14-v5",
+   "term": "der Ausflug",
+   "translation": "passeio",
+   "example": "Wir machen einen Ausflug.",
+   "exampleTranslation": "Vamos fazer um passeio."
+  },
+  {
+   "id": "de-w06-a14-v6",
+   "term": "der Stadtplan",
+   "translation": "mapa da cidade",
+   "example": "Haben Sie einen Stadtplan?",
+   "exampleTranslation": "O senhor tem um mapa da cidade?"
+  },
+  {
+   "id": "de-w06-a14-v7",
+   "term": "das Schloss",
+   "translation": "castelo",
+   "example": "Das Schloss ist sehr alt.",
+   "exampleTranslation": "O castelo é muito antigo."
+  },
+  {
+   "id": "de-w06-a14-v8",
+   "term": "das Blatt",
+   "translation": "folha",
+   "example": "Das Blatt ist gelb.",
+   "exampleTranslation": "A folha está amarela."
+  },
+  {
+   "id": "de-w06-a14-v9",
+   "term": "das Gras",
+   "translation": "grama",
+   "example": "Das Gras ist noch nass.",
+   "exampleTranslation": "A grama ainda está molhada."
+  }
+ ],
+ "sources": []
+}

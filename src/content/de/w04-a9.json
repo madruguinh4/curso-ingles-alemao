@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "geschafft",
-     "translation": "conseguido"
+     "term": "bestimmt",
+     "translation": "com certeza"
     },
     {
-     "term": "ändern",
-     "translation": "mudar"
+     "term": "ehrlich",
+     "translation": "honesto"
     },
     {
-     "term": "vorsichtig",
-     "translation": "cuidadoso"
+     "term": "Herz",
+     "translation": "coração"
     },
     {
-     "term": "tanzen",
-     "translation": "dançar"
-    },
-    {
-     "term": "Frieden",
-     "translation": "paz"
+     "term": "Wohin",
+     "translation": "para onde"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "geschafft",
-     "translation": "conseguido"
+     "term": "bestimmt",
+     "translation": "com certeza"
     },
     {
-     "term": "ändern",
-     "translation": "mudar"
+     "term": "ehrlich",
+     "translation": "honesto"
     },
     {
-     "term": "vorsichtig",
-     "translation": "cuidadoso"
+     "term": "Herz",
+     "translation": "coração"
     },
     {
-     "term": "tanzen",
-     "translation": "dançar"
-    },
-    {
-     "term": "Frieden",
-     "translation": "paz"
+     "term": "Wohin",
+     "translation": "para onde"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "singen",
-     "translation": "cantar"
+     "term": "bereits",
+     "translation": "já"
     },
     {
-     "term": "überrascht",
-     "translation": "surpreso"
+     "term": "schaffen",
+     "translation": "conseguir"
     },
     {
-     "term": "angefangen",
-     "translation": "começado"
+     "term": "erinnern",
+     "translation": "lembrar"
     },
     {
-     "term": "erinnert",
-     "translation": "lembra"
-    },
-    {
-     "term": "versteht",
-     "translation": "(ele) entende"
+     "term": "Könnt",
+     "translation": "(vocês) podem"
     }
    ]
   },
@@ -91,232 +79,294 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "singen",
-     "translation": "cantar"
+     "term": "bereits",
+     "translation": "já"
     },
     {
-     "term": "überrascht",
-     "translation": "surpreso"
+     "term": "schaffen",
+     "translation": "conseguir"
     },
     {
-     "term": "angefangen",
-     "translation": "começado"
+     "term": "erinnern",
+     "translation": "lembrar"
     },
     {
-     "term": "erinnert",
-     "translation": "lembra"
+     "term": "Könnt",
+     "translation": "(vocês) podem"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Onkel",
+     "translation": "tio"
     },
     {
-     "term": "versteht",
-     "translation": "(ele) entende"
+     "term": "zu",
+     "translation": "demais, para"
+    },
+    {
+     "term": "Hause",
+     "translation": "(nach Hause) casa"
+    },
+    {
+     "term": "Abend",
+     "translation": "noite (começo)"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Onkel",
+     "translation": "tio"
+    },
+    {
+     "term": "zu",
+     "translation": "demais, para"
+    },
+    {
+     "term": "Hause",
+     "translation": "(nach Hause) casa"
+    },
+    {
+     "term": "Abend",
+     "translation": "noite (começo)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w04-a9-s1",
-   "explanation": "geschafft = conseguido",
+   "explanation": "bestimmt = com certeza",
    "example": {
-    "text": "Wir haben es geschafft!",
-    "translation": "Nós conseguimos."
+    "text": "Das mache ich ganz bestimmt nicht!",
+    "translation": "Não vou fazer isso de jeito nenhum!"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Wir haben es geschafft!",
+   "text": "Das mache ich ganz bestimmt nicht!",
    "rate": 0.8,
    "options": [
-    "Você precisa mudar sua vida.",
-    "Você deve ser cuidadoso.",
-    "Nós conseguimos."
+    "Meu amigo é sempre honesto.",
+    "Você não tem coração.",
+    "Não vou fazer isso de jeito nenhum!"
    ],
    "answer": 2,
    "why": [
-    "“Você precisa mudar sua vida.” se diz “Du musst dein Leben ändern.”.",
-    "“Você deve ser cuidadoso.” se diz “Du musst vorsichtig sein.”.",
+    "“Meu amigo é sempre honesto.” se diz “Mein Freund ist immer ehrlich.”.",
+    "“Você não tem coração.” se diz “Sie haben kein Herz.”.",
     ""
    ]
   },
   {
    "id": "de-w04-a9-s2",
-   "explanation": "ändern = mudar",
+   "explanation": "ehrlich = honesto",
    "example": {
-    "text": "Du musst dein Leben ändern.",
-    "translation": "Você precisa mudar sua vida."
+    "text": "Mein Freund ist immer ehrlich.",
+    "translation": "Meu amigo é sempre honesto."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você precisa mudar sua vida.”",
+   "prompt": "Monte: “Meu amigo é sempre honesto.”",
    "tokens": [
-    "Du",
-    "musst",
-    "dein",
-    "Leben",
-    "ändern"
+    "Mein",
+    "Freund",
+    "ist",
+    "immer",
+    "ehrlich"
    ],
-   "answer": "Du musst dein Leben ändern"
+   "answer": "Mein Freund ist immer ehrlich"
   },
   {
    "id": "de-w04-a9-s3",
-   "explanation": "vorsichtig = cuidadoso",
+   "explanation": "Herz = coração",
    "example": {
-    "text": "Du musst vorsichtig sein.",
-    "translation": "Você deve ser cuidadoso."
+    "text": "Sie haben kein Herz.",
+    "translation": "Você não tem coração."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Du musst ___ sein. (Você deve ser cuidadoso.)",
+   "prompt": "Sie haben kein ___. (Você não tem coração.)",
    "answers": [
-    "vorsichtig"
+    "Herz"
    ]
   },
   {
    "id": "de-w04-a9-s4",
-   "explanation": "tanzen = dançar",
+   "explanation": "Wohin = para onde",
    "example": {
-    "text": "Tom kann nicht tanzen.",
-    "translation": "Tom não pode dançar."
+    "text": "Wohin gehen wir morgen?",
+    "translation": "Aonde vamos amanhã?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Tom kann nicht tanzen.",
+   "text": "Wohin gehen wir morgen?",
    "rate": 0.8,
    "options": [
-    "Vivemos em paz.",
-    "Viver significa cantar e amar.",
-    "Tom não pode dançar."
+    "Já é muito tarde.",
+    "Juntos nós o faremos.",
+    "Aonde vamos amanhã?"
    ],
    "answer": 2,
    "why": [
-    "“Vivemos em paz.” se diz “Wir leben in Frieden.”.",
-    "“Viver significa cantar e amar.” se diz “Leben heißt singen und lieben.”.",
+    "“Já é muito tarde.” se diz “Es ist bereits sehr spät.”.",
+    "“Juntos nós o faremos.” se diz “Zusammen schaffen wir es.”.",
     ""
    ]
   },
   {
    "id": "de-w04-a9-s5",
-   "explanation": "Frieden = paz",
+   "explanation": "bereits = já",
    "example": {
-    "text": "Wir leben in Frieden.",
-    "translation": "Vivemos em paz."
+    "text": "Es ist bereits sehr spät.",
+    "translation": "Já é muito tarde."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Vivemos em paz.”",
+   "prompt": "Monte: “Já é muito tarde.”",
    "tokens": [
-    "Wir",
-    "leben",
-    "in",
-    "Frieden"
+    "Es",
+    "ist",
+    "bereits",
+    "sehr",
+    "spät"
    ],
-   "answer": "Wir leben in Frieden"
+   "answer": "Es ist bereits sehr spät"
   },
   {
    "id": "de-w04-a9-s6",
-   "explanation": "singen = cantar",
+   "explanation": "schaffen = conseguir",
    "example": {
-    "text": "Leben heißt singen und lieben.",
-    "translation": "Viver significa cantar e amar."
+    "text": "Zusammen schaffen wir es.",
+    "translation": "Juntos nós o faremos."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Leben heißt ___ und lieben. (Viver significa cantar e amar.)",
+   "prompt": "Zusammen ___ wir es. (Juntos nós o faremos.)",
    "answers": [
-    "singen"
+    "schaffen"
    ]
   },
   {
    "id": "de-w04-a9-s7",
-   "explanation": "überrascht = surpreso",
+   "explanation": "erinnern = lembrar",
    "example": {
-    "text": "Es überrascht mich nicht.",
-    "translation": "Não me surpreende."
+    "text": "Ich kann mich nicht an ihn erinnern.",
+    "translation": "Não consigo me lembrar dele."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Es überrascht mich nicht.",
+   "text": "Ich kann mich nicht an ihn erinnern.",
    "rate": 0.8,
    "options": [
-    "Seja como for, começamos.",
-    "Essa música me lembra ela.",
-    "Não me surpreende."
+    "Vocês não sabem ler?",
+    "Eu moro com meu tio.",
+    "Não consigo me lembrar dele."
    ],
    "answer": 2,
    "why": [
-    "“Seja como for, começamos.” se diz “Wie auch immer, wir haben angefangen.”.",
-    "“Essa música me lembra ela.” se diz “Diese Musik erinnert mich an sie.”.",
+    "“Vocês não sabem ler?” se diz “Könnt ihr nicht lesen?”.",
+    "“Eu moro com meu tio.” se diz “Ich wohne mit meinem Onkel zusammen.”.",
     ""
    ]
   },
   {
    "id": "de-w04-a9-s8",
-   "explanation": "angefangen = começado",
+   "explanation": "Könnt = (vocês) podem",
    "example": {
-    "text": "Wie auch immer, wir haben angefangen.",
-    "translation": "Seja como for, começamos."
+    "text": "Könnt ihr nicht lesen?",
+    "translation": "Vocês não sabem ler?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Seja como for, começamos.”",
+   "prompt": "Monte: “Vocês não sabem ler?”",
    "tokens": [
-    "Wie",
-    "auch",
-    "immer",
-    "wir",
-    "haben",
-    "angefangen"
+    "Könnt",
+    "ihr",
+    "nicht",
+    "lesen"
    ],
-   "answer": "Wie auch immer wir haben angefangen"
+   "answer": "Könnt ihr nicht lesen"
   },
   {
    "id": "de-w04-a9-s9",
-   "explanation": "erinnert = lembra",
+   "explanation": "Onkel = tio",
    "example": {
-    "text": "Diese Musik erinnert mich an sie.",
-    "translation": "Essa música me lembra ela."
+    "text": "Ich wohne mit meinem Onkel zusammen.",
+    "translation": "Eu moro com meu tio."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Diese Musik ___ mich an sie. (Essa música me lembra ela.)",
+   "prompt": "Ich wohne mit meinem ___ zusammen. (Eu moro com meu tio.)",
    "answers": [
-    "erinnert"
-   ]
-  },
-  {
-   "id": "de-w04-a9-s10",
-   "explanation": "versteht = (ele) entende",
-   "example": {
-    "text": "Tom versteht mich nicht.",
-    "translation": "Tom não me compreende."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Tom versteht mich nicht.",
-   "rate": 0.8,
-   "options": [
-    "Nós conseguimos.",
-    "Você precisa mudar sua vida.",
-    "Tom não me compreende."
-   ],
-   "answer": 2,
-   "why": [
-    "“Nós conseguimos.” se diz “Wir haben es geschafft!”.",
-    "“Você precisa mudar sua vida.” se diz “Du musst dein Leben ändern.”.",
-    ""
+    "Onkel"
    ]
   },
   {
    "id": "de-w04-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Wir haben es geschafft!",
+   "text": "Das mache ich ganz bestimmt nicht!",
    "answers": [
-    "Wir haben es geschafft!"
+    "Das mache ich ganz bestimmt nicht!"
    ],
-   "explanation": "Nós conseguimos.",
+   "explanation": "Não vou fazer isso de jeito nenhum!",
    "lang": "de",
    "example": {
-    "text": "Wir haben es geschafft!",
-    "translation": "Nós conseguimos."
+    "text": "Das mache ich ganz bestimmt nicht!",
+    "translation": "Não vou fazer isso de jeito nenhum!"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Am Sonntag",
+   "sentences": [
+    {
+     "text": "Am Sonntag steht Julia um zehn auf.",
+     "translation": "No domingo Julia se levanta às dez."
+    },
+    {
+     "text": "Sie frühstückt zu Hause und trinkt Tee.",
+     "translation": "Ela toma café da manhã em casa e bebe chá."
+    },
+    {
+     "text": "Am Abend kommt Tom und sie kochen zusammen.",
+     "translation": "À noite Tom vem e eles cozinham juntos."
+    },
+    {
+     "text": "Julia arbeitet am Sonntag nie.",
+     "translation": "Julia nunca trabalha no domingo."
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que eles fazem juntos?",
+   "options": [
+    "Trabalham",
+    "Cozinham",
+    "Dormem"
+   ],
+   "answer": 1,
+   "explanation": "Cozinham.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Am Abend kommt Tom und sie kochen zusammen.",
+    "translation": "À noite Tom vem e eles cozinham juntos."
    }
   }
  ],
@@ -325,7 +375,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Wir haben es geschafft!\nDu musst dein Leben ändern.\nDu musst vorsichtig sein.",
+  "model": "Das mache ich ganz bestimmt nicht!\nMein Freund ist immer ehrlich.\nSie haben kein Herz.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +385,97 @@
  "vocabulary": [
   {
    "id": "de-w04-a9-v1",
-   "term": "geschafft",
-   "translation": "conseguido",
-   "example": "Wir haben es geschafft!",
-   "exampleTranslation": "Nós conseguimos."
+   "term": "bestimmt",
+   "translation": "com certeza",
+   "example": "Das mache ich ganz bestimmt nicht!",
+   "exampleTranslation": "Não vou fazer isso de jeito nenhum!"
   },
   {
    "id": "de-w04-a9-v2",
-   "term": "ändern",
-   "translation": "mudar",
-   "example": "Du musst dein Leben ändern.",
-   "exampleTranslation": "Você precisa mudar sua vida."
+   "term": "ehrlich",
+   "translation": "honesto",
+   "example": "Mein Freund ist immer ehrlich.",
+   "exampleTranslation": "Meu amigo é sempre honesto."
   },
   {
    "id": "de-w04-a9-v3",
-   "term": "vorsichtig",
-   "translation": "cuidadoso",
-   "example": "Du musst vorsichtig sein.",
-   "exampleTranslation": "Você deve ser cuidadoso."
+   "term": "Herz",
+   "translation": "coração",
+   "example": "Sie haben kein Herz.",
+   "exampleTranslation": "Você não tem coração."
   },
   {
    "id": "de-w04-a9-v4",
-   "term": "tanzen",
-   "translation": "dançar",
-   "example": "Tom kann nicht tanzen.",
-   "exampleTranslation": "Tom não pode dançar."
+   "term": "Wohin",
+   "translation": "para onde",
+   "example": "Wohin gehen wir morgen?",
+   "exampleTranslation": "Aonde vamos amanhã?"
   },
   {
    "id": "de-w04-a9-v5",
-   "term": "Frieden",
-   "translation": "paz",
-   "example": "Wir leben in Frieden.",
-   "exampleTranslation": "Vivemos em paz."
+   "term": "bereits",
+   "translation": "já",
+   "example": "Es ist bereits sehr spät.",
+   "exampleTranslation": "Já é muito tarde."
   },
   {
    "id": "de-w04-a9-v6",
-   "term": "singen",
-   "translation": "cantar",
-   "example": "Leben heißt singen und lieben.",
-   "exampleTranslation": "Viver significa cantar e amar."
+   "term": "schaffen",
+   "translation": "conseguir",
+   "example": "Zusammen schaffen wir es.",
+   "exampleTranslation": "Juntos nós o faremos."
   },
   {
    "id": "de-w04-a9-v7",
-   "term": "überrascht",
-   "translation": "surpreso",
-   "example": "Es überrascht mich nicht.",
-   "exampleTranslation": "Não me surpreende."
+   "term": "erinnern",
+   "translation": "lembrar",
+   "example": "Ich kann mich nicht an ihn erinnern.",
+   "exampleTranslation": "Não consigo me lembrar dele."
   },
   {
    "id": "de-w04-a9-v8",
-   "term": "angefangen",
-   "translation": "começado",
-   "example": "Wie auch immer, wir haben angefangen.",
-   "exampleTranslation": "Seja como for, começamos."
+   "term": "Könnt",
+   "translation": "(vocês) podem",
+   "example": "Könnt ihr nicht lesen?",
+   "exampleTranslation": "Vocês não sabem ler?"
   },
   {
    "id": "de-w04-a9-v9",
-   "term": "erinnert",
-   "translation": "lembra",
-   "example": "Diese Musik erinnert mich an sie.",
-   "exampleTranslation": "Essa música me lembra ela."
+   "term": "Onkel",
+   "translation": "tio",
+   "example": "Ich wohne mit meinem Onkel zusammen.",
+   "exampleTranslation": "Eu moro com meu tio."
   },
   {
-   "id": "de-w04-a9-v10",
-   "term": "versteht",
-   "translation": "(ele) entende",
-   "example": "Tom versteht mich nicht.",
-   "exampleTranslation": "Tom não me compreende."
+   "id": "de-w04-a9-x1",
+   "term": "zu",
+   "translation": "demais, para",
+   "example": "Sie frühstückt zu Hause und trinkt Tee.",
+   "exampleTranslation": "Ela toma café da manhã em casa e bebe chá."
+  },
+  {
+   "id": "de-w04-a9-x2",
+   "term": "Hause",
+   "translation": "(nach Hause) casa",
+   "example": "Sie frühstückt zu Hause und trinkt Tee.",
+   "exampleTranslation": "Ela toma café da manhã em casa e bebe chá."
+  },
+  {
+   "id": "de-w04-a9-x3",
+   "term": "Abend",
+   "translation": "noite (começo)",
+   "example": "Am Abend kommt Tom und sie kochen zusammen.",
+   "exampleTranslation": "À noite Tom vem e eles cozinham juntos."
   }
  ],
  "sources": [
-  "1270",
-  "4724148",
-  "1791478",
-  "7592431",
-  "1476135",
-  "6134339",
-  "132",
-  "9960407",
-  "9939185",
-  "3177647"
+  "9018637",
+  "989089",
+  "7830828",
+  "7097341",
+  "6369922",
+  "6321672",
+  "3936876",
+  "358078"
  ]
 }

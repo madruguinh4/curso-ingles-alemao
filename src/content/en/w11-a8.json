@@ -9,24 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "human",
-     "translation": "humano"
+     "term": "image",
+     "translation": "imagem"
     },
     {
-     "term": "patient",
-     "translation": "paciente"
+     "term": "create",
+     "translation": "criar"
     },
     {
-     "term": "temperature",
-     "translation": "temperatura"
-    },
-    {
-     "term": "mood",
-     "translation": "humor"
-    },
-    {
-     "term": "danger",
-     "translation": "perigo"
+     "term": "metal",
+     "translation": "metal"
     }
    ]
   },
@@ -37,24 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "human",
-     "translation": "humano"
+     "term": "image",
+     "translation": "imagem"
     },
     {
-     "term": "patient",
-     "translation": "paciente"
+     "term": "create",
+     "translation": "criar"
     },
     {
-     "term": "temperature",
-     "translation": "temperatura"
-    },
-    {
-     "term": "mood",
-     "translation": "humor"
-    },
-    {
-     "term": "danger",
-     "translation": "perigo"
+     "term": "metal",
+     "translation": "metal"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "common",
-     "translation": "comum"
+     "term": "symbol",
+     "translation": "símbolo"
     },
     {
-     "term": "error",
-     "translation": "erro"
+     "term": "compare",
+     "translation": "comparar"
     },
     {
-     "term": "flight",
-     "translation": "voo"
+     "term": "behavior",
+     "translation": "comportamento"
     },
     {
-     "term": "follow",
-     "translation": "seguir"
-    },
-    {
-     "term": "comb",
-     "translation": "pente"
+     "term": "mark",
+     "translation": "marca"
     }
    ]
   },
@@ -91,231 +71,297 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "common",
-     "translation": "comum"
+     "term": "symbol",
+     "translation": "símbolo"
     },
     {
-     "term": "error",
-     "translation": "erro"
+     "term": "compare",
+     "translation": "comparar"
     },
     {
-     "term": "flight",
-     "translation": "voo"
+     "term": "behavior",
+     "translation": "comportamento"
     },
     {
-     "term": "follow",
-     "translation": "seguir"
+     "term": "mark",
+     "translation": "marca"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "effect",
+     "translation": "efeito"
     },
     {
-     "term": "comb",
-     "translation": "pente"
+     "term": "coast",
+     "translation": "costa"
+    },
+    {
+     "term": "promise",
+     "translation": "promessa, prometer"
+    },
+    {
+     "term": "find",
+     "translation": "achar"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "effect",
+     "translation": "efeito"
+    },
+    {
+     "term": "coast",
+     "translation": "costa"
+    },
+    {
+     "term": "promise",
+     "translation": "promessa, prometer"
+    },
+    {
+     "term": "find",
+     "translation": "achar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w11-a8-s1",
-   "explanation": "human = humano",
+   "explanation": "image = imagem",
    "example": {
-    "text": "This dog is almost human.",
-    "translation": "Este cachorro parece gente."
+    "text": "The image is very beautiful.",
+    "translation": "A imagem é muito bonita."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This dog is almost human.",
+   "text": "The image is very beautiful.",
    "rate": 0.95,
    "options": [
-    "Você precisa ser paciente.",
-    "Deixe-me medir a sua temperatura.",
-    "Este cachorro parece gente."
+    "Pode fazer um gráfico?",
+    "É uma caixa de metal.",
+    "A imagem é muito bonita."
    ],
    "answer": 2,
    "why": [
-    "“Você precisa ser paciente.” se diz “You have to be patient.”.",
-    "“Deixe-me medir a sua temperatura.” se diz “Let me take your temperature.”.",
+    "“Pode fazer um gráfico?” se diz “Can you create a chart?”.",
+    "“É uma caixa de metal.” se diz “It's a metal box.”.",
     ""
    ]
   },
   {
    "id": "en-w11-a8-s2",
-   "explanation": "patient = paciente",
+   "explanation": "create = criar",
    "example": {
-    "text": "You have to be patient.",
-    "translation": "Você precisa ser paciente."
+    "text": "Can you create a chart?",
+    "translation": "Pode fazer um gráfico?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você precisa ser paciente.”",
+   "prompt": "Monte: “Pode fazer um gráfico?”",
    "tokens": [
-    "You",
-    "have",
-    "to",
-    "be",
-    "patient"
+    "Can",
+    "you",
+    "create",
+    "a",
+    "chart"
    ],
-   "answer": "You have to be patient"
+   "answer": "Can you create a chart"
   },
   {
    "id": "en-w11-a8-s3",
-   "explanation": "temperature = temperatura",
+   "explanation": "metal = metal",
    "example": {
-    "text": "Let me take your temperature.",
-    "translation": "Deixe-me medir a sua temperatura."
+    "text": "It's a metal box.",
+    "translation": "É uma caixa de metal."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Let me take your ___. (Deixe-me medir a sua temperatura.)",
+   "prompt": "It's a ___ box. (É uma caixa de metal.)",
    "answers": [
-    "temperature"
+    "metal"
    ]
   },
   {
    "id": "en-w11-a8-s4",
-   "explanation": "mood = humor",
+   "explanation": "symbol = símbolo",
    "example": {
-    "text": "I'm in a good mood.",
-    "translation": "Estou de bom humor."
+    "text": "What does this symbol here mean?",
+    "translation": "O que este símbolo aqui quer dizer?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I'm in a good mood.",
+   "text": "What does this symbol here mean?",
    "rate": 0.95,
    "options": [
-    "A vida dele está em perigo.",
-    "Aquele é um nome comum?",
-    "Estou de bom humor."
+    "A que animal você me compararia?",
+    "Estou surpreso com o seu comportamento.",
+    "O que este símbolo aqui quer dizer?"
    ],
    "answer": 2,
    "why": [
-    "“A vida dele está em perigo.” se diz “His life is in danger.”.",
-    "“Aquele é um nome comum?” se diz “Is that a common name?”.",
+    "“A que animal você me compararia?” se diz “Which animal would you compare me to?”.",
+    "“Estou surpreso com o seu comportamento.” se diz “I'm surprised at your behavior.”.",
     ""
    ]
   },
   {
    "id": "en-w11-a8-s5",
-   "explanation": "danger = perigo",
+   "explanation": "compare = comparar",
    "example": {
-    "text": "His life is in danger.",
-    "translation": "A vida dele está em perigo."
+    "text": "Which animal would you compare me to?",
+    "translation": "A que animal você me compararia?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “A vida dele está em perigo.”",
+   "prompt": "Monte: “A que animal você me compararia?”",
    "tokens": [
-    "His",
-    "life",
-    "is",
-    "in",
-    "danger"
+    "Which",
+    "animal",
+    "would",
+    "you",
+    "compare",
+    "me",
+    "to"
    ],
-   "answer": "His life is in danger"
+   "answer": "Which animal would you compare me to"
   },
   {
    "id": "en-w11-a8-s6",
-   "explanation": "common = comum",
+   "explanation": "behavior = comportamento",
    "example": {
-    "text": "Is that a common name?",
-    "translation": "Aquele é um nome comum?"
+    "text": "I'm surprised at your behavior.",
+    "translation": "Estou surpreso com o seu comportamento."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Is that a ___ name? (Aquele é um nome comum?)",
+   "prompt": "I'm surprised at your ___. (Estou surpreso com o seu comportamento.)",
    "answers": [
-    "common"
+    "behavior"
    ]
   },
   {
    "id": "en-w11-a8-s7",
-   "explanation": "error = erro",
+   "explanation": "mark = marca",
    "example": {
-    "text": "This is not an error.",
-    "translation": "Isto não é um erro."
+    "text": "What does this mark mean?",
+    "translation": "O que esta marca significa?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is not an error.",
+   "text": "What does this mark mean?",
    "rate": 0.95,
    "options": [
-    "Tenha um bom voo!",
-    "Você precisa me seguir.",
-    "Isto não é um erro."
+    "O remédio não teve efeito.",
+    "O hotel fica na costa.",
+    "O que esta marca significa?"
    ],
    "answer": 2,
    "why": [
-    "“Tenha um bom voo!” se diz “Have a nice flight.”.",
-    "“Você precisa me seguir.” se diz “You need to follow me.”.",
+    "“O remédio não teve efeito.” se diz “The medicine had no effect.”.",
+    "“O hotel fica na costa.” se diz “The hotel is on the coast.”.",
     ""
    ]
   },
   {
    "id": "en-w11-a8-s8",
-   "explanation": "flight = voo",
+   "explanation": "effect = efeito",
    "example": {
-    "text": "Have a nice flight.",
-    "translation": "Tenha um bom voo!"
+    "text": "The medicine had no effect.",
+    "translation": "O remédio não teve efeito."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Tenha um bom voo!”",
+   "prompt": "Monte: “O remédio não teve efeito.”",
    "tokens": [
-    "Have",
-    "a",
-    "nice",
-    "flight"
+    "The",
+    "medicine",
+    "had",
+    "no",
+    "effect"
    ],
-   "answer": "Have a nice flight"
+   "answer": "The medicine had no effect"
   },
   {
    "id": "en-w11-a8-s9",
-   "explanation": "follow = seguir",
+   "explanation": "coast = costa",
    "example": {
-    "text": "You need to follow me.",
-    "translation": "Você precisa me seguir."
+    "text": "The hotel is on the coast.",
+    "translation": "O hotel fica na costa."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "You need to ___ me. (Você precisa me seguir.)",
+   "prompt": "The hotel is on the ___. (O hotel fica na costa.)",
    "answers": [
-    "follow"
-   ]
-  },
-  {
-   "id": "en-w11-a8-s10",
-   "explanation": "comb = pente",
-   "example": {
-    "text": "I have to comb my hair.",
-    "translation": "Tenho que pentear o cabelo."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I have to comb my hair.",
-   "rate": 0.95,
-   "options": [
-    "Este cachorro parece gente.",
-    "Tenho que pentear o cabelo.",
-    "Você precisa ser paciente."
-   ],
-   "answer": 1,
-   "why": [
-    "“Este cachorro parece gente.” se diz “This dog is almost human.”.",
-    "",
-    "“Você precisa ser paciente.” se diz “You have to be patient.”."
+    "coast"
    ]
   },
   {
    "id": "en-w11-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "This dog is almost human.",
+   "text": "The image is very beautiful.",
    "answers": [
-    "This dog is almost human."
+    "The image is very beautiful."
    ],
-   "explanation": "Este cachorro parece gente.",
+   "explanation": "A imagem é muito bonita.",
    "lang": "en",
    "example": {
-    "text": "This dog is almost human.",
-    "translation": "Este cachorro parece gente."
+    "text": "The image is very beautiful.",
+    "translation": "A imagem é muito bonita."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "A promise",
+   "sentences": [
+    {
+     "text": "Leo can't find his keys.",
+     "translation": "Leo não acha as chaves."
+    },
+    {
+     "text": "Don't worry, says Ana, I'll help you.",
+     "translation": "Não se preocupe, diz Ana, eu te ajudo."
+    },
+    {
+     "text": "If we don't find them, we'll call your mother.",
+     "translation": "Se não acharmos, ligamos para a sua mãe."
+    },
+    {
+     "text": "Leo thinks his mother will be angry.",
+     "translation": "Leo acha que a mãe vai ficar brava."
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que eles farão se não acharem as chaves?",
+   "options": [
+    "Comprar outras",
+    "Ligar para a mãe",
+    "Dormir fora"
+   ],
+   "answer": 1,
+   "explanation": "Ligar para a mãe.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "If we don't find them, we'll call your mother.",
+    "translation": "Se não acharmos, ligamos para a sua mãe."
    }
   }
  ],
@@ -324,7 +370,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "This dog is almost human.\nYou have to be patient.\nLet me take your temperature.",
+  "model": "The image is very beautiful.\nCan you create a chart?\nIt's a metal box.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -334,85 +380,84 @@
  "vocabulary": [
   {
    "id": "en-w11-a8-v1",
-   "term": "human",
-   "translation": "humano",
-   "example": "This dog is almost human.",
-   "exampleTranslation": "Este cachorro parece gente."
+   "term": "image",
+   "translation": "imagem",
+   "example": "The image is very beautiful.",
+   "exampleTranslation": "A imagem é muito bonita."
   },
   {
    "id": "en-w11-a8-v2",
-   "term": "patient",
-   "translation": "paciente",
-   "example": "You have to be patient.",
-   "exampleTranslation": "Você precisa ser paciente."
+   "term": "create",
+   "translation": "criar",
+   "example": "Can you create a chart?",
+   "exampleTranslation": "Pode fazer um gráfico?"
   },
   {
    "id": "en-w11-a8-v3",
-   "term": "temperature",
-   "translation": "temperatura",
-   "example": "Let me take your temperature.",
-   "exampleTranslation": "Deixe-me medir a sua temperatura."
+   "term": "metal",
+   "translation": "metal",
+   "example": "It's a metal box.",
+   "exampleTranslation": "É uma caixa de metal."
   },
   {
    "id": "en-w11-a8-v4",
-   "term": "mood",
-   "translation": "humor",
-   "example": "I'm in a good mood.",
-   "exampleTranslation": "Estou de bom humor."
+   "term": "symbol",
+   "translation": "símbolo",
+   "example": "What does this symbol here mean?",
+   "exampleTranslation": "O que este símbolo aqui quer dizer?"
   },
   {
    "id": "en-w11-a8-v5",
-   "term": "danger",
-   "translation": "perigo",
-   "example": "His life is in danger.",
-   "exampleTranslation": "A vida dele está em perigo."
+   "term": "compare",
+   "translation": "comparar",
+   "example": "Which animal would you compare me to?",
+   "exampleTranslation": "A que animal você me compararia?"
   },
   {
    "id": "en-w11-a8-v6",
-   "term": "common",
-   "translation": "comum",
-   "example": "Is that a common name?",
-   "exampleTranslation": "Aquele é um nome comum?"
+   "term": "behavior",
+   "translation": "comportamento",
+   "example": "I'm surprised at your behavior.",
+   "exampleTranslation": "Estou surpreso com o seu comportamento."
   },
   {
    "id": "en-w11-a8-v7",
-   "term": "error",
-   "translation": "erro",
-   "example": "This is not an error.",
-   "exampleTranslation": "Isto não é um erro."
+   "term": "mark",
+   "translation": "marca",
+   "example": "What does this mark mean?",
+   "exampleTranslation": "O que esta marca significa?"
   },
   {
    "id": "en-w11-a8-v8",
-   "term": "flight",
-   "translation": "voo",
-   "example": "Have a nice flight.",
-   "exampleTranslation": "Tenha um bom voo!"
+   "term": "effect",
+   "translation": "efeito",
+   "example": "The medicine had no effect.",
+   "exampleTranslation": "O remédio não teve efeito."
   },
   {
    "id": "en-w11-a8-v9",
-   "term": "follow",
-   "translation": "seguir",
-   "example": "You need to follow me.",
-   "exampleTranslation": "Você precisa me seguir."
+   "term": "coast",
+   "translation": "costa",
+   "example": "The hotel is on the coast.",
+   "exampleTranslation": "O hotel fica na costa."
   },
   {
-   "id": "en-w11-a8-v10",
-   "term": "comb",
-   "translation": "pente",
-   "example": "I have to comb my hair.",
-   "exampleTranslation": "Tenho que pentear o cabelo."
+   "id": "en-w11-a8-x2",
+   "term": "find",
+   "translation": "achar",
+   "example": "Leo can't find his keys.",
+   "exampleTranslation": "Leo não acha as chaves."
   }
  ],
  "sources": [
-  "48266",
-  "20305",
-  "275248",
-  "2548714",
-  "304059",
-  "42798",
-  "3942760",
-  "21295",
-  "958973",
-  "282714"
+  "12040744",
+  "6967282",
+  "3431129",
+  "1008658",
+  "10547995",
+  "17982",
+  "60275",
+  "324219",
+  "11217904"
  ]
 }

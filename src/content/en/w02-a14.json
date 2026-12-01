@@ -1,0 +1,380 @@
+{
+ "id": "en-w02-a14",
+ "weekId": "en-w02",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "quickly",
+     "translation": "rapidamente"
+    },
+    {
+     "term": "test",
+     "translation": "prova"
+    },
+    {
+     "term": "magazine",
+     "translation": "revista"
+    },
+    {
+     "term": "health",
+     "translation": "saúde"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "quickly",
+     "translation": "rapidamente"
+    },
+    {
+     "term": "test",
+     "translation": "prova"
+    },
+    {
+     "term": "magazine",
+     "translation": "revista"
+    },
+    {
+     "term": "health",
+     "translation": "saúde"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "mom",
+     "translation": "mamãe"
+    },
+    {
+     "term": "gold",
+     "translation": "ouro"
+    },
+    {
+     "term": "copy",
+     "translation": "cópia"
+    },
+    {
+     "term": "healthy",
+     "translation": "saudável"
+    },
+    {
+     "term": "interesting",
+     "translation": "interessante"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "mom",
+     "translation": "mamãe"
+    },
+    {
+     "term": "gold",
+     "translation": "ouro"
+    },
+    {
+     "term": "copy",
+     "translation": "cópia"
+    },
+    {
+     "term": "healthy",
+     "translation": "saudável"
+    },
+    {
+     "term": "interesting",
+     "translation": "interessante"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w02-a14-s1",
+   "explanation": "quickly = rapidamente",
+   "example": {
+    "text": "How do I write quickly?",
+    "translation": "Como eu escrevo rápido?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How do I write quickly?",
+   "rate": 0.8,
+   "options": [
+    "Como eu escrevo rápido?",
+    "Eu tenho prova amanhã.",
+    "Dê-me essa revista, por favor."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu tenho prova amanhã.” se diz “I have a test tomorrow.”.",
+    "“Dê-me essa revista, por favor.” se diz “Give me that magazine, please.”."
+   ]
+  },
+  {
+   "id": "en-w02-a14-s2",
+   "explanation": "test = prova",
+   "example": {
+    "text": "I have a test tomorrow.",
+    "translation": "Eu tenho prova amanhã."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tenho prova amanhã.”",
+   "tokens": [
+    "I",
+    "have",
+    "a",
+    "test",
+    "tomorrow"
+   ],
+   "answer": "I have a test tomorrow"
+  },
+  {
+   "id": "en-w02-a14-s3",
+   "explanation": "magazine = revista",
+   "example": {
+    "text": "Give me that magazine, please.",
+    "translation": "Dê-me essa revista, por favor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Give me that ___, please. (Dê-me essa revista, por favor.)",
+   "answers": [
+    "magazine"
+   ]
+  },
+  {
+   "id": "en-w02-a14-s4",
+   "explanation": "health = saúde",
+   "example": {
+    "text": "To your health!",
+    "translation": "A sua saúde!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "To your health!",
+   "rate": 0.8,
+   "options": [
+    "Posso chamar a minha mãe?",
+    "A sua saúde!",
+    "Não é ouro."
+   ],
+   "answer": 1,
+   "why": [
+    "“Posso chamar a minha mãe?” se diz “Can I call my mom?”.",
+    "",
+    "“Não é ouro.” se diz “It's not gold.”."
+   ]
+  },
+  {
+   "id": "en-w02-a14-s5",
+   "explanation": "mom = mamãe",
+   "example": {
+    "text": "Can I call my mom?",
+    "translation": "Posso chamar a minha mãe?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Posso chamar a minha mãe?”",
+   "tokens": [
+    "Can",
+    "I",
+    "call",
+    "my",
+    "mom"
+   ],
+   "answer": "Can I call my mom"
+  },
+  {
+   "id": "en-w02-a14-s6",
+   "explanation": "gold = ouro",
+   "example": {
+    "text": "It's not gold.",
+    "translation": "Não é ouro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "It's not ___. (Não é ouro.)",
+   "answers": [
+    "gold"
+   ]
+  },
+  {
+   "id": "en-w02-a14-s7",
+   "explanation": "copy = cópia",
+   "example": {
+    "text": "Do you have a copy?",
+    "translation": "Você tem uma cópia?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you have a copy?",
+   "rate": 0.8,
+   "options": [
+    "Eu sei, isso não é saudável.",
+    "Você tem uma cópia?",
+    "Que história mais interessante!"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu sei, isso não é saudável.” se diz “I know it's not healthy.”.",
+    "",
+    "“Que história mais interessante!” se diz “What an interesting story it is!”."
+   ]
+  },
+  {
+   "id": "en-w02-a14-s8",
+   "explanation": "healthy = saudável",
+   "example": {
+    "text": "I know it's not healthy.",
+    "translation": "Eu sei, isso não é saudável."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sei, isso não é saudável.”",
+   "tokens": [
+    "I",
+    "know",
+    "it's",
+    "not",
+    "healthy"
+   ],
+   "answer": "I know it's not healthy"
+  },
+  {
+   "id": "en-w02-a14-s9",
+   "explanation": "interesting = interessante",
+   "example": {
+    "text": "What an interesting story it is!",
+    "translation": "Que história mais interessante!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What an ___ story it is! (Que história mais interessante!)",
+   "answers": [
+    "interesting"
+   ]
+  },
+  {
+   "id": "en-w02-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "How do I write quickly?",
+   "answers": [
+    "How do I write quickly?"
+   ],
+   "explanation": "Como eu escrevo rápido?",
+   "lang": "en",
+   "example": {
+    "text": "How do I write quickly?",
+    "translation": "Como eu escrevo rápido?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w02-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "How do I write quickly?\nI have a test tomorrow.\nGive me that magazine, please.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w02-a14-v1",
+   "term": "quickly",
+   "translation": "rapidamente",
+   "example": "How do I write quickly?",
+   "exampleTranslation": "Como eu escrevo rápido?"
+  },
+  {
+   "id": "en-w02-a14-v2",
+   "term": "test",
+   "translation": "prova",
+   "example": "I have a test tomorrow.",
+   "exampleTranslation": "Eu tenho prova amanhã."
+  },
+  {
+   "id": "en-w02-a14-v3",
+   "term": "magazine",
+   "translation": "revista",
+   "example": "Give me that magazine, please.",
+   "exampleTranslation": "Dê-me essa revista, por favor."
+  },
+  {
+   "id": "en-w02-a14-v4",
+   "term": "health",
+   "translation": "saúde",
+   "example": "To your health!",
+   "exampleTranslation": "A sua saúde!"
+  },
+  {
+   "id": "en-w02-a14-v5",
+   "term": "mom",
+   "translation": "mamãe",
+   "example": "Can I call my mom?",
+   "exampleTranslation": "Posso chamar a minha mãe?"
+  },
+  {
+   "id": "en-w02-a14-v6",
+   "term": "gold",
+   "translation": "ouro",
+   "example": "It's not gold.",
+   "exampleTranslation": "Não é ouro."
+  },
+  {
+   "id": "en-w02-a14-v7",
+   "term": "copy",
+   "translation": "cópia",
+   "example": "Do you have a copy?",
+   "exampleTranslation": "Você tem uma cópia?"
+  },
+  {
+   "id": "en-w02-a14-v8",
+   "term": "healthy",
+   "translation": "saudável",
+   "example": "I know it's not healthy.",
+   "exampleTranslation": "Eu sei, isso não é saudável."
+  },
+  {
+   "id": "en-w02-a14-v9",
+   "term": "interesting",
+   "translation": "interessante",
+   "example": "What an interesting story it is!",
+   "exampleTranslation": "Que história mais interessante!"
+  }
+ ],
+ "sources": [
+  "1798745",
+  "484670",
+  "5786682",
+  "5340402",
+  "9379576",
+  "5366222",
+  "2130904",
+  "5649475",
+  "42657"
+ ]
+}

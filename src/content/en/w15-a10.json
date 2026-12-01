@@ -2,31 +2,27 @@
  "id": "en-w15-a10",
  "weekId": "en-w15",
  "language": "en",
- "title": "Mais palavras, frases reais 4",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "simple",
-     "translation": "simples"
+     "term": "foolish",
+     "translation": "tolo"
     },
     {
-     "term": "garage",
-     "translation": "garagem"
+     "term": "scream",
+     "translation": "gritar"
     },
     {
-     "term": "fall",
-     "translation": "cair"
+     "term": "sigh",
+     "translation": "suspiro"
     },
     {
-     "term": "manage",
-     "translation": "conseguir, administrar"
-    },
-    {
-     "term": "queen",
-     "translation": "rainha"
+     "term": "yawn",
+     "translation": "bocejar"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "simple",
-     "translation": "simples"
+     "term": "foolish",
+     "translation": "tolo"
     },
     {
-     "term": "garage",
-     "translation": "garagem"
+     "term": "scream",
+     "translation": "gritar"
     },
     {
-     "term": "fall",
-     "translation": "cair"
+     "term": "sigh",
+     "translation": "suspiro"
     },
     {
-     "term": "manage",
-     "translation": "conseguir, administrar"
-    },
-    {
-     "term": "queen",
-     "translation": "rainha"
+     "term": "yawn",
+     "translation": "bocejar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "elephant",
-     "translation": "elefante"
+     "term": "sneeze",
+     "translation": "espirrar"
     },
     {
-     "term": "situation",
-     "translation": "situação"
+     "term": "swallow",
+     "translation": "engolir"
     },
     {
-     "term": "lack",
-     "translation": "falta"
+     "term": "chew",
+     "translation": "mastigar"
     },
     {
-     "term": "seem",
-     "translation": "parecer"
+     "term": "touch",
+     "translation": "tocar"
     },
     {
-     "term": "disappear",
-     "translation": "desaparecer"
+     "term": "push",
+     "translation": "empurrar"
     }
    ]
   },
@@ -91,232 +83,254 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "elephant",
-     "translation": "elefante"
+     "term": "sneeze",
+     "translation": "espirrar"
     },
     {
-     "term": "situation",
-     "translation": "situação"
+     "term": "swallow",
+     "translation": "engolir"
     },
     {
-     "term": "lack",
-     "translation": "falta"
+     "term": "chew",
+     "translation": "mastigar"
     },
     {
-     "term": "seem",
-     "translation": "parecer"
+     "term": "touch",
+     "translation": "tocar"
     },
     {
-     "term": "disappear",
-     "translation": "desaparecer"
+     "term": "push",
+     "translation": "empurrar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w15-a10-s1",
-   "explanation": "simple = simples",
+   "explanation": "foolish = tolo",
    "example": {
-    "text": "It's as simple as that.",
-    "translation": "É simples assim."
+    "text": "Son, don't be foolish!",
+    "translation": "Filho, não seja tolo!"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "It's as simple as that.",
+   "text": "Son, don't be foolish!",
    "rate": 1.05,
    "options": [
-    "É simples assim.",
-    "Estou pintando minha garagem.",
-    "Cuidado para não cair!"
+    "Filho, não seja tolo!",
+    "Eu ouvi uma mulher gritar.",
+    "Ele suspirou profundamente."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Estou pintando minha garagem.” se diz “I am painting my garage.”.",
-    "“Cuidado para não cair!” se diz “Be careful not to fall.”."
+    "“Eu ouvi uma mulher gritar.” se diz “I heard a woman scream.”.",
+    "“Ele suspirou profundamente.” se diz “He gave a deep sigh.”."
    ]
   },
   {
    "id": "en-w15-a10-s2",
-   "explanation": "garage = garagem",
+   "explanation": "scream = gritar",
    "example": {
-    "text": "I am painting my garage.",
-    "translation": "Estou pintando minha garagem."
+    "text": "I heard a woman scream.",
+    "translation": "Eu ouvi uma mulher gritar."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Estou pintando minha garagem.”",
+   "prompt": "Monte: “Eu ouvi uma mulher gritar.”",
    "tokens": [
     "I",
-    "am",
-    "painting",
-    "my",
-    "garage"
+    "heard",
+    "a",
+    "woman",
+    "scream"
    ],
-   "answer": "I am painting my garage"
+   "answer": "I heard a woman scream"
   },
   {
    "id": "en-w15-a10-s3",
-   "explanation": "fall = cair",
+   "explanation": "sigh = suspiro",
    "example": {
-    "text": "Be careful not to fall.",
-    "translation": "Cuidado para não cair!"
+    "text": "He gave a deep sigh.",
+    "translation": "Ele suspirou profundamente."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Be careful not to ___. (Cuidado para não cair!)",
+   "prompt": "He gave a deep ___. (Ele suspirou profundamente.)",
    "answers": [
-    "fall"
+    "sigh"
    ]
   },
   {
    "id": "en-w15-a10-s4",
-   "explanation": "manage = conseguir, administrar",
+   "explanation": "yawn = bocejar",
    "example": {
-    "text": "How did you manage that?",
-    "translation": "Como você lidou com isso?"
+    "text": "Why did you yawn?",
+    "translation": "Por que foi que você bocejou?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "How did you manage that?",
+   "text": "Why did you yawn?",
    "rate": 1.05,
    "options": [
-    "Vejo uma rainha.",
-    "Como você lidou com isso?",
-    "O elefante é um animal forte."
+    "Eu espirro quase todo dia.",
+    "Por que foi que você bocejou?",
+    "O remédio é ruim de engolir."
    ],
    "answer": 1,
    "why": [
-    "“Vejo uma rainha.” se diz “I see a queen.”.",
+    "“Eu espirro quase todo dia.” se diz “I sneeze almost every day.”.",
     "",
-    "“O elefante é um animal forte.” se diz “An elephant is a strong animal.”."
+    "“O remédio é ruim de engolir.” se diz “The medicine is hard to swallow.”."
    ]
   },
   {
    "id": "en-w15-a10-s5",
-   "explanation": "queen = rainha",
+   "explanation": "sneeze = espirrar",
    "example": {
-    "text": "I see a queen.",
-    "translation": "Vejo uma rainha."
+    "text": "I sneeze almost every day.",
+    "translation": "Eu espirro quase todo dia."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Vejo uma rainha.”",
+   "prompt": "Monte: “Eu espirro quase todo dia.”",
    "tokens": [
     "I",
-    "see",
-    "a",
-    "queen"
+    "sneeze",
+    "almost",
+    "every",
+    "day"
    ],
-   "answer": "I see a queen"
+   "answer": "I sneeze almost every day"
   },
   {
    "id": "en-w15-a10-s6",
-   "explanation": "elephant = elefante",
+   "explanation": "swallow = engolir",
    "example": {
-    "text": "An elephant is a strong animal.",
-    "translation": "O elefante é um animal forte."
+    "text": "The medicine is hard to swallow.",
+    "translation": "O remédio é ruim de engolir."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "An ___ is a strong animal. (O elefante é um animal forte.)",
+   "prompt": "The medicine is hard to ___. (O remédio é ruim de engolir.)",
    "answers": [
-    "elephant"
+    "swallow"
    ]
   },
   {
    "id": "en-w15-a10-s7",
-   "explanation": "situation = situação",
+   "explanation": "chew = mastigar",
    "example": {
-    "text": "This is a difficult situation.",
-    "translation": "Esta é uma situação difícil."
+    "text": "Swallow it. Don't chew it.",
+    "translation": "Engula-o, sem mastigar."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is a difficult situation.",
+   "text": "Swallow it. Don't chew it.",
    "rate": 1.05,
    "options": [
-    "Estou cansado por falta de dormir.",
-    "Esta é uma situação difícil.",
-    "Você parece gostar de frutas."
+    "Mantenho contato com ele.",
+    "Engula-o, sem mastigar.",
+    "Você apertou o botão?"
    ],
    "answer": 1,
    "why": [
-    "“Estou cansado por falta de dormir.” se diz “I'm tired from lack of sleep.”.",
+    "“Mantenho contato com ele.” se diz “I'm in touch with him.”.",
     "",
-    "“Você parece gostar de frutas.” se diz “You seem to like fruit.”."
+    "“Você apertou o botão?” se diz “Did you push the button?”."
    ]
   },
   {
    "id": "en-w15-a10-s8",
-   "explanation": "lack = falta",
+   "explanation": "touch = tocar",
    "example": {
-    "text": "I'm tired from lack of sleep.",
-    "translation": "Estou cansado por falta de dormir."
+    "text": "I'm in touch with him.",
+    "translation": "Mantenho contato com ele."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Estou cansado por falta de dormir.”",
+   "prompt": "Monte: “Mantenho contato com ele.”",
    "tokens": [
     "I'm",
-    "tired",
-    "from",
-    "lack",
-    "of",
-    "sleep"
+    "in",
+    "touch",
+    "with",
+    "him"
    ],
-   "answer": "I'm tired from lack of sleep"
+   "answer": "I'm in touch with him"
   },
   {
    "id": "en-w15-a10-s9",
-   "explanation": "seem = parecer",
+   "explanation": "push = empurrar",
    "example": {
-    "text": "You seem to like fruit.",
-    "translation": "Você parece gostar de frutas."
+    "text": "Did you push the button?",
+    "translation": "Você apertou o botão?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "You ___ to like fruit. (Você parece gostar de frutas.)",
+   "prompt": "Did you ___ the button? (Você apertou o botão?)",
    "answers": [
-    "seem"
-   ]
-  },
-  {
-   "id": "en-w15-a10-s10",
-   "explanation": "disappear = desaparecer",
-   "example": {
-    "text": "I just want to disappear.",
-    "translation": "Eu só quero desaparecer."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I just want to disappear.",
-   "rate": 1.05,
-   "options": [
-    "Eu só quero desaparecer.",
-    "É simples assim.",
-    "Estou pintando minha garagem."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“É simples assim.” se diz “It's as simple as that.”.",
-    "“Estou pintando minha garagem.” se diz “I am painting my garage.”."
+    "push"
    ]
   },
   {
    "id": "en-w15-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "It's as simple as that.",
+   "text": "Son, don't be foolish!",
    "answers": [
-    "It's as simple as that."
+    "Son, don't be foolish!"
    ],
-   "explanation": "É simples assim.",
+   "explanation": "Filho, não seja tolo!",
    "lang": "en",
    "example": {
-    "text": "It's as simple as that.",
-    "translation": "É simples assim."
+    "text": "Son, don't be foolish!",
+    "translation": "Filho, não seja tolo!"
+   }
+  },
+  {
+   "id": "en-w15-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Why are you so late?",
+    "translation": "Por que você está tão atrasado?"
+   },
+   "options": [
+    {
+     "text": "I had forgotten my ticket.",
+     "translation": "Eu tinha esquecido minha passagem.",
+     "ok": true,
+     "reply": {
+      "text": "Again?",
+      "translation": "De novo?"
+     }
+    },
+    {
+     "text": "The train had already left.",
+     "translation": "O trem já tinha partido.",
+     "ok": true,
+     "reply": {
+      "text": "Bad luck!",
+      "translation": "Que azar!"
+     }
+    },
+    {
+     "text": "I have forgot my ticket.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Sorry?",
+      "translation": "Como?"
+     },
+     "why": "Forget vira forgotten: I had forgotten my ticket."
+    }
+   ],
+   "example": {
+    "text": "I had forgotten my ticket.",
+    "translation": "Eu tinha esquecido minha passagem."
    }
   }
  ],
@@ -325,7 +339,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "It's as simple as that.\nI am painting my garage.\nBe careful not to fall.",
+  "model": "Son, don't be foolish!\nI heard a woman scream.\nHe gave a deep sigh.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +349,77 @@
  "vocabulary": [
   {
    "id": "en-w15-a10-v1",
-   "term": "simple",
-   "translation": "simples",
-   "example": "It's as simple as that.",
-   "exampleTranslation": "É simples assim."
+   "term": "foolish",
+   "translation": "tolo",
+   "example": "Son, don't be foolish!",
+   "exampleTranslation": "Filho, não seja tolo!"
   },
   {
    "id": "en-w15-a10-v2",
-   "term": "garage",
-   "translation": "garagem",
-   "example": "I am painting my garage.",
-   "exampleTranslation": "Estou pintando minha garagem."
+   "term": "scream",
+   "translation": "gritar",
+   "example": "I heard a woman scream.",
+   "exampleTranslation": "Eu ouvi uma mulher gritar."
   },
   {
    "id": "en-w15-a10-v3",
-   "term": "fall",
-   "translation": "cair",
-   "example": "Be careful not to fall.",
-   "exampleTranslation": "Cuidado para não cair!"
+   "term": "sigh",
+   "translation": "suspiro",
+   "example": "He gave a deep sigh.",
+   "exampleTranslation": "Ele suspirou profundamente."
   },
   {
    "id": "en-w15-a10-v4",
-   "term": "manage",
-   "translation": "conseguir, administrar",
-   "example": "How did you manage that?",
-   "exampleTranslation": "Como você lidou com isso?"
+   "term": "yawn",
+   "translation": "bocejar",
+   "example": "Why did you yawn?",
+   "exampleTranslation": "Por que foi que você bocejou?"
   },
   {
    "id": "en-w15-a10-v5",
-   "term": "queen",
-   "translation": "rainha",
-   "example": "I see a queen.",
-   "exampleTranslation": "Vejo uma rainha."
+   "term": "sneeze",
+   "translation": "espirrar",
+   "example": "I sneeze almost every day.",
+   "exampleTranslation": "Eu espirro quase todo dia."
   },
   {
    "id": "en-w15-a10-v6",
-   "term": "elephant",
-   "translation": "elefante",
-   "example": "An elephant is a strong animal.",
-   "exampleTranslation": "O elefante é um animal forte."
+   "term": "swallow",
+   "translation": "engolir",
+   "example": "The medicine is hard to swallow.",
+   "exampleTranslation": "O remédio é ruim de engolir."
   },
   {
    "id": "en-w15-a10-v7",
-   "term": "situation",
-   "translation": "situação",
-   "example": "This is a difficult situation.",
-   "exampleTranslation": "Esta é uma situação difícil."
+   "term": "chew",
+   "translation": "mastigar",
+   "example": "Swallow it. Don't chew it.",
+   "exampleTranslation": "Engula-o, sem mastigar."
   },
   {
    "id": "en-w15-a10-v8",
-   "term": "lack",
-   "translation": "falta",
-   "example": "I'm tired from lack of sleep.",
-   "exampleTranslation": "Estou cansado por falta de dormir."
+   "term": "touch",
+   "translation": "tocar",
+   "example": "I'm in touch with him.",
+   "exampleTranslation": "Mantenho contato com ele."
   },
   {
    "id": "en-w15-a10-v9",
-   "term": "seem",
-   "translation": "parecer",
-   "example": "You seem to like fruit.",
-   "exampleTranslation": "Você parece gostar de frutas."
-  },
-  {
-   "id": "en-w15-a10-v10",
-   "term": "disappear",
-   "translation": "desaparecer",
-   "example": "I just want to disappear.",
-   "exampleTranslation": "Eu só quero desaparecer."
+   "term": "push",
+   "translation": "empurrar",
+   "example": "Did you push the button?",
+   "exampleTranslation": "Você apertou o botão?"
   }
  ],
  "sources": [
-  "1486880",
-  "1686562",
-  "1345547",
-  "2928214",
-  "1912224",
-  "268249",
-  "280804",
-  "268933",
-  "23942",
-  "2342587"
+  "2259215",
+  "258609",
+  "299959",
+  "8918358",
+  "1740246",
+  "56608",
+  "2267777",
+  "1441505",
+  "33423"
  ]
 }

@@ -1,0 +1,383 @@
+{
+ "id": "en-w06-a14",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "salt",
+     "translation": "sal"
+    },
+    {
+     "term": "forever",
+     "translation": "para sempre"
+    },
+    {
+     "term": "Lie",
+     "translation": "mentir"
+    },
+    {
+     "term": "around",
+     "translation": "ao redor"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "salt",
+     "translation": "sal"
+    },
+    {
+     "term": "forever",
+     "translation": "para sempre"
+    },
+    {
+     "term": "Lie",
+     "translation": "mentir"
+    },
+    {
+     "term": "around",
+     "translation": "ao redor"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "earth",
+     "translation": "terra"
+    },
+    {
+     "term": "dislike",
+     "translation": "não gostar"
+    },
+    {
+     "term": "myself",
+     "translation": "eu mesmo"
+    },
+    {
+     "term": "enter",
+     "translation": "entrar"
+    },
+    {
+     "term": "stomach",
+     "translation": "estômago"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "earth",
+     "translation": "terra"
+    },
+    {
+     "term": "dislike",
+     "translation": "não gostar"
+    },
+    {
+     "term": "myself",
+     "translation": "eu mesmo"
+    },
+    {
+     "term": "enter",
+     "translation": "entrar"
+    },
+    {
+     "term": "stomach",
+     "translation": "estômago"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w06-a14-s1",
+   "explanation": "salt = sal",
+   "example": {
+    "text": "Pass me the salt, please.",
+    "translation": "Passe-me o sal, por favor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Pass me the salt, please.",
+   "rate": 0.8,
+   "options": [
+    "Eu quero viver para sempre.",
+    "Deite-se do lado direito.",
+    "Passe-me o sal, por favor."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu quero viver para sempre.” se diz “I want to live forever.”.",
+    "“Deite-se do lado direito.” se diz “Lie on your right side.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w06-a14-s2",
+   "explanation": "forever = para sempre",
+   "example": {
+    "text": "I want to live forever.",
+    "translation": "Eu quero viver para sempre."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu quero viver para sempre.”",
+   "tokens": [
+    "I",
+    "want",
+    "to",
+    "live",
+    "forever"
+   ],
+   "answer": "I want to live forever"
+  },
+  {
+   "id": "en-w06-a14-s3",
+   "explanation": "Lie = mentir",
+   "example": {
+    "text": "Lie on your right side.",
+    "translation": "Deite-se do lado direito."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ on your right side. (Deite-se do lado direito.)",
+   "answers": [
+    "Lie"
+   ]
+  },
+  {
+   "id": "en-w06-a14-s4",
+   "explanation": "around = ao redor",
+   "example": {
+    "text": "Spring is around the corner.",
+    "translation": "A primavera logo chegará."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Spring is around the corner.",
+   "rate": 0.8,
+   "options": [
+    "Vivemos na Terra.",
+    "Eu detesto café.",
+    "A primavera logo chegará."
+   ],
+   "answer": 2,
+   "why": [
+    "“Vivemos na Terra.” se diz “We live on the earth.”.",
+    "“Eu detesto café.” se diz “I dislike coffee.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w06-a14-s5",
+   "explanation": "earth = terra",
+   "example": {
+    "text": "We live on the earth.",
+    "translation": "Vivemos na Terra."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Vivemos na Terra.”",
+   "tokens": [
+    "We",
+    "live",
+    "on",
+    "the",
+    "earth"
+   ],
+   "answer": "We live on the earth"
+  },
+  {
+   "id": "en-w06-a14-s6",
+   "explanation": "dislike = não gostar",
+   "example": {
+    "text": "I dislike coffee.",
+    "translation": "Eu detesto café."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ coffee. (Eu detesto café.)",
+   "answers": [
+    "dislike"
+   ]
+  },
+  {
+   "id": "en-w06-a14-s7",
+   "explanation": "myself = eu mesmo",
+   "example": {
+    "text": "I want to wash myself.",
+    "translation": "Quero me lavar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I want to wash myself.",
+   "rate": 0.8,
+   "options": [
+    "Seu sonho é ingressar numa boa universidade.",
+    "Tom dorme de bruços.",
+    "Quero me lavar."
+   ],
+   "answer": 2,
+   "why": [
+    "“Seu sonho é ingressar numa boa universidade.” se diz “His dream is to enter a good university.”.",
+    "“Tom dorme de bruços.” se diz “Tom sleeps on his stomach.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w06-a14-s8",
+   "explanation": "enter = entrar",
+   "example": {
+    "text": "His dream is to enter a good university.",
+    "translation": "Seu sonho é ingressar numa boa universidade."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Seu sonho é ingressar numa boa universidade.”",
+   "tokens": [
+    "His",
+    "dream",
+    "is",
+    "to",
+    "enter",
+    "a",
+    "good",
+    "university"
+   ],
+   "answer": "His dream is to enter a good university"
+  },
+  {
+   "id": "en-w06-a14-s9",
+   "explanation": "stomach = estômago",
+   "example": {
+    "text": "Tom sleeps on his stomach.",
+    "translation": "Tom dorme de bruços."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom sleeps on his ___. (Tom dorme de bruços.)",
+   "answers": [
+    "stomach"
+   ]
+  },
+  {
+   "id": "en-w06-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Pass me the salt, please.",
+   "answers": [
+    "Pass me the salt, please."
+   ],
+   "explanation": "Passe-me o sal, por favor.",
+   "lang": "en",
+   "example": {
+    "text": "Pass me the salt, please.",
+    "translation": "Passe-me o sal, por favor."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w06-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Pass me the salt, please.\nI want to live forever.\nLie on your right side.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w06-a14-v1",
+   "term": "salt",
+   "translation": "sal",
+   "example": "Pass me the salt, please.",
+   "exampleTranslation": "Passe-me o sal, por favor."
+  },
+  {
+   "id": "en-w06-a14-v2",
+   "term": "forever",
+   "translation": "para sempre",
+   "example": "I want to live forever.",
+   "exampleTranslation": "Eu quero viver para sempre."
+  },
+  {
+   "id": "en-w06-a14-v3",
+   "term": "Lie",
+   "translation": "mentir",
+   "example": "Lie on your right side.",
+   "exampleTranslation": "Deite-se do lado direito."
+  },
+  {
+   "id": "en-w06-a14-v4",
+   "term": "around",
+   "translation": "ao redor",
+   "example": "Spring is around the corner.",
+   "exampleTranslation": "A primavera logo chegará."
+  },
+  {
+   "id": "en-w06-a14-v5",
+   "term": "earth",
+   "translation": "terra",
+   "example": "We live on the earth.",
+   "exampleTranslation": "Vivemos na Terra."
+  },
+  {
+   "id": "en-w06-a14-v6",
+   "term": "dislike",
+   "translation": "não gostar",
+   "example": "I dislike coffee.",
+   "exampleTranslation": "Eu detesto café."
+  },
+  {
+   "id": "en-w06-a14-v7",
+   "term": "myself",
+   "translation": "eu mesmo",
+   "example": "I want to wash myself.",
+   "exampleTranslation": "Quero me lavar."
+  },
+  {
+   "id": "en-w06-a14-v8",
+   "term": "enter",
+   "translation": "entrar",
+   "example": "His dream is to enter a good university.",
+   "exampleTranslation": "Seu sonho é ingressar numa boa universidade."
+  },
+  {
+   "id": "en-w06-a14-v9",
+   "term": "stomach",
+   "translation": "estômago",
+   "example": "Tom sleeps on his stomach.",
+   "exampleTranslation": "Tom dorme de bruços."
+  }
+ ],
+ "sources": [
+  "25729",
+  "256167",
+  "27068",
+  "266948",
+  "249064",
+  "435429",
+  "774874",
+  "9283072",
+  "3177897"
+ ]
+}

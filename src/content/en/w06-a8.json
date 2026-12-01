@@ -2,27 +2,23 @@
  "id": "en-w06-a8",
  "weekId": "en-w06",
  "language": "en",
- "title": "Mais palavras e conversa",
+ "title": "Mais palavras, frases reais 2",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "poem",
-     "translation": "poema"
+     "term": "belong",
+     "translation": "pertencer"
     },
     {
-     "term": "painting",
-     "translation": "pintura"
+     "term": "adult",
+     "translation": "adulto"
     },
     {
-     "term": "sweet",
-     "translation": "doce"
-    },
-    {
-     "term": "red",
-     "translation": "vermelho"
+     "term": "count",
+     "translation": "contar"
     }
    ]
   },
@@ -33,20 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "poem",
-     "translation": "poema"
+     "term": "belong",
+     "translation": "pertencer"
     },
     {
-     "term": "painting",
-     "translation": "pintura"
+     "term": "adult",
+     "translation": "adulto"
     },
     {
-     "term": "sweet",
-     "translation": "doce"
-    },
-    {
-     "term": "red",
-     "translation": "vermelho"
+     "term": "count",
+     "translation": "contar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,20 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "pants",
-     "translation": "calça"
+     "term": "pink",
+     "translation": "rosa (cor)"
     },
     {
-     "term": "wash",
-     "translation": "lavar"
+     "term": "traveller",
+     "translation": "viajante"
     },
     {
-     "term": "jacket",
-     "translation": "jaqueta"
+     "term": "bite",
+     "translation": "morder"
     },
     {
-     "term": "daughter",
-     "translation": "filha"
+     "term": "essay",
+     "translation": "redação"
     }
    ]
   },
@@ -79,20 +71,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "pants",
-     "translation": "calça"
+     "term": "pink",
+     "translation": "rosa (cor)"
     },
     {
-     "term": "wash",
-     "translation": "lavar"
+     "term": "traveller",
+     "translation": "viajante"
     },
     {
-     "term": "jacket",
-     "translation": "jaqueta"
+     "term": "bite",
+     "translation": "morder"
     },
     {
-     "term": "daughter",
-     "translation": "filha"
+     "term": "essay",
+     "translation": "redação"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -101,24 +93,20 @@
    "type": "words",
    "items": [
     {
-     "term": "poor",
-     "translation": "pobre"
+     "term": "truck",
+     "translation": "caminhão"
     },
     {
-     "term": "theater",
-     "translation": "teatro"
+     "term": "impossible",
+     "translation": "impossível"
     },
     {
-     "term": "straight",
-     "translation": "reto"
+     "term": "lost",
+     "translation": "perdeu, perdido"
     },
     {
-     "term": "ahead",
-     "translation": "em frente, adiante"
-    },
-    {
-     "term": "sorry",
-     "translation": "desculpe"
+     "term": "looks",
+     "translation": "olha, parece"
     }
    ]
   },
@@ -129,277 +117,250 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "poor",
-     "translation": "pobre"
+     "term": "truck",
+     "translation": "caminhão"
     },
     {
-     "term": "theater",
-     "translation": "teatro"
+     "term": "impossible",
+     "translation": "impossível"
     },
     {
-     "term": "straight",
-     "translation": "reto"
+     "term": "lost",
+     "translation": "perdeu, perdido"
     },
     {
-     "term": "ahead",
-     "translation": "em frente, adiante"
-    },
-    {
-     "term": "sorry",
-     "translation": "desculpe"
+     "term": "looks",
+     "translation": "olha, parece"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w06-a8-s1",
-   "explanation": "poem = poema",
+   "explanation": "belong = pertencer",
    "example": {
-    "text": "What's your favorite poem?",
-    "translation": "Qual é o seu poema favorito?"
+    "text": "The dogs belong to her.",
+    "translation": "Os cães pertencem a ela."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "What's your favorite poem?",
+   "text": "The dogs belong to her.",
    "rate": 0.8,
    "options": [
-    "Qual a idade dessa pintura?",
-    "Qual é o seu poema favorito?",
-    "Este bolo é muito doce."
+    "Eu sou adulto.",
+    "Os cães pertencem a ela.",
+    "Está bem, isso não conta."
    ],
    "answer": 1,
    "why": [
-    "“Qual a idade dessa pintura?” se diz “How old is that painting?”.",
+    "“Eu sou adulto.” se diz “I am an adult.”.",
     "",
-    "“Este bolo é muito doce.” se diz “This cake is very sweet.”."
+    "“Está bem, isso não conta.” se diz “It's OK, that doesn't count.”."
    ]
   },
   {
    "id": "en-w06-a8-s2",
-   "explanation": "painting = pintura",
+   "explanation": "adult = adulto",
    "example": {
-    "text": "How old is that painting?",
-    "translation": "Qual a idade dessa pintura?"
+    "text": "I am an adult.",
+    "translation": "Eu sou adulto."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Qual a idade dessa pintura?”",
+   "prompt": "Monte: “Eu sou adulto.”",
    "tokens": [
-    "How",
-    "old",
-    "is",
-    "that",
-    "painting"
+    "I",
+    "am",
+    "an",
+    "adult"
    ],
-   "answer": "How old is that painting"
+   "answer": "I am an adult"
   },
   {
    "id": "en-w06-a8-s3",
-   "explanation": "sweet = doce",
+   "explanation": "count = contar",
    "example": {
-    "text": "This cake is very sweet.",
-    "translation": "Este bolo é muito doce."
+    "text": "It's OK, that doesn't count.",
+    "translation": "Está bem, isso não conta."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "This cake is very ___. (Este bolo é muito doce.)",
+   "prompt": "It's OK, that doesn't ___. (Está bem, isso não conta.)",
    "answers": [
-    "sweet"
+    "count"
    ]
   },
   {
    "id": "en-w06-a8-s4",
-   "explanation": "red = vermelho",
+   "explanation": "pink = rosa (cor)",
    "example": {
-    "text": "This apple is very red.",
-    "translation": "Essa maçã é muito vermelha."
+    "text": "The small skirt is pink.",
+    "translation": "A saia pequena é rosa."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This apple is very red.",
+   "text": "The small skirt is pink.",
    "rate": 0.8,
    "options": [
-    "Minhas calças são muito curtas.",
-    "Essa maçã é muito vermelha.",
-    "Temos que lavar isso."
+    "Eu não sou muito de viajar.",
+    "A saia pequena é rosa.",
+    "Posso dar uma mordidinha?"
    ],
    "answer": 1,
    "why": [
-    "“Minhas calças são muito curtas.” se diz “My pants are too short.”.",
+    "“Eu não sou muito de viajar.” se diz “I am not much of a traveller.”.",
     "",
-    "“Temos que lavar isso.” se diz “We have to wash it.”."
+    "“Posso dar uma mordidinha?” se diz “Can I have a bite?”."
    ]
   },
   {
    "id": "en-w06-a8-s5",
-   "explanation": "pants = calça",
+   "explanation": "traveller = viajante",
    "example": {
-    "text": "My pants are too short.",
-    "translation": "Minhas calças são muito curtas."
+    "text": "I am not much of a traveller.",
+    "translation": "Eu não sou muito de viajar."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Minhas calças são muito curtas.”",
+   "prompt": "Monte: “Eu não sou muito de viajar.”",
    "tokens": [
-    "My",
-    "pants",
-    "are",
-    "too",
-    "short"
+    "I",
+    "am",
+    "not",
+    "much",
+    "of",
+    "a",
+    "traveller"
    ],
-   "answer": "My pants are too short"
+   "answer": "I am not much of a traveller"
   },
   {
    "id": "en-w06-a8-s6",
-   "explanation": "wash = lavar",
+   "explanation": "bite = morder",
    "example": {
-    "text": "We have to wash it.",
-    "translation": "Temos que lavar isso."
+    "text": "Can I have a bite?",
+    "translation": "Posso dar uma mordidinha?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "We have to ___ it. (Temos que lavar isso.)",
+   "prompt": "Can I have a ___? (Posso dar uma mordidinha?)",
    "answers": [
-    "wash"
+    "bite"
    ]
   },
   {
    "id": "en-w06-a8-s7",
-   "explanation": "jacket = jaqueta",
+   "explanation": "essay = redação",
    "example": {
-    "text": "I don't like this jacket.",
-    "translation": "Eu não gosto desta jaqueta."
+    "text": "I have to write an essay.",
+    "translation": "Eu tenho de escrever uma redação."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I don't like this jacket.",
+   "text": "I have to write an essay.",
    "rate": 0.8,
    "options": [
-    "A filha dele é uma enfermeira.",
-    "Ela é pobre, porém feliz.",
-    "Eu não gosto desta jaqueta."
+    "O caminhão de lixo está aqui.",
+    "Sinto muito, mas é impossível.",
+    "Eu tenho de escrever uma redação."
    ],
    "answer": 2,
    "why": [
-    "“A filha dele é uma enfermeira.” se diz “His daughter is a nurse.”.",
-    "“Ela é pobre, porém feliz.” se diz “She is poor, but happy.”.",
+    "“O caminhão de lixo está aqui.” se diz “The garbage truck is here.”.",
+    "“Sinto muito, mas é impossível.” se diz “I'm sorry, but it's impossible.”.",
     ""
    ]
   },
   {
    "id": "en-w06-a8-s8",
-   "explanation": "daughter = filha",
+   "explanation": "truck = caminhão",
    "example": {
-    "text": "His daughter is a nurse.",
-    "translation": "A filha dele é uma enfermeira."
+    "text": "The garbage truck is here.",
+    "translation": "O caminhão de lixo está aqui."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “A filha dele é uma enfermeira.”",
+   "prompt": "Monte: “O caminhão de lixo está aqui.”",
    "tokens": [
-    "His",
-    "daughter",
+    "The",
+    "garbage",
+    "truck",
     "is",
-    "a",
-    "nurse"
+    "here"
    ],
-   "answer": "His daughter is a nurse"
+   "answer": "The garbage truck is here"
   },
   {
    "id": "en-w06-a8-s9",
-   "explanation": "poor = pobre",
+   "explanation": "impossible = impossível",
    "example": {
-    "text": "She is poor, but happy.",
-    "translation": "Ela é pobre, porém feliz."
+    "text": "I'm sorry, but it's impossible.",
+    "translation": "Sinto muito, mas é impossível."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "She is ___, but happy. (Ela é pobre, porém feliz.)",
+   "prompt": "I'm sorry, but it's ___. (Sinto muito, mas é impossível.)",
    "answers": [
-    "poor"
-   ]
-  },
-  {
-   "id": "en-w06-a8-s10",
-   "explanation": "theater = teatro",
-   "example": {
-    "text": "I was at a movie theater.",
-    "translation": "Eu estava no cinema."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I was at a movie theater.",
-   "rate": 0.8,
-   "options": [
-    "Eu estava no cinema.",
-    "Qual é o seu poema favorito?",
-    "Qual a idade dessa pintura?"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Qual é o seu poema favorito?” se diz “What's your favorite poem?”.",
-    "“Qual a idade dessa pintura?” se diz “How old is that painting?”."
+    "impossible"
    ]
   },
   {
    "id": "en-w06-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "What's your favorite poem?",
+   "text": "The dogs belong to her.",
    "answers": [
-    "What's your favorite poem?"
+    "The dogs belong to her."
    ],
-   "explanation": "Qual é o seu poema favorito?",
+   "explanation": "Os cães pertencem a ela.",
    "lang": "en",
    "example": {
-    "text": "What's your favorite poem?",
-    "translation": "Qual é o seu poema favorito?"
+    "text": "The dogs belong to her.",
+    "translation": "Os cães pertencem a ela."
    }
   },
   {
-   "id": "en-w06-a8-chat",
-   "type": "chat",
-   "skill": "reading",
-   "explanation": "Responda ao que a pessoa disse.",
-   "speaker": "Man",
-   "line": {
-    "text": "Excuse me, where is the station?",
-    "translation": "Com licença, onde fica a estação?"
-   },
-   "options": [
+   "type": "reading",
+   "title": "The lost cat",
+   "sentences": [
     {
-     "text": "Go straight ahead and turn left.",
-     "translation": "Siga em frente e vire à esquerda.",
-     "ok": true,
-     "reply": {
-      "text": "Thank you very much!",
-      "translation": "Muito obrigado!"
-     }
+     "text": "Where is the cat?",
+     "translation": "Onde está o gato?"
     },
     {
-     "text": "Sorry, I'm not from here.",
-     "translation": "Desculpe, não sou daqui.",
-     "ok": true,
-     "reply": {
-      "text": "No problem. Thanks!",
-      "translation": "Sem problema. Obrigado!"
-     }
+     "text": "It isn't on the bed and it isn't in the kitchen.",
+     "translation": "Não está na cama e não está na cozinha."
     },
     {
-     "text": "A ticket to London, please.",
-     "translation": "Uma passagem para Londres, por favor.",
-     "ok": false,
-     "reply": {
-      "text": "Sorry?",
-      "translation": "Como?"
-     },
-     "why": "Ele está pedindo informação. Essa frase serve para comprar passagem."
+     "text": "Ana looks under the table.",
+     "translation": "Ana olha embaixo da mesa."
+    },
+    {
+     "text": "The cat is in her bag!",
+     "translation": "O gato está na bolsa dela!"
     }
+   ]
+  },
+  {
+   "id": "en-w06-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde está o gato?",
+   "options": [
+    "Na bolsa de Ana",
+    "Embaixo da mesa",
+    "Na cozinha"
+   ],
+   "answer": 0,
+   "explanation": "Na bolsa de Ana.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
    ],
    "example": {
-    "text": "Go straight ahead and turn left.",
-    "translation": "Siga em frente e vire à esquerda."
+    "text": "The cat is in her bag!",
+    "translation": "O gato está na bolsa dela!"
    }
   }
  ],
@@ -408,7 +369,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "What's your favorite poem?\nHow old is that painting?\nThis cake is very sweet.",
+  "model": "The dogs belong to her.\nI am an adult.\nIt's OK, that doesn't count.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -418,106 +379,84 @@
  "vocabulary": [
   {
    "id": "en-w06-a8-v1",
-   "term": "poem",
-   "translation": "poema",
-   "example": "What's your favorite poem?",
-   "exampleTranslation": "Qual é o seu poema favorito?"
+   "term": "belong",
+   "translation": "pertencer",
+   "example": "The dogs belong to her.",
+   "exampleTranslation": "Os cães pertencem a ela."
   },
   {
    "id": "en-w06-a8-v2",
-   "term": "painting",
-   "translation": "pintura",
-   "example": "How old is that painting?",
-   "exampleTranslation": "Qual a idade dessa pintura?"
+   "term": "adult",
+   "translation": "adulto",
+   "example": "I am an adult.",
+   "exampleTranslation": "Eu sou adulto."
   },
   {
    "id": "en-w06-a8-v3",
-   "term": "sweet",
-   "translation": "doce",
-   "example": "This cake is very sweet.",
-   "exampleTranslation": "Este bolo é muito doce."
+   "term": "count",
+   "translation": "contar",
+   "example": "It's OK, that doesn't count.",
+   "exampleTranslation": "Está bem, isso não conta."
   },
   {
    "id": "en-w06-a8-v4",
-   "term": "red",
-   "translation": "vermelho",
-   "example": "This apple is very red.",
-   "exampleTranslation": "Essa maçã é muito vermelha."
+   "term": "pink",
+   "translation": "rosa (cor)",
+   "example": "The small skirt is pink.",
+   "exampleTranslation": "A saia pequena é rosa."
   },
   {
    "id": "en-w06-a8-v5",
-   "term": "pants",
-   "translation": "calça",
-   "example": "My pants are too short.",
-   "exampleTranslation": "Minhas calças são muito curtas."
+   "term": "traveller",
+   "translation": "viajante",
+   "example": "I am not much of a traveller.",
+   "exampleTranslation": "Eu não sou muito de viajar."
   },
   {
    "id": "en-w06-a8-v6",
-   "term": "wash",
-   "translation": "lavar",
-   "example": "We have to wash it.",
-   "exampleTranslation": "Temos que lavar isso."
+   "term": "bite",
+   "translation": "morder",
+   "example": "Can I have a bite?",
+   "exampleTranslation": "Posso dar uma mordidinha?"
   },
   {
    "id": "en-w06-a8-v7",
-   "term": "jacket",
-   "translation": "jaqueta",
-   "example": "I don't like this jacket.",
-   "exampleTranslation": "Eu não gosto desta jaqueta."
+   "term": "essay",
+   "translation": "redação",
+   "example": "I have to write an essay.",
+   "exampleTranslation": "Eu tenho de escrever uma redação."
   },
   {
    "id": "en-w06-a8-v8",
-   "term": "daughter",
-   "translation": "filha",
-   "example": "His daughter is a nurse.",
-   "exampleTranslation": "A filha dele é uma enfermeira."
+   "term": "truck",
+   "translation": "caminhão",
+   "example": "The garbage truck is here.",
+   "exampleTranslation": "O caminhão de lixo está aqui."
   },
   {
    "id": "en-w06-a8-v9",
-   "term": "poor",
-   "translation": "pobre",
-   "example": "She is poor, but happy.",
-   "exampleTranslation": "Ela é pobre, porém feliz."
-  },
-  {
-   "id": "en-w06-a8-v10",
-   "term": "theater",
-   "translation": "teatro",
-   "example": "I was at a movie theater.",
-   "exampleTranslation": "Eu estava no cinema."
-  },
-  {
-   "id": "en-w06-a8-x1",
-   "term": "straight",
-   "translation": "reto",
-   "example": "Go straight ahead and turn left.",
-   "exampleTranslation": "Siga em frente e vire à esquerda."
+   "term": "impossible",
+   "translation": "impossível",
+   "example": "I'm sorry, but it's impossible.",
+   "exampleTranslation": "Sinto muito, mas é impossível."
   },
   {
    "id": "en-w06-a8-x2",
-   "term": "ahead",
-   "translation": "em frente, adiante",
-   "example": "Go straight ahead and turn left.",
-   "exampleTranslation": "Siga em frente e vire à esquerda."
-  },
-  {
-   "id": "en-w06-a8-x3",
-   "term": "sorry",
-   "translation": "desculpe",
-   "example": "Sorry, I'm not from here.",
-   "exampleTranslation": "Desculpe, não sou daqui."
+   "term": "looks",
+   "translation": "olha, parece",
+   "example": "Ana looks under the table.",
+   "exampleTranslation": "Ana olha embaixo da mesa."
   }
  ],
  "sources": [
-  "906847",
-  "436247",
-  "61169",
-  "60350",
-  "1103034",
-  "5073183",
-  "61041",
-  "287603",
-  "486246",
-  "26437"
+  "680356",
+  "4004983",
+  "327562",
+  "462926",
+  "1450",
+  "27796",
+  "2360617",
+  "6088848",
+  "269542"
  ]
 }

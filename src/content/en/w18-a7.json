@@ -2,31 +2,23 @@
  "id": "en-w18-a7",
  "weekId": "en-w18",
  "language": "en",
- "title": "Mais palavras, frases reais",
+ "title": "Leitura: The message",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "unfair",
-     "translation": "injusto"
+     "term": "border",
+     "translation": "fronteira"
     },
     {
-     "term": "coin",
-     "translation": "moeda"
+     "term": "valley",
+     "translation": "vale"
     },
     {
-     "term": "Unfortunately",
-     "translation": "infelizmente"
-    },
-    {
-     "term": "evidence",
-     "translation": "prova (evidência)"
-    },
-    {
-     "term": "hug",
-     "translation": "abraçar"
+     "term": "wool",
+     "translation": "lã"
     }
    ]
   },
@@ -37,270 +29,144 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "unfair",
-     "translation": "injusto"
+     "term": "border",
+     "translation": "fronteira"
     },
     {
-     "term": "coin",
-     "translation": "moeda"
+     "term": "valley",
+     "translation": "vale"
     },
     {
-     "term": "Unfortunately",
-     "translation": "infelizmente"
-    },
-    {
-     "term": "evidence",
-     "translation": "prova (evidência)"
-    },
-    {
-     "term": "hug",
-     "translation": "abraçar"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "Click",
-     "translation": "clicar"
-    },
-    {
-     "term": "material",
-     "translation": "material"
-    },
-    {
-     "term": "attack",
-     "translation": "atacar"
-    },
-    {
-     "term": "member",
-     "translation": "membro"
-    },
-    {
-     "term": "Climbing",
-     "translation": "escalada"
-    }
-   ]
-  },
-  {
-   "id": "en-w18-a7-m2",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "Click",
-     "translation": "clicar"
-    },
-    {
-     "term": "material",
-     "translation": "material"
-    },
-    {
-     "term": "attack",
-     "translation": "atacar"
-    },
-    {
-     "term": "member",
-     "translation": "membro"
-    },
-    {
-     "term": "Climbing",
-     "translation": "escalada"
+     "term": "wool",
+     "translation": "lã"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w18-a7-s1",
-   "explanation": "unfair = injusto",
+   "explanation": "border = fronteira",
    "example": {
-    "text": "They were unfair to him.",
-    "translation": "Foram injustos com ele."
+    "text": "We live near the border.",
+    "translation": "Nós moramos perto da fronteira."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "They were unfair to him.",
+   "text": "We live near the border.",
    "rate": 1.05,
    "options": [
-    "Você tem uma moeda?",
-    "Foram injustos com ele.",
-    "Infelizmente, não me lembro de nada."
+    "Este mundo é um vale de lágrimas.",
+    "Nós moramos perto da fronteira.",
+    "As ovelhas nos provêem de lã."
    ],
    "answer": 1,
    "why": [
-    "“Você tem uma moeda?” se diz “Do you have a coin?”.",
+    "“Este mundo é um vale de lágrimas.” se diz “This world is a valley of tears.”.",
     "",
-    "“Infelizmente, não me lembro de nada.” se diz “Unfortunately, I don't remember anything.”."
+    "“As ovelhas nos provêem de lã.” se diz “Sheep provide us with wool.”."
    ]
   },
   {
    "id": "en-w18-a7-s2",
-   "explanation": "coin = moeda",
+   "explanation": "valley = vale",
    "example": {
-    "text": "Do you have a coin?",
-    "translation": "Você tem uma moeda?"
+    "text": "This world is a valley of tears.",
+    "translation": "Este mundo é um vale de lágrimas."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você tem uma moeda?”",
+   "prompt": "Monte: “Este mundo é um vale de lágrimas.”",
    "tokens": [
-    "Do",
-    "you",
-    "have",
+    "This",
+    "world",
+    "is",
     "a",
-    "coin"
+    "valley",
+    "of",
+    "tears"
    ],
-   "answer": "Do you have a coin"
+   "answer": "This world is a valley of tears"
   },
   {
    "id": "en-w18-a7-s3",
-   "explanation": "Unfortunately = infelizmente",
+   "explanation": "wool = lã",
    "example": {
-    "text": "Unfortunately, I don't remember anything.",
-    "translation": "Infelizmente, não me lembro de nada."
+    "text": "Sheep provide us with wool.",
+    "translation": "As ovelhas nos provêem de lã."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "___, I don't remember anything. (Infelizmente, não me lembro de nada.)",
+   "prompt": "Sheep provide us with ___. (As ovelhas nos provêem de lã.)",
    "answers": [
-    "Unfortunately"
+    "wool"
    ]
   },
   {
    "id": "en-w18-a7-s4",
-   "explanation": "evidence = prova (evidência)",
+   "explanation": "My boss called this morning. = Minha chefe ligou hoje de manhã.",
    "example": {
-    "text": "Do you have any evidence?",
-    "translation": "Você tem alguma prova?"
+    "text": "My boss called this morning.",
+    "translation": "Minha chefe ligou hoje de manhã."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Do you have any evidence?",
+   "text": "My boss called this morning.",
    "rate": 1.05,
    "options": [
-    "Por que você não me abraça?",
-    "Clique aqui para saber mais.",
-    "Você tem alguma prova?"
+    "Ela perguntou se eu podia trabalhar no sábado.",
+    "Eu disse que ia a um casamento.",
+    "Minha chefe ligou hoje de manhã."
    ],
    "answer": 2,
    "why": [
-    "“Por que você não me abraça?” se diz “Why don't you hug me?”.",
-    "“Clique aqui para saber mais.” se diz “Click here to find out more.”.",
+    "“Ela perguntou se eu podia trabalhar no sábado.” se diz “She asked me if I could work on Saturday.”.",
+    "“Eu disse que ia a um casamento.” se diz “I told her that I was going to a wedding.”.",
     ""
    ]
   },
   {
    "id": "en-w18-a7-s5",
-   "explanation": "hug = abraçar",
+   "explanation": "She asked me if I could work on Saturday. = Ela perguntou se eu podia trabalhar no sábado.",
    "example": {
-    "text": "Why don't you hug me?",
-    "translation": "Por que você não me abraça?"
+    "text": "She asked me if I could work on Saturday.",
+    "translation": "Ela perguntou se eu podia trabalhar no sábado."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Por que você não me abraça?”",
+   "prompt": "Monte: “Ela perguntou se eu podia trabalhar no sábado.”",
    "tokens": [
-    "Why",
-    "don't",
-    "you",
-    "hug",
-    "me"
+    "She",
+    "asked",
+    "me",
+    "if",
+    "I",
+    "could",
+    "work",
+    "on",
+    "Saturday"
    ],
-   "answer": "Why don't you hug me"
+   "answer": "She asked me if I could work on Saturday"
   },
   {
    "id": "en-w18-a7-s6",
-   "explanation": "Click = clicar",
+   "explanation": "I told her that I was going to a wedding. = Eu disse que ia a um casamento.",
    "example": {
-    "text": "Click here to find out more.",
-    "translation": "Clique aqui para saber mais."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "___ here to find out more. (Clique aqui para saber mais.)",
-   "answers": [
-    "Click"
-   ]
-  },
-  {
-   "id": "en-w18-a7-s7",
-   "explanation": "material = material",
-   "example": {
-    "text": "We've already seen this material.",
-    "translation": "Já vimos essa matéria."
+    "text": "I told her that I was going to a wedding.",
+    "translation": "Eu disse que ia a um casamento."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "We've already seen this material.",
+   "text": "I told her that I was going to a wedding.",
    "rate": 1.05,
    "options": [
-    "Eu tive um ataque cardíaco.",
-    "Você é membro, não é?",
-    "Já vimos essa matéria."
+    "Ela disse que não tinha problema e me disse para me divertir.",
+    "Minha chefe ligou hoje de manhã.",
+    "Eu disse que ia a um casamento."
    ],
    "answer": 2,
    "why": [
-    "“Eu tive um ataque cardíaco.” se diz “I had a heart attack.”.",
-    "“Você é membro, não é?” se diz “You're a member, aren't you?”.",
-    ""
-   ]
-  },
-  {
-   "id": "en-w18-a7-s8",
-   "explanation": "attack = atacar",
-   "example": {
-    "text": "I had a heart attack.",
-    "translation": "Eu tive um ataque cardíaco."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Eu tive um ataque cardíaco.”",
-   "tokens": [
-    "I",
-    "had",
-    "a",
-    "heart",
-    "attack"
-   ],
-   "answer": "I had a heart attack"
-  },
-  {
-   "id": "en-w18-a7-s9",
-   "explanation": "member = membro",
-   "example": {
-    "text": "You're a member, aren't you?",
-    "translation": "Você é membro, não é?"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "You're a ___, aren't you? (Você é membro, não é?)",
-   "answers": [
-    "member"
-   ]
-  },
-  {
-   "id": "en-w18-a7-s10",
-   "explanation": "Climbing = escalada",
-   "example": {
-    "text": "Climbing this mountain is very difficult.",
-    "translation": "Escalar esta montanha é muito difícil."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Climbing this mountain is very difficult.",
-   "rate": 1.05,
-   "options": [
-    "Foram injustos com ele.",
-    "Você tem uma moeda?",
-    "Escalar esta montanha é muito difícil."
-   ],
-   "answer": 2,
-   "why": [
-    "“Foram injustos com ele.” se diz “They were unfair to him.”.",
-    "“Você tem uma moeda?” se diz “Do you have a coin?”.",
+    "“Ela disse que não tinha problema e me disse para me divertir.” se diz “She said it was no problem and told me to have fun.”.",
+    "“Minha chefe ligou hoje de manhã.” se diz “My boss called this morning.”.",
     ""
    ]
   },
@@ -308,15 +174,104 @@
    "id": "en-w18-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "They were unfair to him.",
+   "text": "We live near the border.",
    "answers": [
-    "They were unfair to him."
+    "We live near the border."
    ],
-   "explanation": "Foram injustos com ele.",
+   "explanation": "Nós moramos perto da fronteira.",
    "lang": "en",
    "example": {
-    "text": "They were unfair to him.",
-    "translation": "Foram injustos com ele."
+    "text": "We live near the border.",
+    "translation": "Nós moramos perto da fronteira."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The message",
+   "sentences": [
+    {
+     "text": "My boss called this morning.",
+     "translation": "Minha chefe ligou hoje de manhã."
+    },
+    {
+     "text": "She asked me if I could work on Saturday.",
+     "translation": "Ela perguntou se eu podia trabalhar no sábado."
+    },
+    {
+     "text": "I told her that I was going to a wedding.",
+     "translation": "Eu disse que ia a um casamento."
+    },
+    {
+     "text": "She said it was no problem and told me to have fun.",
+     "translation": "Ela disse que não tinha problema e me disse para me divertir."
+    }
+   ]
+  },
+  {
+   "id": "en-w18-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Por que a pessoa não pode trabalhar?",
+   "options": [
+    "Está doente",
+    "Vai viajar",
+    "Vai a um casamento"
+   ],
+   "answer": 2,
+   "explanation": "Vai a um casamento.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "I told her that I was going to a wedding.",
+    "translation": "Eu disse que ia a um casamento."
+   }
+  },
+  {
+   "id": "en-w18-a7-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "What did the doctor say?",
+    "translation": "O que o médico disse?"
+   },
+   "options": [
+    {
+     "text": "She told me to rest.",
+     "translation": "Ela me disse para descansar.",
+     "ok": true,
+     "reply": {
+      "text": "Then go home!",
+      "translation": "Então vá para casa!"
+     }
+    },
+    {
+     "text": "She said I was fine.",
+     "translation": "Ela disse que eu estava bem.",
+     "ok": true,
+     "reply": {
+      "text": "Great news!",
+      "translation": "Ótima notícia!"
+     }
+    },
+    {
+     "text": "She said me to rest.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Sorry?",
+      "translation": "Como?"
+     },
+     "why": "Com a pessoa logo depois, use told: She told me to rest."
+    }
+   ],
+   "example": {
+    "text": "She told me to rest.",
+    "translation": "Ela me disse para descansar."
    }
   }
  ],
@@ -325,7 +280,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "They were unfair to him.\nDo you have a coin?\nUnfortunately, I don't remember anything.",
+  "model": "We live near the border.\nThis world is a valley of tears.\nSheep provide us with wool.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +290,29 @@
  "vocabulary": [
   {
    "id": "en-w18-a7-v1",
-   "term": "unfair",
-   "translation": "injusto",
-   "example": "They were unfair to him.",
-   "exampleTranslation": "Foram injustos com ele."
+   "term": "border",
+   "translation": "fronteira",
+   "example": "We live near the border.",
+   "exampleTranslation": "Nós moramos perto da fronteira."
   },
   {
    "id": "en-w18-a7-v2",
-   "term": "coin",
-   "translation": "moeda",
-   "example": "Do you have a coin?",
-   "exampleTranslation": "Você tem uma moeda?"
+   "term": "valley",
+   "translation": "vale",
+   "example": "This world is a valley of tears.",
+   "exampleTranslation": "Este mundo é um vale de lágrimas."
   },
   {
    "id": "en-w18-a7-v3",
-   "term": "Unfortunately",
-   "translation": "infelizmente",
-   "example": "Unfortunately, I don't remember anything.",
-   "exampleTranslation": "Infelizmente, não me lembro de nada."
-  },
-  {
-   "id": "en-w18-a7-v4",
-   "term": "evidence",
-   "translation": "prova (evidência)",
-   "example": "Do you have any evidence?",
-   "exampleTranslation": "Você tem alguma prova?"
-  },
-  {
-   "id": "en-w18-a7-v5",
-   "term": "hug",
-   "translation": "abraçar",
-   "example": "Why don't you hug me?",
-   "exampleTranslation": "Por que você não me abraça?"
-  },
-  {
-   "id": "en-w18-a7-v6",
-   "term": "Click",
-   "translation": "clicar",
-   "example": "Click here to find out more.",
-   "exampleTranslation": "Clique aqui para saber mais."
-  },
-  {
-   "id": "en-w18-a7-v7",
-   "term": "material",
-   "translation": "material",
-   "example": "We've already seen this material.",
-   "exampleTranslation": "Já vimos essa matéria."
-  },
-  {
-   "id": "en-w18-a7-v8",
-   "term": "attack",
-   "translation": "atacar",
-   "example": "I had a heart attack.",
-   "exampleTranslation": "Eu tive um ataque cardíaco."
-  },
-  {
-   "id": "en-w18-a7-v9",
-   "term": "member",
-   "translation": "membro",
-   "example": "You're a member, aren't you?",
-   "exampleTranslation": "Você é membro, não é?"
-  },
-  {
-   "id": "en-w18-a7-v10",
-   "term": "Climbing",
-   "translation": "escalada",
-   "example": "Climbing this mountain is very difficult.",
-   "exampleTranslation": "Escalar esta montanha é muito difícil."
+   "term": "wool",
+   "translation": "lã",
+   "example": "Sheep provide us with wool.",
+   "exampleTranslation": "As ovelhas nos provêem de lã."
   }
  ],
  "sources": [
-  "1334434",
-  "1158069",
-  "9036018",
-  "3824869",
-  "2268828",
-  "8563653",
-  "1552272",
-  "269006",
-  "2543266",
-  "59181"
+  "1308703",
+  "3692600",
+  "34763"
  ]
 }

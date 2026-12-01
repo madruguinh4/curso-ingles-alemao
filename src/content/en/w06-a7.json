@@ -9,16 +9,24 @@
    "type": "words",
    "items": [
     {
-     "term": "butter",
-     "translation": "manteiga"
+     "term": "photo",
+     "translation": "foto"
     },
     {
-     "term": "fire",
-     "translation": "fogo"
+     "term": "vegetable",
+     "translation": "legume"
     },
     {
-     "term": "snake",
-     "translation": "cobra"
+     "term": "Thursday",
+     "translation": "quinta-feira"
+    },
+    {
+     "term": "corner",
+     "translation": "esquina"
+    },
+    {
+     "term": "Festival",
+     "translation": "festival"
     }
    ]
   },
@@ -29,16 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "butter",
-     "translation": "manteiga"
+     "term": "photo",
+     "translation": "foto"
     },
     {
-     "term": "fire",
-     "translation": "fogo"
+     "term": "vegetable",
+     "translation": "legume"
     },
     {
-     "term": "snake",
-     "translation": "cobra"
+     "term": "Thursday",
+     "translation": "quinta-feira"
+    },
+    {
+     "term": "corner",
+     "translation": "esquina"
+    },
+    {
+     "term": "Festival",
+     "translation": "festival"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "photo",
-     "translation": "foto"
+     "term": "note",
+     "translation": "anotação"
     },
     {
-     "term": "difference",
-     "translation": "diferença"
+     "term": "officer",
+     "translation": "policial, oficial"
     },
     {
-     "term": "thin",
-     "translation": "magro, fino"
+     "term": "necessary",
+     "translation": "necessário"
     },
     {
-     "term": "factory",
-     "translation": "fábrica"
+     "term": "safe",
+     "translation": "seguro"
+    },
+    {
+     "term": "next",
+     "translation": "próximo"
     }
    ]
   },
@@ -71,62 +91,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "photo",
-     "translation": "foto"
+     "term": "note",
+     "translation": "anotação"
     },
     {
-     "term": "difference",
-     "translation": "diferença"
+     "term": "officer",
+     "translation": "policial, oficial"
     },
     {
-     "term": "thin",
-     "translation": "magro, fino"
+     "term": "necessary",
+     "translation": "necessário"
     },
     {
-     "term": "factory",
-     "translation": "fábrica"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "color",
-     "translation": "cor"
-    },
-    {
-     "term": "date",
-     "translation": "data, encontro"
-    },
-    {
-     "term": "clock",
-     "translation": "relógio de parede"
-    },
-    {
-     "term": "next",
-     "translation": "próximo"
-    }
-   ]
-  },
-  {
-   "id": "en-w06-a7-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "color",
-     "translation": "cor"
-    },
-    {
-     "term": "date",
-     "translation": "data, encontro"
-    },
-    {
-     "term": "clock",
-     "translation": "relógio de parede"
+     "term": "safe",
+     "translation": "seguro"
     },
     {
      "term": "next",
@@ -137,63 +115,6 @@
   },
   {
    "id": "en-w06-a7-s1",
-   "explanation": "butter = manteiga",
-   "example": {
-    "text": "How much butter do you need?",
-    "translation": "De quanta manteiga você precisa?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "How much butter do you need?",
-   "rate": 0.8,
-   "options": [
-    "De quanta manteiga você precisa?",
-    "Sua lata de lixo está em chamas.",
-    "Olhem, uma cobra!"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Sua lata de lixo está em chamas.” se diz “Your garbage can is on fire.”.",
-    "“Olhem, uma cobra!” se diz “Look, a snake!”."
-   ]
-  },
-  {
-   "id": "en-w06-a7-s2",
-   "explanation": "fire = fogo",
-   "example": {
-    "text": "Your garbage can is on fire.",
-    "translation": "Sua lata de lixo está em chamas."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Sua lata de lixo está em chamas.”",
-   "tokens": [
-    "Your",
-    "garbage",
-    "can",
-    "is",
-    "on",
-    "fire"
-   ],
-   "answer": "Your garbage can is on fire"
-  },
-  {
-   "id": "en-w06-a7-s3",
-   "explanation": "snake = cobra",
-   "example": {
-    "text": "Look, a snake!",
-    "translation": "Olhem, uma cobra!"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Look, a ___! (Olhem, uma cobra!)",
-   "answers": [
-    "snake"
-   ]
-  },
-  {
-   "id": "en-w06-a7-s4",
    "explanation": "photo = foto",
    "example": {
     "text": "Look at this photo.",
@@ -205,142 +126,177 @@
    "rate": 0.8,
    "options": [
     "Olhe essa foto.",
-    "Mas existe uma pequena diferença.",
-    "Este livro é muito fino."
+    "Tomate não é legume.",
+    "O evento é na quinta."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Mas existe uma pequena diferença.” se diz “But there is a small difference.”.",
-    "“Este livro é muito fino.” se diz “This book is very thin.”."
+    "“Tomate não é legume.” se diz “The tomato is not a vegetable.”.",
+    "“O evento é na quinta.” se diz “The event is on Thursday.”."
+   ]
+  },
+  {
+   "id": "en-w06-a7-s2",
+   "explanation": "vegetable = legume",
+   "example": {
+    "text": "The tomato is not a vegetable.",
+    "translation": "Tomate não é legume."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tomate não é legume.”",
+   "tokens": [
+    "The",
+    "tomato",
+    "is",
+    "not",
+    "a",
+    "vegetable"
+   ],
+   "answer": "The tomato is not a vegetable"
+  },
+  {
+   "id": "en-w06-a7-s3",
+   "explanation": "Thursday = quinta-feira",
+   "example": {
+    "text": "The event is on Thursday.",
+    "translation": "O evento é na quinta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The event is on ___. (O evento é na quinta.)",
+   "answers": [
+    "Thursday"
+   ]
+  },
+  {
+   "id": "en-w06-a7-s4",
+   "explanation": "corner = esquina",
+   "example": {
+    "text": "Turn right at the second corner.",
+    "translation": "Vire à direita na segunda esquina."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Turn right at the second corner.",
+   "rate": 0.8,
+   "options": [
+    "Vire à direita na segunda esquina.",
+    "Celebramos o Festival das Estrelas em julho.",
+    "Ela me deixou um bilhete."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Celebramos o Festival das Estrelas em julho.” se diz “We celebrate the Star Festival in July.”.",
+    "“Ela me deixou um bilhete.” se diz “She left me a note.”."
    ]
   },
   {
    "id": "en-w06-a7-s5",
-   "explanation": "difference = diferença",
+   "explanation": "Festival = festival",
    "example": {
-    "text": "But there is a small difference.",
-    "translation": "Mas existe uma pequena diferença."
+    "text": "We celebrate the Star Festival in July.",
+    "translation": "Celebramos o Festival das Estrelas em julho."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Mas existe uma pequena diferença.”",
+   "prompt": "Monte: “Celebramos o Festival das Estrelas em julho.”",
    "tokens": [
-    "But",
-    "there",
-    "is",
-    "a",
-    "small",
-    "difference"
+    "We",
+    "celebrate",
+    "the",
+    "Star",
+    "Festival",
+    "in",
+    "July"
    ],
-   "answer": "But there is a small difference"
+   "answer": "We celebrate the Star Festival in July"
   },
   {
    "id": "en-w06-a7-s6",
-   "explanation": "thin = magro, fino",
+   "explanation": "note = anotação",
    "example": {
-    "text": "This book is very thin.",
-    "translation": "Este livro é muito fino."
+    "text": "She left me a note.",
+    "translation": "Ela me deixou um bilhete."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "This book is very ___. (Este livro é muito fino.)",
+   "prompt": "She left me a ___. (Ela me deixou um bilhete.)",
    "answers": [
-    "thin"
+    "note"
    ]
   },
   {
    "id": "en-w06-a7-s7",
-   "explanation": "factory = fábrica",
+   "explanation": "officer = policial, oficial",
    "example": {
-    "text": "I work in a factory.",
-    "translation": "Eu trabalho em uma fábrica."
+    "text": "Are you a police officer?",
+    "translation": "Você é policial?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I work in a factory.",
+   "text": "Are you a police officer?",
    "rate": 0.8,
    "options": [
-    "Você gosta dessa cor?",
-    "Eu trabalho em uma fábrica.",
-    "Eu não tenho um encontro."
+    "Faça o que você considerar necessário.",
+    "Você é policial?",
+    "Não se preocupe, você está segura."
    ],
    "answer": 1,
    "why": [
-    "“Você gosta dessa cor?” se diz “Do you like this color?”.",
+    "“Faça o que você considerar necessário.” se diz “Do what you consider necessary.”.",
     "",
-    "“Eu não tenho um encontro.” se diz “I don't have a date.”."
+    "“Não se preocupe, você está segura.” se diz “Don't worry, you are safe.”."
    ]
   },
   {
    "id": "en-w06-a7-s8",
-   "explanation": "color = cor",
+   "explanation": "necessary = necessário",
    "example": {
-    "text": "Do you like this color?",
-    "translation": "Você gosta dessa cor?"
+    "text": "Do what you consider necessary.",
+    "translation": "Faça o que você considerar necessário."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você gosta dessa cor?”",
+   "prompt": "Monte: “Faça o que você considerar necessário.”",
    "tokens": [
     "Do",
+    "what",
     "you",
-    "like",
-    "this",
-    "color"
+    "consider",
+    "necessary"
    ],
-   "answer": "Do you like this color"
+   "answer": "Do what you consider necessary"
   },
   {
    "id": "en-w06-a7-s9",
-   "explanation": "date = data, encontro",
+   "explanation": "safe = seguro",
    "example": {
-    "text": "I don't have a date.",
-    "translation": "Eu não tenho um encontro."
+    "text": "Don't worry, you are safe.",
+    "translation": "Não se preocupe, você está segura."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I don't have a ___. (Eu não tenho um encontro.)",
+   "prompt": "Don't worry, you are ___. (Não se preocupe, você está segura.)",
    "answers": [
-    "date"
-   ]
-  },
-  {
-   "id": "en-w06-a7-s10",
-   "explanation": "clock = relógio de parede",
-   "example": {
-    "text": "Where is my clock?",
-    "translation": "Onde está meu relógio?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Where is my clock?",
-   "rate": 0.8,
-   "options": [
-    "De quanta manteiga você precisa?",
-    "Sua lata de lixo está em chamas.",
-    "Onde está meu relógio?"
-   ],
-   "answer": 2,
-   "why": [
-    "“De quanta manteiga você precisa?” se diz “How much butter do you need?”.",
-    "“Sua lata de lixo está em chamas.” se diz “Your garbage can is on fire.”.",
-    ""
+    "safe"
    ]
   },
   {
    "id": "en-w06-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "How much butter do you need?",
+   "text": "Look at this photo.",
    "answers": [
-    "How much butter do you need?"
+    "Look at this photo."
    ],
-   "explanation": "De quanta manteiga você precisa?",
+   "explanation": "Olhe essa foto.",
    "lang": "en",
    "example": {
-    "text": "How much butter do you need?",
-    "translation": "De quanta manteiga você precisa?"
+    "text": "Look at this photo.",
+    "translation": "Olhe essa foto."
    }
   },
   {
@@ -393,7 +349,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "How much butter do you need?\nYour garbage can is on fire.\nLook, a snake!",
+  "model": "Look at this photo.\nThe tomato is not a vegetable.\nThe event is on Thursday.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -403,73 +359,66 @@
  "vocabulary": [
   {
    "id": "en-w06-a7-v1",
-   "term": "butter",
-   "translation": "manteiga",
-   "example": "How much butter do you need?",
-   "exampleTranslation": "De quanta manteiga você precisa?"
-  },
-  {
-   "id": "en-w06-a7-v2",
-   "term": "fire",
-   "translation": "fogo",
-   "example": "Your garbage can is on fire.",
-   "exampleTranslation": "Sua lata de lixo está em chamas."
-  },
-  {
-   "id": "en-w06-a7-v3",
-   "term": "snake",
-   "translation": "cobra",
-   "example": "Look, a snake!",
-   "exampleTranslation": "Olhem, uma cobra!"
-  },
-  {
-   "id": "en-w06-a7-v4",
    "term": "photo",
    "translation": "foto",
    "example": "Look at this photo.",
    "exampleTranslation": "Olhe essa foto."
   },
   {
+   "id": "en-w06-a7-v2",
+   "term": "vegetable",
+   "translation": "legume",
+   "example": "The tomato is not a vegetable.",
+   "exampleTranslation": "Tomate não é legume."
+  },
+  {
+   "id": "en-w06-a7-v3",
+   "term": "Thursday",
+   "translation": "quinta-feira",
+   "example": "The event is on Thursday.",
+   "exampleTranslation": "O evento é na quinta."
+  },
+  {
+   "id": "en-w06-a7-v4",
+   "term": "corner",
+   "translation": "esquina",
+   "example": "Turn right at the second corner.",
+   "exampleTranslation": "Vire à direita na segunda esquina."
+  },
+  {
    "id": "en-w06-a7-v5",
-   "term": "difference",
-   "translation": "diferença",
-   "example": "But there is a small difference.",
-   "exampleTranslation": "Mas existe uma pequena diferença."
+   "term": "Festival",
+   "translation": "festival",
+   "example": "We celebrate the Star Festival in July.",
+   "exampleTranslation": "Celebramos o Festival das Estrelas em julho."
   },
   {
    "id": "en-w06-a7-v6",
-   "term": "thin",
-   "translation": "magro, fino",
-   "example": "This book is very thin.",
-   "exampleTranslation": "Este livro é muito fino."
+   "term": "note",
+   "translation": "anotação",
+   "example": "She left me a note.",
+   "exampleTranslation": "Ela me deixou um bilhete."
   },
   {
    "id": "en-w06-a7-v7",
-   "term": "factory",
-   "translation": "fábrica",
-   "example": "I work in a factory.",
-   "exampleTranslation": "Eu trabalho em uma fábrica."
+   "term": "officer",
+   "translation": "policial, oficial",
+   "example": "Are you a police officer?",
+   "exampleTranslation": "Você é policial?"
   },
   {
    "id": "en-w06-a7-v8",
-   "term": "color",
-   "translation": "cor",
-   "example": "Do you like this color?",
-   "exampleTranslation": "Você gosta dessa cor?"
+   "term": "necessary",
+   "translation": "necessário",
+   "example": "Do what you consider necessary.",
+   "exampleTranslation": "Faça o que você considerar necessário."
   },
   {
    "id": "en-w06-a7-v9",
-   "term": "date",
-   "translation": "data, encontro",
-   "example": "I don't have a date.",
-   "exampleTranslation": "Eu não tenho um encontro."
-  },
-  {
-   "id": "en-w06-a7-v10",
-   "term": "clock",
-   "translation": "relógio de parede",
-   "example": "Where is my clock?",
-   "exampleTranslation": "Onde está meu relógio?"
+   "term": "safe",
+   "translation": "seguro",
+   "example": "Don't worry, you are safe.",
+   "exampleTranslation": "Não se preocupe, você está segura."
   },
   {
    "id": "en-w06-a7-x1",
@@ -480,15 +429,14 @@
   }
  ],
  "sources": [
-  "8276422",
-  "3723297",
-  "4824088",
   "3630641",
-  "10973979",
-  "2915477",
-  "2412764",
-  "58382",
-  "6691365",
-  "410905"
+  "11142938",
+  "5509222",
+  "72910",
+  "542357",
+  "314246",
+  "2784510",
+  "7932634",
+  "2077377"
  ]
 }

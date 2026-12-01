@@ -1,0 +1,382 @@
+{
+ "id": "en-w16-a13",
+ "weekId": "en-w16",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "silk",
+     "translation": "seda"
+    },
+    {
+     "term": "iron",
+     "translation": "ferro"
+    },
+    {
+     "term": "steel",
+     "translation": "aço"
+    },
+    {
+     "term": "environment",
+     "translation": "meio ambiente"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "silk",
+     "translation": "seda"
+    },
+    {
+     "term": "iron",
+     "translation": "ferro"
+    },
+    {
+     "term": "steel",
+     "translation": "aço"
+    },
+    {
+     "term": "environment",
+     "translation": "meio ambiente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "pollution",
+     "translation": "poluição"
+    },
+    {
+     "term": "energy",
+     "translation": "energia"
+    },
+    {
+     "term": "electricity",
+     "translation": "eletricidade"
+    },
+    {
+     "term": "waste",
+     "translation": "desperdício"
+    },
+    {
+     "term": "recycle",
+     "translation": "reciclar"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "pollution",
+     "translation": "poluição"
+    },
+    {
+     "term": "energy",
+     "translation": "energia"
+    },
+    {
+     "term": "electricity",
+     "translation": "eletricidade"
+    },
+    {
+     "term": "waste",
+     "translation": "desperdício"
+    },
+    {
+     "term": "recycle",
+     "translation": "reciclar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w16-a13-s1",
+   "explanation": "silk = seda",
+   "example": {
+    "text": "The dress is of silk.",
+    "translation": "O vestido é de seda."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "The dress is of silk.",
+   "rate": 1.05,
+   "options": [
+    "O vestido é de seda.",
+    "Você deixou o ferro de passar roupas ligado.",
+    "Ele tem vontade de aço."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você deixou o ferro de passar roupas ligado.” se diz “You left the iron on.”.",
+    "“Ele tem vontade de aço.” se diz “He has a will of steel.”."
+   ]
+  },
+  {
+   "id": "en-w16-a13-s2",
+   "explanation": "iron = ferro",
+   "example": {
+    "text": "You left the iron on.",
+    "translation": "Você deixou o ferro de passar roupas ligado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você deixou o ferro de passar roupas ligado.”",
+   "tokens": [
+    "You",
+    "left",
+    "the",
+    "iron",
+    "on"
+   ],
+   "answer": "You left the iron on"
+  },
+  {
+   "id": "en-w16-a13-s3",
+   "explanation": "steel = aço",
+   "example": {
+    "text": "He has a will of steel.",
+    "translation": "Ele tem vontade de aço."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He has a will of ___. (Ele tem vontade de aço.)",
+   "answers": [
+    "steel"
+   ]
+  },
+  {
+   "id": "en-w16-a13-s4",
+   "explanation": "environment = meio ambiente",
+   "example": {
+    "text": "This is bad for the environment.",
+    "translation": "Isso prejudica o meio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is bad for the environment.",
+   "rate": 1.05,
+   "options": [
+    "Isso prejudica o meio.",
+    "Esta vila está livre de poluição do ar.",
+    "Estou sem energia hoje."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Esta vila está livre de poluição do ar.” se diz “This village is free from air pollution.”.",
+    "“Estou sem energia hoje.” se diz “I have no energy today.”."
+   ]
+  },
+  {
+   "id": "en-w16-a13-s5",
+   "explanation": "pollution = poluição",
+   "example": {
+    "text": "This village is free from air pollution.",
+    "translation": "Esta vila está livre de poluição do ar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esta vila está livre de poluição do ar.”",
+   "tokens": [
+    "This",
+    "village",
+    "is",
+    "free",
+    "from",
+    "air",
+    "pollution"
+   ],
+   "answer": "This village is free from air pollution"
+  },
+  {
+   "id": "en-w16-a13-s6",
+   "explanation": "energy = energia",
+   "example": {
+    "text": "I have no energy today.",
+    "translation": "Estou sem energia hoje."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have no ___ today. (Estou sem energia hoje.)",
+   "answers": [
+    "energy"
+   ]
+  },
+  {
+   "id": "en-w16-a13-s7",
+   "explanation": "electricity = eletricidade",
+   "example": {
+    "text": "Most people here don't have electricity.",
+    "translation": "A maioria das pessoas aqui não tem eletricidade."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Most people here don't have electricity.",
+   "rate": 1.05,
+   "options": [
+    "A maioria das pessoas aqui não tem eletricidade.",
+    "Que desperdício de água!",
+    "Podemos reciclar isto?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Que desperdício de água!” se diz “What a waste of water!”.",
+    "“Podemos reciclar isto?” se diz “Can we recycle this?”."
+   ]
+  },
+  {
+   "id": "en-w16-a13-s8",
+   "explanation": "waste = desperdício",
+   "example": {
+    "text": "What a waste of water!",
+    "translation": "Que desperdício de água!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Que desperdício de água!”",
+   "tokens": [
+    "What",
+    "a",
+    "waste",
+    "of",
+    "water"
+   ],
+   "answer": "What a waste of water"
+  },
+  {
+   "id": "en-w16-a13-s9",
+   "explanation": "recycle = reciclar",
+   "example": {
+    "text": "Can we recycle this?",
+    "translation": "Podemos reciclar isto?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Can we ___ this? (Podemos reciclar isto?)",
+   "answers": [
+    "recycle"
+   ]
+  },
+  {
+   "id": "en-w16-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "The dress is of silk.",
+   "answers": [
+    "The dress is of silk."
+   ],
+   "explanation": "O vestido é de seda.",
+   "lang": "en",
+   "example": {
+    "text": "The dress is of silk.",
+    "translation": "O vestido é de seda."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w16-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "The dress is of silk.\nYou left the iron on.\nHe has a will of steel.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w16-a13-v1",
+   "term": "silk",
+   "translation": "seda",
+   "example": "The dress is of silk.",
+   "exampleTranslation": "O vestido é de seda."
+  },
+  {
+   "id": "en-w16-a13-v2",
+   "term": "iron",
+   "translation": "ferro",
+   "example": "You left the iron on.",
+   "exampleTranslation": "Você deixou o ferro de passar roupas ligado."
+  },
+  {
+   "id": "en-w16-a13-v3",
+   "term": "steel",
+   "translation": "aço",
+   "example": "He has a will of steel.",
+   "exampleTranslation": "Ele tem vontade de aço."
+  },
+  {
+   "id": "en-w16-a13-v4",
+   "term": "environment",
+   "translation": "meio ambiente",
+   "example": "This is bad for the environment.",
+   "exampleTranslation": "Isso prejudica o meio."
+  },
+  {
+   "id": "en-w16-a13-v5",
+   "term": "pollution",
+   "translation": "poluição",
+   "example": "This village is free from air pollution.",
+   "exampleTranslation": "Esta vila está livre de poluição do ar."
+  },
+  {
+   "id": "en-w16-a13-v6",
+   "term": "energy",
+   "translation": "energia",
+   "example": "I have no energy today.",
+   "exampleTranslation": "Estou sem energia hoje."
+  },
+  {
+   "id": "en-w16-a13-v7",
+   "term": "electricity",
+   "translation": "eletricidade",
+   "example": "Most people here don't have electricity.",
+   "exampleTranslation": "A maioria das pessoas aqui não tem eletricidade."
+  },
+  {
+   "id": "en-w16-a13-v8",
+   "term": "waste",
+   "translation": "desperdício",
+   "example": "What a waste of water!",
+   "exampleTranslation": "Que desperdício de água!"
+  },
+  {
+   "id": "en-w16-a13-v9",
+   "term": "recycle",
+   "translation": "reciclar",
+   "example": "Can we recycle this?",
+   "exampleTranslation": "Podemos reciclar isto?"
+  }
+ ],
+ "sources": [
+  "50153",
+  "2423828",
+  "4253029",
+  "1641532",
+  "58003",
+  "321823",
+  "4788104",
+  "24945",
+  "4797549"
+ ]
+}

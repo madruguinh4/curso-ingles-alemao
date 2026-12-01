@@ -1,0 +1,372 @@
+{
+ "id": "de-w09-a12",
+ "weekId": "de-w09",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Pfeffer",
+     "translation": "pimenta-do-reino"
+    },
+    {
+     "term": "putzen",
+     "translation": "limpar"
+    },
+    {
+     "term": "bügeln",
+     "translation": "passar roupa"
+    },
+    {
+     "term": "der Regenschirm",
+     "translation": "guarda-chuva"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Pfeffer",
+     "translation": "pimenta-do-reino"
+    },
+    {
+     "term": "putzen",
+     "translation": "limpar"
+    },
+    {
+     "term": "bügeln",
+     "translation": "passar roupa"
+    },
+    {
+     "term": "der Regenschirm",
+     "translation": "guarda-chuva"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Autobahn",
+     "translation": "rodovia"
+    },
+    {
+     "term": "das Gepäck",
+     "translation": "bagagem"
+    },
+    {
+     "term": "das Gewitter",
+     "translation": "tempestade"
+    },
+    {
+     "term": "der Herbst",
+     "translation": "outono"
+    },
+    {
+     "term": "das Tier",
+     "translation": "animal"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Autobahn",
+     "translation": "rodovia"
+    },
+    {
+     "term": "das Gepäck",
+     "translation": "bagagem"
+    },
+    {
+     "term": "das Gewitter",
+     "translation": "tempestade"
+    },
+    {
+     "term": "der Herbst",
+     "translation": "outono"
+    },
+    {
+     "term": "das Tier",
+     "translation": "animal"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w09-a12-s1",
+   "explanation": "Pfeffer = pimenta-do-reino",
+   "example": {
+    "text": "Es gibt keinen Pfeffer mehr.",
+    "translation": "Não tem mais pimenta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Es gibt keinen Pfeffer mehr.",
+   "rate": 0.95,
+   "options": [
+    "Tenho que limpar a cozinha.",
+    "Ainda tenho que passar a camisa.",
+    "Não tem mais pimenta."
+   ],
+   "answer": 2,
+   "why": [
+    "“Tenho que limpar a cozinha.” se diz “Ich muss die Küche putzen.”.",
+    "“Ainda tenho que passar a camisa.” se diz “Ich muss noch das Hemd bügeln.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w09-a12-s2",
+   "explanation": "putzen = limpar",
+   "example": {
+    "text": "Ich muss die Küche putzen.",
+    "translation": "Tenho que limpar a cozinha."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenho que limpar a cozinha.”",
+   "tokens": [
+    "Ich",
+    "muss",
+    "die",
+    "Küche",
+    "putzen"
+   ],
+   "answer": "Ich muss die Küche putzen"
+  },
+  {
+   "id": "de-w09-a12-s3",
+   "explanation": "bügeln = passar roupa",
+   "example": {
+    "text": "Ich muss noch das Hemd bügeln.",
+    "translation": "Ainda tenho que passar a camisa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich muss noch das Hemd ___. (Ainda tenho que passar a camisa.)",
+   "answers": [
+    "bügeln"
+   ]
+  },
+  {
+   "id": "de-w09-a12-s4",
+   "explanation": "Regenschirm = guarda-chuva",
+   "example": {
+    "text": "Es regnet. Wo ist mein Regenschirm?",
+    "translation": "Está chovendo. Onde está meu guarda-chuva?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Es regnet. Wo ist mein Regenschirm?",
+   "rate": 0.95,
+   "options": [
+    "Na rodovia há muito trânsito.",
+    "Minha bagagem não chegou.",
+    "Está chovendo. Onde está meu guarda-chuva?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Na rodovia há muito trânsito.” se diz “Auf der Autobahn gibt es viel Verkehr.”.",
+    "“Minha bagagem não chegou.” se diz “Mein Gepäck ist nicht angekommen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w09-a12-s5",
+   "explanation": "Autobahn = rodovia",
+   "example": {
+    "text": "Auf der Autobahn gibt es viel Verkehr.",
+    "translation": "Na rodovia há muito trânsito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Na rodovia há muito trânsito.”",
+   "tokens": [
+    "Auf",
+    "der",
+    "Autobahn",
+    "gibt",
+    "es",
+    "viel",
+    "Verkehr"
+   ],
+   "answer": "Auf der Autobahn gibt es viel Verkehr"
+  },
+  {
+   "id": "de-w09-a12-s6",
+   "explanation": "Gepäck = bagagem",
+   "example": {
+    "text": "Mein Gepäck ist nicht angekommen.",
+    "translation": "Minha bagagem não chegou."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein ___ ist nicht angekommen. (Minha bagagem não chegou.)",
+   "answers": [
+    "Gepäck"
+   ]
+  },
+  {
+   "id": "de-w09-a12-s7",
+   "explanation": "Gewitter = tempestade",
+   "example": {
+    "text": "Heute Abend kommt ein Gewitter.",
+    "translation": "Hoje à noite vem uma tempestade."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Heute Abend kommt ein Gewitter.",
+   "rate": 0.95,
+   "options": [
+    "No outono chove muito.",
+    "O animal está com fome.",
+    "Hoje à noite vem uma tempestade."
+   ],
+   "answer": 2,
+   "why": [
+    "“No outono chove muito.” se diz “Im Herbst regnet es viel.”.",
+    "“O animal está com fome.” se diz “Das Tier hat Hunger.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w09-a12-s8",
+   "explanation": "Herbst = outono",
+   "example": {
+    "text": "Im Herbst regnet es viel.",
+    "translation": "No outono chove muito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “No outono chove muito.”",
+   "tokens": [
+    "Im",
+    "Herbst",
+    "regnet",
+    "es",
+    "viel"
+   ],
+   "answer": "Im Herbst regnet es viel"
+  },
+  {
+   "id": "de-w09-a12-s9",
+   "explanation": "Tier = animal",
+   "example": {
+    "text": "Das Tier hat Hunger.",
+    "translation": "O animal está com fome."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ hat Hunger. (O animal está com fome.)",
+   "answers": [
+    "Tier"
+   ]
+  },
+  {
+   "id": "de-w09-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Es gibt keinen Pfeffer mehr.",
+   "answers": [
+    "Es gibt keinen Pfeffer mehr."
+   ],
+   "explanation": "Não tem mais pimenta.",
+   "lang": "de",
+   "example": {
+    "text": "Es gibt keinen Pfeffer mehr.",
+    "translation": "Não tem mais pimenta."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w09-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Es gibt keinen Pfeffer mehr.\nIch muss die Küche putzen.\nIch muss noch das Hemd bügeln.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w09-a12-v1",
+   "term": "der Pfeffer",
+   "translation": "pimenta-do-reino",
+   "example": "Es gibt keinen Pfeffer mehr.",
+   "exampleTranslation": "Não tem mais pimenta."
+  },
+  {
+   "id": "de-w09-a12-v2",
+   "term": "putzen",
+   "translation": "limpar",
+   "example": "Ich muss die Küche putzen.",
+   "exampleTranslation": "Tenho que limpar a cozinha."
+  },
+  {
+   "id": "de-w09-a12-v3",
+   "term": "bügeln",
+   "translation": "passar roupa",
+   "example": "Ich muss noch das Hemd bügeln.",
+   "exampleTranslation": "Ainda tenho que passar a camisa."
+  },
+  {
+   "id": "de-w09-a12-v4",
+   "term": "der Regenschirm",
+   "translation": "guarda-chuva",
+   "example": "Es regnet. Wo ist mein Regenschirm?",
+   "exampleTranslation": "Está chovendo. Onde está meu guarda-chuva?"
+  },
+  {
+   "id": "de-w09-a12-v5",
+   "term": "die Autobahn",
+   "translation": "rodovia",
+   "example": "Auf der Autobahn gibt es viel Verkehr.",
+   "exampleTranslation": "Na rodovia há muito trânsito."
+  },
+  {
+   "id": "de-w09-a12-v6",
+   "term": "das Gepäck",
+   "translation": "bagagem",
+   "example": "Mein Gepäck ist nicht angekommen.",
+   "exampleTranslation": "Minha bagagem não chegou."
+  },
+  {
+   "id": "de-w09-a12-v7",
+   "term": "das Gewitter",
+   "translation": "tempestade",
+   "example": "Heute Abend kommt ein Gewitter.",
+   "exampleTranslation": "Hoje à noite vem uma tempestade."
+  },
+  {
+   "id": "de-w09-a12-v8",
+   "term": "der Herbst",
+   "translation": "outono",
+   "example": "Im Herbst regnet es viel.",
+   "exampleTranslation": "No outono chove muito."
+  },
+  {
+   "id": "de-w09-a12-v9",
+   "term": "das Tier",
+   "translation": "animal",
+   "example": "Das Tier hat Hunger.",
+   "exampleTranslation": "O animal está com fome."
+  }
+ ],
+ "sources": []
+}

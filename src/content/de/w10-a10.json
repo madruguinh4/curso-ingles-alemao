@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "spielte",
-     "translation": "jogava"
+     "term": "der Teller",
+     "translation": "prato"
     },
     {
-     "term": "grün",
-     "translation": "verde"
+     "term": "der Kollege",
+     "translation": "colega (homem)"
     },
     {
-     "term": "Garage",
-     "translation": "garagem"
+     "term": "Huhn",
+     "translation": "galinha"
     },
     {
-     "term": "Universität",
-     "translation": "universidade"
-    },
-    {
-     "term": "romantisch",
-     "translation": "romântico"
+     "term": "Wörter",
+     "translation": "palavras"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "spielte",
-     "translation": "jogava"
+     "term": "der Teller",
+     "translation": "prato"
     },
     {
-     "term": "grün",
-     "translation": "verde"
+     "term": "der Kollege",
+     "translation": "colega (homem)"
     },
     {
-     "term": "Garage",
-     "translation": "garagem"
+     "term": "Huhn",
+     "translation": "galinha"
     },
     {
-     "term": "Universität",
-     "translation": "universidade"
-    },
-    {
-     "term": "romantisch",
-     "translation": "romântico"
+     "term": "Wörter",
+     "translation": "palavras"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "Huhn",
-     "translation": "galinha"
+     "term": "die Grippe",
+     "translation": "gripe"
     },
     {
-     "term": "Verkehr",
-     "translation": "trânsito"
+     "term": "das Medikament",
+     "translation": "remédio"
     },
     {
-     "term": "Wörter",
-     "translation": "palavras"
+     "term": "der Löffel",
+     "translation": "colher"
     },
     {
-     "term": "deinem",
-     "translation": "seu (depois de mit, in)"
+     "term": "die Tomate",
+     "translation": "tomate"
     },
     {
-     "term": "seiner",
-     "translation": "dele (depois de mit, in)"
+     "term": "das Waschbecken",
+     "translation": "pia"
     }
    ]
   },
@@ -91,127 +83,71 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Huhn",
-     "translation": "galinha"
+     "term": "die Grippe",
+     "translation": "gripe"
     },
     {
-     "term": "Verkehr",
-     "translation": "trânsito"
+     "term": "das Medikament",
+     "translation": "remédio"
     },
     {
-     "term": "Wörter",
-     "translation": "palavras"
+     "term": "der Löffel",
+     "translation": "colher"
     },
     {
-     "term": "deinem",
-     "translation": "seu (depois de mit, in)"
+     "term": "die Tomate",
+     "translation": "tomate"
     },
     {
-     "term": "seiner",
-     "translation": "dele (depois de mit, in)"
+     "term": "das Waschbecken",
+     "translation": "pia"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w10-a10-s1",
-   "explanation": "spielte = jogava",
+   "explanation": "Teller = prato",
    "example": {
-    "text": "Er spielte Klavier.",
-    "translation": "Ele tocava piano."
+    "text": "Der Teller ist leer.",
+    "translation": "O prato está vazio."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Er spielte Klavier.",
+   "text": "Der Teller ist leer.",
    "rate": 0.95,
    "options": [
-    "Ele tocava piano.",
-    "Montanhas não são necessariamente verdes.",
-    "Ele não precisa de uma garagem."
+    "O prato está vazio.",
+    "Meu colega está doente.",
+    "Melhor um ovo hoje que uma galinha amanhã."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Montanhas não são necessariamente verdes.” se diz “Berge sind nicht unbedingt grün.”.",
-    "“Ele não precisa de uma garagem.” se diz “Er braucht keine Garage.”."
-   ]
-  },
-  {
-   "id": "de-w10-a10-s2",
-   "explanation": "grün = verde",
-   "example": {
-    "text": "Berge sind nicht unbedingt grün.",
-    "translation": "Montanhas não são necessariamente verdes."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Montanhas não são necessariamente verdes.”",
-   "tokens": [
-    "Berge",
-    "sind",
-    "nicht",
-    "unbedingt",
-    "grün"
-   ],
-   "answer": "Berge sind nicht unbedingt grün"
-  },
-  {
-   "id": "de-w10-a10-s3",
-   "explanation": "Garage = garagem",
-   "example": {
-    "text": "Er braucht keine Garage.",
-    "translation": "Ele não precisa de uma garagem."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Er braucht keine ___. (Ele não precisa de uma garagem.)",
-   "answers": [
-    "Garage"
-   ]
-  },
-  {
-   "id": "de-w10-a10-s4",
-   "explanation": "Universität = universidade",
-   "example": {
-    "text": "Ich bin Student an dieser Universität.",
-    "translation": "Sou aluno desta universidade."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich bin Student an dieser Universität.",
-   "rate": 0.95,
-   "options": [
-    "Você é muito romântica.",
-    "Sou aluno desta universidade.",
-    "Melhor um ovo hoje que uma galinha amanhã."
-   ],
-   "answer": 1,
-   "why": [
-    "“Você é muito romântica.” se diz “Du bist so romantisch!”.",
-    "",
+    "“Meu colega está doente.” se diz “Mein Kollege ist krank.”.",
     "“Melhor um ovo hoje que uma galinha amanhã.” se diz “Lieber heute ein Ei als morgen ein Huhn.”."
    ]
   },
   {
-   "id": "de-w10-a10-s5",
-   "explanation": "romantisch = romântico",
+   "id": "de-w10-a10-s2",
+   "explanation": "Kollege = colega (homem)",
    "example": {
-    "text": "Du bist so romantisch!",
-    "translation": "Você é muito romântica."
+    "text": "Mein Kollege ist krank.",
+    "translation": "Meu colega está doente."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você é muito romântica.”",
+   "prompt": "Monte: “Meu colega está doente.”",
    "tokens": [
-    "Du",
-    "bist",
-    "so",
-    "romantisch"
+    "Mein",
+    "Kollege",
+    "ist",
+    "krank"
    ],
-   "answer": "Du bist so romantisch"
+   "answer": "Mein Kollege ist krank"
   },
   {
-   "id": "de-w10-a10-s6",
+   "id": "de-w10-a10-s3",
    "explanation": "Huhn = galinha",
    "example": {
     "text": "Lieber heute ein Ei als morgen ein Huhn.",
@@ -225,97 +161,131 @@
    ]
   },
   {
-   "id": "de-w10-a10-s7",
-   "explanation": "Verkehr = trânsito",
-   "example": {
-    "text": "Es gab nicht viel Verkehr.",
-    "translation": "Não havia muito tráfego."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Es gab nicht viel Verkehr.",
-   "rate": 0.95,
-   "options": [
-    "Esta frase contém cinco palavras.",
-    "Não havia muito tráfego.",
-    "Não conte para o seu pai!"
-   ],
-   "answer": 1,
-   "why": [
-    "“Esta frase contém cinco palavras.” se diz “Dieser Satz hat fünf Wörter.”.",
-    "",
-    "“Não conte para o seu pai!” se diz “Sage es nicht deinem Vater!”."
-   ]
-  },
-  {
-   "id": "de-w10-a10-s8",
+   "id": "de-w10-a10-s4",
    "explanation": "Wörter = palavras",
    "example": {
     "text": "Dieser Satz hat fünf Wörter.",
     "translation": "Esta frase contém cinco palavras."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Esta frase contém cinco palavras.”",
-   "tokens": [
-    "Dieser",
-    "Satz",
-    "hat",
-    "fünf",
-    "Wörter"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Dieser Satz hat fünf Wörter.",
+   "rate": 0.95,
+   "options": [
+    "Ele está doente, está com gripe.",
+    "Esta frase contém cinco palavras.",
+    "O remédio é caro."
    ],
-   "answer": "Dieser Satz hat fünf Wörter"
-  },
-  {
-   "id": "de-w10-a10-s9",
-   "explanation": "deinem = seu (depois de mit, in)",
-   "example": {
-    "text": "Sage es nicht deinem Vater!",
-    "translation": "Não conte para o seu pai!"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Sage es nicht ___ Vater! (Não conte para o seu pai!)",
-   "answers": [
-    "deinem"
+   "answer": 1,
+   "why": [
+    "“Ele está doente, está com gripe.” se diz “Er ist krank, er hat die Grippe.”.",
+    "",
+    "“O remédio é caro.” se diz “Das Medikament ist teuer.”."
    ]
   },
   {
-   "id": "de-w10-a10-s10",
-   "explanation": "seiner = dele (depois de mit, in)",
+   "id": "de-w10-a10-s5",
+   "explanation": "Grippe = gripe",
    "example": {
-    "text": "Tom hilft manchmal seiner Mutter.",
-    "translation": "O Tom às vezes ajuda a mãe dele."
+    "text": "Er ist krank, er hat die Grippe.",
+    "translation": "Ele está doente, está com gripe."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele está doente, está com gripe.”",
+   "tokens": [
+    "Er",
+    "ist",
+    "krank",
+    "er",
+    "hat",
+    "die",
+    "Grippe"
+   ],
+   "answer": "Er ist krank er hat die Grippe"
+  },
+  {
+   "id": "de-w10-a10-s6",
+   "explanation": "Medikament = remédio",
+   "example": {
+    "text": "Das Medikament ist teuer.",
+    "translation": "O remédio é caro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist teuer. (O remédio é caro.)",
+   "answers": [
+    "Medikament"
+   ]
+  },
+  {
+   "id": "de-w10-a10-s7",
+   "explanation": "Löffel = colher",
+   "example": {
+    "text": "Der Löffel liegt neben dem Teller.",
+    "translation": "A colher está ao lado do prato."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Tom hilft manchmal seiner Mutter.",
+   "text": "Der Löffel liegt neben dem Teller.",
    "rate": 0.95,
    "options": [
-    "O Tom às vezes ajuda a mãe dele.",
-    "Ele tocava piano.",
-    "Montanhas não são necessariamente verdes."
+    "O tomate é vermelho.",
+    "A colher está ao lado do prato.",
+    "A pia é nova."
    ],
-   "answer": 0,
+   "answer": 1,
    "why": [
+    "“O tomate é vermelho.” se diz “Die Tomate ist rot.”.",
     "",
-    "“Ele tocava piano.” se diz “Er spielte Klavier.”.",
-    "“Montanhas não são necessariamente verdes.” se diz “Berge sind nicht unbedingt grün.”."
+    "“A pia é nova.” se diz “Das Waschbecken ist neu.”."
+   ]
+  },
+  {
+   "id": "de-w10-a10-s8",
+   "explanation": "Tomate = tomate",
+   "example": {
+    "text": "Die Tomate ist rot.",
+    "translation": "O tomate é vermelho."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O tomate é vermelho.”",
+   "tokens": [
+    "Die",
+    "Tomate",
+    "ist",
+    "rot"
+   ],
+   "answer": "Die Tomate ist rot"
+  },
+  {
+   "id": "de-w10-a10-s9",
+   "explanation": "Waschbecken = pia",
+   "example": {
+    "text": "Das Waschbecken ist neu.",
+    "translation": "A pia é nova."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist neu. (A pia é nova.)",
+   "answers": [
+    "Waschbecken"
    ]
   },
   {
    "id": "de-w10-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Er spielte Klavier.",
+   "text": "Der Teller ist leer.",
    "answers": [
-    "Er spielte Klavier."
+    "Der Teller ist leer."
    ],
-   "explanation": "Ele tocava piano.",
+   "explanation": "O prato está vazio.",
    "lang": "de",
    "example": {
-    "text": "Er spielte Klavier.",
-    "translation": "Ele tocava piano."
+    "text": "Der Teller ist leer.",
+    "translation": "O prato está vazio."
    }
   }
  ],
@@ -324,7 +294,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Er spielte Klavier.\nBerge sind nicht unbedingt grün.\nEr braucht keine Garage.",
+  "model": "Der Teller ist leer.\nMein Kollege ist krank.\nLieber heute ein Ei als morgen ein Huhn.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -334,85 +304,70 @@
  "vocabulary": [
   {
    "id": "de-w10-a10-v1",
-   "term": "spielte",
-   "translation": "jogava",
-   "example": "Er spielte Klavier.",
-   "exampleTranslation": "Ele tocava piano."
+   "term": "der Teller",
+   "translation": "prato",
+   "example": "Der Teller ist leer.",
+   "exampleTranslation": "O prato está vazio."
   },
   {
    "id": "de-w10-a10-v2",
-   "term": "grün",
-   "translation": "verde",
-   "example": "Berge sind nicht unbedingt grün.",
-   "exampleTranslation": "Montanhas não são necessariamente verdes."
+   "term": "der Kollege",
+   "translation": "colega (homem)",
+   "example": "Mein Kollege ist krank.",
+   "exampleTranslation": "Meu colega está doente."
   },
   {
    "id": "de-w10-a10-v3",
-   "term": "Garage",
-   "translation": "garagem",
-   "example": "Er braucht keine Garage.",
-   "exampleTranslation": "Ele não precisa de uma garagem."
-  },
-  {
-   "id": "de-w10-a10-v4",
-   "term": "Universität",
-   "translation": "universidade",
-   "example": "Ich bin Student an dieser Universität.",
-   "exampleTranslation": "Sou aluno desta universidade."
-  },
-  {
-   "id": "de-w10-a10-v5",
-   "term": "romantisch",
-   "translation": "romântico",
-   "example": "Du bist so romantisch!",
-   "exampleTranslation": "Você é muito romântica."
-  },
-  {
-   "id": "de-w10-a10-v6",
    "term": "Huhn",
    "translation": "galinha",
    "example": "Lieber heute ein Ei als morgen ein Huhn.",
    "exampleTranslation": "Melhor um ovo hoje que uma galinha amanhã."
   },
   {
-   "id": "de-w10-a10-v7",
-   "term": "Verkehr",
-   "translation": "trânsito",
-   "example": "Es gab nicht viel Verkehr.",
-   "exampleTranslation": "Não havia muito tráfego."
-  },
-  {
-   "id": "de-w10-a10-v8",
+   "id": "de-w10-a10-v4",
    "term": "Wörter",
    "translation": "palavras",
    "example": "Dieser Satz hat fünf Wörter.",
    "exampleTranslation": "Esta frase contém cinco palavras."
   },
   {
-   "id": "de-w10-a10-v9",
-   "term": "deinem",
-   "translation": "seu (depois de mit, in)",
-   "example": "Sage es nicht deinem Vater!",
-   "exampleTranslation": "Não conte para o seu pai!"
+   "id": "de-w10-a10-v5",
+   "term": "die Grippe",
+   "translation": "gripe",
+   "example": "Er ist krank, er hat die Grippe.",
+   "exampleTranslation": "Ele está doente, está com gripe."
   },
   {
-   "id": "de-w10-a10-v10",
-   "term": "seiner",
-   "translation": "dele (depois de mit, in)",
-   "example": "Tom hilft manchmal seiner Mutter.",
-   "exampleTranslation": "O Tom às vezes ajuda a mãe dele."
+   "id": "de-w10-a10-v6",
+   "term": "das Medikament",
+   "translation": "remédio",
+   "example": "Das Medikament ist teuer.",
+   "exampleTranslation": "O remédio é caro."
+  },
+  {
+   "id": "de-w10-a10-v7",
+   "term": "der Löffel",
+   "translation": "colher",
+   "example": "Der Löffel liegt neben dem Teller.",
+   "exampleTranslation": "A colher está ao lado do prato."
+  },
+  {
+   "id": "de-w10-a10-v8",
+   "term": "die Tomate",
+   "translation": "tomate",
+   "example": "Die Tomate ist rot.",
+   "exampleTranslation": "O tomate é vermelho."
+  },
+  {
+   "id": "de-w10-a10-v9",
+   "term": "das Waschbecken",
+   "translation": "pia",
+   "example": "Das Waschbecken ist neu.",
+   "exampleTranslation": "A pia é nova."
   }
  ],
  "sources": [
-  "602696",
-  "340878",
-  "8469846",
-  "12405262",
-  "4157080",
   "518823",
-  "8815440",
-  "10618672",
-  "1743549",
-  "10113013"
+  "10618672"
  ]
 }

@@ -1,0 +1,369 @@
+{
+ "id": "de-w10-a13",
+ "weekId": "de-w10",
+ "language": "de",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "das Praktikum",
+     "translation": "estágio"
+    },
+    {
+     "term": "das Vorstellungsgespräch",
+     "translation": "entrevista de emprego"
+    },
+    {
+     "term": "der Cousin",
+     "translation": "primo"
+    },
+    {
+     "term": "die Cousine",
+     "translation": "prima"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Praktikum",
+     "translation": "estágio"
+    },
+    {
+     "term": "das Vorstellungsgespräch",
+     "translation": "entrevista de emprego"
+    },
+    {
+     "term": "der Cousin",
+     "translation": "primo"
+    },
+    {
+     "term": "die Cousine",
+     "translation": "prima"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Ehefrau",
+     "translation": "esposa"
+    },
+    {
+     "term": "die Geschwister",
+     "translation": "irmãos"
+    },
+    {
+     "term": "der Zwilling",
+     "translation": "gêmeo"
+    },
+    {
+     "term": "ledig",
+     "translation": "solteiro"
+    },
+    {
+     "term": "verlobt",
+     "translation": "noivo"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Ehefrau",
+     "translation": "esposa"
+    },
+    {
+     "term": "die Geschwister",
+     "translation": "irmãos"
+    },
+    {
+     "term": "der Zwilling",
+     "translation": "gêmeo"
+    },
+    {
+     "term": "ledig",
+     "translation": "solteiro"
+    },
+    {
+     "term": "verlobt",
+     "translation": "noivo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w10-a13-s1",
+   "explanation": "Praktikum = estágio",
+   "example": {
+    "text": "Ich mache ein Praktikum.",
+    "translation": "Estou fazendo um estágio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich mache ein Praktikum.",
+   "rate": 0.95,
+   "options": [
+    "Amanhã tenho uma entrevista de emprego.",
+    "Estou fazendo um estágio.",
+    "Meu primo só tem dez anos."
+   ],
+   "answer": 1,
+   "why": [
+    "“Amanhã tenho uma entrevista de emprego.” se diz “Morgen habe ich ein Vorstellungsgespräch.”.",
+    "",
+    "“Meu primo só tem dez anos.” se diz “Mein Cousin ist erst zehn.”."
+   ]
+  },
+  {
+   "id": "de-w10-a13-s2",
+   "explanation": "Vorstellungsgespräch = entrevista de emprego",
+   "example": {
+    "text": "Morgen habe ich ein Vorstellungsgespräch.",
+    "translation": "Amanhã tenho uma entrevista de emprego."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Amanhã tenho uma entrevista de emprego.”",
+   "tokens": [
+    "Morgen",
+    "habe",
+    "ich",
+    "ein",
+    "Vorstellungsgespräch"
+   ],
+   "answer": "Morgen habe ich ein Vorstellungsgespräch"
+  },
+  {
+   "id": "de-w10-a13-s3",
+   "explanation": "Cousin = primo",
+   "example": {
+    "text": "Mein Cousin ist erst zehn.",
+    "translation": "Meu primo só tem dez anos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein ___ ist erst zehn. (Meu primo só tem dez anos.)",
+   "answers": [
+    "Cousin"
+   ]
+  },
+  {
+   "id": "de-w10-a13-s4",
+   "explanation": "Cousine = prima",
+   "example": {
+    "text": "Meine Cousine lernt Deutsch.",
+    "translation": "Minha prima aprende alemão."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Meine Cousine lernt Deutsch.",
+   "rate": 0.95,
+   "options": [
+    "Minha esposa é professora.",
+    "Minha prima aprende alemão.",
+    "Você tem irmãos?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Minha esposa é professora.” se diz “Meine Ehefrau ist Lehrerin.”.",
+    "",
+    "“Você tem irmãos?” se diz “Hast du Geschwister?”."
+   ]
+  },
+  {
+   "id": "de-w10-a13-s5",
+   "explanation": "Ehefrau = esposa",
+   "example": {
+    "text": "Meine Ehefrau ist Lehrerin.",
+    "translation": "Minha esposa é professora."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Minha esposa é professora.”",
+   "tokens": [
+    "Meine",
+    "Ehefrau",
+    "ist",
+    "Lehrerin"
+   ],
+   "answer": "Meine Ehefrau ist Lehrerin"
+  },
+  {
+   "id": "de-w10-a13-s6",
+   "explanation": "Geschwister = irmãos",
+   "example": {
+    "text": "Hast du Geschwister?",
+    "translation": "Você tem irmãos?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Hast du ___? (Você tem irmãos?)",
+   "answers": [
+    "Geschwister"
+   ]
+  },
+  {
+   "id": "de-w10-a13-s7",
+   "explanation": "Zwilling = gêmeo",
+   "example": {
+    "text": "Mein Bruder ist mein Zwilling.",
+    "translation": "Meu irmão é meu gêmeo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mein Bruder ist mein Zwilling.",
+   "rate": 0.95,
+   "options": [
+    "Meu irmão ainda é solteiro.",
+    "Meu irmão é meu gêmeo.",
+    "Minha irmã está noiva."
+   ],
+   "answer": 1,
+   "why": [
+    "“Meu irmão ainda é solteiro.” se diz “Mein Bruder ist noch ledig.”.",
+    "",
+    "“Minha irmã está noiva.” se diz “Meine Schwester ist verlobt.”."
+   ]
+  },
+  {
+   "id": "de-w10-a13-s8",
+   "explanation": "ledig = solteiro",
+   "example": {
+    "text": "Mein Bruder ist noch ledig.",
+    "translation": "Meu irmão ainda é solteiro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu irmão ainda é solteiro.”",
+   "tokens": [
+    "Mein",
+    "Bruder",
+    "ist",
+    "noch",
+    "ledig"
+   ],
+   "answer": "Mein Bruder ist noch ledig"
+  },
+  {
+   "id": "de-w10-a13-s9",
+   "explanation": "verlobt = noivo",
+   "example": {
+    "text": "Meine Schwester ist verlobt.",
+    "translation": "Minha irmã está noiva."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Meine Schwester ist ___. (Minha irmã está noiva.)",
+   "answers": [
+    "verlobt"
+   ]
+  },
+  {
+   "id": "de-w10-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich mache ein Praktikum.",
+   "answers": [
+    "Ich mache ein Praktikum."
+   ],
+   "explanation": "Estou fazendo um estágio.",
+   "lang": "de",
+   "example": {
+    "text": "Ich mache ein Praktikum.",
+    "translation": "Estou fazendo um estágio."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w10-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich mache ein Praktikum.\nMorgen habe ich ein Vorstellungsgespräch.\nMein Cousin ist erst zehn.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w10-a13-v1",
+   "term": "das Praktikum",
+   "translation": "estágio",
+   "example": "Ich mache ein Praktikum.",
+   "exampleTranslation": "Estou fazendo um estágio."
+  },
+  {
+   "id": "de-w10-a13-v2",
+   "term": "das Vorstellungsgespräch",
+   "translation": "entrevista de emprego",
+   "example": "Morgen habe ich ein Vorstellungsgespräch.",
+   "exampleTranslation": "Amanhã tenho uma entrevista de emprego."
+  },
+  {
+   "id": "de-w10-a13-v3",
+   "term": "der Cousin",
+   "translation": "primo",
+   "example": "Mein Cousin ist erst zehn.",
+   "exampleTranslation": "Meu primo só tem dez anos."
+  },
+  {
+   "id": "de-w10-a13-v4",
+   "term": "die Cousine",
+   "translation": "prima",
+   "example": "Meine Cousine lernt Deutsch.",
+   "exampleTranslation": "Minha prima aprende alemão."
+  },
+  {
+   "id": "de-w10-a13-v5",
+   "term": "die Ehefrau",
+   "translation": "esposa",
+   "example": "Meine Ehefrau ist Lehrerin.",
+   "exampleTranslation": "Minha esposa é professora."
+  },
+  {
+   "id": "de-w10-a13-v6",
+   "term": "die Geschwister",
+   "translation": "irmãos",
+   "example": "Hast du Geschwister?",
+   "exampleTranslation": "Você tem irmãos?"
+  },
+  {
+   "id": "de-w10-a13-v7",
+   "term": "der Zwilling",
+   "translation": "gêmeo",
+   "example": "Mein Bruder ist mein Zwilling.",
+   "exampleTranslation": "Meu irmão é meu gêmeo."
+  },
+  {
+   "id": "de-w10-a13-v8",
+   "term": "ledig",
+   "translation": "solteiro",
+   "example": "Mein Bruder ist noch ledig.",
+   "exampleTranslation": "Meu irmão ainda é solteiro."
+  },
+  {
+   "id": "de-w10-a13-v9",
+   "term": "verlobt",
+   "translation": "noivo",
+   "example": "Meine Schwester ist verlobt.",
+   "exampleTranslation": "Minha irmã está noiva."
+  }
+ ],
+ "sources": []
+}

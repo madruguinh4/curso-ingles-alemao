@@ -1,0 +1,380 @@
+{
+ "id": "en-w12-a12",
+ "weekId": "en-w12",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "recipe",
+     "translation": "receita"
+    },
+    {
+     "term": "spicy",
+     "translation": "picante"
+    },
+    {
+     "term": "sour",
+     "translation": "azedo"
+    },
+    {
+     "term": "bitter",
+     "translation": "amargo"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "recipe",
+     "translation": "receita"
+    },
+    {
+     "term": "spicy",
+     "translation": "picante"
+    },
+    {
+     "term": "sour",
+     "translation": "azedo"
+    },
+    {
+     "term": "bitter",
+     "translation": "amargo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "raw",
+     "translation": "cru"
+    },
+    {
+     "term": "boil",
+     "translation": "ferver"
+    },
+    {
+     "term": "Fry",
+     "translation": "fritar"
+    },
+    {
+     "term": "bake",
+     "translation": "assar"
+    },
+    {
+     "term": "slice",
+     "translation": "fatia"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "raw",
+     "translation": "cru"
+    },
+    {
+     "term": "boil",
+     "translation": "ferver"
+    },
+    {
+     "term": "Fry",
+     "translation": "fritar"
+    },
+    {
+     "term": "bake",
+     "translation": "assar"
+    },
+    {
+     "term": "slice",
+     "translation": "fatia"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w12-a12-s1",
+   "explanation": "recipe = receita",
+   "example": {
+    "text": "This recipe is very easy.",
+    "translation": "Esta receita é muito fácil."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This recipe is very easy.",
+   "rate": 0.95,
+   "options": [
+    "Eu não gosto de comida apimentada.",
+    "É doce ou azedo?",
+    "Esta receita é muito fácil."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu não gosto de comida apimentada.” se diz “I don't like spicy food.”.",
+    "“É doce ou azedo?” se diz “Is it sweet or sour?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w12-a12-s2",
+   "explanation": "spicy = picante",
+   "example": {
+    "text": "I don't like spicy food.",
+    "translation": "Eu não gosto de comida apimentada."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não gosto de comida apimentada.”",
+   "tokens": [
+    "I",
+    "don't",
+    "like",
+    "spicy",
+    "food"
+   ],
+   "answer": "I don't like spicy food"
+  },
+  {
+   "id": "en-w12-a12-s3",
+   "explanation": "sour = azedo",
+   "example": {
+    "text": "Is it sweet or sour?",
+    "translation": "É doce ou azedo?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Is it sweet or ___? (É doce ou azedo?)",
+   "answers": [
+    "sour"
+   ]
+  },
+  {
+   "id": "en-w12-a12-s4",
+   "explanation": "bitter = amargo",
+   "example": {
+    "text": "This coffee is too bitter.",
+    "translation": "Este café está muito amargo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This coffee is too bitter.",
+   "rate": 0.95,
+   "options": [
+    "Nunca comi peixe cru.",
+    "Eles fervem água para o chá.",
+    "Este café está muito amargo."
+   ],
+   "answer": 2,
+   "why": [
+    "“Nunca comi peixe cru.” se diz “I've never eaten raw fish.”.",
+    "“Eles fervem água para o chá.” se diz “They boil water for tea.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w12-a12-s5",
+   "explanation": "raw = cru",
+   "example": {
+    "text": "I've never eaten raw fish.",
+    "translation": "Nunca comi peixe cru."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nunca comi peixe cru.”",
+   "tokens": [
+    "I've",
+    "never",
+    "eaten",
+    "raw",
+    "fish"
+   ],
+   "answer": "I've never eaten raw fish"
+  },
+  {
+   "id": "en-w12-a12-s6",
+   "explanation": "boil = ferver",
+   "example": {
+    "text": "They boil water for tea.",
+    "translation": "Eles fervem água para o chá."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "They ___ water for tea. (Eles fervem água para o chá.)",
+   "answers": [
+    "boil"
+   ]
+  },
+  {
+   "id": "en-w12-a12-s7",
+   "explanation": "Fry = fritar",
+   "example": {
+    "text": "Fry an egg for me.",
+    "translation": "Frite um ovo para mim."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Fry an egg for me.",
+   "rate": 0.95,
+   "options": [
+    "Frite um ovo para mim.",
+    "Eles fazem uma pizza deliciosa.",
+    "Eu adoraria um pedaço de torta."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eles fazem uma pizza deliciosa.” se diz “They bake a delicious pizza.”.",
+    "“Eu adoraria um pedaço de torta.” se diz “I'd love a slice of pie.”."
+   ]
+  },
+  {
+   "id": "en-w12-a12-s8",
+   "explanation": "bake = assar",
+   "example": {
+    "text": "They bake a delicious pizza.",
+    "translation": "Eles fazem uma pizza deliciosa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles fazem uma pizza deliciosa.”",
+   "tokens": [
+    "They",
+    "bake",
+    "a",
+    "delicious",
+    "pizza"
+   ],
+   "answer": "They bake a delicious pizza"
+  },
+  {
+   "id": "en-w12-a12-s9",
+   "explanation": "slice = fatia",
+   "example": {
+    "text": "I'd love a slice of pie.",
+    "translation": "Eu adoraria um pedaço de torta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'd love a ___ of pie. (Eu adoraria um pedaço de torta.)",
+   "answers": [
+    "slice"
+   ]
+  },
+  {
+   "id": "en-w12-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This recipe is very easy.",
+   "answers": [
+    "This recipe is very easy."
+   ],
+   "explanation": "Esta receita é muito fácil.",
+   "lang": "en",
+   "example": {
+    "text": "This recipe is very easy.",
+    "translation": "Esta receita é muito fácil."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w12-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "This recipe is very easy.\nI don't like spicy food.\nIs it sweet or sour?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w12-a12-v1",
+   "term": "recipe",
+   "translation": "receita",
+   "example": "This recipe is very easy.",
+   "exampleTranslation": "Esta receita é muito fácil."
+  },
+  {
+   "id": "en-w12-a12-v2",
+   "term": "spicy",
+   "translation": "picante",
+   "example": "I don't like spicy food.",
+   "exampleTranslation": "Eu não gosto de comida apimentada."
+  },
+  {
+   "id": "en-w12-a12-v3",
+   "term": "sour",
+   "translation": "azedo",
+   "example": "Is it sweet or sour?",
+   "exampleTranslation": "É doce ou azedo?"
+  },
+  {
+   "id": "en-w12-a12-v4",
+   "term": "bitter",
+   "translation": "amargo",
+   "example": "This coffee is too bitter.",
+   "exampleTranslation": "Este café está muito amargo."
+  },
+  {
+   "id": "en-w12-a12-v5",
+   "term": "raw",
+   "translation": "cru",
+   "example": "I've never eaten raw fish.",
+   "exampleTranslation": "Nunca comi peixe cru."
+  },
+  {
+   "id": "en-w12-a12-v6",
+   "term": "boil",
+   "translation": "ferver",
+   "example": "They boil water for tea.",
+   "exampleTranslation": "Eles fervem água para o chá."
+  },
+  {
+   "id": "en-w12-a12-v7",
+   "term": "Fry",
+   "translation": "fritar",
+   "example": "Fry an egg for me.",
+   "exampleTranslation": "Frite um ovo para mim."
+  },
+  {
+   "id": "en-w12-a12-v8",
+   "term": "bake",
+   "translation": "assar",
+   "example": "They bake a delicious pizza.",
+   "exampleTranslation": "Eles fazem uma pizza deliciosa."
+  },
+  {
+   "id": "en-w12-a12-v9",
+   "term": "slice",
+   "translation": "fatia",
+   "example": "I'd love a slice of pie.",
+   "exampleTranslation": "Eu adoraria um pedaço de torta."
+  }
+ ],
+ "sources": [
+  "8786661",
+  "813306",
+  "42531",
+  "61138",
+  "5938663",
+  "1710463",
+  "325244",
+  "1709314",
+  "2546115"
+ ]
+}

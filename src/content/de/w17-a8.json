@@ -9,16 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "Stuhl",
-     "translation": "cadeira"
+     "term": "Hügel",
+     "translation": "colina"
     },
     {
-     "term": "Minister",
-     "translation": "ministro"
+     "term": "das Rezept",
+     "translation": "receita"
     },
     {
-     "term": "Bäume",
-     "translation": "árvores"
+     "term": "die Waschmaschine",
+     "translation": "máquina de lavar"
+    },
+    {
+     "term": "der Reifen",
+     "translation": "pneu"
     }
    ]
   },
@@ -29,16 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Stuhl",
-     "translation": "cadeira"
+     "term": "Hügel",
+     "translation": "colina"
     },
     {
-     "term": "Minister",
-     "translation": "ministro"
+     "term": "das Rezept",
+     "translation": "receita"
     },
     {
-     "term": "Bäume",
-     "translation": "árvores"
+     "term": "die Waschmaschine",
+     "translation": "máquina de lavar"
+    },
+    {
+     "term": "der Reifen",
+     "translation": "pneu"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,16 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "Fabrik",
-     "translation": "fábrica"
+     "term": "die Feuerwehr",
+     "translation": "bombeiros"
     },
     {
-     "term": "Sofa",
-     "translation": "sofá"
+     "term": "probieren",
+     "translation": "provar"
     },
     {
-     "term": "eingeschlafen",
-     "translation": "adormecido"
+     "term": "jedem",
+     "translation": "cada (depois de in)"
+    },
+    {
+     "term": "Mehl",
+     "translation": "farinha"
+    },
+    {
+     "term": "gebacken",
+     "translation": "assado"
     }
    ]
   },
@@ -67,144 +83,197 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Fabrik",
-     "translation": "fábrica"
+     "term": "die Feuerwehr",
+     "translation": "bombeiros"
     },
     {
-     "term": "Sofa",
-     "translation": "sofá"
+     "term": "probieren",
+     "translation": "provar"
     },
     {
-     "term": "eingeschlafen",
-     "translation": "adormecido"
+     "term": "jedem",
+     "translation": "cada (depois de in)"
+    },
+    {
+     "term": "Mehl",
+     "translation": "farinha"
+    },
+    {
+     "term": "gebacken",
+     "translation": "assado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w17-a8-s1",
-   "explanation": "Stuhl = cadeira",
+   "explanation": "Hügel = colina",
    "example": {
-    "text": "Ich bin vom Stuhl gefallen.",
-    "translation": "Caí da cadeira."
+    "text": "Vom Hügel aus kann man das Meer sehen.",
+    "translation": "Do alto da colina descortina-se o mar."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich bin vom Stuhl gefallen.",
+   "text": "Vom Hügel aus kann man das Meer sehen.",
    "rate": 1.05,
    "options": [
-    "Tom se tornou ministro.",
-    "Caí da cadeira.",
-    "Ele está derrubando árvores na montanha."
+    "O senhor tem uma receita do médico?",
+    "Do alto da colina descortina-se o mar.",
+    "A máquina de lavar está quebrada."
    ],
    "answer": 1,
    "why": [
-    "“Tom se tornou ministro.” se diz “Tom wurde Minister.”.",
+    "“O senhor tem uma receita do médico?” se diz “Haben Sie ein Rezept vom Arzt?”.",
     "",
-    "“Ele está derrubando árvores na montanha.” se diz “Er fällt Bäume auf dem Berg.”."
+    "“A máquina de lavar está quebrada.” se diz “Die Waschmaschine ist kaputt.”."
    ]
   },
   {
    "id": "de-w17-a8-s2",
-   "explanation": "Minister = ministro",
+   "explanation": "Rezept = receita",
    "example": {
-    "text": "Tom wurde Minister.",
-    "translation": "Tom se tornou ministro."
+    "text": "Haben Sie ein Rezept vom Arzt?",
+    "translation": "O senhor tem uma receita do médico?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Tom se tornou ministro.”",
+   "prompt": "Monte: “O senhor tem uma receita do médico?”",
    "tokens": [
-    "Tom",
-    "wurde",
-    "Minister"
+    "Haben",
+    "Sie",
+    "ein",
+    "Rezept",
+    "vom",
+    "Arzt"
    ],
-   "answer": "Tom wurde Minister"
+   "answer": "Haben Sie ein Rezept vom Arzt"
   },
   {
    "id": "de-w17-a8-s3",
-   "explanation": "Bäume = árvores",
+   "explanation": "Waschmaschine = máquina de lavar",
    "example": {
-    "text": "Er fällt Bäume auf dem Berg.",
-    "translation": "Ele está derrubando árvores na montanha."
+    "text": "Die Waschmaschine ist kaputt.",
+    "translation": "A máquina de lavar está quebrada."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Er fällt ___ auf dem Berg. (Ele está derrubando árvores na montanha.)",
+   "prompt": "Die ___ ist kaputt. (A máquina de lavar está quebrada.)",
    "answers": [
-    "Bäume"
+    "Waschmaschine"
    ]
   },
   {
    "id": "de-w17-a8-s4",
-   "explanation": "Fabrik = fábrica",
+   "explanation": "Reifen = pneu",
    "example": {
-    "text": "Tom arbeitet in einer großen Fabrik.",
-    "translation": "Tom trabalha em uma grande fábrica."
+    "text": "Der Reifen ist kaputt.",
+    "translation": "O pneu está furado."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Tom arbeitet in einer großen Fabrik.",
+   "text": "Der Reifen ist kaputt.",
    "rate": 1.05,
    "options": [
-    "Eu dormi no sofá.",
-    "Tom trabalha em uma grande fábrica.",
-    "Hoje adormeci no sofá."
+    "Os bombeiros já vêm.",
+    "O pneu está furado.",
+    "O senhor quer provar o queijo?"
    ],
    "answer": 1,
    "why": [
-    "“Eu dormi no sofá.” se diz “Ich habe auf dem Sofa geschlafen.”.",
+    "“Os bombeiros já vêm.” se diz “Die Feuerwehr kommt sofort.”.",
     "",
-    "“Hoje adormeci no sofá.” se diz “Heute bin ich auf dem Sofa eingeschlafen.”."
+    "“O senhor quer provar o queijo?” se diz “Möchten Sie den Käse probieren?”."
    ]
   },
   {
    "id": "de-w17-a8-s5",
-   "explanation": "Sofa = sofá",
+   "explanation": "Feuerwehr = bombeiros",
    "example": {
-    "text": "Ich habe auf dem Sofa geschlafen.",
-    "translation": "Eu dormi no sofá."
+    "text": "Die Feuerwehr kommt sofort.",
+    "translation": "Os bombeiros já vêm."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu dormi no sofá.”",
+   "prompt": "Monte: “Os bombeiros já vêm.”",
    "tokens": [
-    "Ich",
-    "habe",
-    "auf",
-    "dem",
-    "Sofa",
-    "geschlafen"
+    "Die",
+    "Feuerwehr",
+    "kommt",
+    "sofort"
    ],
-   "answer": "Ich habe auf dem Sofa geschlafen"
+   "answer": "Die Feuerwehr kommt sofort"
   },
   {
    "id": "de-w17-a8-s6",
-   "explanation": "eingeschlafen = adormecido",
+   "explanation": "probieren = provar",
    "example": {
-    "text": "Heute bin ich auf dem Sofa eingeschlafen.",
-    "translation": "Hoje adormeci no sofá."
+    "text": "Möchten Sie den Käse probieren?",
+    "translation": "O senhor quer provar o queijo?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Heute bin ich auf dem Sofa ___. (Hoje adormeci no sofá.)",
+   "prompt": "Möchten Sie den Käse ___? (O senhor quer provar o queijo?)",
    "answers": [
-    "eingeschlafen"
+    "probieren"
    ]
   },
   {
    "id": "de-w17-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich bin vom Stuhl gefallen.",
+   "text": "Vom Hügel aus kann man das Meer sehen.",
    "answers": [
-    "Ich bin vom Stuhl gefallen."
+    "Vom Hügel aus kann man das Meer sehen."
    ],
-   "explanation": "Caí da cadeira.",
+   "explanation": "Do alto da colina descortina-se o mar.",
    "lang": "de",
    "example": {
-    "text": "Ich bin vom Stuhl gefallen.",
-    "translation": "Caí da cadeira."
+    "text": "Vom Hügel aus kann man das Meer sehen.",
+    "translation": "Do alto da colina descortina-se o mar."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Wie Brot gemacht wird",
+   "sentences": [
+    {
+     "text": "Brot wird in jedem Land gemacht.",
+     "translation": "O pão é feito em todos os países."
+    },
+    {
+     "text": "Zuerst werden Wasser und Mehl genommen.",
+     "translation": "Primeiro se pegam água e farinha."
+    },
+    {
+     "text": "Dann muss man eine Stunde warten.",
+     "translation": "Depois é preciso esperar uma hora."
+    },
+    {
+     "text": "Danach kann das Brot gebacken werden.",
+     "translation": "Em seguida o pão pode ser assado."
+    }
+   ]
+  },
+  {
+   "id": "de-w17-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quanto tempo se espera?",
+   "options": [
+    "Uma hora",
+    "Um dia",
+    "Dez minutos"
+   ],
+   "answer": 0,
+   "explanation": "Uma hora.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Dann muss man eine Stunde warten.",
+    "translation": "Depois é preciso esperar uma hora."
    }
   }
  ],
@@ -213,7 +282,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich bin vom Stuhl gefallen.\nTom wurde Minister.\nEr fällt Bäume auf dem Berg.",
+  "model": "Vom Hügel aus kann man das Meer sehen.\nHaben Sie ein Rezept vom Arzt?\nDie Waschmaschine ist kaputt.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -223,53 +292,69 @@
  "vocabulary": [
   {
    "id": "de-w17-a8-v1",
-   "term": "Stuhl",
-   "translation": "cadeira",
-   "example": "Ich bin vom Stuhl gefallen.",
-   "exampleTranslation": "Caí da cadeira."
+   "term": "Hügel",
+   "translation": "colina",
+   "example": "Vom Hügel aus kann man das Meer sehen.",
+   "exampleTranslation": "Do alto da colina descortina-se o mar."
   },
   {
    "id": "de-w17-a8-v2",
-   "term": "Minister",
-   "translation": "ministro",
-   "example": "Tom wurde Minister.",
-   "exampleTranslation": "Tom se tornou ministro."
+   "term": "das Rezept",
+   "translation": "receita",
+   "example": "Haben Sie ein Rezept vom Arzt?",
+   "exampleTranslation": "O senhor tem uma receita do médico?"
   },
   {
    "id": "de-w17-a8-v3",
-   "term": "Bäume",
-   "translation": "árvores",
-   "example": "Er fällt Bäume auf dem Berg.",
-   "exampleTranslation": "Ele está derrubando árvores na montanha."
+   "term": "die Waschmaschine",
+   "translation": "máquina de lavar",
+   "example": "Die Waschmaschine ist kaputt.",
+   "exampleTranslation": "A máquina de lavar está quebrada."
   },
   {
    "id": "de-w17-a8-v4",
-   "term": "Fabrik",
-   "translation": "fábrica",
-   "example": "Tom arbeitet in einer großen Fabrik.",
-   "exampleTranslation": "Tom trabalha em uma grande fábrica."
+   "term": "der Reifen",
+   "translation": "pneu",
+   "example": "Der Reifen ist kaputt.",
+   "exampleTranslation": "O pneu está furado."
   },
   {
    "id": "de-w17-a8-v5",
-   "term": "Sofa",
-   "translation": "sofá",
-   "example": "Ich habe auf dem Sofa geschlafen.",
-   "exampleTranslation": "Eu dormi no sofá."
+   "term": "die Feuerwehr",
+   "translation": "bombeiros",
+   "example": "Die Feuerwehr kommt sofort.",
+   "exampleTranslation": "Os bombeiros já vêm."
   },
   {
    "id": "de-w17-a8-v6",
-   "term": "eingeschlafen",
-   "translation": "adormecido",
-   "example": "Heute bin ich auf dem Sofa eingeschlafen.",
-   "exampleTranslation": "Hoje adormeci no sofá."
+   "term": "probieren",
+   "translation": "provar",
+   "example": "Möchten Sie den Käse probieren?",
+   "exampleTranslation": "O senhor quer provar o queijo?"
+  },
+  {
+   "id": "de-w17-a8-x1",
+   "term": "jedem",
+   "translation": "cada (depois de in)",
+   "example": "Brot wird in jedem Land gemacht.",
+   "exampleTranslation": "O pão é feito em todos os países."
+  },
+  {
+   "id": "de-w17-a8-x2",
+   "term": "Mehl",
+   "translation": "farinha",
+   "example": "Zuerst werden Wasser und Mehl genommen.",
+   "exampleTranslation": "Primeiro se pegam água e farinha."
+  },
+  {
+   "id": "de-w17-a8-x3",
+   "term": "gebacken",
+   "translation": "assado",
+   "example": "Danach kann das Brot gebacken werden.",
+   "exampleTranslation": "Em seguida o pão pode ser assado."
   }
  ],
  "sources": [
-  "11979012",
-  "6471578",
-  "713656",
-  "5309573",
-  "11485405",
-  "12581019"
+  "3250848"
  ]
 }

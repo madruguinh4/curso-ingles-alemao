@@ -1,0 +1,376 @@
+{
+ "id": "de-w04-a13",
+ "weekId": "de-w04",
+ "language": "de",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "nass",
+     "translation": "molhado"
+    },
+    {
+     "term": "typisch",
+     "translation": "típico"
+    },
+    {
+     "term": "Spanisch",
+     "translation": "espanhol"
+    },
+    {
+     "term": "romantisch",
+     "translation": "romântico"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "nass",
+     "translation": "molhado"
+    },
+    {
+     "term": "typisch",
+     "translation": "típico"
+    },
+    {
+     "term": "Spanisch",
+     "translation": "espanhol"
+    },
+    {
+     "term": "romantisch",
+     "translation": "romântico"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Spielzeug",
+     "translation": "brinquedo"
+    },
+    {
+     "term": "Führerschein",
+     "translation": "carteira de motorista"
+    },
+    {
+     "term": "Stift",
+     "translation": "caneta, lápis"
+    },
+    {
+     "term": "beliebt",
+     "translation": "querido, popular"
+    },
+    {
+     "term": "Ausnahme",
+     "translation": "exceção"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Spielzeug",
+     "translation": "brinquedo"
+    },
+    {
+     "term": "Führerschein",
+     "translation": "carteira de motorista"
+    },
+    {
+     "term": "Stift",
+     "translation": "caneta, lápis"
+    },
+    {
+     "term": "beliebt",
+     "translation": "querido, popular"
+    },
+    {
+     "term": "Ausnahme",
+     "translation": "exceção"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w04-a13-s1",
+   "explanation": "nass = molhado",
+   "example": {
+    "text": "Bist du nass geworden?",
+    "translation": "Você se molhou?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Bist du nass geworden?",
+   "rate": 0.8,
+   "options": [
+    "É típico.",
+    "Você se molhou?",
+    "Você fala espanhol muito bem."
+   ],
+   "answer": 1,
+   "why": [
+    "“É típico.” se diz “Das ist typisch.”.",
+    "",
+    "“Você fala espanhol muito bem.” se diz “Du sprichst sehr gut Spanisch.”."
+   ]
+  },
+  {
+   "id": "de-w04-a13-s2",
+   "explanation": "typisch = típico",
+   "example": {
+    "text": "Das ist typisch.",
+    "translation": "É típico."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É típico.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "typisch"
+   ],
+   "answer": "Das ist typisch"
+  },
+  {
+   "id": "de-w04-a13-s3",
+   "explanation": "Spanisch = espanhol",
+   "example": {
+    "text": "Du sprichst sehr gut Spanisch.",
+    "translation": "Você fala espanhol muito bem."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du sprichst sehr gut ___. (Você fala espanhol muito bem.)",
+   "answers": [
+    "Spanisch"
+   ]
+  },
+  {
+   "id": "de-w04-a13-s4",
+   "explanation": "romantisch = romântico",
+   "example": {
+    "text": "Das ist sehr romantisch!",
+    "translation": "É muito romântico!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das ist sehr romantisch!",
+   "rate": 0.8,
+   "options": [
+    "Não sou seu brinquedo.",
+    "É muito romântico!",
+    "Você tem uma licença para dirigir?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Não sou seu brinquedo.” se diz “Ich bin nicht dein Spielzeug!”.",
+    "",
+    "“Você tem uma licença para dirigir?” se diz “Hast du einen Führerschein?”."
+   ]
+  },
+  {
+   "id": "de-w04-a13-s5",
+   "explanation": "Spielzeug = brinquedo",
+   "example": {
+    "text": "Ich bin nicht dein Spielzeug!",
+    "translation": "Não sou seu brinquedo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não sou seu brinquedo.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "nicht",
+    "dein",
+    "Spielzeug"
+   ],
+   "answer": "Ich bin nicht dein Spielzeug"
+  },
+  {
+   "id": "de-w04-a13-s6",
+   "explanation": "Führerschein = carteira de motorista",
+   "example": {
+    "text": "Hast du einen Führerschein?",
+    "translation": "Você tem uma licença para dirigir?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Hast du einen ___? (Você tem uma licença para dirigir?)",
+   "answers": [
+    "Führerschein"
+   ]
+  },
+  {
+   "id": "de-w04-a13-s7",
+   "explanation": "Stift = caneta, lápis",
+   "example": {
+    "text": "Hast du einen Stift?",
+    "translation": "Você tem uma caneta?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Hast du einen Stift?",
+   "rate": 0.8,
+   "options": [
+    "Eu sou popular.",
+    "Tom não é uma exceção.",
+    "Você tem uma caneta?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu sou popular.” se diz “Ich bin beliebt.”.",
+    "“Tom não é uma exceção.” se diz “Tom ist keine Ausnahme.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w04-a13-s8",
+   "explanation": "beliebt = querido, popular",
+   "example": {
+    "text": "Ich bin beliebt.",
+    "translation": "Eu sou popular."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sou popular.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "beliebt"
+   ],
+   "answer": "Ich bin beliebt"
+  },
+  {
+   "id": "de-w04-a13-s9",
+   "explanation": "Ausnahme = exceção",
+   "example": {
+    "text": "Tom ist keine Ausnahme.",
+    "translation": "Tom não é uma exceção."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom ist keine ___. (Tom não é uma exceção.)",
+   "answers": [
+    "Ausnahme"
+   ]
+  },
+  {
+   "id": "de-w04-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Bist du nass geworden?",
+   "answers": [
+    "Bist du nass geworden?"
+   ],
+   "explanation": "Você se molhou?",
+   "lang": "de",
+   "example": {
+    "text": "Bist du nass geworden?",
+    "translation": "Você se molhou?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w04-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Bist du nass geworden?\nDas ist typisch.\nDu sprichst sehr gut Spanisch.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w04-a13-v1",
+   "term": "nass",
+   "translation": "molhado",
+   "example": "Bist du nass geworden?",
+   "exampleTranslation": "Você se molhou?"
+  },
+  {
+   "id": "de-w04-a13-v2",
+   "term": "typisch",
+   "translation": "típico",
+   "example": "Das ist typisch.",
+   "exampleTranslation": "É típico."
+  },
+  {
+   "id": "de-w04-a13-v3",
+   "term": "Spanisch",
+   "translation": "espanhol",
+   "example": "Du sprichst sehr gut Spanisch.",
+   "exampleTranslation": "Você fala espanhol muito bem."
+  },
+  {
+   "id": "de-w04-a13-v4",
+   "term": "romantisch",
+   "translation": "romântico",
+   "example": "Das ist sehr romantisch!",
+   "exampleTranslation": "É muito romântico!"
+  },
+  {
+   "id": "de-w04-a13-v5",
+   "term": "Spielzeug",
+   "translation": "brinquedo",
+   "example": "Ich bin nicht dein Spielzeug!",
+   "exampleTranslation": "Não sou seu brinquedo."
+  },
+  {
+   "id": "de-w04-a13-v6",
+   "term": "Führerschein",
+   "translation": "carteira de motorista",
+   "example": "Hast du einen Führerschein?",
+   "exampleTranslation": "Você tem uma licença para dirigir?"
+  },
+  {
+   "id": "de-w04-a13-v7",
+   "term": "Stift",
+   "translation": "caneta, lápis",
+   "example": "Hast du einen Stift?",
+   "exampleTranslation": "Você tem uma caneta?"
+  },
+  {
+   "id": "de-w04-a13-v8",
+   "term": "beliebt",
+   "translation": "querido, popular",
+   "example": "Ich bin beliebt.",
+   "exampleTranslation": "Eu sou popular."
+  },
+  {
+   "id": "de-w04-a13-v9",
+   "term": "Ausnahme",
+   "translation": "exceção",
+   "example": "Tom ist keine Ausnahme.",
+   "exampleTranslation": "Tom não é uma exceção."
+  }
+ ],
+ "sources": [
+  "5853321",
+  "3770445",
+  "1276710",
+  "383093",
+  "7127892",
+  "3482768",
+  "783407",
+  "5294898",
+  "9942383"
+ ]
+}

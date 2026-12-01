@@ -1,0 +1,290 @@
+{
+ "id": "de-w20-a7",
+ "weekId": "de-w20",
+ "language": "de",
+ "title": "Leitura: Eine formelle E-Mail",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Lohn",
+     "translation": "pagamento"
+    },
+    {
+     "term": "die Bewerbung",
+     "translation": "candidatura"
+    },
+    {
+     "term": "aha",
+     "translation": "ah, sim"
+    }
+   ]
+  },
+  {
+   "id": "de-w20-a7-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Lohn",
+     "translation": "pagamento"
+    },
+    {
+     "term": "die Bewerbung",
+     "translation": "candidatura"
+    },
+    {
+     "term": "aha",
+     "translation": "ah, sim"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w20-a7-s1",
+   "explanation": "Lohn = pagamento",
+   "example": {
+    "text": "Der Lohn kommt am Montag.",
+    "translation": "O pagamento vem na segunda."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ kommt am Montag. (O pagamento vem na segunda.)",
+   "answers": [
+    "Lohn"
+   ]
+  },
+  {
+   "id": "de-w20-a7-s2",
+   "explanation": "Bewerbung = candidatura",
+   "example": {
+    "text": "Ich schreibe eine Bewerbung.",
+    "translation": "Estou escrevendo uma candidatura."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou escrevendo uma candidatura.”",
+   "tokens": [
+    "Ich",
+    "schreibe",
+    "eine",
+    "Bewerbung"
+   ],
+   "answer": "Ich schreibe eine Bewerbung"
+  },
+  {
+   "id": "de-w20-a7-s3",
+   "explanation": "Sehr geehrte Frau Braun, ich interessiere mich für die Stelle in Ihrer Schule. = Prezada Sra. Braun, tenho interesse na vaga da sua escola.",
+   "example": {
+    "text": "Sehr geehrte Frau Braun, ich interessiere mich für die Stelle in Ihrer Schule.",
+    "translation": "Prezada Sra. Braun, tenho interesse na vaga da sua escola."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sehr geehrte Frau Braun, ich interessiere mich für die Stelle in Ihrer Schule.",
+   "rate": 1.05,
+   "options": [
+    "Tenho cinco anos de experiência e sou responsável por uma equipe.",
+    "Prezada Sra. Braun, tenho interesse na vaga da sua escola.",
+    "Em anexo segue meu currículo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Tenho cinco anos de experiência e sou responsável por uma equipe.” se diz “Ich habe fünf Jahre Erfahrung und bin für ein Team verantwortlich.”.",
+    "",
+    "“Em anexo segue meu currículo.” se diz “Im Anhang finden Sie meinen Lebenslauf.”."
+   ]
+  },
+  {
+   "id": "de-w20-a7-s4",
+   "explanation": "Ich habe fünf Jahre Erfahrung und bin für ein Team verantwortlich. = Tenho cinco anos de experiência e sou responsável por uma equipe.",
+   "example": {
+    "text": "Ich habe fünf Jahre Erfahrung und bin für ein Team verantwortlich.",
+    "translation": "Tenho cinco anos de experiência e sou responsável por uma equipe."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenho cinco anos de experiência e sou responsável por uma equipe.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "fünf",
+    "Jahre",
+    "Erfahrung",
+    "und",
+    "bin",
+    "für",
+    "ein",
+    "Team",
+    "verantwortlich"
+   ],
+   "answer": "Ich habe fünf Jahre Erfahrung und bin für ein Team verantwortlich"
+  },
+  {
+   "id": "de-w20-a7-s5",
+   "explanation": "Im Anhang finden Sie meinen Lebenslauf. = Em anexo segue meu currículo.",
+   "example": {
+    "text": "Im Anhang finden Sie meinen Lebenslauf.",
+    "translation": "Em anexo segue meu currículo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Im Anhang finden Sie meinen Lebenslauf.",
+   "rate": 1.05,
+   "options": [
+    "Eu ficaria feliz com uma resposta.",
+    "Prezada Sra. Braun, tenho interesse na vaga da sua escola.",
+    "Em anexo segue meu currículo."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu ficaria feliz com uma resposta.” se diz “Ich würde mich über eine Antwort freuen.”.",
+    "“Prezada Sra. Braun, tenho interesse na vaga da sua escola.” se diz “Sehr geehrte Frau Braun, ich interessiere mich für die Stelle in Ihrer Schule.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w20-a7-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Der Lohn kommt am Montag.",
+   "answers": [
+    "Der Lohn kommt am Montag."
+   ],
+   "explanation": "O pagamento vem na segunda.",
+   "lang": "de",
+   "example": {
+    "text": "Der Lohn kommt am Montag.",
+    "translation": "O pagamento vem na segunda."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Eine formelle E-Mail",
+   "sentences": [
+    {
+     "text": "Sehr geehrte Frau Braun, ich interessiere mich für die Stelle in Ihrer Schule.",
+     "translation": "Prezada Sra. Braun, tenho interesse na vaga da sua escola."
+    },
+    {
+     "text": "Ich habe fünf Jahre Erfahrung und bin für ein Team verantwortlich.",
+     "translation": "Tenho cinco anos de experiência e sou responsável por uma equipe."
+    },
+    {
+     "text": "Im Anhang finden Sie meinen Lebenslauf.",
+     "translation": "Em anexo segue meu currículo."
+    },
+    {
+     "text": "Ich würde mich über eine Antwort freuen.",
+     "translation": "Eu ficaria feliz com uma resposta."
+    }
+   ]
+  },
+  {
+   "id": "de-w20-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que vai em anexo?",
+   "options": [
+    "Uma foto",
+    "O currículo",
+    "Um contrato"
+   ],
+   "answer": 1,
+   "explanation": "O currículo.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Im Anhang finden Sie meinen Lebenslauf.",
+    "translation": "Em anexo segue meu currículo."
+   }
+  },
+  {
+   "id": "de-w20-a7-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Frau",
+   "line": {
+    "text": "Warum möchten Sie hier arbeiten?",
+    "translation": "Por que o senhor quer trabalhar aqui?"
+   },
+   "options": [
+    {
+     "text": "Weil ich Neues lernen möchte.",
+     "translation": "Porque quero aprender coisas novas.",
+     "ok": true,
+     "reply": {
+      "text": "Erzählen Sie von Ihrer Erfahrung.",
+      "translation": "Fale da sua experiência."
+     }
+    },
+    {
+     "text": "Ich bin daran gewöhnt, im Team zu arbeiten.",
+     "translation": "Estou acostumado a trabalhar em equipe.",
+     "ok": true,
+     "reply": {
+      "text": "Das ist eine Stärke.",
+      "translation": "Isso é um ponto forte."
+     }
+    },
+    {
+     "text": "Weil ich Geld brauche!",
+     "translation": "Porque preciso de dinheiro!",
+     "ok": false,
+     "reply": {
+      "text": "Aha.",
+      "translation": "Ah, sim."
+     },
+     "why": "A frase está certa, mas em uma entrevista fale do que você oferece ou quer aprender."
+    }
+   ],
+   "example": {
+    "text": "Weil ich Neues lernen möchte.",
+    "translation": "Porque quero aprender coisas novas."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w20-a7-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Sehr geehrte Frau Braun, ich interessiere mich für die Stelle in Ihrer Schule.\nIch habe fünf Jahre Erfahrung und bin für ein Team verantwortlich.\nIm Anhang finden Sie meinen Lebenslauf.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w20-a7-v1",
+   "term": "der Lohn",
+   "translation": "pagamento",
+   "example": "Der Lohn kommt am Montag.",
+   "exampleTranslation": "O pagamento vem na segunda."
+  },
+  {
+   "id": "de-w20-a7-v2",
+   "term": "die Bewerbung",
+   "translation": "candidatura",
+   "example": "Ich schreibe eine Bewerbung.",
+   "exampleTranslation": "Estou escrevendo uma candidatura."
+  },
+  {
+   "id": "de-w20-a7-x1",
+   "term": "aha",
+   "translation": "ah, sim",
+   "example": "Aha.",
+   "exampleTranslation": "Ah, sim."
+  }
+ ],
+ "sources": []
+}

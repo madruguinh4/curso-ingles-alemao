@@ -13,20 +13,16 @@
      "translation": "osso"
     },
     {
-     "term": "basket",
-     "translation": "cesta"
+     "term": "crowd",
+     "translation": "multidão"
     },
     {
-     "term": "method",
-     "translation": "método"
+     "term": "regular",
+     "translation": "regular"
     },
     {
-     "term": "daily",
-     "translation": "diário"
-    },
-    {
-     "term": "discussion",
-     "translation": "discussão"
+     "term": "tray",
+     "translation": "bandeja"
     }
    ]
   },
@@ -41,20 +37,16 @@
      "translation": "osso"
     },
     {
-     "term": "basket",
-     "translation": "cesta"
+     "term": "crowd",
+     "translation": "multidão"
     },
     {
-     "term": "method",
-     "translation": "método"
+     "term": "regular",
+     "translation": "regular"
     },
     {
-     "term": "daily",
-     "translation": "diário"
-    },
-    {
-     "term": "discussion",
-     "translation": "discussão"
+     "term": "tray",
+     "translation": "bandeja"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "fresh",
-     "translation": "fresco"
+     "term": "sidewalk",
+     "translation": "calçada"
     },
     {
-     "term": "popular",
-     "translation": "popular"
+     "term": "branch",
+     "translation": "galho"
     },
     {
-     "term": "battery",
-     "translation": "bateria"
+     "term": "wing",
+     "translation": "asa"
     },
     {
-     "term": "value",
-     "translation": "valor"
-    },
-    {
-     "term": "opportunity",
-     "translation": "oportunidade"
+     "term": "calendar",
+     "translation": "calendário"
     }
    ]
   },
@@ -91,24 +79,74 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "fresh",
-     "translation": "fresco"
+     "term": "sidewalk",
+     "translation": "calçada"
     },
     {
-     "term": "popular",
-     "translation": "popular"
+     "term": "branch",
+     "translation": "galho"
     },
     {
-     "term": "battery",
-     "translation": "bateria"
+     "term": "wing",
+     "translation": "asa"
     },
     {
-     "term": "value",
-     "translation": "valor"
+     "term": "calendar",
+     "translation": "calendário"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "midnight",
+     "translation": "meia-noite"
     },
     {
-     "term": "opportunity",
-     "translation": "oportunidade"
+     "term": "repair",
+     "translation": "consertar"
+    },
+    {
+     "term": "neighbour",
+     "translation": "vizinho"
+    },
+    {
+     "term": "knows",
+     "translation": "sabe, conhece"
+    },
+    {
+     "term": "repaired",
+     "translation": "consertado"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "midnight",
+     "translation": "meia-noite"
+    },
+    {
+     "term": "repair",
+     "translation": "consertar"
+    },
+    {
+     "term": "neighbour",
+     "translation": "vizinho"
+    },
+    {
+     "term": "knows",
+     "translation": "sabe, conhece"
+    },
+    {
+     "term": "repaired",
+     "translation": "consertado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -117,205 +155,227 @@
    "id": "en-w14-a7-s1",
    "explanation": "bone = osso",
    "example": {
-    "text": "Have you ever broken a bone?",
-    "translation": "Você já quebrou algum osso?"
+    "text": "He gave the dog a bone.",
+    "translation": "Ele deu um osso ao cachorro."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Have you ever broken a bone?",
+   "text": "He gave the dog a bone.",
    "rate": 0.95,
    "options": [
-    "Ponha tudo na minha cesta.",
-    "Este método funcionou para mim.",
-    "Você já quebrou algum osso?"
+    "A multidão recuou.",
+    "Estou procurando um trabalho fixo.",
+    "Ele deu um osso ao cachorro."
    ],
    "answer": 2,
    "why": [
-    "“Ponha tudo na minha cesta.” se diz “Put everything in my basket.”.",
-    "“Este método funcionou para mim.” se diz “This method worked for me.”.",
+    "“A multidão recuou.” se diz “The crowd gave way.”.",
+    "“Estou procurando um trabalho fixo.” se diz “I'm looking for some regular work.”.",
     ""
    ]
   },
   {
    "id": "en-w14-a7-s2",
-   "explanation": "basket = cesta",
+   "explanation": "crowd = multidão",
    "example": {
-    "text": "Put everything in my basket.",
-    "translation": "Ponha tudo na minha cesta."
+    "text": "The crowd gave way.",
+    "translation": "A multidão recuou."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Ponha tudo na minha cesta.”",
+   "prompt": "Monte: “A multidão recuou.”",
    "tokens": [
-    "Put",
-    "everything",
-    "in",
-    "my",
-    "basket"
+    "The",
+    "crowd",
+    "gave",
+    "way"
    ],
-   "answer": "Put everything in my basket"
+   "answer": "The crowd gave way"
   },
   {
    "id": "en-w14-a7-s3",
-   "explanation": "method = método",
+   "explanation": "regular = regular",
    "example": {
-    "text": "This method worked for me.",
-    "translation": "Este método funcionou para mim."
+    "text": "I'm looking for some regular work.",
+    "translation": "Estou procurando um trabalho fixo."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "This ___ worked for me. (Este método funcionou para mim.)",
+   "prompt": "I'm looking for some ___ work. (Estou procurando um trabalho fixo.)",
    "answers": [
-    "method"
+    "regular"
    ]
   },
   {
    "id": "en-w14-a7-s4",
-   "explanation": "daily = diário",
+   "explanation": "tray = bandeja",
    "example": {
-    "text": "This is still in daily use.",
-    "translation": "Isso continua a ser usado ainda hoje."
+    "text": "Where should I put the tray?",
+    "translation": "Onde devo colocar a bandeja?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is still in daily use.",
+   "text": "Where should I put the tray?",
    "rate": 0.95,
    "options": [
-    "Esta é uma discussão importante.",
-    "Essas maçãs parecem muito frescas.",
-    "Isso continua a ser usado ainda hoje."
+    "Tom viu algo na calçada.",
+    "Ela o viu serrar o galho.",
+    "Onde devo colocar a bandeja?"
    ],
    "answer": 2,
    "why": [
-    "“Esta é uma discussão importante.” se diz “This is an important discussion.”.",
-    "“Essas maçãs parecem muito frescas.” se diz “These apples look very fresh.”.",
+    "“Tom viu algo na calçada.” se diz “Tom saw something on the sidewalk.”.",
+    "“Ela o viu serrar o galho.” se diz “She saw him saw the branch.”.",
     ""
    ]
   },
   {
    "id": "en-w14-a7-s5",
-   "explanation": "discussion = discussão",
+   "explanation": "sidewalk = calçada",
    "example": {
-    "text": "This is an important discussion.",
-    "translation": "Esta é uma discussão importante."
+    "text": "Tom saw something on the sidewalk.",
+    "translation": "Tom viu algo na calçada."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Esta é uma discussão importante.”",
+   "prompt": "Monte: “Tom viu algo na calçada.”",
    "tokens": [
-    "This",
-    "is",
-    "an",
-    "important",
-    "discussion"
+    "Tom",
+    "saw",
+    "something",
+    "on",
+    "the",
+    "sidewalk"
    ],
-   "answer": "This is an important discussion"
+   "answer": "Tom saw something on the sidewalk"
   },
   {
    "id": "en-w14-a7-s6",
-   "explanation": "fresh = fresco",
+   "explanation": "branch = galho",
    "example": {
-    "text": "These apples look very fresh.",
-    "translation": "Essas maçãs parecem muito frescas."
+    "text": "She saw him saw the branch.",
+    "translation": "Ela o viu serrar o galho."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "These apples look very ___. (Essas maçãs parecem muito frescas.)",
+   "prompt": "She saw him saw the ___. (Ela o viu serrar o galho.)",
    "answers": [
-    "fresh"
+    "branch"
    ]
   },
   {
    "id": "en-w14-a7-s7",
-   "explanation": "popular = popular",
+   "explanation": "wing = asa",
    "example": {
-    "text": "Soccer is more popular than baseball.",
-    "translation": "O futebol é mais popular do que o beisebol."
+    "text": "The bird had a broken wing.",
+    "translation": "O pássaro tinha uma asa partida."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Soccer is more popular than baseball.",
+   "text": "The bird had a broken wing.",
    "rate": 0.95,
    "options": [
-    "O futebol é mais popular do que o beisebol.",
-    "Isto é uma bateria.",
-    "Este relógio é de grande valor."
+    "O pássaro tinha uma asa partida.",
+    "Você tem um calendário?",
+    "Voltarei lá pela meia-noite."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Isto é uma bateria.” se diz “This is a battery.”.",
-    "“Este relógio é de grande valor.” se diz “This watch is of great value.”."
+    "“Você tem um calendário?” se diz “Do you have a calendar?”.",
+    "“Voltarei lá pela meia-noite.” se diz “I'll be back by midnight.”."
    ]
   },
   {
    "id": "en-w14-a7-s8",
-   "explanation": "battery = bateria",
+   "explanation": "calendar = calendário",
    "example": {
-    "text": "This is a battery.",
-    "translation": "Isto é uma bateria."
+    "text": "Do you have a calendar?",
+    "translation": "Você tem um calendário?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Isto é uma bateria.”",
+   "prompt": "Monte: “Você tem um calendário?”",
    "tokens": [
-    "This",
-    "is",
+    "Do",
+    "you",
+    "have",
     "a",
-    "battery"
+    "calendar"
    ],
-   "answer": "This is a battery"
+   "answer": "Do you have a calendar"
   },
   {
    "id": "en-w14-a7-s9",
-   "explanation": "value = valor",
+   "explanation": "midnight = meia-noite",
    "example": {
-    "text": "This watch is of great value.",
-    "translation": "Este relógio é de grande valor."
+    "text": "I'll be back by midnight.",
+    "translation": "Voltarei lá pela meia-noite."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "This watch is of great ___. (Este relógio é de grande valor.)",
+   "prompt": "I'll be back by ___. (Voltarei lá pela meia-noite.)",
    "answers": [
-    "value"
-   ]
-  },
-  {
-   "id": "en-w14-a7-s10",
-   "explanation": "opportunity = oportunidade",
-   "example": {
-    "text": "It was a good opportunity.",
-    "translation": "Era uma boa oportunidade."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "It was a good opportunity.",
-   "rate": 0.95,
-   "options": [
-    "Era uma boa oportunidade.",
-    "Você já quebrou algum osso?",
-    "Ponha tudo na minha cesta."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Você já quebrou algum osso?” se diz “Have you ever broken a bone?”.",
-    "“Ponha tudo na minha cesta.” se diz “Put everything in my basket.”."
+    "midnight"
    ]
   },
   {
    "id": "en-w14-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Have you ever broken a bone?",
+   "text": "He gave the dog a bone.",
    "answers": [
-    "Have you ever broken a bone?"
+    "He gave the dog a bone."
    ],
-   "explanation": "Você já quebrou algum osso?",
+   "explanation": "Ele deu um osso ao cachorro.",
    "lang": "en",
    "example": {
-    "text": "Have you ever broken a bone?",
-    "translation": "Você já quebrou algum osso?"
+    "text": "He gave the dog a bone.",
+    "translation": "Ele deu um osso ao cachorro."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The car",
+   "sentences": [
+    {
+     "text": "My car broke down last week.",
+     "translation": "Meu carro quebrou na semana passada."
+    },
+    {
+     "text": "I was looking for a man who could repair it.",
+     "translation": "Eu estava procurando um homem que pudesse consertá-lo."
+    },
+    {
+     "text": "My neighbour knows a woman who works with cars.",
+     "translation": "Meu vizinho conhece uma mulher que trabalha com carros."
+    },
+    {
+     "text": "She repaired it in an hour!",
+     "translation": "Ela o consertou em uma hora!"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quem consertou o carro?",
+   "options": [
+    "Uma mulher",
+    "O vizinho",
+    "A própria pessoa"
+   ],
+   "answer": 0,
+   "explanation": "Uma mulher.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "She repaired it in an hour!",
+    "translation": "Ela o consertou em uma hora!"
    }
   }
  ],
@@ -324,7 +384,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Have you ever broken a bone?\nPut everything in my basket.\nThis method worked for me.",
+  "model": "He gave the dog a bone.\nThe crowd gave way.\nI'm looking for some regular work.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -336,83 +396,103 @@
    "id": "en-w14-a7-v1",
    "term": "bone",
    "translation": "osso",
-   "example": "Have you ever broken a bone?",
-   "exampleTranslation": "Você já quebrou algum osso?"
+   "example": "He gave the dog a bone.",
+   "exampleTranslation": "Ele deu um osso ao cachorro."
   },
   {
    "id": "en-w14-a7-v2",
-   "term": "basket",
-   "translation": "cesta",
-   "example": "Put everything in my basket.",
-   "exampleTranslation": "Ponha tudo na minha cesta."
+   "term": "crowd",
+   "translation": "multidão",
+   "example": "The crowd gave way.",
+   "exampleTranslation": "A multidão recuou."
   },
   {
    "id": "en-w14-a7-v3",
-   "term": "method",
-   "translation": "método",
-   "example": "This method worked for me.",
-   "exampleTranslation": "Este método funcionou para mim."
+   "term": "regular",
+   "translation": "regular",
+   "example": "I'm looking for some regular work.",
+   "exampleTranslation": "Estou procurando um trabalho fixo."
   },
   {
    "id": "en-w14-a7-v4",
-   "term": "daily",
-   "translation": "diário",
-   "example": "This is still in daily use.",
-   "exampleTranslation": "Isso continua a ser usado ainda hoje."
+   "term": "tray",
+   "translation": "bandeja",
+   "example": "Where should I put the tray?",
+   "exampleTranslation": "Onde devo colocar a bandeja?"
   },
   {
    "id": "en-w14-a7-v5",
-   "term": "discussion",
-   "translation": "discussão",
-   "example": "This is an important discussion.",
-   "exampleTranslation": "Esta é uma discussão importante."
+   "term": "sidewalk",
+   "translation": "calçada",
+   "example": "Tom saw something on the sidewalk.",
+   "exampleTranslation": "Tom viu algo na calçada."
   },
   {
    "id": "en-w14-a7-v6",
-   "term": "fresh",
-   "translation": "fresco",
-   "example": "These apples look very fresh.",
-   "exampleTranslation": "Essas maçãs parecem muito frescas."
+   "term": "branch",
+   "translation": "galho",
+   "example": "She saw him saw the branch.",
+   "exampleTranslation": "Ela o viu serrar o galho."
   },
   {
    "id": "en-w14-a7-v7",
-   "term": "popular",
-   "translation": "popular",
-   "example": "Soccer is more popular than baseball.",
-   "exampleTranslation": "O futebol é mais popular do que o beisebol."
+   "term": "wing",
+   "translation": "asa",
+   "example": "The bird had a broken wing.",
+   "exampleTranslation": "O pássaro tinha uma asa partida."
   },
   {
    "id": "en-w14-a7-v8",
-   "term": "battery",
-   "translation": "bateria",
-   "example": "This is a battery.",
-   "exampleTranslation": "Isto é uma bateria."
+   "term": "calendar",
+   "translation": "calendário",
+   "example": "Do you have a calendar?",
+   "exampleTranslation": "Você tem um calendário?"
   },
   {
    "id": "en-w14-a7-v9",
-   "term": "value",
-   "translation": "valor",
-   "example": "This watch is of great value.",
-   "exampleTranslation": "Este relógio é de grande valor."
+   "term": "midnight",
+   "translation": "meia-noite",
+   "example": "I'll be back by midnight.",
+   "exampleTranslation": "Voltarei lá pela meia-noite."
   },
   {
-   "id": "en-w14-a7-v10",
-   "term": "opportunity",
-   "translation": "oportunidade",
-   "example": "It was a good opportunity.",
-   "exampleTranslation": "Era uma boa oportunidade."
+   "id": "en-w14-a7-x1",
+   "term": "repair",
+   "translation": "consertar",
+   "example": "I was looking for a man who could repair it.",
+   "exampleTranslation": "Eu estava procurando um homem que pudesse consertá-lo."
+  },
+  {
+   "id": "en-w14-a7-x2",
+   "term": "neighbour",
+   "translation": "vizinho",
+   "example": "My neighbour knows a woman who works with cars.",
+   "exampleTranslation": "Meu vizinho conhece uma mulher que trabalha com carros."
+  },
+  {
+   "id": "en-w14-a7-x3",
+   "term": "knows",
+   "translation": "sabe, conhece",
+   "example": "My neighbour knows a woman who works with cars.",
+   "exampleTranslation": "Meu vizinho conhece uma mulher que trabalha com carros."
+  },
+  {
+   "id": "en-w14-a7-x4",
+   "term": "repaired",
+   "translation": "consertado",
+   "example": "She repaired it in an hour!",
+   "exampleTranslation": "Ela o consertou em uma hora!"
   }
  ],
  "sources": [
-  "953291",
-  "273825",
-  "9256826",
-  "55722",
-  "8338625",
-  "682172",
-  "54109",
-  "11867334",
-  "58911",
-  "2258962"
+  "295969",
+  "2254453",
+  "278459",
+  "4117147",
+  "2540373",
+  "2679007",
+  "1529369",
+  "2474190",
+  "2545508"
  ]
 }

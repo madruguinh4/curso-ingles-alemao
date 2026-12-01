@@ -1,0 +1,382 @@
+{
+ "id": "en-w10-a14",
+ "weekId": "en-w10",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "belt",
+     "translation": "cinto"
+    },
+    {
+     "term": "advantage",
+     "translation": "vantagem"
+    },
+    {
+     "term": "episode",
+     "translation": "episódio"
+    },
+    {
+     "term": "oil",
+     "translation": "óleo"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "belt",
+     "translation": "cinto"
+    },
+    {
+     "term": "advantage",
+     "translation": "vantagem"
+    },
+    {
+     "term": "episode",
+     "translation": "episódio"
+    },
+    {
+     "term": "oil",
+     "translation": "óleo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "system",
+     "translation": "sistema"
+    },
+    {
+     "term": "prevent",
+     "translation": "evitar"
+    },
+    {
+     "term": "landscape",
+     "translation": "paisagem"
+    },
+    {
+     "term": "vocabulary",
+     "translation": "vocabulário"
+    },
+    {
+     "term": "separate",
+     "translation": "separado"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "system",
+     "translation": "sistema"
+    },
+    {
+     "term": "prevent",
+     "translation": "evitar"
+    },
+    {
+     "term": "landscape",
+     "translation": "paisagem"
+    },
+    {
+     "term": "vocabulary",
+     "translation": "vocabulário"
+    },
+    {
+     "term": "separate",
+     "translation": "separado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w10-a14-s1",
+   "explanation": "belt = cinto",
+   "example": {
+    "text": "His belt is black.",
+    "translation": "O cinto dele é preto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "His belt is black.",
+   "rate": 0.95,
+   "options": [
+    "O cinto dele é preto.",
+    "Que vantagens eles oferecem?",
+    "Eu não gosto deste episódio."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Que vantagens eles oferecem?” se diz “What advantage do they have?”.",
+    "“Eu não gosto deste episódio.” se diz “I don't like this episode.”."
+   ]
+  },
+  {
+   "id": "en-w10-a14-s2",
+   "explanation": "advantage = vantagem",
+   "example": {
+    "text": "What advantage do they have?",
+    "translation": "Que vantagens eles oferecem?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Que vantagens eles oferecem?”",
+   "tokens": [
+    "What",
+    "advantage",
+    "do",
+    "they",
+    "have"
+   ],
+   "answer": "What advantage do they have"
+  },
+  {
+   "id": "en-w10-a14-s3",
+   "explanation": "episode = episódio",
+   "example": {
+    "text": "I don't like this episode.",
+    "translation": "Eu não gosto deste episódio."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't like this ___. (Eu não gosto deste episódio.)",
+   "answers": [
+    "episode"
+   ]
+  },
+  {
+   "id": "en-w10-a14-s4",
+   "explanation": "oil = óleo",
+   "example": {
+    "text": "Water and oil don't mix.",
+    "translation": "A água e o óleo não se misturam."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Water and oil don't mix.",
+   "rate": 0.95,
+   "options": [
+    "A água e o óleo não se misturam.",
+    "É um sistema que funciona.",
+    "Como podemos impedir isso?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“É um sistema que funciona.” se diz “It's a system that works.”.",
+    "“Como podemos impedir isso?” se diz “How can we prevent that?”."
+   ]
+  },
+  {
+   "id": "en-w10-a14-s5",
+   "explanation": "system = sistema",
+   "example": {
+    "text": "It's a system that works.",
+    "translation": "É um sistema que funciona."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É um sistema que funciona.”",
+   "tokens": [
+    "It's",
+    "a",
+    "system",
+    "that",
+    "works"
+   ],
+   "answer": "It's a system that works"
+  },
+  {
+   "id": "en-w10-a14-s6",
+   "explanation": "prevent = evitar",
+   "example": {
+    "text": "How can we prevent that?",
+    "translation": "Como podemos impedir isso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "How can we ___ that? (Como podemos impedir isso?)",
+   "answers": [
+    "prevent"
+   ]
+  },
+  {
+   "id": "en-w10-a14-s7",
+   "explanation": "landscape = paisagem",
+   "example": {
+    "text": "I like this landscape.",
+    "translation": "Eu gosto desta paisagem."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I like this landscape.",
+   "rate": 0.95,
+   "options": [
+    "Eu quero melhorar meu vocabulário.",
+    "Eu gosto desta paisagem.",
+    "Não se pode separar o espaço do tempo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu quero melhorar meu vocabulário.” se diz “I want to build up my vocabulary.”.",
+    "",
+    "“Não se pode separar o espaço do tempo.” se diz “You can't separate time from space.”."
+   ]
+  },
+  {
+   "id": "en-w10-a14-s8",
+   "explanation": "vocabulary = vocabulário",
+   "example": {
+    "text": "I want to build up my vocabulary.",
+    "translation": "Eu quero melhorar meu vocabulário."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu quero melhorar meu vocabulário.”",
+   "tokens": [
+    "I",
+    "want",
+    "to",
+    "build",
+    "up",
+    "my",
+    "vocabulary"
+   ],
+   "answer": "I want to build up my vocabulary"
+  },
+  {
+   "id": "en-w10-a14-s9",
+   "explanation": "separate = separado",
+   "example": {
+    "text": "You can't separate time from space.",
+    "translation": "Não se pode separar o espaço do tempo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You can't ___ time from space. (Não se pode separar o espaço do tempo.)",
+   "answers": [
+    "separate"
+   ]
+  },
+  {
+   "id": "en-w10-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "His belt is black.",
+   "answers": [
+    "His belt is black."
+   ],
+   "explanation": "O cinto dele é preto.",
+   "lang": "en",
+   "example": {
+    "text": "His belt is black.",
+    "translation": "O cinto dele é preto."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w10-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "His belt is black.\nWhat advantage do they have?\nI don't like this episode.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w10-a14-v1",
+   "term": "belt",
+   "translation": "cinto",
+   "example": "His belt is black.",
+   "exampleTranslation": "O cinto dele é preto."
+  },
+  {
+   "id": "en-w10-a14-v2",
+   "term": "advantage",
+   "translation": "vantagem",
+   "example": "What advantage do they have?",
+   "exampleTranslation": "Que vantagens eles oferecem?"
+  },
+  {
+   "id": "en-w10-a14-v3",
+   "term": "episode",
+   "translation": "episódio",
+   "example": "I don't like this episode.",
+   "exampleTranslation": "Eu não gosto deste episódio."
+  },
+  {
+   "id": "en-w10-a14-v4",
+   "term": "oil",
+   "translation": "óleo",
+   "example": "Water and oil don't mix.",
+   "exampleTranslation": "A água e o óleo não se misturam."
+  },
+  {
+   "id": "en-w10-a14-v5",
+   "term": "system",
+   "translation": "sistema",
+   "example": "It's a system that works.",
+   "exampleTranslation": "É um sistema que funciona."
+  },
+  {
+   "id": "en-w10-a14-v6",
+   "term": "prevent",
+   "translation": "evitar",
+   "example": "How can we prevent that?",
+   "exampleTranslation": "Como podemos impedir isso?"
+  },
+  {
+   "id": "en-w10-a14-v7",
+   "term": "landscape",
+   "translation": "paisagem",
+   "example": "I like this landscape.",
+   "exampleTranslation": "Eu gosto desta paisagem."
+  },
+  {
+   "id": "en-w10-a14-v8",
+   "term": "vocabulary",
+   "translation": "vocabulário",
+   "example": "I want to build up my vocabulary.",
+   "exampleTranslation": "Eu quero melhorar meu vocabulário."
+  },
+  {
+   "id": "en-w10-a14-v9",
+   "term": "separate",
+   "translation": "separado",
+   "example": "You can't separate time from space.",
+   "exampleTranslation": "Não se pode separar o espaço do tempo."
+  }
+ ],
+ "sources": [
+  "11147208",
+  "3824110",
+  "3824929",
+  "3870062",
+  "5040298",
+  "5020138",
+  "5083161",
+  "257343",
+  "11214913"
+ ]
+}

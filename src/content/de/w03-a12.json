@@ -1,0 +1,378 @@
+{
+ "id": "de-w03-a12",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "versteht",
+     "translation": "(ele) entende"
+    },
+    {
+     "term": "Ring",
+     "translation": "anel"
+    },
+    {
+     "term": "fantastisch",
+     "translation": "fantástico"
+    },
+    {
+     "term": "Blumen",
+     "translation": "flores"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "versteht",
+     "translation": "(ele) entende"
+    },
+    {
+     "term": "Ring",
+     "translation": "anel"
+    },
+    {
+     "term": "fantastisch",
+     "translation": "fantástico"
+    },
+    {
+     "term": "Blumen",
+     "translation": "flores"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "eure",
+     "translation": "de vocês"
+    },
+    {
+     "term": "versucht",
+     "translation": "tentado"
+    },
+    {
+     "term": "erinnere",
+     "translation": "(me) lembro"
+    },
+    {
+     "term": "Vermisst",
+     "translation": "sente falta"
+    },
+    {
+     "term": "Nachrichten",
+     "translation": "notícias"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "eure",
+     "translation": "de vocês"
+    },
+    {
+     "term": "versucht",
+     "translation": "tentado"
+    },
+    {
+     "term": "erinnere",
+     "translation": "(me) lembro"
+    },
+    {
+     "term": "Vermisst",
+     "translation": "sente falta"
+    },
+    {
+     "term": "Nachrichten",
+     "translation": "notícias"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w03-a12-s1",
+   "explanation": "versteht = (ele) entende",
+   "example": {
+    "text": "Tom versteht das nicht.",
+    "translation": "Tom não entende isso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom versteht das nicht.",
+   "rate": 0.8,
+   "options": [
+    "Tenho um anel.",
+    "Tom não entende isso.",
+    "Você parece fantástico."
+   ],
+   "answer": 1,
+   "why": [
+    "“Tenho um anel.” se diz “Ich habe einen Ring.”.",
+    "",
+    "“Você parece fantástico.” se diz “Du siehst fantastisch aus.”."
+   ]
+  },
+  {
+   "id": "de-w03-a12-s2",
+   "explanation": "Ring = anel",
+   "example": {
+    "text": "Ich habe einen Ring.",
+    "translation": "Tenho um anel."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenho um anel.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "einen",
+    "Ring"
+   ],
+   "answer": "Ich habe einen Ring"
+  },
+  {
+   "id": "de-w03-a12-s3",
+   "explanation": "fantastisch = fantástico",
+   "example": {
+    "text": "Du siehst fantastisch aus.",
+    "translation": "Você parece fantástico."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du siehst ___ aus. (Você parece fantástico.)",
+   "answers": [
+    "fantastisch"
+   ]
+  },
+  {
+   "id": "de-w03-a12-s4",
+   "explanation": "Blumen = flores",
+   "example": {
+    "text": "Ich mag Blumen.",
+    "translation": "Eu gosto de flores."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich mag Blumen.",
+   "rate": 0.8,
+   "options": [
+    "Eu não gosto de seus amigos.",
+    "Eu gosto de flores.",
+    "Nós tentamos."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu não gosto de seus amigos.” se diz “Ich mag eure Freunde nicht.”.",
+    "",
+    "“Nós tentamos.” se diz “Wir haben es versucht.”."
+   ]
+  },
+  {
+   "id": "de-w03-a12-s5",
+   "explanation": "eure = de vocês",
+   "example": {
+    "text": "Ich mag eure Freunde nicht.",
+    "translation": "Eu não gosto de seus amigos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não gosto de seus amigos.”",
+   "tokens": [
+    "Ich",
+    "mag",
+    "eure",
+    "Freunde",
+    "nicht"
+   ],
+   "answer": "Ich mag eure Freunde nicht"
+  },
+  {
+   "id": "de-w03-a12-s6",
+   "explanation": "versucht = tentado",
+   "example": {
+    "text": "Wir haben es versucht.",
+    "translation": "Nós tentamos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir haben es ___. (Nós tentamos.)",
+   "answers": [
+    "versucht"
+   ]
+  },
+  {
+   "id": "de-w03-a12-s7",
+   "explanation": "erinnere = (me) lembro",
+   "example": {
+    "text": "Ich erinnere mich nicht!",
+    "translation": "Não me lembro!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich erinnere mich nicht!",
+   "rate": 0.8,
+   "options": [
+    "Você não sente saudade do Tom?",
+    "Tenho uma notícia muito boa.",
+    "Não me lembro!"
+   ],
+   "answer": 2,
+   "why": [
+    "“Você não sente saudade do Tom?” se diz “Vermisst du Tom nicht?”.",
+    "“Tenho uma notícia muito boa.” se diz “Ich habe sehr gute Nachrichten!”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w03-a12-s8",
+   "explanation": "Vermisst = sente falta",
+   "example": {
+    "text": "Vermisst du Tom nicht?",
+    "translation": "Você não sente saudade do Tom?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você não sente saudade do Tom?”",
+   "tokens": [
+    "Vermisst",
+    "du",
+    "Tom",
+    "nicht"
+   ],
+   "answer": "Vermisst du Tom nicht"
+  },
+  {
+   "id": "de-w03-a12-s9",
+   "explanation": "Nachrichten = notícias",
+   "example": {
+    "text": "Ich habe sehr gute Nachrichten!",
+    "translation": "Tenho uma notícia muito boa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe sehr gute ___! (Tenho uma notícia muito boa.)",
+   "answers": [
+    "Nachrichten"
+   ]
+  },
+  {
+   "id": "de-w03-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Tom versteht das nicht.",
+   "answers": [
+    "Tom versteht das nicht."
+   ],
+   "explanation": "Tom não entende isso.",
+   "lang": "de",
+   "example": {
+    "text": "Tom versteht das nicht.",
+    "translation": "Tom não entende isso."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w03-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Tom versteht das nicht.\nIch habe einen Ring.\nDu siehst fantastisch aus.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w03-a12-v1",
+   "term": "versteht",
+   "translation": "(ele) entende",
+   "example": "Tom versteht das nicht.",
+   "exampleTranslation": "Tom não entende isso."
+  },
+  {
+   "id": "de-w03-a12-v2",
+   "term": "Ring",
+   "translation": "anel",
+   "example": "Ich habe einen Ring.",
+   "exampleTranslation": "Tenho um anel."
+  },
+  {
+   "id": "de-w03-a12-v3",
+   "term": "fantastisch",
+   "translation": "fantástico",
+   "example": "Du siehst fantastisch aus.",
+   "exampleTranslation": "Você parece fantástico."
+  },
+  {
+   "id": "de-w03-a12-v4",
+   "term": "Blumen",
+   "translation": "flores",
+   "example": "Ich mag Blumen.",
+   "exampleTranslation": "Eu gosto de flores."
+  },
+  {
+   "id": "de-w03-a12-v5",
+   "term": "eure",
+   "translation": "de vocês",
+   "example": "Ich mag eure Freunde nicht.",
+   "exampleTranslation": "Eu não gosto de seus amigos."
+  },
+  {
+   "id": "de-w03-a12-v6",
+   "term": "versucht",
+   "translation": "tentado",
+   "example": "Wir haben es versucht.",
+   "exampleTranslation": "Nós tentamos."
+  },
+  {
+   "id": "de-w03-a12-v7",
+   "term": "erinnere",
+   "translation": "(me) lembro",
+   "example": "Ich erinnere mich nicht!",
+   "exampleTranslation": "Não me lembro!"
+  },
+  {
+   "id": "de-w03-a12-v8",
+   "term": "Vermisst",
+   "translation": "sente falta",
+   "example": "Vermisst du Tom nicht?",
+   "exampleTranslation": "Você não sente saudade do Tom?"
+  },
+  {
+   "id": "de-w03-a12-v9",
+   "term": "Nachrichten",
+   "translation": "notícias",
+   "example": "Ich habe sehr gute Nachrichten!",
+   "exampleTranslation": "Tenho uma notícia muito boa."
+  }
+ ],
+ "sources": [
+  "1204045",
+  "6569739",
+  "2233010",
+  "13810919",
+  "5319668",
+  "3213581",
+  "383834",
+  "1848859",
+  "2190012"
+ ]
+}

@@ -2,15 +2,15 @@
  "id": "de-w08-a8",
  "weekId": "de-w08",
  "language": "de",
- "title": "Mais palavras e conversa",
+ "title": "Mais palavras, frases reais 2",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "Damals",
-     "translation": "naquela época"
+     "term": "das Stück",
+     "translation": "pedaço"
     },
     {
      "term": "anfangen",
@@ -23,6 +23,10 @@
     {
      "term": "Foto",
      "translation": "foto"
+    },
+    {
+     "term": "geboren",
+     "translation": "nascido"
     }
    ]
   },
@@ -33,8 +37,8 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Damals",
-     "translation": "naquela época"
+     "term": "das Stück",
+     "translation": "pedaço"
     },
     {
      "term": "anfangen",
@@ -47,6 +51,10 @@
     {
      "term": "Foto",
      "translation": "foto"
+    },
+    {
+     "term": "geboren",
+     "translation": "nascido"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,20 +63,24 @@
    "type": "words",
    "items": [
     {
+     "term": "Gefühle",
+     "translation": "sentimentos"
+    },
+    {
      "term": "zweite",
      "translation": "segunda"
+    },
+    {
+     "term": "das Kleid",
+     "translation": "vestido"
     },
     {
      "term": "gespielt",
      "translation": "jogado, brincado"
     },
     {
-     "term": "Erfolg",
-     "translation": "sucesso"
-    },
-    {
-     "term": "Hause",
-     "translation": "(nach Hause) casa"
+     "term": "lange",
+     "translation": "muito tempo"
     }
    ]
   },
@@ -79,45 +91,49 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "Gefühle",
+     "translation": "sentimentos"
+    },
+    {
      "term": "zweite",
      "translation": "segunda"
+    },
+    {
+     "term": "das Kleid",
+     "translation": "vestido"
     },
     {
      "term": "gespielt",
      "translation": "jogado, brincado"
     },
     {
-     "term": "Erfolg",
-     "translation": "sucesso"
-    },
-    {
-     "term": "Hause",
-     "translation": "(nach Hause) casa"
+     "term": "lange",
+     "translation": "muito tempo"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w08-a8-s1",
-   "explanation": "Damals = naquela época",
+   "explanation": "Stück = pedaço",
    "example": {
-    "text": "Damals hatte ich keine Wahl.",
-    "translation": "Na época, eu não tive escolha."
+    "text": "Ich möchte ein Stück Kuchen.",
+    "translation": "Quero um pedaço de bolo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Damals hatte ich keine Wahl.",
+   "text": "Ich möchte ein Stück Kuchen.",
    "rate": 0.8,
    "options": [
     "Você precisa começar logo.",
-    "Na época, eu não tive escolha.",
-    "Não viu ninguém."
+    "Quero um pedaço de bolo.",
+    "Não está fácil para ninguém."
    ],
    "answer": 1,
    "why": [
     "“Você precisa começar logo.” se diz “Du musst bald anfangen.”.",
     "",
-    "“Não viu ninguém.” se diz “Er hat niemanden gesehen.”."
+    "“Não está fácil para ninguém.” se diz “Es ist für niemanden leicht.”."
    ]
   },
   {
@@ -142,12 +158,12 @@
    "id": "de-w08-a8-s3",
    "explanation": "niemanden = ninguém (depois do verbo)",
    "example": {
-    "text": "Er hat niemanden gesehen.",
-    "translation": "Não viu ninguém."
+    "text": "Es ist für niemanden leicht.",
+    "translation": "Não está fácil para ninguém."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Er hat ___ gesehen. (Não viu ninguém.)",
+   "prompt": "Es ist für ___ leicht. (Não está fácil para ninguém.)",
    "answers": [
     "niemanden"
    ]
@@ -164,40 +180,93 @@
    "text": "Willst du mein Foto?",
    "rate": 0.8,
    "options": [
-    "Não quero ser a sua segunda opção.",
+    "Eu nasci no inverno.",
     "Você quer minha foto?",
-    "Nós jogamos futebol ontem."
+    "Eu ainda sinto coisas por ela."
    ],
    "answer": 1,
    "why": [
-    "“Não quero ser a sua segunda opção.” se diz “Ich will nicht eure zweite Wahl sein.”.",
+    "“Eu nasci no inverno.” se diz “Ich bin im Winter geboren.”.",
     "",
-    "“Nós jogamos futebol ontem.” se diz “Wir haben gestern Fußball gespielt.”."
+    "“Eu ainda sinto coisas por ela.” se diz “Ich habe noch Gefühle für sie.”."
    ]
   },
   {
    "id": "de-w08-a8-s5",
+   "explanation": "geboren = nascido",
+   "example": {
+    "text": "Ich bin im Winter geboren.",
+    "translation": "Eu nasci no inverno."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu nasci no inverno.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "im",
+    "Winter",
+    "geboren"
+   ],
+   "answer": "Ich bin im Winter geboren"
+  },
+  {
+   "id": "de-w08-a8-s6",
+   "explanation": "Gefühle = sentimentos",
+   "example": {
+    "text": "Ich habe noch Gefühle für sie.",
+    "translation": "Eu ainda sinto coisas por ela."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe noch ___ für sie. (Eu ainda sinto coisas por ela.)",
+   "answers": [
+    "Gefühle"
+   ]
+  },
+  {
+   "id": "de-w08-a8-s7",
    "explanation": "zweite = segunda",
    "example": {
     "text": "Ich will nicht eure zweite Wahl sein.",
     "translation": "Não quero ser a sua segunda opção."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Não quero ser a sua segunda opção.”",
-   "tokens": [
-    "Ich",
-    "will",
-    "nicht",
-    "eure",
-    "zweite",
-    "Wahl",
-    "sein"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich will nicht eure zweite Wahl sein.",
+   "rate": 0.8,
+   "options": [
+    "O vestido é bonito.",
+    "Nós jogamos futebol ontem.",
+    "Não quero ser a sua segunda opção."
    ],
-   "answer": "Ich will nicht eure zweite Wahl sein"
+   "answer": 2,
+   "why": [
+    "“O vestido é bonito.” se diz “Das Kleid ist schön.”.",
+    "“Nós jogamos futebol ontem.” se diz “Wir haben gestern Fußball gespielt.”.",
+    ""
+   ]
   },
   {
-   "id": "de-w08-a8-s6",
+   "id": "de-w08-a8-s8",
+   "explanation": "Kleid = vestido",
+   "example": {
+    "text": "Das Kleid ist schön.",
+    "translation": "O vestido é bonito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O vestido é bonito.”",
+   "tokens": [
+    "Das",
+    "Kleid",
+    "ist",
+    "schön"
+   ],
+   "answer": "Das Kleid ist schön"
+  },
+  {
+   "id": "de-w08-a8-s9",
    "explanation": "gespielt = jogado, brincado",
    "example": {
     "text": "Wir haben gestern Fußball gespielt.",
@@ -211,86 +280,62 @@
    ]
   },
   {
-   "id": "de-w08-a8-s7",
-   "explanation": "Erfolg = sucesso",
-   "example": {
-    "text": "Er hatte Erfolg.",
-    "translation": "Ele teve sucesso."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Er hatte Erfolg.",
-   "rate": 0.8,
-   "options": [
-    "Na época, eu não tive escolha.",
-    "Você precisa começar logo.",
-    "Ele teve sucesso."
-   ],
-   "answer": 2,
-   "why": [
-    "“Na época, eu não tive escolha.” se diz “Damals hatte ich keine Wahl.”.",
-    "“Você precisa começar logo.” se diz “Du musst bald anfangen.”.",
-    ""
-   ]
-  },
-  {
    "id": "de-w08-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Damals hatte ich keine Wahl.",
+   "text": "Ich möchte ein Stück Kuchen.",
    "answers": [
-    "Damals hatte ich keine Wahl."
+    "Ich möchte ein Stück Kuchen."
    ],
-   "explanation": "Na época, eu não tive escolha.",
+   "explanation": "Quero um pedaço de bolo.",
    "lang": "de",
    "example": {
-    "text": "Damals hatte ich keine Wahl.",
-    "translation": "Na época, eu não tive escolha."
+    "text": "Ich möchte ein Stück Kuchen.",
+    "translation": "Quero um pedaço de bolo."
    }
   },
   {
-   "id": "de-w08-a8-chat",
-   "type": "chat",
-   "skill": "reading",
-   "explanation": "Responda ao que a pessoa disse.",
-   "speaker": "Tom",
-   "line": {
-    "text": "Was hast du gestern gemacht?",
-    "translation": "O que você fez ontem?"
-   },
-   "options": [
+   "type": "reading",
+   "title": "Am Sonntag",
+   "sentences": [
     {
-     "text": "Ich bin ans Meer gefahren.",
-     "translation": "Eu fui ao mar.",
-     "ok": true,
-     "reply": {
-      "text": "Toll! War es kalt?",
-      "translation": "Que legal! Estava frio?"
-     }
+     "text": "Am Sonntag waren wir auf einer Party.",
+     "translation": "No domingo estávamos em uma festa."
     },
     {
-     "text": "Ich war zu Hause. Ich war müde.",
-     "translation": "Eu estava em casa. Estava cansado.",
-     "ok": true,
-     "reply": {
-      "text": "Ich auch. Ich habe einen Film gesehen.",
-      "translation": "Eu também. Vi um filme."
-     }
+     "text": "Die Musik war toll und ich habe viel gegessen.",
+     "translation": "A música estava ótima e eu comi muito."
     },
     {
-     "text": "Morgen fahre ich nach Berlin.",
-     "translation": "Amanhã vou para Berlim.",
-     "ok": false,
-     "reply": {
-      "text": "Und gestern?",
-      "translation": "E ontem?"
-     },
-     "why": "Ele perguntou sobre ontem (gestern); essa frase fala de amanhã."
+     "text": "Meine Schwester hatte keine Zeit.",
+     "translation": "Minha irmã não tinha tempo."
+    },
+    {
+     "text": "Morgen will ich lange schlafen.",
+     "translation": "Amanhã quero dormir bastante."
     }
+   ]
+  },
+  {
+   "id": "de-w08-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quem não tinha tempo?",
+   "options": [
+    "Ninguém",
+    "A pessoa que conta",
+    "A irmã"
+   ],
+   "answer": 2,
+   "explanation": "A irmã.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
    ],
    "example": {
-    "text": "Ich bin ans Meer gefahren.",
-    "translation": "Eu fui ao mar."
+    "text": "Meine Schwester hatte keine Zeit.",
+    "translation": "Minha irmã não tinha tempo."
    }
   }
  ],
@@ -299,7 +344,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Damals hatte ich keine Wahl.\nDu musst bald anfangen.\nEr hat niemanden gesehen.",
+  "model": "Ich möchte ein Stück Kuchen.\nDu musst bald anfangen.\nEs ist für niemanden leicht.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -309,10 +354,10 @@
  "vocabulary": [
   {
    "id": "de-w08-a8-v1",
-   "term": "Damals",
-   "translation": "naquela época",
-   "example": "Damals hatte ich keine Wahl.",
-   "exampleTranslation": "Na época, eu não tive escolha."
+   "term": "das Stück",
+   "translation": "pedaço",
+   "example": "Ich möchte ein Stück Kuchen.",
+   "exampleTranslation": "Quero um pedaço de bolo."
   },
   {
    "id": "de-w08-a8-v2",
@@ -325,8 +370,8 @@
    "id": "de-w08-a8-v3",
    "term": "niemanden",
    "translation": "ninguém (depois do verbo)",
-   "example": "Er hat niemanden gesehen.",
-   "exampleTranslation": "Não viu ninguém."
+   "example": "Es ist für niemanden leicht.",
+   "exampleTranslation": "Não está fácil para ninguém."
   },
   {
    "id": "de-w08-a8-v4",
@@ -337,40 +382,54 @@
   },
   {
    "id": "de-w08-a8-v5",
+   "term": "geboren",
+   "translation": "nascido",
+   "example": "Ich bin im Winter geboren.",
+   "exampleTranslation": "Eu nasci no inverno."
+  },
+  {
+   "id": "de-w08-a8-v6",
+   "term": "Gefühle",
+   "translation": "sentimentos",
+   "example": "Ich habe noch Gefühle für sie.",
+   "exampleTranslation": "Eu ainda sinto coisas por ela."
+  },
+  {
+   "id": "de-w08-a8-v7",
    "term": "zweite",
    "translation": "segunda",
    "example": "Ich will nicht eure zweite Wahl sein.",
    "exampleTranslation": "Não quero ser a sua segunda opção."
   },
   {
-   "id": "de-w08-a8-v6",
+   "id": "de-w08-a8-v8",
+   "term": "das Kleid",
+   "translation": "vestido",
+   "example": "Das Kleid ist schön.",
+   "exampleTranslation": "O vestido é bonito."
+  },
+  {
+   "id": "de-w08-a8-v9",
    "term": "gespielt",
    "translation": "jogado, brincado",
    "example": "Wir haben gestern Fußball gespielt.",
    "exampleTranslation": "Nós jogamos futebol ontem."
   },
   {
-   "id": "de-w08-a8-v7",
-   "term": "Erfolg",
-   "translation": "sucesso",
-   "example": "Er hatte Erfolg.",
-   "exampleTranslation": "Ele teve sucesso."
-  },
-  {
    "id": "de-w08-a8-x1",
-   "term": "Hause",
-   "translation": "(nach Hause) casa",
-   "example": "Ich war zu Hause. Ich war müde.",
-   "exampleTranslation": "Eu estava em casa. Estava cansado."
+   "term": "lange",
+   "translation": "muito tempo",
+   "example": "Morgen will ich lange schlafen.",
+   "exampleTranslation": "Amanhã quero dormir bastante."
   }
  ],
  "sources": [
-  "5103407",
   "678869",
-  "359068",
+  "5388467",
   "9960395",
+  "682971",
+  "9976544",
   "13479407",
-  "424699",
-  "401087"
+  "424699"
  ]
 }

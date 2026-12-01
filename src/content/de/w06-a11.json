@@ -1,0 +1,373 @@
+{
+ "id": "de-w06-a11",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Blume",
+     "translation": "flor"
+    },
+    {
+     "term": "das Sofa",
+     "translation": "sofá"
+    },
+    {
+     "term": "die Erkältung",
+     "translation": "resfriado"
+    },
+    {
+     "term": "die Pause",
+     "translation": "pausa"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Blume",
+     "translation": "flor"
+    },
+    {
+     "term": "das Sofa",
+     "translation": "sofá"
+    },
+    {
+     "term": "die Erkältung",
+     "translation": "resfriado"
+    },
+    {
+     "term": "die Pause",
+     "translation": "pausa"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Versicherung",
+     "translation": "seguro"
+    },
+    {
+     "term": "die Gabel",
+     "translation": "garfo"
+    },
+    {
+     "term": "die Zwiebel",
+     "translation": "cebola"
+    },
+    {
+     "term": "die Banane",
+     "translation": "banana"
+    },
+    {
+     "term": "die Orange",
+     "translation": "laranja"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Versicherung",
+     "translation": "seguro"
+    },
+    {
+     "term": "die Gabel",
+     "translation": "garfo"
+    },
+    {
+     "term": "die Zwiebel",
+     "translation": "cebola"
+    },
+    {
+     "term": "die Banane",
+     "translation": "banana"
+    },
+    {
+     "term": "die Orange",
+     "translation": "laranja"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w06-a11-s1",
+   "explanation": "Blume = flor",
+   "example": {
+    "text": "Ist das eine Blume?",
+    "translation": "Isto é uma flor?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ist das eine Blume?",
+   "rate": 0.8,
+   "options": [
+    "Isto é uma flor?",
+    "O gato dorme no sofá.",
+    "Estou com um resfriado."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O gato dorme no sofá.” se diz “Die Katze schläft auf dem Sofa.”.",
+    "“Estou com um resfriado.” se diz “Ich habe eine Erkältung.”."
+   ]
+  },
+  {
+   "id": "de-w06-a11-s2",
+   "explanation": "Sofa = sofá",
+   "example": {
+    "text": "Die Katze schläft auf dem Sofa.",
+    "translation": "O gato dorme no sofá."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O gato dorme no sofá.”",
+   "tokens": [
+    "Die",
+    "Katze",
+    "schläft",
+    "auf",
+    "dem",
+    "Sofa"
+   ],
+   "answer": "Die Katze schläft auf dem Sofa"
+  },
+  {
+   "id": "de-w06-a11-s3",
+   "explanation": "Erkältung = resfriado",
+   "example": {
+    "text": "Ich habe eine Erkältung.",
+    "translation": "Estou com um resfriado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe eine ___. (Estou com um resfriado.)",
+   "answers": [
+    "Erkältung"
+   ]
+  },
+  {
+   "id": "de-w06-a11-s4",
+   "explanation": "Pause = pausa",
+   "example": {
+    "text": "Wir machen jetzt eine Pause.",
+    "translation": "Agora vamos fazer uma pausa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir machen jetzt eine Pause.",
+   "rate": 0.8,
+   "options": [
+    "Agora vamos fazer uma pausa.",
+    "O seguro paga isso.",
+    "Preciso de um garfo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O seguro paga isso.” se diz “Die Versicherung bezahlt das.”.",
+    "“Preciso de um garfo.” se diz “Ich brauche eine Gabel.”."
+   ]
+  },
+  {
+   "id": "de-w06-a11-s5",
+   "explanation": "Versicherung = seguro",
+   "example": {
+    "text": "Die Versicherung bezahlt das.",
+    "translation": "O seguro paga isso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O seguro paga isso.”",
+   "tokens": [
+    "Die",
+    "Versicherung",
+    "bezahlt",
+    "das"
+   ],
+   "answer": "Die Versicherung bezahlt das"
+  },
+  {
+   "id": "de-w06-a11-s6",
+   "explanation": "Gabel = garfo",
+   "example": {
+    "text": "Ich brauche eine Gabel.",
+    "translation": "Preciso de um garfo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich brauche eine ___. (Preciso de um garfo.)",
+   "answers": [
+    "Gabel"
+   ]
+  },
+  {
+   "id": "de-w06-a11-s7",
+   "explanation": "Zwiebel = cebola",
+   "example": {
+    "text": "Wir brauchen noch eine Zwiebel.",
+    "translation": "Ainda precisamos de uma cebola."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir brauchen noch eine Zwiebel.",
+   "rate": 0.8,
+   "options": [
+    "Como uma banana todo dia.",
+    "Ainda precisamos de uma cebola.",
+    "A laranja está doce."
+   ],
+   "answer": 1,
+   "why": [
+    "“Como uma banana todo dia.” se diz “Ich esse jeden Tag eine Banane.”.",
+    "",
+    "“A laranja está doce.” se diz “Die Orange ist süß.”."
+   ]
+  },
+  {
+   "id": "de-w06-a11-s8",
+   "explanation": "Banane = banana",
+   "example": {
+    "text": "Ich esse jeden Tag eine Banane.",
+    "translation": "Como uma banana todo dia."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Como uma banana todo dia.”",
+   "tokens": [
+    "Ich",
+    "esse",
+    "jeden",
+    "Tag",
+    "eine",
+    "Banane"
+   ],
+   "answer": "Ich esse jeden Tag eine Banane"
+  },
+  {
+   "id": "de-w06-a11-s9",
+   "explanation": "Orange = laranja",
+   "example": {
+    "text": "Die Orange ist süß.",
+    "translation": "A laranja está doce."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist süß. (A laranja está doce.)",
+   "answers": [
+    "Orange"
+   ]
+  },
+  {
+   "id": "de-w06-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ist das eine Blume?",
+   "answers": [
+    "Ist das eine Blume?"
+   ],
+   "explanation": "Isto é uma flor?",
+   "lang": "de",
+   "example": {
+    "text": "Ist das eine Blume?",
+    "translation": "Isto é uma flor?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w06-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ist das eine Blume?\nDie Katze schläft auf dem Sofa.\nIch habe eine Erkältung.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w06-a11-v1",
+   "term": "Blume",
+   "translation": "flor",
+   "example": "Ist das eine Blume?",
+   "exampleTranslation": "Isto é uma flor?"
+  },
+  {
+   "id": "de-w06-a11-v2",
+   "term": "das Sofa",
+   "translation": "sofá",
+   "example": "Die Katze schläft auf dem Sofa.",
+   "exampleTranslation": "O gato dorme no sofá."
+  },
+  {
+   "id": "de-w06-a11-v3",
+   "term": "die Erkältung",
+   "translation": "resfriado",
+   "example": "Ich habe eine Erkältung.",
+   "exampleTranslation": "Estou com um resfriado."
+  },
+  {
+   "id": "de-w06-a11-v4",
+   "term": "die Pause",
+   "translation": "pausa",
+   "example": "Wir machen jetzt eine Pause.",
+   "exampleTranslation": "Agora vamos fazer uma pausa."
+  },
+  {
+   "id": "de-w06-a11-v5",
+   "term": "die Versicherung",
+   "translation": "seguro",
+   "example": "Die Versicherung bezahlt das.",
+   "exampleTranslation": "O seguro paga isso."
+  },
+  {
+   "id": "de-w06-a11-v6",
+   "term": "die Gabel",
+   "translation": "garfo",
+   "example": "Ich brauche eine Gabel.",
+   "exampleTranslation": "Preciso de um garfo."
+  },
+  {
+   "id": "de-w06-a11-v7",
+   "term": "die Zwiebel",
+   "translation": "cebola",
+   "example": "Wir brauchen noch eine Zwiebel.",
+   "exampleTranslation": "Ainda precisamos de uma cebola."
+  },
+  {
+   "id": "de-w06-a11-v8",
+   "term": "die Banane",
+   "translation": "banana",
+   "example": "Ich esse jeden Tag eine Banane.",
+   "exampleTranslation": "Como uma banana todo dia."
+  },
+  {
+   "id": "de-w06-a11-v9",
+   "term": "die Orange",
+   "translation": "laranja",
+   "example": "Die Orange ist süß.",
+   "exampleTranslation": "A laranja está doce."
+  }
+ ],
+ "sources": [
+  "1187308"
+ ]
+}

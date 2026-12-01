@@ -2,31 +2,27 @@
  "id": "en-w08-a10",
  "weekId": "en-w08",
  "language": "en",
- "title": "Mais palavras, frases reais 4",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "goal",
-     "translation": "meta, gol"
+     "term": "permission",
+     "translation": "permissão"
     },
     {
-     "term": "wall",
-     "translation": "parede"
+     "term": "dangerous",
+     "translation": "perigoso"
     },
     {
-     "term": "body",
-     "translation": "corpo"
+     "term": "mention",
+     "translation": "mencionar"
     },
     {
-     "term": "personal",
-     "translation": "pessoal"
-    },
-    {
-     "term": "neck",
-     "translation": "pescoço"
+     "term": "appointment",
+     "translation": "hora marcada"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "goal",
-     "translation": "meta, gol"
+     "term": "permission",
+     "translation": "permissão"
     },
     {
-     "term": "wall",
-     "translation": "parede"
+     "term": "dangerous",
+     "translation": "perigoso"
     },
     {
-     "term": "body",
-     "translation": "corpo"
+     "term": "mention",
+     "translation": "mencionar"
     },
     {
-     "term": "personal",
-     "translation": "pessoal"
-    },
-    {
-     "term": "neck",
-     "translation": "pescoço"
+     "term": "appointment",
+     "translation": "hora marcada"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "successful",
-     "translation": "bem-sucedido"
+     "term": "pleased",
+     "translation": "satisfeito"
     },
     {
-     "term": "pet",
-     "translation": "animal de estimação"
+     "term": "quality",
+     "translation": "qualidade"
     },
     {
-     "term": "ugly",
-     "translation": "feio"
+     "term": "heat",
+     "translation": "calor"
     },
     {
-     "term": "Wednesday",
-     "translation": "quarta-feira"
+     "term": "reply",
+     "translation": "responder"
     },
     {
-     "term": "awake",
-     "translation": "acordado"
+     "term": "elevator",
+     "translation": "elevador"
     }
    ]
   },
@@ -91,232 +83,253 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "successful",
-     "translation": "bem-sucedido"
+     "term": "pleased",
+     "translation": "satisfeito"
     },
     {
-     "term": "pet",
-     "translation": "animal de estimação"
+     "term": "quality",
+     "translation": "qualidade"
     },
     {
-     "term": "ugly",
-     "translation": "feio"
+     "term": "heat",
+     "translation": "calor"
     },
     {
-     "term": "Wednesday",
-     "translation": "quarta-feira"
+     "term": "reply",
+     "translation": "responder"
     },
     {
-     "term": "awake",
-     "translation": "acordado"
+     "term": "elevator",
+     "translation": "elevador"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w08-a10-s1",
-   "explanation": "goal = meta, gol",
+   "explanation": "permission = permissão",
    "example": {
-    "text": "Is that your goal?",
-    "translation": "É este seu objetivo?"
+    "text": "I don't need your permission.",
+    "translation": "Eu não preciso da sua permissão."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Is that your goal?",
+   "text": "I don't need your permission.",
    "rate": 0.8,
    "options": [
-    "Essa parede está fria.",
-    "É este seu objetivo?",
-    "Ela tem um ótimo corpo."
+    "E perigoso nadar aqui.",
+    "Eu não preciso da sua permissão.",
+    "Ele não mencionou isso."
    ],
    "answer": 1,
    "why": [
-    "“Essa parede está fria.” se diz “That wall is cold.”.",
+    "“E perigoso nadar aqui.” se diz “It's dangerous to swim here.”.",
     "",
-    "“Ela tem um ótimo corpo.” se diz “She has a great body.”."
+    "“Ele não mencionou isso.” se diz “He did not mention it.”."
    ]
   },
   {
    "id": "en-w08-a10-s2",
-   "explanation": "wall = parede",
+   "explanation": "dangerous = perigoso",
    "example": {
-    "text": "That wall is cold.",
-    "translation": "Essa parede está fria."
+    "text": "It's dangerous to swim here.",
+    "translation": "E perigoso nadar aqui."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Essa parede está fria.”",
+   "prompt": "Monte: “E perigoso nadar aqui.”",
    "tokens": [
-    "That",
-    "wall",
-    "is",
-    "cold"
+    "It's",
+    "dangerous",
+    "to",
+    "swim",
+    "here"
    ],
-   "answer": "That wall is cold"
+   "answer": "It's dangerous to swim here"
   },
   {
    "id": "en-w08-a10-s3",
-   "explanation": "body = corpo",
+   "explanation": "mention = mencionar",
    "example": {
-    "text": "She has a great body.",
-    "translation": "Ela tem um ótimo corpo."
+    "text": "He did not mention it.",
+    "translation": "Ele não mencionou isso."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "She has a great ___. (Ela tem um ótimo corpo.)",
+   "prompt": "He did not ___ it. (Ele não mencionou isso.)",
    "answers": [
-    "body"
+    "mention"
    ]
   },
   {
    "id": "en-w08-a10-s4",
-   "explanation": "personal = pessoal",
+   "explanation": "appointment = hora marcada",
    "example": {
-    "text": "We know little of his personal history.",
-    "translation": "Sabemos pouco sobre sua história pessoal."
+    "text": "Do you have an appointment?",
+    "translation": "Você tem compromisso?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "We know little of his personal history.",
+   "text": "Do you have an appointment?",
    "rate": 0.8,
    "options": [
-    "O meu pescoço dói um pouco.",
-    "Nós conseguimos.",
-    "Sabemos pouco sobre sua história pessoal."
+    "Estou encantado em conhecê-la.",
+    "Gostou da qualidade?",
+    "Você tem compromisso?"
    ],
    "answer": 2,
    "why": [
-    "“O meu pescoço dói um pouco.” se diz “My neck does hurt a little.”.",
-    "“Nós conseguimos.” se diz “We were successful!”.",
+    "“Estou encantado em conhecê-la.” se diz “I'm pleased to meet you.”.",
+    "“Gostou da qualidade?” se diz “Did you like the quality?”.",
     ""
    ]
   },
   {
    "id": "en-w08-a10-s5",
-   "explanation": "neck = pescoço",
+   "explanation": "pleased = satisfeito",
    "example": {
-    "text": "My neck does hurt a little.",
-    "translation": "O meu pescoço dói um pouco."
+    "text": "I'm pleased to meet you.",
+    "translation": "Estou encantado em conhecê-la."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O meu pescoço dói um pouco.”",
+   "prompt": "Monte: “Estou encantado em conhecê-la.”",
    "tokens": [
-    "My",
-    "neck",
-    "does",
-    "hurt",
-    "a",
-    "little"
+    "I'm",
+    "pleased",
+    "to",
+    "meet",
+    "you"
    ],
-   "answer": "My neck does hurt a little"
+   "answer": "I'm pleased to meet you"
   },
   {
    "id": "en-w08-a10-s6",
-   "explanation": "successful = bem-sucedido",
+   "explanation": "quality = qualidade",
    "example": {
-    "text": "We were successful!",
-    "translation": "Nós conseguimos."
+    "text": "Did you like the quality?",
+    "translation": "Gostou da qualidade?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "We were ___! (Nós conseguimos.)",
+   "prompt": "Did you like the ___? (Gostou da qualidade?)",
    "answers": [
-    "successful"
+    "quality"
    ]
   },
   {
    "id": "en-w08-a10-s7",
-   "explanation": "pet = animal de estimação",
+   "explanation": "heat = calor",
    "example": {
-    "text": "Do you have a pet?",
-    "translation": "Você tem um bicho de estimação?"
+    "text": "I can't stand this heat.",
+    "translation": "Eu não suporto este calor."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Do you have a pet?",
+   "text": "I can't stand this heat.",
    "rate": 0.8,
    "options": [
-    "O meu cabelo é muito feio.",
-    "Você está livre na quarta-feira?",
-    "Você tem um bicho de estimação?"
+    "Como você respondeu?",
+    "Podemos pegar o elevador.",
+    "Eu não suporto este calor."
    ],
    "answer": 2,
    "why": [
-    "“O meu cabelo é muito feio.” se diz “My hair is very ugly.”.",
-    "“Você está livre na quarta-feira?” se diz “Are you free on Wednesday?”.",
+    "“Como você respondeu?” se diz “How did you reply?”.",
+    "“Podemos pegar o elevador.” se diz “We can take the elevator.”.",
     ""
    ]
   },
   {
    "id": "en-w08-a10-s8",
-   "explanation": "ugly = feio",
+   "explanation": "reply = responder",
    "example": {
-    "text": "My hair is very ugly.",
-    "translation": "O meu cabelo é muito feio."
+    "text": "How did you reply?",
+    "translation": "Como você respondeu?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O meu cabelo é muito feio.”",
+   "prompt": "Monte: “Como você respondeu?”",
    "tokens": [
-    "My",
-    "hair",
-    "is",
-    "very",
-    "ugly"
+    "How",
+    "did",
+    "you",
+    "reply"
    ],
-   "answer": "My hair is very ugly"
+   "answer": "How did you reply"
   },
   {
    "id": "en-w08-a10-s9",
-   "explanation": "Wednesday = quarta-feira",
+   "explanation": "elevator = elevador",
    "example": {
-    "text": "Are you free on Wednesday?",
-    "translation": "Você está livre na quarta-feira?"
+    "text": "We can take the elevator.",
+    "translation": "Podemos pegar o elevador."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Are you free on ___? (Você está livre na quarta-feira?)",
+   "prompt": "We can take the ___. (Podemos pegar o elevador.)",
    "answers": [
-    "Wednesday"
-   ]
-  },
-  {
-   "id": "en-w08-a10-s10",
-   "explanation": "awake = acordado",
-   "example": {
-    "text": "I didn't know you were awake.",
-    "translation": "Eu não sabia que você estava acordado."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I didn't know you were awake.",
-   "rate": 0.8,
-   "options": [
-    "Eu não sabia que você estava acordado.",
-    "É este seu objetivo?",
-    "Essa parede está fria."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“É este seu objetivo?” se diz “Is that your goal?”.",
-    "“Essa parede está fria.” se diz “That wall is cold.”."
+    "elevator"
    ]
   },
   {
    "id": "en-w08-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Is that your goal?",
+   "text": "I don't need your permission.",
    "answers": [
-    "Is that your goal?"
+    "I don't need your permission."
    ],
-   "explanation": "É este seu objetivo?",
+   "explanation": "Eu não preciso da sua permissão.",
    "lang": "en",
    "example": {
-    "text": "Is that your goal?",
-    "translation": "É este seu objetivo?"
+    "text": "I don't need your permission.",
+    "translation": "Eu não preciso da sua permissão."
+   }
+  },
+  {
+   "id": "en-w08-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "What did you do yesterday?",
+    "translation": "O que você fez ontem?"
+   },
+   "options": [
+    {
+     "text": "I went to the beach.",
+     "translation": "Eu fui à praia.",
+     "ok": true,
+     "reply": {
+      "text": "Great! Was it cold?",
+      "translation": "Que ótimo! Estava frio?"
+     }
+    },
+    {
+     "text": "I was at home. I was tired.",
+     "translation": "Eu estava em casa. Estava cansado.",
+     "ok": true,
+     "reply": {
+      "text": "Me too. I watched a film.",
+      "translation": "Eu também. Vi um filme."
+     }
+    },
+    {
+     "text": "I'm going to travel tomorrow.",
+     "translation": "Vou viajar amanhã.",
+     "ok": false,
+     "reply": {
+      "text": "And yesterday?",
+      "translation": "E ontem?"
+     },
+     "why": "Ele perguntou sobre ontem (yesterday); essa frase fala de amanhã."
+    }
+   ],
+   "example": {
+    "text": "I went to the beach.",
+    "translation": "Eu fui à praia."
    }
   }
  ],
@@ -325,7 +338,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Is that your goal?\nThat wall is cold.\nShe has a great body.",
+  "model": "I don't need your permission.\nIt's dangerous to swim here.\nHe did not mention it.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +348,77 @@
  "vocabulary": [
   {
    "id": "en-w08-a10-v1",
-   "term": "goal",
-   "translation": "meta, gol",
-   "example": "Is that your goal?",
-   "exampleTranslation": "É este seu objetivo?"
+   "term": "permission",
+   "translation": "permissão",
+   "example": "I don't need your permission.",
+   "exampleTranslation": "Eu não preciso da sua permissão."
   },
   {
    "id": "en-w08-a10-v2",
-   "term": "wall",
-   "translation": "parede",
-   "example": "That wall is cold.",
-   "exampleTranslation": "Essa parede está fria."
+   "term": "dangerous",
+   "translation": "perigoso",
+   "example": "It's dangerous to swim here.",
+   "exampleTranslation": "E perigoso nadar aqui."
   },
   {
    "id": "en-w08-a10-v3",
-   "term": "body",
-   "translation": "corpo",
-   "example": "She has a great body.",
-   "exampleTranslation": "Ela tem um ótimo corpo."
+   "term": "mention",
+   "translation": "mencionar",
+   "example": "He did not mention it.",
+   "exampleTranslation": "Ele não mencionou isso."
   },
   {
    "id": "en-w08-a10-v4",
-   "term": "personal",
-   "translation": "pessoal",
-   "example": "We know little of his personal history.",
-   "exampleTranslation": "Sabemos pouco sobre sua história pessoal."
+   "term": "appointment",
+   "translation": "hora marcada",
+   "example": "Do you have an appointment?",
+   "exampleTranslation": "Você tem compromisso?"
   },
   {
    "id": "en-w08-a10-v5",
-   "term": "neck",
-   "translation": "pescoço",
-   "example": "My neck does hurt a little.",
-   "exampleTranslation": "O meu pescoço dói um pouco."
+   "term": "pleased",
+   "translation": "satisfeito",
+   "example": "I'm pleased to meet you.",
+   "exampleTranslation": "Estou encantado em conhecê-la."
   },
   {
    "id": "en-w08-a10-v6",
-   "term": "successful",
-   "translation": "bem-sucedido",
-   "example": "We were successful!",
-   "exampleTranslation": "Nós conseguimos."
+   "term": "quality",
+   "translation": "qualidade",
+   "example": "Did you like the quality?",
+   "exampleTranslation": "Gostou da qualidade?"
   },
   {
    "id": "en-w08-a10-v7",
-   "term": "pet",
-   "translation": "animal de estimação",
-   "example": "Do you have a pet?",
-   "exampleTranslation": "Você tem um bicho de estimação?"
+   "term": "heat",
+   "translation": "calor",
+   "example": "I can't stand this heat.",
+   "exampleTranslation": "Eu não suporto este calor."
   },
   {
    "id": "en-w08-a10-v8",
-   "term": "ugly",
-   "translation": "feio",
-   "example": "My hair is very ugly.",
-   "exampleTranslation": "O meu cabelo é muito feio."
+   "term": "reply",
+   "translation": "responder",
+   "example": "How did you reply?",
+   "exampleTranslation": "Como você respondeu?"
   },
   {
    "id": "en-w08-a10-v9",
-   "term": "Wednesday",
-   "translation": "quarta-feira",
-   "example": "Are you free on Wednesday?",
-   "exampleTranslation": "Você está livre na quarta-feira?"
-  },
-  {
-   "id": "en-w08-a10-v10",
-   "term": "awake",
-   "translation": "acordado",
-   "example": "I didn't know you were awake.",
-   "exampleTranslation": "Eu não sabia que você estava acordado."
+   "term": "elevator",
+   "translation": "elevador",
+   "example": "We can take the elevator.",
+   "exampleTranslation": "Podemos pegar o elevador."
   }
  ],
  "sources": [
-  "2897082",
-  "1622694",
-  "2342352",
-  "287764",
-  "3831730",
-  "2826692",
-  "953189",
-  "3341599",
-  "1600538",
-  "3651434"
+  "1625171",
+  "2509443",
+  "290481",
+  "324736",
+  "63898",
+  "10841449",
+  "433760",
+  "416890",
+  "3313086"
  ]
 }

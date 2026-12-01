@@ -1,0 +1,381 @@
+{
+ "id": "en-w13-a14",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "dolphin",
+     "translation": "golfinho"
+    },
+    {
+     "term": "turtle",
+     "translation": "tartaruga"
+    },
+    {
+     "term": "frog",
+     "translation": "sapo"
+    },
+    {
+     "term": "eagle",
+     "translation": "águia"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dolphin",
+     "translation": "golfinho"
+    },
+    {
+     "term": "turtle",
+     "translation": "tartaruga"
+    },
+    {
+     "term": "frog",
+     "translation": "sapo"
+    },
+    {
+     "term": "eagle",
+     "translation": "águia"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "owl",
+     "translation": "coruja"
+    },
+    {
+     "term": "tail",
+     "translation": "rabo"
+    },
+    {
+     "term": "fur",
+     "translation": "pelo"
+    },
+    {
+     "term": "cage",
+     "translation": "gaiola"
+    },
+    {
+     "term": "November",
+     "translation": "novembro"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "owl",
+     "translation": "coruja"
+    },
+    {
+     "term": "tail",
+     "translation": "rabo"
+    },
+    {
+     "term": "fur",
+     "translation": "pelo"
+    },
+    {
+     "term": "cage",
+     "translation": "gaiola"
+    },
+    {
+     "term": "November",
+     "translation": "novembro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w13-a14-s1",
+   "explanation": "dolphin = golfinho",
+   "example": {
+    "text": "The dolphin is a beautiful animal.",
+    "translation": "O golfinho é um animal lindo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "The dolphin is a beautiful animal.",
+   "rate": 0.95,
+   "options": [
+    "O golfinho é um animal lindo.",
+    "A gente comeu sopa de tartaruga.",
+    "Eu não tenho uma rã."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A gente comeu sopa de tartaruga.” se diz “We ate some turtle soup.”.",
+    "“Eu não tenho uma rã.” se diz “I don't have a frog.”."
+   ]
+  },
+  {
+   "id": "en-w13-a14-s2",
+   "explanation": "turtle = tartaruga",
+   "example": {
+    "text": "We ate some turtle soup.",
+    "translation": "A gente comeu sopa de tartaruga."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A gente comeu sopa de tartaruga.”",
+   "tokens": [
+    "We",
+    "ate",
+    "some",
+    "turtle",
+    "soup"
+   ],
+   "answer": "We ate some turtle soup"
+  },
+  {
+   "id": "en-w13-a14-s3",
+   "explanation": "frog = sapo",
+   "example": {
+    "text": "I don't have a frog.",
+    "translation": "Eu não tenho uma rã."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't have a ___. (Eu não tenho uma rã.)",
+   "answers": [
+    "frog"
+   ]
+  },
+  {
+   "id": "en-w13-a14-s4",
+   "explanation": "eagle = águia",
+   "example": {
+    "text": "Have you seen an eagle?",
+    "translation": "Você viu uma águia?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Have you seen an eagle?",
+   "rate": 0.95,
+   "options": [
+    "Eu sempre me deito tarde.",
+    "Você viu uma águia?",
+    "O urso tem uma cauda curta."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu sempre me deito tarde.” se diz “I am a night owl.”.",
+    "",
+    "“O urso tem uma cauda curta.” se diz “The bear has a short tail.”."
+   ]
+  },
+  {
+   "id": "en-w13-a14-s5",
+   "explanation": "owl = coruja",
+   "example": {
+    "text": "I am a night owl.",
+    "translation": "Eu sempre me deito tarde."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sempre me deito tarde.”",
+   "tokens": [
+    "I",
+    "am",
+    "a",
+    "night",
+    "owl"
+   ],
+   "answer": "I am a night owl"
+  },
+  {
+   "id": "en-w13-a14-s6",
+   "explanation": "tail = rabo",
+   "example": {
+    "text": "The bear has a short tail.",
+    "translation": "O urso tem uma cauda curta."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The bear has a short ___. (O urso tem uma cauda curta.)",
+   "answers": [
+    "tail"
+   ]
+  },
+  {
+   "id": "en-w13-a14-s7",
+   "explanation": "fur = pelo",
+   "example": {
+    "text": "That cat has beautiful fur.",
+    "translation": "Esse gato tem um belo pelo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "That cat has beautiful fur.",
+   "rate": 0.95,
+   "options": [
+    "O macaco está na jaula.",
+    "Esse gato tem um belo pelo.",
+    "Meu aniversário é em novembro."
+   ],
+   "answer": 1,
+   "why": [
+    "“O macaco está na jaula.” se diz “The monkey is in the cage.”.",
+    "",
+    "“Meu aniversário é em novembro.” se diz “My birthday is in November.”."
+   ]
+  },
+  {
+   "id": "en-w13-a14-s8",
+   "explanation": "cage = gaiola",
+   "example": {
+    "text": "The monkey is in the cage.",
+    "translation": "O macaco está na jaula."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O macaco está na jaula.”",
+   "tokens": [
+    "The",
+    "monkey",
+    "is",
+    "in",
+    "the",
+    "cage"
+   ],
+   "answer": "The monkey is in the cage"
+  },
+  {
+   "id": "en-w13-a14-s9",
+   "explanation": "November = novembro",
+   "example": {
+    "text": "My birthday is in November.",
+    "translation": "Meu aniversário é em novembro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My birthday is in ___. (Meu aniversário é em novembro.)",
+   "answers": [
+    "November"
+   ]
+  },
+  {
+   "id": "en-w13-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "The dolphin is a beautiful animal.",
+   "answers": [
+    "The dolphin is a beautiful animal."
+   ],
+   "explanation": "O golfinho é um animal lindo.",
+   "lang": "en",
+   "example": {
+    "text": "The dolphin is a beautiful animal.",
+    "translation": "O golfinho é um animal lindo."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w13-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "The dolphin is a beautiful animal.\nWe ate some turtle soup.\nI don't have a frog.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w13-a14-v1",
+   "term": "dolphin",
+   "translation": "golfinho",
+   "example": "The dolphin is a beautiful animal.",
+   "exampleTranslation": "O golfinho é um animal lindo."
+  },
+  {
+   "id": "en-w13-a14-v2",
+   "term": "turtle",
+   "translation": "tartaruga",
+   "example": "We ate some turtle soup.",
+   "exampleTranslation": "A gente comeu sopa de tartaruga."
+  },
+  {
+   "id": "en-w13-a14-v3",
+   "term": "frog",
+   "translation": "sapo",
+   "example": "I don't have a frog.",
+   "exampleTranslation": "Eu não tenho uma rã."
+  },
+  {
+   "id": "en-w13-a14-v4",
+   "term": "eagle",
+   "translation": "águia",
+   "example": "Have you seen an eagle?",
+   "exampleTranslation": "Você viu uma águia?"
+  },
+  {
+   "id": "en-w13-a14-v5",
+   "term": "owl",
+   "translation": "coruja",
+   "example": "I am a night owl.",
+   "exampleTranslation": "Eu sempre me deito tarde."
+  },
+  {
+   "id": "en-w13-a14-v6",
+   "term": "tail",
+   "translation": "rabo",
+   "example": "The bear has a short tail.",
+   "exampleTranslation": "O urso tem uma cauda curta."
+  },
+  {
+   "id": "en-w13-a14-v7",
+   "term": "fur",
+   "translation": "pelo",
+   "example": "That cat has beautiful fur.",
+   "exampleTranslation": "Esse gato tem um belo pelo."
+  },
+  {
+   "id": "en-w13-a14-v8",
+   "term": "cage",
+   "translation": "gaiola",
+   "example": "The monkey is in the cage.",
+   "exampleTranslation": "O macaco está na jaula."
+  },
+  {
+   "id": "en-w13-a14-v9",
+   "term": "November",
+   "translation": "novembro",
+   "example": "My birthday is in November.",
+   "exampleTranslation": "Meu aniversário é em novembro."
+  }
+ ],
+ "sources": [
+  "11664441",
+  "1934865",
+  "13711638",
+  "5757013",
+  "8829328",
+  "4468375",
+  "67873",
+  "2268395",
+  "251416"
+ ]
+}

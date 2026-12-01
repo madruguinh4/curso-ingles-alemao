@@ -9,20 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "concert",
-     "translation": "show, concerto"
-    },
-    {
-     "term": "carefully",
-     "translation": "com cuidado"
+     "term": "button",
+     "translation": "botão"
     },
     {
      "term": "picnic",
      "translation": "piquenique"
     },
     {
-     "term": "climb",
-     "translation": "escalar"
+     "term": "island",
+     "translation": "ilha"
     }
    ]
   },
@@ -33,20 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "concert",
-     "translation": "show, concerto"
-    },
-    {
-     "term": "carefully",
-     "translation": "com cuidado"
+     "term": "button",
+     "translation": "botão"
     },
     {
      "term": "picnic",
      "translation": "piquenique"
     },
     {
-     "term": "climb",
-     "translation": "escalar"
+     "term": "island",
+     "translation": "ilha"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,20 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "dollar",
-     "translation": "dólar"
-    },
-    {
      "term": "leg",
      "translation": "perna"
     },
     {
-     "term": "Throw",
-     "translation": "jogar"
+     "term": "brain",
+     "translation": "cérebro"
     },
     {
-     "term": "lion",
-     "translation": "leão"
+     "term": "nose",
+     "translation": "nariz"
+    },
+    {
+     "term": "build",
+     "translation": "construir"
     }
    ]
   },
@@ -79,20 +71,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "dollar",
-     "translation": "dólar"
-    },
-    {
      "term": "leg",
      "translation": "perna"
     },
     {
-     "term": "Throw",
-     "translation": "jogar"
+     "term": "brain",
+     "translation": "cérebro"
     },
     {
-     "term": "lion",
-     "translation": "leão"
+     "term": "nose",
+     "translation": "nariz"
+    },
+    {
+     "term": "build",
+     "translation": "construir"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -101,12 +93,12 @@
    "type": "words",
    "items": [
     {
-     "term": "wind",
-     "translation": "vento"
+     "term": "shoulder",
+     "translation": "ombro"
     },
     {
-     "term": "Saturday",
-     "translation": "sábado"
+     "term": "neck",
+     "translation": "pescoço"
     },
     {
      "term": "try",
@@ -125,12 +117,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "wind",
-     "translation": "vento"
+     "term": "shoulder",
+     "translation": "ombro"
     },
     {
-     "term": "Saturday",
-     "translation": "sábado"
+     "term": "neck",
+     "translation": "pescoço"
     },
     {
      "term": "try",
@@ -145,208 +137,184 @@
   },
   {
    "id": "en-w07-a7-s1",
-   "explanation": "concert = show, concerto",
+   "explanation": "button = botão",
    "example": {
-    "text": "I'm going to a concert.",
-    "translation": "Eu vou a um show."
+    "text": "Your shirt has a button missing.",
+    "translation": "Sua camisa está sem um botão."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I'm going to a concert.",
+   "text": "Your shirt has a button missing.",
    "rate": 0.8,
    "options": [
-    "Vamos fazer isso cuidadosamente.",
-    "Eu vou a um show.",
-    "É um ótimo dia para um piquenique."
+    "É um ótimo dia para um piquenique.",
+    "Sua camisa está sem um botão.",
+    "É impossível viver naquela ilha."
    ],
    "answer": 1,
    "why": [
-    "“Vamos fazer isso cuidadosamente.” se diz “Let's do this carefully.”.",
+    "“É um ótimo dia para um piquenique.” se diz “It's a great day for a picnic.”.",
     "",
-    "“É um ótimo dia para um piquenique.” se diz “It's a great day for a picnic.”."
+    "“É impossível viver naquela ilha.” se diz “It's impossible to live on that island.”."
    ]
   },
   {
    "id": "en-w07-a7-s2",
-   "explanation": "carefully = com cuidado",
-   "example": {
-    "text": "Let's do this carefully.",
-    "translation": "Vamos fazer isso cuidadosamente."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Vamos fazer isso cuidadosamente.”",
-   "tokens": [
-    "Let's",
-    "do",
-    "this",
-    "carefully"
-   ],
-   "answer": "Let's do this carefully"
-  },
-  {
-   "id": "en-w07-a7-s3",
    "explanation": "picnic = piquenique",
    "example": {
     "text": "It's a great day for a picnic.",
     "translation": "É um ótimo dia para um piquenique."
    },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É um ótimo dia para um piquenique.”",
+   "tokens": [
+    "It's",
+    "a",
+    "great",
+    "day",
+    "for",
+    "a",
+    "picnic"
+   ],
+   "answer": "It's a great day for a picnic"
+  },
+  {
+   "id": "en-w07-a7-s3",
+   "explanation": "island = ilha",
+   "example": {
+    "text": "It's impossible to live on that island.",
+    "translation": "É impossível viver naquela ilha."
+   },
    "type": "gap",
    "skill": "writing",
-   "prompt": "It's a great day for a ___. (É um ótimo dia para um piquenique.)",
+   "prompt": "It's impossible to live on that ___. (É impossível viver naquela ilha.)",
    "answers": [
-    "picnic"
+    "island"
    ]
   },
   {
    "id": "en-w07-a7-s4",
-   "explanation": "climb = escalar",
+   "explanation": "leg = perna",
    "example": {
-    "text": "This mountain is difficult to climb.",
-    "translation": "Esta montanha é difícil de escalar."
+    "text": "He has only one leg.",
+    "translation": "Ele só tem uma perna."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This mountain is difficult to climb.",
+   "text": "He has only one leg.",
    "rate": 0.8,
    "options": [
-    "Você tem troco para um dólar?",
-    "Esta montanha é difícil de escalar.",
-    "A minha perna direita está doendo."
+    "Meu cérebro dói.",
+    "Ele só tem uma perna.",
+    "Você tem um narigão."
    ],
    "answer": 1,
    "why": [
-    "“Você tem troco para um dólar?” se diz “Do you have change for a dollar?”.",
+    "“Meu cérebro dói.” se diz “My brain hurts.”.",
     "",
-    "“A minha perna direita está doendo.” se diz “My right leg hurts.”."
+    "“Você tem um narigão.” se diz “You have a big nose.”."
    ]
   },
   {
    "id": "en-w07-a7-s5",
-   "explanation": "dollar = dólar",
+   "explanation": "brain = cérebro",
    "example": {
-    "text": "Do you have change for a dollar?",
-    "translation": "Você tem troco para um dólar?"
+    "text": "My brain hurts.",
+    "translation": "Meu cérebro dói."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você tem troco para um dólar?”",
+   "prompt": "Monte: “Meu cérebro dói.”",
    "tokens": [
-    "Do",
-    "you",
-    "have",
-    "change",
-    "for",
-    "a",
-    "dollar"
+    "My",
+    "brain",
+    "hurts"
    ],
-   "answer": "Do you have change for a dollar"
+   "answer": "My brain hurts"
   },
   {
    "id": "en-w07-a7-s6",
-   "explanation": "leg = perna",
+   "explanation": "nose = nariz",
    "example": {
-    "text": "My right leg hurts.",
-    "translation": "A minha perna direita está doendo."
+    "text": "You have a big nose.",
+    "translation": "Você tem um narigão."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "My right ___ hurts. (A minha perna direita está doendo.)",
+   "prompt": "You have a big ___. (Você tem um narigão.)",
    "answers": [
-    "leg"
+    "nose"
    ]
   },
   {
    "id": "en-w07-a7-s7",
-   "explanation": "Throw = jogar",
+   "explanation": "build = construir",
    "example": {
-    "text": "Throw it to me.",
-    "translation": "Jogue-o para mim."
+    "text": "I'm going to build a fire.",
+    "translation": "Vou fazer uma fogueira."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Throw it to me.",
+   "text": "I'm going to build a fire.",
    "rate": 0.8,
    "options": [
-    "Vejo um leão.",
-    "De onde vem o vento?",
-    "Jogue-o para mim."
+    "Meu ombro direito dói.",
+    "A minha nuca dói.",
+    "Vou fazer uma fogueira."
    ],
    "answer": 2,
    "why": [
-    "“Vejo um leão.” se diz “I see a lion.”.",
-    "“De onde vem o vento?” se diz “Where does wind come from?”.",
+    "“Meu ombro direito dói.” se diz “My right shoulder hurts.”.",
+    "“A minha nuca dói.” se diz “The back of my neck hurts.”.",
     ""
    ]
   },
   {
    "id": "en-w07-a7-s8",
-   "explanation": "lion = leão",
+   "explanation": "shoulder = ombro",
    "example": {
-    "text": "I see a lion.",
-    "translation": "Vejo um leão."
+    "text": "My right shoulder hurts.",
+    "translation": "Meu ombro direito dói."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Vejo um leão.”",
+   "prompt": "Monte: “Meu ombro direito dói.”",
    "tokens": [
-    "I",
-    "see",
-    "a",
-    "lion"
+    "My",
+    "right",
+    "shoulder",
+    "hurts"
    ],
-   "answer": "I see a lion"
+   "answer": "My right shoulder hurts"
   },
   {
    "id": "en-w07-a7-s9",
-   "explanation": "wind = vento",
+   "explanation": "neck = pescoço",
    "example": {
-    "text": "Where does wind come from?",
-    "translation": "De onde vem o vento?"
+    "text": "The back of my neck hurts.",
+    "translation": "A minha nuca dói."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Where does ___ come from? (De onde vem o vento?)",
+   "prompt": "The back of my ___ hurts. (A minha nuca dói.)",
    "answers": [
-    "wind"
-   ]
-  },
-  {
-   "id": "en-w07-a7-s10",
-   "explanation": "Saturday = sábado",
-   "example": {
-    "text": "I can't go on Saturday.",
-    "translation": "Eu não poderei ir no sábado."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I can't go on Saturday.",
-   "rate": 0.8,
-   "options": [
-    "Eu vou a um show.",
-    "Eu não poderei ir no sábado.",
-    "Vamos fazer isso cuidadosamente."
-   ],
-   "answer": 1,
-   "why": [
-    "“Eu vou a um show.” se diz “I'm going to a concert.”.",
-    "",
-    "“Vamos fazer isso cuidadosamente.” se diz “Let's do this carefully.”."
+    "neck"
    ]
   },
   {
    "id": "en-w07-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I'm going to a concert.",
+   "text": "Your shirt has a button missing.",
    "answers": [
-    "I'm going to a concert."
+    "Your shirt has a button missing."
    ],
-   "explanation": "Eu vou a um show.",
+   "explanation": "Sua camisa está sem um botão.",
    "lang": "en",
    "example": {
-    "text": "I'm going to a concert.",
-    "translation": "Eu vou a um show."
+    "text": "Your shirt has a button missing.",
+    "translation": "Sua camisa está sem um botão."
    }
   },
   {
@@ -399,7 +367,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I'm going to a concert.\nLet's do this carefully.\nIt's a great day for a picnic.",
+  "model": "Your shirt has a button missing.\nIt's a great day for a picnic.\nIt's impossible to live on that island.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -409,73 +377,66 @@
  "vocabulary": [
   {
    "id": "en-w07-a7-v1",
-   "term": "concert",
-   "translation": "show, concerto",
-   "example": "I'm going to a concert.",
-   "exampleTranslation": "Eu vou a um show."
+   "term": "button",
+   "translation": "botão",
+   "example": "Your shirt has a button missing.",
+   "exampleTranslation": "Sua camisa está sem um botão."
   },
   {
    "id": "en-w07-a7-v2",
-   "term": "carefully",
-   "translation": "com cuidado",
-   "example": "Let's do this carefully.",
-   "exampleTranslation": "Vamos fazer isso cuidadosamente."
-  },
-  {
-   "id": "en-w07-a7-v3",
    "term": "picnic",
    "translation": "piquenique",
    "example": "It's a great day for a picnic.",
    "exampleTranslation": "É um ótimo dia para um piquenique."
   },
   {
+   "id": "en-w07-a7-v3",
+   "term": "island",
+   "translation": "ilha",
+   "example": "It's impossible to live on that island.",
+   "exampleTranslation": "É impossível viver naquela ilha."
+  },
+  {
    "id": "en-w07-a7-v4",
-   "term": "climb",
-   "translation": "escalar",
-   "example": "This mountain is difficult to climb.",
-   "exampleTranslation": "Esta montanha é difícil de escalar."
+   "term": "leg",
+   "translation": "perna",
+   "example": "He has only one leg.",
+   "exampleTranslation": "Ele só tem uma perna."
   },
   {
    "id": "en-w07-a7-v5",
-   "term": "dollar",
-   "translation": "dólar",
-   "example": "Do you have change for a dollar?",
-   "exampleTranslation": "Você tem troco para um dólar?"
+   "term": "brain",
+   "translation": "cérebro",
+   "example": "My brain hurts.",
+   "exampleTranslation": "Meu cérebro dói."
   },
   {
    "id": "en-w07-a7-v6",
-   "term": "leg",
-   "translation": "perna",
-   "example": "My right leg hurts.",
-   "exampleTranslation": "A minha perna direita está doendo."
+   "term": "nose",
+   "translation": "nariz",
+   "example": "You have a big nose.",
+   "exampleTranslation": "Você tem um narigão."
   },
   {
    "id": "en-w07-a7-v7",
-   "term": "Throw",
-   "translation": "jogar",
-   "example": "Throw it to me.",
-   "exampleTranslation": "Jogue-o para mim."
+   "term": "build",
+   "translation": "construir",
+   "example": "I'm going to build a fire.",
+   "exampleTranslation": "Vou fazer uma fogueira."
   },
   {
    "id": "en-w07-a7-v8",
-   "term": "lion",
-   "translation": "leão",
-   "example": "I see a lion.",
-   "exampleTranslation": "Vejo um leão."
+   "term": "shoulder",
+   "translation": "ombro",
+   "example": "My right shoulder hurts.",
+   "exampleTranslation": "Meu ombro direito dói."
   },
   {
    "id": "en-w07-a7-v9",
-   "term": "wind",
-   "translation": "vento",
-   "example": "Where does wind come from?",
-   "exampleTranslation": "De onde vem o vento?"
-  },
-  {
-   "id": "en-w07-a7-v10",
-   "term": "Saturday",
-   "translation": "sábado",
-   "example": "I can't go on Saturday.",
-   "exampleTranslation": "Eu não poderei ir no sábado."
+   "term": "neck",
+   "translation": "pescoço",
+   "example": "The back of my neck hurts.",
+   "exampleTranslation": "A minha nuca dói."
   },
   {
    "id": "en-w07-a7-x1",
@@ -493,15 +454,14 @@
   }
  ],
  "sources": [
-  "10729300",
-  "2007603",
+  "2433506",
   "2643026",
-  "59176",
-  "502621",
-  "2343173",
-  "2649113",
-  "586830",
-  "10547865",
-  "1951722"
+  "1450800",
+  "8859584",
+  "813322",
+  "1898983",
+  "2544783",
+  "481812",
+  "3000209"
  ]
 }

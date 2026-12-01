@@ -1,0 +1,379 @@
+{
+ "id": "en-w08-a13",
+ "weekId": "en-w08",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "express",
+     "translation": "expressar"
+    },
+    {
+     "term": "law",
+     "translation": "lei"
+    },
+    {
+     "term": "suitcase",
+     "translation": "mala"
+    },
+    {
+     "term": "send",
+     "translation": "enviar"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "express",
+     "translation": "expressar"
+    },
+    {
+     "term": "law",
+     "translation": "lei"
+    },
+    {
+     "term": "suitcase",
+     "translation": "mala"
+    },
+    {
+     "term": "send",
+     "translation": "enviar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "style",
+     "translation": "estilo"
+    },
+    {
+     "term": "task",
+     "translation": "tarefa"
+    },
+    {
+     "term": "forest",
+     "translation": "floresta"
+    },
+    {
+     "term": "instead",
+     "translation": "em vez disso"
+    },
+    {
+     "term": "especially",
+     "translation": "especialmente"
+    }
+   ]
+  },
+  {
+   "id": "en-w08-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "style",
+     "translation": "estilo"
+    },
+    {
+     "term": "task",
+     "translation": "tarefa"
+    },
+    {
+     "term": "forest",
+     "translation": "floresta"
+    },
+    {
+     "term": "instead",
+     "translation": "em vez disso"
+    },
+    {
+     "term": "especially",
+     "translation": "especialmente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w08-a13-s1",
+   "explanation": "express = expressar",
+   "example": {
+    "text": "I didn't express myself well.",
+    "translation": "Não me expressei bem."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I didn't express myself well.",
+   "rate": 0.8,
+   "options": [
+    "Isto é uma lei.",
+    "Deixe-me carregar sua mala.",
+    "Não me expressei bem."
+   ],
+   "answer": 2,
+   "why": [
+    "“Isto é uma lei.” se diz “This is a law.”.",
+    "“Deixe-me carregar sua mala.” se diz “Let me carry your suitcase.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w08-a13-s2",
+   "explanation": "law = lei",
+   "example": {
+    "text": "This is a law.",
+    "translation": "Isto é uma lei."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isto é uma lei.”",
+   "tokens": [
+    "This",
+    "is",
+    "a",
+    "law"
+   ],
+   "answer": "This is a law"
+  },
+  {
+   "id": "en-w08-a13-s3",
+   "explanation": "suitcase = mala",
+   "example": {
+    "text": "Let me carry your suitcase.",
+    "translation": "Deixe-me carregar sua mala."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Let me carry your ___. (Deixe-me carregar sua mala.)",
+   "answers": [
+    "suitcase"
+   ]
+  },
+  {
+   "id": "en-w08-a13-s4",
+   "explanation": "send = enviar",
+   "example": {
+    "text": "I'll send it to you.",
+    "translation": "Eu os enviarei para você."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'll send it to you.",
+   "rate": 0.8,
+   "options": [
+    "Qual é o seu penteado favorito?",
+    "Esta é uma tarefa impossível.",
+    "Eu os enviarei para você."
+   ],
+   "answer": 2,
+   "why": [
+    "“Qual é o seu penteado favorito?” se diz “What's your favorite hair style?”.",
+    "“Esta é uma tarefa impossível.” se diz “This is an impossible task.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w08-a13-s5",
+   "explanation": "style = estilo",
+   "example": {
+    "text": "What's your favorite hair style?",
+    "translation": "Qual é o seu penteado favorito?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Qual é o seu penteado favorito?”",
+   "tokens": [
+    "What's",
+    "your",
+    "favorite",
+    "hair",
+    "style"
+   ],
+   "answer": "What's your favorite hair style"
+  },
+  {
+   "id": "en-w08-a13-s6",
+   "explanation": "task = tarefa",
+   "example": {
+    "text": "This is an impossible task.",
+    "translation": "Esta é uma tarefa impossível."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This is an impossible ___. (Esta é uma tarefa impossível.)",
+   "answers": [
+    "task"
+   ]
+  },
+  {
+   "id": "en-w08-a13-s7",
+   "explanation": "forest = floresta",
+   "example": {
+    "text": "We are not in the forest.",
+    "translation": "Nós não estamos na floresta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "We are not in the forest.",
+   "rate": 0.8,
+   "options": [
+    "Nós não estamos na floresta.",
+    "O que você quer em vez disso?",
+    "Eu gosto de música, especialmente de rock."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O que você quer em vez disso?” se diz “What do you want instead?”.",
+    "“Eu gosto de música, especialmente de rock.” se diz “I love music, especially rock.”."
+   ]
+  },
+  {
+   "id": "en-w08-a13-s8",
+   "explanation": "instead = em vez disso",
+   "example": {
+    "text": "What do you want instead?",
+    "translation": "O que você quer em vez disso?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que você quer em vez disso?”",
+   "tokens": [
+    "What",
+    "do",
+    "you",
+    "want",
+    "instead"
+   ],
+   "answer": "What do you want instead"
+  },
+  {
+   "id": "en-w08-a13-s9",
+   "explanation": "especially = especialmente",
+   "example": {
+    "text": "I love music, especially rock.",
+    "translation": "Eu gosto de música, especialmente de rock."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I love music, ___ rock. (Eu gosto de música, especialmente de rock.)",
+   "answers": [
+    "especially"
+   ]
+  },
+  {
+   "id": "en-w08-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I didn't express myself well.",
+   "answers": [
+    "I didn't express myself well."
+   ],
+   "explanation": "Não me expressei bem.",
+   "lang": "en",
+   "example": {
+    "text": "I didn't express myself well.",
+    "translation": "Não me expressei bem."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w08-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I didn't express myself well.\nThis is a law.\nLet me carry your suitcase.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w08-a13-v1",
+   "term": "express",
+   "translation": "expressar",
+   "example": "I didn't express myself well.",
+   "exampleTranslation": "Não me expressei bem."
+  },
+  {
+   "id": "en-w08-a13-v2",
+   "term": "law",
+   "translation": "lei",
+   "example": "This is a law.",
+   "exampleTranslation": "Isto é uma lei."
+  },
+  {
+   "id": "en-w08-a13-v3",
+   "term": "suitcase",
+   "translation": "mala",
+   "example": "Let me carry your suitcase.",
+   "exampleTranslation": "Deixe-me carregar sua mala."
+  },
+  {
+   "id": "en-w08-a13-v4",
+   "term": "send",
+   "translation": "enviar",
+   "example": "I'll send it to you.",
+   "exampleTranslation": "Eu os enviarei para você."
+  },
+  {
+   "id": "en-w08-a13-v5",
+   "term": "style",
+   "translation": "estilo",
+   "example": "What's your favorite hair style?",
+   "exampleTranslation": "Qual é o seu penteado favorito?"
+  },
+  {
+   "id": "en-w08-a13-v6",
+   "term": "task",
+   "translation": "tarefa",
+   "example": "This is an impossible task.",
+   "exampleTranslation": "Esta é uma tarefa impossível."
+  },
+  {
+   "id": "en-w08-a13-v7",
+   "term": "forest",
+   "translation": "floresta",
+   "example": "We are not in the forest.",
+   "exampleTranslation": "Nós não estamos na floresta."
+  },
+  {
+   "id": "en-w08-a13-v8",
+   "term": "instead",
+   "translation": "em vez disso",
+   "example": "What do you want instead?",
+   "exampleTranslation": "O que você quer em vez disso?"
+  },
+  {
+   "id": "en-w08-a13-v9",
+   "term": "especially",
+   "translation": "especialmente",
+   "example": "I love music, especially rock.",
+   "exampleTranslation": "Eu gosto de música, especialmente de rock."
+  }
+ ],
+ "sources": [
+  "8554515",
+  "971761",
+  "249690",
+  "2548294",
+  "906771",
+  "2630557",
+  "1182599",
+  "2731668",
+  "256344"
+ ]
+}

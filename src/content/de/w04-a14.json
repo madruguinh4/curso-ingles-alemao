@@ -1,0 +1,376 @@
+{
+ "id": "de-w04-a14",
+ "weekId": "de-w04",
+ "language": "de",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Gemälde",
+     "translation": "pintura"
+    },
+    {
+     "term": "intelligent",
+     "translation": "inteligente"
+    },
+    {
+     "term": "faul",
+     "translation": "preguiçoso"
+    },
+    {
+     "term": "Gemüse",
+     "translation": "legumes"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Gemälde",
+     "translation": "pintura"
+    },
+    {
+     "term": "intelligent",
+     "translation": "inteligente"
+    },
+    {
+     "term": "faul",
+     "translation": "preguiçoso"
+    },
+    {
+     "term": "Gemüse",
+     "translation": "legumes"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "dünn",
+     "translation": "fino, magro"
+    },
+    {
+     "term": "Gitarre",
+     "translation": "violão"
+    },
+    {
+     "term": "gefährliche",
+     "translation": "perigosa"
+    },
+    {
+     "term": "Schach",
+     "translation": "xadrez"
+    },
+    {
+     "term": "der Husten",
+     "translation": "tosse"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dünn",
+     "translation": "fino, magro"
+    },
+    {
+     "term": "Gitarre",
+     "translation": "violão"
+    },
+    {
+     "term": "gefährliche",
+     "translation": "perigosa"
+    },
+    {
+     "term": "Schach",
+     "translation": "xadrez"
+    },
+    {
+     "term": "der Husten",
+     "translation": "tosse"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w04-a14-s1",
+   "explanation": "Gemälde = pintura",
+   "example": {
+    "text": "Wie alt ist das Gemälde?",
+    "translation": "Qual a idade dessa pintura?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wie alt ist das Gemälde?",
+   "rate": 0.8,
+   "options": [
+    "A minha irmã é muito inteligente.",
+    "Meu cachorro é muito preguiçoso.",
+    "Qual a idade dessa pintura?"
+   ],
+   "answer": 2,
+   "why": [
+    "“A minha irmã é muito inteligente.” se diz “Meine Schwester ist sehr intelligent.”.",
+    "“Meu cachorro é muito preguiçoso.” se diz “Mein Hund ist sehr faul.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w04-a14-s2",
+   "explanation": "intelligent = inteligente",
+   "example": {
+    "text": "Meine Schwester ist sehr intelligent.",
+    "translation": "A minha irmã é muito inteligente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A minha irmã é muito inteligente.”",
+   "tokens": [
+    "Meine",
+    "Schwester",
+    "ist",
+    "sehr",
+    "intelligent"
+   ],
+   "answer": "Meine Schwester ist sehr intelligent"
+  },
+  {
+   "id": "de-w04-a14-s3",
+   "explanation": "faul = preguiçoso",
+   "example": {
+    "text": "Mein Hund ist sehr faul.",
+    "translation": "Meu cachorro é muito preguiçoso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein Hund ist sehr ___. (Meu cachorro é muito preguiçoso.)",
+   "answers": [
+    "faul"
+   ]
+  },
+  {
+   "id": "de-w04-a14-s4",
+   "explanation": "Gemüse = legumes",
+   "example": {
+    "text": "Er isst Gemüse.",
+    "translation": "Ele está comendo legumes."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er isst Gemüse.",
+   "rate": 0.8,
+   "options": [
+    "Ele está comendo legumes.",
+    "O livro é fino.",
+    "Eu gosto de tocar violão."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O livro é fino.” se diz “Das Buch ist dünn.”.",
+    "“Eu gosto de tocar violão.” se diz “Ich spiele gerne Gitarre.”."
+   ]
+  },
+  {
+   "id": "de-w04-a14-s5",
+   "explanation": "dünn = fino, magro",
+   "example": {
+    "text": "Das Buch ist dünn.",
+    "translation": "O livro é fino."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O livro é fino.”",
+   "tokens": [
+    "Das",
+    "Buch",
+    "ist",
+    "dünn"
+   ],
+   "answer": "Das Buch ist dünn"
+  },
+  {
+   "id": "de-w04-a14-s6",
+   "explanation": "Gitarre = violão",
+   "example": {
+    "text": "Ich spiele gerne Gitarre.",
+    "translation": "Eu gosto de tocar violão."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich spiele gerne ___. (Eu gosto de tocar violão.)",
+   "answers": [
+    "Gitarre"
+   ]
+  },
+  {
+   "id": "de-w04-a14-s7",
+   "explanation": "gefährliche = perigosa",
+   "example": {
+    "text": "Pferde sind gefährliche Tiere.",
+    "translation": "Os cavalos são animais perigosos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Pferde sind gefährliche Tiere.",
+   "rate": 0.8,
+   "options": [
+    "Os cavalos são animais perigosos.",
+    "Tom não gosta de xadrez.",
+    "Estou com tosse e febre."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Tom não gosta de xadrez.” se diz “Tom mag Schach nicht.”.",
+    "“Estou com tosse e febre.” se diz “Ich habe Husten und Fieber.”."
+   ]
+  },
+  {
+   "id": "de-w04-a14-s8",
+   "explanation": "Schach = xadrez",
+   "example": {
+    "text": "Tom mag Schach nicht.",
+    "translation": "Tom não gosta de xadrez."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tom não gosta de xadrez.”",
+   "tokens": [
+    "Tom",
+    "mag",
+    "Schach",
+    "nicht"
+   ],
+   "answer": "Tom mag Schach nicht"
+  },
+  {
+   "id": "de-w04-a14-s9",
+   "explanation": "Husten = tosse",
+   "example": {
+    "text": "Ich habe Husten und Fieber.",
+    "translation": "Estou com tosse e febre."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe ___ und Fieber. (Estou com tosse e febre.)",
+   "answers": [
+    "Husten"
+   ]
+  },
+  {
+   "id": "de-w04-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wie alt ist das Gemälde?",
+   "answers": [
+    "Wie alt ist das Gemälde?"
+   ],
+   "explanation": "Qual a idade dessa pintura?",
+   "lang": "de",
+   "example": {
+    "text": "Wie alt ist das Gemälde?",
+    "translation": "Qual a idade dessa pintura?"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w04-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Wie alt ist das Gemälde?\nMeine Schwester ist sehr intelligent.\nMein Hund ist sehr faul.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w04-a14-v1",
+   "term": "Gemälde",
+   "translation": "pintura",
+   "example": "Wie alt ist das Gemälde?",
+   "exampleTranslation": "Qual a idade dessa pintura?"
+  },
+  {
+   "id": "de-w04-a14-v2",
+   "term": "intelligent",
+   "translation": "inteligente",
+   "example": "Meine Schwester ist sehr intelligent.",
+   "exampleTranslation": "A minha irmã é muito inteligente."
+  },
+  {
+   "id": "de-w04-a14-v3",
+   "term": "faul",
+   "translation": "preguiçoso",
+   "example": "Mein Hund ist sehr faul.",
+   "exampleTranslation": "Meu cachorro é muito preguiçoso."
+  },
+  {
+   "id": "de-w04-a14-v4",
+   "term": "Gemüse",
+   "translation": "legumes",
+   "example": "Er isst Gemüse.",
+   "exampleTranslation": "Ele está comendo legumes."
+  },
+  {
+   "id": "de-w04-a14-v5",
+   "term": "dünn",
+   "translation": "fino, magro",
+   "example": "Das Buch ist dünn.",
+   "exampleTranslation": "O livro é fino."
+  },
+  {
+   "id": "de-w04-a14-v6",
+   "term": "Gitarre",
+   "translation": "violão",
+   "example": "Ich spiele gerne Gitarre.",
+   "exampleTranslation": "Eu gosto de tocar violão."
+  },
+  {
+   "id": "de-w04-a14-v7",
+   "term": "gefährliche",
+   "translation": "perigosa",
+   "example": "Pferde sind gefährliche Tiere.",
+   "exampleTranslation": "Os cavalos são animais perigosos."
+  },
+  {
+   "id": "de-w04-a14-v8",
+   "term": "Schach",
+   "translation": "xadrez",
+   "example": "Tom mag Schach nicht.",
+   "exampleTranslation": "Tom não gosta de xadrez."
+  },
+  {
+   "id": "de-w04-a14-v9",
+   "term": "der Husten",
+   "translation": "tosse",
+   "example": "Ich habe Husten und Fieber.",
+   "exampleTranslation": "Estou com tosse e febre."
+  }
+ ],
+ "sources": [
+  "832941",
+  "343035",
+  "8320425",
+  "2595926",
+  "457951",
+  "2588332",
+  "2106625"
+ ]
+}

@@ -9,24 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "farm",
-     "translation": "fazenda"
+     "term": "knee",
+     "translation": "joelho"
     },
     {
-     "term": "sell",
-     "translation": "vender"
+     "term": "notice",
+     "translation": "notar"
     },
     {
-     "term": "engineer",
-     "translation": "engenheiro"
-    },
-    {
-     "term": "college",
-     "translation": "faculdade"
-    },
-    {
-     "term": "everywhere",
-     "translation": "em todo lugar"
+     "term": "part",
+     "translation": "parte"
     }
    ]
   },
@@ -37,24 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "farm",
-     "translation": "fazenda"
+     "term": "knee",
+     "translation": "joelho"
     },
     {
-     "term": "sell",
-     "translation": "vender"
+     "term": "notice",
+     "translation": "notar"
     },
     {
-     "term": "engineer",
-     "translation": "engenheiro"
-    },
-    {
-     "term": "college",
-     "translation": "faculdade"
-    },
-    {
-     "term": "everywhere",
-     "translation": "em todo lugar"
+     "term": "part",
+     "translation": "parte"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "jump",
-     "translation": "pular"
+     "term": "rope",
+     "translation": "corda"
     },
     {
-     "term": "note",
-     "translation": "anotação"
+     "term": "rent",
+     "translation": "aluguel"
     },
     {
-     "term": "Cover",
-     "translation": "cobrir"
+     "term": "another",
+     "translation": "outro"
     },
     {
-     "term": "newspaper",
-     "translation": "jornal"
-    },
-    {
-     "term": "chocolate",
-     "translation": "chocolate"
+     "term": "polite",
+     "translation": "educado"
     }
    ]
   },
@@ -91,231 +71,296 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "jump",
-     "translation": "pular"
+     "term": "rope",
+     "translation": "corda"
     },
     {
-     "term": "note",
-     "translation": "anotação"
+     "term": "rent",
+     "translation": "aluguel"
     },
     {
-     "term": "Cover",
-     "translation": "cobrir"
+     "term": "another",
+     "translation": "outro"
     },
     {
-     "term": "newspaper",
-     "translation": "jornal"
+     "term": "polite",
+     "translation": "educado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "less",
+     "translation": "menos"
     },
     {
-     "term": "chocolate",
-     "translation": "chocolate"
+     "term": "trust",
+     "translation": "confiar"
+    },
+    {
+     "term": "says",
+     "translation": "diz"
+    },
+    {
+     "term": "today",
+     "translation": "hoje"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "less",
+     "translation": "menos"
+    },
+    {
+     "term": "trust",
+     "translation": "confiar"
+    },
+    {
+     "term": "says",
+     "translation": "diz"
+    },
+    {
+     "term": "today",
+     "translation": "hoje"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w07-a8-s1",
-   "explanation": "farm = fazenda",
+   "explanation": "knee = joelho",
    "example": {
-    "text": "I have a farm.",
-    "translation": "Eu tenho uma fazenda."
+    "text": "I hurt my knee.",
+    "translation": "Eu machuquei o meu joelho."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I have a farm.",
+   "text": "I hurt my knee.",
    "rate": 0.8,
    "options": [
-    "Seus livros vendem muito bem.",
-    "Meu irmão é engenheiro.",
-    "Eu tenho uma fazenda."
+    "Ele estava muito ocupado para perceber.",
+    "Eu sou uma parte importante.",
+    "Eu machuquei o meu joelho."
    ],
    "answer": 2,
    "why": [
-    "“Seus livros vendem muito bem.” se diz “Her books sell pretty well.”.",
-    "“Meu irmão é engenheiro.” se diz “My brother is an engineer.”.",
+    "“Ele estava muito ocupado para perceber.” se diz “He was too busy to notice it.”.",
+    "“Eu sou uma parte importante.” se diz “I play an important part.”.",
     ""
    ]
   },
   {
    "id": "en-w07-a8-s2",
-   "explanation": "sell = vender",
+   "explanation": "notice = notar",
    "example": {
-    "text": "Her books sell pretty well.",
-    "translation": "Seus livros vendem muito bem."
+    "text": "He was too busy to notice it.",
+    "translation": "Ele estava muito ocupado para perceber."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Seus livros vendem muito bem.”",
+   "prompt": "Monte: “Ele estava muito ocupado para perceber.”",
    "tokens": [
-    "Her",
-    "books",
-    "sell",
-    "pretty",
-    "well"
+    "He",
+    "was",
+    "too",
+    "busy",
+    "to",
+    "notice",
+    "it"
    ],
-   "answer": "Her books sell pretty well"
+   "answer": "He was too busy to notice it"
   },
   {
    "id": "en-w07-a8-s3",
-   "explanation": "engineer = engenheiro",
+   "explanation": "part = parte",
    "example": {
-    "text": "My brother is an engineer.",
-    "translation": "Meu irmão é engenheiro."
+    "text": "I play an important part.",
+    "translation": "Eu sou uma parte importante."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "My brother is an ___. (Meu irmão é engenheiro.)",
+   "prompt": "I play an important ___. (Eu sou uma parte importante.)",
    "answers": [
-    "engineer"
+    "part"
    ]
   },
   {
    "id": "en-w07-a8-s4",
-   "explanation": "college = faculdade",
+   "explanation": "rope = corda",
    "example": {
-    "text": "My brother is a college student.",
-    "translation": "Meu irmão é estudante universitário."
+    "text": "Hold on to the rope.",
+    "translation": "Segure-se à corda."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "My brother is a college student.",
+   "text": "Hold on to the rope.",
    "rate": 0.8,
    "options": [
-    "Meu irmão é estudante universitário.",
-    "Eu vou a todo lugar.",
-    "A que altura você consegue pular?"
+    "Segure-se à corda.",
+    "Não posso pagar o meu aluguel.",
+    "Quer outra maçã?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eu vou a todo lugar.” se diz “I go everywhere.”.",
-    "“A que altura você consegue pular?” se diz “How high can you jump?”."
+    "“Não posso pagar o meu aluguel.” se diz “I can't pay my rent.”.",
+    "“Quer outra maçã?” se diz “Would you like another apple?”."
    ]
   },
   {
    "id": "en-w07-a8-s5",
-   "explanation": "everywhere = em todo lugar",
+   "explanation": "rent = aluguel",
    "example": {
-    "text": "I go everywhere.",
-    "translation": "Eu vou a todo lugar."
+    "text": "I can't pay my rent.",
+    "translation": "Não posso pagar o meu aluguel."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu vou a todo lugar.”",
+   "prompt": "Monte: “Não posso pagar o meu aluguel.”",
    "tokens": [
     "I",
-    "go",
-    "everywhere"
+    "can't",
+    "pay",
+    "my",
+    "rent"
    ],
-   "answer": "I go everywhere"
+   "answer": "I can't pay my rent"
   },
   {
    "id": "en-w07-a8-s6",
-   "explanation": "jump = pular",
+   "explanation": "another = outro",
    "example": {
-    "text": "How high can you jump?",
-    "translation": "A que altura você consegue pular?"
+    "text": "Would you like another apple?",
+    "translation": "Quer outra maçã?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "How high can you ___? (A que altura você consegue pular?)",
+   "prompt": "Would you like ___ apple? (Quer outra maçã?)",
    "answers": [
-    "jump"
+    "another"
    ]
   },
   {
    "id": "en-w07-a8-s7",
-   "explanation": "note = anotação",
+   "explanation": "polite = educado",
    "example": {
-    "text": "She left me a note.",
-    "translation": "Ela me deixou um bilhete."
+    "text": "I'm not very polite.",
+    "translation": "Eu não sou muito educado."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "She left me a note.",
+   "text": "I'm not very polite.",
    "rate": 0.8,
    "options": [
-    "Ela me deixou um bilhete.",
-    "Cubra o seu olho dessa maneira, por favor.",
-    "Eu escrevo para um jornal."
+    "Eu não sou muito educado.",
+    "Ele tem menos pão.",
+    "Eu quero confiar em você."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Cubra o seu olho dessa maneira, por favor.” se diz “Cover your eye like this please.”.",
-    "“Eu escrevo para um jornal.” se diz “I write for a newspaper.”."
+    "“Ele tem menos pão.” se diz “He has less bread.”.",
+    "“Eu quero confiar em você.” se diz “I want to trust you.”."
    ]
   },
   {
    "id": "en-w07-a8-s8",
-   "explanation": "Cover = cobrir",
+   "explanation": "less = menos",
    "example": {
-    "text": "Cover your eye like this please.",
-    "translation": "Cubra o seu olho dessa maneira, por favor."
+    "text": "He has less bread.",
+    "translation": "Ele tem menos pão."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Cubra o seu olho dessa maneira, por favor.”",
+   "prompt": "Monte: “Ele tem menos pão.”",
    "tokens": [
-    "Cover",
-    "your",
-    "eye",
-    "like",
-    "this",
-    "please"
+    "He",
+    "has",
+    "less",
+    "bread"
    ],
-   "answer": "Cover your eye like this please"
+   "answer": "He has less bread"
   },
   {
    "id": "en-w07-a8-s9",
-   "explanation": "newspaper = jornal",
+   "explanation": "trust = confiar",
    "example": {
-    "text": "I write for a newspaper.",
-    "translation": "Eu escrevo para um jornal."
+    "text": "I want to trust you.",
+    "translation": "Eu quero confiar em você."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I write for a ___. (Eu escrevo para um jornal.)",
+   "prompt": "I want to ___ you. (Eu quero confiar em você.)",
    "answers": [
-    "newspaper"
-   ]
-  },
-  {
-   "id": "en-w07-a8-s10",
-   "explanation": "chocolate = chocolate",
-   "example": {
-    "text": "Do you like white chocolate?",
-    "translation": "Você gosta de chocolate branco?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Do you like white chocolate?",
-   "rate": 0.8,
-   "options": [
-    "Eu tenho uma fazenda.",
-    "Seus livros vendem muito bem.",
-    "Você gosta de chocolate branco?"
-   ],
-   "answer": 2,
-   "why": [
-    "“Eu tenho uma fazenda.” se diz “I have a farm.”.",
-    "“Seus livros vendem muito bem.” se diz “Her books sell pretty well.”.",
-    ""
+    "trust"
    ]
   },
   {
    "id": "en-w07-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I have a farm.",
+   "text": "I hurt my knee.",
    "answers": [
-    "I have a farm."
+    "I hurt my knee."
    ],
-   "explanation": "Eu tenho uma fazenda.",
+   "explanation": "Eu machuquei o meu joelho.",
    "lang": "en",
    "example": {
-    "text": "I have a farm.",
-    "translation": "Eu tenho uma fazenda."
+    "text": "I hurt my knee.",
+    "translation": "Eu machuquei o meu joelho."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "At the doctor",
+   "sentences": [
+    {
+     "text": "Tom has a headache and his back hurts.",
+     "translation": "Tom está com dor de cabeça e suas costas doem."
+    },
+    {
+     "text": "He is cold.",
+     "translation": "Ele está com frio."
+    },
+    {
+     "text": "The doctor says: You should sleep and drink water.",
+     "translation": "O médico diz: Você deveria dormir e beber água."
+    },
+    {
+     "text": "Tom can't work today.",
+     "translation": "Tom não pode trabalhar hoje."
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Tom não pode fazer hoje?",
+   "options": [
+    "Dormir",
+    "Trabalhar",
+    "Beber água"
+   ],
+   "answer": 1,
+   "explanation": "Trabalhar.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Tom can't work today.",
+    "translation": "Tom não pode trabalhar hoje."
    }
   }
  ],
@@ -324,7 +369,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I have a farm.\nHer books sell pretty well.\nMy brother is an engineer.",
+  "model": "I hurt my knee.\nHe was too busy to notice it.\nI play an important part.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -334,85 +379,91 @@
  "vocabulary": [
   {
    "id": "en-w07-a8-v1",
-   "term": "farm",
-   "translation": "fazenda",
-   "example": "I have a farm.",
-   "exampleTranslation": "Eu tenho uma fazenda."
+   "term": "knee",
+   "translation": "joelho",
+   "example": "I hurt my knee.",
+   "exampleTranslation": "Eu machuquei o meu joelho."
   },
   {
    "id": "en-w07-a8-v2",
-   "term": "sell",
-   "translation": "vender",
-   "example": "Her books sell pretty well.",
-   "exampleTranslation": "Seus livros vendem muito bem."
+   "term": "notice",
+   "translation": "notar",
+   "example": "He was too busy to notice it.",
+   "exampleTranslation": "Ele estava muito ocupado para perceber."
   },
   {
    "id": "en-w07-a8-v3",
-   "term": "engineer",
-   "translation": "engenheiro",
-   "example": "My brother is an engineer.",
-   "exampleTranslation": "Meu irmão é engenheiro."
+   "term": "part",
+   "translation": "parte",
+   "example": "I play an important part.",
+   "exampleTranslation": "Eu sou uma parte importante."
   },
   {
    "id": "en-w07-a8-v4",
-   "term": "college",
-   "translation": "faculdade",
-   "example": "My brother is a college student.",
-   "exampleTranslation": "Meu irmão é estudante universitário."
+   "term": "rope",
+   "translation": "corda",
+   "example": "Hold on to the rope.",
+   "exampleTranslation": "Segure-se à corda."
   },
   {
    "id": "en-w07-a8-v5",
-   "term": "everywhere",
-   "translation": "em todo lugar",
-   "example": "I go everywhere.",
-   "exampleTranslation": "Eu vou a todo lugar."
+   "term": "rent",
+   "translation": "aluguel",
+   "example": "I can't pay my rent.",
+   "exampleTranslation": "Não posso pagar o meu aluguel."
   },
   {
    "id": "en-w07-a8-v6",
-   "term": "jump",
-   "translation": "pular",
-   "example": "How high can you jump?",
-   "exampleTranslation": "A que altura você consegue pular?"
+   "term": "another",
+   "translation": "outro",
+   "example": "Would you like another apple?",
+   "exampleTranslation": "Quer outra maçã?"
   },
   {
    "id": "en-w07-a8-v7",
-   "term": "note",
-   "translation": "anotação",
-   "example": "She left me a note.",
-   "exampleTranslation": "Ela me deixou um bilhete."
+   "term": "polite",
+   "translation": "educado",
+   "example": "I'm not very polite.",
+   "exampleTranslation": "Eu não sou muito educado."
   },
   {
    "id": "en-w07-a8-v8",
-   "term": "Cover",
-   "translation": "cobrir",
-   "example": "Cover your eye like this please.",
-   "exampleTranslation": "Cubra o seu olho dessa maneira, por favor."
+   "term": "less",
+   "translation": "menos",
+   "example": "He has less bread.",
+   "exampleTranslation": "Ele tem menos pão."
   },
   {
    "id": "en-w07-a8-v9",
-   "term": "newspaper",
-   "translation": "jornal",
-   "example": "I write for a newspaper.",
-   "exampleTranslation": "Eu escrevo para um jornal."
+   "term": "trust",
+   "translation": "confiar",
+   "example": "I want to trust you.",
+   "exampleTranslation": "Eu quero confiar em você."
   },
   {
-   "id": "en-w07-a8-v10",
-   "term": "chocolate",
-   "translation": "chocolate",
-   "example": "Do you like white chocolate?",
-   "exampleTranslation": "Você gosta de chocolate branco?"
+   "id": "en-w07-a8-x1",
+   "term": "says",
+   "translation": "diz",
+   "example": "The doctor says: You should sleep and drink water.",
+   "exampleTranslation": "O médico diz: Você deveria dormir e beber água."
+  },
+  {
+   "id": "en-w07-a8-x2",
+   "term": "today",
+   "translation": "hoje",
+   "example": "Tom can't work today.",
+   "exampleTranslation": "Tom não pode trabalhar hoje."
   }
  ],
  "sources": [
-  "11929572",
-  "309769",
-  "250706",
-  "250722",
-  "9357078",
-  "16471",
-  "314246",
-  "9853877",
-  "10750136",
-  "568748"
+  "3732792",
+  "288813",
+  "266602",
+  "29441",
+  "2548421",
+  "29613",
+  "2488938",
+  "434902",
+  "2011498"
  ]
 }

@@ -2,31 +2,27 @@
  "id": "de-w06-a10",
  "weekId": "de-w06",
  "language": "de",
- "title": "Mais palavras, frases reais 4",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "Samstag",
-     "translation": "sábado"
+     "term": "Erklärung",
+     "translation": "explicação"
     },
     {
-     "term": "Beruf",
-     "translation": "profissão"
+     "term": "die Kuh",
+     "translation": "vaca"
     },
     {
-     "term": "vermissen",
-     "translation": "sentir falta"
+     "term": "die Treppe",
+     "translation": "escada"
     },
     {
-     "term": "Geschmack",
-     "translation": "gosto, sabor"
-    },
-    {
-     "term": "Deutschland",
-     "translation": "Alemanha"
+     "term": "Einladung",
+     "translation": "convite"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Samstag",
-     "translation": "sábado"
+     "term": "Erklärung",
+     "translation": "explicação"
     },
     {
-     "term": "Beruf",
-     "translation": "profissão"
+     "term": "die Kuh",
+     "translation": "vaca"
     },
     {
-     "term": "vermissen",
-     "translation": "sentir falta"
+     "term": "die Treppe",
+     "translation": "escada"
     },
     {
-     "term": "Geschmack",
-     "translation": "gosto, sabor"
-    },
-    {
-     "term": "Deutschland",
-     "translation": "Alemanha"
+     "term": "Einladung",
+     "translation": "convite"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "hungrig",
-     "translation": "com fome"
+     "term": "Tasse",
+     "translation": "xícara"
     },
     {
-     "term": "Mittag",
-     "translation": "meio-dia"
+     "term": "Fische",
+     "translation": "peixes"
     },
     {
-     "term": "neugierig",
-     "translation": "curioso"
+     "term": "Kopie",
+     "translation": "cópia"
     },
     {
-     "term": "Einladung",
-     "translation": "convite"
+     "term": "erwachsene",
+     "translation": "adultos"
     },
     {
-     "term": "Roman",
-     "translation": "romance (livro)"
+     "term": "hell",
+     "translation": "claro"
     }
    ]
   },
@@ -91,232 +83,256 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "hungrig",
-     "translation": "com fome"
+     "term": "Tasse",
+     "translation": "xícara"
     },
     {
-     "term": "Mittag",
-     "translation": "meio-dia"
+     "term": "Fische",
+     "translation": "peixes"
     },
     {
-     "term": "neugierig",
-     "translation": "curioso"
+     "term": "Kopie",
+     "translation": "cópia"
     },
     {
-     "term": "Einladung",
-     "translation": "convite"
+     "term": "erwachsene",
+     "translation": "adultos"
     },
     {
-     "term": "Roman",
-     "translation": "romance (livro)"
+     "term": "hell",
+     "translation": "claro"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w06-a10-s1",
-   "explanation": "Samstag = sábado",
+   "explanation": "Erklärung = explicação",
    "example": {
-    "text": "Arbeitest du auch am Samstag?",
-    "translation": "Você trabalha também aos sábados?"
+    "text": "Hast du eine Erklärung dafür?",
+    "translation": "Você tem uma explicação para isso?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Arbeitest du auch am Samstag?",
+   "text": "Hast du eine Erklärung dafür?",
    "rate": 0.8,
    "options": [
-    "No que você trabalha?",
-    "Estamos com saudades dele.",
-    "Você trabalha também aos sábados?"
+    "A vaca dá leite.",
+    "A escada é muito velha.",
+    "Você tem uma explicação para isso?"
    ],
    "answer": 2,
    "why": [
-    "“No que você trabalha?” se diz “Was bist du von Beruf?”.",
-    "“Estamos com saudades dele.” se diz “Wir vermissen ihn.”.",
+    "“A vaca dá leite.” se diz “Die Kuh gibt Milch.”.",
+    "“A escada é muito velha.” se diz “Die Treppe ist sehr alt.”.",
     ""
    ]
   },
   {
    "id": "de-w06-a10-s2",
-   "explanation": "Beruf = profissão",
+   "explanation": "Kuh = vaca",
    "example": {
-    "text": "Was bist du von Beruf?",
-    "translation": "No que você trabalha?"
+    "text": "Die Kuh gibt Milch.",
+    "translation": "A vaca dá leite."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “No que você trabalha?”",
+   "prompt": "Monte: “A vaca dá leite.”",
    "tokens": [
-    "Was",
-    "bist",
-    "du",
-    "von",
-    "Beruf"
+    "Die",
+    "Kuh",
+    "gibt",
+    "Milch"
    ],
-   "answer": "Was bist du von Beruf"
+   "answer": "Die Kuh gibt Milch"
   },
   {
    "id": "de-w06-a10-s3",
-   "explanation": "vermissen = sentir falta",
+   "explanation": "Treppe = escada",
    "example": {
-    "text": "Wir vermissen ihn.",
-    "translation": "Estamos com saudades dele."
+    "text": "Die Treppe ist sehr alt.",
+    "translation": "A escada é muito velha."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Wir ___ ihn. (Estamos com saudades dele.)",
+   "prompt": "Die ___ ist sehr alt. (A escada é muito velha.)",
    "answers": [
-    "vermissen"
+    "Treppe"
    ]
   },
   {
    "id": "de-w06-a10-s4",
-   "explanation": "Geschmack = gosto, sabor",
-   "example": {
-    "text": "Du hast einen sehr guten Geschmack.",
-    "translation": "Você tem muito bom gosto."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Du hast einen sehr guten Geschmack.",
-   "rate": 0.8,
-   "options": [
-    "Somos ambos da Alemanha.",
-    "Quando vamos comer? Estou com fome!",
-    "Você tem muito bom gosto."
-   ],
-   "answer": 2,
-   "why": [
-    "“Somos ambos da Alemanha.” se diz “Wir beide sind aus Deutschland.”.",
-    "“Quando vamos comer? Estou com fome!” se diz “Wann essen wir? Ich bin hungrig!”.",
-    ""
-   ]
-  },
-  {
-   "id": "de-w06-a10-s5",
-   "explanation": "Deutschland = Alemanha",
-   "example": {
-    "text": "Wir beide sind aus Deutschland.",
-    "translation": "Somos ambos da Alemanha."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Somos ambos da Alemanha.”",
-   "tokens": [
-    "Wir",
-    "beide",
-    "sind",
-    "aus",
-    "Deutschland"
-   ],
-   "answer": "Wir beide sind aus Deutschland"
-  },
-  {
-   "id": "de-w06-a10-s6",
-   "explanation": "hungrig = com fome",
-   "example": {
-    "text": "Wann essen wir? Ich bin hungrig!",
-    "translation": "Quando vamos comer? Estou com fome!"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Wann essen wir? Ich bin ___! (Quando vamos comer? Estou com fome!)",
-   "answers": [
-    "hungrig"
-   ]
-  },
-  {
-   "id": "de-w06-a10-s7",
-   "explanation": "Mittag = meio-dia",
-   "example": {
-    "text": "Ich esse um ein Uhr zu Mittag.",
-    "translation": "Eu almoço à uma hora."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich esse um ein Uhr zu Mittag.",
-   "rate": 0.8,
-   "options": [
-    "Eu almoço à uma hora.",
-    "Estou um pouco curioso.",
-    "Você não recebeu um convite."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Estou um pouco curioso.” se diz “Ich bin ein bisschen neugierig.”.",
-    "“Você não recebeu um convite.” se diz “Du hast keine Einladung bekommen.”."
-   ]
-  },
-  {
-   "id": "de-w06-a10-s8",
-   "explanation": "neugierig = curioso",
-   "example": {
-    "text": "Ich bin ein bisschen neugierig.",
-    "translation": "Estou um pouco curioso."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Estou um pouco curioso.”",
-   "tokens": [
-    "Ich",
-    "bin",
-    "ein",
-    "bisschen",
-    "neugierig"
-   ],
-   "answer": "Ich bin ein bisschen neugierig"
-  },
-  {
-   "id": "de-w06-a10-s9",
    "explanation": "Einladung = convite",
    "example": {
     "text": "Du hast keine Einladung bekommen.",
     "translation": "Você não recebeu um convite."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Du hast keine ___ bekommen. (Você não recebeu um convite.)",
-   "answers": [
-    "Einladung"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du hast keine Einladung bekommen.",
+   "rate": 0.8,
+   "options": [
+    "Meu pai toma uma xícara de café toda manhã.",
+    "Há peixes.",
+    "Você não recebeu um convite."
+   ],
+   "answer": 2,
+   "why": [
+    "“Meu pai toma uma xícara de café toda manhã.” se diz “Mein Vater trinkt jeden Morgen eine Tasse Kaffee.”.",
+    "“Há peixes.” se diz “Es gibt Fische.”.",
+    ""
    ]
   },
   {
-   "id": "de-w06-a10-s10",
-   "explanation": "Roman = romance (livro)",
+   "id": "de-w06-a10-s5",
+   "explanation": "Tasse = xícara",
    "example": {
-    "text": "Tom liest einen Roman.",
-    "translation": "Tom está lendo um romance."
+    "text": "Mein Vater trinkt jeden Morgen eine Tasse Kaffee.",
+    "translation": "Meu pai toma uma xícara de café toda manhã."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu pai toma uma xícara de café toda manhã.”",
+   "tokens": [
+    "Mein",
+    "Vater",
+    "trinkt",
+    "jeden",
+    "Morgen",
+    "eine",
+    "Tasse",
+    "Kaffee"
+   ],
+   "answer": "Mein Vater trinkt jeden Morgen eine Tasse Kaffee"
+  },
+  {
+   "id": "de-w06-a10-s6",
+   "explanation": "Fische = peixes",
+   "example": {
+    "text": "Es gibt Fische.",
+    "translation": "Há peixes."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es gibt ___. (Há peixes.)",
+   "answers": [
+    "Fische"
+   ]
+  },
+  {
+   "id": "de-w06-a10-s7",
+   "explanation": "Kopie = cópia",
+   "example": {
+    "text": "Das ist eine Kopie.",
+    "translation": "É uma cópia."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Tom liest einen Roman.",
+   "text": "Das ist eine Kopie.",
    "rate": 0.8,
    "options": [
-    "Tom está lendo um romance.",
-    "Você trabalha também aos sábados?",
-    "No que você trabalha?"
+    "É uma cópia.",
+    "O Tom tem uma filha adulta.",
+    "O quarto é muito claro."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você trabalha também aos sábados?” se diz “Arbeitest du auch am Samstag?”.",
-    "“No que você trabalha?” se diz “Was bist du von Beruf?”."
+    "“O Tom tem uma filha adulta.” se diz “Tom hat eine erwachsene Tochter.”.",
+    "“O quarto é muito claro.” se diz “Das Zimmer ist sehr hell.”."
+   ]
+  },
+  {
+   "id": "de-w06-a10-s8",
+   "explanation": "erwachsene = adultos",
+   "example": {
+    "text": "Tom hat eine erwachsene Tochter.",
+    "translation": "O Tom tem uma filha adulta."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O Tom tem uma filha adulta.”",
+   "tokens": [
+    "Tom",
+    "hat",
+    "eine",
+    "erwachsene",
+    "Tochter"
+   ],
+   "answer": "Tom hat eine erwachsene Tochter"
+  },
+  {
+   "id": "de-w06-a10-s9",
+   "explanation": "hell = claro",
+   "example": {
+    "text": "Das Zimmer ist sehr hell.",
+    "translation": "O quarto é muito claro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Zimmer ist sehr ___. (O quarto é muito claro.)",
+   "answers": [
+    "hell"
    ]
   },
   {
    "id": "de-w06-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Arbeitest du auch am Samstag?",
+   "text": "Hast du eine Erklärung dafür?",
    "answers": [
-    "Arbeitest du auch am Samstag?"
+    "Hast du eine Erklärung dafür?"
    ],
-   "explanation": "Você trabalha também aos sábados?",
+   "explanation": "Você tem uma explicação para isso?",
    "lang": "de",
    "example": {
-    "text": "Arbeitest du auch am Samstag?",
-    "translation": "Você trabalha também aos sábados?"
+    "text": "Hast du eine Erklärung dafür?",
+    "translation": "Você tem uma explicação para isso?"
+   }
+  },
+  {
+   "id": "de-w06-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Mann",
+   "line": {
+    "text": "Entschuldigung, wo ist der Bahnhof?",
+    "translation": "Com licença, onde fica a estação?"
+   },
+   "options": [
+    {
+     "text": "Gehen Sie geradeaus und dann nach links.",
+     "translation": "Siga em frente e depois à esquerda.",
+     "ok": true,
+     "reply": {
+      "text": "Danke sehr!",
+      "translation": "Muito obrigado!"
+     }
+    },
+    {
+     "text": "Der Bahnhof ist neben dem Park.",
+     "translation": "A estação fica ao lado do parque.",
+     "ok": true,
+     "reply": {
+      "text": "Ist es weit?",
+      "translation": "É longe?"
+     }
+    },
+    {
+     "text": "Eine Fahrkarte nach Berlin, bitte.",
+     "translation": "Uma passagem para Berlim, por favor.",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "Ele está pedindo informação. Essa frase serve para comprar passagem."
+    }
+   ],
+   "example": {
+    "text": "Gehen Sie geradeaus und dann nach links.",
+    "translation": "Siga em frente e depois à esquerda."
    }
   }
  ],
@@ -325,7 +341,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Arbeitest du auch am Samstag?\nWas bist du von Beruf?\nWir vermissen ihn.",
+  "model": "Hast du eine Erklärung dafür?\nDie Kuh gibt Milch.\nDie Treppe ist sehr alt.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +351,74 @@
  "vocabulary": [
   {
    "id": "de-w06-a10-v1",
-   "term": "Samstag",
-   "translation": "sábado",
-   "example": "Arbeitest du auch am Samstag?",
-   "exampleTranslation": "Você trabalha também aos sábados?"
+   "term": "Erklärung",
+   "translation": "explicação",
+   "example": "Hast du eine Erklärung dafür?",
+   "exampleTranslation": "Você tem uma explicação para isso?"
   },
   {
    "id": "de-w06-a10-v2",
-   "term": "Beruf",
-   "translation": "profissão",
-   "example": "Was bist du von Beruf?",
-   "exampleTranslation": "No que você trabalha?"
+   "term": "die Kuh",
+   "translation": "vaca",
+   "example": "Die Kuh gibt Milch.",
+   "exampleTranslation": "A vaca dá leite."
   },
   {
    "id": "de-w06-a10-v3",
-   "term": "vermissen",
-   "translation": "sentir falta",
-   "example": "Wir vermissen ihn.",
-   "exampleTranslation": "Estamos com saudades dele."
+   "term": "die Treppe",
+   "translation": "escada",
+   "example": "Die Treppe ist sehr alt.",
+   "exampleTranslation": "A escada é muito velha."
   },
   {
    "id": "de-w06-a10-v4",
-   "term": "Geschmack",
-   "translation": "gosto, sabor",
-   "example": "Du hast einen sehr guten Geschmack.",
-   "exampleTranslation": "Você tem muito bom gosto."
-  },
-  {
-   "id": "de-w06-a10-v5",
-   "term": "Deutschland",
-   "translation": "Alemanha",
-   "example": "Wir beide sind aus Deutschland.",
-   "exampleTranslation": "Somos ambos da Alemanha."
-  },
-  {
-   "id": "de-w06-a10-v6",
-   "term": "hungrig",
-   "translation": "com fome",
-   "example": "Wann essen wir? Ich bin hungrig!",
-   "exampleTranslation": "Quando vamos comer? Estou com fome!"
-  },
-  {
-   "id": "de-w06-a10-v7",
-   "term": "Mittag",
-   "translation": "meio-dia",
-   "example": "Ich esse um ein Uhr zu Mittag.",
-   "exampleTranslation": "Eu almoço à uma hora."
-  },
-  {
-   "id": "de-w06-a10-v8",
-   "term": "neugierig",
-   "translation": "curioso",
-   "example": "Ich bin ein bisschen neugierig.",
-   "exampleTranslation": "Estou um pouco curioso."
-  },
-  {
-   "id": "de-w06-a10-v9",
    "term": "Einladung",
    "translation": "convite",
    "example": "Du hast keine Einladung bekommen.",
    "exampleTranslation": "Você não recebeu um convite."
   },
   {
-   "id": "de-w06-a10-v10",
-   "term": "Roman",
-   "translation": "romance (livro)",
-   "example": "Tom liest einen Roman.",
-   "exampleTranslation": "Tom está lendo um romance."
+   "id": "de-w06-a10-v5",
+   "term": "Tasse",
+   "translation": "xícara",
+   "example": "Mein Vater trinkt jeden Morgen eine Tasse Kaffee.",
+   "exampleTranslation": "Meu pai toma uma xícara de café toda manhã."
+  },
+  {
+   "id": "de-w06-a10-v6",
+   "term": "Fische",
+   "translation": "peixes",
+   "example": "Es gibt Fische.",
+   "exampleTranslation": "Há peixes."
+  },
+  {
+   "id": "de-w06-a10-v7",
+   "term": "Kopie",
+   "translation": "cópia",
+   "example": "Das ist eine Kopie.",
+   "exampleTranslation": "É uma cópia."
+  },
+  {
+   "id": "de-w06-a10-v8",
+   "term": "erwachsene",
+   "translation": "adultos",
+   "example": "Tom hat eine erwachsene Tochter.",
+   "exampleTranslation": "O Tom tem uma filha adulta."
+  },
+  {
+   "id": "de-w06-a10-v9",
+   "term": "hell",
+   "translation": "claro",
+   "example": "Das Zimmer ist sehr hell.",
+   "exampleTranslation": "O quarto é muito claro."
   }
  ],
  "sources": [
-  "6197800",
-  "1319541",
-  "1325301",
-  "8836698",
-  "3798135",
-  "1210842",
-  "10267919",
-  "2998172",
+  "8639287",
   "9363437",
-  "1713275"
+  "2884344",
+  "9940863",
+  "1003681",
+  "3086543"
  ]
 }

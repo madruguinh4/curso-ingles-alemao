@@ -1,0 +1,370 @@
+{
+ "id": "de-w12-a12",
+ "weekId": "de-w12",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Möglichkeit",
+     "translation": "possibilidade"
+    },
+    {
+     "term": "die Diskussion",
+     "translation": "discussão"
+    },
+    {
+     "term": "diskutieren",
+     "translation": "discutir (um tema)"
+    },
+    {
+     "term": "überzeugen",
+     "translation": "convencer"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Möglichkeit",
+     "translation": "possibilidade"
+    },
+    {
+     "term": "die Diskussion",
+     "translation": "discussão"
+    },
+    {
+     "term": "diskutieren",
+     "translation": "discutir (um tema)"
+    },
+    {
+     "term": "überzeugen",
+     "translation": "convencer"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ablehnen",
+     "translation": "recusar"
+    },
+    {
+     "term": "akzeptieren",
+     "translation": "aceitar"
+    },
+    {
+     "term": "erlauben",
+     "translation": "permitir"
+    },
+    {
+     "term": "vorbereiten",
+     "translation": "preparar"
+    },
+    {
+     "term": "organisieren",
+     "translation": "organizar"
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ablehnen",
+     "translation": "recusar"
+    },
+    {
+     "term": "akzeptieren",
+     "translation": "aceitar"
+    },
+    {
+     "term": "erlauben",
+     "translation": "permitir"
+    },
+    {
+     "term": "vorbereiten",
+     "translation": "preparar"
+    },
+    {
+     "term": "organisieren",
+     "translation": "organizar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w12-a12-s1",
+   "explanation": "Möglichkeit = possibilidade",
+   "example": {
+    "text": "Es gibt noch eine Möglichkeit.",
+    "translation": "Ainda há uma possibilidade."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Es gibt noch eine Möglichkeit.",
+   "rate": 0.95,
+   "options": [
+    "A discussão foi muito longa.",
+    "Ainda há uma possibilidade.",
+    "Ainda temos que discutir isso."
+   ],
+   "answer": 1,
+   "why": [
+    "“A discussão foi muito longa.” se diz “Die Diskussion war sehr lang.”.",
+    "",
+    "“Ainda temos que discutir isso.” se diz “Wir müssen das noch diskutieren.”."
+   ]
+  },
+  {
+   "id": "de-w12-a12-s2",
+   "explanation": "Diskussion = discussão",
+   "example": {
+    "text": "Die Diskussion war sehr lang.",
+    "translation": "A discussão foi muito longa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A discussão foi muito longa.”",
+   "tokens": [
+    "Die",
+    "Diskussion",
+    "war",
+    "sehr",
+    "lang"
+   ],
+   "answer": "Die Diskussion war sehr lang"
+  },
+  {
+   "id": "de-w12-a12-s3",
+   "explanation": "diskutieren = discutir (um tema)",
+   "example": {
+    "text": "Wir müssen das noch diskutieren.",
+    "translation": "Ainda temos que discutir isso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir müssen das noch ___. (Ainda temos que discutir isso.)",
+   "answers": [
+    "diskutieren"
+   ]
+  },
+  {
+   "id": "de-w12-a12-s4",
+   "explanation": "überzeugen = convencer",
+   "example": {
+    "text": "Du kannst mich nicht überzeugen.",
+    "translation": "Você não consegue me convencer."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du kannst mich nicht überzeugen.",
+   "rate": 0.95,
+   "options": [
+    "Infelizmente tenho que recusar.",
+    "Você não consegue me convencer.",
+    "Não posso aceitar isso."
+   ],
+   "answer": 1,
+   "why": [
+    "“Infelizmente tenho que recusar.” se diz “Ich muss das leider ablehnen.”.",
+    "",
+    "“Não posso aceitar isso.” se diz “Das kann ich nicht akzeptieren.”."
+   ]
+  },
+  {
+   "id": "de-w12-a12-s5",
+   "explanation": "ablehnen = recusar",
+   "example": {
+    "text": "Ich muss das leider ablehnen.",
+    "translation": "Infelizmente tenho que recusar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Infelizmente tenho que recusar.”",
+   "tokens": [
+    "Ich",
+    "muss",
+    "das",
+    "leider",
+    "ablehnen"
+   ],
+   "answer": "Ich muss das leider ablehnen"
+  },
+  {
+   "id": "de-w12-a12-s6",
+   "explanation": "akzeptieren = aceitar",
+   "example": {
+    "text": "Das kann ich nicht akzeptieren.",
+    "translation": "Não posso aceitar isso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das kann ich nicht ___. (Não posso aceitar isso.)",
+   "answers": [
+    "akzeptieren"
+   ]
+  },
+  {
+   "id": "de-w12-a12-s7",
+   "explanation": "erlauben = permitir",
+   "example": {
+    "text": "Das kann ich nicht erlauben.",
+    "translation": "Não posso permitir isso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das kann ich nicht erlauben.",
+   "rate": 0.95,
+   "options": [
+    "Tenho que preparar a comida.",
+    "Estamos organizando uma festa.",
+    "Não posso permitir isso."
+   ],
+   "answer": 2,
+   "why": [
+    "“Tenho que preparar a comida.” se diz “Ich muss das Essen vorbereiten.”.",
+    "“Estamos organizando uma festa.” se diz “Wir organisieren eine Feier.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w12-a12-s8",
+   "explanation": "vorbereiten = preparar",
+   "example": {
+    "text": "Ich muss das Essen vorbereiten.",
+    "translation": "Tenho que preparar a comida."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tenho que preparar a comida.”",
+   "tokens": [
+    "Ich",
+    "muss",
+    "das",
+    "Essen",
+    "vorbereiten"
+   ],
+   "answer": "Ich muss das Essen vorbereiten"
+  },
+  {
+   "id": "de-w12-a12-s9",
+   "explanation": "organisieren = organizar",
+   "example": {
+    "text": "Wir organisieren eine Feier.",
+    "translation": "Estamos organizando uma festa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir ___ eine Feier. (Estamos organizando uma festa.)",
+   "answers": [
+    "organisieren"
+   ]
+  },
+  {
+   "id": "de-w12-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Es gibt noch eine Möglichkeit.",
+   "answers": [
+    "Es gibt noch eine Möglichkeit."
+   ],
+   "explanation": "Ainda há uma possibilidade.",
+   "lang": "de",
+   "example": {
+    "text": "Es gibt noch eine Möglichkeit.",
+    "translation": "Ainda há uma possibilidade."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w12-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Es gibt noch eine Möglichkeit.\nDie Diskussion war sehr lang.\nWir müssen das noch diskutieren.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w12-a12-v1",
+   "term": "die Möglichkeit",
+   "translation": "possibilidade",
+   "example": "Es gibt noch eine Möglichkeit.",
+   "exampleTranslation": "Ainda há uma possibilidade."
+  },
+  {
+   "id": "de-w12-a12-v2",
+   "term": "die Diskussion",
+   "translation": "discussão",
+   "example": "Die Diskussion war sehr lang.",
+   "exampleTranslation": "A discussão foi muito longa."
+  },
+  {
+   "id": "de-w12-a12-v3",
+   "term": "diskutieren",
+   "translation": "discutir (um tema)",
+   "example": "Wir müssen das noch diskutieren.",
+   "exampleTranslation": "Ainda temos que discutir isso."
+  },
+  {
+   "id": "de-w12-a12-v4",
+   "term": "überzeugen",
+   "translation": "convencer",
+   "example": "Du kannst mich nicht überzeugen.",
+   "exampleTranslation": "Você não consegue me convencer."
+  },
+  {
+   "id": "de-w12-a12-v5",
+   "term": "ablehnen",
+   "translation": "recusar",
+   "example": "Ich muss das leider ablehnen.",
+   "exampleTranslation": "Infelizmente tenho que recusar."
+  },
+  {
+   "id": "de-w12-a12-v6",
+   "term": "akzeptieren",
+   "translation": "aceitar",
+   "example": "Das kann ich nicht akzeptieren.",
+   "exampleTranslation": "Não posso aceitar isso."
+  },
+  {
+   "id": "de-w12-a12-v7",
+   "term": "erlauben",
+   "translation": "permitir",
+   "example": "Das kann ich nicht erlauben.",
+   "exampleTranslation": "Não posso permitir isso."
+  },
+  {
+   "id": "de-w12-a12-v8",
+   "term": "vorbereiten",
+   "translation": "preparar",
+   "example": "Ich muss das Essen vorbereiten.",
+   "exampleTranslation": "Tenho que preparar a comida."
+  },
+  {
+   "id": "de-w12-a12-v9",
+   "term": "organisieren",
+   "translation": "organizar",
+   "example": "Wir organisieren eine Feier.",
+   "exampleTranslation": "Estamos organizando uma festa."
+  }
+ ],
+ "sources": []
+}

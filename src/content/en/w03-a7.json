@@ -19,6 +19,14 @@
     {
      "term": "church",
      "translation": "igreja"
+    },
+    {
+     "term": "zoo",
+     "translation": "zoológico"
+    },
+    {
+     "term": "bathroom",
+     "translation": "banheiro"
     }
    ]
   },
@@ -39,6 +47,14 @@
     {
      "term": "church",
      "translation": "igreja"
+    },
+    {
+     "term": "zoo",
+     "translation": "zoológico"
+    },
+    {
+     "term": "bathroom",
+     "translation": "banheiro"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "zoo",
-     "translation": "zoológico"
+     "term": "meal",
+     "translation": "refeição"
     },
     {
-     "term": "bath",
-     "translation": "banho"
-    },
-    {
-     "term": "fun",
-     "translation": "diversão"
+     "term": "moment",
+     "translation": "momento"
     },
     {
      "term": "medicine",
      "translation": "remédio"
+    },
+    {
+     "term": "own",
+     "translation": "próprio"
+    },
+    {
+     "term": "family",
+     "translation": "família"
     }
    ]
   },
@@ -71,62 +91,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "zoo",
-     "translation": "zoológico"
+     "term": "meal",
+     "translation": "refeição"
     },
     {
-     "term": "bath",
-     "translation": "banho"
-    },
-    {
-     "term": "fun",
-     "translation": "diversão"
+     "term": "moment",
+     "translation": "momento"
     },
     {
      "term": "medicine",
      "translation": "remédio"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "laugh",
-     "translation": "rir"
     },
     {
-     "term": "careful",
-     "translation": "cuidadoso"
-    },
-    {
-     "term": "tennis",
-     "translation": "tênis (esporte)"
-    },
-    {
-     "term": "family",
-     "translation": "família"
-    }
-   ]
-  },
-  {
-   "id": "en-w03-a7-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "laugh",
-     "translation": "rir"
-    },
-    {
-     "term": "careful",
-     "translation": "cuidadoso"
-    },
-    {
-     "term": "tennis",
-     "translation": "tênis (esporte)"
+     "term": "own",
+     "translation": "próprio"
     },
     {
      "term": "family",
@@ -147,13 +125,13 @@
    "text": "I don't usually cry.",
    "rate": 0.8,
    "options": [
-    "Tenho cabelos castanhos.",
+    "O chapéu marrom é velho.",
     "Qual é a idade desta igreja?",
     "Eu não costumo chorar."
    ],
    "answer": 2,
    "why": [
-    "“Tenho cabelos castanhos.” se diz “I have brown hair.”.",
+    "“O chapéu marrom é velho.” se diz “The brown hat is old.”.",
     "“Qual é a idade desta igreja?” se diz “How old is this church?”.",
     ""
    ]
@@ -162,19 +140,20 @@
    "id": "en-w03-a7-s2",
    "explanation": "brown = marrom",
    "example": {
-    "text": "I have brown hair.",
-    "translation": "Tenho cabelos castanhos."
+    "text": "The brown hat is old.",
+    "translation": "O chapéu marrom é velho."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Tenho cabelos castanhos.”",
+   "prompt": "Monte: “O chapéu marrom é velho.”",
    "tokens": [
-    "I",
-    "have",
+    "The",
     "brown",
-    "hair"
+    "hat",
+    "is",
+    "old"
    ],
-   "answer": "I have brown hair"
+   "answer": "The brown hat is old"
   },
   {
    "id": "en-w03-a7-s3",
@@ -202,126 +181,103 @@
    "text": "How old is this zoo?",
    "rate": 0.8,
    "options": [
-    "Seu banho está pronto.",
-    "Estou aqui para me divertir.",
+    "Onde fica o banheiro?",
+    "A comida é boa.",
     "Qual a idade deste zoológico?"
    ],
    "answer": 2,
    "why": [
-    "“Seu banho está pronto.” se diz “Your bath is ready.”.",
-    "“Estou aqui para me divertir.” se diz “I'm here to have fun.”.",
+    "“Onde fica o banheiro?” se diz “Where is the bathroom?”.",
+    "“A comida é boa.” se diz “The meal is good.”.",
     ""
    ]
   },
   {
    "id": "en-w03-a7-s5",
-   "explanation": "bath = banho",
+   "explanation": "bathroom = banheiro",
    "example": {
-    "text": "Your bath is ready.",
-    "translation": "Seu banho está pronto."
+    "text": "Where is the bathroom?",
+    "translation": "Onde fica o banheiro?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Seu banho está pronto.”",
+   "prompt": "Monte: “Onde fica o banheiro?”",
    "tokens": [
-    "Your",
-    "bath",
+    "Where",
     "is",
-    "ready"
+    "the",
+    "bathroom"
    ],
-   "answer": "Your bath is ready"
+   "answer": "Where is the bathroom"
   },
   {
    "id": "en-w03-a7-s6",
-   "explanation": "fun = diversão",
+   "explanation": "meal = refeição",
    "example": {
-    "text": "I'm here to have fun.",
-    "translation": "Estou aqui para me divertir."
+    "text": "The meal is good.",
+    "translation": "A comida é boa."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I'm here to have ___. (Estou aqui para me divertir.)",
+   "prompt": "The ___ is good. (A comida é boa.)",
    "answers": [
-    "fun"
+    "meal"
    ]
   },
   {
    "id": "en-w03-a7-s7",
-   "explanation": "medicine = remédio",
+   "explanation": "moment = momento",
    "example": {
-    "text": "What's this medicine?",
-    "translation": "Que medicamento é esse?"
+    "text": "She is in the hospital at the moment.",
+    "translation": "Ela se encontra no hospital neste momento."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "What's this medicine?",
+   "text": "She is in the hospital at the moment.",
    "rate": 0.8,
    "options": [
-    "Eu não gosto de rir.",
-    "Eu sou uma pessoa muito cuidadosa.",
-    "Que medicamento é esse?"
+    "Este remédio age rapidamente?",
+    "Este é o único livro que possuo.",
+    "Ela se encontra no hospital neste momento."
    ],
    "answer": 2,
    "why": [
-    "“Eu não gosto de rir.” se diz “I don't like to laugh.”.",
-    "“Eu sou uma pessoa muito cuidadosa.” se diz “I'm a very careful person.”.",
+    "“Este remédio age rapidamente?” se diz “Does this medicine work quickly?”.",
+    "“Este é o único livro que possuo.” se diz “This is the only book I own.”.",
     ""
    ]
   },
   {
    "id": "en-w03-a7-s8",
-   "explanation": "laugh = rir",
+   "explanation": "medicine = remédio",
    "example": {
-    "text": "I don't like to laugh.",
-    "translation": "Eu não gosto de rir."
+    "text": "Does this medicine work quickly?",
+    "translation": "Este remédio age rapidamente?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu não gosto de rir.”",
+   "prompt": "Monte: “Este remédio age rapidamente?”",
    "tokens": [
-    "I",
-    "don't",
-    "like",
-    "to",
-    "laugh"
+    "Does",
+    "this",
+    "medicine",
+    "work",
+    "quickly"
    ],
-   "answer": "I don't like to laugh"
+   "answer": "Does this medicine work quickly"
   },
   {
    "id": "en-w03-a7-s9",
-   "explanation": "careful = cuidadoso",
+   "explanation": "own = próprio",
    "example": {
-    "text": "I'm a very careful person.",
-    "translation": "Eu sou uma pessoa muito cuidadosa."
+    "text": "This is the only book I own.",
+    "translation": "Este é o único livro que possuo."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I'm a very ___ person. (Eu sou uma pessoa muito cuidadosa.)",
+   "prompt": "This is the only book I ___. (Este é o único livro que possuo.)",
    "answers": [
-    "careful"
-   ]
-  },
-  {
-   "id": "en-w03-a7-s10",
-   "explanation": "tennis = tênis (esporte)",
-   "example": {
-    "text": "You like tennis, don't you?",
-    "translation": "Você gosta de tênis, não gosta?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "You like tennis, don't you?",
-   "rate": 0.8,
-   "options": [
-    "Você gosta de tênis, não gosta?",
-    "Eu não costumo chorar.",
-    "Tenho cabelos castanhos."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu não costumo chorar.” se diz “I don't usually cry.”.",
-    "“Tenho cabelos castanhos.” se diz “I have brown hair.”."
+    "own"
    ]
   },
   {
@@ -389,7 +345,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I don't usually cry.\nI have brown hair.\nHow old is this church?",
+  "model": "I don't usually cry.\nThe brown hat is old.\nHow old is this church?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -408,8 +364,8 @@
    "id": "en-w03-a7-v2",
    "term": "brown",
    "translation": "marrom",
-   "example": "I have brown hair.",
-   "exampleTranslation": "Tenho cabelos castanhos."
+   "example": "The brown hat is old.",
+   "exampleTranslation": "O chapéu marrom é velho."
   },
   {
    "id": "en-w03-a7-v3",
@@ -427,45 +383,38 @@
   },
   {
    "id": "en-w03-a7-v5",
-   "term": "bath",
-   "translation": "banho",
-   "example": "Your bath is ready.",
-   "exampleTranslation": "Seu banho está pronto."
+   "term": "bathroom",
+   "translation": "banheiro",
+   "example": "Where is the bathroom?",
+   "exampleTranslation": "Onde fica o banheiro?"
   },
   {
    "id": "en-w03-a7-v6",
-   "term": "fun",
-   "translation": "diversão",
-   "example": "I'm here to have fun.",
-   "exampleTranslation": "Estou aqui para me divertir."
+   "term": "meal",
+   "translation": "refeição",
+   "example": "The meal is good.",
+   "exampleTranslation": "A comida é boa."
   },
   {
    "id": "en-w03-a7-v7",
-   "term": "medicine",
-   "translation": "remédio",
-   "example": "What's this medicine?",
-   "exampleTranslation": "Que medicamento é esse?"
+   "term": "moment",
+   "translation": "momento",
+   "example": "She is in the hospital at the moment.",
+   "exampleTranslation": "Ela se encontra no hospital neste momento."
   },
   {
    "id": "en-w03-a7-v8",
-   "term": "laugh",
-   "translation": "rir",
-   "example": "I don't like to laugh.",
-   "exampleTranslation": "Eu não gosto de rir."
+   "term": "medicine",
+   "translation": "remédio",
+   "example": "Does this medicine work quickly?",
+   "exampleTranslation": "Este remédio age rapidamente?"
   },
   {
    "id": "en-w03-a7-v9",
-   "term": "careful",
-   "translation": "cuidadoso",
-   "example": "I'm a very careful person.",
-   "exampleTranslation": "Eu sou uma pessoa muito cuidadosa."
-  },
-  {
-   "id": "en-w03-a7-v10",
-   "term": "tennis",
-   "translation": "tênis (esporte)",
-   "example": "You like tennis, don't you?",
-   "exampleTranslation": "Você gosta de tênis, não gosta?"
+   "term": "own",
+   "translation": "próprio",
+   "example": "This is the only book I own.",
+   "exampleTranslation": "Este é o único livro que possuo."
   },
   {
    "id": "en-w03-a7-x1",
@@ -477,14 +426,13 @@
  ],
  "sources": [
   "2271931",
-  "436665",
+  "462616",
   "59672",
   "436249",
-  "64041",
-  "2570869",
-  "3822482",
-  "3823129",
-  "5126493",
-  "2954577"
+  "2136",
+  "2659816",
+  "8543524",
+  "1540663",
+  "7907754"
  ]
 }

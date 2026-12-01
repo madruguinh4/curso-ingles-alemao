@@ -9,20 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "bathroom",
-     "translation": "banheiro"
-    },
-    {
-     "term": "airport",
-     "translation": "aeroporto"
-    },
-    {
      "term": "stone",
      "translation": "pedra"
     },
     {
-     "term": "supermarket",
-     "translation": "supermercado"
+     "term": "snake",
+     "translation": "cobra"
+    },
+    {
+     "term": "sale",
+     "translation": "venda, liquidação"
+    },
+    {
+     "term": "bowl",
+     "translation": "tigela"
     }
    ]
   },
@@ -33,30 +33,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "bathroom",
-     "translation": "banheiro"
-    },
-    {
-     "term": "airport",
-     "translation": "aeroporto"
-    },
-    {
      "term": "stone",
      "translation": "pedra"
     },
     {
-     "term": "supermarket",
-     "translation": "supermercado"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "drop",
-     "translation": "gota, derrubar"
+     "term": "snake",
+     "translation": "cobra"
     },
     {
      "term": "sale",
@@ -65,10 +47,28 @@
     {
      "term": "bowl",
      "translation": "tigela"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "climb",
+     "translation": "escalar"
     },
     {
-     "term": "mouse",
-     "translation": "rato"
+     "term": "cream",
+     "translation": "creme"
+    },
+    {
+     "term": "dollar",
+     "translation": "dólar"
+    },
+    {
+     "term": "king",
+     "translation": "rei"
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "drop",
-     "translation": "gota, derrubar"
+     "term": "climb",
+     "translation": "escalar"
     },
     {
-     "term": "sale",
-     "translation": "venda, liquidação"
+     "term": "cream",
+     "translation": "creme"
     },
     {
-     "term": "bowl",
-     "translation": "tigela"
+     "term": "dollar",
+     "translation": "dólar"
     },
     {
-     "term": "mouse",
-     "translation": "rato"
+     "term": "king",
+     "translation": "rei"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -101,12 +101,8 @@
    "type": "words",
    "items": [
     {
-     "term": "stand",
-     "translation": "ficar de pé"
-    },
-    {
-     "term": "quickly",
-     "translation": "rapidamente"
+     "term": "birth",
+     "translation": "nascimento"
     },
     {
      "term": "café",
@@ -129,12 +125,8 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "stand",
-     "translation": "ficar de pé"
-    },
-    {
-     "term": "quickly",
-     "translation": "rapidamente"
+     "term": "birth",
+     "translation": "nascimento"
     },
     {
      "term": "café",
@@ -153,105 +145,49 @@
   },
   {
    "id": "en-w05-a7-s1",
-   "explanation": "bathroom = banheiro",
-   "example": {
-    "text": "There was no bathroom.",
-    "translation": "Não havia banheiro."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "There was no bathroom.",
-   "rate": 0.8,
-   "options": [
-    "Esta é uma foto de um aeroporto.",
-    "Você tem um coração de pedra.",
-    "Não havia banheiro."
-   ],
-   "answer": 2,
-   "why": [
-    "“Esta é uma foto de um aeroporto.” se diz “This is a picture of an airport.”.",
-    "“Você tem um coração de pedra.” se diz “You have a heart of stone.”.",
-    ""
-   ]
-  },
-  {
-   "id": "en-w05-a7-s2",
-   "explanation": "airport = aeroporto",
-   "example": {
-    "text": "This is a picture of an airport.",
-    "translation": "Esta é uma foto de um aeroporto."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Esta é uma foto de um aeroporto.”",
-   "tokens": [
-    "This",
-    "is",
-    "a",
-    "picture",
-    "of",
-    "an",
-    "airport"
-   ],
-   "answer": "This is a picture of an airport"
-  },
-  {
-   "id": "en-w05-a7-s3",
    "explanation": "stone = pedra",
    "example": {
     "text": "You have a heart of stone.",
     "translation": "Você tem um coração de pedra."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "You have a heart of ___. (Você tem um coração de pedra.)",
-   "answers": [
-    "stone"
-   ]
-  },
-  {
-   "id": "en-w05-a7-s4",
-   "explanation": "supermarket = supermercado",
-   "example": {
-    "text": "I usually do my shopping at this supermarket.",
-    "translation": "Eu geralmente faço compras neste supermercado."
-   },
    "type": "listen",
    "skill": "listening",
-   "text": "I usually do my shopping at this supermarket.",
+   "text": "You have a heart of stone.",
    "rate": 0.8,
    "options": [
-    "Não derrube essa xícara.",
+    "Tom estava com medo da cobra.",
     "Estava à venda.",
-    "Eu geralmente faço compras neste supermercado."
+    "Você tem um coração de pedra."
    ],
    "answer": 2,
    "why": [
-    "“Não derrube essa xícara.” se diz “Don't drop that cup.”.",
+    "“Tom estava com medo da cobra.” se diz “Tom was afraid of the snake.”.",
     "“Estava à venda.” se diz “It was on sale.”.",
     ""
    ]
   },
   {
-   "id": "en-w05-a7-s5",
-   "explanation": "drop = gota, derrubar",
+   "id": "en-w05-a7-s2",
+   "explanation": "snake = cobra",
    "example": {
-    "text": "Don't drop that cup.",
-    "translation": "Não derrube essa xícara."
+    "text": "Tom was afraid of the snake.",
+    "translation": "Tom estava com medo da cobra."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Não derrube essa xícara.”",
+   "prompt": "Monte: “Tom estava com medo da cobra.”",
    "tokens": [
-    "Don't",
-    "drop",
-    "that",
-    "cup"
+    "Tom",
+    "was",
+    "afraid",
+    "of",
+    "the",
+    "snake"
    ],
-   "answer": "Don't drop that cup"
+   "answer": "Tom was afraid of the snake"
   },
   {
-   "id": "en-w05-a7-s6",
+   "id": "en-w05-a7-s3",
    "explanation": "sale = venda, liquidação",
    "example": {
     "text": "It was on sale.",
@@ -265,7 +201,7 @@
    ]
   },
   {
-   "id": "en-w05-a7-s7",
+   "id": "en-w05-a7-s4",
    "explanation": "bowl = tigela",
    "example": {
     "text": "Do you have a soup bowl?",
@@ -276,85 +212,120 @@
    "text": "Do you have a soup bowl?",
    "rate": 0.8,
    "options": [
-    "Você tem uma tigela para sopa?",
-    "Era um rato.",
-    "Como você suporta esse frio?"
+    "Esta montanha é difícil de escalar.",
+    "Eu amo sorvete de chocolate!",
+    "Você tem uma tigela para sopa?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Esta montanha é difícil de escalar.” se diz “This mountain is difficult to climb.”.",
+    "“Eu amo sorvete de chocolate!” se diz “I like chocolate ice cream!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w05-a7-s5",
+   "explanation": "climb = escalar",
+   "example": {
+    "text": "This mountain is difficult to climb.",
+    "translation": "Esta montanha é difícil de escalar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esta montanha é difícil de escalar.”",
+   "tokens": [
+    "This",
+    "mountain",
+    "is",
+    "difficult",
+    "to",
+    "climb"
+   ],
+   "answer": "This mountain is difficult to climb"
+  },
+  {
+   "id": "en-w05-a7-s6",
+   "explanation": "cream = creme",
+   "example": {
+    "text": "I like chocolate ice cream!",
+    "translation": "Eu amo sorvete de chocolate!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I like chocolate ice ___! (Eu amo sorvete de chocolate!)",
+   "answers": [
+    "cream"
+   ]
+  },
+  {
+   "id": "en-w05-a7-s7",
+   "explanation": "dollar = dólar",
+   "example": {
+    "text": "Can I borrow a dollar?",
+    "translation": "Posso pegar um dólar emprestado?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Can I borrow a dollar?",
+   "rate": 0.8,
+   "options": [
+    "Posso pegar um dólar emprestado?",
+    "Foi um bom rei.",
+    "Qual é sua data de nascimento?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Era um rato.” se diz “It was a mouse.”.",
-    "“Como você suporta esse frio?” se diz “How do you stand this cold?”."
+    "“Foi um bom rei.” se diz “He was a good king.”.",
+    "“Qual é sua data de nascimento?” se diz “What's your date of birth?”."
    ]
   },
   {
    "id": "en-w05-a7-s8",
-   "explanation": "mouse = rato",
+   "explanation": "king = rei",
    "example": {
-    "text": "It was a mouse.",
-    "translation": "Era um rato."
+    "text": "He was a good king.",
+    "translation": "Foi um bom rei."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Era um rato.”",
+   "prompt": "Monte: “Foi um bom rei.”",
    "tokens": [
-    "It",
+    "He",
     "was",
     "a",
-    "mouse"
+    "good",
+    "king"
    ],
-   "answer": "It was a mouse"
+   "answer": "He was a good king"
   },
   {
    "id": "en-w05-a7-s9",
-   "explanation": "stand = ficar de pé",
+   "explanation": "birth = nascimento",
    "example": {
-    "text": "How do you stand this cold?",
-    "translation": "Como você suporta esse frio?"
+    "text": "What's your date of birth?",
+    "translation": "Qual é sua data de nascimento?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "How do you ___ this cold? (Como você suporta esse frio?)",
+   "prompt": "What's your date of ___? (Qual é sua data de nascimento?)",
    "answers": [
-    "stand"
-   ]
-  },
-  {
-   "id": "en-w05-a7-s10",
-   "explanation": "quickly = rapidamente",
-   "example": {
-    "text": "Does this medicine work quickly?",
-    "translation": "Este remédio age rapidamente?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Does this medicine work quickly?",
-   "rate": 0.8,
-   "options": [
-    "Este remédio age rapidamente?",
-    "Não havia banheiro.",
-    "Esta é uma foto de um aeroporto."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Não havia banheiro.” se diz “There was no bathroom.”.",
-    "“Esta é uma foto de um aeroporto.” se diz “This is a picture of an airport.”."
+    "birth"
    ]
   },
   {
    "id": "en-w05-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "There was no bathroom.",
+   "text": "You have a heart of stone.",
    "answers": [
-    "There was no bathroom."
+    "You have a heart of stone."
    ],
-   "explanation": "Não havia banheiro.",
+   "explanation": "Você tem um coração de pedra.",
    "lang": "en",
    "example": {
-    "text": "There was no bathroom.",
-    "translation": "Não havia banheiro."
+    "text": "You have a heart of stone.",
+    "translation": "Você tem um coração de pedra."
    }
   },
   {
@@ -407,7 +378,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "There was no bathroom.\nThis is a picture of an airport.\nYou have a heart of stone.",
+  "model": "You have a heart of stone.\nTom was afraid of the snake.\nIt was on sale.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -417,73 +388,66 @@
  "vocabulary": [
   {
    "id": "en-w05-a7-v1",
-   "term": "bathroom",
-   "translation": "banheiro",
-   "example": "There was no bathroom.",
-   "exampleTranslation": "Não havia banheiro."
-  },
-  {
-   "id": "en-w05-a7-v2",
-   "term": "airport",
-   "translation": "aeroporto",
-   "example": "This is a picture of an airport.",
-   "exampleTranslation": "Esta é uma foto de um aeroporto."
-  },
-  {
-   "id": "en-w05-a7-v3",
    "term": "stone",
    "translation": "pedra",
    "example": "You have a heart of stone.",
    "exampleTranslation": "Você tem um coração de pedra."
   },
   {
-   "id": "en-w05-a7-v4",
-   "term": "supermarket",
-   "translation": "supermercado",
-   "example": "I usually do my shopping at this supermarket.",
-   "exampleTranslation": "Eu geralmente faço compras neste supermercado."
+   "id": "en-w05-a7-v2",
+   "term": "snake",
+   "translation": "cobra",
+   "example": "Tom was afraid of the snake.",
+   "exampleTranslation": "Tom estava com medo da cobra."
   },
   {
-   "id": "en-w05-a7-v5",
-   "term": "drop",
-   "translation": "gota, derrubar",
-   "example": "Don't drop that cup.",
-   "exampleTranslation": "Não derrube essa xícara."
-  },
-  {
-   "id": "en-w05-a7-v6",
+   "id": "en-w05-a7-v3",
    "term": "sale",
    "translation": "venda, liquidação",
    "example": "It was on sale.",
    "exampleTranslation": "Estava à venda."
   },
   {
-   "id": "en-w05-a7-v7",
+   "id": "en-w05-a7-v4",
    "term": "bowl",
    "translation": "tigela",
    "example": "Do you have a soup bowl?",
    "exampleTranslation": "Você tem uma tigela para sopa?"
   },
   {
+   "id": "en-w05-a7-v5",
+   "term": "climb",
+   "translation": "escalar",
+   "example": "This mountain is difficult to climb.",
+   "exampleTranslation": "Esta montanha é difícil de escalar."
+  },
+  {
+   "id": "en-w05-a7-v6",
+   "term": "cream",
+   "translation": "creme",
+   "example": "I like chocolate ice cream!",
+   "exampleTranslation": "Eu amo sorvete de chocolate!"
+  },
+  {
+   "id": "en-w05-a7-v7",
+   "term": "dollar",
+   "translation": "dólar",
+   "example": "Can I borrow a dollar?",
+   "exampleTranslation": "Posso pegar um dólar emprestado?"
+  },
+  {
    "id": "en-w05-a7-v8",
-   "term": "mouse",
-   "translation": "rato",
-   "example": "It was a mouse.",
-   "exampleTranslation": "Era um rato."
+   "term": "king",
+   "translation": "rei",
+   "example": "He was a good king.",
+   "exampleTranslation": "Foi um bom rei."
   },
   {
    "id": "en-w05-a7-v9",
-   "term": "stand",
-   "translation": "ficar de pé",
-   "example": "How do you stand this cold?",
-   "exampleTranslation": "Como você suporta esse frio?"
-  },
-  {
-   "id": "en-w05-a7-v10",
-   "term": "quickly",
-   "translation": "rapidamente",
-   "example": "Does this medicine work quickly?",
-   "exampleTranslation": "Este remédio age rapidamente?"
+   "term": "birth",
+   "translation": "nascimento",
+   "example": "What's your date of birth?",
+   "exampleTranslation": "Qual é sua data de nascimento?"
   },
   {
    "id": "en-w05-a7-x1",
@@ -508,15 +472,14 @@
   }
  ],
  "sources": [
-  "64040",
-  "55759",
   "7954656",
-  "254898",
-  "50488",
+  "9286996",
   "2649132",
   "2494048",
-  "35797",
-  "3592248",
-  "1540663"
+  "59176",
+  "855364",
+  "12370665",
+  "1356323",
+  "3730767"
  ]
 }

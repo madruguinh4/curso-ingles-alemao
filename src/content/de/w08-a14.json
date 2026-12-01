@@ -1,0 +1,371 @@
+{
+ "id": "de-w08-a14",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Dezember",
+     "translation": "dezembro"
+    },
+    {
+     "term": "das Jahrhundert",
+     "translation": "século"
+    },
+    {
+     "term": "selten",
+     "translation": "raramente"
+    },
+    {
+     "term": "täglich",
+     "translation": "diariamente"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Dezember",
+     "translation": "dezembro"
+    },
+    {
+     "term": "das Jahrhundert",
+     "translation": "século"
+    },
+    {
+     "term": "selten",
+     "translation": "raramente"
+    },
+    {
+     "term": "täglich",
+     "translation": "diariamente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Schülerin",
+     "translation": "aluna"
+    },
+    {
+     "term": "die Aufgabe",
+     "translation": "tarefa"
+    },
+    {
+     "term": "die Note",
+     "translation": "nota"
+    },
+    {
+     "term": "das Zeugnis",
+     "translation": "boletim, certificado"
+    },
+    {
+     "term": "der Kugelschreiber",
+     "translation": "caneta"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Schülerin",
+     "translation": "aluna"
+    },
+    {
+     "term": "die Aufgabe",
+     "translation": "tarefa"
+    },
+    {
+     "term": "die Note",
+     "translation": "nota"
+    },
+    {
+     "term": "das Zeugnis",
+     "translation": "boletim, certificado"
+    },
+    {
+     "term": "der Kugelschreiber",
+     "translation": "caneta"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w08-a14-s1",
+   "explanation": "Dezember = dezembro",
+   "example": {
+    "text": "Im Dezember ist Weihnachten.",
+    "translation": "Em dezembro é Natal."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Im Dezember ist Weihnachten.",
+   "rate": 0.8,
+   "options": [
+    "O castelo tem um século.",
+    "Raramente como carne.",
+    "Em dezembro é Natal."
+   ],
+   "answer": 2,
+   "why": [
+    "“O castelo tem um século.” se diz “Das Schloss ist ein Jahrhundert alt.”.",
+    "“Raramente como carne.” se diz “Ich esse selten Fleisch.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w08-a14-s2",
+   "explanation": "Jahrhundert = século",
+   "example": {
+    "text": "Das Schloss ist ein Jahrhundert alt.",
+    "translation": "O castelo tem um século."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O castelo tem um século.”",
+   "tokens": [
+    "Das",
+    "Schloss",
+    "ist",
+    "ein",
+    "Jahrhundert",
+    "alt"
+   ],
+   "answer": "Das Schloss ist ein Jahrhundert alt"
+  },
+  {
+   "id": "de-w08-a14-s3",
+   "explanation": "selten = raramente",
+   "example": {
+    "text": "Ich esse selten Fleisch.",
+    "translation": "Raramente como carne."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich esse ___ Fleisch. (Raramente como carne.)",
+   "answers": [
+    "selten"
+   ]
+  },
+  {
+   "id": "de-w08-a14-s4",
+   "explanation": "täglich = diariamente",
+   "example": {
+    "text": "Ich lerne täglich Deutsch.",
+    "translation": "Estudo alemão diariamente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich lerne täglich Deutsch.",
+   "rate": 0.8,
+   "options": [
+    "A aluna é muito boa.",
+    "A tarefa é muito fácil.",
+    "Estudo alemão diariamente."
+   ],
+   "answer": 2,
+   "why": [
+    "“A aluna é muito boa.” se diz “Die Schülerin ist sehr gut.”.",
+    "“A tarefa é muito fácil.” se diz “Die Aufgabe ist sehr leicht.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w08-a14-s5",
+   "explanation": "Schülerin = aluna",
+   "example": {
+    "text": "Die Schülerin ist sehr gut.",
+    "translation": "A aluna é muito boa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A aluna é muito boa.”",
+   "tokens": [
+    "Die",
+    "Schülerin",
+    "ist",
+    "sehr",
+    "gut"
+   ],
+   "answer": "Die Schülerin ist sehr gut"
+  },
+  {
+   "id": "de-w08-a14-s6",
+   "explanation": "Aufgabe = tarefa",
+   "example": {
+    "text": "Die Aufgabe ist sehr leicht.",
+    "translation": "A tarefa é muito fácil."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist sehr leicht. (A tarefa é muito fácil.)",
+   "answers": [
+    "Aufgabe"
+   ]
+  },
+  {
+   "id": "de-w08-a14-s7",
+   "explanation": "Note = nota",
+   "example": {
+    "text": "Ich habe eine gute Note.",
+    "translation": "Tirei uma nota boa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich habe eine gute Note.",
+   "rate": 0.8,
+   "options": [
+    "O boletim foi muito bom.",
+    "O senhor tem uma caneta?",
+    "Tirei uma nota boa."
+   ],
+   "answer": 2,
+   "why": [
+    "“O boletim foi muito bom.” se diz “Das Zeugnis war sehr gut.”.",
+    "“O senhor tem uma caneta?” se diz “Haben Sie einen Kugelschreiber?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w08-a14-s8",
+   "explanation": "Zeugnis = boletim, certificado",
+   "example": {
+    "text": "Das Zeugnis war sehr gut.",
+    "translation": "O boletim foi muito bom."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O boletim foi muito bom.”",
+   "tokens": [
+    "Das",
+    "Zeugnis",
+    "war",
+    "sehr",
+    "gut"
+   ],
+   "answer": "Das Zeugnis war sehr gut"
+  },
+  {
+   "id": "de-w08-a14-s9",
+   "explanation": "Kugelschreiber = caneta",
+   "example": {
+    "text": "Haben Sie einen Kugelschreiber?",
+    "translation": "O senhor tem uma caneta?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Haben Sie einen ___? (O senhor tem uma caneta?)",
+   "answers": [
+    "Kugelschreiber"
+   ]
+  },
+  {
+   "id": "de-w08-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Im Dezember ist Weihnachten.",
+   "answers": [
+    "Im Dezember ist Weihnachten."
+   ],
+   "explanation": "Em dezembro é Natal.",
+   "lang": "de",
+   "example": {
+    "text": "Im Dezember ist Weihnachten.",
+    "translation": "Em dezembro é Natal."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w08-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Im Dezember ist Weihnachten.\nDas Schloss ist ein Jahrhundert alt.\nIch esse selten Fleisch.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w08-a14-v1",
+   "term": "der Dezember",
+   "translation": "dezembro",
+   "example": "Im Dezember ist Weihnachten.",
+   "exampleTranslation": "Em dezembro é Natal."
+  },
+  {
+   "id": "de-w08-a14-v2",
+   "term": "das Jahrhundert",
+   "translation": "século",
+   "example": "Das Schloss ist ein Jahrhundert alt.",
+   "exampleTranslation": "O castelo tem um século."
+  },
+  {
+   "id": "de-w08-a14-v3",
+   "term": "selten",
+   "translation": "raramente",
+   "example": "Ich esse selten Fleisch.",
+   "exampleTranslation": "Raramente como carne."
+  },
+  {
+   "id": "de-w08-a14-v4",
+   "term": "täglich",
+   "translation": "diariamente",
+   "example": "Ich lerne täglich Deutsch.",
+   "exampleTranslation": "Estudo alemão diariamente."
+  },
+  {
+   "id": "de-w08-a14-v5",
+   "term": "die Schülerin",
+   "translation": "aluna",
+   "example": "Die Schülerin ist sehr gut.",
+   "exampleTranslation": "A aluna é muito boa."
+  },
+  {
+   "id": "de-w08-a14-v6",
+   "term": "die Aufgabe",
+   "translation": "tarefa",
+   "example": "Die Aufgabe ist sehr leicht.",
+   "exampleTranslation": "A tarefa é muito fácil."
+  },
+  {
+   "id": "de-w08-a14-v7",
+   "term": "die Note",
+   "translation": "nota",
+   "example": "Ich habe eine gute Note.",
+   "exampleTranslation": "Tirei uma nota boa."
+  },
+  {
+   "id": "de-w08-a14-v8",
+   "term": "das Zeugnis",
+   "translation": "boletim, certificado",
+   "example": "Das Zeugnis war sehr gut.",
+   "exampleTranslation": "O boletim foi muito bom."
+  },
+  {
+   "id": "de-w08-a14-v9",
+   "term": "der Kugelschreiber",
+   "translation": "caneta",
+   "example": "Haben Sie einen Kugelschreiber?",
+   "exampleTranslation": "O senhor tem uma caneta?"
+  }
+ ],
+ "sources": []
+}

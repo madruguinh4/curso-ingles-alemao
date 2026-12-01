@@ -2,31 +2,27 @@
  "id": "en-w02-a9",
  "weekId": "en-w02",
  "language": "en",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "cake",
-     "translation": "bolo"
+     "term": "Give",
+     "translation": "dar"
     },
     {
-     "term": "uncle",
-     "translation": "tio"
+     "term": "song",
+     "translation": "canção"
     },
     {
-     "term": "guess",
-     "translation": "adivinhar"
+     "term": "begin",
+     "translation": "começar"
     },
     {
-     "term": "share",
-     "translation": "dividir"
-    },
-    {
-     "term": "hand",
-     "translation": "mão"
+     "term": "desk",
+     "translation": "escrivaninha"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "cake",
-     "translation": "bolo"
+     "term": "Give",
+     "translation": "dar"
     },
     {
-     "term": "uncle",
-     "translation": "tio"
+     "term": "song",
+     "translation": "canção"
     },
     {
-     "term": "guess",
-     "translation": "adivinhar"
+     "term": "begin",
+     "translation": "começar"
     },
     {
-     "term": "share",
-     "translation": "dividir"
-    },
-    {
-     "term": "hand",
-     "translation": "mão"
+     "term": "desk",
+     "translation": "escrivaninha"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "strange",
-     "translation": "estranho"
+     "term": "become",
+     "translation": "tornar-se"
     },
     {
-     "term": "little",
-     "translation": "pequeno, pouco"
+     "term": "share",
+     "translation": "dividir"
     },
     {
-     "term": "afraid",
-     "translation": "com medo"
+     "term": "hand",
+     "translation": "mão"
     },
     {
-     "term": "winter",
-     "translation": "inverno"
+     "term": "size",
+     "translation": "tamanho"
     },
     {
-     "term": "waiter",
-     "translation": "garçom"
+     "term": "green",
+     "translation": "verde"
     }
    ]
   },
@@ -91,232 +83,256 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "strange",
-     "translation": "estranho"
+     "term": "become",
+     "translation": "tornar-se"
     },
     {
-     "term": "little",
-     "translation": "pequeno, pouco"
+     "term": "share",
+     "translation": "dividir"
     },
     {
-     "term": "afraid",
-     "translation": "com medo"
+     "term": "hand",
+     "translation": "mão"
     },
     {
-     "term": "winter",
-     "translation": "inverno"
+     "term": "size",
+     "translation": "tamanho"
     },
     {
-     "term": "waiter",
-     "translation": "garçom"
+     "term": "green",
+     "translation": "verde"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w02-a9-s1",
-   "explanation": "cake = bolo",
+   "explanation": "Give = dar",
    "example": {
-    "text": "I love cake.",
-    "translation": "Eu adoro bolo."
+    "text": "Give it to me, please.",
+    "translation": "Dê isso para mim, por favor."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I love cake.",
+   "text": "Give it to me, please.",
    "rate": 0.8,
    "options": [
-    "Eu adoro bolo.",
-    "Quantos anos tem seu tio?",
-    "Você pode adivinhar o que eu tenho?"
+    "Dê isso para mim, por favor.",
+    "Você conhece essa música?",
+    "Estou pronto para começar."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Quantos anos tem seu tio?” se diz “How old is your uncle?”.",
-    "“Você pode adivinhar o que eu tenho?” se diz “Can you guess what I have?”."
+    "“Você conhece essa música?” se diz “Do you know that song?”.",
+    "“Estou pronto para começar.” se diz “I'm ready to begin.”."
    ]
   },
   {
    "id": "en-w02-a9-s2",
-   "explanation": "uncle = tio",
+   "explanation": "song = canção",
    "example": {
-    "text": "How old is your uncle?",
-    "translation": "Quantos anos tem seu tio?"
+    "text": "Do you know that song?",
+    "translation": "Você conhece essa música?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Quantos anos tem seu tio?”",
+   "prompt": "Monte: “Você conhece essa música?”",
    "tokens": [
-    "How",
-    "old",
-    "is",
-    "your",
-    "uncle"
+    "Do",
+    "you",
+    "know",
+    "that",
+    "song"
    ],
-   "answer": "How old is your uncle"
+   "answer": "Do you know that song"
   },
   {
    "id": "en-w02-a9-s3",
-   "explanation": "guess = adivinhar",
+   "explanation": "begin = começar",
    "example": {
-    "text": "Can you guess what I have?",
-    "translation": "Você pode adivinhar o que eu tenho?"
+    "text": "I'm ready to begin.",
+    "translation": "Estou pronto para começar."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Can you ___ what I have? (Você pode adivinhar o que eu tenho?)",
+   "prompt": "I'm ready to ___. (Estou pronto para começar.)",
    "answers": [
-    "guess"
+    "begin"
    ]
   },
   {
    "id": "en-w02-a9-s4",
+   "explanation": "desk = escrivaninha",
+   "example": {
+    "text": "My desk is old.",
+    "translation": "Minha mesa é velha."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My desk is old.",
+   "rate": 0.8,
+   "options": [
+    "Minha mesa é velha.",
+    "Meu sonho é me tornar professor.",
+    "Eu posso compartilhar."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Meu sonho é me tornar professor.” se diz “My dream is to become a teacher.”.",
+    "“Eu posso compartilhar.” se diz “I can share.”."
+   ]
+  },
+  {
+   "id": "en-w02-a9-s5",
+   "explanation": "become = tornar-se",
+   "example": {
+    "text": "My dream is to become a teacher.",
+    "translation": "Meu sonho é me tornar professor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu sonho é me tornar professor.”",
+   "tokens": [
+    "My",
+    "dream",
+    "is",
+    "to",
+    "become",
+    "a",
+    "teacher"
+   ],
+   "answer": "My dream is to become a teacher"
+  },
+  {
+   "id": "en-w02-a9-s6",
    "explanation": "share = dividir",
    "example": {
     "text": "I can share.",
     "translation": "Eu posso compartilhar."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I can share.",
-   "rate": 0.8,
-   "options": [
-    "Eu posso compartilhar.",
-    "Que é isso em sua mão?",
-    "Que história esquisita!"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Que é isso em sua mão?” se diz “What's that in your hand?”.",
-    "“Que história esquisita!” se diz “What a strange story!”."
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I can ___. (Eu posso compartilhar.)",
+   "answers": [
+    "share"
    ]
   },
   {
-   "id": "en-w02-a9-s5",
+   "id": "en-w02-a9-s7",
    "explanation": "hand = mão",
    "example": {
     "text": "What's that in your hand?",
     "translation": "Que é isso em sua mão?"
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Que é isso em sua mão?”",
-   "tokens": [
-    "What's",
-    "that",
-    "in",
-    "your",
-    "hand"
-   ],
-   "answer": "What's that in your hand"
-  },
-  {
-   "id": "en-w02-a9-s6",
-   "explanation": "strange = estranho",
-   "example": {
-    "text": "What a strange story!",
-    "translation": "Que história esquisita!"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "What a ___ story! (Que história esquisita!)",
-   "answers": [
-    "strange"
-   ]
-  },
-  {
-   "id": "en-w02-a9-s7",
-   "explanation": "little = pequeno, pouco",
-   "example": {
-    "text": "It is a little cold.",
-    "translation": "Está um pouco frio."
-   },
    "type": "listen",
    "skill": "listening",
-   "text": "It is a little cold.",
+   "text": "What's that in your hand?",
    "rate": 0.8,
    "options": [
-    "Está um pouco frio.",
-    "Eu acho que não é verdade.",
-    "Eu amo o inverno."
+    "Que é isso em sua mão?",
+    "Você sabe qual é o seu tamanho?",
+    "Que fruta é verde?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eu acho que não é verdade.” se diz “I'm afraid it's not true.”.",
-    "“Eu amo o inverno.” se diz “I love winter.”."
+    "“Você sabe qual é o seu tamanho?” se diz “Do you know your size?”.",
+    "“Que fruta é verde?” se diz “What fruit is green?”."
    ]
   },
   {
    "id": "en-w02-a9-s8",
-   "explanation": "afraid = com medo",
+   "explanation": "size = tamanho",
    "example": {
-    "text": "I'm afraid it's not true.",
-    "translation": "Eu acho que não é verdade."
+    "text": "Do you know your size?",
+    "translation": "Você sabe qual é o seu tamanho?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu acho que não é verdade.”",
+   "prompt": "Monte: “Você sabe qual é o seu tamanho?”",
    "tokens": [
-    "I'm",
-    "afraid",
-    "it's",
-    "not",
-    "true"
+    "Do",
+    "you",
+    "know",
+    "your",
+    "size"
    ],
-   "answer": "I'm afraid it's not true"
+   "answer": "Do you know your size"
   },
   {
    "id": "en-w02-a9-s9",
-   "explanation": "winter = inverno",
+   "explanation": "green = verde",
    "example": {
-    "text": "I love winter.",
-    "translation": "Eu amo o inverno."
+    "text": "What fruit is green?",
+    "translation": "Que fruta é verde?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I love ___. (Eu amo o inverno.)",
+   "prompt": "What fruit is ___? (Que fruta é verde?)",
    "answers": [
-    "winter"
-   ]
-  },
-  {
-   "id": "en-w02-a9-s10",
-   "explanation": "waiter = garçom",
-   "example": {
-    "text": "I'm not a waiter.",
-    "translation": "Não sou garçom."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I'm not a waiter.",
-   "rate": 0.8,
-   "options": [
-    "Não sou garçom.",
-    "Eu adoro bolo.",
-    "Quantos anos tem seu tio?"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu adoro bolo.” se diz “I love cake.”.",
-    "“Quantos anos tem seu tio?” se diz “How old is your uncle?”."
+    "green"
    ]
   },
   {
    "id": "en-w02-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I love cake.",
+   "text": "Give it to me, please.",
    "answers": [
-    "I love cake."
+    "Give it to me, please."
    ],
-   "explanation": "Eu adoro bolo.",
+   "explanation": "Dê isso para mim, por favor.",
    "lang": "en",
    "example": {
-    "text": "I love cake.",
-    "translation": "Eu adoro bolo."
+    "text": "Give it to me, please.",
+    "translation": "Dê isso para mim, por favor."
+   }
+  },
+  {
+   "id": "en-w02-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Hi! What do you do?",
+    "translation": "Oi! O que você faz?"
+   },
+   "options": [
+    {
+     "text": "I'm a teacher.",
+     "translation": "Eu sou professor.",
+     "ok": true,
+     "reply": {
+      "text": "Great! I work in a hospital.",
+      "translation": "Que ótimo! Eu trabalho em um hospital."
+     }
+    },
+    {
+     "text": "I'm a student.",
+     "translation": "Eu sou estudante.",
+     "ok": true,
+     "reply": {
+      "text": "Nice! My brother is a student too.",
+      "translation": "Legal! Meu irmão também é estudante."
+     }
+    },
+    {
+     "text": "I'm twenty years old.",
+     "translation": "Eu tenho vinte anos.",
+     "ok": false,
+     "reply": {
+      "text": "What?",
+      "translation": "O quê?"
+     },
+     "why": "Ele perguntou o que você faz, não a sua idade."
+    }
+   ],
+   "example": {
+    "text": "I'm a teacher.",
+    "translation": "Eu sou professor."
    }
   }
  ],
@@ -325,7 +341,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I love cake.\nHow old is your uncle?\nCan you guess what I have?",
+  "model": "Give it to me, please.\nDo you know that song?\nI'm ready to begin.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +351,77 @@
  "vocabulary": [
   {
    "id": "en-w02-a9-v1",
-   "term": "cake",
-   "translation": "bolo",
-   "example": "I love cake.",
-   "exampleTranslation": "Eu adoro bolo."
+   "term": "Give",
+   "translation": "dar",
+   "example": "Give it to me, please.",
+   "exampleTranslation": "Dê isso para mim, por favor."
   },
   {
    "id": "en-w02-a9-v2",
-   "term": "uncle",
-   "translation": "tio",
-   "example": "How old is your uncle?",
-   "exampleTranslation": "Quantos anos tem seu tio?"
+   "term": "song",
+   "translation": "canção",
+   "example": "Do you know that song?",
+   "exampleTranslation": "Você conhece essa música?"
   },
   {
    "id": "en-w02-a9-v3",
-   "term": "guess",
-   "translation": "adivinhar",
-   "example": "Can you guess what I have?",
-   "exampleTranslation": "Você pode adivinhar o que eu tenho?"
+   "term": "begin",
+   "translation": "começar",
+   "example": "I'm ready to begin.",
+   "exampleTranslation": "Estou pronto para começar."
   },
   {
    "id": "en-w02-a9-v4",
+   "term": "desk",
+   "translation": "escrivaninha",
+   "example": "My desk is old.",
+   "exampleTranslation": "Minha mesa é velha."
+  },
+  {
+   "id": "en-w02-a9-v5",
+   "term": "become",
+   "translation": "tornar-se",
+   "example": "My dream is to become a teacher.",
+   "exampleTranslation": "Meu sonho é me tornar professor."
+  },
+  {
+   "id": "en-w02-a9-v6",
    "term": "share",
    "translation": "dividir",
    "example": "I can share.",
    "exampleTranslation": "Eu posso compartilhar."
   },
   {
-   "id": "en-w02-a9-v5",
+   "id": "en-w02-a9-v7",
    "term": "hand",
    "translation": "mão",
    "example": "What's that in your hand?",
    "exampleTranslation": "Que é isso em sua mão?"
   },
   {
-   "id": "en-w02-a9-v6",
-   "term": "strange",
-   "translation": "estranho",
-   "example": "What a strange story!",
-   "exampleTranslation": "Que história esquisita!"
-  },
-  {
-   "id": "en-w02-a9-v7",
-   "term": "little",
-   "translation": "pequeno, pouco",
-   "example": "It is a little cold.",
-   "exampleTranslation": "Está um pouco frio."
-  },
-  {
    "id": "en-w02-a9-v8",
-   "term": "afraid",
-   "translation": "com medo",
-   "example": "I'm afraid it's not true.",
-   "exampleTranslation": "Eu acho que não é verdade."
+   "term": "size",
+   "translation": "tamanho",
+   "example": "Do you know your size?",
+   "exampleTranslation": "Você sabe qual é o seu tamanho?"
   },
   {
    "id": "en-w02-a9-v9",
-   "term": "winter",
-   "translation": "inverno",
-   "example": "I love winter.",
-   "exampleTranslation": "Eu amo o inverno."
-  },
-  {
-   "id": "en-w02-a9-v10",
-   "term": "waiter",
-   "translation": "garçom",
-   "example": "I'm not a waiter.",
-   "exampleTranslation": "Não sou garçom."
+   "term": "green",
+   "translation": "verde",
+   "example": "What fruit is green?",
+   "exampleTranslation": "Que fruta é verde?"
   }
  ],
  "sources": [
-  "3825948",
-  "70997",
-  "246634",
+  "41825",
+  "2951735",
+  "2548680",
+  "250633",
+  "251938",
   "3041937",
   "2535071",
-  "1449783",
-  "488166",
-  "2545437",
-  "3818513",
-  "11170579"
+  "54165",
+  "464570"
  ]
 }

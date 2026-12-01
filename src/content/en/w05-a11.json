@@ -1,0 +1,381 @@
+{
+ "id": "en-w05-a11",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "cow",
+     "translation": "vaca"
+    },
+    {
+     "term": "middle",
+     "translation": "meio"
+    },
+    {
+     "term": "event",
+     "translation": "evento"
+    },
+    {
+     "term": "potato",
+     "translation": "batata"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "cow",
+     "translation": "vaca"
+    },
+    {
+     "term": "middle",
+     "translation": "meio"
+    },
+    {
+     "term": "event",
+     "translation": "evento"
+    },
+    {
+     "term": "potato",
+     "translation": "batata"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "neighbor",
+     "translation": "vizinho"
+    },
+    {
+     "term": "social",
+     "translation": "social"
+    },
+    {
+     "term": "group",
+     "translation": "grupo"
+    },
+    {
+     "term": "October",
+     "translation": "outubro"
+    },
+    {
+     "term": "purple",
+     "translation": "roxo"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "neighbor",
+     "translation": "vizinho"
+    },
+    {
+     "term": "social",
+     "translation": "social"
+    },
+    {
+     "term": "group",
+     "translation": "grupo"
+    },
+    {
+     "term": "October",
+     "translation": "outubro"
+    },
+    {
+     "term": "purple",
+     "translation": "roxo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w05-a11-s1",
+   "explanation": "cow = vaca",
+   "example": {
+    "text": "This is my cow.",
+    "translation": "Esta é a minha vaca."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This is my cow.",
+   "rate": 0.8,
+   "options": [
+    "Eu não tenho um nome do meio.",
+    "Este é um evento importante.",
+    "Esta é a minha vaca."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu não tenho um nome do meio.” se diz “I don't have a middle name.”.",
+    "“Este é um evento importante.” se diz “This is an important event.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w05-a11-s2",
+   "explanation": "middle = meio",
+   "example": {
+    "text": "I don't have a middle name.",
+    "translation": "Eu não tenho um nome do meio."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não tenho um nome do meio.”",
+   "tokens": [
+    "I",
+    "don't",
+    "have",
+    "a",
+    "middle",
+    "name"
+   ],
+   "answer": "I don't have a middle name"
+  },
+  {
+   "id": "en-w05-a11-s3",
+   "explanation": "event = evento",
+   "example": {
+    "text": "This is an important event.",
+    "translation": "Este é um evento importante."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This is an important ___. (Este é um evento importante.)",
+   "answers": [
+    "event"
+   ]
+  },
+  {
+   "id": "en-w05-a11-s4",
+   "explanation": "potato = batata",
+   "example": {
+    "text": "He likes potato salad.",
+    "translation": "Ele gosta de salada de batatas."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "He likes potato salad.",
+   "rate": 0.8,
+   "options": [
+    "Ele gosta de salada de batatas.",
+    "Temos um novo vizinho.",
+    "Isso é um problema social?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Temos um novo vizinho.” se diz “We have a new neighbor.”.",
+    "“Isso é um problema social?” se diz “Is it a social problem?”."
+   ]
+  },
+  {
+   "id": "en-w05-a11-s5",
+   "explanation": "neighbor = vizinho",
+   "example": {
+    "text": "We have a new neighbor.",
+    "translation": "Temos um novo vizinho."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Temos um novo vizinho.”",
+   "tokens": [
+    "We",
+    "have",
+    "a",
+    "new",
+    "neighbor"
+   ],
+   "answer": "We have a new neighbor"
+  },
+  {
+   "id": "en-w05-a11-s6",
+   "explanation": "social = social",
+   "example": {
+    "text": "Is it a social problem?",
+    "translation": "Isso é um problema social?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Is it a ___ problem? (Isso é um problema social?)",
+   "answers": [
+    "social"
+   ]
+  },
+  {
+   "id": "en-w05-a11-s7",
+   "explanation": "group = grupo",
+   "example": {
+    "text": "He is the group leader.",
+    "translation": "Ele é o líder do grupo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "He is the group leader.",
+   "rate": 0.8,
+   "options": [
+    "Ele é o líder do grupo.",
+    "O meu aniversário é em outubro.",
+    "A saia dela é roxa."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O meu aniversário é em outubro.” se diz “My birthday is in October.”.",
+    "“A saia dela é roxa.” se diz “Her skirt is purple.”."
+   ]
+  },
+  {
+   "id": "en-w05-a11-s8",
+   "explanation": "October = outubro",
+   "example": {
+    "text": "My birthday is in October.",
+    "translation": "O meu aniversário é em outubro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O meu aniversário é em outubro.”",
+   "tokens": [
+    "My",
+    "birthday",
+    "is",
+    "in",
+    "October"
+   ],
+   "answer": "My birthday is in October"
+  },
+  {
+   "id": "en-w05-a11-s9",
+   "explanation": "purple = roxo",
+   "example": {
+    "text": "Her skirt is purple.",
+    "translation": "A saia dela é roxa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Her skirt is ___. (A saia dela é roxa.)",
+   "answers": [
+    "purple"
+   ]
+  },
+  {
+   "id": "en-w05-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "This is my cow.",
+   "answers": [
+    "This is my cow."
+   ],
+   "explanation": "Esta é a minha vaca.",
+   "lang": "en",
+   "example": {
+    "text": "This is my cow.",
+    "translation": "Esta é a minha vaca."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w05-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "This is my cow.\nI don't have a middle name.\nThis is an important event.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w05-a11-v1",
+   "term": "cow",
+   "translation": "vaca",
+   "example": "This is my cow.",
+   "exampleTranslation": "Esta é a minha vaca."
+  },
+  {
+   "id": "en-w05-a11-v2",
+   "term": "middle",
+   "translation": "meio",
+   "example": "I don't have a middle name.",
+   "exampleTranslation": "Eu não tenho um nome do meio."
+  },
+  {
+   "id": "en-w05-a11-v3",
+   "term": "event",
+   "translation": "evento",
+   "example": "This is an important event.",
+   "exampleTranslation": "Este é um evento importante."
+  },
+  {
+   "id": "en-w05-a11-v4",
+   "term": "potato",
+   "translation": "batata",
+   "example": "He likes potato salad.",
+   "exampleTranslation": "Ele gosta de salada de batatas."
+  },
+  {
+   "id": "en-w05-a11-v5",
+   "term": "neighbor",
+   "translation": "vizinho",
+   "example": "We have a new neighbor.",
+   "exampleTranslation": "Temos um novo vizinho."
+  },
+  {
+   "id": "en-w05-a11-v6",
+   "term": "social",
+   "translation": "social",
+   "example": "Is it a social problem?",
+   "exampleTranslation": "Isso é um problema social?"
+  },
+  {
+   "id": "en-w05-a11-v7",
+   "term": "group",
+   "translation": "grupo",
+   "example": "He is the group leader.",
+   "exampleTranslation": "Ele é o líder do grupo."
+  },
+  {
+   "id": "en-w05-a11-v8",
+   "term": "October",
+   "translation": "outubro",
+   "example": "My birthday is in October.",
+   "exampleTranslation": "O meu aniversário é em outubro."
+  },
+  {
+   "id": "en-w05-a11-v9",
+   "term": "purple",
+   "translation": "roxo",
+   "example": "Her skirt is purple.",
+   "exampleTranslation": "A saia dela é roxa."
+  }
+ ],
+ "sources": [
+  "2626687",
+  "2891379",
+  "55578",
+  "1721091",
+  "2546299",
+  "3214500",
+  "1671738",
+  "3821846",
+  "11146705"
+ ]
+}

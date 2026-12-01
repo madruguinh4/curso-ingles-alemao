@@ -2,27 +2,19 @@
  "id": "de-w16-a8",
  "weekId": "de-w16",
  "language": "de",
- "title": "Mais palavras e conversa",
+ "title": "Leitura: Das Boot",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "erreicht",
-     "translation": "alcançado"
+     "term": "beides",
+     "translation": "os dois"
     },
     {
-     "term": "Vorschlag",
-     "translation": "sugestão"
-    },
-    {
-     "term": "Europa",
-     "translation": "Europa"
-    },
-    {
-     "term": "berühmt",
-     "translation": "famoso"
+     "term": "wären",
+     "translation": "fôssemos"
     }
    ]
   },
@@ -33,241 +25,140 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "erreicht",
-     "translation": "alcançado"
+     "term": "beides",
+     "translation": "os dois"
     },
     {
-     "term": "Vorschlag",
-     "translation": "sugestão"
-    },
-    {
-     "term": "Europa",
-     "translation": "Europa"
-    },
-    {
-     "term": "berühmt",
-     "translation": "famoso"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "hilfreich",
-     "translation": "útil, prestativo"
-    },
-    {
-     "term": "fröhlich",
-     "translation": "alegre"
-    },
-    {
-     "term": "deiner",
-     "translation": "sua (depois de an, in, mit)"
-    },
-    {
-     "term": "recht",
-     "translation": "razão, certo"
-    }
-   ]
-  },
-  {
-   "id": "de-w16-a8-m2",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "hilfreich",
-     "translation": "útil, prestativo"
-    },
-    {
-     "term": "fröhlich",
-     "translation": "alegre"
-    },
-    {
-     "term": "deiner",
-     "translation": "sua (depois de an, in, mit)"
-    },
-    {
-     "term": "recht",
-     "translation": "razão, certo"
+     "term": "wären",
+     "translation": "fôssemos"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w16-a8-s1",
-   "explanation": "erreicht = alcançado",
+   "explanation": "Wenn ich reich wäre, würde ich ein Boot kaufen. = Se eu fosse rico, compraria um barco.",
    "example": {
-    "text": "Ich habe mein Ziel erreicht.",
-    "translation": "Alcancei o meu objetivo."
+    "text": "Wenn ich reich wäre, würde ich ein Boot kaufen.",
+    "translation": "Se eu fosse rico, compraria um barco."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich habe mein Ziel erreicht.",
+   "text": "Wenn ich reich wäre, würde ich ein Boot kaufen.",
    "rate": 1.05,
    "options": [
-    "Alcancei o meu objetivo.",
-    "Ele aceitou a minha ideia.",
-    "Eu gostaria muito de morar na Europa."
+    "Se eu fosse rico, compraria um barco.",
+    "Minha esposa preferiria comprar uma casa.",
+    "Ela diz que um barco seria caro demais."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Ele aceitou a minha ideia.” se diz “Er nahm meinen Vorschlag an.”.",
-    "“Eu gostaria muito de morar na Europa.” se diz “Ich würde sehr gern in Europa wohnen.”."
+    "“Minha esposa preferiria comprar uma casa.” se diz “Meine Frau würde lieber ein Haus kaufen.”.",
+    "“Ela diz que um barco seria caro demais.” se diz “Sie sagt, dass ein Boot zu teuer wäre.”."
    ]
   },
   {
    "id": "de-w16-a8-s2",
-   "explanation": "Vorschlag = sugestão",
+   "explanation": "Meine Frau würde lieber ein Haus kaufen. = Minha esposa preferiria comprar uma casa.",
    "example": {
-    "text": "Er nahm meinen Vorschlag an.",
-    "translation": "Ele aceitou a minha ideia."
+    "text": "Meine Frau würde lieber ein Haus kaufen.",
+    "translation": "Minha esposa preferiria comprar uma casa."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Ele aceitou a minha ideia.”",
+   "prompt": "Monte: “Minha esposa preferiria comprar uma casa.”",
    "tokens": [
-    "Er",
-    "nahm",
-    "meinen",
-    "Vorschlag",
-    "an"
+    "Meine",
+    "Frau",
+    "würde",
+    "lieber",
+    "ein",
+    "Haus",
+    "kaufen"
    ],
-   "answer": "Er nahm meinen Vorschlag an"
+   "answer": "Meine Frau würde lieber ein Haus kaufen"
   },
   {
    "id": "de-w16-a8-s3",
-   "explanation": "Europa = Europa",
+   "explanation": "Sie sagt, dass ein Boot zu teuer wäre. = Ela diz que um barco seria caro demais.",
    "example": {
-    "text": "Ich würde sehr gern in Europa wohnen.",
-    "translation": "Eu gostaria muito de morar na Europa."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich würde sehr gern in ___ wohnen. (Eu gostaria muito de morar na Europa.)",
-   "answers": [
-    "Europa"
-   ]
-  },
-  {
-   "id": "de-w16-a8-s4",
-   "explanation": "berühmt = famoso",
-   "example": {
-    "text": "Maria will reich und berühmt werden.",
-    "translation": "Maria quer ficar rica e famosa."
+    "text": "Sie sagt, dass ein Boot zu teuer wäre.",
+    "translation": "Ela diz que um barco seria caro demais."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Maria will reich und berühmt werden.",
+   "text": "Sie sagt, dass ein Boot zu teuer wäre.",
    "rate": 1.05,
    "options": [
-    "Maria quer ficar rica e famosa.",
-    "Uma segunda opinião seria muito útil.",
-    "Bom dia a todos, disse ela alegremente."
+    "Ela diz que um barco seria caro demais.",
+    "Poderíamos ter os dois se fôssemos muito ricos!",
+    "Se eu fosse rico, compraria um barco."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Uma segunda opinião seria muito útil.” se diz “Eine zweite Meinung wäre sehr hilfreich.”.",
-    "“Bom dia a todos, disse ela alegremente.” se diz “Einen guten Morgen an alle, sagte sie fröhlich.”."
-   ]
-  },
-  {
-   "id": "de-w16-a8-s5",
-   "explanation": "hilfreich = útil, prestativo",
-   "example": {
-    "text": "Eine zweite Meinung wäre sehr hilfreich.",
-    "translation": "Uma segunda opinião seria muito útil."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Uma segunda opinião seria muito útil.”",
-   "tokens": [
-    "Eine",
-    "zweite",
-    "Meinung",
-    "wäre",
-    "sehr",
-    "hilfreich"
-   ],
-   "answer": "Eine zweite Meinung wäre sehr hilfreich"
-  },
-  {
-   "id": "de-w16-a8-s6",
-   "explanation": "fröhlich = alegre",
-   "example": {
-    "text": "Einen guten Morgen an alle, sagte sie fröhlich.",
-    "translation": "Bom dia a todos, disse ela alegremente."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Einen guten Morgen an alle, sagte sie ___. (Bom dia a todos, disse ela alegremente.)",
-   "answers": [
-    "fröhlich"
+    "“Poderíamos ter os dois se fôssemos muito ricos!” se diz “Wir könnten beides haben, wenn wir sehr reich wären!”.",
+    "“Se eu fosse rico, compraria um barco.” se diz “Wenn ich reich wäre, würde ich ein Boot kaufen.”."
    ]
   },
   {
    "id": "de-w16-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich habe mein Ziel erreicht.",
+   "text": "Wir könnten beides haben, wenn wir sehr reich wären!",
    "answers": [
-    "Ich habe mein Ziel erreicht."
+    "Wir könnten beides haben, wenn wir sehr reich wären!"
    ],
-   "explanation": "Alcancei o meu objetivo.",
+   "explanation": "Poderíamos ter os dois se fôssemos muito ricos!",
    "lang": "de",
    "example": {
-    "text": "Ich habe mein Ziel erreicht.",
-    "translation": "Alcancei o meu objetivo."
+    "text": "Wir könnten beides haben, wenn wir sehr reich wären!",
+    "translation": "Poderíamos ter os dois se fôssemos muito ricos!"
    }
   },
   {
-   "id": "de-w16-a8-chat",
-   "type": "chat",
-   "skill": "reading",
-   "explanation": "Responda ao que a pessoa disse.",
-   "speaker": "Ana",
-   "line": {
-    "text": "Ich bin immer müde. Was würdest du tun?",
-    "translation": "Estou sempre cansada. O que você faria?"
-   },
-   "options": [
+   "type": "reading",
+   "title": "Das Boot",
+   "sentences": [
     {
-     "text": "An deiner Stelle würde ich mehr schlafen.",
-     "translation": "No seu lugar, eu dormiria mais.",
-     "ok": true,
-     "reply": {
-      "text": "Ja, du hast recht.",
-      "translation": "Sim, você tem razão."
-     }
+     "text": "Wenn ich reich wäre, würde ich ein Boot kaufen.",
+     "translation": "Se eu fosse rico, compraria um barco."
     },
     {
-     "text": "Ich würde zum Arzt gehen.",
-     "translation": "Eu iria ao médico.",
-     "ok": true,
-     "reply": {
-      "text": "Gut, ich rufe morgen an.",
-      "translation": "Certo, ligo amanhã."
-     }
+     "text": "Meine Frau würde lieber ein Haus kaufen.",
+     "translation": "Minha esposa preferiria comprar uma casa."
     },
     {
-     "text": "Wenn ich würde schlafen.",
-     "translation": "(frase com erro)",
-     "ok": false,
-     "reply": {
-      "text": "Wie bitte?",
-      "translation": "Como?"
-     },
-     "why": "Com wenn, o verbo vai para o fim: Wenn ich schlafen würde…"
+     "text": "Sie sagt, dass ein Boot zu teuer wäre.",
+     "translation": "Ela diz que um barco seria caro demais."
+    },
+    {
+     "text": "Wir könnten beides haben, wenn wir sehr reich wären!",
+     "translation": "Poderíamos ter os dois se fôssemos muito ricos!"
     }
+   ]
+  },
+  {
+   "id": "de-w16-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que a esposa prefere?",
+   "options": [
+    "Um barco",
+    "Viajar",
+    "Uma casa"
+   ],
+   "answer": 2,
+   "explanation": "Uma casa.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
    ],
    "example": {
-    "text": "An deiner Stelle würde ich mehr schlafen.",
-    "translation": "No seu lugar, eu dormiria mais."
+    "text": "Meine Frau würde lieber ein Haus kaufen.",
+    "translation": "Minha esposa preferiria comprar uma casa."
    }
   }
  ],
@@ -276,7 +167,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich habe mein Ziel erreicht.\nEr nahm meinen Vorschlag an.\nIch würde sehr gern in Europa wohnen.",
+  "model": "Wenn ich reich wäre, würde ich ein Boot kaufen.\nMeine Frau würde lieber ein Haus kaufen.\nSie sagt, dass ein Boot zu teuer wäre.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -285,68 +176,19 @@
  },
  "vocabulary": [
   {
-   "id": "de-w16-a8-v1",
-   "term": "erreicht",
-   "translation": "alcançado",
-   "example": "Ich habe mein Ziel erreicht.",
-   "exampleTranslation": "Alcancei o meu objetivo."
-  },
-  {
-   "id": "de-w16-a8-v2",
-   "term": "Vorschlag",
-   "translation": "sugestão",
-   "example": "Er nahm meinen Vorschlag an.",
-   "exampleTranslation": "Ele aceitou a minha ideia."
-  },
-  {
-   "id": "de-w16-a8-v3",
-   "term": "Europa",
-   "translation": "Europa",
-   "example": "Ich würde sehr gern in Europa wohnen.",
-   "exampleTranslation": "Eu gostaria muito de morar na Europa."
-  },
-  {
-   "id": "de-w16-a8-v4",
-   "term": "berühmt",
-   "translation": "famoso",
-   "example": "Maria will reich und berühmt werden.",
-   "exampleTranslation": "Maria quer ficar rica e famosa."
-  },
-  {
-   "id": "de-w16-a8-v5",
-   "term": "hilfreich",
-   "translation": "útil, prestativo",
-   "example": "Eine zweite Meinung wäre sehr hilfreich.",
-   "exampleTranslation": "Uma segunda opinião seria muito útil."
-  },
-  {
-   "id": "de-w16-a8-v6",
-   "term": "fröhlich",
-   "translation": "alegre",
-   "example": "Einen guten Morgen an alle, sagte sie fröhlich.",
-   "exampleTranslation": "Bom dia a todos, disse ela alegremente."
-  },
-  {
    "id": "de-w16-a8-x1",
-   "term": "deiner",
-   "translation": "sua (depois de an, in, mit)",
-   "example": "An deiner Stelle würde ich mehr schlafen.",
-   "exampleTranslation": "No seu lugar, eu dormiria mais."
+   "term": "beides",
+   "translation": "os dois",
+   "example": "Wir könnten beides haben, wenn wir sehr reich wären!",
+   "exampleTranslation": "Poderíamos ter os dois se fôssemos muito ricos!"
   },
   {
    "id": "de-w16-a8-x2",
-   "term": "recht",
-   "translation": "razão, certo",
-   "example": "Ja, du hast recht.",
-   "exampleTranslation": "Sim, você tem razão."
+   "term": "wären",
+   "translation": "fôssemos",
+   "example": "Wir könnten beides haben, wenn wir sehr reich wären!",
+   "exampleTranslation": "Poderíamos ter os dois se fôssemos muito ricos!"
   }
  ],
- "sources": [
-  "2682033",
-  "789286",
-  "9941898",
-  "7208003",
-  "7879662",
-  "3844800"
- ]
+ "sources": []
 }

@@ -1,0 +1,380 @@
+{
+ "id": "en-w07-a11",
+ "weekId": "en-w07",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "quit",
+     "translation": "largar"
+    },
+    {
+     "term": "Anyway",
+     "translation": "de qualquer modo"
+    },
+    {
+     "term": "cross",
+     "translation": "atravessar"
+    },
+    {
+     "term": "himself",
+     "translation": "ele mesmo"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "quit",
+     "translation": "largar"
+    },
+    {
+     "term": "Anyway",
+     "translation": "de qualquer modo"
+    },
+    {
+     "term": "cross",
+     "translation": "atravessar"
+    },
+    {
+     "term": "himself",
+     "translation": "ele mesmo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ill",
+     "translation": "doente"
+    },
+    {
+     "term": "violin",
+     "translation": "violino"
+    },
+    {
+     "term": "gas",
+     "translation": "gasolina"
+    },
+    {
+     "term": "suit",
+     "translation": "terno"
+    },
+    {
+     "term": "somewhere",
+     "translation": "em algum lugar"
+    }
+   ]
+  },
+  {
+   "id": "en-w07-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ill",
+     "translation": "doente"
+    },
+    {
+     "term": "violin",
+     "translation": "violino"
+    },
+    {
+     "term": "gas",
+     "translation": "gasolina"
+    },
+    {
+     "term": "suit",
+     "translation": "terno"
+    },
+    {
+     "term": "somewhere",
+     "translation": "em algum lugar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w07-a11-s1",
+   "explanation": "quit = largar",
+   "example": {
+    "text": "Do you want to quit?",
+    "translation": "Você quer sair?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Do you want to quit?",
+   "rate": 0.8,
+   "options": [
+    "Você quer sair?",
+    "Enfim, eu não gosto.",
+    "Ele vai atravessar o rio."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Enfim, eu não gosto.” se diz “Anyway, I don't like it.”.",
+    "“Ele vai atravessar o rio.” se diz “He's going to cross the river.”."
+   ]
+  },
+  {
+   "id": "en-w07-a11-s2",
+   "explanation": "Anyway = de qualquer modo",
+   "example": {
+    "text": "Anyway, I don't like it.",
+    "translation": "Enfim, eu não gosto."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Enfim, eu não gosto.”",
+   "tokens": [
+    "Anyway",
+    "I",
+    "don't",
+    "like",
+    "it"
+   ],
+   "answer": "Anyway I don't like it"
+  },
+  {
+   "id": "en-w07-a11-s3",
+   "explanation": "cross = atravessar",
+   "example": {
+    "text": "He's going to cross the river.",
+    "translation": "Ele vai atravessar o rio."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He's going to ___ the river. (Ele vai atravessar o rio.)",
+   "answers": [
+    "cross"
+   ]
+  },
+  {
+   "id": "en-w07-a11-s4",
+   "explanation": "himself = ele mesmo",
+   "example": {
+    "text": "He's there by himself.",
+    "translation": "Ele está lá sozinho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "He's there by himself.",
+   "rate": 0.8,
+   "options": [
+    "Receio que ele esteja doente.",
+    "Ele está lá sozinho.",
+    "Você tem um violino?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Receio que ele esteja doente.” se diz “I'm afraid he is ill.”.",
+    "",
+    "“Você tem um violino?” se diz “Do you have a violin?”."
+   ]
+  },
+  {
+   "id": "en-w07-a11-s5",
+   "explanation": "ill = doente",
+   "example": {
+    "text": "I'm afraid he is ill.",
+    "translation": "Receio que ele esteja doente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Receio que ele esteja doente.”",
+   "tokens": [
+    "I'm",
+    "afraid",
+    "he",
+    "is",
+    "ill"
+   ],
+   "answer": "I'm afraid he is ill"
+  },
+  {
+   "id": "en-w07-a11-s6",
+   "explanation": "violin = violino",
+   "example": {
+    "text": "Do you have a violin?",
+    "translation": "Você tem um violino?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you have a ___? (Você tem um violino?)",
+   "answers": [
+    "violin"
+   ]
+  },
+  {
+   "id": "en-w07-a11-s7",
+   "explanation": "gas = gasolina",
+   "example": {
+    "text": "Where is the gas station?",
+    "translation": "Onde fica o posto de combustível?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Where is the gas station?",
+   "rate": 0.8,
+   "options": [
+    "Não tenho terno.",
+    "Onde fica o posto de combustível?",
+    "Eu sei que está lá em algum lugar."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não tenho terno.” se diz “I don't have a suit.”.",
+    "",
+    "“Eu sei que está lá em algum lugar.” se diz “I know it's there somewhere.”."
+   ]
+  },
+  {
+   "id": "en-w07-a11-s8",
+   "explanation": "suit = terno",
+   "example": {
+    "text": "I don't have a suit.",
+    "translation": "Não tenho terno."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não tenho terno.”",
+   "tokens": [
+    "I",
+    "don't",
+    "have",
+    "a",
+    "suit"
+   ],
+   "answer": "I don't have a suit"
+  },
+  {
+   "id": "en-w07-a11-s9",
+   "explanation": "somewhere = em algum lugar",
+   "example": {
+    "text": "I know it's there somewhere.",
+    "translation": "Eu sei que está lá em algum lugar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I know it's there ___. (Eu sei que está lá em algum lugar.)",
+   "answers": [
+    "somewhere"
+   ]
+  },
+  {
+   "id": "en-w07-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Do you want to quit?",
+   "answers": [
+    "Do you want to quit?"
+   ],
+   "explanation": "Você quer sair?",
+   "lang": "en",
+   "example": {
+    "text": "Do you want to quit?",
+    "translation": "Você quer sair?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w07-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Do you want to quit?\nAnyway, I don't like it.\nHe's going to cross the river.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w07-a11-v1",
+   "term": "quit",
+   "translation": "largar",
+   "example": "Do you want to quit?",
+   "exampleTranslation": "Você quer sair?"
+  },
+  {
+   "id": "en-w07-a11-v2",
+   "term": "Anyway",
+   "translation": "de qualquer modo",
+   "example": "Anyway, I don't like it.",
+   "exampleTranslation": "Enfim, eu não gosto."
+  },
+  {
+   "id": "en-w07-a11-v3",
+   "term": "cross",
+   "translation": "atravessar",
+   "example": "He's going to cross the river.",
+   "exampleTranslation": "Ele vai atravessar o rio."
+  },
+  {
+   "id": "en-w07-a11-v4",
+   "term": "himself",
+   "translation": "ele mesmo",
+   "example": "He's there by himself.",
+   "exampleTranslation": "Ele está lá sozinho."
+  },
+  {
+   "id": "en-w07-a11-v5",
+   "term": "ill",
+   "translation": "doente",
+   "example": "I'm afraid he is ill.",
+   "exampleTranslation": "Receio que ele esteja doente."
+  },
+  {
+   "id": "en-w07-a11-v6",
+   "term": "violin",
+   "translation": "violino",
+   "example": "Do you have a violin?",
+   "exampleTranslation": "Você tem um violino?"
+  },
+  {
+   "id": "en-w07-a11-v7",
+   "term": "gas",
+   "translation": "gasolina",
+   "example": "Where is the gas station?",
+   "exampleTranslation": "Onde fica o posto de combustível?"
+  },
+  {
+   "id": "en-w07-a11-v8",
+   "term": "suit",
+   "translation": "terno",
+   "example": "I don't have a suit.",
+   "exampleTranslation": "Não tenho terno."
+  },
+  {
+   "id": "en-w07-a11-v9",
+   "term": "somewhere",
+   "translation": "em algum lugar",
+   "example": "I know it's there somewhere.",
+   "exampleTranslation": "Eu sei que está lá em algum lugar."
+  }
+ ],
+ "sources": [
+  "2011468",
+  "36979",
+  "1931996",
+  "8526018",
+  "303093",
+  "69795",
+  "4506181",
+  "2276024",
+  "3820681"
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "id": "de-w11-a12",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "das Fitnessstudio",
+     "translation": "academia"
+    },
+    {
+     "term": "malen",
+     "translation": "pintar"
+    },
+    {
+     "term": "zeichnen",
+     "translation": "desenhar"
+    },
+    {
+     "term": "sammeln",
+     "translation": "colecionar"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Fitnessstudio",
+     "translation": "academia"
+    },
+    {
+     "term": "malen",
+     "translation": "pintar"
+    },
+    {
+     "term": "zeichnen",
+     "translation": "desenhar"
+    },
+    {
+     "term": "sammeln",
+     "translation": "colecionar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Ausstellung",
+     "translation": "exposição"
+    },
+    {
+     "term": "das Konzert",
+     "translation": "show, concerto"
+    },
+    {
+     "term": "die Eintrittskarte",
+     "translation": "ingresso"
+    },
+    {
+     "term": "die Sendung",
+     "translation": "programa (de TV)"
+    },
+    {
+     "term": "die Werbung",
+     "translation": "propaganda"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Ausstellung",
+     "translation": "exposição"
+    },
+    {
+     "term": "das Konzert",
+     "translation": "show, concerto"
+    },
+    {
+     "term": "die Eintrittskarte",
+     "translation": "ingresso"
+    },
+    {
+     "term": "die Sendung",
+     "translation": "programa (de TV)"
+    },
+    {
+     "term": "die Werbung",
+     "translation": "propaganda"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w11-a12-s1",
+   "explanation": "Fitnessstudio = academia",
+   "example": {
+    "text": "Ich gehe heute ins Fitnessstudio.",
+    "translation": "Hoje vou à academia."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich gehe heute ins Fitnessstudio.",
+   "rate": 0.95,
+   "options": [
+    "Minha filha pinta bem.",
+    "Não sei desenhar.",
+    "Hoje vou à academia."
+   ],
+   "answer": 2,
+   "why": [
+    "“Minha filha pinta bem.” se diz “Meine Tochter kann gut malen.”.",
+    "“Não sei desenhar.” se diz “Ich kann nicht zeichnen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w11-a12-s2",
+   "explanation": "malen = pintar",
+   "example": {
+    "text": "Meine Tochter kann gut malen.",
+    "translation": "Minha filha pinta bem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Minha filha pinta bem.”",
+   "tokens": [
+    "Meine",
+    "Tochter",
+    "kann",
+    "gut",
+    "malen"
+   ],
+   "answer": "Meine Tochter kann gut malen"
+  },
+  {
+   "id": "de-w11-a12-s3",
+   "explanation": "zeichnen = desenhar",
+   "example": {
+    "text": "Ich kann nicht zeichnen.",
+    "translation": "Não sei desenhar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich kann nicht ___. (Não sei desenhar.)",
+   "answers": [
+    "zeichnen"
+   ]
+  },
+  {
+   "id": "de-w11-a12-s4",
+   "explanation": "sammeln = colecionar",
+   "example": {
+    "text": "Ich mag es, Steine zu sammeln.",
+    "translation": "Gosto de colecionar pedras."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich mag es, Steine zu sammeln.",
+   "rate": 0.95,
+   "options": [
+    "A exposição é no museu.",
+    "O show começa às oito.",
+    "Gosto de colecionar pedras."
+   ],
+   "answer": 2,
+   "why": [
+    "“A exposição é no museu.” se diz “Die Ausstellung ist im Museum.”.",
+    "“O show começa às oito.” se diz “Das Konzert beginnt um acht.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w11-a12-s5",
+   "explanation": "Ausstellung = exposição",
+   "example": {
+    "text": "Die Ausstellung ist im Museum.",
+    "translation": "A exposição é no museu."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A exposição é no museu.”",
+   "tokens": [
+    "Die",
+    "Ausstellung",
+    "ist",
+    "im",
+    "Museum"
+   ],
+   "answer": "Die Ausstellung ist im Museum"
+  },
+  {
+   "id": "de-w11-a12-s6",
+   "explanation": "Konzert = show, concerto",
+   "example": {
+    "text": "Das Konzert beginnt um acht.",
+    "translation": "O show começa às oito."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ beginnt um acht. (O show começa às oito.)",
+   "answers": [
+    "Konzert"
+   ]
+  },
+  {
+   "id": "de-w11-a12-s7",
+   "explanation": "Eintrittskarte = ingresso",
+   "example": {
+    "text": "Die Eintrittskarte ist zu teuer.",
+    "translation": "O ingresso é caro demais."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Eintrittskarte ist zu teuer.",
+   "rate": 0.95,
+   "options": [
+    "O programa começa às nove.",
+    "Na televisão há muita propaganda.",
+    "O ingresso é caro demais."
+   ],
+   "answer": 2,
+   "why": [
+    "“O programa começa às nove.” se diz “Die Sendung beginnt um neun.”.",
+    "“Na televisão há muita propaganda.” se diz “Im Fernsehen gibt es viel Werbung.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w11-a12-s8",
+   "explanation": "Sendung = programa (de TV)",
+   "example": {
+    "text": "Die Sendung beginnt um neun.",
+    "translation": "O programa começa às nove."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O programa começa às nove.”",
+   "tokens": [
+    "Die",
+    "Sendung",
+    "beginnt",
+    "um",
+    "neun"
+   ],
+   "answer": "Die Sendung beginnt um neun"
+  },
+  {
+   "id": "de-w11-a12-s9",
+   "explanation": "Werbung = propaganda",
+   "example": {
+    "text": "Im Fernsehen gibt es viel Werbung.",
+    "translation": "Na televisão há muita propaganda."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Im Fernsehen gibt es viel ___. (Na televisão há muita propaganda.)",
+   "answers": [
+    "Werbung"
+   ]
+  },
+  {
+   "id": "de-w11-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich gehe heute ins Fitnessstudio.",
+   "answers": [
+    "Ich gehe heute ins Fitnessstudio."
+   ],
+   "explanation": "Hoje vou à academia.",
+   "lang": "de",
+   "example": {
+    "text": "Ich gehe heute ins Fitnessstudio.",
+    "translation": "Hoje vou à academia."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w11-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich gehe heute ins Fitnessstudio.\nMeine Tochter kann gut malen.\nIch kann nicht zeichnen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w11-a12-v1",
+   "term": "das Fitnessstudio",
+   "translation": "academia",
+   "example": "Ich gehe heute ins Fitnessstudio.",
+   "exampleTranslation": "Hoje vou à academia."
+  },
+  {
+   "id": "de-w11-a12-v2",
+   "term": "malen",
+   "translation": "pintar",
+   "example": "Meine Tochter kann gut malen.",
+   "exampleTranslation": "Minha filha pinta bem."
+  },
+  {
+   "id": "de-w11-a12-v3",
+   "term": "zeichnen",
+   "translation": "desenhar",
+   "example": "Ich kann nicht zeichnen.",
+   "exampleTranslation": "Não sei desenhar."
+  },
+  {
+   "id": "de-w11-a12-v4",
+   "term": "sammeln",
+   "translation": "colecionar",
+   "example": "Ich mag es, Steine zu sammeln.",
+   "exampleTranslation": "Gosto de colecionar pedras."
+  },
+  {
+   "id": "de-w11-a12-v5",
+   "term": "die Ausstellung",
+   "translation": "exposição",
+   "example": "Die Ausstellung ist im Museum.",
+   "exampleTranslation": "A exposição é no museu."
+  },
+  {
+   "id": "de-w11-a12-v6",
+   "term": "das Konzert",
+   "translation": "show, concerto",
+   "example": "Das Konzert beginnt um acht.",
+   "exampleTranslation": "O show começa às oito."
+  },
+  {
+   "id": "de-w11-a12-v7",
+   "term": "die Eintrittskarte",
+   "translation": "ingresso",
+   "example": "Die Eintrittskarte ist zu teuer.",
+   "exampleTranslation": "O ingresso é caro demais."
+  },
+  {
+   "id": "de-w11-a12-v8",
+   "term": "die Sendung",
+   "translation": "programa (de TV)",
+   "example": "Die Sendung beginnt um neun.",
+   "exampleTranslation": "O programa começa às nove."
+  },
+  {
+   "id": "de-w11-a12-v9",
+   "term": "die Werbung",
+   "translation": "propaganda",
+   "example": "Im Fernsehen gibt es viel Werbung.",
+   "exampleTranslation": "Na televisão há muita propaganda."
+  }
+ ],
+ "sources": []
+}

@@ -2,31 +2,27 @@
  "id": "en-w03-a9",
  "weekId": "en-w03",
  "language": "en",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "singer",
-     "translation": "cantor"
+     "term": "Tuesday",
+     "translation": "terça-feira"
     },
     {
-     "term": "luck",
-     "translation": "sorte"
+     "term": "fire",
+     "translation": "fogo"
     },
     {
-     "term": "peace",
-     "translation": "paz"
+     "term": "tower",
+     "translation": "torre"
     },
     {
-     "term": "behind",
-     "translation": "atrás"
-    },
-    {
-     "term": "hungry",
-     "translation": "com fome"
+     "term": "supermarket",
+     "translation": "supermercado"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "singer",
-     "translation": "cantor"
+     "term": "Tuesday",
+     "translation": "terça-feira"
     },
     {
-     "term": "luck",
-     "translation": "sorte"
+     "term": "fire",
+     "translation": "fogo"
     },
     {
-     "term": "peace",
-     "translation": "paz"
+     "term": "tower",
+     "translation": "torre"
     },
     {
-     "term": "behind",
-     "translation": "atrás"
-    },
-    {
-     "term": "hungry",
-     "translation": "com fome"
+     "term": "supermarket",
+     "translation": "supermercado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "food",
-     "translation": "comida"
+     "term": "business",
+     "translation": "negócio"
     },
     {
-     "term": "tower",
-     "translation": "torre"
+     "term": "concert",
+     "translation": "show, concerto"
     },
     {
-     "term": "sad",
-     "translation": "triste"
+     "term": "drop",
+     "translation": "gota, derrubar"
     },
     {
-     "term": "baseball",
-     "translation": "beisebol"
+     "term": "shopping",
+     "translation": "compras"
     },
     {
-     "term": "lazy",
-     "translation": "preguiçoso"
+     "term": "exercise",
+     "translation": "exercício"
     }
    ]
   },
@@ -91,231 +83,251 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "food",
-     "translation": "comida"
+     "term": "business",
+     "translation": "negócio"
     },
     {
-     "term": "tower",
-     "translation": "torre"
+     "term": "concert",
+     "translation": "show, concerto"
     },
     {
-     "term": "sad",
-     "translation": "triste"
+     "term": "drop",
+     "translation": "gota, derrubar"
     },
     {
-     "term": "baseball",
-     "translation": "beisebol"
+     "term": "shopping",
+     "translation": "compras"
     },
     {
-     "term": "lazy",
-     "translation": "preguiçoso"
+     "term": "exercise",
+     "translation": "exercício"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w03-a9-s1",
-   "explanation": "singer = cantor",
+   "explanation": "Tuesday = terça-feira",
    "example": {
-    "text": "You are a singer.",
-    "translation": "Você é um cantor."
+    "text": "Isn't it Tuesday?",
+    "translation": "Não é terça-feira?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "You are a singer.",
+   "text": "Isn't it Tuesday?",
    "rate": 0.8,
    "options": [
-    "Eu não acredito em sorte.",
-    "Você é um cantor.",
-    "Deixe-me trabalhar em paz."
+    "O fogo está quente.",
+    "Não é terça-feira?",
+    "Qual é a altura daquela torre?"
    ],
    "answer": 1,
    "why": [
-    "“Eu não acredito em sorte.” se diz “I don't believe in luck.”.",
+    "“O fogo está quente.” se diz “The fire is hot.”.",
     "",
-    "“Deixe-me trabalhar em paz.” se diz “Let me work in peace.”."
+    "“Qual é a altura daquela torre?” se diz “How high is that tower?”."
    ]
   },
   {
    "id": "en-w03-a9-s2",
-   "explanation": "luck = sorte",
+   "explanation": "fire = fogo",
    "example": {
-    "text": "I don't believe in luck.",
-    "translation": "Eu não acredito em sorte."
+    "text": "The fire is hot.",
+    "translation": "O fogo está quente."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu não acredito em sorte.”",
+   "prompt": "Monte: “O fogo está quente.”",
    "tokens": [
-    "I",
-    "don't",
-    "believe",
-    "in",
-    "luck"
+    "The",
+    "fire",
+    "is",
+    "hot"
    ],
-   "answer": "I don't believe in luck"
+   "answer": "The fire is hot"
   },
   {
    "id": "en-w03-a9-s3",
-   "explanation": "peace = paz",
+   "explanation": "tower = torre",
    "example": {
-    "text": "Let me work in peace.",
-    "translation": "Deixe-me trabalhar em paz."
+    "text": "How high is that tower?",
+    "translation": "Qual é a altura daquela torre?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Let me work in ___. (Deixe-me trabalhar em paz.)",
+   "prompt": "How high is that ___? (Qual é a altura daquela torre?)",
    "answers": [
-    "peace"
+    "tower"
    ]
   },
   {
    "id": "en-w03-a9-s4",
-   "explanation": "behind = atrás",
+   "explanation": "supermarket = supermercado",
    "example": {
-    "text": "They are behind you.",
-    "translation": "Eles estão atrás de você."
+    "text": "Do you know where the supermarket is?",
+    "translation": "Você sabe onde fica o supermercado?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "They are behind you.",
+   "text": "Do you know where the supermarket is?",
    "rate": 0.8,
    "options": [
-    "Estou com um pouco de fome.",
-    "Eles estão atrás de você.",
-    "De que comida você não gosta?"
+    "Esse é o meu endereço comercial.",
+    "Você sabe onde fica o supermercado?",
+    "Que o concerto comece!"
    ],
    "answer": 1,
    "why": [
-    "“Estou com um pouco de fome.” se diz “I'm a little hungry.”.",
+    "“Esse é o meu endereço comercial.” se diz “This is my business address.”.",
     "",
-    "“De que comida você não gosta?” se diz “What food don't you like?”."
+    "“Que o concerto comece!” se diz “Let the concert begin!”."
    ]
   },
   {
    "id": "en-w03-a9-s5",
-   "explanation": "hungry = com fome",
+   "explanation": "business = negócio",
    "example": {
-    "text": "I'm a little hungry.",
-    "translation": "Estou com um pouco de fome."
+    "text": "This is my business address.",
+    "translation": "Esse é o meu endereço comercial."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Estou com um pouco de fome.”",
+   "prompt": "Monte: “Esse é o meu endereço comercial.”",
    "tokens": [
-    "I'm",
-    "a",
-    "little",
-    "hungry"
+    "This",
+    "is",
+    "my",
+    "business",
+    "address"
    ],
-   "answer": "I'm a little hungry"
+   "answer": "This is my business address"
   },
   {
    "id": "en-w03-a9-s6",
-   "explanation": "food = comida",
+   "explanation": "concert = show, concerto",
    "example": {
-    "text": "What food don't you like?",
-    "translation": "De que comida você não gosta?"
+    "text": "Let the concert begin!",
+    "translation": "Que o concerto comece!"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "What ___ don't you like? (De que comida você não gosta?)",
+   "prompt": "Let the ___ begin! (Que o concerto comece!)",
    "answers": [
-    "food"
+    "concert"
    ]
   },
   {
    "id": "en-w03-a9-s7",
-   "explanation": "tower = torre",
+   "explanation": "drop = gota, derrubar",
    "example": {
-    "text": "How tall is that tower?",
-    "translation": "De que tamanho é aquela torre?"
+    "text": "Don't drop that cup.",
+    "translation": "Não derrube essa xícara."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "How tall is that tower?",
+   "text": "Don't drop that cup.",
    "rate": 0.8,
    "options": [
-    "É uma história muito triste.",
-    "Você sabe jogar beisebol?",
-    "De que tamanho é aquela torre?"
+    "Eu gosto de fazer compras.",
+    "A mãe não gosta de fazer exercício físico.",
+    "Não derrube essa xícara."
    ],
    "answer": 2,
    "why": [
-    "“É uma história muito triste.” se diz “It's a very sad story.”.",
-    "“Você sabe jogar beisebol?” se diz “Do you know baseball?”.",
+    "“Eu gosto de fazer compras.” se diz “I like shopping.”.",
+    "“A mãe não gosta de fazer exercício físico.” se diz “Mom doesn't like to exercise.”.",
     ""
    ]
   },
   {
    "id": "en-w03-a9-s8",
-   "explanation": "sad = triste",
+   "explanation": "shopping = compras",
    "example": {
-    "text": "It's a very sad story.",
-    "translation": "É uma história muito triste."
+    "text": "I like shopping.",
+    "translation": "Eu gosto de fazer compras."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “É uma história muito triste.”",
+   "prompt": "Monte: “Eu gosto de fazer compras.”",
    "tokens": [
-    "It's",
-    "a",
-    "very",
-    "sad",
-    "story"
+    "I",
+    "like",
+    "shopping"
    ],
-   "answer": "It's a very sad story"
+   "answer": "I like shopping"
   },
   {
    "id": "en-w03-a9-s9",
-   "explanation": "baseball = beisebol",
+   "explanation": "exercise = exercício",
    "example": {
-    "text": "Do you know baseball?",
-    "translation": "Você sabe jogar beisebol?"
+    "text": "Mom doesn't like to exercise.",
+    "translation": "A mãe não gosta de fazer exercício físico."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Do you know ___? (Você sabe jogar beisebol?)",
+   "prompt": "Mom doesn't like to ___. (A mãe não gosta de fazer exercício físico.)",
    "answers": [
-    "baseball"
-   ]
-  },
-  {
-   "id": "en-w03-a9-s10",
-   "explanation": "lazy = preguiçoso",
-   "example": {
-    "text": "What a lazy teacher!",
-    "translation": "Que professor preguiçoso!"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "What a lazy teacher!",
-   "rate": 0.8,
-   "options": [
-    "Você é um cantor.",
-    "Eu não acredito em sorte.",
-    "Que professor preguiçoso!"
-   ],
-   "answer": 2,
-   "why": [
-    "“Você é um cantor.” se diz “You are a singer.”.",
-    "“Eu não acredito em sorte.” se diz “I don't believe in luck.”.",
-    ""
+    "exercise"
    ]
   },
   {
    "id": "en-w03-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "You are a singer.",
+   "text": "Isn't it Tuesday?",
    "answers": [
-    "You are a singer."
+    "Isn't it Tuesday?"
    ],
-   "explanation": "Você é um cantor.",
+   "explanation": "Não é terça-feira?",
    "lang": "en",
    "example": {
-    "text": "You are a singer.",
-    "translation": "Você é um cantor."
+    "text": "Isn't it Tuesday?",
+    "translation": "Não é terça-feira?"
+   }
+  },
+  {
+   "id": "en-w03-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Do you like dogs?",
+    "translation": "Você gosta de cachorros?"
+   },
+   "options": [
+    {
+     "text": "Yes, I like dogs and music.",
+     "translation": "Sim, gosto de cachorros e de música.",
+     "ok": true,
+     "reply": {
+      "text": "Me too!",
+      "translation": "Eu também!"
+     }
+    },
+    {
+     "text": "No, I don't like dogs.",
+     "translation": "Não, não gosto de cachorros.",
+     "ok": true,
+     "reply": {
+      "text": "What do you like?",
+      "translation": "Do que você gosta?"
+     }
+    },
+    {
+     "text": "She likes books.",
+     "translation": "Ela gosta de livros.",
+     "ok": false,
+     "reply": {
+      "text": "And you?",
+      "translation": "E você?"
+     },
+     "why": "A pergunta é sobre você: responda com I like ou I don't like."
+    }
+   ],
+   "example": {
+    "text": "Yes, I like dogs and music.",
+    "translation": "Sim, gosto de cachorros e de música."
    }
   }
  ],
@@ -324,7 +336,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "You are a singer.\nI don't believe in luck.\nLet me work in peace.",
+  "model": "Isn't it Tuesday?\nThe fire is hot.\nHow high is that tower?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -334,85 +346,77 @@
  "vocabulary": [
   {
    "id": "en-w03-a9-v1",
-   "term": "singer",
-   "translation": "cantor",
-   "example": "You are a singer.",
-   "exampleTranslation": "Você é um cantor."
+   "term": "Tuesday",
+   "translation": "terça-feira",
+   "example": "Isn't it Tuesday?",
+   "exampleTranslation": "Não é terça-feira?"
   },
   {
    "id": "en-w03-a9-v2",
-   "term": "luck",
-   "translation": "sorte",
-   "example": "I don't believe in luck.",
-   "exampleTranslation": "Eu não acredito em sorte."
+   "term": "fire",
+   "translation": "fogo",
+   "example": "The fire is hot.",
+   "exampleTranslation": "O fogo está quente."
   },
   {
    "id": "en-w03-a9-v3",
-   "term": "peace",
-   "translation": "paz",
-   "example": "Let me work in peace.",
-   "exampleTranslation": "Deixe-me trabalhar em paz."
+   "term": "tower",
+   "translation": "torre",
+   "example": "How high is that tower?",
+   "exampleTranslation": "Qual é a altura daquela torre?"
   },
   {
    "id": "en-w03-a9-v4",
-   "term": "behind",
-   "translation": "atrás",
-   "example": "They are behind you.",
-   "exampleTranslation": "Eles estão atrás de você."
+   "term": "supermarket",
+   "translation": "supermercado",
+   "example": "Do you know where the supermarket is?",
+   "exampleTranslation": "Você sabe onde fica o supermercado?"
   },
   {
    "id": "en-w03-a9-v5",
-   "term": "hungry",
-   "translation": "com fome",
-   "example": "I'm a little hungry.",
-   "exampleTranslation": "Estou com um pouco de fome."
+   "term": "business",
+   "translation": "negócio",
+   "example": "This is my business address.",
+   "exampleTranslation": "Esse é o meu endereço comercial."
   },
   {
    "id": "en-w03-a9-v6",
-   "term": "food",
-   "translation": "comida",
-   "example": "What food don't you like?",
-   "exampleTranslation": "De que comida você não gosta?"
+   "term": "concert",
+   "translation": "show, concerto",
+   "example": "Let the concert begin!",
+   "exampleTranslation": "Que o concerto comece!"
   },
   {
    "id": "en-w03-a9-v7",
-   "term": "tower",
-   "translation": "torre",
-   "example": "How tall is that tower?",
-   "exampleTranslation": "De que tamanho é aquela torre?"
+   "term": "drop",
+   "translation": "gota, derrubar",
+   "example": "Don't drop that cup.",
+   "exampleTranslation": "Não derrube essa xícara."
   },
   {
    "id": "en-w03-a9-v8",
-   "term": "sad",
-   "translation": "triste",
-   "example": "It's a very sad story.",
-   "exampleTranslation": "É uma história muito triste."
+   "term": "shopping",
+   "translation": "compras",
+   "example": "I like shopping.",
+   "exampleTranslation": "Eu gosto de fazer compras."
   },
   {
    "id": "en-w03-a9-v9",
-   "term": "baseball",
-   "translation": "beisebol",
-   "example": "Do you know baseball?",
-   "exampleTranslation": "Você sabe jogar beisebol?"
-  },
-  {
-   "id": "en-w03-a9-v10",
-   "term": "lazy",
-   "translation": "preguiçoso",
-   "example": "What a lazy teacher!",
-   "exampleTranslation": "Que professor preguiçoso!"
+   "term": "exercise",
+   "translation": "exercício",
+   "example": "Mom doesn't like to exercise.",
+   "exampleTranslation": "A mãe não gosta de fazer exercício físico."
   }
  ],
  "sources": [
-  "628352",
-  "2275962",
-  "735132",
-  "9971794",
-  "1048298",
-  "239058",
-  "1246970",
-  "1412385",
-  "68886",
-  "24881"
+  "1689444",
+  "2843281",
+  "67893",
+  "4015101",
+  "56209",
+  "1858405",
+  "50488",
+  "6925187",
+  "4568147"
  ]
 }

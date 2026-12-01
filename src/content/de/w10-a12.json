@@ -1,0 +1,369 @@
+{
+ "id": "de-w10-a12",
+ "weekId": "de-w10",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Seite",
+     "translation": "página"
+    },
+    {
+     "term": "der Bäcker",
+     "translation": "padeiro"
+    },
+    {
+     "term": "der Verkäufer",
+     "translation": "vendedor"
+    },
+    {
+     "term": "die Krankenschwester",
+     "translation": "enfermeira"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Seite",
+     "translation": "página"
+    },
+    {
+     "term": "der Bäcker",
+     "translation": "padeiro"
+    },
+    {
+     "term": "der Verkäufer",
+     "translation": "vendedor"
+    },
+    {
+     "term": "die Krankenschwester",
+     "translation": "enfermeira"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Rechtsanwalt",
+     "translation": "advogado"
+    },
+    {
+     "term": "der Friseur",
+     "translation": "cabeleireiro"
+    },
+    {
+     "term": "der Schauspieler",
+     "translation": "ator"
+    },
+    {
+     "term": "der Maler",
+     "translation": "pintor"
+    },
+    {
+     "term": "die Ausbildung",
+     "translation": "formação profissional"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Rechtsanwalt",
+     "translation": "advogado"
+    },
+    {
+     "term": "der Friseur",
+     "translation": "cabeleireiro"
+    },
+    {
+     "term": "der Schauspieler",
+     "translation": "ator"
+    },
+    {
+     "term": "der Maler",
+     "translation": "pintor"
+    },
+    {
+     "term": "die Ausbildung",
+     "translation": "formação profissional"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w10-a12-s1",
+   "explanation": "Seite = página",
+   "example": {
+    "text": "Die Seite ist leer.",
+    "translation": "A página está vazia."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Seite ist leer.",
+   "rate": 0.95,
+   "options": [
+    "A página está vazia.",
+    "O padeiro se levanta cedo.",
+    "O vendedor é muito simpático."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O padeiro se levanta cedo.” se diz “Der Bäcker steht früh auf.”.",
+    "“O vendedor é muito simpático.” se diz “Der Verkäufer ist sehr nett.”."
+   ]
+  },
+  {
+   "id": "de-w10-a12-s2",
+   "explanation": "Bäcker = padeiro",
+   "example": {
+    "text": "Der Bäcker steht früh auf.",
+    "translation": "O padeiro se levanta cedo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O padeiro se levanta cedo.”",
+   "tokens": [
+    "Der",
+    "Bäcker",
+    "steht",
+    "früh",
+    "auf"
+   ],
+   "answer": "Der Bäcker steht früh auf"
+  },
+  {
+   "id": "de-w10-a12-s3",
+   "explanation": "Verkäufer = vendedor",
+   "example": {
+    "text": "Der Verkäufer ist sehr nett.",
+    "translation": "O vendedor é muito simpático."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ ist sehr nett. (O vendedor é muito simpático.)",
+   "answers": [
+    "Verkäufer"
+   ]
+  },
+  {
+   "id": "de-w10-a12-s4",
+   "explanation": "Krankenschwester = enfermeira",
+   "example": {
+    "text": "Meine Schwester ist Krankenschwester.",
+    "translation": "Minha irmã é enfermeira."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Meine Schwester ist Krankenschwester.",
+   "rate": 0.95,
+   "options": [
+    "Minha irmã é enfermeira.",
+    "Meu tio é advogado.",
+    "Hoje vou ao cabeleireiro."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Meu tio é advogado.” se diz “Mein Onkel ist Rechtsanwalt.”.",
+    "“Hoje vou ao cabeleireiro.” se diz “Ich gehe heute zum Friseur.”."
+   ]
+  },
+  {
+   "id": "de-w10-a12-s5",
+   "explanation": "Rechtsanwalt = advogado",
+   "example": {
+    "text": "Mein Onkel ist Rechtsanwalt.",
+    "translation": "Meu tio é advogado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu tio é advogado.”",
+   "tokens": [
+    "Mein",
+    "Onkel",
+    "ist",
+    "Rechtsanwalt"
+   ],
+   "answer": "Mein Onkel ist Rechtsanwalt"
+  },
+  {
+   "id": "de-w10-a12-s6",
+   "explanation": "Friseur = cabeleireiro",
+   "example": {
+    "text": "Ich gehe heute zum Friseur.",
+    "translation": "Hoje vou ao cabeleireiro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich gehe heute zum ___. (Hoje vou ao cabeleireiro.)",
+   "answers": [
+    "Friseur"
+   ]
+  },
+  {
+   "id": "de-w10-a12-s7",
+   "explanation": "Schauspieler = ator",
+   "example": {
+    "text": "Der Schauspieler ist sehr berühmt.",
+    "translation": "O ator é muito famoso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Schauspieler ist sehr berühmt.",
+   "rate": 0.95,
+   "options": [
+    "O ator é muito famoso.",
+    "O pintor ainda é jovem.",
+    "Estou fazendo um curso profissional."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O pintor ainda é jovem.” se diz “Der Maler ist noch jung.”.",
+    "“Estou fazendo um curso profissional.” se diz “Ich mache eine Ausbildung.”."
+   ]
+  },
+  {
+   "id": "de-w10-a12-s8",
+   "explanation": "Maler = pintor",
+   "example": {
+    "text": "Der Maler ist noch jung.",
+    "translation": "O pintor ainda é jovem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O pintor ainda é jovem.”",
+   "tokens": [
+    "Der",
+    "Maler",
+    "ist",
+    "noch",
+    "jung"
+   ],
+   "answer": "Der Maler ist noch jung"
+  },
+  {
+   "id": "de-w10-a12-s9",
+   "explanation": "Ausbildung = formação profissional",
+   "example": {
+    "text": "Ich mache eine Ausbildung.",
+    "translation": "Estou fazendo um curso profissional."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich mache eine ___. (Estou fazendo um curso profissional.)",
+   "answers": [
+    "Ausbildung"
+   ]
+  },
+  {
+   "id": "de-w10-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Die Seite ist leer.",
+   "answers": [
+    "Die Seite ist leer."
+   ],
+   "explanation": "A página está vazia.",
+   "lang": "de",
+   "example": {
+    "text": "Die Seite ist leer.",
+    "translation": "A página está vazia."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w10-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Die Seite ist leer.\nDer Bäcker steht früh auf.\nDer Verkäufer ist sehr nett.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w10-a12-v1",
+   "term": "die Seite",
+   "translation": "página",
+   "example": "Die Seite ist leer.",
+   "exampleTranslation": "A página está vazia."
+  },
+  {
+   "id": "de-w10-a12-v2",
+   "term": "der Bäcker",
+   "translation": "padeiro",
+   "example": "Der Bäcker steht früh auf.",
+   "exampleTranslation": "O padeiro se levanta cedo."
+  },
+  {
+   "id": "de-w10-a12-v3",
+   "term": "der Verkäufer",
+   "translation": "vendedor",
+   "example": "Der Verkäufer ist sehr nett.",
+   "exampleTranslation": "O vendedor é muito simpático."
+  },
+  {
+   "id": "de-w10-a12-v4",
+   "term": "die Krankenschwester",
+   "translation": "enfermeira",
+   "example": "Meine Schwester ist Krankenschwester.",
+   "exampleTranslation": "Minha irmã é enfermeira."
+  },
+  {
+   "id": "de-w10-a12-v5",
+   "term": "der Rechtsanwalt",
+   "translation": "advogado",
+   "example": "Mein Onkel ist Rechtsanwalt.",
+   "exampleTranslation": "Meu tio é advogado."
+  },
+  {
+   "id": "de-w10-a12-v6",
+   "term": "der Friseur",
+   "translation": "cabeleireiro",
+   "example": "Ich gehe heute zum Friseur.",
+   "exampleTranslation": "Hoje vou ao cabeleireiro."
+  },
+  {
+   "id": "de-w10-a12-v7",
+   "term": "der Schauspieler",
+   "translation": "ator",
+   "example": "Der Schauspieler ist sehr berühmt.",
+   "exampleTranslation": "O ator é muito famoso."
+  },
+  {
+   "id": "de-w10-a12-v8",
+   "term": "der Maler",
+   "translation": "pintor",
+   "example": "Der Maler ist noch jung.",
+   "exampleTranslation": "O pintor ainda é jovem."
+  },
+  {
+   "id": "de-w10-a12-v9",
+   "term": "die Ausbildung",
+   "translation": "formação profissional",
+   "example": "Ich mache eine Ausbildung.",
+   "exampleTranslation": "Estou fazendo um curso profissional."
+  }
+ ],
+ "sources": []
+}

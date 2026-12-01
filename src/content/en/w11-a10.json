@@ -2,31 +2,31 @@
  "id": "en-w11-a10",
  "weekId": "en-w11",
  "language": "en",
- "title": "Mais palavras, frases reais 4",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "missing",
-     "translation": "faltando"
+     "term": "ashamed",
+     "translation": "envergonhado"
     },
     {
-     "term": "solution",
-     "translation": "solução"
+     "term": "immediately",
+     "translation": "imediatamente"
     },
     {
-     "term": "notice",
-     "translation": "notar"
+     "term": "deny",
+     "translation": "negar"
     },
     {
-     "term": "hero",
-     "translation": "herói"
+     "term": "serious",
+     "translation": "sério"
     },
     {
-     "term": "Salt",
-     "translation": "sal"
+     "term": "duty",
+     "translation": "dever"
     }
    ]
   },
@@ -37,24 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "missing",
-     "translation": "faltando"
+     "term": "ashamed",
+     "translation": "envergonhado"
     },
     {
-     "term": "solution",
-     "translation": "solução"
+     "term": "immediately",
+     "translation": "imediatamente"
     },
     {
-     "term": "notice",
-     "translation": "notar"
+     "term": "deny",
+     "translation": "negar"
     },
     {
-     "term": "hero",
-     "translation": "herói"
+     "term": "serious",
+     "translation": "sério"
     },
     {
-     "term": "Salt",
-     "translation": "sal"
+     "term": "duty",
+     "translation": "dever"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "forever",
-     "translation": "para sempre"
+     "term": "absolutely",
+     "translation": "absolutamente"
     },
     {
-     "term": "Lie",
-     "translation": "mentir"
+     "term": "rare",
+     "translation": "raro"
     },
     {
-     "term": "around",
-     "translation": "ao redor"
+     "term": "confusion",
+     "translation": "confusão"
     },
     {
-     "term": "earth",
-     "translation": "terra"
+     "term": "purse",
+     "translation": "bolsa"
     },
     {
-     "term": "dislike",
-     "translation": "não gostar"
+     "term": "taxi",
+     "translation": "táxi"
     }
    ]
   },
@@ -91,232 +91,254 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "forever",
-     "translation": "para sempre"
+     "term": "absolutely",
+     "translation": "absolutamente"
     },
     {
-     "term": "Lie",
-     "translation": "mentir"
+     "term": "rare",
+     "translation": "raro"
     },
     {
-     "term": "around",
-     "translation": "ao redor"
+     "term": "confusion",
+     "translation": "confusão"
     },
     {
-     "term": "earth",
-     "translation": "terra"
+     "term": "purse",
+     "translation": "bolsa"
     },
     {
-     "term": "dislike",
-     "translation": "não gostar"
+     "term": "taxi",
+     "translation": "táxi"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w11-a10-s1",
-   "explanation": "missing = faltando",
+   "explanation": "ashamed = envergonhado",
    "example": {
-    "text": "There is a knife missing.",
-    "translation": "Está faltando uma faca."
+    "text": "I am ashamed of myself.",
+    "translation": "Eu estou com vergonha de mim mesmo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "There is a knife missing.",
+   "text": "I am ashamed of myself.",
    "rate": 0.95,
    "options": [
-    "Você tem uma solução?",
-    "Está faltando uma faca.",
-    "Você percebeu alguma mudança?"
+    "Pensei em você imediatamente!",
+    "Eu estou com vergonha de mim mesmo.",
+    "É um fato que você não pode negar."
    ],
    "answer": 1,
    "why": [
-    "“Você tem uma solução?” se diz “Do you have a solution?”.",
+    "“Pensei em você imediatamente!” se diz “I immediately thought of you!”.",
     "",
-    "“Você percebeu alguma mudança?” se diz “Did you notice any change?”."
+    "“É um fato que você não pode negar.” se diz “It's a fact you can't deny.”."
    ]
   },
   {
    "id": "en-w11-a10-s2",
-   "explanation": "solution = solução",
+   "explanation": "immediately = imediatamente",
    "example": {
-    "text": "Do you have a solution?",
-    "translation": "Você tem uma solução?"
+    "text": "I immediately thought of you!",
+    "translation": "Pensei em você imediatamente!"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você tem uma solução?”",
+   "prompt": "Monte: “Pensei em você imediatamente!”",
    "tokens": [
-    "Do",
-    "you",
-    "have",
-    "a",
-    "solution"
+    "I",
+    "immediately",
+    "thought",
+    "of",
+    "you"
    ],
-   "answer": "Do you have a solution"
+   "answer": "I immediately thought of you"
   },
   {
    "id": "en-w11-a10-s3",
-   "explanation": "notice = notar",
+   "explanation": "deny = negar",
    "example": {
-    "text": "Did you notice any change?",
-    "translation": "Você percebeu alguma mudança?"
+    "text": "It's a fact you can't deny.",
+    "translation": "É um fato que você não pode negar."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Did you ___ any change? (Você percebeu alguma mudança?)",
+   "prompt": "It's a fact you can't ___. (É um fato que você não pode negar.)",
    "answers": [
-    "notice"
+    "deny"
    ]
   },
   {
    "id": "en-w11-a10-s4",
-   "explanation": "hero = herói",
+   "explanation": "serious = sério",
    "example": {
-    "text": "My grandfather was a hero.",
-    "translation": "Meu avô foi um herói."
+    "text": "There is a serious problem.",
+    "translation": "Há um sério problema."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "My grandfather was a hero.",
+   "text": "There is a serious problem.",
    "rate": 0.95,
    "options": [
-    "O sal é necessário para cozinhar.",
-    "Meu avô foi um herói.",
-    "Ficaremos juntos para sempre."
+    "Eu agora estou de plantão.",
+    "Há um sério problema.",
+    "A sua ideia é absolutamente impossível."
    ],
    "answer": 1,
    "why": [
-    "“O sal é necessário para cozinhar.” se diz “Salt is necessary for cooking.”.",
+    "“Eu agora estou de plantão.” se diz “I am now on duty.”.",
     "",
-    "“Ficaremos juntos para sempre.” se diz “We will be together forever.”."
+    "“A sua ideia é absolutamente impossível.” se diz “Your idea is absolutely impossible.”."
    ]
   },
   {
    "id": "en-w11-a10-s5",
-   "explanation": "Salt = sal",
+   "explanation": "duty = dever",
    "example": {
-    "text": "Salt is necessary for cooking.",
-    "translation": "O sal é necessário para cozinhar."
+    "text": "I am now on duty.",
+    "translation": "Eu agora estou de plantão."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O sal é necessário para cozinhar.”",
+   "prompt": "Monte: “Eu agora estou de plantão.”",
    "tokens": [
-    "Salt",
-    "is",
-    "necessary",
-    "for",
-    "cooking"
+    "I",
+    "am",
+    "now",
+    "on",
+    "duty"
    ],
-   "answer": "Salt is necessary for cooking"
+   "answer": "I am now on duty"
   },
   {
    "id": "en-w11-a10-s6",
-   "explanation": "forever = para sempre",
+   "explanation": "absolutely = absolutamente",
    "example": {
-    "text": "We will be together forever.",
-    "translation": "Ficaremos juntos para sempre."
+    "text": "Your idea is absolutely impossible.",
+    "translation": "A sua ideia é absolutamente impossível."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "We will be together ___. (Ficaremos juntos para sempre.)",
+   "prompt": "Your idea is ___ impossible. (A sua ideia é absolutamente impossível.)",
    "answers": [
-    "forever"
+    "absolutely"
    ]
   },
   {
    "id": "en-w11-a10-s7",
-   "explanation": "Lie = mentir",
+   "explanation": "rare = raro",
    "example": {
-    "text": "Lie on your right side.",
-    "translation": "Deite-se do lado direito."
+    "text": "I like the meat rare.",
+    "translation": "Eu gosto de carne crua."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Lie on your right side.",
+   "text": "I like the meat rare.",
    "rate": 0.95,
    "options": [
-    "O trânsito é pesado por aqui.",
-    "Deite-se do lado direito.",
-    "O que diabo é isso?"
+    "A confusão acabou.",
+    "Eu gosto de carne crua.",
+    "Eu deixei minha bolsa para trás."
    ],
    "answer": 1,
    "why": [
-    "“O trânsito é pesado por aqui.” se diz “Traffic is heavy around here.”.",
+    "“A confusão acabou.” se diz “The confusion is all over.”.",
     "",
-    "“O que diabo é isso?” se diz “What on earth is this?”."
+    "“Eu deixei minha bolsa para trás.” se diz “I left my purse behind.”."
    ]
   },
   {
    "id": "en-w11-a10-s8",
-   "explanation": "around = ao redor",
+   "explanation": "confusion = confusão",
    "example": {
-    "text": "Traffic is heavy around here.",
-    "translation": "O trânsito é pesado por aqui."
+    "text": "The confusion is all over.",
+    "translation": "A confusão acabou."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O trânsito é pesado por aqui.”",
+   "prompt": "Monte: “A confusão acabou.”",
    "tokens": [
-    "Traffic",
+    "The",
+    "confusion",
     "is",
-    "heavy",
-    "around",
-    "here"
+    "all",
+    "over"
    ],
-   "answer": "Traffic is heavy around here"
+   "answer": "The confusion is all over"
   },
   {
    "id": "en-w11-a10-s9",
-   "explanation": "earth = terra",
+   "explanation": "purse = bolsa",
    "example": {
-    "text": "What on earth is this?",
-    "translation": "O que diabo é isso?"
+    "text": "I left my purse behind.",
+    "translation": "Eu deixei minha bolsa para trás."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "What on ___ is this? (O que diabo é isso?)",
+   "prompt": "I left my ___ behind. (Eu deixei minha bolsa para trás.)",
    "answers": [
-    "earth"
-   ]
-  },
-  {
-   "id": "en-w11-a10-s10",
-   "explanation": "dislike = não gostar",
-   "example": {
-    "text": "I dislike doing this.",
-    "translation": "Eu não gosto de fazer isso."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I dislike doing this.",
-   "rate": 0.95,
-   "options": [
-    "Eu não gosto de fazer isso.",
-    "Está faltando uma faca.",
-    "Você tem uma solução?"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Está faltando uma faca.” se diz “There is a knife missing.”.",
-    "“Você tem uma solução?” se diz “Do you have a solution?”."
+    "purse"
    ]
   },
   {
    "id": "en-w11-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "There is a knife missing.",
+   "text": "I am ashamed of myself.",
    "answers": [
-    "There is a knife missing."
+    "I am ashamed of myself."
    ],
-   "explanation": "Está faltando uma faca.",
+   "explanation": "Eu estou com vergonha de mim mesmo.",
    "lang": "en",
    "example": {
-    "text": "There is a knife missing.",
-    "translation": "Está faltando uma faca."
+    "text": "I am ashamed of myself.",
+    "translation": "Eu estou com vergonha de mim mesmo."
+   }
+  },
+  {
+   "id": "en-w11-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "It's raining. What will we do?",
+    "translation": "Está chovendo. O que vamos fazer?"
+   },
+   "options": [
+    {
+     "text": "If it rains, we'll stay home.",
+     "translation": "Se chover, ficamos em casa.",
+     "ok": true,
+     "reply": {
+      "text": "OK, I'll cook.",
+      "translation": "Certo, eu cozinho."
+     }
+    },
+    {
+     "text": "Let's go to the museum.",
+     "translation": "Vamos ao museu.",
+     "ok": true,
+     "reply": {
+      "text": "Great, I'll call a taxi.",
+      "translation": "Ótimo, vou chamar um táxi."
+     }
+    },
+    {
+     "text": "If it will rain, we go.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Sorry?",
+      "translation": "Como?"
+     },
+     "why": "Depois de if, use o presente: If it rains."
+    }
+   ],
+   "example": {
+    "text": "If it rains, we'll stay home.",
+    "translation": "Se chover, ficamos em casa."
    }
   }
  ],
@@ -325,7 +347,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "There is a knife missing.\nDo you have a solution?\nDid you notice any change?",
+  "model": "I am ashamed of myself.\nI immediately thought of you!\nIt's a fact you can't deny.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +357,84 @@
  "vocabulary": [
   {
    "id": "en-w11-a10-v1",
-   "term": "missing",
-   "translation": "faltando",
-   "example": "There is a knife missing.",
-   "exampleTranslation": "Está faltando uma faca."
+   "term": "ashamed",
+   "translation": "envergonhado",
+   "example": "I am ashamed of myself.",
+   "exampleTranslation": "Eu estou com vergonha de mim mesmo."
   },
   {
    "id": "en-w11-a10-v2",
-   "term": "solution",
-   "translation": "solução",
-   "example": "Do you have a solution?",
-   "exampleTranslation": "Você tem uma solução?"
+   "term": "immediately",
+   "translation": "imediatamente",
+   "example": "I immediately thought of you!",
+   "exampleTranslation": "Pensei em você imediatamente!"
   },
   {
    "id": "en-w11-a10-v3",
-   "term": "notice",
-   "translation": "notar",
-   "example": "Did you notice any change?",
-   "exampleTranslation": "Você percebeu alguma mudança?"
+   "term": "deny",
+   "translation": "negar",
+   "example": "It's a fact you can't deny.",
+   "exampleTranslation": "É um fato que você não pode negar."
   },
   {
    "id": "en-w11-a10-v4",
-   "term": "hero",
-   "translation": "herói",
-   "example": "My grandfather was a hero.",
-   "exampleTranslation": "Meu avô foi um herói."
+   "term": "serious",
+   "translation": "sério",
+   "example": "There is a serious problem.",
+   "exampleTranslation": "Há um sério problema."
   },
   {
    "id": "en-w11-a10-v5",
-   "term": "Salt",
-   "translation": "sal",
-   "example": "Salt is necessary for cooking.",
-   "exampleTranslation": "O sal é necessário para cozinhar."
+   "term": "duty",
+   "translation": "dever",
+   "example": "I am now on duty.",
+   "exampleTranslation": "Eu agora estou de plantão."
   },
   {
    "id": "en-w11-a10-v6",
-   "term": "forever",
-   "translation": "para sempre",
-   "example": "We will be together forever.",
-   "exampleTranslation": "Ficaremos juntos para sempre."
+   "term": "absolutely",
+   "translation": "absolutamente",
+   "example": "Your idea is absolutely impossible.",
+   "exampleTranslation": "A sua ideia é absolutamente impossível."
   },
   {
    "id": "en-w11-a10-v7",
-   "term": "Lie",
-   "translation": "mentir",
-   "example": "Lie on your right side.",
-   "exampleTranslation": "Deite-se do lado direito."
+   "term": "rare",
+   "translation": "raro",
+   "example": "I like the meat rare.",
+   "exampleTranslation": "Eu gosto de carne crua."
   },
   {
    "id": "en-w11-a10-v8",
-   "term": "around",
-   "translation": "ao redor",
-   "example": "Traffic is heavy around here.",
-   "exampleTranslation": "O trânsito é pesado por aqui."
+   "term": "confusion",
+   "translation": "confusão",
+   "example": "The confusion is all over.",
+   "exampleTranslation": "A confusão acabou."
   },
   {
    "id": "en-w11-a10-v9",
-   "term": "earth",
-   "translation": "terra",
-   "example": "What on earth is this?",
-   "exampleTranslation": "O que diabo é isso?"
+   "term": "purse",
+   "translation": "bolsa",
+   "example": "I left my purse behind.",
+   "exampleTranslation": "Eu deixei minha bolsa para trás."
   },
   {
-   "id": "en-w11-a10-v10",
-   "term": "dislike",
-   "translation": "não gostar",
-   "example": "I dislike doing this.",
-   "exampleTranslation": "Eu não gosto de fazer isso."
+   "id": "en-w11-a10-x1",
+   "term": "taxi",
+   "translation": "táxi",
+   "example": "Great, I'll call a taxi.",
+   "exampleTranslation": "Ótimo, vou chamar um táxi."
   }
  ],
  "sources": [
-  "36555",
-  "631018",
-  "25314",
-  "3831267",
-  "25747",
-  "247889",
-  "27068",
-  "57183",
-  "1904244",
-  "8921464"
+  "28912",
+  "1246270",
+  "42118",
+  "1702807",
+  "257445",
+  "17175",
+  "436747",
+  "243516",
+  "257698"
  ]
 }

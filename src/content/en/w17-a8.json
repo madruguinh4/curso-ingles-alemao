@@ -9,24 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "clearly",
-     "translation": "claramente"
+     "term": "line",
+     "translation": "linha"
     },
     {
-     "term": "state",
-     "translation": "estado"
+     "term": "surface",
+     "translation": "superfície"
     },
     {
-     "term": "perfectly",
-     "translation": "perfeitamente"
-    },
-    {
-     "term": "modern",
-     "translation": "moderno"
-    },
-    {
-     "term": "power",
-     "translation": "poder"
+     "term": "above",
+     "translation": "acima"
     }
    ]
   },
@@ -37,24 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "clearly",
-     "translation": "claramente"
+     "term": "line",
+     "translation": "linha"
     },
     {
-     "term": "state",
-     "translation": "estado"
+     "term": "surface",
+     "translation": "superfície"
     },
     {
-     "term": "perfectly",
-     "translation": "perfeitamente"
-    },
-    {
-     "term": "modern",
-     "translation": "moderno"
-    },
-    {
-     "term": "power",
-     "translation": "poder"
+     "term": "above",
+     "translation": "acima"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "Youth",
-     "translation": "juventude"
+     "term": "below",
+     "translation": "abaixo"
     },
     {
-     "term": "voice",
-     "translation": "voz"
+     "term": "beyond",
+     "translation": "além"
     },
     {
-     "term": "control",
-     "translation": "controlar"
+     "term": "among",
+     "translation": "entre (vários)"
     },
     {
-     "term": "nature",
-     "translation": "natureza"
-    },
-    {
-     "term": "basic",
-     "translation": "básico"
+     "term": "between",
+     "translation": "entre"
     }
    ]
   },
@@ -91,231 +71,293 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Youth",
-     "translation": "juventude"
+     "term": "below",
+     "translation": "abaixo"
     },
     {
-     "term": "voice",
-     "translation": "voz"
+     "term": "beyond",
+     "translation": "além"
     },
     {
-     "term": "control",
-     "translation": "controlar"
+     "term": "among",
+     "translation": "entre (vários)"
     },
     {
-     "term": "nature",
-     "translation": "natureza"
+     "term": "between",
+     "translation": "entre"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "through",
+     "translation": "através"
     },
     {
-     "term": "basic",
-     "translation": "básico"
+     "term": "toward",
+     "translation": "em direção a"
+    },
+    {
+     "term": "storm",
+     "translation": "tempestade"
+    },
+    {
+     "term": "crossed",
+     "translation": "atravessado"
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "through",
+     "translation": "através"
+    },
+    {
+     "term": "toward",
+     "translation": "em direção a"
+    },
+    {
+     "term": "storm",
+     "translation": "tempestade"
+    },
+    {
+     "term": "crossed",
+     "translation": "atravessado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w17-a8-s1",
-   "explanation": "clearly = claramente",
+   "explanation": "line = linha",
    "example": {
-    "text": "This sentence isn't written clearly.",
-    "translation": "Esta sentença não está escrita de forma clara."
+    "text": "The line is still busy.",
+    "translation": "A linha ainda está ocupada."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This sentence isn't written clearly.",
+   "text": "The line is still busy.",
    "rate": 1.05,
    "options": [
-    "É um estado?",
-    "Esta sentença não está escrita de forma clara.",
-    "Posso entendê-lo perfeitamente."
+    "As pessoas, como os metais, só brilham na superfície.",
+    "A linha ainda está ocupada.",
+    "O sol está acima de mim."
    ],
    "answer": 1,
    "why": [
-    "“É um estado?” se diz “Is it a state?”.",
+    "“As pessoas, como os metais, só brilham na superfície.” se diz “People, like metal, only shine on the surface.”.",
     "",
-    "“Posso entendê-lo perfeitamente.” se diz “I can understand him perfectly.”."
+    "“O sol está acima de mim.” se diz “The sun is above me.”."
    ]
   },
   {
    "id": "en-w17-a8-s2",
-   "explanation": "state = estado",
+   "explanation": "surface = superfície",
    "example": {
-    "text": "Is it a state?",
-    "translation": "É um estado?"
+    "text": "People, like metal, only shine on the surface.",
+    "translation": "As pessoas, como os metais, só brilham na superfície."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “É um estado?”",
+   "prompt": "Monte: “As pessoas, como os metais, só brilham na superfície.”",
    "tokens": [
-    "Is",
-    "it",
-    "a",
-    "state"
+    "People",
+    "like",
+    "metal",
+    "only",
+    "shine",
+    "on",
+    "the",
+    "surface"
    ],
-   "answer": "Is it a state"
+   "answer": "People like metal only shine on the surface"
   },
   {
    "id": "en-w17-a8-s3",
-   "explanation": "perfectly = perfeitamente",
+   "explanation": "above = acima",
    "example": {
-    "text": "I can understand him perfectly.",
-    "translation": "Posso entendê-lo perfeitamente."
+    "text": "The sun is above me.",
+    "translation": "O sol está acima de mim."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I can understand him ___. (Posso entendê-lo perfeitamente.)",
+   "prompt": "The sun is ___ me. (O sol está acima de mim.)",
    "answers": [
-    "perfectly"
+    "above"
    ]
   },
   {
    "id": "en-w17-a8-s4",
-   "explanation": "modern = moderno",
+   "explanation": "below = abaixo",
    "example": {
-    "text": "His house is very modern.",
-    "translation": "A casa dele é muito moderna."
+    "text": "My room is just below.",
+    "translation": "Meu quarto fica logo abaixo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "His house is very modern.",
+   "text": "My room is just below.",
    "rate": 1.05,
    "options": [
-    "Acredito no seu poder.",
-    "A juventude é curta.",
-    "A casa dele é muito moderna."
+    "O amor está além da razão.",
+    "Eu trabalho entre amigos.",
+    "Meu quarto fica logo abaixo."
    ],
    "answer": 2,
    "why": [
-    "“Acredito no seu poder.” se diz “I believe in your power.”.",
-    "“A juventude é curta.” se diz “Youth is short.”.",
+    "“O amor está além da razão.” se diz “Love is beyond reason.”.",
+    "“Eu trabalho entre amigos.” se diz “I work among friends.”.",
     ""
    ]
   },
   {
    "id": "en-w17-a8-s5",
-   "explanation": "power = poder",
+   "explanation": "beyond = além",
    "example": {
-    "text": "I believe in your power.",
-    "translation": "Acredito no seu poder."
+    "text": "Love is beyond reason.",
+    "translation": "O amor está além da razão."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Acredito no seu poder.”",
+   "prompt": "Monte: “O amor está além da razão.”",
    "tokens": [
-    "I",
-    "believe",
-    "in",
-    "your",
-    "power"
+    "Love",
+    "is",
+    "beyond",
+    "reason"
    ],
-   "answer": "I believe in your power"
+   "answer": "Love is beyond reason"
   },
   {
    "id": "en-w17-a8-s6",
-   "explanation": "Youth = juventude",
+   "explanation": "among = entre (vários)",
    "example": {
-    "text": "Youth is short.",
-    "translation": "A juventude é curta."
+    "text": "I work among friends.",
+    "translation": "Eu trabalho entre amigos."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "___ is short. (A juventude é curta.)",
+   "prompt": "I work ___ friends. (Eu trabalho entre amigos.)",
    "answers": [
-    "Youth"
+    "among"
    ]
   },
   {
    "id": "en-w17-a8-s7",
-   "explanation": "voice = voz",
+   "explanation": "between = entre",
    "example": {
-    "text": "Please keep your voice down.",
-    "translation": "Por favor, mantenha a voz baixa."
+    "text": "Is there anything between you?",
+    "translation": "Há algo entre vocês?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Please keep your voice down.",
+   "text": "Is there anything between you?",
    "rate": 1.05,
    "options": [
-    "Tenho tudo sob controle.",
-    "O homem é parte da natureza.",
-    "Por favor, mantenha a voz baixa."
+    "Ele superou seu trabalho.",
+    "Eles caminharam em direção à ponte.",
+    "Há algo entre vocês?"
    ],
    "answer": 2,
    "why": [
-    "“Tenho tudo sob controle.” se diz “I have everything under control.”.",
-    "“O homem é parte da natureza.” se diz “Man is part of nature.”.",
+    "“Ele superou seu trabalho.” se diz “He got through his work.”.",
+    "“Eles caminharam em direção à ponte.” se diz “They walked toward the bridge.”.",
     ""
    ]
   },
   {
    "id": "en-w17-a8-s8",
-   "explanation": "control = controlar",
+   "explanation": "through = através",
    "example": {
-    "text": "I have everything under control.",
-    "translation": "Tenho tudo sob controle."
+    "text": "He got through his work.",
+    "translation": "Ele superou seu trabalho."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Tenho tudo sob controle.”",
+   "prompt": "Monte: “Ele superou seu trabalho.”",
    "tokens": [
-    "I",
-    "have",
-    "everything",
-    "under",
-    "control"
+    "He",
+    "got",
+    "through",
+    "his",
+    "work"
    ],
-   "answer": "I have everything under control"
+   "answer": "He got through his work"
   },
   {
    "id": "en-w17-a8-s9",
-   "explanation": "nature = natureza",
+   "explanation": "toward = em direção a",
    "example": {
-    "text": "Man is part of nature.",
-    "translation": "O homem é parte da natureza."
+    "text": "They walked toward the bridge.",
+    "translation": "Eles caminharam em direção à ponte."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Man is part of ___. (O homem é parte da natureza.)",
+   "prompt": "They walked ___ the bridge. (Eles caminharam em direção à ponte.)",
    "answers": [
-    "nature"
-   ]
-  },
-  {
-   "id": "en-w17-a8-s10",
-   "explanation": "basic = básico",
-   "example": {
-    "text": "This is basic knowledge.",
-    "translation": "Este tipo de conhecimento é básico."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "This is basic knowledge.",
-   "rate": 1.05,
-   "options": [
-    "Esta sentença não está escrita de forma clara.",
-    "Este tipo de conhecimento é básico.",
-    "É um estado?"
-   ],
-   "answer": 1,
-   "why": [
-    "“Esta sentença não está escrita de forma clara.” se diz “This sentence isn't written clearly.”.",
-    "",
-    "“É um estado?” se diz “Is it a state?”."
+    "toward"
    ]
   },
   {
    "id": "en-w17-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "This sentence isn't written clearly.",
+   "text": "The line is still busy.",
    "answers": [
-    "This sentence isn't written clearly."
+    "The line is still busy."
    ],
-   "explanation": "Esta sentença não está escrita de forma clara.",
+   "explanation": "A linha ainda está ocupada.",
    "lang": "en",
    "example": {
-    "text": "This sentence isn't written clearly.",
-    "translation": "Esta sentença não está escrita de forma clara."
+    "text": "The line is still busy.",
+    "translation": "A linha ainda está ocupada."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The bridge",
+   "sentences": [
+    {
+     "text": "The old bridge was built in 1890. Last year it was closed because it was damaged by a storm.",
+     "translation": "A ponte antiga foi construída em 1890. No ano passado foi fechada porque foi danificada por uma tempestade."
+    },
+    {
+     "text": "It is being repaired now, and it will be opened in May.",
+     "translation": "Está sendo consertada agora e será aberta em maio."
+    },
+    {
+     "text": "Until then, the river must be crossed by boat.",
+     "translation": "Até lá, o rio tem que ser atravessado de barco."
+    }
+   ]
+  },
+  {
+   "id": "en-w17-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Por que a ponte foi fechada?",
+   "options": [
+    "Era velha",
+    "Faltava dinheiro",
+    "Uma tempestade a danificou"
+   ],
+   "answer": 2,
+   "explanation": "Uma tempestade a danificou.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "The old bridge was built in 1890. Last year it was closed because it was damaged by a storm.",
+    "translation": "A ponte antiga foi construída em 1890. No ano passado foi fechada porque foi danificada por uma tempestade."
    }
   }
  ],
@@ -324,7 +366,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "This sentence isn't written clearly.\nIs it a state?\nI can understand him perfectly.",
+  "model": "The line is still busy.\nPeople, like metal, only shine on the surface.\nThe sun is above me.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -334,85 +376,91 @@
  "vocabulary": [
   {
    "id": "en-w17-a8-v1",
-   "term": "clearly",
-   "translation": "claramente",
-   "example": "This sentence isn't written clearly.",
-   "exampleTranslation": "Esta sentença não está escrita de forma clara."
+   "term": "line",
+   "translation": "linha",
+   "example": "The line is still busy.",
+   "exampleTranslation": "A linha ainda está ocupada."
   },
   {
    "id": "en-w17-a8-v2",
-   "term": "state",
-   "translation": "estado",
-   "example": "Is it a state?",
-   "exampleTranslation": "É um estado?"
+   "term": "surface",
+   "translation": "superfície",
+   "example": "People, like metal, only shine on the surface.",
+   "exampleTranslation": "As pessoas, como os metais, só brilham na superfície."
   },
   {
    "id": "en-w17-a8-v3",
-   "term": "perfectly",
-   "translation": "perfeitamente",
-   "example": "I can understand him perfectly.",
-   "exampleTranslation": "Posso entendê-lo perfeitamente."
+   "term": "above",
+   "translation": "acima",
+   "example": "The sun is above me.",
+   "exampleTranslation": "O sol está acima de mim."
   },
   {
    "id": "en-w17-a8-v4",
-   "term": "modern",
-   "translation": "moderno",
-   "example": "His house is very modern.",
-   "exampleTranslation": "A casa dele é muito moderna."
+   "term": "below",
+   "translation": "abaixo",
+   "example": "My room is just below.",
+   "exampleTranslation": "Meu quarto fica logo abaixo."
   },
   {
    "id": "en-w17-a8-v5",
-   "term": "power",
-   "translation": "poder",
-   "example": "I believe in your power.",
-   "exampleTranslation": "Acredito no seu poder."
+   "term": "beyond",
+   "translation": "além",
+   "example": "Love is beyond reason.",
+   "exampleTranslation": "O amor está além da razão."
   },
   {
    "id": "en-w17-a8-v6",
-   "term": "Youth",
-   "translation": "juventude",
-   "example": "Youth is short.",
-   "exampleTranslation": "A juventude é curta."
+   "term": "among",
+   "translation": "entre (vários)",
+   "example": "I work among friends.",
+   "exampleTranslation": "Eu trabalho entre amigos."
   },
   {
    "id": "en-w17-a8-v7",
-   "term": "voice",
-   "translation": "voz",
-   "example": "Please keep your voice down.",
-   "exampleTranslation": "Por favor, mantenha a voz baixa."
+   "term": "between",
+   "translation": "entre",
+   "example": "Is there anything between you?",
+   "exampleTranslation": "Há algo entre vocês?"
   },
   {
    "id": "en-w17-a8-v8",
-   "term": "control",
-   "translation": "controlar",
-   "example": "I have everything under control.",
-   "exampleTranslation": "Tenho tudo sob controle."
+   "term": "through",
+   "translation": "através",
+   "example": "He got through his work.",
+   "exampleTranslation": "Ele superou seu trabalho."
   },
   {
    "id": "en-w17-a8-v9",
-   "term": "nature",
-   "translation": "natureza",
-   "example": "Man is part of nature.",
-   "exampleTranslation": "O homem é parte da natureza."
+   "term": "toward",
+   "translation": "em direção a",
+   "example": "They walked toward the bridge.",
+   "exampleTranslation": "Eles caminharam em direção à ponte."
   },
   {
-   "id": "en-w17-a8-v10",
-   "term": "basic",
-   "translation": "básico",
-   "example": "This is basic knowledge.",
-   "exampleTranslation": "Este tipo de conhecimento é básico."
+   "id": "en-w17-a8-x1",
+   "term": "storm",
+   "translation": "tempestade",
+   "example": "The old bridge was built in 1890. Last year it was closed because it was damaged by a storm.",
+   "exampleTranslation": "A ponte antiga foi construída em 1890. No ano passado foi fechada porque foi danificada por uma tempestade."
+  },
+  {
+   "id": "en-w17-a8-x2",
+   "term": "crossed",
+   "translation": "atravessado",
+   "example": "Until then, the river must be crossed by boat.",
+   "exampleTranslation": "Até lá, o rio tem que ser atravessado de barco."
   }
  ],
  "sources": [
-  "425336",
-  "10689464",
-  "260594",
-  "460355",
-  "2665553",
-  "12313927",
-  "497566",
-  "1127839",
-  "270288",
-  "3214495"
+  "32675",
+  "1585054",
+  "1148036",
+  "251777",
+  "326282",
+  "4262914",
+  "1056384",
+  "298732",
+  "802217"
  ]
 }

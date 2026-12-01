@@ -1,0 +1,476 @@
+{
+ "id": "de-w15-a9",
+ "weekId": "de-w15",
+ "language": "de",
+ "title": "Mais palavras, frases reais 3",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Bäume",
+     "translation": "árvores"
+    },
+    {
+     "term": "die Prüfung",
+     "translation": "prova"
+    },
+    {
+     "term": "Maus",
+     "translation": "rato"
+    },
+    {
+     "term": "der Platz",
+     "translation": "praça, lugar"
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a9-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Bäume",
+     "translation": "árvores"
+    },
+    {
+     "term": "die Prüfung",
+     "translation": "prova"
+    },
+    {
+     "term": "Maus",
+     "translation": "rato"
+    },
+    {
+     "term": "der Platz",
+     "translation": "praça, lugar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Lastwagen",
+     "translation": "caminhão"
+    },
+    {
+     "term": "der Parkplatz",
+     "translation": "estacionamento"
+    },
+    {
+     "term": "der Koffer",
+     "translation": "mala"
+    },
+    {
+     "term": "der Zoll",
+     "translation": "alfândega"
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a9-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Lastwagen",
+     "translation": "caminhão"
+    },
+    {
+     "term": "der Parkplatz",
+     "translation": "estacionamento"
+    },
+    {
+     "term": "der Koffer",
+     "translation": "mala"
+    },
+    {
+     "term": "der Zoll",
+     "translation": "alfândega"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ankam",
+     "translation": "cheguei"
+    },
+    {
+     "term": "öffnete",
+     "translation": "abri"
+    },
+    {
+     "term": "jemand",
+     "translation": "alguém"
+    },
+    {
+     "term": "genommen",
+     "translation": "pego, aceitado"
+    },
+    {
+     "term": "rief",
+     "translation": "(rief an) ligou"
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ankam",
+     "translation": "cheguei"
+    },
+    {
+     "term": "öffnete",
+     "translation": "abri"
+    },
+    {
+     "term": "jemand",
+     "translation": "alguém"
+    },
+    {
+     "term": "genommen",
+     "translation": "pego, aceitado"
+    },
+    {
+     "term": "rief",
+     "translation": "(rief an) ligou"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w15-a9-s1",
+   "explanation": "Bäume = árvores",
+   "example": {
+    "text": "Gibt es viele Bäume im Park?",
+    "translation": "Há muitas árvores no parque?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Gibt es viele Bäume im Park?",
+   "rate": 1.05,
+   "options": [
+    "Há muitas árvores no parque?",
+    "A prova foi muito difícil.",
+    "Ele viu um rato."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A prova foi muito difícil.” se diz “Die Prüfung war sehr schwer.”.",
+    "“Ele viu um rato.” se diz “Er sah eine Maus.”."
+   ]
+  },
+  {
+   "id": "de-w15-a9-s2",
+   "explanation": "Prüfung = prova",
+   "example": {
+    "text": "Die Prüfung war sehr schwer.",
+    "translation": "A prova foi muito difícil."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A prova foi muito difícil.”",
+   "tokens": [
+    "Die",
+    "Prüfung",
+    "war",
+    "sehr",
+    "schwer"
+   ],
+   "answer": "Die Prüfung war sehr schwer"
+  },
+  {
+   "id": "de-w15-a9-s3",
+   "explanation": "Maus = rato",
+   "example": {
+    "text": "Er sah eine Maus.",
+    "translation": "Ele viu um rato."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er sah eine ___. (Ele viu um rato.)",
+   "answers": [
+    "Maus"
+   ]
+  },
+  {
+   "id": "de-w15-a9-s4",
+   "explanation": "Platz = praça, lugar",
+   "example": {
+    "text": "Ist dieser Platz frei?",
+    "translation": "Este lugar está livre?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ist dieser Platz frei?",
+   "rate": 1.05,
+   "options": [
+    "Este lugar está livre?",
+    "O caminhão é lento.",
+    "O estacionamento está cheio."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O caminhão é lento.” se diz “Der Lastwagen ist langsam.”.",
+    "“O estacionamento está cheio.” se diz “Der Parkplatz ist voll.”."
+   ]
+  },
+  {
+   "id": "de-w15-a9-s5",
+   "explanation": "Lastwagen = caminhão",
+   "example": {
+    "text": "Der Lastwagen ist langsam.",
+    "translation": "O caminhão é lento."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O caminhão é lento.”",
+   "tokens": [
+    "Der",
+    "Lastwagen",
+    "ist",
+    "langsam"
+   ],
+   "answer": "Der Lastwagen ist langsam"
+  },
+  {
+   "id": "de-w15-a9-s6",
+   "explanation": "Parkplatz = estacionamento",
+   "example": {
+    "text": "Der Parkplatz ist voll.",
+    "translation": "O estacionamento está cheio."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ ist voll. (O estacionamento está cheio.)",
+   "answers": [
+    "Parkplatz"
+   ]
+  },
+  {
+   "id": "de-w15-a9-s7",
+   "explanation": "Koffer = mala",
+   "example": {
+    "text": "Der Koffer ist zu schwer.",
+    "translation": "A mala é pesada demais."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Koffer ist zu schwer.",
+   "rate": 1.05,
+   "options": [
+    "Temos que passar pela alfândega.",
+    "A mala é pesada demais.",
+    "Há muitas árvores no parque?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Temos que passar pela alfândega.” se diz “Wir müssen durch den Zoll.”.",
+    "",
+    "“Há muitas árvores no parque?” se diz “Gibt es viele Bäume im Park?”."
+   ]
+  },
+  {
+   "id": "de-w15-a9-s8",
+   "explanation": "Zoll = alfândega",
+   "example": {
+    "text": "Wir müssen durch den Zoll.",
+    "translation": "Temos que passar pela alfândega."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Temos que passar pela alfândega.”",
+   "tokens": [
+    "Wir",
+    "müssen",
+    "durch",
+    "den",
+    "Zoll"
+   ],
+   "answer": "Wir müssen durch den Zoll"
+  },
+  {
+   "id": "de-w15-a9-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Gibt es viele Bäume im Park?",
+   "answers": [
+    "Gibt es viele Bäume im Park?"
+   ],
+   "explanation": "Há muitas árvores no parque?",
+   "lang": "de",
+   "example": {
+    "text": "Gibt es viele Bäume im Park?",
+    "translation": "Há muitas árvores no parque?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Die falsche Tasche",
+   "sentences": [
+    {
+     "text": "Als ich im Hotel ankam, öffnete ich meine Tasche und sah ein Kleid.",
+     "translation": "Quando cheguei ao hotel, abri minha bolsa e vi um vestido."
+    },
+    {
+     "text": "Jemand hatte am Flughafen meine Tasche genommen!",
+     "translation": "Alguém tinha levado minha bolsa no aeroporto!"
+    },
+    {
+     "text": "Ich war zehn Stunden unterwegs und sehr müde.",
+     "translation": "Eu tinha viajado dez horas e estava muito cansado."
+    },
+    {
+     "text": "Zum Glück rief die Frau, die meine Tasche hatte, im Hotel an.",
+     "translation": "Por sorte, a mulher que estava com a minha bolsa ligou para o hotel."
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quem ligou para o hotel?",
+   "options": [
+    "O aeroporto",
+    "Um amigo",
+    "A mulher que estava com a bolsa"
+   ],
+   "answer": 2,
+   "explanation": "A mulher que estava com a bolsa.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Zum Glück rief die Frau, die meine Tasche hatte, im Hotel an.",
+    "translation": "Por sorte, a mulher que estava com a minha bolsa ligou para o hotel."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w15-a9-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Gibt es viele Bäume im Park?\nDie Prüfung war sehr schwer.\nEr sah eine Maus.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w15-a9-v1",
+   "term": "Bäume",
+   "translation": "árvores",
+   "example": "Gibt es viele Bäume im Park?",
+   "exampleTranslation": "Há muitas árvores no parque?"
+  },
+  {
+   "id": "de-w15-a9-v2",
+   "term": "die Prüfung",
+   "translation": "prova",
+   "example": "Die Prüfung war sehr schwer.",
+   "exampleTranslation": "A prova foi muito difícil."
+  },
+  {
+   "id": "de-w15-a9-v3",
+   "term": "Maus",
+   "translation": "rato",
+   "example": "Er sah eine Maus.",
+   "exampleTranslation": "Ele viu um rato."
+  },
+  {
+   "id": "de-w15-a9-v4",
+   "term": "der Platz",
+   "translation": "praça, lugar",
+   "example": "Ist dieser Platz frei?",
+   "exampleTranslation": "Este lugar está livre?"
+  },
+  {
+   "id": "de-w15-a9-v5",
+   "term": "der Lastwagen",
+   "translation": "caminhão",
+   "example": "Der Lastwagen ist langsam.",
+   "exampleTranslation": "O caminhão é lento."
+  },
+  {
+   "id": "de-w15-a9-v6",
+   "term": "der Parkplatz",
+   "translation": "estacionamento",
+   "example": "Der Parkplatz ist voll.",
+   "exampleTranslation": "O estacionamento está cheio."
+  },
+  {
+   "id": "de-w15-a9-v7",
+   "term": "der Koffer",
+   "translation": "mala",
+   "example": "Der Koffer ist zu schwer.",
+   "exampleTranslation": "A mala é pesada demais."
+  },
+  {
+   "id": "de-w15-a9-v8",
+   "term": "der Zoll",
+   "translation": "alfândega",
+   "example": "Wir müssen durch den Zoll.",
+   "exampleTranslation": "Temos que passar pela alfândega."
+  },
+  {
+   "id": "de-w15-a9-x1",
+   "term": "ankam",
+   "translation": "cheguei",
+   "example": "Als ich im Hotel ankam, öffnete ich meine Tasche und sah ein Kleid.",
+   "exampleTranslation": "Quando cheguei ao hotel, abri minha bolsa e vi um vestido."
+  },
+  {
+   "id": "de-w15-a9-x2",
+   "term": "öffnete",
+   "translation": "abri",
+   "example": "Als ich im Hotel ankam, öffnete ich meine Tasche und sah ein Kleid.",
+   "exampleTranslation": "Quando cheguei ao hotel, abri minha bolsa e vi um vestido."
+  },
+  {
+   "id": "de-w15-a9-x3",
+   "term": "jemand",
+   "translation": "alguém",
+   "example": "Jemand hatte am Flughafen meine Tasche genommen!",
+   "exampleTranslation": "Alguém tinha levado minha bolsa no aeroporto!"
+  },
+  {
+   "id": "de-w15-a9-x4",
+   "term": "genommen",
+   "translation": "pego, aceitado",
+   "example": "Jemand hatte am Flughafen meine Tasche genommen!",
+   "exampleTranslation": "Alguém tinha levado minha bolsa no aeroporto!"
+  },
+  {
+   "id": "de-w15-a9-x5",
+   "term": "rief",
+   "translation": "(rief an) ligou",
+   "example": "Zum Glück rief die Frau, die meine Tasche hatte, im Hotel an.",
+   "exampleTranslation": "Por sorte, a mulher que estava com a minha bolsa ligou para o hotel."
+  }
+ ],
+ "sources": [
+  "365911",
+  "6741666"
+ ]
+}

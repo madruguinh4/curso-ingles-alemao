@@ -1,0 +1,380 @@
+{
+ "id": "de-w04-a11",
+ "weekId": "de-w04",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Wochenende",
+     "translation": "fim de semana"
+    },
+    {
+     "term": "spreche",
+     "translation": "(eu) falo"
+    },
+    {
+     "term": "gebrochen",
+     "translation": "quebrado"
+    },
+    {
+     "term": "würden",
+     "translation": "(nós, eles) fariam"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Wochenende",
+     "translation": "fim de semana"
+    },
+    {
+     "term": "spreche",
+     "translation": "(eu) falo"
+    },
+    {
+     "term": "gebrochen",
+     "translation": "quebrado"
+    },
+    {
+     "term": "würden",
+     "translation": "(nós, eles) fariam"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Ernst",
+     "translation": "sério"
+    },
+    {
+     "term": "tust",
+     "translation": "(você) faz"
+    },
+    {
+     "term": "Blut",
+     "translation": "sangue"
+    },
+    {
+     "term": "früher",
+     "translation": "antigamente"
+    },
+    {
+     "term": "Freunden",
+     "translation": "amigos (depois de mit, von)"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Ernst",
+     "translation": "sério"
+    },
+    {
+     "term": "tust",
+     "translation": "(você) faz"
+    },
+    {
+     "term": "Blut",
+     "translation": "sangue"
+    },
+    {
+     "term": "früher",
+     "translation": "antigamente"
+    },
+    {
+     "term": "Freunden",
+     "translation": "amigos (depois de mit, von)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w04-a11-s1",
+   "explanation": "Wochenende = fim de semana",
+   "example": {
+    "text": "Am Wochenende arbeite ich nicht.",
+    "translation": "Eu não trabalho aos fins de semana."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Am Wochenende arbeite ich nicht.",
+   "rate": 0.8,
+   "options": [
+    "Não falo francês.",
+    "Meu coração está partido.",
+    "Eu não trabalho aos fins de semana."
+   ],
+   "answer": 2,
+   "why": [
+    "“Não falo francês.” se diz “Ich spreche kein Französisch.”.",
+    "“Meu coração está partido.” se diz “Mein Herz ist gebrochen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w04-a11-s2",
+   "explanation": "spreche = (eu) falo",
+   "example": {
+    "text": "Ich spreche kein Französisch.",
+    "translation": "Não falo francês."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não falo francês.”",
+   "tokens": [
+    "Ich",
+    "spreche",
+    "kein",
+    "Französisch"
+   ],
+   "answer": "Ich spreche kein Französisch"
+  },
+  {
+   "id": "de-w04-a11-s3",
+   "explanation": "gebrochen = quebrado",
+   "example": {
+    "text": "Mein Herz ist gebrochen.",
+    "translation": "Meu coração está partido."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein Herz ist ___. (Meu coração está partido.)",
+   "answers": [
+    "gebrochen"
+   ]
+  },
+  {
+   "id": "de-w04-a11-s4",
+   "explanation": "würden = (nós, eles) fariam",
+   "example": {
+    "text": "Was würden Sie ändern?",
+    "translation": "Que é que você modificaria?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Was würden Sie ändern?",
+   "rate": 0.8,
+   "options": [
+    "Você não pode estar falando sério!",
+    "Você sempre entende o que faz?",
+    "Que é que você modificaria?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Você não pode estar falando sério!” se diz “Das kann nicht dein Ernst sein!”.",
+    "“Você sempre entende o que faz?” se diz “Verstehst du immer, was du tust?”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w04-a11-s5",
+   "explanation": "Ernst = sério",
+   "example": {
+    "text": "Das kann nicht dein Ernst sein!",
+    "translation": "Você não pode estar falando sério!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você não pode estar falando sério!”",
+   "tokens": [
+    "Das",
+    "kann",
+    "nicht",
+    "dein",
+    "Ernst",
+    "sein"
+   ],
+   "answer": "Das kann nicht dein Ernst sein"
+  },
+  {
+   "id": "de-w04-a11-s6",
+   "explanation": "tust = (você) faz",
+   "example": {
+    "text": "Verstehst du immer, was du tust?",
+    "translation": "Você sempre entende o que faz?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Verstehst du immer, was du ___? (Você sempre entende o que faz?)",
+   "answers": [
+    "tust"
+   ]
+  },
+  {
+   "id": "de-w04-a11-s7",
+   "explanation": "Blut = sangue",
+   "example": {
+    "text": "Im Wasser ist Blut.",
+    "translation": "Tem sangue na água."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Im Wasser ist Blut.",
+   "rate": 0.8,
+   "options": [
+    "Tem sangue na água.",
+    "Eu costumava beber cerveja.",
+    "Tom está com os amigos, não está?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu costumava beber cerveja.” se diz “Ich habe früher Bier getrunken.”.",
+    "“Tom está com os amigos, não está?” se diz “Tom ist mit Freunden zusammen, nicht wahr?”."
+   ]
+  },
+  {
+   "id": "de-w04-a11-s8",
+   "explanation": "früher = antigamente",
+   "example": {
+    "text": "Ich habe früher Bier getrunken.",
+    "translation": "Eu costumava beber cerveja."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu costumava beber cerveja.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "früher",
+    "Bier",
+    "getrunken"
+   ],
+   "answer": "Ich habe früher Bier getrunken"
+  },
+  {
+   "id": "de-w04-a11-s9",
+   "explanation": "Freunden = amigos (depois de mit, von)",
+   "example": {
+    "text": "Tom ist mit Freunden zusammen, nicht wahr?",
+    "translation": "Tom está com os amigos, não está?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom ist mit ___ zusammen, nicht wahr? (Tom está com os amigos, não está?)",
+   "answers": [
+    "Freunden"
+   ]
+  },
+  {
+   "id": "de-w04-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Am Wochenende arbeite ich nicht.",
+   "answers": [
+    "Am Wochenende arbeite ich nicht."
+   ],
+   "explanation": "Eu não trabalho aos fins de semana.",
+   "lang": "de",
+   "example": {
+    "text": "Am Wochenende arbeite ich nicht.",
+    "translation": "Eu não trabalho aos fins de semana."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w04-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Am Wochenende arbeite ich nicht.\nIch spreche kein Französisch.\nMein Herz ist gebrochen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w04-a11-v1",
+   "term": "Wochenende",
+   "translation": "fim de semana",
+   "example": "Am Wochenende arbeite ich nicht.",
+   "exampleTranslation": "Eu não trabalho aos fins de semana."
+  },
+  {
+   "id": "de-w04-a11-v2",
+   "term": "spreche",
+   "translation": "(eu) falo",
+   "example": "Ich spreche kein Französisch.",
+   "exampleTranslation": "Não falo francês."
+  },
+  {
+   "id": "de-w04-a11-v3",
+   "term": "gebrochen",
+   "translation": "quebrado",
+   "example": "Mein Herz ist gebrochen.",
+   "exampleTranslation": "Meu coração está partido."
+  },
+  {
+   "id": "de-w04-a11-v4",
+   "term": "würden",
+   "translation": "(nós, eles) fariam",
+   "example": "Was würden Sie ändern?",
+   "exampleTranslation": "Que é que você modificaria?"
+  },
+  {
+   "id": "de-w04-a11-v5",
+   "term": "Ernst",
+   "translation": "sério",
+   "example": "Das kann nicht dein Ernst sein!",
+   "exampleTranslation": "Você não pode estar falando sério!"
+  },
+  {
+   "id": "de-w04-a11-v6",
+   "term": "tust",
+   "translation": "(você) faz",
+   "example": "Verstehst du immer, was du tust?",
+   "exampleTranslation": "Você sempre entende o que faz?"
+  },
+  {
+   "id": "de-w04-a11-v7",
+   "term": "Blut",
+   "translation": "sangue",
+   "example": "Im Wasser ist Blut.",
+   "exampleTranslation": "Tem sangue na água."
+  },
+  {
+   "id": "de-w04-a11-v8",
+   "term": "früher",
+   "translation": "antigamente",
+   "example": "Ich habe früher Bier getrunken.",
+   "exampleTranslation": "Eu costumava beber cerveja."
+  },
+  {
+   "id": "de-w04-a11-v9",
+   "term": "Freunden",
+   "translation": "amigos (depois de mit, von)",
+   "example": "Tom ist mit Freunden zusammen, nicht wahr?",
+   "exampleTranslation": "Tom está com os amigos, não está?"
+  }
+ ],
+ "sources": [
+  "9432302",
+  "644016",
+  "11922793",
+  "3059527",
+  "1174468",
+  "1439951",
+  "1598362",
+  "13998322",
+  "11013317"
+ ]
+}

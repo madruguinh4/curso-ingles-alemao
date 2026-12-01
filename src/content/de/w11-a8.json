@@ -9,20 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "verkaufen",
-     "translation": "vender"
+     "term": "dauert",
+     "translation": "dura"
     },
     {
-     "term": "gewinnen",
-     "translation": "ganhar"
+     "term": "wütend",
+     "translation": "furioso"
     },
     {
-     "term": "Worte",
-     "translation": "palavras"
-    },
-    {
-     "term": "Hochzeit",
-     "translation": "casamento"
+     "term": "Liste",
+     "translation": "lista"
     }
    ]
   },
@@ -33,32 +29,6 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "verkaufen",
-     "translation": "vender"
-    },
-    {
-     "term": "gewinnen",
-     "translation": "ganhar"
-    },
-    {
-     "term": "Worte",
-     "translation": "palavras"
-    },
-    {
-     "term": "Hochzeit",
-     "translation": "casamento"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "heiß",
-     "translation": "quente"
-    },
-    {
      "term": "dauert",
      "translation": "dura"
     },
@@ -67,12 +37,30 @@
      "translation": "furioso"
     },
     {
-     "term": "Freude",
-     "translation": "alegria"
+     "term": "Liste",
+     "translation": "lista"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "schrecklich",
+     "translation": "terrível"
     },
     {
-     "term": "ihrem",
-     "translation": "dela (depois de mit, in)"
+     "term": "verliebt",
+     "translation": "apaixonado"
+    },
+    {
+     "term": "die Wand",
+     "translation": "parede"
+    },
+    {
+     "term": "dankbar",
+     "translation": "grato"
     }
    ]
   },
@@ -83,211 +71,296 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "heiß",
-     "translation": "quente"
+     "term": "schrecklich",
+     "translation": "terrível"
     },
     {
-     "term": "dauert",
-     "translation": "dura"
+     "term": "verliebt",
+     "translation": "apaixonado"
     },
     {
-     "term": "wütend",
-     "translation": "furioso"
+     "term": "die Wand",
+     "translation": "parede"
     },
     {
-     "term": "Freude",
-     "translation": "alegria"
+     "term": "dankbar",
+     "translation": "grato"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Tschüss",
+     "translation": "tchau"
     },
     {
-     "term": "ihrem",
-     "translation": "dela (depois de mit, in)"
+     "term": "nächstes",
+     "translation": "próximo"
+    },
+    {
+     "term": "findet",
+     "translation": "(ele) acha"
+    },
+    {
+     "term": "finden",
+     "translation": "achar, encontrar"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Tschüss",
+     "translation": "tchau"
+    },
+    {
+     "term": "nächstes",
+     "translation": "próximo"
+    },
+    {
+     "term": "findet",
+     "translation": "(ele) acha"
+    },
+    {
+     "term": "finden",
+     "translation": "achar, encontrar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w11-a8-s1",
-   "explanation": "verkaufen = vender",
-   "example": {
-    "text": "Ich werde mein Auto verkaufen.",
-    "translation": "Vou vender o meu carro."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich werde mein Auto verkaufen.",
-   "rate": 0.95,
-   "options": [
-    "Você acha que vamos vencer?",
-    "Vou vender o meu carro.",
-    "Não encontro as palavras."
-   ],
-   "answer": 1,
-   "why": [
-    "“Você acha que vamos vencer?” se diz “Glauben Sie, dass wir gewinnen?”.",
-    "",
-    "“Não encontro as palavras.” se diz “Ich finde keine Worte.”."
-   ]
-  },
-  {
-   "id": "de-w11-a8-s2",
-   "explanation": "gewinnen = ganhar",
-   "example": {
-    "text": "Glauben Sie, dass wir gewinnen?",
-    "translation": "Você acha que vamos vencer?"
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Você acha que vamos vencer?”",
-   "tokens": [
-    "Glauben",
-    "Sie",
-    "dass",
-    "wir",
-    "gewinnen"
-   ],
-   "answer": "Glauben Sie dass wir gewinnen"
-  },
-  {
-   "id": "de-w11-a8-s3",
-   "explanation": "Worte = palavras",
-   "example": {
-    "text": "Ich finde keine Worte.",
-    "translation": "Não encontro as palavras."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich finde keine ___. (Não encontro as palavras.)",
-   "answers": [
-    "Worte"
-   ]
-  },
-  {
-   "id": "de-w11-a8-s4",
-   "explanation": "Hochzeit = casamento",
-   "example": {
-    "text": "Warum bist du nicht zu meiner Hochzeit gekommen?",
-    "translation": "Por que você não veio ao meu casamento?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Warum bist du nicht zu meiner Hochzeit gekommen?",
-   "rate": 0.95,
-   "options": [
-    "Será que amanhã vai fazer calor de novo?",
-    "Não sei quanto tempo mais vai demorar.",
-    "Por que você não veio ao meu casamento?"
-   ],
-   "answer": 2,
-   "why": [
-    "“Será que amanhã vai fazer calor de novo?” se diz “Wird es morgen wieder heiß werden?”.",
-    "“Não sei quanto tempo mais vai demorar.” se diz “Ich weiß nicht, wie lange es noch dauert.”.",
-    ""
-   ]
-  },
-  {
-   "id": "de-w11-a8-s5",
-   "explanation": "heiß = quente",
-   "example": {
-    "text": "Wird es morgen wieder heiß werden?",
-    "translation": "Será que amanhã vai fazer calor de novo?"
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Será que amanhã vai fazer calor de novo?”",
-   "tokens": [
-    "Wird",
-    "es",
-    "morgen",
-    "wieder",
-    "heiß",
-    "werden"
-   ],
-   "answer": "Wird es morgen wieder heiß werden"
-  },
-  {
-   "id": "de-w11-a8-s6",
    "explanation": "dauert = dura",
    "example": {
     "text": "Ich weiß nicht, wie lange es noch dauert.",
     "translation": "Não sei quanto tempo mais vai demorar."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich weiß nicht, wie lange es noch ___. (Não sei quanto tempo mais vai demorar.)",
-   "answers": [
-    "dauert"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich weiß nicht, wie lange es noch dauert.",
+   "rate": 0.95,
+   "options": [
+    "Sei o quão furioso você está.",
+    "Não sei quanto tempo mais vai demorar.",
+    "A minha língua não se encontra na lista!"
+   ],
+   "answer": 1,
+   "why": [
+    "“Sei o quão furioso você está.” se diz “Ich weiß, wie wütend du bist.”.",
+    "",
+    "“A minha língua não se encontra na lista!” se diz “Meine Sprache ist nicht in der Liste!”."
    ]
   },
   {
-   "id": "de-w11-a8-s7",
+   "id": "de-w11-a8-s2",
    "explanation": "wütend = furioso",
    "example": {
     "text": "Ich weiß, wie wütend du bist.",
     "translation": "Sei o quão furioso você está."
    },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Sei o quão furioso você está.”",
+   "tokens": [
+    "Ich",
+    "weiß",
+    "wie",
+    "wütend",
+    "du",
+    "bist"
+   ],
+   "answer": "Ich weiß wie wütend du bist"
+  },
+  {
+   "id": "de-w11-a8-s3",
+   "explanation": "Liste = lista",
+   "example": {
+    "text": "Meine Sprache ist nicht in der Liste!",
+    "translation": "A minha língua não se encontra na lista!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Meine Sprache ist nicht in der ___! (A minha língua não se encontra na lista!)",
+   "answers": [
+    "Liste"
+   ]
+  },
+  {
+   "id": "de-w11-a8-s4",
+   "explanation": "schrecklich = terrível",
+   "example": {
+    "text": "Heute Morgen ist das Wetter schrecklich.",
+    "translation": "O tempo está horrível esta manhã."
+   },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich weiß, wie wütend du bist.",
+   "text": "Heute Morgen ist das Wetter schrecklich.",
    "rate": 0.95,
    "options": [
-    "Estou cheio de alegria.",
-    "Ele está falando com o pai dela.",
-    "Sei o quão furioso você está."
+    "Eu sei que Tom está apaixonado por Maria.",
+    "A parede é branca.",
+    "O tempo está horrível esta manhã."
    ],
    "answer": 2,
    "why": [
-    "“Estou cheio de alegria.” se diz “Ich bin außer mir vor Freude.”.",
-    "“Ele está falando com o pai dela.” se diz “Er spricht mit ihrem Vater.”.",
+    "“Eu sei que Tom está apaixonado por Maria.” se diz “Ich weiß, Tom ist in Maria verliebt.”.",
+    "“A parede é branca.” se diz “Die Wand ist weiß.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w11-a8-s5",
+   "explanation": "verliebt = apaixonado",
+   "example": {
+    "text": "Ich weiß, Tom ist in Maria verliebt.",
+    "translation": "Eu sei que Tom está apaixonado por Maria."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sei que Tom está apaixonado por Maria.”",
+   "tokens": [
+    "Ich",
+    "weiß",
+    "Tom",
+    "ist",
+    "in",
+    "Maria",
+    "verliebt"
+   ],
+   "answer": "Ich weiß Tom ist in Maria verliebt"
+  },
+  {
+   "id": "de-w11-a8-s6",
+   "explanation": "Wand = parede",
+   "example": {
+    "text": "Die Wand ist weiß.",
+    "translation": "A parede é branca."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist weiß. (A parede é branca.)",
+   "answers": [
+    "Wand"
+   ]
+  },
+  {
+   "id": "de-w11-a8-s7",
+   "explanation": "dankbar = grato",
+   "example": {
+    "text": "Ich bin dir dankbar für deine Hilfe.",
+    "translation": "Eu sou grato a você pela sua ajuda."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin dir dankbar für deine Hilfe.",
+   "rate": 0.95,
+   "options": [
+    "Tchau, até amanhã!",
+    "O que você vai fazer ano que vem?",
+    "Eu sou grato a você pela sua ajuda."
+   ],
+   "answer": 2,
+   "why": [
+    "“Tchau, até amanhã!” se diz “Tschüss, bis morgen!”.",
+    "“O que você vai fazer ano que vem?” se diz “Was wirst du nächstes Jahr machen?”.",
     ""
    ]
   },
   {
    "id": "de-w11-a8-s8",
-   "explanation": "Freude = alegria",
+   "explanation": "Tschüss = tchau",
    "example": {
-    "text": "Ich bin außer mir vor Freude.",
-    "translation": "Estou cheio de alegria."
+    "text": "Tschüss, bis morgen!",
+    "translation": "Tchau, até amanhã!"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Estou cheio de alegria.”",
+   "prompt": "Monte: “Tchau, até amanhã!”",
    "tokens": [
-    "Ich",
-    "bin",
-    "außer",
-    "mir",
-    "vor",
-    "Freude"
+    "Tschüss",
+    "bis",
+    "morgen"
    ],
-   "answer": "Ich bin außer mir vor Freude"
+   "answer": "Tschüss bis morgen"
   },
   {
    "id": "de-w11-a8-s9",
-   "explanation": "ihrem = dela (depois de mit, in)",
+   "explanation": "nächstes = próximo",
    "example": {
-    "text": "Er spricht mit ihrem Vater.",
-    "translation": "Ele está falando com o pai dela."
+    "text": "Was wirst du nächstes Jahr machen?",
+    "translation": "O que você vai fazer ano que vem?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Er spricht mit ___ Vater. (Ele está falando com o pai dela.)",
+   "prompt": "Was wirst du ___ Jahr machen? (O que você vai fazer ano que vem?)",
    "answers": [
-    "ihrem"
+    "nächstes"
    ]
   },
   {
    "id": "de-w11-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich werde mein Auto verkaufen.",
+   "text": "Ich weiß nicht, wie lange es noch dauert.",
    "answers": [
-    "Ich werde mein Auto verkaufen."
+    "Ich weiß nicht, wie lange es noch dauert."
    ],
-   "explanation": "Vou vender o meu carro.",
+   "explanation": "Não sei quanto tempo mais vai demorar.",
    "lang": "de",
    "example": {
-    "text": "Ich werde mein Auto verkaufen.",
-    "translation": "Vou vender o meu carro."
+    "text": "Ich weiß nicht, wie lange es noch dauert.",
+    "translation": "Não sei quanto tempo mais vai demorar."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Der Schlüssel",
+   "sentences": [
+    {
+     "text": "Leo findet seinen Schlüssel nicht.",
+     "translation": "Leo não acha sua chave."
+    },
+    {
+     "text": "Ana sagt: Ich werde dir helfen.",
+     "translation": "Ana diz: Vou te ajudar."
+    },
+    {
+     "text": "Wenn wir ihn nicht finden, rufen wir deine Mutter an.",
+     "translation": "Se não a acharmos, ligamos para a sua mãe."
+    },
+    {
+     "text": "Leo glaubt, dass seine Mutter böse wird.",
+     "translation": "Leo acha que a mãe vai ficar brava."
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que eles farão se não acharem a chave?",
+   "options": [
+    "Comprar outra",
+    "Dormir fora",
+    "Ligar para a mãe"
+   ],
+   "answer": 2,
+   "explanation": "Ligar para a mãe.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Wenn wir ihn nicht finden, rufen wir deine Mutter an.",
+    "translation": "Se não a acharmos, ligamos para a sua mãe."
    }
   }
  ],
@@ -296,7 +369,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich werde mein Auto verkaufen.\nGlauben Sie, dass wir gewinnen?\nIch finde keine Worte.",
+  "model": "Ich weiß nicht, wie lange es noch dauert.\nIch weiß, wie wütend du bist.\nMeine Sprache ist nicht in der Liste!",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -306,77 +379,90 @@
  "vocabulary": [
   {
    "id": "de-w11-a8-v1",
-   "term": "verkaufen",
-   "translation": "vender",
-   "example": "Ich werde mein Auto verkaufen.",
-   "exampleTranslation": "Vou vender o meu carro."
-  },
-  {
-   "id": "de-w11-a8-v2",
-   "term": "gewinnen",
-   "translation": "ganhar",
-   "example": "Glauben Sie, dass wir gewinnen?",
-   "exampleTranslation": "Você acha que vamos vencer?"
-  },
-  {
-   "id": "de-w11-a8-v3",
-   "term": "Worte",
-   "translation": "palavras",
-   "example": "Ich finde keine Worte.",
-   "exampleTranslation": "Não encontro as palavras."
-  },
-  {
-   "id": "de-w11-a8-v4",
-   "term": "Hochzeit",
-   "translation": "casamento",
-   "example": "Warum bist du nicht zu meiner Hochzeit gekommen?",
-   "exampleTranslation": "Por que você não veio ao meu casamento?"
-  },
-  {
-   "id": "de-w11-a8-v5",
-   "term": "heiß",
-   "translation": "quente",
-   "example": "Wird es morgen wieder heiß werden?",
-   "exampleTranslation": "Será que amanhã vai fazer calor de novo?"
-  },
-  {
-   "id": "de-w11-a8-v6",
    "term": "dauert",
    "translation": "dura",
    "example": "Ich weiß nicht, wie lange es noch dauert.",
    "exampleTranslation": "Não sei quanto tempo mais vai demorar."
   },
   {
-   "id": "de-w11-a8-v7",
+   "id": "de-w11-a8-v2",
    "term": "wütend",
    "translation": "furioso",
    "example": "Ich weiß, wie wütend du bist.",
    "exampleTranslation": "Sei o quão furioso você está."
   },
   {
+   "id": "de-w11-a8-v3",
+   "term": "Liste",
+   "translation": "lista",
+   "example": "Meine Sprache ist nicht in der Liste!",
+   "exampleTranslation": "A minha língua não se encontra na lista!"
+  },
+  {
+   "id": "de-w11-a8-v4",
+   "term": "schrecklich",
+   "translation": "terrível",
+   "example": "Heute Morgen ist das Wetter schrecklich.",
+   "exampleTranslation": "O tempo está horrível esta manhã."
+  },
+  {
+   "id": "de-w11-a8-v5",
+   "term": "verliebt",
+   "translation": "apaixonado",
+   "example": "Ich weiß, Tom ist in Maria verliebt.",
+   "exampleTranslation": "Eu sei que Tom está apaixonado por Maria."
+  },
+  {
+   "id": "de-w11-a8-v6",
+   "term": "die Wand",
+   "translation": "parede",
+   "example": "Die Wand ist weiß.",
+   "exampleTranslation": "A parede é branca."
+  },
+  {
+   "id": "de-w11-a8-v7",
+   "term": "dankbar",
+   "translation": "grato",
+   "example": "Ich bin dir dankbar für deine Hilfe.",
+   "exampleTranslation": "Eu sou grato a você pela sua ajuda."
+  },
+  {
    "id": "de-w11-a8-v8",
-   "term": "Freude",
-   "translation": "alegria",
-   "example": "Ich bin außer mir vor Freude.",
-   "exampleTranslation": "Estou cheio de alegria."
+   "term": "Tschüss",
+   "translation": "tchau",
+   "example": "Tschüss, bis morgen!",
+   "exampleTranslation": "Tchau, até amanhã!"
   },
   {
    "id": "de-w11-a8-v9",
-   "term": "ihrem",
-   "translation": "dela (depois de mit, in)",
-   "example": "Er spricht mit ihrem Vater.",
-   "exampleTranslation": "Ele está falando com o pai dela."
+   "term": "nächstes",
+   "translation": "próximo",
+   "example": "Was wirst du nächstes Jahr machen?",
+   "exampleTranslation": "O que você vai fazer ano que vem?"
+  },
+  {
+   "id": "de-w11-a8-x1",
+   "term": "findet",
+   "translation": "(ele) acha",
+   "example": "Leo findet seinen Schlüssel nicht.",
+   "exampleTranslation": "Leo não acha sua chave."
+  },
+  {
+   "id": "de-w11-a8-x2",
+   "term": "finden",
+   "translation": "achar, encontrar",
+   "example": "Wenn wir ihn nicht finden, rufen wir deine Mutter an.",
+   "exampleTranslation": "Se não a acharmos, ligamos para a sua mãe."
   }
  ],
  "sources": [
-  "6563946",
-  "4049348",
-  "87",
-  "10987609",
-  "641594",
   "12884564",
   "2654066",
-  "617",
-  "6313350"
+  "389106",
+  "5005026",
+  "6643761",
+  "594882",
+  "573240",
+  "773857"
  ]
 }

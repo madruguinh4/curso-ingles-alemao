@@ -1,0 +1,380 @@
+{
+ "id": "en-w05-a14",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "professional",
+     "translation": "profissional"
+    },
+    {
+     "term": "opposite",
+     "translation": "oposto"
+    },
+    {
+     "term": "tip",
+     "translation": "gorjeta, dica"
+    },
+    {
+     "term": "truth",
+     "translation": "verdade"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "professional",
+     "translation": "profissional"
+    },
+    {
+     "term": "opposite",
+     "translation": "oposto"
+    },
+    {
+     "term": "tip",
+     "translation": "gorjeta, dica"
+    },
+    {
+     "term": "truth",
+     "translation": "verdade"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "even",
+     "translation": "até, mesmo"
+    },
+    {
+     "term": "secret",
+     "translation": "segredo"
+    },
+    {
+     "term": "attention",
+     "translation": "atenção"
+    },
+    {
+     "term": "diary",
+     "translation": "diário"
+    },
+    {
+     "term": "apologize",
+     "translation": "desculpar-se"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "even",
+     "translation": "até, mesmo"
+    },
+    {
+     "term": "secret",
+     "translation": "segredo"
+    },
+    {
+     "term": "attention",
+     "translation": "atenção"
+    },
+    {
+     "term": "diary",
+     "translation": "diário"
+    },
+    {
+     "term": "apologize",
+     "translation": "desculpar-se"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w05-a14-s1",
+   "explanation": "professional = profissional",
+   "example": {
+    "text": "Tom is a professional baseball player.",
+    "translation": "Tom é um jogador de beisebol profissional."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Tom is a professional baseball player.",
+   "rate": 0.8,
+   "options": [
+    "Tom é um jogador de beisebol profissional.",
+    "Temos o problema contrário.",
+    "Me dê uma dica."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Temos o problema contrário.” se diz “We have the opposite problem.”.",
+    "“Me dê uma dica.” se diz “Give me a tip.”."
+   ]
+  },
+  {
+   "id": "en-w05-a14-s2",
+   "explanation": "opposite = oposto",
+   "example": {
+    "text": "We have the opposite problem.",
+    "translation": "Temos o problema contrário."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Temos o problema contrário.”",
+   "tokens": [
+    "We",
+    "have",
+    "the",
+    "opposite",
+    "problem"
+   ],
+   "answer": "We have the opposite problem"
+  },
+  {
+   "id": "en-w05-a14-s3",
+   "explanation": "tip = gorjeta, dica",
+   "example": {
+    "text": "Give me a tip.",
+    "translation": "Me dê uma dica."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Give me a ___. (Me dê uma dica.)",
+   "answers": [
+    "tip"
+   ]
+  },
+  {
+   "id": "en-w05-a14-s4",
+   "explanation": "truth = verdade",
+   "example": {
+    "text": "I don't know the truth.",
+    "translation": "Eu não conheço a verdade."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't know the truth.",
+   "rate": 0.8,
+   "options": [
+    "Eu não conheço a verdade.",
+    "Eu trabalho até no domingo.",
+    "Por favor, mantenha segredo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu trabalho até no domingo.” se diz “I work even on Sunday.”.",
+    "“Por favor, mantenha segredo.” se diz “Please keep it a secret.”."
+   ]
+  },
+  {
+   "id": "en-w05-a14-s5",
+   "explanation": "even = até, mesmo",
+   "example": {
+    "text": "I work even on Sunday.",
+    "translation": "Eu trabalho até no domingo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu trabalho até no domingo.”",
+   "tokens": [
+    "I",
+    "work",
+    "even",
+    "on",
+    "Sunday"
+   ],
+   "answer": "I work even on Sunday"
+  },
+  {
+   "id": "en-w05-a14-s6",
+   "explanation": "secret = segredo",
+   "example": {
+    "text": "Please keep it a secret.",
+    "translation": "Por favor, mantenha segredo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Please keep it a ___. (Por favor, mantenha segredo.)",
+   "answers": [
+    "secret"
+   ]
+  },
+  {
+   "id": "en-w05-a14-s7",
+   "explanation": "attention = atenção",
+   "example": {
+    "text": "Don't pay attention to her.",
+    "translation": "Não prestem atenção ao que ela diz."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Don't pay attention to her.",
+   "rate": 0.8,
+   "options": [
+    "Não prestem atenção ao que ela diz.",
+    "Você mantém um diário?",
+    "Você não precisa se desculpar."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você mantém um diário?” se diz “Do you keep a diary?”.",
+    "“Você não precisa se desculpar.” se diz “You don't have to apologize.”."
+   ]
+  },
+  {
+   "id": "en-w05-a14-s8",
+   "explanation": "diary = diário",
+   "example": {
+    "text": "Do you keep a diary?",
+    "translation": "Você mantém um diário?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você mantém um diário?”",
+   "tokens": [
+    "Do",
+    "you",
+    "keep",
+    "a",
+    "diary"
+   ],
+   "answer": "Do you keep a diary"
+  },
+  {
+   "id": "en-w05-a14-s9",
+   "explanation": "apologize = desculpar-se",
+   "example": {
+    "text": "You don't have to apologize.",
+    "translation": "Você não precisa se desculpar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You don't have to ___. (Você não precisa se desculpar.)",
+   "answers": [
+    "apologize"
+   ]
+  },
+  {
+   "id": "en-w05-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Tom is a professional baseball player.",
+   "answers": [
+    "Tom is a professional baseball player."
+   ],
+   "explanation": "Tom é um jogador de beisebol profissional.",
+   "lang": "en",
+   "example": {
+    "text": "Tom is a professional baseball player.",
+    "translation": "Tom é um jogador de beisebol profissional."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w05-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Tom is a professional baseball player.\nWe have the opposite problem.\nGive me a tip.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w05-a14-v1",
+   "term": "professional",
+   "translation": "profissional",
+   "example": "Tom is a professional baseball player.",
+   "exampleTranslation": "Tom é um jogador de beisebol profissional."
+  },
+  {
+   "id": "en-w05-a14-v2",
+   "term": "opposite",
+   "translation": "oposto",
+   "example": "We have the opposite problem.",
+   "exampleTranslation": "Temos o problema contrário."
+  },
+  {
+   "id": "en-w05-a14-v3",
+   "term": "tip",
+   "translation": "gorjeta, dica",
+   "example": "Give me a tip.",
+   "exampleTranslation": "Me dê uma dica."
+  },
+  {
+   "id": "en-w05-a14-v4",
+   "term": "truth",
+   "translation": "verdade",
+   "example": "I don't know the truth.",
+   "exampleTranslation": "Eu não conheço a verdade."
+  },
+  {
+   "id": "en-w05-a14-v5",
+   "term": "even",
+   "translation": "até, mesmo",
+   "example": "I work even on Sunday.",
+   "exampleTranslation": "Eu trabalho até no domingo."
+  },
+  {
+   "id": "en-w05-a14-v6",
+   "term": "secret",
+   "translation": "segredo",
+   "example": "Please keep it a secret.",
+   "exampleTranslation": "Por favor, mantenha segredo."
+  },
+  {
+   "id": "en-w05-a14-v7",
+   "term": "attention",
+   "translation": "atenção",
+   "example": "Don't pay attention to her.",
+   "exampleTranslation": "Não prestem atenção ao que ela diz."
+  },
+  {
+   "id": "en-w05-a14-v8",
+   "term": "diary",
+   "translation": "diário",
+   "example": "Do you keep a diary?",
+   "exampleTranslation": "Você mantém um diário?"
+  },
+  {
+   "id": "en-w05-a14-v9",
+   "term": "apologize",
+   "translation": "desculpar-se",
+   "example": "You don't have to apologize.",
+   "exampleTranslation": "Você não precisa se desculpar."
+  }
+ ],
+ "sources": [
+  "1494227",
+  "1488257",
+  "1336869",
+  "2476143",
+  "6019",
+  "1827551",
+  "1533764",
+  "15872",
+  "2283649"
+ ]
+}

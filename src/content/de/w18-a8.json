@@ -1,0 +1,211 @@
+{
+ "id": "de-w18-a8",
+ "weekId": "de-w18",
+ "language": "de",
+ "title": "Leitura: Das Gespräch",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Gespräch",
+     "translation": "conversa"
+    },
+    {
+     "term": "Montag",
+     "translation": "segunda-feira"
+    },
+    {
+     "term": "anruft",
+     "translation": "(ele) liga"
+    }
+   ]
+  },
+  {
+   "id": "de-w18-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Gespräch",
+     "translation": "conversa"
+    },
+    {
+     "term": "Montag",
+     "translation": "segunda-feira"
+    },
+    {
+     "term": "anruft",
+     "translation": "(ele) liga"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w18-a8-s1",
+   "explanation": "Gestern hatte Ana ein Gespräch bei einer Firma. = Ontem Ana teve uma conversa em uma empresa.",
+   "example": {
+    "text": "Gestern hatte Ana ein Gespräch bei einer Firma.",
+    "translation": "Ontem Ana teve uma conversa em uma empresa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Gestern hatte Ana ein Gespräch bei einer Firma.",
+   "rate": 1.05,
+   "options": [
+    "Ontem Ana teve uma conversa em uma empresa.",
+    "O chefe, que era muito simpático, perguntou muito.",
+    "Ele queria saber se ela pode começar na segunda."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O chefe, que era muito simpático, perguntou muito.” se diz “Der Chef, der sehr nett war, hat viel gefragt.”.",
+    "“Ele queria saber se ela pode começar na segunda.” se diz “Er wollte wissen, ob sie am Montag beginnen kann.”."
+   ]
+  },
+  {
+   "id": "de-w18-a8-s2",
+   "explanation": "Der Chef, der sehr nett war, hat viel gefragt. = O chefe, que era muito simpático, perguntou muito.",
+   "example": {
+    "text": "Der Chef, der sehr nett war, hat viel gefragt.",
+    "translation": "O chefe, que era muito simpático, perguntou muito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O chefe, que era muito simpático, perguntou muito.”",
+   "tokens": [
+    "Der",
+    "Chef",
+    "der",
+    "sehr",
+    "nett",
+    "war",
+    "hat",
+    "viel",
+    "gefragt"
+   ],
+   "answer": "Der Chef der sehr nett war hat viel gefragt"
+  },
+  {
+   "id": "de-w18-a8-s3",
+   "explanation": "Er wollte wissen, ob sie am Montag beginnen kann. = Ele queria saber se ela pode começar na segunda.",
+   "example": {
+    "text": "Er wollte wissen, ob sie am Montag beginnen kann.",
+    "translation": "Ele queria saber se ela pode começar na segunda."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er wollte wissen, ob sie am Montag beginnen kann.",
+   "rate": 1.05,
+   "options": [
+    "Ele queria saber se ela pode começar na segunda.",
+    "Ele disse que liga nesta semana.",
+    "Ontem Ana teve uma conversa em uma empresa."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ele disse que liga nesta semana.” se diz “Er hat gesagt, dass er diese Woche anruft.”.",
+    "“Ontem Ana teve uma conversa em uma empresa.” se diz “Gestern hatte Ana ein Gespräch bei einer Firma.”."
+   ]
+  },
+  {
+   "id": "de-w18-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Er hat gesagt, dass er diese Woche anruft.",
+   "answers": [
+    "Er hat gesagt, dass er diese Woche anruft."
+   ],
+   "explanation": "Ele disse que liga nesta semana.",
+   "lang": "de",
+   "example": {
+    "text": "Er hat gesagt, dass er diese Woche anruft.",
+    "translation": "Ele disse que liga nesta semana."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Das Gespräch",
+   "sentences": [
+    {
+     "text": "Gestern hatte Ana ein Gespräch bei einer Firma.",
+     "translation": "Ontem Ana teve uma conversa em uma empresa."
+    },
+    {
+     "text": "Der Chef, der sehr nett war, hat viel gefragt.",
+     "translation": "O chefe, que era muito simpático, perguntou muito."
+    },
+    {
+     "text": "Er wollte wissen, ob sie am Montag beginnen kann.",
+     "translation": "Ele queria saber se ela pode começar na segunda."
+    },
+    {
+     "text": "Er hat gesagt, dass er diese Woche anruft.",
+     "translation": "Ele disse que liga nesta semana."
+    }
+   ]
+  },
+  {
+   "id": "de-w18-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que o chefe prometeu?",
+   "options": [
+    "O emprego",
+    "Ligar nesta semana",
+    "Um salário melhor"
+   ],
+   "answer": 1,
+   "explanation": "Ligar nesta semana.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Er hat gesagt, dass er diese Woche anruft.",
+    "translation": "Ele disse que liga nesta semana."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w18-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Gestern hatte Ana ein Gespräch bei einer Firma.\nDer Chef, der sehr nett war, hat viel gefragt.\nEr wollte wissen, ob sie am Montag beginnen kann.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w18-a8-x1",
+   "term": "Gespräch",
+   "translation": "conversa",
+   "example": "Gestern hatte Ana ein Gespräch bei einer Firma.",
+   "exampleTranslation": "Ontem Ana teve uma conversa em uma empresa."
+  },
+  {
+   "id": "de-w18-a8-x2",
+   "term": "Montag",
+   "translation": "segunda-feira",
+   "example": "Er wollte wissen, ob sie am Montag beginnen kann.",
+   "exampleTranslation": "Ele queria saber se ela pode começar na segunda."
+  },
+  {
+   "id": "de-w18-a8-x3",
+   "term": "anruft",
+   "translation": "(ele) liga",
+   "example": "Er hat gesagt, dass er diese Woche anruft.",
+   "exampleTranslation": "Ele disse que liga nesta semana."
+  }
+ ],
+ "sources": []
+}

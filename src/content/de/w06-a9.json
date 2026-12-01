@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "küssen",
-     "translation": "beijar"
+     "term": "das Messer",
+     "translation": "faca"
     },
     {
-     "term": "Termin",
-     "translation": "compromisso"
+     "term": "die Flasche",
+     "translation": "garrafa"
     },
     {
-     "term": "Radio",
-     "translation": "rádio"
+     "term": "Rose",
+     "translation": "rosa"
     },
     {
-     "term": "Zweifel",
-     "translation": "dúvida"
-    },
-    {
-     "term": "Erklärung",
-     "translation": "explicação"
+     "term": "ihrem",
+     "translation": "dela (depois de mit, in)"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "küssen",
-     "translation": "beijar"
+     "term": "das Messer",
+     "translation": "faca"
     },
     {
-     "term": "Termin",
-     "translation": "compromisso"
+     "term": "die Flasche",
+     "translation": "garrafa"
     },
     {
-     "term": "Radio",
-     "translation": "rádio"
+     "term": "Rose",
+     "translation": "rosa"
     },
     {
-     "term": "Zweifel",
-     "translation": "dúvida"
-    },
-    {
-     "term": "Erklärung",
-     "translation": "explicação"
+     "term": "ihrem",
+     "translation": "dela (depois de mit, in)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "Opa",
-     "translation": "vovô"
+     "term": "die Sorge",
+     "translation": "preocupação"
     },
     {
-     "term": "schwach",
-     "translation": "fraco"
+     "term": "Solange",
+     "translation": "enquanto"
     },
     {
-     "term": "Flughafen",
-     "translation": "aeroporto"
+     "term": "schwarze",
+     "translation": "preta"
     },
     {
-     "term": "frisch",
-     "translation": "fresco"
+     "term": "Natur",
+     "translation": "natureza"
     },
     {
-     "term": "einsam",
-     "translation": "solitário"
+     "term": "Zweifel",
+     "translation": "dúvida"
     }
    ]
   },
@@ -91,230 +83,253 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Opa",
-     "translation": "vovô"
+     "term": "die Sorge",
+     "translation": "preocupação"
     },
     {
-     "term": "schwach",
-     "translation": "fraco"
+     "term": "Solange",
+     "translation": "enquanto"
     },
     {
-     "term": "Flughafen",
-     "translation": "aeroporto"
+     "term": "schwarze",
+     "translation": "preta"
     },
     {
-     "term": "frisch",
-     "translation": "fresco"
+     "term": "Natur",
+     "translation": "natureza"
     },
     {
-     "term": "einsam",
-     "translation": "solitário"
+     "term": "Zweifel",
+     "translation": "dúvida"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w06-a9-s1",
-   "explanation": "küssen = beijar",
+   "explanation": "Messer = faca",
    "example": {
-    "text": "Möchtest du mich küssen?",
-    "translation": "Você me dá um beijo?"
+    "text": "Das Messer liegt auf dem Tisch.",
+    "translation": "A faca está em cima da mesa."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Möchtest du mich küssen?",
+   "text": "Das Messer liegt auf dem Tisch.",
    "rate": 0.8,
    "options": [
-    "O senhor tem hora marcada?",
-    "Ouvi pelo rádio.",
-    "Você me dá um beijo?"
+    "Uma garrafa de vinho, por favor.",
+    "Ela tem uma rosa nos cabelos.",
+    "A faca está em cima da mesa."
    ],
    "answer": 2,
    "why": [
-    "“O senhor tem hora marcada?” se diz “Haben Sie einen Termin?”.",
-    "“Ouvi pelo rádio.” se diz “Ich habe es im Radio gehört.”.",
+    "“Uma garrafa de vinho, por favor.” se diz “Eine Flasche Wein, bitte.”.",
+    "“Ela tem uma rosa nos cabelos.” se diz “Sie hat eine Rose im Haar.”.",
     ""
    ]
   },
   {
    "id": "de-w06-a9-s2",
-   "explanation": "Termin = compromisso",
+   "explanation": "Flasche = garrafa",
    "example": {
-    "text": "Haben Sie einen Termin?",
-    "translation": "O senhor tem hora marcada?"
+    "text": "Eine Flasche Wein, bitte.",
+    "translation": "Uma garrafa de vinho, por favor."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O senhor tem hora marcada?”",
+   "prompt": "Monte: “Uma garrafa de vinho, por favor.”",
    "tokens": [
-    "Haben",
-    "Sie",
-    "einen",
-    "Termin"
+    "Eine",
+    "Flasche",
+    "Wein",
+    "bitte"
    ],
-   "answer": "Haben Sie einen Termin"
+   "answer": "Eine Flasche Wein bitte"
   },
   {
    "id": "de-w06-a9-s3",
-   "explanation": "Radio = rádio",
+   "explanation": "Rose = rosa",
    "example": {
-    "text": "Ich habe es im Radio gehört.",
-    "translation": "Ouvi pelo rádio."
+    "text": "Sie hat eine Rose im Haar.",
+    "translation": "Ela tem uma rosa nos cabelos."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich habe es im ___ gehört. (Ouvi pelo rádio.)",
+   "prompt": "Sie hat eine ___ im Haar. (Ela tem uma rosa nos cabelos.)",
    "answers": [
-    "Radio"
+    "Rose"
    ]
   },
   {
    "id": "de-w06-a9-s4",
-   "explanation": "Zweifel = dúvida",
+   "explanation": "ihrem = dela (depois de mit, in)",
    "example": {
-    "text": "Es gibt keinen Zweifel.",
-    "translation": "Não há dúvidas."
+    "text": "Sie ist glücklich neben ihrem Freund.",
+    "translation": "Ela está feliz perto do namorado."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Es gibt keinen Zweifel.",
+   "text": "Sie ist glücklich neben ihrem Freund.",
    "rate": 0.8,
    "options": [
-    "Você tem uma explicação para isso?",
-    "Onde vive o seu avô?",
-    "Não há dúvidas."
+    "A preocupação é muito grande.",
+    "Enquanto estamos vivos, temos de trabalhar.",
+    "Ela está feliz perto do namorado."
    ],
    "answer": 2,
    "why": [
-    "“Você tem uma explicação para isso?” se diz “Hast du eine Erklärung dafür?”.",
-    "“Onde vive o seu avô?” se diz “Wo lebt dein Opa?”.",
+    "“A preocupação é muito grande.” se diz “Die Sorge ist sehr groß.”.",
+    "“Enquanto estamos vivos, temos de trabalhar.” se diz “Solange wir leben, müssen wir arbeiten.”.",
     ""
    ]
   },
   {
    "id": "de-w06-a9-s5",
-   "explanation": "Erklärung = explicação",
+   "explanation": "Sorge = preocupação",
    "example": {
-    "text": "Hast du eine Erklärung dafür?",
-    "translation": "Você tem uma explicação para isso?"
+    "text": "Die Sorge ist sehr groß.",
+    "translation": "A preocupação é muito grande."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você tem uma explicação para isso?”",
+   "prompt": "Monte: “A preocupação é muito grande.”",
    "tokens": [
-    "Hast",
-    "du",
-    "eine",
-    "Erklärung",
-    "dafür"
+    "Die",
+    "Sorge",
+    "ist",
+    "sehr",
+    "groß"
    ],
-   "answer": "Hast du eine Erklärung dafür"
+   "answer": "Die Sorge ist sehr groß"
   },
   {
    "id": "de-w06-a9-s6",
-   "explanation": "Opa = vovô",
+   "explanation": "Solange = enquanto",
    "example": {
-    "text": "Wo lebt dein Opa?",
-    "translation": "Onde vive o seu avô?"
+    "text": "Solange wir leben, müssen wir arbeiten.",
+    "translation": "Enquanto estamos vivos, temos de trabalhar."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Wo lebt dein ___? (Onde vive o seu avô?)",
+   "prompt": "___ wir leben, müssen wir arbeiten. (Enquanto estamos vivos, temos de trabalhar.)",
    "answers": [
-    "Opa"
+    "Solange"
    ]
   },
   {
    "id": "de-w06-a9-s7",
-   "explanation": "schwach = fraco",
+   "explanation": "schwarze = preta",
    "example": {
-    "text": "Ich bin noch sehr schwach.",
-    "translation": "Ainda estou muito fraco."
+    "text": "Ich habe eine schwarze Katze.",
+    "translation": "Tenho um gato preto."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich bin noch sehr schwach.",
+   "text": "Ich habe eine schwarze Katze.",
    "rate": 0.8,
    "options": [
-    "Ainda estou muito fraco.",
-    "Eu trabalho no aeroporto.",
-    "Esses ovos estão frescos?"
+    "Tenho um gato preto.",
+    "Ela é curiosa por natureza.",
+    "Não há dúvidas."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eu trabalho no aeroporto.” se diz “Ich arbeite am Flughafen.”.",
-    "“Esses ovos estão frescos?” se diz “Sind diese Eier frisch?”."
+    "“Ela é curiosa por natureza.” se diz “Sie ist von Natur aus neugierig.”.",
+    "“Não há dúvidas.” se diz “Es gibt keinen Zweifel.”."
    ]
   },
   {
    "id": "de-w06-a9-s8",
-   "explanation": "Flughafen = aeroporto",
+   "explanation": "Natur = natureza",
    "example": {
-    "text": "Ich arbeite am Flughafen.",
-    "translation": "Eu trabalho no aeroporto."
+    "text": "Sie ist von Natur aus neugierig.",
+    "translation": "Ela é curiosa por natureza."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu trabalho no aeroporto.”",
+   "prompt": "Monte: “Ela é curiosa por natureza.”",
    "tokens": [
-    "Ich",
-    "arbeite",
-    "am",
-    "Flughafen"
+    "Sie",
+    "ist",
+    "von",
+    "Natur",
+    "aus",
+    "neugierig"
    ],
-   "answer": "Ich arbeite am Flughafen"
+   "answer": "Sie ist von Natur aus neugierig"
   },
   {
    "id": "de-w06-a9-s9",
-   "explanation": "frisch = fresco",
+   "explanation": "Zweifel = dúvida",
    "example": {
-    "text": "Sind diese Eier frisch?",
-    "translation": "Esses ovos estão frescos?"
+    "text": "Es gibt keinen Zweifel.",
+    "translation": "Não há dúvidas."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Sind diese Eier ___? (Esses ovos estão frescos?)",
+   "prompt": "Es gibt keinen ___. (Não há dúvidas.)",
    "answers": [
-    "frisch"
-   ]
-  },
-  {
-   "id": "de-w06-a9-s10",
-   "explanation": "einsam = solitário",
-   "example": {
-    "text": "Ich bin sehr einsam.",
-    "translation": "Eu estou muito sozinho."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich bin sehr einsam.",
-   "rate": 0.8,
-   "options": [
-    "Eu estou muito sozinho.",
-    "Você me dá um beijo?",
-    "O senhor tem hora marcada?"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Você me dá um beijo?” se diz “Möchtest du mich küssen?”.",
-    "“O senhor tem hora marcada?” se diz “Haben Sie einen Termin?”."
+    "Zweifel"
    ]
   },
   {
    "id": "de-w06-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Möchtest du mich küssen?",
+   "text": "Das Messer liegt auf dem Tisch.",
    "answers": [
-    "Möchtest du mich küssen?"
+    "Das Messer liegt auf dem Tisch."
    ],
-   "explanation": "Você me dá um beijo?",
+   "explanation": "A faca está em cima da mesa.",
    "lang": "de",
    "example": {
-    "text": "Möchtest du mich küssen?",
-    "translation": "Você me dá um beijo?"
+    "text": "Das Messer liegt auf dem Tisch.",
+    "translation": "A faca está em cima da mesa."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Das Hotel",
+   "sentences": [
+    {
+     "text": "Entschuldigung, wo ist das Hotel?",
+     "translation": "Com licença, onde fica o hotel?"
+    },
+    {
+     "text": "Gehen Sie geradeaus und dann nach links.",
+     "translation": "Siga em frente e depois vire à esquerda."
+    },
+    {
+     "text": "Das Hotel ist neben dem Park.",
+     "translation": "O hotel fica ao lado do parque."
+    },
+    {
+     "text": "Es ist nicht weit.",
+     "translation": "Não é longe."
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde fica o hotel?",
+   "options": [
+    "Ao lado do banco",
+    "Ao lado do parque",
+    "Na estação"
+   ],
+   "answer": 1,
+   "explanation": "Ao lado do parque.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Das Hotel ist neben dem Park.",
+    "translation": "O hotel fica ao lado do parque."
    }
   }
  ],
@@ -323,7 +338,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Möchtest du mich küssen?\nHaben Sie einen Termin?\nIch habe es im Radio gehört.",
+  "model": "Das Messer liegt auf dem Tisch.\nEine Flasche Wein, bitte.\nSie hat eine Rose im Haar.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -333,85 +348,74 @@
  "vocabulary": [
   {
    "id": "de-w06-a9-v1",
-   "term": "küssen",
-   "translation": "beijar",
-   "example": "Möchtest du mich küssen?",
-   "exampleTranslation": "Você me dá um beijo?"
+   "term": "das Messer",
+   "translation": "faca",
+   "example": "Das Messer liegt auf dem Tisch.",
+   "exampleTranslation": "A faca está em cima da mesa."
   },
   {
    "id": "de-w06-a9-v2",
-   "term": "Termin",
-   "translation": "compromisso",
-   "example": "Haben Sie einen Termin?",
-   "exampleTranslation": "O senhor tem hora marcada?"
+   "term": "die Flasche",
+   "translation": "garrafa",
+   "example": "Eine Flasche Wein, bitte.",
+   "exampleTranslation": "Uma garrafa de vinho, por favor."
   },
   {
    "id": "de-w06-a9-v3",
-   "term": "Radio",
-   "translation": "rádio",
-   "example": "Ich habe es im Radio gehört.",
-   "exampleTranslation": "Ouvi pelo rádio."
+   "term": "Rose",
+   "translation": "rosa",
+   "example": "Sie hat eine Rose im Haar.",
+   "exampleTranslation": "Ela tem uma rosa nos cabelos."
   },
   {
    "id": "de-w06-a9-v4",
+   "term": "ihrem",
+   "translation": "dela (depois de mit, in)",
+   "example": "Sie ist glücklich neben ihrem Freund.",
+   "exampleTranslation": "Ela está feliz perto do namorado."
+  },
+  {
+   "id": "de-w06-a9-v5",
+   "term": "die Sorge",
+   "translation": "preocupação",
+   "example": "Die Sorge ist sehr groß.",
+   "exampleTranslation": "A preocupação é muito grande."
+  },
+  {
+   "id": "de-w06-a9-v6",
+   "term": "Solange",
+   "translation": "enquanto",
+   "example": "Solange wir leben, müssen wir arbeiten.",
+   "exampleTranslation": "Enquanto estamos vivos, temos de trabalhar."
+  },
+  {
+   "id": "de-w06-a9-v7",
+   "term": "schwarze",
+   "translation": "preta",
+   "example": "Ich habe eine schwarze Katze.",
+   "exampleTranslation": "Tenho um gato preto."
+  },
+  {
+   "id": "de-w06-a9-v8",
+   "term": "Natur",
+   "translation": "natureza",
+   "example": "Sie ist von Natur aus neugierig.",
+   "exampleTranslation": "Ela é curiosa por natureza."
+  },
+  {
+   "id": "de-w06-a9-v9",
    "term": "Zweifel",
    "translation": "dúvida",
    "example": "Es gibt keinen Zweifel.",
    "exampleTranslation": "Não há dúvidas."
-  },
-  {
-   "id": "de-w06-a9-v5",
-   "term": "Erklärung",
-   "translation": "explicação",
-   "example": "Hast du eine Erklärung dafür?",
-   "exampleTranslation": "Você tem uma explicação para isso?"
-  },
-  {
-   "id": "de-w06-a9-v6",
-   "term": "Opa",
-   "translation": "vovô",
-   "example": "Wo lebt dein Opa?",
-   "exampleTranslation": "Onde vive o seu avô?"
-  },
-  {
-   "id": "de-w06-a9-v7",
-   "term": "schwach",
-   "translation": "fraco",
-   "example": "Ich bin noch sehr schwach.",
-   "exampleTranslation": "Ainda estou muito fraco."
-  },
-  {
-   "id": "de-w06-a9-v8",
-   "term": "Flughafen",
-   "translation": "aeroporto",
-   "example": "Ich arbeite am Flughafen.",
-   "exampleTranslation": "Eu trabalho no aeroporto."
-  },
-  {
-   "id": "de-w06-a9-v9",
-   "term": "frisch",
-   "translation": "fresco",
-   "example": "Sind diese Eier frisch?",
-   "exampleTranslation": "Esses ovos estão frescos?"
-  },
-  {
-   "id": "de-w06-a9-v10",
-   "term": "einsam",
-   "translation": "solitário",
-   "example": "Ich bin sehr einsam.",
-   "exampleTranslation": "Eu estou muito sozinho."
   }
  ],
  "sources": [
-  "6298867",
-  "404141",
-  "1103480",
-  "452129",
-  "8639287",
-  "1096738",
-  "12293330",
-  "4254402",
-  "2219138",
-  "6388919"
+  "11956604",
+  "9960314",
+  "379075",
+  "6942215",
+  "570166",
+  "452129"
  ]
 }

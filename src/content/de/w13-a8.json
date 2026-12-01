@@ -9,16 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "aufhören",
-     "translation": "parar"
+     "term": "aufgeben",
+     "translation": "desistir"
     },
     {
-     "term": "findet",
-     "translation": "(ele) acha"
+     "term": "dunkel",
+     "translation": "escuro"
     },
     {
-     "term": "lachen",
-     "translation": "rir"
+     "term": "Schlange",
+     "translation": "cobra, fila"
+    },
+    {
+     "term": "hässlich",
+     "translation": "feio"
     }
    ]
   },
@@ -29,16 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "aufhören",
-     "translation": "parar"
+     "term": "aufgeben",
+     "translation": "desistir"
     },
     {
-     "term": "findet",
-     "translation": "(ele) acha"
+     "term": "dunkel",
+     "translation": "escuro"
     },
     {
-     "term": "lachen",
-     "translation": "rir"
+     "term": "Schlange",
+     "translation": "cobra, fila"
+    },
+    {
+     "term": "hässlich",
+     "translation": "feio"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "schrecklich",
-     "translation": "terrível"
+     "term": "der Reisepass",
+     "translation": "passaporte"
     },
     {
-     "term": "Schritt",
-     "translation": "passo"
+     "term": "die Biene",
+     "translation": "abelha"
     },
     {
-     "term": "hätten",
-     "translation": "teriam"
+     "term": "das Passwort",
+     "translation": "senha"
     },
     {
-     "term": "Erinnerst",
-     "translation": "(te) lembras"
+     "term": "die Erde",
+     "translation": "terra"
+    },
+    {
+     "term": "vergleichen",
+     "translation": "comparar"
     }
    ]
   },
@@ -71,172 +83,252 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "schrecklich",
-     "translation": "terrível"
+     "term": "der Reisepass",
+     "translation": "passaporte"
     },
     {
-     "term": "Schritt",
-     "translation": "passo"
+     "term": "die Biene",
+     "translation": "abelha"
     },
     {
-     "term": "hätten",
-     "translation": "teriam"
+     "term": "das Passwort",
+     "translation": "senha"
     },
     {
-     "term": "Erinnerst",
-     "translation": "(te) lembras"
+     "term": "die Erde",
+     "translation": "terra"
+    },
+    {
+     "term": "vergleichen",
+     "translation": "comparar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w13-a8-s1",
-   "explanation": "aufhören = parar",
+   "explanation": "aufgeben = desistir",
    "example": {
-    "text": "Warum sollte ich aufhören?",
-    "translation": "Porque é que eu deveria parar?"
+    "text": "Ich darf nicht aufgeben.",
+    "translation": "Eu não posso desistir."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Warum sollte ich aufhören?",
+   "text": "Ich darf nicht aufgeben.",
    "rate": 0.95,
    "options": [
-    "Eu sei onde encontrar água.",
-    "Eu não consigo parar de rir.",
-    "Porque é que eu deveria parar?"
+    "No porão é escuro.",
+    "Hoje eu vi uma cobra no jardim.",
+    "Eu não posso desistir."
    ],
    "answer": 2,
    "why": [
-    "“Eu sei onde encontrar água.” se diz “Ich weiß, wo man Wasser findet.”.",
-    "“Eu não consigo parar de rir.” se diz “Ich kann nicht aufhören zu lachen.”.",
+    "“No porão é escuro.” se diz “Im Keller ist es dunkel.”.",
+    "“Hoje eu vi uma cobra no jardim.” se diz “Heute habe ich eine Schlange im Garten gesehen.”.",
     ""
    ]
   },
   {
    "id": "de-w13-a8-s2",
-   "explanation": "findet = (ele) acha",
+   "explanation": "dunkel = escuro",
    "example": {
-    "text": "Ich weiß, wo man Wasser findet.",
-    "translation": "Eu sei onde encontrar água."
+    "text": "Im Keller ist es dunkel.",
+    "translation": "No porão é escuro."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu sei onde encontrar água.”",
+   "prompt": "Monte: “No porão é escuro.”",
    "tokens": [
-    "Ich",
-    "weiß",
-    "wo",
-    "man",
-    "Wasser",
-    "findet"
+    "Im",
+    "Keller",
+    "ist",
+    "es",
+    "dunkel"
    ],
-   "answer": "Ich weiß wo man Wasser findet"
+   "answer": "Im Keller ist es dunkel"
   },
   {
    "id": "de-w13-a8-s3",
-   "explanation": "lachen = rir",
+   "explanation": "Schlange = cobra, fila",
    "example": {
-    "text": "Ich kann nicht aufhören zu lachen.",
-    "translation": "Eu não consigo parar de rir."
+    "text": "Heute habe ich eine Schlange im Garten gesehen.",
+    "translation": "Hoje eu vi uma cobra no jardim."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich kann nicht aufhören zu ___. (Eu não consigo parar de rir.)",
+   "prompt": "Heute habe ich eine ___ im Garten gesehen. (Hoje eu vi uma cobra no jardim.)",
    "answers": [
-    "lachen"
+    "Schlange"
    ]
   },
   {
    "id": "de-w13-a8-s4",
-   "explanation": "schrecklich = terrível",
+   "explanation": "hässlich = feio",
    "example": {
-    "text": "Ich fühle mich schrecklich.",
-    "translation": "Sinto-me terrível."
+    "text": "Ich fühle mich hässlich!",
+    "translation": "Eu me sinto feio!"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich fühle mich schrecklich.",
+   "text": "Ich fühle mich hässlich!",
    "rate": 0.95,
    "options": [
-    "Dê o primeiro passo.",
-    "Eles deveriam ter estado aqui.",
-    "Sinto-me terrível."
+    "Esqueci meu passaporte.",
+    "A abelha faz mel.",
+    "Eu me sinto feio!"
    ],
    "answer": 2,
    "why": [
-    "“Dê o primeiro passo.” se diz “Mach den ersten Schritt.”.",
-    "“Eles deveriam ter estado aqui.” se diz “Sie hätten hier sein sollen.”.",
+    "“Esqueci meu passaporte.” se diz “Ich habe meinen Reisepass vergessen.”.",
+    "“A abelha faz mel.” se diz “Die Biene macht Honig.”.",
     ""
    ]
   },
   {
    "id": "de-w13-a8-s5",
-   "explanation": "Schritt = passo",
+   "explanation": "Reisepass = passaporte",
    "example": {
-    "text": "Mach den ersten Schritt.",
-    "translation": "Dê o primeiro passo."
+    "text": "Ich habe meinen Reisepass vergessen.",
+    "translation": "Esqueci meu passaporte."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Dê o primeiro passo.”",
+   "prompt": "Monte: “Esqueci meu passaporte.”",
    "tokens": [
-    "Mach",
-    "den",
-    "ersten",
-    "Schritt"
+    "Ich",
+    "habe",
+    "meinen",
+    "Reisepass",
+    "vergessen"
    ],
-   "answer": "Mach den ersten Schritt"
+   "answer": "Ich habe meinen Reisepass vergessen"
   },
   {
    "id": "de-w13-a8-s6",
-   "explanation": "hätten = teriam",
+   "explanation": "Biene = abelha",
    "example": {
-    "text": "Sie hätten hier sein sollen.",
-    "translation": "Eles deveriam ter estado aqui."
+    "text": "Die Biene macht Honig.",
+    "translation": "A abelha faz mel."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Sie ___ hier sein sollen. (Eles deveriam ter estado aqui.)",
+   "prompt": "Die ___ macht Honig. (A abelha faz mel.)",
    "answers": [
-    "hätten"
+    "Biene"
    ]
   },
   {
    "id": "de-w13-a8-s7",
-   "explanation": "Erinnerst = (te) lembras",
+   "explanation": "Passwort = senha",
    "example": {
-    "text": "Erinnerst du dich an mich?",
-    "translation": "Você lembra de mim?"
+    "text": "Ich habe das Passwort vergessen.",
+    "translation": "Esqueci a senha."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Erinnerst du dich an mich?",
+   "text": "Ich habe das Passwort vergessen.",
    "rate": 0.95,
    "options": [
-    "Porque é que eu deveria parar?",
-    "Eu sei onde encontrar água.",
-    "Você lembra de mim?"
+    "A Terra é redonda.",
+    "Não dá para comparar.",
+    "Esqueci a senha."
    ],
    "answer": 2,
    "why": [
-    "“Porque é que eu deveria parar?” se diz “Warum sollte ich aufhören?”.",
-    "“Eu sei onde encontrar água.” se diz “Ich weiß, wo man Wasser findet.”.",
+    "“A Terra é redonda.” se diz “Die Erde ist rund.”.",
+    "“Não dá para comparar.” se diz “Man kann das nicht vergleichen.”.",
     ""
+   ]
+  },
+  {
+   "id": "de-w13-a8-s8",
+   "explanation": "Erde = terra",
+   "example": {
+    "text": "Die Erde ist rund.",
+    "translation": "A Terra é redonda."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A Terra é redonda.”",
+   "tokens": [
+    "Die",
+    "Erde",
+    "ist",
+    "rund"
+   ],
+   "answer": "Die Erde ist rund"
+  },
+  {
+   "id": "de-w13-a8-s9",
+   "explanation": "vergleichen = comparar",
+   "example": {
+    "text": "Man kann das nicht vergleichen.",
+    "translation": "Não dá para comparar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Man kann das nicht ___. (Não dá para comparar.)",
+   "answers": [
+    "vergleichen"
    ]
   },
   {
    "id": "de-w13-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Warum sollte ich aufhören?",
+   "text": "Ich darf nicht aufgeben.",
    "answers": [
-    "Warum sollte ich aufhören?"
+    "Ich darf nicht aufgeben."
    ],
-   "explanation": "Porque é que eu deveria parar?",
+   "explanation": "Eu não posso desistir.",
    "lang": "de",
    "example": {
-    "text": "Warum sollte ich aufhören?",
-    "translation": "Porque é que eu deveria parar?"
+    "text": "Ich darf nicht aufgeben.",
+    "translation": "Eu não posso desistir."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Regeln zu Hause",
+   "sentences": [
+    {
+     "text": "Bei uns darf man nicht rauchen.",
+     "translation": "Aqui em casa não se pode fumar."
+    },
+    {
+     "text": "Man muss vor elf nach Hause kommen.",
+     "translation": "É preciso voltar antes das onze."
+    },
+    {
+     "text": "Das Frühstück muss man nicht bezahlen.",
+     "translation": "Não é preciso pagar o café da manhã."
+    },
+    {
+     "text": "Mach bitte das Licht aus, wenn du gehst.",
+     "translation": "Apague a luz quando sair, por favor."
+    }
+   ]
+  },
+  {
+   "id": "de-w13-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que é de graça?",
+   "options": [
+    "O quarto",
+    "O café da manhã",
+    "O jantar"
+   ],
+   "answer": 1,
+   "explanation": "O café da manhã.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Das Frühstück muss man nicht bezahlen.",
+    "translation": "Não é preciso pagar o café da manhã."
    }
   }
  ],
@@ -245,7 +337,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Warum sollte ich aufhören?\nIch weiß, wo man Wasser findet.\nIch kann nicht aufhören zu lachen.",
+  "model": "Ich darf nicht aufgeben.\nIm Keller ist es dunkel.\nHeute habe ich eine Schlange im Garten gesehen.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -255,61 +347,71 @@
  "vocabulary": [
   {
    "id": "de-w13-a8-v1",
-   "term": "aufhören",
-   "translation": "parar",
-   "example": "Warum sollte ich aufhören?",
-   "exampleTranslation": "Porque é que eu deveria parar?"
+   "term": "aufgeben",
+   "translation": "desistir",
+   "example": "Ich darf nicht aufgeben.",
+   "exampleTranslation": "Eu não posso desistir."
   },
   {
    "id": "de-w13-a8-v2",
-   "term": "findet",
-   "translation": "(ele) acha",
-   "example": "Ich weiß, wo man Wasser findet.",
-   "exampleTranslation": "Eu sei onde encontrar água."
+   "term": "dunkel",
+   "translation": "escuro",
+   "example": "Im Keller ist es dunkel.",
+   "exampleTranslation": "No porão é escuro."
   },
   {
    "id": "de-w13-a8-v3",
-   "term": "lachen",
-   "translation": "rir",
-   "example": "Ich kann nicht aufhören zu lachen.",
-   "exampleTranslation": "Eu não consigo parar de rir."
+   "term": "Schlange",
+   "translation": "cobra, fila",
+   "example": "Heute habe ich eine Schlange im Garten gesehen.",
+   "exampleTranslation": "Hoje eu vi uma cobra no jardim."
   },
   {
    "id": "de-w13-a8-v4",
-   "term": "schrecklich",
-   "translation": "terrível",
-   "example": "Ich fühle mich schrecklich.",
-   "exampleTranslation": "Sinto-me terrível."
+   "term": "hässlich",
+   "translation": "feio",
+   "example": "Ich fühle mich hässlich!",
+   "exampleTranslation": "Eu me sinto feio!"
   },
   {
    "id": "de-w13-a8-v5",
-   "term": "Schritt",
-   "translation": "passo",
-   "example": "Mach den ersten Schritt.",
-   "exampleTranslation": "Dê o primeiro passo."
+   "term": "der Reisepass",
+   "translation": "passaporte",
+   "example": "Ich habe meinen Reisepass vergessen.",
+   "exampleTranslation": "Esqueci meu passaporte."
   },
   {
    "id": "de-w13-a8-v6",
-   "term": "hätten",
-   "translation": "teriam",
-   "example": "Sie hätten hier sein sollen.",
-   "exampleTranslation": "Eles deveriam ter estado aqui."
+   "term": "die Biene",
+   "translation": "abelha",
+   "example": "Die Biene macht Honig.",
+   "exampleTranslation": "A abelha faz mel."
   },
   {
    "id": "de-w13-a8-v7",
-   "term": "Erinnerst",
-   "translation": "(te) lembras",
-   "example": "Erinnerst du dich an mich?",
-   "exampleTranslation": "Você lembra de mim?"
+   "term": "das Passwort",
+   "translation": "senha",
+   "example": "Ich habe das Passwort vergessen.",
+   "exampleTranslation": "Esqueci a senha."
+  },
+  {
+   "id": "de-w13-a8-v8",
+   "term": "die Erde",
+   "translation": "terra",
+   "example": "Die Erde ist rund.",
+   "exampleTranslation": "A Terra é redonda."
+  },
+  {
+   "id": "de-w13-a8-v9",
+   "term": "vergleichen",
+   "translation": "comparar",
+   "example": "Man kann das nicht vergleichen.",
+   "exampleTranslation": "Não dá para comparar."
   }
  ],
  "sources": [
-  "9387786",
-  "2754787",
-  "1693288",
-  "1688243",
-  "13534430",
-  "2735510",
-  "338746"
+  "3379148",
+  "14020427",
+  "12935972"
  ]
 }

@@ -2,27 +2,23 @@
  "id": "de-w10-a9",
  "weekId": "de-w10",
  "language": "de",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "Kleid",
-     "translation": "vestido"
-    },
-    {
-     "term": "Dazu",
-     "translation": "para isso"
-    },
-    {
-     "term": "Ahnung",
-     "translation": "ideia, noção"
+     "term": "schönes",
+     "translation": "bonito"
     },
     {
      "term": "zweiten",
      "translation": "segundo"
+    },
+    {
+     "term": "Reihe",
+     "translation": "fila"
     }
    ]
   },
@@ -33,20 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Kleid",
-     "translation": "vestido"
-    },
-    {
-     "term": "Dazu",
-     "translation": "para isso"
-    },
-    {
-     "term": "Ahnung",
-     "translation": "ideia, noção"
+     "term": "schönes",
+     "translation": "bonito"
     },
     {
      "term": "zweiten",
      "translation": "segundo"
+    },
+    {
+     "term": "Reihe",
+     "translation": "fila"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,24 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "Vogel",
-     "translation": "pássaro"
-    },
-    {
-     "term": "Strand",
-     "translation": "praia"
-    },
-    {
-     "term": "Fluss",
-     "translation": "rio"
-    },
-    {
      "term": "Sprache",
      "translation": "língua"
     },
     {
-     "term": "helft",
-     "translation": "(vocês) ajudam"
+     "term": "umsonst",
+     "translation": "de graça, em vão"
+    },
+    {
+     "term": "Stuhl",
+     "translation": "cadeira"
+    },
+    {
+     "term": "Brille",
+     "translation": "óculos"
     }
    ]
   },
@@ -83,208 +71,295 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Vogel",
-     "translation": "pássaro"
-    },
-    {
-     "term": "Strand",
-     "translation": "praia"
-    },
-    {
-     "term": "Fluss",
-     "translation": "rio"
-    },
-    {
      "term": "Sprache",
      "translation": "língua"
     },
     {
-     "term": "helft",
-     "translation": "(vocês) ajudam"
+     "term": "umsonst",
+     "translation": "de graça, em vão"
+    },
+    {
+     "term": "Stuhl",
+     "translation": "cadeira"
+    },
+    {
+     "term": "Brille",
+     "translation": "óculos"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "spielte",
+     "translation": "jogava"
+    },
+    {
+     "term": "nützlich",
+     "translation": "útil"
+    },
+    {
+     "term": "welches",
+     "translation": "qual (palavra das)"
+    },
+    {
+     "term": "Geld",
+     "translation": "dinheiro"
+    }
+   ]
+  },
+  {
+   "id": "de-w10-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "spielte",
+     "translation": "jogava"
+    },
+    {
+     "term": "nützlich",
+     "translation": "útil"
+    },
+    {
+     "term": "welches",
+     "translation": "qual (palavra das)"
+    },
+    {
+     "term": "Geld",
+     "translation": "dinheiro"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w10-a9-s1",
-   "explanation": "Kleid = vestido",
+   "explanation": "schönes = bonito",
    "example": {
-    "text": "Maria trägt ein neues Kleid.",
-    "translation": "Maria está usando um vestido novo."
+    "text": "Sie gab mir ein schönes Paar Schuhe.",
+    "translation": "Ela me deu um bom par de sapatos."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Maria trägt ein neues Kleid.",
+   "text": "Sie gab mir ein schönes Paar Schuhe.",
    "rate": 0.95,
    "options": [
-    "Eu prefiro não comentar nada a respeito.",
-    "Maria está usando um vestido novo.",
-    "Não tenho ideia de onde ela mora."
+    "Nós moramos no segundo andar.",
+    "Ela me deu um bom par de sapatos.",
+    "De quem é a vez?"
    ],
    "answer": 1,
    "why": [
-    "“Eu prefiro não comentar nada a respeito.” se diz “Dazu sage ich lieber nichts.”.",
+    "“Nós moramos no segundo andar.” se diz “Wir wohnen im zweiten Stock.”.",
     "",
-    "“Não tenho ideia de onde ela mora.” se diz “Ich habe keine Ahnung, wo sie wohnt.”."
+    "“De quem é a vez?” se diz “Wer ist an der Reihe?”."
    ]
   },
   {
    "id": "de-w10-a9-s2",
-   "explanation": "Dazu = para isso",
-   "example": {
-    "text": "Dazu sage ich lieber nichts.",
-    "translation": "Eu prefiro não comentar nada a respeito."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Eu prefiro não comentar nada a respeito.”",
-   "tokens": [
-    "Dazu",
-    "sage",
-    "ich",
-    "lieber",
-    "nichts"
-   ],
-   "answer": "Dazu sage ich lieber nichts"
-  },
-  {
-   "id": "de-w10-a9-s3",
-   "explanation": "Ahnung = ideia, noção",
-   "example": {
-    "text": "Ich habe keine Ahnung, wo sie wohnt.",
-    "translation": "Não tenho ideia de onde ela mora."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich habe keine ___, wo sie wohnt. (Não tenho ideia de onde ela mora.)",
-   "answers": [
-    "Ahnung"
-   ]
-  },
-  {
-   "id": "de-w10-a9-s4",
    "explanation": "zweiten = segundo",
    "example": {
     "text": "Wir wohnen im zweiten Stock.",
     "translation": "Nós moramos no segundo andar."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Wir wohnen im zweiten Stock.",
-   "rate": 0.95,
-   "options": [
-    "Como se chama esse pássaro?",
-    "Vou à praia.",
-    "Nós moramos no segundo andar."
-   ],
-   "answer": 2,
-   "why": [
-    "“Como se chama esse pássaro?” se diz “Wie heißt dieser Vogel?”.",
-    "“Vou à praia.” se diz “Ich gehe an den Strand.”.",
-    ""
-   ]
-  },
-  {
-   "id": "de-w10-a9-s5",
-   "explanation": "Vogel = pássaro",
-   "example": {
-    "text": "Wie heißt dieser Vogel?",
-    "translation": "Como se chama esse pássaro?"
-   },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Como se chama esse pássaro?”",
+   "prompt": "Monte: “Nós moramos no segundo andar.”",
    "tokens": [
-    "Wie",
-    "heißt",
-    "dieser",
-    "Vogel"
+    "Wir",
+    "wohnen",
+    "im",
+    "zweiten",
+    "Stock"
    ],
-   "answer": "Wie heißt dieser Vogel"
+   "answer": "Wir wohnen im zweiten Stock"
   },
   {
-   "id": "de-w10-a9-s6",
-   "explanation": "Strand = praia",
+   "id": "de-w10-a9-s3",
+   "explanation": "Reihe = fila",
    "example": {
-    "text": "Ich gehe an den Strand.",
-    "translation": "Vou à praia."
+    "text": "Wer ist an der Reihe?",
+    "translation": "De quem é a vez?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich gehe an den ___. (Vou à praia.)",
+   "prompt": "Wer ist an der ___? (De quem é a vez?)",
    "answers": [
-    "Strand"
+    "Reihe"
    ]
   },
   {
-   "id": "de-w10-a9-s7",
-   "explanation": "Fluss = rio",
-   "example": {
-    "text": "Es gibt einen Fluss neben dem Haus.",
-    "translation": "Há um rio perto da casa."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Es gibt einen Fluss neben dem Haus.",
-   "rate": 0.95,
-   "options": [
-    "Estou aprendendo uma nova língua.",
-    "Por que vocês não nos ajudam?",
-    "Há um rio perto da casa."
-   ],
-   "answer": 2,
-   "why": [
-    "“Estou aprendendo uma nova língua.” se diz “Ich lerne eine neue Sprache.”.",
-    "“Por que vocês não nos ajudam?” se diz “Warum helft ihr uns nicht?”.",
-    ""
-   ]
-  },
-  {
-   "id": "de-w10-a9-s8",
+   "id": "de-w10-a9-s4",
    "explanation": "Sprache = língua",
    "example": {
     "text": "Ich lerne eine neue Sprache.",
     "translation": "Estou aprendendo uma nova língua."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Estou aprendendo uma nova língua.”",
-   "tokens": [
-    "Ich",
-    "lerne",
-    "eine",
-    "neue",
-    "Sprache"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich lerne eine neue Sprache.",
+   "rate": 0.95,
+   "options": [
+    "Lá não tem almoço grátis ou coisa do tipo.",
+    "Esta cadeira é alta.",
+    "Estou aprendendo uma nova língua."
    ],
-   "answer": "Ich lerne eine neue Sprache"
+   "answer": 2,
+   "why": [
+    "“Lá não tem almoço grátis ou coisa do tipo.” se diz “Nichts ist umsonst auf dieser Welt.”.",
+    "“Esta cadeira é alta.” se diz “Dieser Stuhl ist hoch.”.",
+    ""
+   ]
   },
   {
-   "id": "de-w10-a9-s9",
-   "explanation": "helft = (vocês) ajudam",
+   "id": "de-w10-a9-s5",
+   "explanation": "umsonst = de graça, em vão",
    "example": {
-    "text": "Warum helft ihr uns nicht?",
-    "translation": "Por que vocês não nos ajudam?"
+    "text": "Nichts ist umsonst auf dieser Welt.",
+    "translation": "Lá não tem almoço grátis ou coisa do tipo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Lá não tem almoço grátis ou coisa do tipo.”",
+   "tokens": [
+    "Nichts",
+    "ist",
+    "umsonst",
+    "auf",
+    "dieser",
+    "Welt"
+   ],
+   "answer": "Nichts ist umsonst auf dieser Welt"
+  },
+  {
+   "id": "de-w10-a9-s6",
+   "explanation": "Stuhl = cadeira",
+   "example": {
+    "text": "Dieser Stuhl ist hoch.",
+    "translation": "Esta cadeira é alta."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Warum ___ ihr uns nicht? (Por que vocês não nos ajudam?)",
+   "prompt": "Dieser ___ ist hoch. (Esta cadeira é alta.)",
    "answers": [
-    "helft"
+    "Stuhl"
+   ]
+  },
+  {
+   "id": "de-w10-a9-s7",
+   "explanation": "Brille = óculos",
+   "example": {
+    "text": "Der Junge trägt eine Brille.",
+    "translation": "O garoto usa óculos."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Junge trägt eine Brille.",
+   "rate": 0.95,
+   "options": [
+    "Ele tocava piano.",
+    "O dicionário é muito útil.",
+    "O garoto usa óculos."
+   ],
+   "answer": 2,
+   "why": [
+    "“Ele tocava piano.” se diz “Er spielte Klavier.”.",
+    "“O dicionário é muito útil.” se diz “Das Wörterbuch ist sehr nützlich.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w10-a9-s8",
+   "explanation": "spielte = jogava",
+   "example": {
+    "text": "Er spielte Klavier.",
+    "translation": "Ele tocava piano."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele tocava piano.”",
+   "tokens": [
+    "Er",
+    "spielte",
+    "Klavier"
+   ],
+   "answer": "Er spielte Klavier"
+  },
+  {
+   "id": "de-w10-a9-s9",
+   "explanation": "nützlich = útil",
+   "example": {
+    "text": "Das Wörterbuch ist sehr nützlich.",
+    "translation": "O dicionário é muito útil."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Wörterbuch ist sehr ___. (O dicionário é muito útil.)",
+   "answers": [
+    "nützlich"
    ]
   },
   {
    "id": "de-w10-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Maria trägt ein neues Kleid.",
+   "text": "Sie gab mir ein schönes Paar Schuhe.",
    "answers": [
-    "Maria trägt ein neues Kleid."
+    "Sie gab mir ein schönes Paar Schuhe."
    ],
-   "explanation": "Maria está usando um vestido novo.",
+   "explanation": "Ela me deu um bom par de sapatos.",
    "lang": "de",
    "example": {
-    "text": "Maria trägt ein neues Kleid.",
-    "translation": "Maria está usando um vestido novo."
+    "text": "Sie gab mir ein schönes Paar Schuhe.",
+    "translation": "Ela me deu um bom par de sapatos."
+   }
+  },
+  {
+   "id": "de-w10-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Welches Hotel ist besser?",
+    "translation": "Qual hotel é melhor?"
+   },
+   "options": [
+    {
+     "text": "Das hier ist billiger.",
+     "translation": "Este é mais barato.",
+     "ok": true,
+     "reply": {
+      "text": "Gut, wir nehmen es.",
+      "translation": "Certo, vamos ficar com ele."
+     }
+    },
+    {
+     "text": "Das hier ist schöner, aber teuer.",
+     "translation": "Este é mais bonito, mas caro.",
+     "ok": true,
+     "reply": {
+      "text": "Wir haben nicht viel Geld.",
+      "translation": "Não temos muito dinheiro."
+     }
+    },
+    {
+     "text": "Es geht mir besser, danke.",
+     "translation": "Estou melhor, obrigado.",
+     "ok": false,
+     "reply": {
+      "text": "Nein, das Hotel!",
+      "translation": "Não, o hotel!"
+     },
+     "why": "Ela quer comparar hotéis; essa frase fala da sua saúde."
+    }
+   ],
+   "example": {
+    "text": "Das hier ist billiger.",
+    "translation": "Este é mais barato."
    }
   }
  ],
@@ -293,7 +368,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Maria trägt ein neues Kleid.\nDazu sage ich lieber nichts.\nIch habe keine Ahnung, wo sie wohnt.",
+  "model": "Sie gab mir ein schönes Paar Schuhe.\nWir wohnen im zweiten Stock.\nWer ist an der Reihe?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -303,77 +378,90 @@
  "vocabulary": [
   {
    "id": "de-w10-a9-v1",
-   "term": "Kleid",
-   "translation": "vestido",
-   "example": "Maria trägt ein neues Kleid.",
-   "exampleTranslation": "Maria está usando um vestido novo."
+   "term": "schönes",
+   "translation": "bonito",
+   "example": "Sie gab mir ein schönes Paar Schuhe.",
+   "exampleTranslation": "Ela me deu um bom par de sapatos."
   },
   {
    "id": "de-w10-a9-v2",
-   "term": "Dazu",
-   "translation": "para isso",
-   "example": "Dazu sage ich lieber nichts.",
-   "exampleTranslation": "Eu prefiro não comentar nada a respeito."
-  },
-  {
-   "id": "de-w10-a9-v3",
-   "term": "Ahnung",
-   "translation": "ideia, noção",
-   "example": "Ich habe keine Ahnung, wo sie wohnt.",
-   "exampleTranslation": "Não tenho ideia de onde ela mora."
-  },
-  {
-   "id": "de-w10-a9-v4",
    "term": "zweiten",
    "translation": "segundo",
    "example": "Wir wohnen im zweiten Stock.",
    "exampleTranslation": "Nós moramos no segundo andar."
   },
   {
-   "id": "de-w10-a9-v5",
-   "term": "Vogel",
-   "translation": "pássaro",
-   "example": "Wie heißt dieser Vogel?",
-   "exampleTranslation": "Como se chama esse pássaro?"
+   "id": "de-w10-a9-v3",
+   "term": "Reihe",
+   "translation": "fila",
+   "example": "Wer ist an der Reihe?",
+   "exampleTranslation": "De quem é a vez?"
   },
   {
-   "id": "de-w10-a9-v6",
-   "term": "Strand",
-   "translation": "praia",
-   "example": "Ich gehe an den Strand.",
-   "exampleTranslation": "Vou à praia."
-  },
-  {
-   "id": "de-w10-a9-v7",
-   "term": "Fluss",
-   "translation": "rio",
-   "example": "Es gibt einen Fluss neben dem Haus.",
-   "exampleTranslation": "Há um rio perto da casa."
-  },
-  {
-   "id": "de-w10-a9-v8",
+   "id": "de-w10-a9-v4",
    "term": "Sprache",
    "translation": "língua",
    "example": "Ich lerne eine neue Sprache.",
    "exampleTranslation": "Estou aprendendo uma nova língua."
   },
   {
+   "id": "de-w10-a9-v5",
+   "term": "umsonst",
+   "translation": "de graça, em vão",
+   "example": "Nichts ist umsonst auf dieser Welt.",
+   "exampleTranslation": "Lá não tem almoço grátis ou coisa do tipo."
+  },
+  {
+   "id": "de-w10-a9-v6",
+   "term": "Stuhl",
+   "translation": "cadeira",
+   "example": "Dieser Stuhl ist hoch.",
+   "exampleTranslation": "Esta cadeira é alta."
+  },
+  {
+   "id": "de-w10-a9-v7",
+   "term": "Brille",
+   "translation": "óculos",
+   "example": "Der Junge trägt eine Brille.",
+   "exampleTranslation": "O garoto usa óculos."
+  },
+  {
+   "id": "de-w10-a9-v8",
+   "term": "spielte",
+   "translation": "jogava",
+   "example": "Er spielte Klavier.",
+   "exampleTranslation": "Ele tocava piano."
+  },
+  {
    "id": "de-w10-a9-v9",
-   "term": "helft",
-   "translation": "(vocês) ajudam",
-   "example": "Warum helft ihr uns nicht?",
-   "exampleTranslation": "Por que vocês não nos ajudam?"
+   "term": "nützlich",
+   "translation": "útil",
+   "example": "Das Wörterbuch ist sehr nützlich.",
+   "exampleTranslation": "O dicionário é muito útil."
+  },
+  {
+   "id": "de-w10-a9-x1",
+   "term": "welches",
+   "translation": "qual (palavra das)",
+   "example": "Welches Hotel ist besser?",
+   "exampleTranslation": "Qual hotel é melhor?"
+  },
+  {
+   "id": "de-w10-a9-x2",
+   "term": "Geld",
+   "translation": "dinheiro",
+   "example": "Wir haben nicht viel Geld.",
+   "exampleTranslation": "Não temos muito dinheiro."
   }
  ],
  "sources": [
-  "13334332",
-  "10024718",
-  "435707",
+  "817921",
   "4113419",
-  "607870",
-  "2916095",
-  "361962",
+  "357791",
   "13969126",
-  "3357241"
+  "652379",
+  "9381441",
+  "767178",
+  "602696"
  ]
 }

@@ -9,20 +9,24 @@
    "type": "words",
    "items": [
     {
-     "term": "Grund",
-     "translation": "motivo"
+     "term": "das Lied",
+     "translation": "canção"
+    },
+    {
+     "term": "lächeln",
+     "translation": "sorrir"
+    },
+    {
+     "term": "hätten",
+     "translation": "teriam"
     },
     {
      "term": "Vorsicht",
      "translation": "cuidado"
     },
     {
-     "term": "zuvor",
-     "translation": "antes"
-    },
-    {
-     "term": "Kuchen",
-     "translation": "bolo"
+     "term": "der Anruf",
+     "translation": "ligação"
     }
    ]
   },
@@ -33,20 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Grund",
-     "translation": "motivo"
+     "term": "das Lied",
+     "translation": "canção"
+    },
+    {
+     "term": "lächeln",
+     "translation": "sorrir"
+    },
+    {
+     "term": "hätten",
+     "translation": "teriam"
     },
     {
      "term": "Vorsicht",
      "translation": "cuidado"
     },
     {
-     "term": "zuvor",
-     "translation": "antes"
-    },
-    {
-     "term": "Kuchen",
-     "translation": "bolo"
+     "term": "der Anruf",
+     "translation": "ligação"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,20 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "erfolgreich",
-     "translation": "bem-sucedido"
+     "term": "zuvor",
+     "translation": "antes"
     },
     {
-     "term": "Hausaufgaben",
-     "translation": "dever de casa"
+     "term": "Bad",
+     "translation": "banheiro"
     },
     {
-     "term": "Durst",
-     "translation": "sede"
+     "term": "Theater",
+     "translation": "teatro"
     },
     {
-     "term": "Sicherheit",
-     "translation": "segurança"
+     "term": "rote",
+     "translation": "vermelha"
+    },
+    {
+     "term": "toms",
+     "translation": "do Tom"
     }
    ]
   },
@@ -79,68 +91,182 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "erfolgreich",
-     "translation": "bem-sucedido"
+     "term": "zuvor",
+     "translation": "antes"
     },
     {
-     "term": "Hausaufgaben",
-     "translation": "dever de casa"
+     "term": "Bad",
+     "translation": "banheiro"
     },
     {
-     "term": "Durst",
-     "translation": "sede"
+     "term": "Theater",
+     "translation": "teatro"
     },
     {
-     "term": "Sicherheit",
-     "translation": "segurança"
+     "term": "rote",
+     "translation": "vermelha"
+    },
+    {
+     "term": "toms",
+     "translation": "do Tom"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "pläne",
+     "translation": "planos"
+    },
+    {
+     "term": "gegangen",
+     "translation": "ido"
+    },
+    {
+     "term": "hofft",
+     "translation": "(ele) espera"
+    },
+    {
+     "term": "dass",
+     "translation": "que"
+    },
+    {
+     "term": "teuer",
+     "translation": "caro"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "pläne",
+     "translation": "planos"
+    },
+    {
+     "term": "gegangen",
+     "translation": "ido"
+    },
+    {
+     "term": "hofft",
+     "translation": "(ele) espera"
+    },
+    {
+     "term": "dass",
+     "translation": "que"
+    },
+    {
+     "term": "teuer",
+     "translation": "caro"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w08-a9-s1",
-   "explanation": "Grund = motivo",
+   "explanation": "Lied = canção",
    "example": {
-    "text": "Tom hatte einen guten Grund, nicht zu gehen.",
-    "translation": "Tom tinha uma boa razão para não ir."
+    "text": "Das Lied ist sehr schön.",
+    "translation": "A canção é muito bonita."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Tom hatte einen guten Grund, nicht zu gehen.",
+   "text": "Das Lied ist sehr schön.",
    "rate": 0.8,
    "options": [
-    "Cuidado! Tem um carro vindo.",
-    "Eu não havia a visto.",
-    "Tom tinha uma boa razão para não ir."
+    "Ela sorri muito bonito.",
+    "Que tipo de suco o senhor quer?",
+    "A canção é muito bonita."
    ],
    "answer": 2,
    "why": [
-    "“Cuidado! Tem um carro vindo.” se diz “Vorsicht! Da kommt ein Auto.”.",
-    "“Eu não havia a visto.” se diz “Ich habe sie noch nie zuvor gesehen.”.",
+    "“Ela sorri muito bonito.” se diz “Sie kann sehr schön lächeln.”.",
+    "“Que tipo de suco o senhor quer?” se diz “Was für Saft hätten Sie gern?”.",
     ""
    ]
   },
   {
    "id": "de-w08-a9-s2",
+   "explanation": "lächeln = sorrir",
+   "example": {
+    "text": "Sie kann sehr schön lächeln.",
+    "translation": "Ela sorri muito bonito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela sorri muito bonito.”",
+   "tokens": [
+    "Sie",
+    "kann",
+    "sehr",
+    "schön",
+    "lächeln"
+   ],
+   "answer": "Sie kann sehr schön lächeln"
+  },
+  {
+   "id": "de-w08-a9-s3",
+   "explanation": "hätten = teriam",
+   "example": {
+    "text": "Was für Saft hätten Sie gern?",
+    "translation": "Que tipo de suco o senhor quer?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Was für Saft ___ Sie gern? (Que tipo de suco o senhor quer?)",
+   "answers": [
+    "hätten"
+   ]
+  },
+  {
+   "id": "de-w08-a9-s4",
    "explanation": "Vorsicht = cuidado",
    "example": {
     "text": "Vorsicht! Da kommt ein Auto.",
     "translation": "Cuidado! Tem um carro vindo."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Cuidado! Tem um carro vindo.”",
-   "tokens": [
-    "Vorsicht!",
-    "Da",
-    "kommt",
-    "ein",
-    "Auto"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Vorsicht! Da kommt ein Auto.",
+   "rate": 0.8,
+   "options": [
+    "Cuidado! Tem um carro vindo.",
+    "A ligação foi muito curta.",
+    "Eu não havia a visto."
    ],
-   "answer": "Vorsicht! Da kommt ein Auto"
+   "answer": 0,
+   "why": [
+    "",
+    "“A ligação foi muito curta.” se diz “Der Anruf war sehr kurz.”.",
+    "“Eu não havia a visto.” se diz “Ich habe sie noch nie zuvor gesehen.”."
+   ]
   },
   {
-   "id": "de-w08-a9-s3",
+   "id": "de-w08-a9-s5",
+   "explanation": "Anruf = ligação",
+   "example": {
+    "text": "Der Anruf war sehr kurz.",
+    "translation": "A ligação foi muito curta."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A ligação foi muito curta.”",
+   "tokens": [
+    "Der",
+    "Anruf",
+    "war",
+    "sehr",
+    "kurz"
+   ],
+   "answer": "Der Anruf war sehr kurz"
+  },
+  {
+   "id": "de-w08-a9-s6",
    "explanation": "zuvor = antes",
    "example": {
     "text": "Ich habe sie noch nie zuvor gesehen.",
@@ -154,115 +280,118 @@
    ]
   },
   {
-   "id": "de-w08-a9-s4",
-   "explanation": "Kuchen = bolo",
-   "example": {
-    "text": "Sie hat mir einen Kuchen gemacht.",
-    "translation": "Ela me fez um bolo."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Sie hat mir einen Kuchen gemacht.",
-   "rate": 0.8,
-   "options": [
-    "Ela me fez um bolo.",
-    "Nós conseguimos.",
-    "Você fez as tarefas?"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Nós conseguimos.” se diz “Wir waren erfolgreich!”.",
-    "“Você fez as tarefas?” se diz “Hast du deine Hausaufgaben gemacht?”."
-   ]
-  },
-  {
-   "id": "de-w08-a9-s5",
-   "explanation": "erfolgreich = bem-sucedido",
-   "example": {
-    "text": "Wir waren erfolgreich!",
-    "translation": "Nós conseguimos."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Nós conseguimos.”",
-   "tokens": [
-    "Wir",
-    "waren",
-    "erfolgreich"
-   ],
-   "answer": "Wir waren erfolgreich"
-  },
-  {
-   "id": "de-w08-a9-s6",
-   "explanation": "Hausaufgaben = dever de casa",
-   "example": {
-    "text": "Hast du deine Hausaufgaben gemacht?",
-    "translation": "Você fez as tarefas?"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Hast du deine ___ gemacht? (Você fez as tarefas?)",
-   "answers": [
-    "Hausaufgaben"
-   ]
-  },
-  {
    "id": "de-w08-a9-s7",
-   "explanation": "Durst = sede",
+   "explanation": "Bad = banheiro",
    "example": {
-    "text": "Er hatte Durst.",
-    "translation": "Ele tinha sede."
+    "text": "Es ist Zeit für ein Bad.",
+    "translation": "É hora de tomar um banho."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Er hatte Durst.",
+   "text": "Es ist Zeit für ein Bad.",
    "rate": 0.8,
    "options": [
-    "Ele tinha sede.",
-    "Sucesso dá segurança, segurança dá sucesso.",
-    "Tom tinha uma boa razão para não ir."
+    "É hora de tomar um banho.",
+    "Eu não quero ir ao teatro.",
+    "Qual é o preço do carro vermelho?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Sucesso dá segurança, segurança dá sucesso.” se diz “Erfolg gibt Sicherheit, Sicherheit gibt Erfolg.”.",
-    "“Tom tinha uma boa razão para não ir.” se diz “Tom hatte einen guten Grund, nicht zu gehen.”."
+    "“Eu não quero ir ao teatro.” se diz “Ich möchte nicht ins Theater.”.",
+    "“Qual é o preço do carro vermelho?” se diz “Was kostet das rote Auto?”."
    ]
   },
   {
    "id": "de-w08-a9-s8",
-   "explanation": "Sicherheit = segurança",
+   "explanation": "Theater = teatro",
    "example": {
-    "text": "Erfolg gibt Sicherheit, Sicherheit gibt Erfolg.",
-    "translation": "Sucesso dá segurança, segurança dá sucesso."
+    "text": "Ich möchte nicht ins Theater.",
+    "translation": "Eu não quero ir ao teatro."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Sucesso dá segurança, segurança dá sucesso.”",
+   "prompt": "Monte: “Eu não quero ir ao teatro.”",
    "tokens": [
-    "Erfolg",
-    "gibt",
-    "Sicherheit",
-    "Sicherheit",
-    "gibt",
-    "Erfolg"
+    "Ich",
+    "möchte",
+    "nicht",
+    "ins",
+    "Theater"
    ],
-   "answer": "Erfolg gibt Sicherheit Sicherheit gibt Erfolg"
+   "answer": "Ich möchte nicht ins Theater"
+  },
+  {
+   "id": "de-w08-a9-s9",
+   "explanation": "rote = vermelha",
+   "example": {
+    "text": "Was kostet das rote Auto?",
+    "translation": "Qual é o preço do carro vermelho?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Was kostet das ___ Auto? (Qual é o preço do carro vermelho?)",
+   "answers": [
+    "rote"
+   ]
   },
   {
    "id": "de-w08-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Tom hatte einen guten Grund, nicht zu gehen.",
+   "text": "Das Lied ist sehr schön.",
    "answers": [
-    "Tom hatte einen guten Grund, nicht zu gehen."
+    "Das Lied ist sehr schön."
    ],
-   "explanation": "Tom tinha uma boa razão para não ir.",
+   "explanation": "A canção é muito bonita.",
    "lang": "de",
    "example": {
-    "text": "Tom hatte einen guten Grund, nicht zu gehen.",
-    "translation": "Tom tinha uma boa razão para não ir."
+    "text": "Das Lied ist sehr schön.",
+    "translation": "A canção é muito bonita."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Toms Pläne",
+   "sentences": [
+    {
+     "text": "Tom war gestern müde und ist nicht ins Kino gegangen.",
+     "translation": "Tom estava cansado ontem e não foi ao cinema."
+    },
+    {
+     "text": "Er hat einen Film gesehen und einen Apfel gegessen.",
+     "translation": "Ele viu um filme e comeu uma maçã."
+    },
+    {
+     "text": "Morgen will er ein Auto kaufen.",
+     "translation": "Amanhã ele quer comprar um carro."
+    },
+    {
+     "text": "Er hofft, dass es nicht teuer ist.",
+     "translation": "Ele espera que não seja caro."
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Tom quer fazer amanhã?",
+   "options": [
+    "Comprar um carro",
+    "Ver um filme",
+    "Ir ao cinema"
+   ],
+   "answer": 0,
+   "explanation": "Comprar um carro.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Morgen will er ein Auto kaufen.",
+    "translation": "Amanhã ele quer comprar um carro."
    }
   }
  ],
@@ -271,7 +400,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Tom hatte einen guten Grund, nicht zu gehen.\nVorsicht! Da kommt ein Auto.\nIch habe sie noch nie zuvor gesehen.",
+  "model": "Das Lied ist sehr schön.\nSie kann sehr schön lächeln.\nWas für Saft hätten Sie gern?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -281,69 +410,102 @@
  "vocabulary": [
   {
    "id": "de-w08-a9-v1",
-   "term": "Grund",
-   "translation": "motivo",
-   "example": "Tom hatte einen guten Grund, nicht zu gehen.",
-   "exampleTranslation": "Tom tinha uma boa razão para não ir."
+   "term": "das Lied",
+   "translation": "canção",
+   "example": "Das Lied ist sehr schön.",
+   "exampleTranslation": "A canção é muito bonita."
   },
   {
    "id": "de-w08-a9-v2",
+   "term": "lächeln",
+   "translation": "sorrir",
+   "example": "Sie kann sehr schön lächeln.",
+   "exampleTranslation": "Ela sorri muito bonito."
+  },
+  {
+   "id": "de-w08-a9-v3",
+   "term": "hätten",
+   "translation": "teriam",
+   "example": "Was für Saft hätten Sie gern?",
+   "exampleTranslation": "Que tipo de suco o senhor quer?"
+  },
+  {
+   "id": "de-w08-a9-v4",
    "term": "Vorsicht",
    "translation": "cuidado",
    "example": "Vorsicht! Da kommt ein Auto.",
    "exampleTranslation": "Cuidado! Tem um carro vindo."
   },
   {
-   "id": "de-w08-a9-v3",
+   "id": "de-w08-a9-v5",
+   "term": "der Anruf",
+   "translation": "ligação",
+   "example": "Der Anruf war sehr kurz.",
+   "exampleTranslation": "A ligação foi muito curta."
+  },
+  {
+   "id": "de-w08-a9-v6",
    "term": "zuvor",
    "translation": "antes",
    "example": "Ich habe sie noch nie zuvor gesehen.",
    "exampleTranslation": "Eu não havia a visto."
   },
   {
-   "id": "de-w08-a9-v4",
-   "term": "Kuchen",
-   "translation": "bolo",
-   "example": "Sie hat mir einen Kuchen gemacht.",
-   "exampleTranslation": "Ela me fez um bolo."
-  },
-  {
-   "id": "de-w08-a9-v5",
-   "term": "erfolgreich",
-   "translation": "bem-sucedido",
-   "example": "Wir waren erfolgreich!",
-   "exampleTranslation": "Nós conseguimos."
-  },
-  {
-   "id": "de-w08-a9-v6",
-   "term": "Hausaufgaben",
-   "translation": "dever de casa",
-   "example": "Hast du deine Hausaufgaben gemacht?",
-   "exampleTranslation": "Você fez as tarefas?"
-  },
-  {
    "id": "de-w08-a9-v7",
-   "term": "Durst",
-   "translation": "sede",
-   "example": "Er hatte Durst.",
-   "exampleTranslation": "Ele tinha sede."
+   "term": "Bad",
+   "translation": "banheiro",
+   "example": "Es ist Zeit für ein Bad.",
+   "exampleTranslation": "É hora de tomar um banho."
   },
   {
    "id": "de-w08-a9-v8",
-   "term": "Sicherheit",
-   "translation": "segurança",
-   "example": "Erfolg gibt Sicherheit, Sicherheit gibt Erfolg.",
-   "exampleTranslation": "Sucesso dá segurança, segurança dá sucesso."
+   "term": "Theater",
+   "translation": "teatro",
+   "example": "Ich möchte nicht ins Theater.",
+   "exampleTranslation": "Eu não quero ir ao teatro."
+  },
+  {
+   "id": "de-w08-a9-v9",
+   "term": "rote",
+   "translation": "vermelha",
+   "example": "Was kostet das rote Auto?",
+   "exampleTranslation": "Qual é o preço do carro vermelho?"
+  },
+  {
+   "id": "de-w08-a9-x3",
+   "term": "gegangen",
+   "translation": "ido",
+   "example": "Tom war gestern müde und ist nicht ins Kino gegangen.",
+   "exampleTranslation": "Tom estava cansado ontem e não foi ao cinema."
+  },
+  {
+   "id": "de-w08-a9-x4",
+   "term": "hofft",
+   "translation": "(ele) espera",
+   "example": "Er hofft, dass es nicht teuer ist.",
+   "exampleTranslation": "Ele espera que não seja caro."
+  },
+  {
+   "id": "de-w08-a9-x5",
+   "term": "dass",
+   "translation": "que",
+   "example": "Er hofft, dass es nicht teuer ist.",
+   "exampleTranslation": "Ele espera que não seja caro."
+  },
+  {
+   "id": "de-w08-a9-x6",
+   "term": "teuer",
+   "translation": "caro",
+   "example": "Er hofft, dass es nicht teuer ist.",
+   "exampleTranslation": "Ele espera que não seja caro."
   }
  ],
  "sources": [
-  "3056035",
+  "6443150",
   "409907",
   "341243",
-  "1315405",
-  "526632",
-  "419354",
-  "765158",
-  "5591628"
+  "1163991",
+  "6173001",
+  "13763730"
  ]
 }

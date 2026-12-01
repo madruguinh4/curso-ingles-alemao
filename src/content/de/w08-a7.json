@@ -13,8 +13,12 @@
      "translation": "adiante, mais"
     },
     {
-     "term": "habt",
-     "translation": "(vocês) têm"
+     "term": "geh",
+     "translation": "vá"
+    },
+    {
+     "term": "seiner",
+     "translation": "dele (depois de mit, in)"
     },
     {
      "term": "Keiner",
@@ -33,8 +37,12 @@
      "translation": "adiante, mais"
     },
     {
-     "term": "habt",
-     "translation": "(vocês) têm"
+     "term": "geh",
+     "translation": "vá"
+    },
+    {
+     "term": "seiner",
+     "translation": "dele (depois de mit, in)"
     },
     {
      "term": "Keiner",
@@ -47,20 +55,24 @@
    "type": "words",
    "items": [
     {
+     "term": "verlassen",
+     "translation": "deixar, abandonar"
+    },
+    {
      "term": "neuen",
      "translation": "novos"
     },
     {
-     "term": "Fehler",
-     "translation": "erro"
-    },
-    {
-     "term": "bereits",
-     "translation": "já"
+     "term": "Mensch",
+     "translation": "ser humano"
     },
     {
      "term": "nennen",
      "translation": "chamar (dar nome)"
+    },
+    {
+     "term": "Damals",
+     "translation": "naquela época"
     }
    ]
   },
@@ -71,20 +83,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "verlassen",
+     "translation": "deixar, abandonar"
+    },
+    {
      "term": "neuen",
      "translation": "novos"
     },
     {
-     "term": "Fehler",
-     "translation": "erro"
-    },
-    {
-     "term": "bereits",
-     "translation": "já"
+     "term": "Mensch",
+     "translation": "ser humano"
     },
     {
      "term": "nennen",
      "translation": "chamar (dar nome)"
+    },
+    {
+     "term": "Damals",
+     "translation": "naquela época"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -102,128 +118,159 @@
    "rate": 0.8,
    "options": [
     "Continuaremos depois do filme.",
-    "O que Tom e você fizeram ontem?",
-    "Nenhum de nós tem irmãos."
+    "Vou ao cinema.",
+    "O Tom às vezes ajuda a mãe dele."
    ],
    "answer": 0,
    "why": [
     "",
-    "“O que Tom e você fizeram ontem?” se diz “Was habt Tom und du gestern getan?”.",
-    "“Nenhum de nós tem irmãos.” se diz “Keiner von uns hat Brüder.”."
+    "“Vou ao cinema.” se diz “Ich geh ins Kino.”.",
+    "“O Tom às vezes ajuda a mãe dele.” se diz “Tom hilft manchmal seiner Mutter.”."
    ]
   },
   {
    "id": "de-w08-a7-s2",
-   "explanation": "habt = (vocês) têm",
+   "explanation": "geh = vá",
    "example": {
-    "text": "Was habt Tom und du gestern getan?",
-    "translation": "O que Tom e você fizeram ontem?"
+    "text": "Ich geh ins Kino.",
+    "translation": "Vou ao cinema."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O que Tom e você fizeram ontem?”",
+   "prompt": "Monte: “Vou ao cinema.”",
    "tokens": [
-    "Was",
-    "habt",
-    "Tom",
-    "und",
-    "du",
-    "gestern",
-    "getan"
+    "Ich",
+    "geh",
+    "ins",
+    "Kino"
    ],
-   "answer": "Was habt Tom und du gestern getan"
+   "answer": "Ich geh ins Kino"
   },
   {
    "id": "de-w08-a7-s3",
+   "explanation": "seiner = dele (depois de mit, in)",
+   "example": {
+    "text": "Tom hilft manchmal seiner Mutter.",
+    "translation": "O Tom às vezes ajuda a mãe dele."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom hilft manchmal ___ Mutter. (O Tom às vezes ajuda a mãe dele.)",
+   "answers": [
+    "seiner"
+   ]
+  },
+  {
+   "id": "de-w08-a7-s4",
    "explanation": "Keiner = ninguém",
    "example": {
     "text": "Keiner von uns hat Brüder.",
     "translation": "Nenhum de nós tem irmãos."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "___ von uns hat Brüder. (Nenhum de nós tem irmãos.)",
-   "answers": [
-    "Keiner"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Keiner von uns hat Brüder.",
+   "rate": 0.8,
+   "options": [
+    "Nenhum de nós tem irmãos.",
+    "Ela nos abandonou para sempre.",
+    "Ela quer um cachorro novo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ela nos abandonou para sempre.” se diz “Sie hat uns für immer verlassen.”.",
+    "“Ela quer um cachorro novo.” se diz “Sie will einen neuen Hund.”."
    ]
   },
   {
-   "id": "de-w08-a7-s4",
+   "id": "de-w08-a7-s5",
+   "explanation": "verlassen = deixar, abandonar",
+   "example": {
+    "text": "Sie hat uns für immer verlassen.",
+    "translation": "Ela nos abandonou para sempre."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela nos abandonou para sempre.”",
+   "tokens": [
+    "Sie",
+    "hat",
+    "uns",
+    "für",
+    "immer",
+    "verlassen"
+   ],
+   "answer": "Sie hat uns für immer verlassen"
+  },
+  {
+   "id": "de-w08-a7-s6",
    "explanation": "neuen = novos",
    "example": {
     "text": "Sie will einen neuen Hund.",
     "translation": "Ela quer um cachorro novo."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Sie will einen neuen Hund.",
-   "rate": 0.8,
-   "options": [
-    "Ela quer um cachorro novo.",
-    "Você cometeu um erro.",
-    "Eles já comeram."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Você cometeu um erro.” se diz “Du hast einen Fehler gemacht.”.",
-    "“Eles já comeram.” se diz “Sie haben bereits gegessen.”."
-   ]
-  },
-  {
-   "id": "de-w08-a7-s5",
-   "explanation": "Fehler = erro",
-   "example": {
-    "text": "Du hast einen Fehler gemacht.",
-    "translation": "Você cometeu um erro."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Você cometeu um erro.”",
-   "tokens": [
-    "Du",
-    "hast",
-    "einen",
-    "Fehler",
-    "gemacht"
-   ],
-   "answer": "Du hast einen Fehler gemacht"
-  },
-  {
-   "id": "de-w08-a7-s6",
-   "explanation": "bereits = já",
-   "example": {
-    "text": "Sie haben bereits gegessen.",
-    "translation": "Eles já comeram."
-   },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Sie haben ___ gegessen. (Eles já comeram.)",
+   "prompt": "Sie will einen ___ Hund. (Ela quer um cachorro novo.)",
    "answers": [
-    "bereits"
+    "neuen"
    ]
   },
   {
    "id": "de-w08-a7-s7",
+   "explanation": "Mensch = ser humano",
+   "example": {
+    "text": "Was für ein Mensch ist sie?",
+    "translation": "Como ela é?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Was für ein Mensch ist sie?",
+   "rate": 0.8,
+   "options": [
+    "Eu não quero citar nomes.",
+    "Como ela é?",
+    "Na época, eu não tive escolha."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu não quero citar nomes.” se diz “Ich will keine Namen nennen.”.",
+    "",
+    "“Na época, eu não tive escolha.” se diz “Damals hatte ich keine Wahl.”."
+   ]
+  },
+  {
+   "id": "de-w08-a7-s8",
    "explanation": "nennen = chamar (dar nome)",
    "example": {
     "text": "Ich will keine Namen nennen.",
     "translation": "Eu não quero citar nomes."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich will keine Namen nennen.",
-   "rate": 0.8,
-   "options": [
-    "Continuaremos depois do filme.",
-    "Eu não quero citar nomes.",
-    "O que Tom e você fizeram ontem?"
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu não quero citar nomes.”",
+   "tokens": [
+    "Ich",
+    "will",
+    "keine",
+    "Namen",
+    "nennen"
    ],
-   "answer": 1,
-   "why": [
-    "“Continuaremos depois do filme.” se diz “Machen wir nach dem Film weiter.”.",
-    "",
-    "“O que Tom e você fizeram ontem?” se diz “Was habt Tom und du gestern getan?”."
+   "answer": "Ich will keine Namen nennen"
+  },
+  {
+   "id": "de-w08-a7-s9",
+   "explanation": "Damals = naquela época",
+   "example": {
+    "text": "Damals hatte ich keine Wahl.",
+    "translation": "Na época, eu não tive escolha."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ hatte ich keine Wahl. (Na época, eu não tive escolha.)",
+   "answers": [
+    "Damals"
    ]
   },
   {
@@ -291,7 +338,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Machen wir nach dem Film weiter.\nWas habt Tom und du gestern getan?\nKeiner von uns hat Brüder.",
+  "model": "Machen wir nach dem Film weiter.\nIch geh ins Kino.\nTom hilft manchmal seiner Mutter.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -308,54 +355,70 @@
   },
   {
    "id": "de-w08-a7-v2",
-   "term": "habt",
-   "translation": "(vocês) têm",
-   "example": "Was habt Tom und du gestern getan?",
-   "exampleTranslation": "O que Tom e você fizeram ontem?"
+   "term": "geh",
+   "translation": "vá",
+   "example": "Ich geh ins Kino.",
+   "exampleTranslation": "Vou ao cinema."
   },
   {
    "id": "de-w08-a7-v3",
+   "term": "seiner",
+   "translation": "dele (depois de mit, in)",
+   "example": "Tom hilft manchmal seiner Mutter.",
+   "exampleTranslation": "O Tom às vezes ajuda a mãe dele."
+  },
+  {
+   "id": "de-w08-a7-v4",
    "term": "Keiner",
    "translation": "ninguém",
    "example": "Keiner von uns hat Brüder.",
    "exampleTranslation": "Nenhum de nós tem irmãos."
   },
   {
-   "id": "de-w08-a7-v4",
+   "id": "de-w08-a7-v5",
+   "term": "verlassen",
+   "translation": "deixar, abandonar",
+   "example": "Sie hat uns für immer verlassen.",
+   "exampleTranslation": "Ela nos abandonou para sempre."
+  },
+  {
+   "id": "de-w08-a7-v6",
    "term": "neuen",
    "translation": "novos",
    "example": "Sie will einen neuen Hund.",
    "exampleTranslation": "Ela quer um cachorro novo."
   },
   {
-   "id": "de-w08-a7-v5",
-   "term": "Fehler",
-   "translation": "erro",
-   "example": "Du hast einen Fehler gemacht.",
-   "exampleTranslation": "Você cometeu um erro."
-  },
-  {
-   "id": "de-w08-a7-v6",
-   "term": "bereits",
-   "translation": "já",
-   "example": "Sie haben bereits gegessen.",
-   "exampleTranslation": "Eles já comeram."
-  },
-  {
    "id": "de-w08-a7-v7",
+   "term": "Mensch",
+   "translation": "ser humano",
+   "example": "Was für ein Mensch ist sie?",
+   "exampleTranslation": "Como ela é?"
+  },
+  {
+   "id": "de-w08-a7-v8",
    "term": "nennen",
    "translation": "chamar (dar nome)",
    "example": "Ich will keine Namen nennen.",
    "exampleTranslation": "Eu não quero citar nomes."
+  },
+  {
+   "id": "de-w08-a7-v9",
+   "term": "Damals",
+   "translation": "naquela época",
+   "example": "Damals hatte ich keine Wahl.",
+   "exampleTranslation": "Na época, eu não tive escolha."
   }
  ],
  "sources": [
   "14014929",
-  "3402850",
+  "1055870",
+  "10113013",
   "6167252",
+  "1429304",
   "12459357",
-  "353009",
-  "6311823",
-  "2886421"
+  "1737115",
+  "2886421",
+  "5103407"
  ]
 }

@@ -1,0 +1,380 @@
+{
+ "id": "en-w09-a11",
+ "weekId": "en-w09",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Education",
+     "translation": "educação"
+    },
+    {
+     "term": "direct",
+     "translation": "direto"
+    },
+    {
+     "term": "powerful",
+     "translation": "poderoso"
+    },
+    {
+     "term": "expert",
+     "translation": "especialista"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Education",
+     "translation": "educação"
+    },
+    {
+     "term": "direct",
+     "translation": "direto"
+    },
+    {
+     "term": "powerful",
+     "translation": "poderoso"
+    },
+    {
+     "term": "expert",
+     "translation": "especialista"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "significant",
+     "translation": "significativo"
+    },
+    {
+     "term": "speed",
+     "translation": "velocidade"
+    },
+    {
+     "term": "South",
+     "translation": "sul"
+    },
+    {
+     "term": "unhappy",
+     "translation": "infeliz"
+    },
+    {
+     "term": "adventure",
+     "translation": "aventura"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "significant",
+     "translation": "significativo"
+    },
+    {
+     "term": "speed",
+     "translation": "velocidade"
+    },
+    {
+     "term": "South",
+     "translation": "sul"
+    },
+    {
+     "term": "unhappy",
+     "translation": "infeliz"
+    },
+    {
+     "term": "adventure",
+     "translation": "aventura"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w09-a11-s1",
+   "explanation": "Education = educação",
+   "example": {
+    "text": "Education is the key to success.",
+    "translation": "A educação é a chave para o sucesso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Education is the key to success.",
+   "rate": 0.95,
+   "options": [
+    "É um voo direto?",
+    "Ele é poderoso.",
+    "A educação é a chave para o sucesso."
+   ],
+   "answer": 2,
+   "why": [
+    "“É um voo direto?” se diz “Is it a direct flight?”.",
+    "“Ele é poderoso.” se diz “He is powerful.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a11-s2",
+   "explanation": "direct = direto",
+   "example": {
+    "text": "Is it a direct flight?",
+    "translation": "É um voo direto?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “É um voo direto?”",
+   "tokens": [
+    "Is",
+    "it",
+    "a",
+    "direct",
+    "flight"
+   ],
+   "answer": "Is it a direct flight"
+  },
+  {
+   "id": "en-w09-a11-s3",
+   "explanation": "powerful = poderoso",
+   "example": {
+    "text": "He is powerful.",
+    "translation": "Ele é poderoso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He is ___. (Ele é poderoso.)",
+   "answers": [
+    "powerful"
+   ]
+  },
+  {
+   "id": "en-w09-a11-s4",
+   "explanation": "expert = especialista",
+   "example": {
+    "text": "I'm no expert.",
+    "translation": "Não sou muito entendido."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm no expert.",
+   "rate": 0.95,
+   "options": [
+    "Esse é um problema significante.",
+    "Não podemos acelerar isso?",
+    "Não sou muito entendido."
+   ],
+   "answer": 2,
+   "why": [
+    "“Esse é um problema significante.” se diz “That is a significant problem.”.",
+    "“Não podemos acelerar isso?” se diz “Can't we speed it up?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a11-s5",
+   "explanation": "significant = significativo",
+   "example": {
+    "text": "That is a significant problem.",
+    "translation": "Esse é um problema significante."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esse é um problema significante.”",
+   "tokens": [
+    "That",
+    "is",
+    "a",
+    "significant",
+    "problem"
+   ],
+   "answer": "That is a significant problem"
+  },
+  {
+   "id": "en-w09-a11-s6",
+   "explanation": "speed = velocidade",
+   "example": {
+    "text": "Can't we speed it up?",
+    "translation": "Não podemos acelerar isso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Can't we ___ it up? (Não podemos acelerar isso?)",
+   "answers": [
+    "speed"
+   ]
+  },
+  {
+   "id": "en-w09-a11-s7",
+   "explanation": "South = sul",
+   "example": {
+    "text": "Where is the South Station?",
+    "translation": "Onde fica a Estação Sul?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Where is the South Station?",
+   "rate": 0.95,
+   "options": [
+    "Ele viveu uma vida infeliz.",
+    "Estou pronto para a aventura.",
+    "Onde fica a Estação Sul?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Ele viveu uma vida infeliz.” se diz “He lived an unhappy life.”.",
+    "“Estou pronto para a aventura.” se diz “I'm ready for the adventure.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w09-a11-s8",
+   "explanation": "unhappy = infeliz",
+   "example": {
+    "text": "He lived an unhappy life.",
+    "translation": "Ele viveu uma vida infeliz."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele viveu uma vida infeliz.”",
+   "tokens": [
+    "He",
+    "lived",
+    "an",
+    "unhappy",
+    "life"
+   ],
+   "answer": "He lived an unhappy life"
+  },
+  {
+   "id": "en-w09-a11-s9",
+   "explanation": "adventure = aventura",
+   "example": {
+    "text": "I'm ready for the adventure.",
+    "translation": "Estou pronto para a aventura."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm ready for the ___. (Estou pronto para a aventura.)",
+   "answers": [
+    "adventure"
+   ]
+  },
+  {
+   "id": "en-w09-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Education is the key to success.",
+   "answers": [
+    "Education is the key to success."
+   ],
+   "explanation": "A educação é a chave para o sucesso.",
+   "lang": "en",
+   "example": {
+    "text": "Education is the key to success.",
+    "translation": "A educação é a chave para o sucesso."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w09-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Education is the key to success.\nIs it a direct flight?\nHe is powerful.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w09-a11-v1",
+   "term": "Education",
+   "translation": "educação",
+   "example": "Education is the key to success.",
+   "exampleTranslation": "A educação é a chave para o sucesso."
+  },
+  {
+   "id": "en-w09-a11-v2",
+   "term": "direct",
+   "translation": "direto",
+   "example": "Is it a direct flight?",
+   "exampleTranslation": "É um voo direto?"
+  },
+  {
+   "id": "en-w09-a11-v3",
+   "term": "powerful",
+   "translation": "poderoso",
+   "example": "He is powerful.",
+   "exampleTranslation": "Ele é poderoso."
+  },
+  {
+   "id": "en-w09-a11-v4",
+   "term": "expert",
+   "translation": "especialista",
+   "example": "I'm no expert.",
+   "exampleTranslation": "Não sou muito entendido."
+  },
+  {
+   "id": "en-w09-a11-v5",
+   "term": "significant",
+   "translation": "significativo",
+   "example": "That is a significant problem.",
+   "exampleTranslation": "Esse é um problema significante."
+  },
+  {
+   "id": "en-w09-a11-v6",
+   "term": "speed",
+   "translation": "velocidade",
+   "example": "Can't we speed it up?",
+   "exampleTranslation": "Não podemos acelerar isso?"
+  },
+  {
+   "id": "en-w09-a11-v7",
+   "term": "South",
+   "translation": "sul",
+   "example": "Where is the South Station?",
+   "exampleTranslation": "Onde fica a Estação Sul?"
+  },
+  {
+   "id": "en-w09-a11-v8",
+   "term": "unhappy",
+   "translation": "infeliz",
+   "example": "He lived an unhappy life.",
+   "exampleTranslation": "Ele viveu uma vida infeliz."
+  },
+  {
+   "id": "en-w09-a11-v9",
+   "term": "adventure",
+   "translation": "aventura",
+   "example": "I'm ready for the adventure.",
+   "exampleTranslation": "Estou pronto para a aventura."
+  }
+ ],
+ "sources": [
+  "545634",
+  "42219",
+  "291630",
+  "869423",
+  "8082184",
+  "3329781",
+  "2592737",
+  "303220",
+  "10056358"
+ ]
+}

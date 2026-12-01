@@ -1,0 +1,368 @@
+{
+ "id": "de-w08-a11",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "umziehen",
+     "translation": "mudar-se"
+    },
+    {
+     "term": "der Anzug",
+     "translation": "terno"
+    },
+    {
+     "term": "der Gürtel",
+     "translation": "cinto"
+    },
+    {
+     "term": "bequem",
+     "translation": "confortável"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "umziehen",
+     "translation": "mudar-se"
+    },
+    {
+     "term": "der Anzug",
+     "translation": "terno"
+    },
+    {
+     "term": "der Gürtel",
+     "translation": "cinto"
+    },
+    {
+     "term": "bequem",
+     "translation": "confortável"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "bunt",
+     "translation": "colorido"
+    },
+    {
+     "term": "grau",
+     "translation": "cinza"
+    },
+    {
+     "term": "braun",
+     "translation": "marrom"
+    },
+    {
+     "term": "rosa",
+     "translation": "rosa (cor)"
+    },
+    {
+     "term": "die Kreuzung",
+     "translation": "cruzamento"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "bunt",
+     "translation": "colorido"
+    },
+    {
+     "term": "grau",
+     "translation": "cinza"
+    },
+    {
+     "term": "braun",
+     "translation": "marrom"
+    },
+    {
+     "term": "rosa",
+     "translation": "rosa (cor)"
+    },
+    {
+     "term": "die Kreuzung",
+     "translation": "cruzamento"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w08-a11-s1",
+   "explanation": "umziehen = mudar-se",
+   "example": {
+    "text": "Wir wollen bald umziehen.",
+    "translation": "Queremos nos mudar em breve."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir wollen bald umziehen.",
+   "rate": 0.8,
+   "options": [
+    "O terno é preto.",
+    "Queremos nos mudar em breve.",
+    "O cinto é comprido demais."
+   ],
+   "answer": 1,
+   "why": [
+    "“O terno é preto.” se diz “Der Anzug ist schwarz.”.",
+    "",
+    "“O cinto é comprido demais.” se diz “Der Gürtel ist zu lang.”."
+   ]
+  },
+  {
+   "id": "de-w08-a11-s2",
+   "explanation": "Anzug = terno",
+   "example": {
+    "text": "Der Anzug ist schwarz.",
+    "translation": "O terno é preto."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O terno é preto.”",
+   "tokens": [
+    "Der",
+    "Anzug",
+    "ist",
+    "schwarz"
+   ],
+   "answer": "Der Anzug ist schwarz"
+  },
+  {
+   "id": "de-w08-a11-s3",
+   "explanation": "Gürtel = cinto",
+   "example": {
+    "text": "Der Gürtel ist zu lang.",
+    "translation": "O cinto é comprido demais."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ ist zu lang. (O cinto é comprido demais.)",
+   "answers": [
+    "Gürtel"
+   ]
+  },
+  {
+   "id": "de-w08-a11-s4",
+   "explanation": "bequem = confortável",
+   "example": {
+    "text": "Die Schuhe sind sehr bequem.",
+    "translation": "Os sapatos são muito confortáveis."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Schuhe sind sehr bequem.",
+   "rate": 0.8,
+   "options": [
+    "O vestido é muito colorido.",
+    "O céu está cinza hoje.",
+    "Os sapatos são muito confortáveis."
+   ],
+   "answer": 2,
+   "why": [
+    "“O vestido é muito colorido.” se diz “Das Kleid ist sehr bunt.”.",
+    "“O céu está cinza hoje.” se diz “Der Himmel ist heute grau.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w08-a11-s5",
+   "explanation": "bunt = colorido",
+   "example": {
+    "text": "Das Kleid ist sehr bunt.",
+    "translation": "O vestido é muito colorido."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O vestido é muito colorido.”",
+   "tokens": [
+    "Das",
+    "Kleid",
+    "ist",
+    "sehr",
+    "bunt"
+   ],
+   "answer": "Das Kleid ist sehr bunt"
+  },
+  {
+   "id": "de-w08-a11-s6",
+   "explanation": "grau = cinza",
+   "example": {
+    "text": "Der Himmel ist heute grau.",
+    "translation": "O céu está cinza hoje."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Himmel ist heute ___. (O céu está cinza hoje.)",
+   "answers": [
+    "grau"
+   ]
+  },
+  {
+   "id": "de-w08-a11-s7",
+   "explanation": "braun = marrom",
+   "example": {
+    "text": "Der Hund ist braun.",
+    "translation": "O cachorro é marrom."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Hund ist braun.",
+   "rate": 0.8,
+   "options": [
+    "O vestido é rosa.",
+    "No cruzamento, à esquerda, por favor.",
+    "O cachorro é marrom."
+   ],
+   "answer": 2,
+   "why": [
+    "“O vestido é rosa.” se diz “Das Kleid ist rosa.”.",
+    "“No cruzamento, à esquerda, por favor.” se diz “An der Kreuzung nach links, bitte.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w08-a11-s8",
+   "explanation": "rosa = rosa (cor)",
+   "example": {
+    "text": "Das Kleid ist rosa.",
+    "translation": "O vestido é rosa."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O vestido é rosa.”",
+   "tokens": [
+    "Das",
+    "Kleid",
+    "ist",
+    "rosa"
+   ],
+   "answer": "Das Kleid ist rosa"
+  },
+  {
+   "id": "de-w08-a11-s9",
+   "explanation": "Kreuzung = cruzamento",
+   "example": {
+    "text": "An der Kreuzung nach links, bitte.",
+    "translation": "No cruzamento, à esquerda, por favor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "An der ___ nach links, bitte. (No cruzamento, à esquerda, por favor.)",
+   "answers": [
+    "Kreuzung"
+   ]
+  },
+  {
+   "id": "de-w08-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Wir wollen bald umziehen.",
+   "answers": [
+    "Wir wollen bald umziehen."
+   ],
+   "explanation": "Queremos nos mudar em breve.",
+   "lang": "de",
+   "example": {
+    "text": "Wir wollen bald umziehen.",
+    "translation": "Queremos nos mudar em breve."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w08-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Wir wollen bald umziehen.\nDer Anzug ist schwarz.\nDer Gürtel ist zu lang.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w08-a11-v1",
+   "term": "umziehen",
+   "translation": "mudar-se",
+   "example": "Wir wollen bald umziehen.",
+   "exampleTranslation": "Queremos nos mudar em breve."
+  },
+  {
+   "id": "de-w08-a11-v2",
+   "term": "der Anzug",
+   "translation": "terno",
+   "example": "Der Anzug ist schwarz.",
+   "exampleTranslation": "O terno é preto."
+  },
+  {
+   "id": "de-w08-a11-v3",
+   "term": "der Gürtel",
+   "translation": "cinto",
+   "example": "Der Gürtel ist zu lang.",
+   "exampleTranslation": "O cinto é comprido demais."
+  },
+  {
+   "id": "de-w08-a11-v4",
+   "term": "bequem",
+   "translation": "confortável",
+   "example": "Die Schuhe sind sehr bequem.",
+   "exampleTranslation": "Os sapatos são muito confortáveis."
+  },
+  {
+   "id": "de-w08-a11-v5",
+   "term": "bunt",
+   "translation": "colorido",
+   "example": "Das Kleid ist sehr bunt.",
+   "exampleTranslation": "O vestido é muito colorido."
+  },
+  {
+   "id": "de-w08-a11-v6",
+   "term": "grau",
+   "translation": "cinza",
+   "example": "Der Himmel ist heute grau.",
+   "exampleTranslation": "O céu está cinza hoje."
+  },
+  {
+   "id": "de-w08-a11-v7",
+   "term": "braun",
+   "translation": "marrom",
+   "example": "Der Hund ist braun.",
+   "exampleTranslation": "O cachorro é marrom."
+  },
+  {
+   "id": "de-w08-a11-v8",
+   "term": "rosa",
+   "translation": "rosa (cor)",
+   "example": "Das Kleid ist rosa.",
+   "exampleTranslation": "O vestido é rosa."
+  },
+  {
+   "id": "de-w08-a11-v9",
+   "term": "die Kreuzung",
+   "translation": "cruzamento",
+   "example": "An der Kreuzung nach links, bitte.",
+   "exampleTranslation": "No cruzamento, à esquerda, por favor."
+  }
+ ],
+ "sources": []
+}

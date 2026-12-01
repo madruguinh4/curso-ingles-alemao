@@ -9,24 +9,24 @@
    "type": "words",
    "items": [
     {
+     "term": "deinen",
+     "translation": "seu (depois do verbo)"
+    },
+    {
+     "term": "getan",
+     "translation": "feito"
+    },
+    {
+     "term": "siehst",
+     "translation": "(você) vê"
+    },
+    {
+     "term": "wahr",
+     "translation": "verdadeiro"
+    },
+    {
      "term": "seinen",
      "translation": "dele (depois do verbo)"
-    },
-    {
-     "term": "mache",
-     "translation": "(eu) faço"
-    },
-    {
-     "term": "draußen",
-     "translation": "lá fora"
-    },
-    {
-     "term": "fast",
-     "translation": "quase"
-    },
-    {
-     "term": "oft",
-     "translation": "muitas vezes"
     }
    ]
   },
@@ -37,24 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "deinen",
+     "translation": "seu (depois do verbo)"
+    },
+    {
+     "term": "getan",
+     "translation": "feito"
+    },
+    {
+     "term": "siehst",
+     "translation": "(você) vê"
+    },
+    {
+     "term": "wahr",
+     "translation": "verdadeiro"
+    },
+    {
      "term": "seinen",
      "translation": "dele (depois do verbo)"
-    },
-    {
-     "term": "mache",
-     "translation": "(eu) faço"
-    },
-    {
-     "term": "draußen",
-     "translation": "lá fora"
-    },
-    {
-     "term": "fast",
-     "translation": "quase"
-    },
-    {
-     "term": "oft",
-     "translation": "muitas vezes"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "außer",
-     "translation": "exceto"
+     "term": "Augen",
+     "translation": "olhos"
     },
     {
-     "term": "wahrscheinlich",
-     "translation": "provavelmente"
+     "term": "Wagen",
+     "translation": "carro"
     },
     {
-     "term": "lieben",
-     "translation": "amar"
+     "term": "Schuld",
+     "translation": "culpa"
     },
     {
-     "term": "geworden",
-     "translation": "tornado"
+     "term": "das Spiel",
+     "translation": "jogo"
     },
     {
-     "term": "alleine",
-     "translation": "sozinho"
+     "term": "ihr",
+     "translation": "a ela, vocês"
     }
    ]
   },
@@ -91,226 +91,251 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "außer",
-     "translation": "exceto"
+     "term": "Augen",
+     "translation": "olhos"
     },
     {
-     "term": "wahrscheinlich",
-     "translation": "provavelmente"
+     "term": "Wagen",
+     "translation": "carro"
     },
     {
-     "term": "lieben",
-     "translation": "amar"
+     "term": "Schuld",
+     "translation": "culpa"
     },
     {
-     "term": "geworden",
-     "translation": "tornado"
+     "term": "das Spiel",
+     "translation": "jogo"
     },
     {
-     "term": "alleine",
-     "translation": "sozinho"
+     "term": "ihr",
+     "translation": "a ela, vocês"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w03-a8-s1",
-   "explanation": "seinen = dele (depois do verbo)",
+   "explanation": "deinen = seu (depois do verbo)",
    "example": {
-    "text": "Ich kenne seinen Namen.",
-    "translation": "Eu sei o seu nome."
+    "text": "Ich mag deinen Hund.",
+    "translation": "Eu gosto do seu cachorro."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich kenne seinen Namen.",
+   "text": "Ich mag deinen Hund.",
    "rate": 0.8,
    "options": [
-    "Eu estou fazendo café.",
-    "Gosto de estar ao ar livre.",
-    "Eu sei o seu nome."
+    "Que foi que você fez?",
+    "Você se parece com o seu pai.",
+    "Eu gosto do seu cachorro."
    ],
    "answer": 2,
    "why": [
-    "“Eu estou fazendo café.” se diz “Ich mache Kaffee.”.",
-    "“Gosto de estar ao ar livre.” se diz “Ich bin gerne draußen.”.",
+    "“Que foi que você fez?” se diz “Was haben Sie getan?”.",
+    "“Você se parece com o seu pai.” se diz “Du siehst wie dein Vater aus.”.",
     ""
    ]
   },
   {
    "id": "de-w03-a8-s2",
-   "explanation": "mache = (eu) faço",
+   "explanation": "getan = feito",
    "example": {
-    "text": "Ich mache Kaffee.",
-    "translation": "Eu estou fazendo café."
+    "text": "Was haben Sie getan?",
+    "translation": "Que foi que você fez?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu estou fazendo café.”",
+   "prompt": "Monte: “Que foi que você fez?”",
    "tokens": [
-    "Ich",
-    "mache",
-    "Kaffee"
+    "Was",
+    "haben",
+    "Sie",
+    "getan"
    ],
-   "answer": "Ich mache Kaffee"
+   "answer": "Was haben Sie getan"
   },
   {
    "id": "de-w03-a8-s3",
-   "explanation": "draußen = lá fora",
+   "explanation": "siehst = (você) vê",
    "example": {
-    "text": "Ich bin gerne draußen.",
-    "translation": "Gosto de estar ao ar livre."
+    "text": "Du siehst wie dein Vater aus.",
+    "translation": "Você se parece com o seu pai."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich bin gerne ___. (Gosto de estar ao ar livre.)",
+   "prompt": "Du ___ wie dein Vater aus. (Você se parece com o seu pai.)",
    "answers": [
-    "draußen"
+    "siehst"
    ]
   },
   {
    "id": "de-w03-a8-s4",
-   "explanation": "fast = quase",
+   "explanation": "wahr = verdadeiro",
    "example": {
-    "text": "Ich bin fast fertig.",
-    "translation": "Estou quase pronta."
+    "text": "Du bist einsam, nicht wahr?",
+    "translation": "Você se sente sozinho, não é mesmo?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich bin fast fertig.",
+   "text": "Du bist einsam, nicht wahr?",
    "rate": 0.8,
    "options": [
-    "Estou quase pronta.",
-    "Eu leio frequentemente.",
-    "Estamos livres de perigo."
+    "Você se sente sozinho, não é mesmo?",
+    "Eu sei o seu nome.",
+    "Eu tenho dois olhos."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eu leio frequentemente.” se diz “Ich lese oft.”.",
-    "“Estamos livres de perigo.” se diz “Wir sind außer Gefahr.”."
+    "“Eu sei o seu nome.” se diz “Ich kenne seinen Namen.”.",
+    "“Eu tenho dois olhos.” se diz “Ich habe zwei Augen.”."
    ]
   },
   {
    "id": "de-w03-a8-s5",
-   "explanation": "oft = muitas vezes",
+   "explanation": "seinen = dele (depois do verbo)",
    "example": {
-    "text": "Ich lese oft.",
-    "translation": "Eu leio frequentemente."
+    "text": "Ich kenne seinen Namen.",
+    "translation": "Eu sei o seu nome."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu leio frequentemente.”",
+   "prompt": "Monte: “Eu sei o seu nome.”",
    "tokens": [
     "Ich",
-    "lese",
-    "oft"
+    "kenne",
+    "seinen",
+    "Namen"
    ],
-   "answer": "Ich lese oft"
+   "answer": "Ich kenne seinen Namen"
   },
   {
    "id": "de-w03-a8-s6",
-   "explanation": "außer = exceto",
+   "explanation": "Augen = olhos",
    "example": {
-    "text": "Wir sind außer Gefahr.",
-    "translation": "Estamos livres de perigo."
+    "text": "Ich habe zwei Augen.",
+    "translation": "Eu tenho dois olhos."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Wir sind ___ Gefahr. (Estamos livres de perigo.)",
+   "prompt": "Ich habe zwei ___. (Eu tenho dois olhos.)",
    "answers": [
-    "außer"
+    "Augen"
    ]
   },
   {
    "id": "de-w03-a8-s7",
-   "explanation": "wahrscheinlich = provavelmente",
+   "explanation": "Wagen = carro",
    "example": {
-    "text": "Er schläft wahrscheinlich gerade.",
-    "translation": "Ele provavelmente está dormindo."
+    "text": "Sein Wagen ist zwei Jahre alt.",
+    "translation": "O carro dele tem dois anos."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Er schläft wahrscheinlich gerade.",
+   "text": "Sein Wagen ist zwei Jahre alt.",
    "rate": 0.8,
    "options": [
-    "Ele provavelmente está dormindo.",
-    "Nós adoramos café.",
-    "Maria e eu nos tornamos bons amigos."
+    "O carro dele tem dois anos.",
+    "Não é minha culpa!",
+    "O jogo é muito bom."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Nós adoramos café.” se diz “Wir lieben Kaffee.”.",
-    "“Maria e eu nos tornamos bons amigos.” se diz “Mary und ich sind gute Freunde geworden.”."
+    "“Não é minha culpa!” se diz “Es ist nicht meine Schuld!”.",
+    "“O jogo é muito bom.” se diz “Das Spiel ist sehr gut.”."
    ]
   },
   {
    "id": "de-w03-a8-s8",
-   "explanation": "lieben = amar",
+   "explanation": "Schuld = culpa",
    "example": {
-    "text": "Wir lieben Kaffee.",
-    "translation": "Nós adoramos café."
+    "text": "Es ist nicht meine Schuld!",
+    "translation": "Não é minha culpa!"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Nós adoramos café.”",
+   "prompt": "Monte: “Não é minha culpa!”",
    "tokens": [
-    "Wir",
-    "lieben",
-    "Kaffee"
+    "Es",
+    "ist",
+    "nicht",
+    "meine",
+    "Schuld"
    ],
-   "answer": "Wir lieben Kaffee"
+   "answer": "Es ist nicht meine Schuld"
   },
   {
    "id": "de-w03-a8-s9",
-   "explanation": "geworden = tornado",
+   "explanation": "Spiel = jogo",
    "example": {
-    "text": "Mary und ich sind gute Freunde geworden.",
-    "translation": "Maria e eu nos tornamos bons amigos."
+    "text": "Das Spiel ist sehr gut.",
+    "translation": "O jogo é muito bom."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Mary und ich sind gute Freunde ___. (Maria e eu nos tornamos bons amigos.)",
+   "prompt": "Das ___ ist sehr gut. (O jogo é muito bom.)",
    "answers": [
-    "geworden"
-   ]
-  },
-  {
-   "id": "de-w03-a8-s10",
-   "explanation": "alleine = sozinho",
-   "example": {
-    "text": "Ich bin nicht gerne alleine.",
-    "translation": "Não gosto de ficar só."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich bin nicht gerne alleine.",
-   "rate": 0.8,
-   "options": [
-    "Eu sei o seu nome.",
-    "Não gosto de ficar só.",
-    "Eu estou fazendo café."
-   ],
-   "answer": 1,
-   "why": [
-    "“Eu sei o seu nome.” se diz “Ich kenne seinen Namen.”.",
-    "",
-    "“Eu estou fazendo café.” se diz “Ich mache Kaffee.”."
+    "Spiel"
    ]
   },
   {
    "id": "de-w03-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich kenne seinen Namen.",
+   "text": "Ich mag deinen Hund.",
    "answers": [
-    "Ich kenne seinen Namen."
+    "Ich mag deinen Hund."
    ],
-   "explanation": "Eu sei o seu nome.",
+   "explanation": "Eu gosto do seu cachorro.",
    "lang": "de",
    "example": {
-    "text": "Ich kenne seinen Namen.",
-    "translation": "Eu sei o seu nome."
+    "text": "Ich mag deinen Hund.",
+    "translation": "Eu gosto do seu cachorro."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Meine Freundin Julia",
+   "sentences": [
+    {
+     "text": "Meine Freundin Julia ist groß und sehr nett.",
+     "translation": "Minha amiga Julia é alta e muito legal."
+    },
+    {
+     "text": "Sie hat kurze Haare und zwei Hunde.",
+     "translation": "Ela tem cabelo curto e dois cachorros."
+    },
+    {
+     "text": "Sie mag Musik, aber sie mag keinen Kaffee.",
+     "translation": "Ela gosta de música, mas não gosta de café."
+    },
+    {
+     "text": "Ihr Bruder ist schüchtern.",
+     "translation": "O irmão dela é tímido."
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quem é tímido?",
+   "options": [
+    "Julia",
+    "O cachorro",
+    "O irmão de Julia"
+   ],
+   "answer": 2,
+   "explanation": "O irmão de Julia.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Ihr Bruder ist schüchtern.",
+    "translation": "O irmão dela é tímido."
    }
   }
  ],
@@ -319,7 +344,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich kenne seinen Namen.\nIch mache Kaffee.\nIch bin gerne draußen.",
+  "model": "Ich mag deinen Hund.\nWas haben Sie getan?\nDu siehst wie dein Vater aus.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -329,85 +354,83 @@
  "vocabulary": [
   {
    "id": "de-w03-a8-v1",
+   "term": "deinen",
+   "translation": "seu (depois do verbo)",
+   "example": "Ich mag deinen Hund.",
+   "exampleTranslation": "Eu gosto do seu cachorro."
+  },
+  {
+   "id": "de-w03-a8-v2",
+   "term": "getan",
+   "translation": "feito",
+   "example": "Was haben Sie getan?",
+   "exampleTranslation": "Que foi que você fez?"
+  },
+  {
+   "id": "de-w03-a8-v3",
+   "term": "siehst",
+   "translation": "(você) vê",
+   "example": "Du siehst wie dein Vater aus.",
+   "exampleTranslation": "Você se parece com o seu pai."
+  },
+  {
+   "id": "de-w03-a8-v4",
+   "term": "wahr",
+   "translation": "verdadeiro",
+   "example": "Du bist einsam, nicht wahr?",
+   "exampleTranslation": "Você se sente sozinho, não é mesmo?"
+  },
+  {
+   "id": "de-w03-a8-v5",
    "term": "seinen",
    "translation": "dele (depois do verbo)",
    "example": "Ich kenne seinen Namen.",
    "exampleTranslation": "Eu sei o seu nome."
   },
   {
-   "id": "de-w03-a8-v2",
-   "term": "mache",
-   "translation": "(eu) faço",
-   "example": "Ich mache Kaffee.",
-   "exampleTranslation": "Eu estou fazendo café."
-  },
-  {
-   "id": "de-w03-a8-v3",
-   "term": "draußen",
-   "translation": "lá fora",
-   "example": "Ich bin gerne draußen.",
-   "exampleTranslation": "Gosto de estar ao ar livre."
-  },
-  {
-   "id": "de-w03-a8-v4",
-   "term": "fast",
-   "translation": "quase",
-   "example": "Ich bin fast fertig.",
-   "exampleTranslation": "Estou quase pronta."
-  },
-  {
-   "id": "de-w03-a8-v5",
-   "term": "oft",
-   "translation": "muitas vezes",
-   "example": "Ich lese oft.",
-   "exampleTranslation": "Eu leio frequentemente."
-  },
-  {
    "id": "de-w03-a8-v6",
-   "term": "außer",
-   "translation": "exceto",
-   "example": "Wir sind außer Gefahr.",
-   "exampleTranslation": "Estamos livres de perigo."
+   "term": "Augen",
+   "translation": "olhos",
+   "example": "Ich habe zwei Augen.",
+   "exampleTranslation": "Eu tenho dois olhos."
   },
   {
    "id": "de-w03-a8-v7",
-   "term": "wahrscheinlich",
-   "translation": "provavelmente",
-   "example": "Er schläft wahrscheinlich gerade.",
-   "exampleTranslation": "Ele provavelmente está dormindo."
+   "term": "Wagen",
+   "translation": "carro",
+   "example": "Sein Wagen ist zwei Jahre alt.",
+   "exampleTranslation": "O carro dele tem dois anos."
   },
   {
    "id": "de-w03-a8-v8",
-   "term": "lieben",
-   "translation": "amar",
-   "example": "Wir lieben Kaffee.",
-   "exampleTranslation": "Nós adoramos café."
+   "term": "Schuld",
+   "translation": "culpa",
+   "example": "Es ist nicht meine Schuld!",
+   "exampleTranslation": "Não é minha culpa!"
   },
   {
    "id": "de-w03-a8-v9",
-   "term": "geworden",
-   "translation": "tornado",
-   "example": "Mary und ich sind gute Freunde geworden.",
-   "exampleTranslation": "Maria e eu nos tornamos bons amigos."
+   "term": "das Spiel",
+   "translation": "jogo",
+   "example": "Das Spiel ist sehr gut.",
+   "exampleTranslation": "O jogo é muito bom."
   },
   {
-   "id": "de-w03-a8-v10",
-   "term": "alleine",
-   "translation": "sozinho",
-   "example": "Ich bin nicht gerne alleine.",
-   "exampleTranslation": "Não gosto de ficar só."
+   "id": "de-w03-a8-x1",
+   "term": "ihr",
+   "translation": "a ela, vocês",
+   "example": "Ihr Bruder ist schüchtern.",
+   "exampleTranslation": "O irmão dela é tímido."
   }
  ],
  "sources": [
+  "1997785",
+  "1812879",
+  "1935274",
+  "641110",
   "445923",
-  "646879",
-  "8887892",
-  "831",
-  "621821",
-  "368612",
-  "1367837",
-  "4943117",
-  "351712",
-  "826417"
+  "1577922",
+  "2108745",
+  "464"
  ]
 }

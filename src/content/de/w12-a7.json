@@ -9,16 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "paar",
-     "translation": "(ein paar) alguns"
-    },
-    {
      "term": "Welche",
      "translation": "qual, quais"
     },
     {
-     "term": "Tage",
-     "translation": "dias"
+     "term": "überall",
+     "translation": "em todo lugar"
+    },
+    {
+     "term": "Versuche",
+     "translation": "(eu) tento"
+    },
+    {
+     "term": "Ball",
+     "translation": "bola"
     }
    ]
   },
@@ -29,16 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "paar",
-     "translation": "(ein paar) alguns"
-    },
-    {
      "term": "Welche",
      "translation": "qual, quais"
     },
     {
-     "term": "Tage",
-     "translation": "dias"
+     "term": "überall",
+     "translation": "em todo lugar"
+    },
+    {
+     "term": "Versuche",
+     "translation": "(eu) tento"
+    },
+    {
+     "term": "Ball",
+     "translation": "bola"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "allen",
-     "translation": "todos (depois de mit, von)"
+     "term": "vielen",
+     "translation": "muitos (depois de von, mit)"
     },
     {
-     "term": "alten",
-     "translation": "velhos"
+     "term": "Seele",
+     "translation": "alma"
     },
     {
-     "term": "Ball",
-     "translation": "bola"
+     "term": "Farbe",
+     "translation": "cor"
     },
     {
-     "term": "Lächeln",
-     "translation": "sorrir"
+     "term": "der Kuss",
+     "translation": "beijo"
+    },
+    {
+     "term": "Geschenke",
+     "translation": "presentes"
     }
    ]
   },
@@ -71,174 +83,251 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "allen",
-     "translation": "todos (depois de mit, von)"
+     "term": "vielen",
+     "translation": "muitos (depois de von, mit)"
     },
     {
-     "term": "alten",
-     "translation": "velhos"
+     "term": "Seele",
+     "translation": "alma"
     },
     {
-     "term": "Ball",
-     "translation": "bola"
+     "term": "Farbe",
+     "translation": "cor"
     },
     {
-     "term": "Lächeln",
-     "translation": "sorrir"
+     "term": "der Kuss",
+     "translation": "beijo"
+    },
+    {
+     "term": "Geschenke",
+     "translation": "presentes"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w12-a7-s1",
-   "explanation": "paar = (ein paar) alguns",
-   "example": {
-    "text": "Ich arbeite hier jetzt seit ein paar Jahren.",
-    "translation": "Eu tenho trabalhado aqui faz alguns anos."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich arbeite hier jetzt seit ein paar Jahren.",
-   "rate": 0.95,
-   "options": [
-    "Qual o tamanho desses sapatos?",
-    "Fiquem alguns dias conosco!",
-    "Eu tenho trabalhado aqui faz alguns anos."
-   ],
-   "answer": 2,
-   "why": [
-    "“Qual o tamanho desses sapatos?” se diz “Welche Größe haben diese Schuhe?”.",
-    "“Fiquem alguns dias conosco!” se diz “Bleibt ein paar Tage bei uns!”.",
-    ""
-   ]
-  },
-  {
-   "id": "de-w12-a7-s2",
    "explanation": "Welche = qual, quais",
    "example": {
     "text": "Welche Größe haben diese Schuhe?",
     "translation": "Qual o tamanho desses sapatos?"
    },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Welche Größe haben diese Schuhe?",
+   "rate": 0.95,
+   "options": [
+    "Há neve em todo lugar.",
+    "Tente não chorar.",
+    "Qual o tamanho desses sapatos?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Há neve em todo lugar.” se diz “Überall liegt Schnee.”.",
+    "“Tente não chorar.” se diz “Versuche, nicht zu weinen.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w12-a7-s2",
+   "explanation": "überall = em todo lugar",
+   "example": {
+    "text": "Überall liegt Schnee.",
+    "translation": "Há neve em todo lugar."
+   },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Qual o tamanho desses sapatos?”",
+   "prompt": "Monte: “Há neve em todo lugar.”",
    "tokens": [
-    "Welche",
-    "Größe",
-    "haben",
-    "diese",
-    "Schuhe"
+    "Überall",
+    "liegt",
+    "Schnee"
    ],
-   "answer": "Welche Größe haben diese Schuhe"
+   "answer": "Überall liegt Schnee"
   },
   {
    "id": "de-w12-a7-s3",
-   "explanation": "Tage = dias",
+   "explanation": "Versuche = (eu) tento",
    "example": {
-    "text": "Bleibt ein paar Tage bei uns!",
-    "translation": "Fiquem alguns dias conosco!"
+    "text": "Versuche, nicht zu weinen.",
+    "translation": "Tente não chorar."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Bleibt ein paar ___ bei uns! (Fiquem alguns dias conosco!)",
+   "prompt": "___, nicht zu weinen. (Tente não chorar.)",
    "answers": [
-    "Tage"
+    "Versuche"
    ]
   },
   {
    "id": "de-w12-a7-s4",
-   "explanation": "allen = todos (depois de mit, von)",
-   "example": {
-    "text": "Sie gefällt uns allen.",
-    "translation": "Todos nós gostamos dela."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Sie gefällt uns allen.",
-   "rate": 0.95,
-   "options": [
-    "Todos nós gostamos dela.",
-    "Será que ela ainda pensa neste velho amigo?",
-    "Dê-me a bola!"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Será que ela ainda pensa neste velho amigo?” se diz “Denkt sie noch an ihren alten Freund?”.",
-    "“Dê-me a bola!” se diz “Gib mir den Ball!”."
-   ]
-  },
-  {
-   "id": "de-w12-a7-s5",
-   "explanation": "alten = velhos",
-   "example": {
-    "text": "Denkt sie noch an ihren alten Freund?",
-    "translation": "Será que ela ainda pensa neste velho amigo?"
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Será que ela ainda pensa neste velho amigo?”",
-   "tokens": [
-    "Denkt",
-    "sie",
-    "noch",
-    "an",
-    "ihren",
-    "alten",
-    "Freund"
-   ],
-   "answer": "Denkt sie noch an ihren alten Freund"
-  },
-  {
-   "id": "de-w12-a7-s6",
    "explanation": "Ball = bola",
    "example": {
     "text": "Gib mir den Ball!",
     "translation": "Dê-me a bola!"
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Gib mir den ___! (Dê-me a bola!)",
-   "answers": [
-    "Ball"
-   ]
-  },
-  {
-   "id": "de-w12-a7-s7",
-   "explanation": "Lächeln = sorrir",
-   "example": {
-    "text": "Mir gefällt dein Lächeln.",
-    "translation": "Eu gosto do seu sorriso."
-   },
    "type": "listen",
    "skill": "listening",
-   "text": "Mir gefällt dein Lächeln.",
+   "text": "Gib mir den Ball!",
    "rate": 0.95,
    "options": [
-    "Eu gosto do seu sorriso.",
-    "Eu tenho trabalhado aqui faz alguns anos.",
-    "Qual o tamanho desses sapatos?"
+    "Dê-me a bola!",
+    "Eu os conheço há vários anos.",
+    "Cantar abre a porta para a alma."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eu tenho trabalhado aqui faz alguns anos.” se diz “Ich arbeite hier jetzt seit ein paar Jahren.”.",
-    "“Qual o tamanho desses sapatos?” se diz “Welche Größe haben diese Schuhe?”."
+    "“Eu os conheço há vários anos.” se diz “Ich kenne sie seit vielen Jahren.”.",
+    "“Cantar abre a porta para a alma.” se diz “Singen öffnet das Tor zur Seele.”."
+   ]
+  },
+  {
+   "id": "de-w12-a7-s5",
+   "explanation": "vielen = muitos (depois de von, mit)",
+   "example": {
+    "text": "Ich kenne sie seit vielen Jahren.",
+    "translation": "Eu os conheço há vários anos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu os conheço há vários anos.”",
+   "tokens": [
+    "Ich",
+    "kenne",
+    "sie",
+    "seit",
+    "vielen",
+    "Jahren"
+   ],
+   "answer": "Ich kenne sie seit vielen Jahren"
+  },
+  {
+   "id": "de-w12-a7-s6",
+   "explanation": "Seele = alma",
+   "example": {
+    "text": "Singen öffnet das Tor zur Seele.",
+    "translation": "Cantar abre a porta para a alma."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Singen öffnet das Tor zur ___. (Cantar abre a porta para a alma.)",
+   "answers": [
+    "Seele"
+   ]
+  },
+  {
+   "id": "de-w12-a7-s7",
+   "explanation": "Farbe = cor",
+   "example": {
+    "text": "Welche Farbe hat das Blut?",
+    "translation": "Qual é a cor do sangue?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Welche Farbe hat das Blut?",
+   "rate": 0.95,
+   "options": [
+    "Qual é a cor do sangue?",
+    "Me dê um beijo!",
+    "E se eles não gostarem do meu presente?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Me dê um beijo!” se diz “Gib mir einen Kuss!”.",
+    "“E se eles não gostarem do meu presente?” se diz “Und wenn ihnen meine Geschenke nicht gefallen?”."
+   ]
+  },
+  {
+   "id": "de-w12-a7-s8",
+   "explanation": "Kuss = beijo",
+   "example": {
+    "text": "Gib mir einen Kuss!",
+    "translation": "Me dê um beijo!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Me dê um beijo!”",
+   "tokens": [
+    "Gib",
+    "mir",
+    "einen",
+    "Kuss"
+   ],
+   "answer": "Gib mir einen Kuss"
+  },
+  {
+   "id": "de-w12-a7-s9",
+   "explanation": "Geschenke = presentes",
+   "example": {
+    "text": "Und wenn ihnen meine Geschenke nicht gefallen?",
+    "translation": "E se eles não gostarem do meu presente?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Und wenn ihnen meine ___ nicht gefallen? (E se eles não gostarem do meu presente?)",
+   "answers": [
+    "Geschenke"
    ]
   },
   {
    "id": "de-w12-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich arbeite hier jetzt seit ein paar Jahren.",
+   "text": "Welche Größe haben diese Schuhe?",
    "answers": [
-    "Ich arbeite hier jetzt seit ein paar Jahren."
+    "Welche Größe haben diese Schuhe?"
    ],
-   "explanation": "Eu tenho trabalhado aqui faz alguns anos.",
+   "explanation": "Qual o tamanho desses sapatos?",
    "lang": "de",
    "example": {
-    "text": "Ich arbeite hier jetzt seit ein paar Jahren.",
-    "translation": "Eu tenho trabalhado aqui faz alguns anos."
+    "text": "Welche Größe haben diese Schuhe?",
+    "translation": "Qual o tamanho desses sapatos?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Seit zehn Jahren",
+   "sentences": [
+    {
+     "text": "Ich wohne seit zehn Jahren in dieser Stadt.",
+     "translation": "Moro há dez anos nesta cidade."
+    },
+    {
+     "text": "Ich fahre jeden Tag mit dem Zug zur Arbeit.",
+     "translation": "Vou de trem para o trabalho todo dia."
+    },
+    {
+     "text": "Bei der Arbeit gefällt es mir sehr.",
+     "translation": "Gosto muito do trabalho."
+    },
+    {
+     "text": "Am Abend gehe ich zu meinen Eltern.",
+     "translation": "À noite vou à casa dos meus pais."
+    }
+   ]
+  },
+  {
+   "id": "de-w12-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como a pessoa vai ao trabalho?",
+   "options": [
+    "De ônibus",
+    "A pé",
+    "De trem"
+   ],
+   "answer": 2,
+   "explanation": "De trem.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Ich fahre jeden Tag mit dem Zug zur Arbeit.",
+    "translation": "Vou de trem para o trabalho todo dia."
    }
   }
  ],
@@ -247,7 +336,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich arbeite hier jetzt seit ein paar Jahren.\nWelche Größe haben diese Schuhe?\nBleibt ein paar Tage bei uns!",
+  "model": "Welche Größe haben diese Schuhe?\nÜberall liegt Schnee.\nVersuche, nicht zu weinen.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -257,61 +346,75 @@
  "vocabulary": [
   {
    "id": "de-w12-a7-v1",
-   "term": "paar",
-   "translation": "(ein paar) alguns",
-   "example": "Ich arbeite hier jetzt seit ein paar Jahren.",
-   "exampleTranslation": "Eu tenho trabalhado aqui faz alguns anos."
-  },
-  {
-   "id": "de-w12-a7-v2",
    "term": "Welche",
    "translation": "qual, quais",
    "example": "Welche Größe haben diese Schuhe?",
    "exampleTranslation": "Qual o tamanho desses sapatos?"
   },
   {
+   "id": "de-w12-a7-v2",
+   "term": "überall",
+   "translation": "em todo lugar",
+   "example": "Überall liegt Schnee.",
+   "exampleTranslation": "Há neve em todo lugar."
+  },
+  {
    "id": "de-w12-a7-v3",
-   "term": "Tage",
-   "translation": "dias",
-   "example": "Bleibt ein paar Tage bei uns!",
-   "exampleTranslation": "Fiquem alguns dias conosco!"
+   "term": "Versuche",
+   "translation": "(eu) tento",
+   "example": "Versuche, nicht zu weinen.",
+   "exampleTranslation": "Tente não chorar."
   },
   {
    "id": "de-w12-a7-v4",
-   "term": "allen",
-   "translation": "todos (depois de mit, von)",
-   "example": "Sie gefällt uns allen.",
-   "exampleTranslation": "Todos nós gostamos dela."
-  },
-  {
-   "id": "de-w12-a7-v5",
-   "term": "alten",
-   "translation": "velhos",
-   "example": "Denkt sie noch an ihren alten Freund?",
-   "exampleTranslation": "Será que ela ainda pensa neste velho amigo?"
-  },
-  {
-   "id": "de-w12-a7-v6",
    "term": "Ball",
    "translation": "bola",
    "example": "Gib mir den Ball!",
    "exampleTranslation": "Dê-me a bola!"
   },
   {
+   "id": "de-w12-a7-v5",
+   "term": "vielen",
+   "translation": "muitos (depois de von, mit)",
+   "example": "Ich kenne sie seit vielen Jahren.",
+   "exampleTranslation": "Eu os conheço há vários anos."
+  },
+  {
+   "id": "de-w12-a7-v6",
+   "term": "Seele",
+   "translation": "alma",
+   "example": "Singen öffnet das Tor zur Seele.",
+   "exampleTranslation": "Cantar abre a porta para a alma."
+  },
+  {
    "id": "de-w12-a7-v7",
-   "term": "Lächeln",
-   "translation": "sorrir",
-   "example": "Mir gefällt dein Lächeln.",
-   "exampleTranslation": "Eu gosto do seu sorriso."
+   "term": "Farbe",
+   "translation": "cor",
+   "example": "Welche Farbe hat das Blut?",
+   "exampleTranslation": "Qual é a cor do sangue?"
+  },
+  {
+   "id": "de-w12-a7-v8",
+   "term": "der Kuss",
+   "translation": "beijo",
+   "example": "Gib mir einen Kuss!",
+   "exampleTranslation": "Me dê um beijo!"
+  },
+  {
+   "id": "de-w12-a7-v9",
+   "term": "Geschenke",
+   "translation": "presentes",
+   "example": "Und wenn ihnen meine Geschenke nicht gefallen?",
+   "exampleTranslation": "E se eles não gostarem do meu presente?"
   }
  ],
  "sources": [
-  "2711024",
   "5812253",
-  "4085878",
-  "924907",
-  "12902261",
+  "884804",
   "1636939",
-  "1918414"
+  "10824347",
+  "4298216",
+  "11937401",
+  "7412599"
  ]
 }

@@ -2,31 +2,27 @@
  "id": "de-w04-a10",
  "weekId": "de-w04",
  "language": "de",
- "title": "Mais palavras, frases reais 4",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "Eis",
-     "translation": "gelo, sorvete"
+     "term": "ändern",
+     "translation": "mudar"
     },
     {
-     "term": "Wochenende",
-     "translation": "fim de semana"
+     "term": "vorsichtig",
+     "translation": "cuidadoso"
     },
     {
-     "term": "Ring",
-     "translation": "anel"
+     "term": "Hörst",
+     "translation": "(você) ouve"
     },
     {
-     "term": "Lied",
-     "translation": "canção"
-    },
-    {
-     "term": "fantastisch",
-     "translation": "fantástico"
+     "term": "bezahlt",
+     "translation": "pago"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Eis",
-     "translation": "gelo, sorvete"
+     "term": "ändern",
+     "translation": "mudar"
     },
     {
-     "term": "Wochenende",
-     "translation": "fim de semana"
+     "term": "vorsichtig",
+     "translation": "cuidadoso"
     },
     {
-     "term": "Ring",
-     "translation": "anel"
+     "term": "Hörst",
+     "translation": "(você) ouve"
     },
     {
-     "term": "Lied",
-     "translation": "canção"
-    },
-    {
-     "term": "fantastisch",
-     "translation": "fantástico"
+     "term": "bezahlt",
+     "translation": "pago"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "Träume",
-     "translation": "sonhos"
+     "term": "Bild",
+     "translation": "imagem, quadro"
     },
     {
-     "term": "Blumen",
-     "translation": "flores"
+     "term": "tanzen",
+     "translation": "dançar"
     },
     {
-     "term": "spreche",
-     "translation": "(eu) falo"
+     "term": "Witz",
+     "translation": "piada"
     },
     {
-     "term": "würden",
-     "translation": "(nós, eles) fariam"
+     "term": "Überraschung",
+     "translation": "surpresa"
     },
     {
-     "term": "Baby",
-     "translation": "bebê"
+     "term": "Gold",
+     "translation": "ouro"
     }
    ]
   },
@@ -91,230 +83,253 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Träume",
-     "translation": "sonhos"
+     "term": "Bild",
+     "translation": "imagem, quadro"
     },
     {
-     "term": "Blumen",
-     "translation": "flores"
+     "term": "tanzen",
+     "translation": "dançar"
     },
     {
-     "term": "spreche",
-     "translation": "(eu) falo"
+     "term": "Witz",
+     "translation": "piada"
     },
     {
-     "term": "würden",
-     "translation": "(nós, eles) fariam"
+     "term": "Überraschung",
+     "translation": "surpresa"
     },
     {
-     "term": "Baby",
-     "translation": "bebê"
+     "term": "Gold",
+     "translation": "ouro"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w04-a10-s1",
-   "explanation": "Eis = gelo, sorvete",
+   "explanation": "ändern = mudar",
    "example": {
-    "text": "Ich esse kein Eis.",
-    "translation": "Eu não tomo sorvete."
+    "text": "Du musst dein Leben ändern.",
+    "translation": "Você precisa mudar sua vida."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich esse kein Eis.",
+   "text": "Du musst dein Leben ändern.",
    "rate": 0.8,
    "options": [
-    "Eu não trabalho aos fins de semana.",
-    "Eu não tomo sorvete.",
-    "Tenho um anel."
+    "Você deve ser cuidadoso.",
+    "Você precisa mudar sua vida.",
+    "Você ouve o que eu digo?"
    ],
    "answer": 1,
    "why": [
-    "“Eu não trabalho aos fins de semana.” se diz “Am Wochenende arbeite ich nicht.”.",
+    "“Você deve ser cuidadoso.” se diz “Du musst vorsichtig sein.”.",
     "",
-    "“Tenho um anel.” se diz “Ich habe einen Ring.”."
+    "“Você ouve o que eu digo?” se diz “Hörst du, was ich sage?”."
    ]
   },
   {
    "id": "de-w04-a10-s2",
-   "explanation": "Wochenende = fim de semana",
+   "explanation": "vorsichtig = cuidadoso",
    "example": {
-    "text": "Am Wochenende arbeite ich nicht.",
-    "translation": "Eu não trabalho aos fins de semana."
+    "text": "Du musst vorsichtig sein.",
+    "translation": "Você deve ser cuidadoso."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu não trabalho aos fins de semana.”",
+   "prompt": "Monte: “Você deve ser cuidadoso.”",
    "tokens": [
-    "Am",
-    "Wochenende",
-    "arbeite",
-    "ich",
-    "nicht"
+    "Du",
+    "musst",
+    "vorsichtig",
+    "sein"
    ],
-   "answer": "Am Wochenende arbeite ich nicht"
+   "answer": "Du musst vorsichtig sein"
   },
   {
    "id": "de-w04-a10-s3",
-   "explanation": "Ring = anel",
+   "explanation": "Hörst = (você) ouve",
    "example": {
-    "text": "Ich habe einen Ring.",
-    "translation": "Tenho um anel."
+    "text": "Hörst du, was ich sage?",
+    "translation": "Você ouve o que eu digo?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich habe einen ___. (Tenho um anel.)",
+   "prompt": "___ du, was ich sage? (Você ouve o que eu digo?)",
    "answers": [
-    "Ring"
+    "Hörst"
    ]
   },
   {
    "id": "de-w04-a10-s4",
-   "explanation": "Lied = canção",
+   "explanation": "bezahlt = pago",
    "example": {
-    "text": "Ich bin glücklich! Sie hat mein Lied gehört.",
-    "translation": "Estou feliz! Ela escutou minha canção."
+    "text": "Was hast du dafür bezahlt?",
+    "translation": "Quanto você pagou por isto?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich bin glücklich! Sie hat mein Lied gehört.",
+   "text": "Was hast du dafür bezahlt?",
    "rate": 0.8,
    "options": [
-    "Você parece fantástico.",
-    "Estou feliz! Ela escutou minha canção.",
-    "Viva seus sonhos!"
+    "Qual é você na foto?",
+    "Quanto você pagou por isto?",
+    "Não sei dançar bem."
    ],
    "answer": 1,
    "why": [
-    "“Você parece fantástico.” se diz “Du siehst fantastisch aus.”.",
+    "“Qual é você na foto?” se diz “Welcher bist du auf dem Bild?”.",
     "",
-    "“Viva seus sonhos!” se diz “Lebe deine Träume!”."
+    "“Não sei dançar bem.” se diz “Ich kann nicht gut tanzen.”."
    ]
   },
   {
    "id": "de-w04-a10-s5",
-   "explanation": "fantastisch = fantástico",
+   "explanation": "Bild = imagem, quadro",
    "example": {
-    "text": "Du siehst fantastisch aus.",
-    "translation": "Você parece fantástico."
+    "text": "Welcher bist du auf dem Bild?",
+    "translation": "Qual é você na foto?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você parece fantástico.”",
+   "prompt": "Monte: “Qual é você na foto?”",
    "tokens": [
-    "Du",
-    "siehst",
-    "fantastisch",
-    "aus"
+    "Welcher",
+    "bist",
+    "du",
+    "auf",
+    "dem",
+    "Bild"
    ],
-   "answer": "Du siehst fantastisch aus"
+   "answer": "Welcher bist du auf dem Bild"
   },
   {
    "id": "de-w04-a10-s6",
-   "explanation": "Träume = sonhos",
+   "explanation": "tanzen = dançar",
    "example": {
-    "text": "Lebe deine Träume!",
-    "translation": "Viva seus sonhos!"
+    "text": "Ich kann nicht gut tanzen.",
+    "translation": "Não sei dançar bem."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Lebe deine ___! (Viva seus sonhos!)",
+   "prompt": "Ich kann nicht gut ___. (Não sei dançar bem.)",
    "answers": [
-    "Träume"
+    "tanzen"
    ]
   },
   {
    "id": "de-w04-a10-s7",
-   "explanation": "Blumen = flores",
+   "explanation": "Witz = piada",
    "example": {
-    "text": "Ich mag Blumen.",
-    "translation": "Eu gosto de flores."
+    "text": "Das ist kein Witz.",
+    "translation": "Isso não é brincadeira."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich mag Blumen.",
+   "text": "Das ist kein Witz.",
    "rate": 0.8,
    "options": [
-    "Eu não falo alemão.",
-    "Eu gosto de flores.",
-    "Que é que você modificaria?"
+    "Isso não é surpresa.",
+    "Isso não é brincadeira.",
+    "Não é ouro."
    ],
    "answer": 1,
    "why": [
-    "“Eu não falo alemão.” se diz “Ich spreche kein Deutsch.”.",
+    "“Isso não é surpresa.” se diz “Das ist keine Überraschung.”.",
     "",
-    "“Que é que você modificaria?” se diz “Was würden Sie ändern?”."
+    "“Não é ouro.” se diz “Es ist kein Gold.”."
    ]
   },
   {
    "id": "de-w04-a10-s8",
-   "explanation": "spreche = (eu) falo",
+   "explanation": "Überraschung = surpresa",
    "example": {
-    "text": "Ich spreche kein Deutsch.",
-    "translation": "Eu não falo alemão."
+    "text": "Das ist keine Überraschung.",
+    "translation": "Isso não é surpresa."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu não falo alemão.”",
+   "prompt": "Monte: “Isso não é surpresa.”",
    "tokens": [
-    "Ich",
-    "spreche",
-    "kein",
-    "Deutsch"
+    "Das",
+    "ist",
+    "keine",
+    "Überraschung"
    ],
-   "answer": "Ich spreche kein Deutsch"
+   "answer": "Das ist keine Überraschung"
   },
   {
    "id": "de-w04-a10-s9",
-   "explanation": "würden = (nós, eles) fariam",
+   "explanation": "Gold = ouro",
    "example": {
-    "text": "Was würden Sie ändern?",
-    "translation": "Que é que você modificaria?"
+    "text": "Es ist kein Gold.",
+    "translation": "Não é ouro."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Was ___ Sie ändern? (Que é que você modificaria?)",
+   "prompt": "Es ist kein ___. (Não é ouro.)",
    "answers": [
-    "würden"
-   ]
-  },
-  {
-   "id": "de-w04-a10-s10",
-   "explanation": "Baby = bebê",
-   "example": {
-    "text": "Ich bin kein Baby.",
-    "translation": "Eu não sou um bebê."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich bin kein Baby.",
-   "rate": 0.8,
-   "options": [
-    "Eu não sou um bebê.",
-    "Eu não tomo sorvete.",
-    "Eu não trabalho aos fins de semana."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu não tomo sorvete.” se diz “Ich esse kein Eis.”.",
-    "“Eu não trabalho aos fins de semana.” se diz “Am Wochenende arbeite ich nicht.”."
+    "Gold"
    ]
   },
   {
    "id": "de-w04-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich esse kein Eis.",
+   "text": "Du musst dein Leben ändern.",
    "answers": [
-    "Ich esse kein Eis."
+    "Du musst dein Leben ändern."
    ],
-   "explanation": "Eu não tomo sorvete.",
+   "explanation": "Você precisa mudar sua vida.",
    "lang": "de",
    "example": {
-    "text": "Ich esse kein Eis.",
-    "translation": "Eu não tomo sorvete."
+    "text": "Du musst dein Leben ändern.",
+    "translation": "Você precisa mudar sua vida."
+   }
+  },
+  {
+   "id": "de-w04-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Wann stehst du auf?",
+    "translation": "Quando você se levanta?"
+   },
+   "options": [
+    {
+     "text": "Ich stehe um sechs auf.",
+     "translation": "Eu me levanto às seis.",
+     "ok": true,
+     "reply": {
+      "text": "Ich auch!",
+      "translation": "Eu também!"
+     }
+    },
+    {
+     "text": "Am Sonntag um elf.",
+     "translation": "No domingo, às onze.",
+     "ok": true,
+     "reply": {
+      "text": "Um elf? Du hast Glück!",
+      "translation": "Às onze? Que sorte!"
+     }
+    },
+    {
+     "text": "Ich schlafe um elf.",
+     "translation": "Eu durmo às onze.",
+     "ok": false,
+     "reply": {
+      "text": "Und wann stehst du auf?",
+      "translation": "E quando você se levanta?"
+     },
+     "why": "Ela perguntou a hora de se levantar (aufstehen), não de dormir."
+    }
+   ],
+   "example": {
+    "text": "Ich stehe um sechs auf.",
+    "translation": "Eu me levanto às seis."
    }
   }
  ],
@@ -323,7 +338,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich esse kein Eis.\nAm Wochenende arbeite ich nicht.\nIch habe einen Ring.",
+  "model": "Du musst dein Leben ändern.\nDu musst vorsichtig sein.\nHörst du, was ich sage?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -333,85 +348,76 @@
  "vocabulary": [
   {
    "id": "de-w04-a10-v1",
-   "term": "Eis",
-   "translation": "gelo, sorvete",
-   "example": "Ich esse kein Eis.",
-   "exampleTranslation": "Eu não tomo sorvete."
+   "term": "ändern",
+   "translation": "mudar",
+   "example": "Du musst dein Leben ändern.",
+   "exampleTranslation": "Você precisa mudar sua vida."
   },
   {
    "id": "de-w04-a10-v2",
-   "term": "Wochenende",
-   "translation": "fim de semana",
-   "example": "Am Wochenende arbeite ich nicht.",
-   "exampleTranslation": "Eu não trabalho aos fins de semana."
+   "term": "vorsichtig",
+   "translation": "cuidadoso",
+   "example": "Du musst vorsichtig sein.",
+   "exampleTranslation": "Você deve ser cuidadoso."
   },
   {
    "id": "de-w04-a10-v3",
-   "term": "Ring",
-   "translation": "anel",
-   "example": "Ich habe einen Ring.",
-   "exampleTranslation": "Tenho um anel."
+   "term": "Hörst",
+   "translation": "(você) ouve",
+   "example": "Hörst du, was ich sage?",
+   "exampleTranslation": "Você ouve o que eu digo?"
   },
   {
    "id": "de-w04-a10-v4",
-   "term": "Lied",
-   "translation": "canção",
-   "example": "Ich bin glücklich! Sie hat mein Lied gehört.",
-   "exampleTranslation": "Estou feliz! Ela escutou minha canção."
+   "term": "bezahlt",
+   "translation": "pago",
+   "example": "Was hast du dafür bezahlt?",
+   "exampleTranslation": "Quanto você pagou por isto?"
   },
   {
    "id": "de-w04-a10-v5",
-   "term": "fantastisch",
-   "translation": "fantástico",
-   "example": "Du siehst fantastisch aus.",
-   "exampleTranslation": "Você parece fantástico."
+   "term": "Bild",
+   "translation": "imagem, quadro",
+   "example": "Welcher bist du auf dem Bild?",
+   "exampleTranslation": "Qual é você na foto?"
   },
   {
    "id": "de-w04-a10-v6",
-   "term": "Träume",
-   "translation": "sonhos",
-   "example": "Lebe deine Träume!",
-   "exampleTranslation": "Viva seus sonhos!"
+   "term": "tanzen",
+   "translation": "dançar",
+   "example": "Ich kann nicht gut tanzen.",
+   "exampleTranslation": "Não sei dançar bem."
   },
   {
    "id": "de-w04-a10-v7",
-   "term": "Blumen",
-   "translation": "flores",
-   "example": "Ich mag Blumen.",
-   "exampleTranslation": "Eu gosto de flores."
+   "term": "Witz",
+   "translation": "piada",
+   "example": "Das ist kein Witz.",
+   "exampleTranslation": "Isso não é brincadeira."
   },
   {
    "id": "de-w04-a10-v8",
-   "term": "spreche",
-   "translation": "(eu) falo",
-   "example": "Ich spreche kein Deutsch.",
-   "exampleTranslation": "Eu não falo alemão."
+   "term": "Überraschung",
+   "translation": "surpresa",
+   "example": "Das ist keine Überraschung.",
+   "exampleTranslation": "Isso não é surpresa."
   },
   {
    "id": "de-w04-a10-v9",
-   "term": "würden",
-   "translation": "(nós, eles) fariam",
-   "example": "Was würden Sie ändern?",
-   "exampleTranslation": "Que é que você modificaria?"
-  },
-  {
-   "id": "de-w04-a10-v10",
-   "term": "Baby",
-   "translation": "bebê",
-   "example": "Ich bin kein Baby.",
-   "exampleTranslation": "Eu não sou um bebê."
+   "term": "Gold",
+   "translation": "ouro",
+   "example": "Es ist kein Gold.",
+   "exampleTranslation": "Não é ouro."
   }
  ],
  "sources": [
-  "13602933",
-  "9432302",
-  "6569739",
-  "13028497",
-  "2233010",
-  "677987",
-  "13810919",
-  "863567",
-  "3059527",
-  "5256659"
+  "4724148",
+  "1791478",
+  "2515633",
+  "2915014",
+  "9680764",
+  "381650",
+  "2941135",
+  "6645048"
  ]
 }

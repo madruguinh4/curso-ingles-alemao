@@ -2,31 +2,27 @@
  "id": "en-w13-a10",
  "weekId": "en-w13",
  "language": "en",
- "title": "Mais palavras, frases reais 4",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "nervous",
-     "translation": "nervoso"
+     "term": "customs",
+     "translation": "alfândega"
     },
     {
-     "term": "sweater",
-     "translation": "suéter"
+     "term": "VISA",
+     "translation": "visto"
     },
     {
-     "term": "spoon",
-     "translation": "colher"
+     "term": "tourist",
+     "translation": "turista"
     },
     {
-     "term": "stranger",
-     "translation": "desconhecido"
-    },
-    {
-     "term": "chess",
-     "translation": "xadrez"
+     "term": "guide",
+     "translation": "guia"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "nervous",
-     "translation": "nervoso"
+     "term": "customs",
+     "translation": "alfândega"
     },
     {
-     "term": "sweater",
-     "translation": "suéter"
+     "term": "VISA",
+     "translation": "visto"
     },
     {
-     "term": "spoon",
-     "translation": "colher"
+     "term": "tourist",
+     "translation": "turista"
     },
     {
-     "term": "stranger",
-     "translation": "desconhecido"
-    },
-    {
-     "term": "chess",
-     "translation": "xadrez"
+     "term": "guide",
+     "translation": "guia"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "silence",
-     "translation": "silêncio"
+     "term": "tent",
+     "translation": "barraca"
     },
     {
-     "term": "comfortable",
-     "translation": "confortável"
+     "term": "camping",
+     "translation": "acampamento"
     },
     {
-     "term": "prefer",
-     "translation": "preferir"
+     "term": "souvenir",
+     "translation": "lembrancinha"
     },
     {
-     "term": "success",
-     "translation": "sucesso"
+     "term": "castle",
+     "translation": "castelo"
     },
     {
-     "term": "single",
-     "translation": "solteiro, único"
+     "term": "square",
+     "translation": "praça"
     }
    ]
   },
@@ -91,232 +83,254 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "silence",
-     "translation": "silêncio"
+     "term": "tent",
+     "translation": "barraca"
     },
     {
-     "term": "comfortable",
-     "translation": "confortável"
+     "term": "camping",
+     "translation": "acampamento"
     },
     {
-     "term": "prefer",
-     "translation": "preferir"
+     "term": "souvenir",
+     "translation": "lembrancinha"
     },
     {
-     "term": "success",
-     "translation": "sucesso"
+     "term": "castle",
+     "translation": "castelo"
     },
     {
-     "term": "single",
-     "translation": "solteiro, único"
+     "term": "square",
+     "translation": "praça"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w13-a10-s1",
-   "explanation": "nervous = nervoso",
+   "explanation": "customs = alfândega",
    "example": {
-    "text": "I'm not nervous at all.",
-    "translation": "Eu não estou nervoso de forma alguma."
+    "text": "Tom works at customs.",
+    "translation": "Tom trabalha na alfândega."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I'm not nervous at all.",
+   "text": "Tom works at customs.",
    "rate": 0.95,
    "options": [
-    "Eu não gosto deste suéter.",
-    "Pode nos trazer uma colher?",
-    "Eu não estou nervoso de forma alguma."
+    "Eu uso meu cartão VISA.",
+    "Eu tenho um visto de turista.",
+    "Tom trabalha na alfândega."
    ],
    "answer": 2,
    "why": [
-    "“Eu não gosto deste suéter.” se diz “I don't like this sweater.”.",
-    "“Pode nos trazer uma colher?” se diz “Could we have a spoon?”.",
+    "“Eu uso meu cartão VISA.” se diz “I use my VISA card.”.",
+    "“Eu tenho um visto de turista.” se diz “I have a tourist visa.”.",
     ""
    ]
   },
   {
    "id": "en-w13-a10-s2",
-   "explanation": "sweater = suéter",
+   "explanation": "VISA = visto",
    "example": {
-    "text": "I don't like this sweater.",
-    "translation": "Eu não gosto deste suéter."
+    "text": "I use my VISA card.",
+    "translation": "Eu uso meu cartão VISA."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu não gosto deste suéter.”",
+   "prompt": "Monte: “Eu uso meu cartão VISA.”",
    "tokens": [
     "I",
-    "don't",
-    "like",
-    "this",
-    "sweater"
+    "use",
+    "my",
+    "VISA",
+    "card"
    ],
-   "answer": "I don't like this sweater"
+   "answer": "I use my VISA card"
   },
   {
    "id": "en-w13-a10-s3",
-   "explanation": "spoon = colher",
+   "explanation": "tourist = turista",
    "example": {
-    "text": "Could we have a spoon?",
-    "translation": "Pode nos trazer uma colher?"
+    "text": "I have a tourist visa.",
+    "translation": "Eu tenho um visto de turista."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Could we have a ___? (Pode nos trazer uma colher?)",
+   "prompt": "I have a ___ visa. (Eu tenho um visto de turista.)",
    "answers": [
-    "spoon"
+    "tourist"
    ]
   },
   {
    "id": "en-w13-a10-s4",
-   "explanation": "stranger = desconhecido",
+   "explanation": "guide = guia",
    "example": {
-    "text": "I am a stranger here.",
-    "translation": "Eu sou um estranho aqui."
+    "text": "I am a guide.",
+    "translation": "Eu sou um guia."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I am a stranger here.",
+   "text": "I am a guide.",
    "rate": 0.95,
    "options": [
-    "Joguemos xadrez uma outra vez.",
-    "Observavam-me em silêncio.",
-    "Eu sou um estranho aqui."
+    "Mary não está em sua tenda.",
+    "Eu vou acampar.",
+    "Eu sou um guia."
    ],
    "answer": 2,
    "why": [
-    "“Joguemos xadrez uma outra vez.” se diz “Let's play chess another time.”.",
-    "“Observavam-me em silêncio.” se diz “They watched me in silence.”.",
+    "“Mary não está em sua tenda.” se diz “Mary isn't in her tent.”.",
+    "“Eu vou acampar.” se diz “I'm going to go camping.”.",
     ""
    ]
   },
   {
    "id": "en-w13-a10-s5",
-   "explanation": "chess = xadrez",
+   "explanation": "tent = barraca",
    "example": {
-    "text": "Let's play chess another time.",
-    "translation": "Joguemos xadrez uma outra vez."
+    "text": "Mary isn't in her tent.",
+    "translation": "Mary não está em sua tenda."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Joguemos xadrez uma outra vez.”",
+   "prompt": "Monte: “Mary não está em sua tenda.”",
    "tokens": [
-    "Let's",
-    "play",
-    "chess",
-    "another",
-    "time"
+    "Mary",
+    "isn't",
+    "in",
+    "her",
+    "tent"
    ],
-   "answer": "Let's play chess another time"
+   "answer": "Mary isn't in her tent"
   },
   {
    "id": "en-w13-a10-s6",
-   "explanation": "silence = silêncio",
+   "explanation": "camping = acampamento",
    "example": {
-    "text": "They watched me in silence.",
-    "translation": "Observavam-me em silêncio."
+    "text": "I'm going to go camping.",
+    "translation": "Eu vou acampar."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "They watched me in ___. (Observavam-me em silêncio.)",
+   "prompt": "I'm going to go ___. (Eu vou acampar.)",
    "answers": [
-    "silence"
+    "camping"
    ]
   },
   {
    "id": "en-w13-a10-s7",
-   "explanation": "comfortable = confortável",
+   "explanation": "souvenir = lembrancinha",
    "example": {
-    "text": "This chair is very comfortable.",
-    "translation": "Essa cadeira é bem confortável."
+    "text": "I'll keep the menu as a souvenir.",
+    "translation": "Vou guardar o menu como souvenir."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This chair is very comfortable.",
+   "text": "I'll keep the menu as a souvenir.",
    "rate": 0.95,
    "options": [
-    "Essa cadeira é bem confortável.",
-    "Eu gosto mais de café do que de chá.",
-    "Não há esperança de sucesso."
+    "Vou guardar o menu como souvenir.",
+    "Meu lar é meu castelo.",
+    "Você está na praça?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eu gosto mais de café do que de chá.” se diz “I prefer coffee to tea.”.",
-    "“Não há esperança de sucesso.” se diz “There is no hope of success.”."
+    "“Meu lar é meu castelo.” se diz “My home is my castle.”.",
+    "“Você está na praça?” se diz “Are you in the square?”."
    ]
   },
   {
    "id": "en-w13-a10-s8",
-   "explanation": "prefer = preferir",
+   "explanation": "castle = castelo",
    "example": {
-    "text": "I prefer coffee to tea.",
-    "translation": "Eu gosto mais de café do que de chá."
+    "text": "My home is my castle.",
+    "translation": "Meu lar é meu castelo."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu gosto mais de café do que de chá.”",
+   "prompt": "Monte: “Meu lar é meu castelo.”",
    "tokens": [
-    "I",
-    "prefer",
-    "coffee",
-    "to",
-    "tea"
+    "My",
+    "home",
+    "is",
+    "my",
+    "castle"
    ],
-   "answer": "I prefer coffee to tea"
+   "answer": "My home is my castle"
   },
   {
    "id": "en-w13-a10-s9",
-   "explanation": "success = sucesso",
+   "explanation": "square = praça",
    "example": {
-    "text": "There is no hope of success.",
-    "translation": "Não há esperança de sucesso."
+    "text": "Are you in the square?",
+    "translation": "Você está na praça?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "There is no hope of ___. (Não há esperança de sucesso.)",
+   "prompt": "Are you in the ___? (Você está na praça?)",
    "answers": [
-    "success"
-   ]
-  },
-  {
-   "id": "en-w13-a10-s10",
-   "explanation": "single = solteiro, único",
-   "example": {
-    "text": "Is she single or married?",
-    "translation": "Ela é solteira ou casada?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Is she single or married?",
-   "rate": 0.95,
-   "options": [
-    "Ela é solteira ou casada?",
-    "Eu não estou nervoso de forma alguma.",
-    "Eu não gosto deste suéter."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu não estou nervoso de forma alguma.” se diz “I'm not nervous at all.”.",
-    "“Eu não gosto deste suéter.” se diz “I don't like this sweater.”."
+    "square"
    ]
   },
   {
    "id": "en-w13-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I'm not nervous at all.",
+   "text": "Tom works at customs.",
    "answers": [
-    "I'm not nervous at all."
+    "Tom works at customs."
    ],
-   "explanation": "Eu não estou nervoso de forma alguma.",
+   "explanation": "Tom trabalha na alfândega.",
    "lang": "en",
    "example": {
-    "text": "I'm not nervous at all.",
-    "translation": "Eu não estou nervoso de forma alguma."
+    "text": "Tom works at customs.",
+    "translation": "Tom trabalha na alfândega."
+   }
+  },
+  {
+   "id": "en-w13-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "I'm always tired. What should I do?",
+    "translation": "Estou sempre cansada. O que devo fazer?"
+   },
+   "options": [
+    {
+     "text": "You should rest more.",
+     "translation": "Você deveria descansar mais.",
+     "ok": true,
+     "reply": {
+      "text": "You're right.",
+      "translation": "Você tem razão."
+     }
+    },
+    {
+     "text": "Why don't you see a doctor?",
+     "translation": "Por que você não vai ao médico?",
+     "ok": true,
+     "reply": {
+      "text": "Maybe I will.",
+      "translation": "Talvez eu vá."
+     }
+    },
+    {
+     "text": "You should to sleep.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Sorry?",
+      "translation": "Como?"
+     },
+     "why": "Depois de should não vai to: You should sleep."
+    }
+   ],
+   "example": {
+    "text": "You should rest more.",
+    "translation": "Você deveria descansar mais."
    }
   }
  ],
@@ -325,7 +339,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I'm not nervous at all.\nI don't like this sweater.\nCould we have a spoon?",
+  "model": "Tom works at customs.\nI use my VISA card.\nI have a tourist visa.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +349,77 @@
  "vocabulary": [
   {
    "id": "en-w13-a10-v1",
-   "term": "nervous",
-   "translation": "nervoso",
-   "example": "I'm not nervous at all.",
-   "exampleTranslation": "Eu não estou nervoso de forma alguma."
+   "term": "customs",
+   "translation": "alfândega",
+   "example": "Tom works at customs.",
+   "exampleTranslation": "Tom trabalha na alfândega."
   },
   {
    "id": "en-w13-a10-v2",
-   "term": "sweater",
-   "translation": "suéter",
-   "example": "I don't like this sweater.",
-   "exampleTranslation": "Eu não gosto deste suéter."
+   "term": "VISA",
+   "translation": "visto",
+   "example": "I use my VISA card.",
+   "exampleTranslation": "Eu uso meu cartão VISA."
   },
   {
    "id": "en-w13-a10-v3",
-   "term": "spoon",
-   "translation": "colher",
-   "example": "Could we have a spoon?",
-   "exampleTranslation": "Pode nos trazer uma colher?"
+   "term": "tourist",
+   "translation": "turista",
+   "example": "I have a tourist visa.",
+   "exampleTranslation": "Eu tenho um visto de turista."
   },
   {
    "id": "en-w13-a10-v4",
-   "term": "stranger",
-   "translation": "desconhecido",
-   "example": "I am a stranger here.",
-   "exampleTranslation": "Eu sou um estranho aqui."
+   "term": "guide",
+   "translation": "guia",
+   "example": "I am a guide.",
+   "exampleTranslation": "Eu sou um guia."
   },
   {
    "id": "en-w13-a10-v5",
-   "term": "chess",
-   "translation": "xadrez",
-   "example": "Let's play chess another time.",
-   "exampleTranslation": "Joguemos xadrez uma outra vez."
+   "term": "tent",
+   "translation": "barraca",
+   "example": "Mary isn't in her tent.",
+   "exampleTranslation": "Mary não está em sua tenda."
   },
   {
    "id": "en-w13-a10-v6",
-   "term": "silence",
-   "translation": "silêncio",
-   "example": "They watched me in silence.",
-   "exampleTranslation": "Observavam-me em silêncio."
+   "term": "camping",
+   "translation": "acampamento",
+   "example": "I'm going to go camping.",
+   "exampleTranslation": "Eu vou acampar."
   },
   {
    "id": "en-w13-a10-v7",
-   "term": "comfortable",
-   "translation": "confortável",
-   "example": "This chair is very comfortable.",
-   "exampleTranslation": "Essa cadeira é bem confortável."
+   "term": "souvenir",
+   "translation": "lembrancinha",
+   "example": "I'll keep the menu as a souvenir.",
+   "exampleTranslation": "Vou guardar o menu como souvenir."
   },
   {
    "id": "en-w13-a10-v8",
-   "term": "prefer",
-   "translation": "preferir",
-   "example": "I prefer coffee to tea.",
-   "exampleTranslation": "Eu gosto mais de café do que de chá."
+   "term": "castle",
+   "translation": "castelo",
+   "example": "My home is my castle.",
+   "exampleTranslation": "Meu lar é meu castelo."
   },
   {
    "id": "en-w13-a10-v9",
-   "term": "success",
-   "translation": "sucesso",
-   "example": "There is no hope of success.",
-   "exampleTranslation": "Não há esperança de sucesso."
-  },
-  {
-   "id": "en-w13-a10-v10",
-   "term": "single",
-   "translation": "solteiro, único",
-   "example": "Is she single or married?",
-   "exampleTranslation": "Ela é solteira ou casada?"
+   "term": "square",
+   "translation": "praça",
+   "example": "Are you in the square?",
+   "exampleTranslation": "Você está na praça?"
   }
  ],
  "sources": [
-  "2546547",
-  "60946",
-  "51817",
-  "253493",
-  "32568",
-  "703305",
-  "61330",
-  "29020",
-  "271314",
-  "1343992"
+  "9357098",
+  "795977",
+  "256731",
+  "4153492",
+  "6429666",
+  "9091274",
+  "2895943",
+  "646594",
+  "2975108"
  ]
 }

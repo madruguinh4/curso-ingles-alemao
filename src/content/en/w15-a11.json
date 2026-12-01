@@ -1,0 +1,381 @@
+{
+ "id": "en-w15-a11",
+ "weekId": "en-w15",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "catch",
+     "translation": "pegar"
+    },
+    {
+     "term": "hang",
+     "translation": "pendurar"
+    },
+    {
+     "term": "tear",
+     "translation": "rasgar"
+    },
+    {
+     "term": "break",
+     "translation": "quebrar"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "catch",
+     "translation": "pegar"
+    },
+    {
+     "term": "hang",
+     "translation": "pendurar"
+    },
+    {
+     "term": "tear",
+     "translation": "rasgar"
+    },
+    {
+     "term": "break",
+     "translation": "quebrar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "dig",
+     "translation": "cavar"
+    },
+    {
+     "term": "bury",
+     "translation": "enterrar"
+    },
+    {
+     "term": "pick",
+     "translation": "colher"
+    },
+    {
+     "term": "seek",
+     "translation": "buscar"
+    },
+    {
+     "term": "slip",
+     "translation": "escorregar"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "dig",
+     "translation": "cavar"
+    },
+    {
+     "term": "bury",
+     "translation": "enterrar"
+    },
+    {
+     "term": "pick",
+     "translation": "colher"
+    },
+    {
+     "term": "seek",
+     "translation": "buscar"
+    },
+    {
+     "term": "slip",
+     "translation": "escorregar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w15-a11-s1",
+   "explanation": "catch = pegar",
+   "example": {
+    "text": "I rarely catch a cold.",
+    "translation": "Eu raramente pego um resfriado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I rarely catch a cold.",
+   "rate": 1.05,
+   "options": [
+    "Não desligue ainda, por favor.",
+    "Eu raramente pego um resfriado.",
+    "Eu vou destruir esta parede."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não desligue ainda, por favor.” se diz “Don't hang up yet, please.”.",
+    "",
+    "“Eu vou destruir esta parede.” se diz “I'm going to tear down this wall.”."
+   ]
+  },
+  {
+   "id": "en-w15-a11-s2",
+   "explanation": "hang = pendurar",
+   "example": {
+    "text": "Don't hang up yet, please.",
+    "translation": "Não desligue ainda, por favor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não desligue ainda, por favor.”",
+   "tokens": [
+    "Don't",
+    "hang",
+    "up",
+    "yet",
+    "please"
+   ],
+   "answer": "Don't hang up yet please"
+  },
+  {
+   "id": "en-w15-a11-s3",
+   "explanation": "tear = rasgar",
+   "example": {
+    "text": "I'm going to tear down this wall.",
+    "translation": "Eu vou destruir esta parede."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I'm going to ___ down this wall. (Eu vou destruir esta parede.)",
+   "answers": [
+    "tear"
+   ]
+  },
+  {
+   "id": "en-w15-a11-s4",
+   "explanation": "break = quebrar",
+   "example": {
+    "text": "Nobody can break his record.",
+    "translation": "Ninguém pode bater o seu recorde."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Nobody can break his record.",
+   "rate": 1.05,
+   "options": [
+    "Eles tiveram de escavar durante dias.",
+    "Não se pode enterrar a verdade.",
+    "Ninguém pode bater o seu recorde."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eles tiveram de escavar durante dias.” se diz “They had to dig for days.”.",
+    "“Não se pode enterrar a verdade.” se diz “You can't bury the truth.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w15-a11-s5",
+   "explanation": "dig = cavar",
+   "example": {
+    "text": "They had to dig for days.",
+    "translation": "Eles tiveram de escavar durante dias."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles tiveram de escavar durante dias.”",
+   "tokens": [
+    "They",
+    "had",
+    "to",
+    "dig",
+    "for",
+    "days"
+   ],
+   "answer": "They had to dig for days"
+  },
+  {
+   "id": "en-w15-a11-s6",
+   "explanation": "bury = enterrar",
+   "example": {
+    "text": "You can't bury the truth.",
+    "translation": "Não se pode enterrar a verdade."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You can't ___ the truth. (Não se pode enterrar a verdade.)",
+   "answers": [
+    "bury"
+   ]
+  },
+  {
+   "id": "en-w15-a11-s7",
+   "explanation": "pick = colher",
+   "example": {
+    "text": "Can you pick it up?",
+    "translation": "Você pode pegá-lo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Can you pick it up?",
+   "rate": 1.05,
+   "options": [
+    "Eu estou em busca da minha própria verdade.",
+    "Cuidado para não escorregar!",
+    "Você pode pegá-lo?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu estou em busca da minha própria verdade.” se diz “I seek my own truth.”.",
+    "“Cuidado para não escorregar!” se diz “Be careful not to slip!”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w15-a11-s8",
+   "explanation": "seek = buscar",
+   "example": {
+    "text": "I seek my own truth.",
+    "translation": "Eu estou em busca da minha própria verdade."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu estou em busca da minha própria verdade.”",
+   "tokens": [
+    "I",
+    "seek",
+    "my",
+    "own",
+    "truth"
+   ],
+   "answer": "I seek my own truth"
+  },
+  {
+   "id": "en-w15-a11-s9",
+   "explanation": "slip = escorregar",
+   "example": {
+    "text": "Be careful not to slip!",
+    "translation": "Cuidado para não escorregar!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Be careful not to ___! (Cuidado para não escorregar!)",
+   "answers": [
+    "slip"
+   ]
+  },
+  {
+   "id": "en-w15-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I rarely catch a cold.",
+   "answers": [
+    "I rarely catch a cold."
+   ],
+   "explanation": "Eu raramente pego um resfriado.",
+   "lang": "en",
+   "example": {
+    "text": "I rarely catch a cold.",
+    "translation": "Eu raramente pego um resfriado."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w15-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I rarely catch a cold.\nDon't hang up yet, please.\nI'm going to tear down this wall.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w15-a11-v1",
+   "term": "catch",
+   "translation": "pegar",
+   "example": "I rarely catch a cold.",
+   "exampleTranslation": "Eu raramente pego um resfriado."
+  },
+  {
+   "id": "en-w15-a11-v2",
+   "term": "hang",
+   "translation": "pendurar",
+   "example": "Don't hang up yet, please.",
+   "exampleTranslation": "Não desligue ainda, por favor."
+  },
+  {
+   "id": "en-w15-a11-v3",
+   "term": "tear",
+   "translation": "rasgar",
+   "example": "I'm going to tear down this wall.",
+   "exampleTranslation": "Eu vou destruir esta parede."
+  },
+  {
+   "id": "en-w15-a11-v4",
+   "term": "break",
+   "translation": "quebrar",
+   "example": "Nobody can break his record.",
+   "exampleTranslation": "Ninguém pode bater o seu recorde."
+  },
+  {
+   "id": "en-w15-a11-v5",
+   "term": "dig",
+   "translation": "cavar",
+   "example": "They had to dig for days.",
+   "exampleTranslation": "Eles tiveram de escavar durante dias."
+  },
+  {
+   "id": "en-w15-a11-v6",
+   "term": "bury",
+   "translation": "enterrar",
+   "example": "You can't bury the truth.",
+   "exampleTranslation": "Não se pode enterrar a verdade."
+  },
+  {
+   "id": "en-w15-a11-v7",
+   "term": "pick",
+   "translation": "colher",
+   "example": "Can you pick it up?",
+   "exampleTranslation": "Você pode pegá-lo?"
+  },
+  {
+   "id": "en-w15-a11-v8",
+   "term": "seek",
+   "translation": "buscar",
+   "example": "I seek my own truth.",
+   "exampleTranslation": "Eu estou em busca da minha própria verdade."
+  },
+  {
+   "id": "en-w15-a11-v9",
+   "term": "slip",
+   "translation": "escorregar",
+   "example": "Be careful not to slip!",
+   "exampleTranslation": "Cuidado para não escorregar!"
+  }
+ ],
+ "sources": [
+  "255730",
+  "32576",
+  "2540944",
+  "276659",
+  "7971594",
+  "1951374",
+  "69923",
+  "1067870",
+  "2733023"
+ ]
+}

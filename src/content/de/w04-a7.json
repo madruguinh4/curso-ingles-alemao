@@ -9,16 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "einfach",
-     "translation": "simples"
+     "term": "doch",
+     "translation": "sim, mas"
     },
     {
-     "term": "Leben",
-     "translation": "viver"
+     "term": "ganz",
+     "translation": "bem, todo"
     },
     {
      "term": "Nun",
      "translation": "agora, então"
+    },
+    {
+     "term": "genau",
+     "translation": "exato"
     },
     {
      "term": "Musst",
@@ -33,16 +37,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "einfach",
-     "translation": "simples"
+     "term": "doch",
+     "translation": "sim, mas"
     },
     {
-     "term": "Leben",
-     "translation": "viver"
+     "term": "ganz",
+     "translation": "bem, todo"
     },
     {
      "term": "Nun",
      "translation": "agora, então"
+    },
+    {
+     "term": "genau",
+     "translation": "exato"
     },
     {
      "term": "Musst",
@@ -55,20 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "selbst",
-     "translation": "mesmo, próprio"
+     "term": "dafür",
+     "translation": "para isso"
     },
     {
-     "term": "gehört",
-     "translation": "pertence, ouvido"
+     "term": "habt",
+     "translation": "(vocês) têm"
     },
     {
-     "term": "Sag",
-     "translation": "diga"
+     "term": "gegen",
+     "translation": "contra"
     },
     {
-     "term": "meinem",
-     "translation": "meu (depois de mit, in)"
+     "term": "Fall",
+     "translation": "caso"
+    },
+    {
+     "term": "tag",
+     "translation": "dia"
     }
    ]
   },
@@ -79,30 +91,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "selbst",
-     "translation": "mesmo, próprio"
+     "term": "dafür",
+     "translation": "para isso"
     },
     {
-     "term": "gehört",
-     "translation": "pertence, ouvido"
+     "term": "habt",
+     "translation": "(vocês) têm"
     },
     {
-     "term": "Sag",
-     "translation": "diga"
-    },
-    {
-     "term": "meinem",
-     "translation": "meu (depois de mit, in)"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "gar",
-     "translation": "(gar nicht) de jeito nenhum"
+     "term": "gegen",
+     "translation": "contra"
     },
     {
      "term": "Fall",
@@ -111,34 +109,6 @@
     {
      "term": "tag",
      "translation": "dia"
-    },
-    {
-     "term": "steht",
-     "translation": "está (em pé), fica"
-    }
-   ]
-  },
-  {
-   "id": "de-w04-a7-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "gar",
-     "translation": "(gar nicht) de jeito nenhum"
-    },
-    {
-     "term": "Fall",
-     "translation": "caso"
-    },
-    {
-     "term": "tag",
-     "translation": "dia"
-    },
-    {
-     "term": "steht",
-     "translation": "está (em pé), fica"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -146,6 +116,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "steht",
+     "translation": "está (em pé), fica"
+    },
     {
      "term": "frühstückt",
      "translation": "(ele) toma café da manhã"
@@ -165,11 +139,15 @@
    ]
   },
   {
-   "id": "de-w04-a7-m4",
+   "id": "de-w04-a7-m3",
    "type": "match",
    "skill": "reading",
    "prompt": "Ligue os pares.",
    "pairs": [
+    {
+     "term": "steht",
+     "translation": "está (em pé), fica"
+    },
     {
      "term": "frühstückt",
      "translation": "(ele) toma café da manhã"
@@ -191,44 +169,46 @@
   },
   {
    "id": "de-w04-a7-s1",
-   "explanation": "einfach = simples",
+   "explanation": "doch = sim, mas",
    "example": {
-    "text": "Ich mag Fußball einfach nicht.",
-    "translation": "Eu simplesmente não gosto de futebol."
+    "text": "Aber du magst es doch!",
+    "translation": "Mas você gosta!"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich mag Fußball einfach nicht.",
+   "text": "Aber du magst es doch!",
    "rate": 0.8,
    "options": [
-    "Ambos estão vivos.",
+    "A culpa é toda minha.",
     "No momento, estou só; podemos conversar.",
-    "Eu simplesmente não gosto de futebol."
+    "Mas você gosta!"
    ],
    "answer": 2,
    "why": [
-    "“Ambos estão vivos.” se diz “Beide sind am Leben.”.",
+    "“A culpa é toda minha.” se diz “Es ist ganz allein meine Schuld.”.",
     "“No momento, estou só; podemos conversar.” se diz “Nun bin ich alleine; wir können reden.”.",
     ""
    ]
   },
   {
    "id": "de-w04-a7-s2",
-   "explanation": "Leben = viver",
+   "explanation": "ganz = bem, todo",
    "example": {
-    "text": "Beide sind am Leben.",
-    "translation": "Ambos estão vivos."
+    "text": "Es ist ganz allein meine Schuld.",
+    "translation": "A culpa é toda minha."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Ambos estão vivos.”",
+   "prompt": "Monte: “A culpa é toda minha.”",
    "tokens": [
-    "Beide",
-    "sind",
-    "am",
-    "Leben"
+    "Es",
+    "ist",
+    "ganz",
+    "allein",
+    "meine",
+    "Schuld"
    ],
-   "answer": "Beide sind am Leben"
+   "answer": "Es ist ganz allein meine Schuld"
   },
   {
    "id": "de-w04-a7-s3",
@@ -246,151 +226,128 @@
   },
   {
    "id": "de-w04-a7-s4",
+   "explanation": "genau = exato",
+   "example": {
+    "text": "Es ist genau zehn Uhr.",
+    "translation": "São dez horas em ponto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Es ist genau zehn Uhr.",
+   "rate": 0.8,
+   "options": [
+    "São dez horas em ponto.",
+    "Você precisa ir agora?",
+    "Não tenho tempo para isto."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Você precisa ir agora?” se diz “Musst du jetzt gehen?”.",
+    "“Não tenho tempo para isto.” se diz “Ich habe keine Zeit dafür.”."
+   ]
+  },
+  {
+   "id": "de-w04-a7-s5",
    "explanation": "Musst = (você) tem que",
    "example": {
     "text": "Musst du jetzt gehen?",
     "translation": "Você precisa ir agora?"
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Musst du jetzt gehen?",
-   "rate": 0.8,
-   "options": [
-    "Você precisa ir agora?",
-    "Eu consigo fazer sozinho!",
-    "O que você ouviu?"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu consigo fazer sozinho!” se diz “Ich kann es selbst machen!”.",
-    "“O que você ouviu?” se diz “Was hast du gehört?”."
-   ]
-  },
-  {
-   "id": "de-w04-a7-s5",
-   "explanation": "selbst = mesmo, próprio",
-   "example": {
-    "text": "Ich kann es selbst machen!",
-    "translation": "Eu consigo fazer sozinho!"
-   },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu consigo fazer sozinho!”",
+   "prompt": "Monte: “Você precisa ir agora?”",
    "tokens": [
-    "Ich",
-    "kann",
-    "es",
-    "selbst",
-    "machen"
+    "Musst",
+    "du",
+    "jetzt",
+    "gehen"
    ],
-   "answer": "Ich kann es selbst machen"
+   "answer": "Musst du jetzt gehen"
   },
   {
    "id": "de-w04-a7-s6",
-   "explanation": "gehört = pertence, ouvido",
+   "explanation": "dafür = para isso",
    "example": {
-    "text": "Was hast du gehört?",
-    "translation": "O que você ouviu?"
+    "text": "Ich habe keine Zeit dafür.",
+    "translation": "Não tenho tempo para isto."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Was hast du ___? (O que você ouviu?)",
+   "prompt": "Ich habe keine Zeit ___. (Não tenho tempo para isto.)",
    "answers": [
-    "gehört"
+    "dafür"
    ]
   },
   {
    "id": "de-w04-a7-s7",
-   "explanation": "Sag = diga",
+   "explanation": "habt = (vocês) têm",
    "example": {
-    "text": "Sag es mir.",
-    "translation": "Diga-me."
+    "text": "Seht, was ihr getan habt!",
+    "translation": "Vejam o que vocês fizeram!"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Sag es mir.",
+   "text": "Seht, was ihr getan habt!",
    "rate": 0.8,
    "options": [
-    "Diga-me.",
-    "Esse é de meu irmão.",
-    "Ele não vem quase nunca."
+    "Vejam o que vocês fizeram!",
+    "São umas onze horas.",
+    "Não, de jeito nenhum."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Esse é de meu irmão.” se diz “Es gehört meinem Bruder.”.",
-    "“Ele não vem quase nunca.” se diz “Er kommt fast gar nicht.”."
+    "“São umas onze horas.” se diz “Es ist gegen elf Uhr.”.",
+    "“Não, de jeito nenhum.” se diz “Nein, auf keinen Fall.”."
    ]
   },
   {
    "id": "de-w04-a7-s8",
-   "explanation": "meinem = meu (depois de mit, in)",
+   "explanation": "gegen = contra",
    "example": {
-    "text": "Es gehört meinem Bruder.",
-    "translation": "Esse é de meu irmão."
+    "text": "Es ist gegen elf Uhr.",
+    "translation": "São umas onze horas."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Esse é de meu irmão.”",
+   "prompt": "Monte: “São umas onze horas.”",
    "tokens": [
     "Es",
-    "gehört",
-    "meinem",
-    "Bruder"
+    "ist",
+    "gegen",
+    "elf",
+    "Uhr"
    ],
-   "answer": "Es gehört meinem Bruder"
+   "answer": "Es ist gegen elf Uhr"
   },
   {
    "id": "de-w04-a7-s9",
-   "explanation": "gar = (gar nicht) de jeito nenhum",
-   "example": {
-    "text": "Er kommt fast gar nicht.",
-    "translation": "Ele não vem quase nunca."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Er kommt fast ___ nicht. (Ele não vem quase nunca.)",
-   "answers": [
-    "gar"
-   ]
-  },
-  {
-   "id": "de-w04-a7-s10",
    "explanation": "Fall = caso",
    "example": {
     "text": "Nein, auf keinen Fall.",
     "translation": "Não, de jeito nenhum."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Nein, auf keinen Fall.",
-   "rate": 0.8,
-   "options": [
-    "Eu simplesmente não gosto de futebol.",
-    "Ambos estão vivos.",
-    "Não, de jeito nenhum."
-   ],
-   "answer": 2,
-   "why": [
-    "“Eu simplesmente não gosto de futebol.” se diz “Ich mag Fußball einfach nicht.”.",
-    "“Ambos estão vivos.” se diz “Beide sind am Leben.”.",
-    ""
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Nein, auf keinen ___. (Não, de jeito nenhum.)",
+   "answers": [
+    "Fall"
    ]
   },
   {
    "id": "de-w04-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich mag Fußball einfach nicht.",
+   "text": "Aber du magst es doch!",
    "answers": [
-    "Ich mag Fußball einfach nicht."
+    "Aber du magst es doch!"
    ],
-   "explanation": "Eu simplesmente não gosto de futebol.",
+   "explanation": "Mas você gosta!",
    "lang": "de",
    "example": {
-    "text": "Ich mag Fußball einfach nicht.",
-    "translation": "Eu simplesmente não gosto de futebol."
+    "text": "Aber du magst es doch!",
+    "translation": "Mas você gosta!"
    }
   },
   {
@@ -443,7 +400,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich mag Fußball einfach nicht.\nBeide sind am Leben.\nNun bin ich alleine; wir können reden.",
+  "model": "Aber du magst es doch!\nEs ist ganz allein meine Schuld.\nNun bin ich alleine; wir können reden.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -453,17 +410,17 @@
  "vocabulary": [
   {
    "id": "de-w04-a7-v1",
-   "term": "einfach",
-   "translation": "simples",
-   "example": "Ich mag Fußball einfach nicht.",
-   "exampleTranslation": "Eu simplesmente não gosto de futebol."
+   "term": "doch",
+   "translation": "sim, mas",
+   "example": "Aber du magst es doch!",
+   "exampleTranslation": "Mas você gosta!"
   },
   {
    "id": "de-w04-a7-v2",
-   "term": "Leben",
-   "translation": "viver",
-   "example": "Beide sind am Leben.",
-   "exampleTranslation": "Ambos estão vivos."
+   "term": "ganz",
+   "translation": "bem, todo",
+   "example": "Es ist ganz allein meine Schuld.",
+   "exampleTranslation": "A culpa é toda minha."
   },
   {
    "id": "de-w04-a7-v3",
@@ -474,48 +431,41 @@
   },
   {
    "id": "de-w04-a7-v4",
+   "term": "genau",
+   "translation": "exato",
+   "example": "Es ist genau zehn Uhr.",
+   "exampleTranslation": "São dez horas em ponto."
+  },
+  {
+   "id": "de-w04-a7-v5",
    "term": "Musst",
    "translation": "(você) tem que",
    "example": "Musst du jetzt gehen?",
    "exampleTranslation": "Você precisa ir agora?"
   },
   {
-   "id": "de-w04-a7-v5",
-   "term": "selbst",
-   "translation": "mesmo, próprio",
-   "example": "Ich kann es selbst machen!",
-   "exampleTranslation": "Eu consigo fazer sozinho!"
-  },
-  {
    "id": "de-w04-a7-v6",
-   "term": "gehört",
-   "translation": "pertence, ouvido",
-   "example": "Was hast du gehört?",
-   "exampleTranslation": "O que você ouviu?"
+   "term": "dafür",
+   "translation": "para isso",
+   "example": "Ich habe keine Zeit dafür.",
+   "exampleTranslation": "Não tenho tempo para isto."
   },
   {
    "id": "de-w04-a7-v7",
-   "term": "Sag",
-   "translation": "diga",
-   "example": "Sag es mir.",
-   "exampleTranslation": "Diga-me."
+   "term": "habt",
+   "translation": "(vocês) têm",
+   "example": "Seht, was ihr getan habt!",
+   "exampleTranslation": "Vejam o que vocês fizeram!"
   },
   {
    "id": "de-w04-a7-v8",
-   "term": "meinem",
-   "translation": "meu (depois de mit, in)",
-   "example": "Es gehört meinem Bruder.",
-   "exampleTranslation": "Esse é de meu irmão."
+   "term": "gegen",
+   "translation": "contra",
+   "example": "Es ist gegen elf Uhr.",
+   "exampleTranslation": "São umas onze horas."
   },
   {
    "id": "de-w04-a7-v9",
-   "term": "gar",
-   "translation": "(gar nicht) de jeito nenhum",
-   "example": "Er kommt fast gar nicht.",
-   "exampleTranslation": "Ele não vem quase nunca."
-  },
-  {
-   "id": "de-w04-a7-v10",
    "term": "Fall",
    "translation": "caso",
    "example": "Nein, auf keinen Fall.",
@@ -558,15 +508,14 @@
   }
  ],
  "sources": [
-  "3776432",
-  "353654",
+  "843684",
+  "13478251",
   "10272213",
+  "343095",
   "2062025",
-  "423258",
-  "6013774",
-  "625795",
-  "338534",
-  "1606399",
+  "1688253",
+  "3405923",
+  "2365433",
   "8537772"
  ]
 }

@@ -9,16 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "dachte",
-     "translation": "pensei, pensava"
-    },
-    {
-     "term": "hinter",
-     "translation": "atrás"
-    },
-    {
      "term": "Ruhe",
      "translation": "silêncio, calma"
+    },
+    {
+     "term": "Glaubst",
+     "translation": "(você) acha"
+    },
+    {
+     "term": "denkt",
+     "translation": "(ele) pensa"
     }
    ]
   },
@@ -29,16 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "dachte",
-     "translation": "pensei, pensava"
-    },
-    {
-     "term": "hinter",
-     "translation": "atrás"
-    },
-    {
      "term": "Ruhe",
      "translation": "silêncio, calma"
+    },
+    {
+     "term": "Glaubst",
+     "translation": "(você) acha"
+    },
+    {
+     "term": "denkt",
+     "translation": "(ele) pensa"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "niemals",
-     "translation": "nunca, jamais"
+     "term": "völlig",
+     "translation": "completamente"
     },
     {
-     "term": "beiden",
-     "translation": "ambos (depois de die)"
+     "term": "die Klasse",
+     "translation": "turma"
     },
     {
-     "term": "ehrlich",
-     "translation": "honesto"
+     "term": "nötig",
+     "translation": "necessário"
     },
     {
-     "term": "denkt",
-     "translation": "(ele) pensa"
+     "term": "verkaufen",
+     "translation": "vender"
     }
    ]
   },
@@ -71,20 +71,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "niemals",
-     "translation": "nunca, jamais"
+     "term": "völlig",
+     "translation": "completamente"
     },
     {
-     "term": "beiden",
-     "translation": "ambos (depois de die)"
+     "term": "die Klasse",
+     "translation": "turma"
     },
     {
-     "term": "ehrlich",
-     "translation": "honesto"
+     "term": "nötig",
+     "translation": "necessário"
     },
     {
-     "term": "denkt",
-     "translation": "(ele) pensa"
+     "term": "verkaufen",
+     "translation": "vender"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -93,12 +93,12 @@
    "type": "words",
    "items": [
     {
-     "term": "leicht",
-     "translation": "fácil, leve"
+     "term": "gewinnen",
+     "translation": "ganhar"
     },
     {
-     "term": "pläne",
-     "translation": "planos"
+     "term": "Worte",
+     "translation": "palavras"
     },
     {
      "term": "trifft",
@@ -117,12 +117,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "leicht",
-     "translation": "fácil, leve"
+     "term": "gewinnen",
+     "translation": "ganhar"
     },
     {
-     "term": "pläne",
-     "translation": "planos"
+     "term": "Worte",
+     "translation": "palavras"
     },
     {
      "term": "trifft",
@@ -137,172 +137,186 @@
   },
   {
    "id": "de-w11-a7-s1",
-   "explanation": "dachte = pensei, pensava",
-   "example": {
-    "text": "Tom dachte, dass Maria schläft.",
-    "translation": "Tom pensou que Mary estivesse dormindo."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Tom dachte, dass Maria schläft.",
-   "rate": 0.95,
-   "options": [
-    "Tom pensou que Mary estivesse dormindo.",
-    "Estou atrás de você.",
-    "Eu creio que você precisa de mais tranquilidade."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Estou atrás de você.” se diz “Ich bin hinter dir.”.",
-    "“Eu creio que você precisa de mais tranquilidade.” se diz “Ich glaube du brauchst mehr Ruhe.”."
-   ]
-  },
-  {
-   "id": "de-w11-a7-s2",
-   "explanation": "hinter = atrás",
-   "example": {
-    "text": "Ich bin hinter dir.",
-    "translation": "Estou atrás de você."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Estou atrás de você.”",
-   "tokens": [
-    "Ich",
-    "bin",
-    "hinter",
-    "dir"
-   ],
-   "answer": "Ich bin hinter dir"
-  },
-  {
-   "id": "de-w11-a7-s3",
    "explanation": "Ruhe = silêncio, calma",
    "example": {
     "text": "Ich glaube du brauchst mehr Ruhe.",
     "translation": "Eu creio que você precisa de mais tranquilidade."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich glaube du brauchst mehr ___. (Eu creio que você precisa de mais tranquilidade.)",
-   "answers": [
-    "Ruhe"
-   ]
-  },
-  {
-   "id": "de-w11-a7-s4",
-   "explanation": "niemals = nunca, jamais",
-   "example": {
-    "text": "Du wirst niemals allein sein.",
-    "translation": "Você nunca vai estar sozinho."
-   },
    "type": "listen",
    "skill": "listening",
-   "text": "Du wirst niemals allein sein.",
+   "text": "Ich glaube du brauchst mehr Ruhe.",
    "rate": 0.95,
    "options": [
-    "Quem de vocês dois virá comigo?",
-    "Você nunca vai estar sozinho.",
-    "Para ser honesto, não sei."
+    "Eu creio que você precisa de mais tranquilidade.",
+    "Você acha que isso está errado?",
+    "Eu não sei o que ela está pensando."
    ],
-   "answer": 1,
+   "answer": 0,
    "why": [
-    "“Quem de vocês dois virá comigo?” se diz “Wer von Ihnen beiden wird mit mir kommen?”.",
     "",
-    "“Para ser honesto, não sei.” se diz “Um ehrlich zu sein, ich weiß es nicht.”."
+    "“Você acha que isso está errado?” se diz “Glaubst du, das ist falsch?”.",
+    "“Eu não sei o que ela está pensando.” se diz “Ich weiß nicht, was sie denkt.”."
    ]
   },
   {
-   "id": "de-w11-a7-s5",
-   "explanation": "beiden = ambos (depois de die)",
+   "id": "de-w11-a7-s2",
+   "explanation": "Glaubst = (você) acha",
    "example": {
-    "text": "Wer von Ihnen beiden wird mit mir kommen?",
-    "translation": "Quem de vocês dois virá comigo?"
+    "text": "Glaubst du, das ist falsch?",
+    "translation": "Você acha que isso está errado?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Quem de vocês dois virá comigo?”",
+   "prompt": "Monte: “Você acha que isso está errado?”",
    "tokens": [
-    "Wer",
-    "von",
-    "Ihnen",
-    "beiden",
-    "wird",
-    "mit",
-    "mir",
-    "kommen"
+    "Glaubst",
+    "du",
+    "das",
+    "ist",
+    "falsch"
    ],
-   "answer": "Wer von Ihnen beiden wird mit mir kommen"
+   "answer": "Glaubst du das ist falsch"
   },
   {
-   "id": "de-w11-a7-s6",
-   "explanation": "ehrlich = honesto",
-   "example": {
-    "text": "Um ehrlich zu sein, ich weiß es nicht.",
-    "translation": "Para ser honesto, não sei."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Um ___ zu sein, ich weiß es nicht. (Para ser honesto, não sei.)",
-   "answers": [
-    "ehrlich"
-   ]
-  },
-  {
-   "id": "de-w11-a7-s7",
+   "id": "de-w11-a7-s3",
    "explanation": "denkt = (ele) pensa",
    "example": {
     "text": "Ich weiß nicht, was sie denkt.",
     "translation": "Eu não sei o que ela está pensando."
    },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich weiß nicht, was sie ___. (Eu não sei o que ela está pensando.)",
+   "answers": [
+    "denkt"
+   ]
+  },
+  {
+   "id": "de-w11-a7-s4",
+   "explanation": "völlig = completamente",
+   "example": {
+    "text": "Das ist völlig falsch.",
+    "translation": "Isso está completamente errado."
+   },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich weiß nicht, was sie denkt.",
+   "text": "Das ist völlig falsch.",
    "rate": 0.95,
    "options": [
-    "O leite azeda facilmente.",
-    "Eu não sei o que ela está pensando.",
-    "Tom pensou que Mary estivesse dormindo."
+    "Na minha turma há vinte crianças.",
+    "Isso está completamente errado.",
+    "É necessário eu ir trabalhar."
    ],
    "answer": 1,
    "why": [
-    "“O leite azeda facilmente.” se diz “Milch wird leicht sauer.”.",
+    "“Na minha turma há vinte crianças.” se diz “In meiner Klasse sind zwanzig Kinder.”.",
     "",
-    "“Tom pensou que Mary estivesse dormindo.” se diz “Tom dachte, dass Maria schläft.”."
+    "“É necessário eu ir trabalhar.” se diz “Es ist nötig, dass ich arbeiten gehe.”."
+   ]
+  },
+  {
+   "id": "de-w11-a7-s5",
+   "explanation": "Klasse = turma",
+   "example": {
+    "text": "In meiner Klasse sind zwanzig Kinder.",
+    "translation": "Na minha turma há vinte crianças."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Na minha turma há vinte crianças.”",
+   "tokens": [
+    "In",
+    "meiner",
+    "Klasse",
+    "sind",
+    "zwanzig",
+    "Kinder"
+   ],
+   "answer": "In meiner Klasse sind zwanzig Kinder"
+  },
+  {
+   "id": "de-w11-a7-s6",
+   "explanation": "nötig = necessário",
+   "example": {
+    "text": "Es ist nötig, dass ich arbeiten gehe.",
+    "translation": "É necessário eu ir trabalhar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Es ist ___, dass ich arbeiten gehe. (É necessário eu ir trabalhar.)",
+   "answers": [
+    "nötig"
+   ]
+  },
+  {
+   "id": "de-w11-a7-s7",
+   "explanation": "verkaufen = vender",
+   "example": {
+    "text": "Ich werde mein Auto verkaufen.",
+    "translation": "Vou vender o meu carro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich werde mein Auto verkaufen.",
+   "rate": 0.95,
+   "options": [
+    "Você acha que vamos vencer?",
+    "Vou vender o meu carro.",
+    "Não encontro as palavras."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você acha que vamos vencer?” se diz “Glauben Sie, dass wir gewinnen?”.",
+    "",
+    "“Não encontro as palavras.” se diz “Ich finde keine Worte.”."
    ]
   },
   {
    "id": "de-w11-a7-s8",
-   "explanation": "leicht = fácil, leve",
+   "explanation": "gewinnen = ganhar",
    "example": {
-    "text": "Milch wird leicht sauer.",
-    "translation": "O leite azeda facilmente."
+    "text": "Glauben Sie, dass wir gewinnen?",
+    "translation": "Você acha que vamos vencer?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O leite azeda facilmente.”",
+   "prompt": "Monte: “Você acha que vamos vencer?”",
    "tokens": [
-    "Milch",
-    "wird",
-    "leicht",
-    "sauer"
+    "Glauben",
+    "Sie",
+    "dass",
+    "wir",
+    "gewinnen"
    ],
-   "answer": "Milch wird leicht sauer"
+   "answer": "Glauben Sie dass wir gewinnen"
+  },
+  {
+   "id": "de-w11-a7-s9",
+   "explanation": "Worte = palavras",
+   "example": {
+    "text": "Ich finde keine Worte.",
+    "translation": "Não encontro as palavras."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich finde keine ___. (Não encontro as palavras.)",
+   "answers": [
+    "Worte"
+   ]
   },
   {
    "id": "de-w11-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Tom dachte, dass Maria schläft.",
+   "text": "Ich glaube du brauchst mehr Ruhe.",
    "answers": [
-    "Tom dachte, dass Maria schläft."
+    "Ich glaube du brauchst mehr Ruhe."
    ],
-   "explanation": "Tom pensou que Mary estivesse dormindo.",
+   "explanation": "Eu creio que você precisa de mais tranquilidade.",
    "lang": "de",
    "example": {
-    "text": "Tom dachte, dass Maria schläft.",
-    "translation": "Tom pensou que Mary estivesse dormindo."
+    "text": "Ich glaube du brauchst mehr Ruhe.",
+    "translation": "Eu creio que você precisa de mais tranquilidade."
    }
   },
   {
@@ -355,7 +369,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Tom dachte, dass Maria schläft.\nIch bin hinter dir.\nIch glaube du brauchst mehr Ruhe.",
+  "model": "Ich glaube du brauchst mehr Ruhe.\nGlaubst du, das ist falsch?\nIch weiß nicht, was sie denkt.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -365,69 +379,76 @@
  "vocabulary": [
   {
    "id": "de-w11-a7-v1",
-   "term": "dachte",
-   "translation": "pensei, pensava",
-   "example": "Tom dachte, dass Maria schläft.",
-   "exampleTranslation": "Tom pensou que Mary estivesse dormindo."
-  },
-  {
-   "id": "de-w11-a7-v2",
-   "term": "hinter",
-   "translation": "atrás",
-   "example": "Ich bin hinter dir.",
-   "exampleTranslation": "Estou atrás de você."
-  },
-  {
-   "id": "de-w11-a7-v3",
    "term": "Ruhe",
    "translation": "silêncio, calma",
    "example": "Ich glaube du brauchst mehr Ruhe.",
    "exampleTranslation": "Eu creio que você precisa de mais tranquilidade."
   },
   {
-   "id": "de-w11-a7-v4",
-   "term": "niemals",
-   "translation": "nunca, jamais",
-   "example": "Du wirst niemals allein sein.",
-   "exampleTranslation": "Você nunca vai estar sozinho."
+   "id": "de-w11-a7-v2",
+   "term": "Glaubst",
+   "translation": "(você) acha",
+   "example": "Glaubst du, das ist falsch?",
+   "exampleTranslation": "Você acha que isso está errado?"
   },
   {
-   "id": "de-w11-a7-v5",
-   "term": "beiden",
-   "translation": "ambos (depois de die)",
-   "example": "Wer von Ihnen beiden wird mit mir kommen?",
-   "exampleTranslation": "Quem de vocês dois virá comigo?"
-  },
-  {
-   "id": "de-w11-a7-v6",
-   "term": "ehrlich",
-   "translation": "honesto",
-   "example": "Um ehrlich zu sein, ich weiß es nicht.",
-   "exampleTranslation": "Para ser honesto, não sei."
-  },
-  {
-   "id": "de-w11-a7-v7",
+   "id": "de-w11-a7-v3",
    "term": "denkt",
    "translation": "(ele) pensa",
    "example": "Ich weiß nicht, was sie denkt.",
    "exampleTranslation": "Eu não sei o que ela está pensando."
   },
   {
-   "id": "de-w11-a7-v8",
-   "term": "leicht",
-   "translation": "fácil, leve",
-   "example": "Milch wird leicht sauer.",
-   "exampleTranslation": "O leite azeda facilmente."
+   "id": "de-w11-a7-v4",
+   "term": "völlig",
+   "translation": "completamente",
+   "example": "Das ist völlig falsch.",
+   "exampleTranslation": "Isso está completamente errado."
   },
   {
-   "id": "de-w11-a7-x2",
+   "id": "de-w11-a7-v5",
+   "term": "die Klasse",
+   "translation": "turma",
+   "example": "In meiner Klasse sind zwanzig Kinder.",
+   "exampleTranslation": "Na minha turma há vinte crianças."
+  },
+  {
+   "id": "de-w11-a7-v6",
+   "term": "nötig",
+   "translation": "necessário",
+   "example": "Es ist nötig, dass ich arbeiten gehe.",
+   "exampleTranslation": "É necessário eu ir trabalhar."
+  },
+  {
+   "id": "de-w11-a7-v7",
+   "term": "verkaufen",
+   "translation": "vender",
+   "example": "Ich werde mein Auto verkaufen.",
+   "exampleTranslation": "Vou vender o meu carro."
+  },
+  {
+   "id": "de-w11-a7-v8",
+   "term": "gewinnen",
+   "translation": "ganhar",
+   "example": "Glauben Sie, dass wir gewinnen?",
+   "exampleTranslation": "Você acha que vamos vencer?"
+  },
+  {
+   "id": "de-w11-a7-v9",
+   "term": "Worte",
+   "translation": "palavras",
+   "example": "Ich finde keine Worte.",
+   "exampleTranslation": "Não encontro as palavras."
+  },
+  {
+   "id": "de-w11-a7-x1",
    "term": "trifft",
    "translation": "(ele) encontra",
    "example": "Julia trifft Ana im Kino.",
    "exampleTranslation": "Julia vai encontrar a Ana no cinema."
   },
   {
-   "id": "de-w11-a7-x3",
+   "id": "de-w11-a7-x2",
    "term": "glaubt",
    "translation": "(ele) acha, acredita",
    "example": "Julia glaubt, dass er sehr müde ist.",
@@ -435,13 +456,13 @@
   }
  ],
  "sources": [
-  "3982020",
-  "3670395",
   "362254",
-  "672286",
-  "2896717",
-  "12163064",
+  "6180910",
   "14010916",
-  "820297"
+  "485174",
+  "383840",
+  "6563946",
+  "4049348",
+  "87"
  ]
 }

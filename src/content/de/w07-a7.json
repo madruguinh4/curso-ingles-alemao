@@ -9,8 +9,12 @@
    "type": "words",
    "items": [
     {
-     "term": "Mädchen",
-     "translation": "menina"
+     "term": "Welt",
+     "translation": "mundo"
+    },
+    {
+     "term": "andere",
+     "translation": "outros, outra"
     },
     {
      "term": "bringen",
@@ -19,10 +23,6 @@
     {
      "term": "dabei",
      "translation": "junto, presente"
-    },
-    {
-     "term": "wahr",
-     "translation": "verdadeiro"
     }
    ]
   },
@@ -33,8 +33,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Mädchen",
-     "translation": "menina"
+     "term": "Welt",
+     "translation": "mundo"
+    },
+    {
+     "term": "andere",
+     "translation": "outros, outra"
     },
     {
      "term": "bringen",
@@ -43,10 +47,6 @@
     {
      "term": "dabei",
      "translation": "junto, presente"
-    },
-    {
-     "term": "wahr",
-     "translation": "verdadeiro"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -59,20 +59,16 @@
      "translation": "tanto faz"
     },
     {
-     "term": "irgendwie",
-     "translation": "de algum jeito"
+     "term": "der Kopf",
+     "translation": "cabeça"
     },
     {
-     "term": "Mama",
-     "translation": "mamãe"
+     "term": "draußen",
+     "translation": "lá fora"
     },
     {
-     "term": "nächsten",
-     "translation": "próximo"
-    },
-    {
-     "term": "Interessant",
-     "translation": "interessante"
+     "term": "Sorgen",
+     "translation": "preocupações"
     }
    ]
   },
@@ -87,20 +83,16 @@
      "translation": "tanto faz"
     },
     {
-     "term": "irgendwie",
-     "translation": "de algum jeito"
+     "term": "der Kopf",
+     "translation": "cabeça"
     },
     {
-     "term": "Mama",
-     "translation": "mamãe"
+     "term": "draußen",
+     "translation": "lá fora"
     },
     {
-     "term": "nächsten",
-     "translation": "próximo"
-    },
-    {
-     "term": "Interessant",
-     "translation": "interessante"
+     "term": "Sorgen",
+     "translation": "preocupações"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -108,6 +100,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "einzige",
+     "translation": "única"
+    },
     {
      "term": "einem",
      "translation": "um (onde)"
@@ -119,10 +115,6 @@
     {
      "term": "nimmt",
      "translation": "(ele) pega, leva"
-    },
-    {
-     "term": "die",
-     "translation": "a, as, os"
     },
     {
      "term": "für",
@@ -137,6 +129,10 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "einzige",
+     "translation": "única"
+    },
+    {
      "term": "einem",
      "translation": "um (onde)"
     },
@@ -149,10 +145,6 @@
      "translation": "(ele) pega, leva"
     },
     {
-     "term": "die",
-     "translation": "a, as, os"
-    },
-    {
      "term": "für",
      "translation": "para, por"
     }
@@ -161,83 +153,81 @@
   },
   {
    "id": "de-w07-a7-s1",
-   "explanation": "Mädchen = menina",
+   "explanation": "Welt = mundo",
    "example": {
-    "text": "Beide Mädchen haben blaue Augen.",
-    "translation": "Ambas as meninas têm olhos azuis."
+    "text": "Es gibt gute Menschen auf der Welt.",
+    "translation": "Há pessoas boas no mundo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Beide Mädchen haben blaue Augen.",
+   "text": "Es gibt gute Menschen auf der Welt.",
    "rate": 0.8,
    "options": [
-    "Poderia me levar ao aeroporto, por favor?",
-    "Ambas as meninas têm olhos azuis.",
-    "Não posso ajudar o Tom com isso."
+    "Um outro mundo é possível.",
+    "Há pessoas boas no mundo.",
+    "Poderia me levar ao aeroporto, por favor?"
    ],
    "answer": 1,
    "why": [
-    "“Poderia me levar ao aeroporto, por favor?” se diz “Können Sie mich bitte zum Flughafen bringen?”.",
+    "“Um outro mundo é possível.” se diz “Eine andere Welt ist möglich.”.",
     "",
-    "“Não posso ajudar o Tom com isso.” se diz “Ich kann Tom dabei nicht helfen.”."
+    "“Poderia me levar ao aeroporto, por favor?” se diz “Können Sie mich bitte zum Flughafen bringen?”."
    ]
   },
   {
    "id": "de-w07-a7-s2",
+   "explanation": "andere = outros, outra",
+   "example": {
+    "text": "Eine andere Welt ist möglich.",
+    "translation": "Um outro mundo é possível."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Um outro mundo é possível.”",
+   "tokens": [
+    "Eine",
+    "andere",
+    "Welt",
+    "ist",
+    "möglich"
+   ],
+   "answer": "Eine andere Welt ist möglich"
+  },
+  {
+   "id": "de-w07-a7-s3",
    "explanation": "bringen = levar, trazer",
    "example": {
     "text": "Können Sie mich bitte zum Flughafen bringen?",
     "translation": "Poderia me levar ao aeroporto, por favor?"
    },
-   "type": "order",
+   "type": "gap",
    "skill": "writing",
-   "prompt": "Monte: “Poderia me levar ao aeroporto, por favor?”",
-   "tokens": [
-    "Können",
-    "Sie",
-    "mich",
-    "bitte",
-    "zum",
-    "Flughafen",
+   "prompt": "Können Sie mich bitte zum Flughafen ___? (Poderia me levar ao aeroporto, por favor?)",
+   "answers": [
     "bringen"
-   ],
-   "answer": "Können Sie mich bitte zum Flughafen bringen"
+   ]
   },
   {
-   "id": "de-w07-a7-s3",
+   "id": "de-w07-a7-s4",
    "explanation": "dabei = junto, presente",
    "example": {
     "text": "Ich kann Tom dabei nicht helfen.",
     "translation": "Não posso ajudar o Tom com isso."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich kann Tom ___ nicht helfen. (Não posso ajudar o Tom com isso.)",
-   "answers": [
-    "dabei"
-   ]
-  },
-  {
-   "id": "de-w07-a7-s4",
-   "explanation": "wahr = verdadeiro",
-   "example": {
-    "text": "Du bist einsam, nicht wahr?",
-    "translation": "Você se sente sozinho, não é mesmo?"
-   },
    "type": "listen",
    "skill": "listening",
-   "text": "Du bist einsam, nicht wahr?",
+   "text": "Ich kann Tom dabei nicht helfen.",
    "rate": 0.8,
    "options": [
     "Pouca importa quanto isto custa.",
-    "Você se sente sozinho, não é mesmo?",
-    "Podemos ajudá-lo de algum modo?"
+    "Não posso ajudar o Tom com isso.",
+    "Minha cabeça dói."
    ],
    "answer": 1,
    "why": [
     "“Pouca importa quanto isto custa.” se diz “Egal wie viel es kostet.”.",
     "",
-    "“Podemos ajudá-lo de algum modo?” se diz “Können wir irgendwie helfen?”."
+    "“Minha cabeça dói.” se diz “Mein Kopf tut weh.”."
    ]
   },
   {
@@ -261,88 +251,89 @@
   },
   {
    "id": "de-w07-a7-s6",
-   "explanation": "irgendwie = de algum jeito",
+   "explanation": "Kopf = cabeça",
    "example": {
-    "text": "Können wir irgendwie helfen?",
-    "translation": "Podemos ajudá-lo de algum modo?"
+    "text": "Mein Kopf tut weh.",
+    "translation": "Minha cabeça dói."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Können wir ___ helfen? (Podemos ajudá-lo de algum modo?)",
+   "prompt": "Mein ___ tut weh. (Minha cabeça dói.)",
    "answers": [
-    "irgendwie"
+    "Kopf"
    ]
   },
   {
    "id": "de-w07-a7-s7",
-   "explanation": "Mama = mamãe",
+   "explanation": "draußen = lá fora",
    "example": {
-    "text": "Wann gibt es Abendessen, Mama?",
-    "translation": "Quando vamos jantar, mamãe?"
+    "text": "Draußen ist es kalt.",
+    "translation": "Lá fora está frio."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Wann gibt es Abendessen, Mama?",
+   "text": "Draußen ist es kalt.",
    "rate": 0.8,
    "options": [
-    "Por favor, venha na próxima sexta-feira.",
-    "É interessante, não é?",
-    "Quando vamos jantar, mamãe?"
+    "Preocupo-me muito com ela.",
+    "Esta é a nossa única chance.",
+    "Lá fora está frio."
    ],
    "answer": 2,
    "why": [
-    "“Por favor, venha na próxima sexta-feira.” se diz “Kommen Sie bitte am nächsten Freitag!”.",
-    "“É interessante, não é?” se diz “Interessant, nicht wahr?”.",
+    "“Preocupo-me muito com ela.” se diz “Ich mache mir um sie große Sorgen.”.",
+    "“Esta é a nossa única chance.” se diz “Das ist unsere einzige Chance.”.",
     ""
    ]
   },
   {
    "id": "de-w07-a7-s8",
-   "explanation": "nächsten = próximo",
+   "explanation": "Sorgen = preocupações",
    "example": {
-    "text": "Kommen Sie bitte am nächsten Freitag!",
-    "translation": "Por favor, venha na próxima sexta-feira."
+    "text": "Ich mache mir um sie große Sorgen.",
+    "translation": "Preocupo-me muito com ela."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Por favor, venha na próxima sexta-feira.”",
+   "prompt": "Monte: “Preocupo-me muito com ela.”",
    "tokens": [
-    "Kommen",
-    "Sie",
-    "bitte",
-    "am",
-    "nächsten",
-    "Freitag"
+    "Ich",
+    "mache",
+    "mir",
+    "um",
+    "sie",
+    "große",
+    "Sorgen"
    ],
-   "answer": "Kommen Sie bitte am nächsten Freitag"
+   "answer": "Ich mache mir um sie große Sorgen"
   },
   {
    "id": "de-w07-a7-s9",
-   "explanation": "Interessant = interessante",
+   "explanation": "einzige = única",
    "example": {
-    "text": "Interessant, nicht wahr?",
-    "translation": "É interessante, não é?"
+    "text": "Das ist unsere einzige Chance.",
+    "translation": "Esta é a nossa única chance."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "___, nicht wahr? (É interessante, não é?)",
+   "prompt": "Das ist unsere ___ Chance. (Esta é a nossa única chance.)",
    "answers": [
-    "Interessant"
+    "einzige"
    ]
   },
   {
    "id": "de-w07-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Beide Mädchen haben blaue Augen.",
+   "text": "Es gibt gute Menschen auf der Welt.",
    "answers": [
-    "Beide Mädchen haben blaue Augen."
+    "Es gibt gute Menschen auf der Welt."
    ],
-   "explanation": "Ambas as meninas têm olhos azuis.",
+   "explanation": "Há pessoas boas no mundo.",
    "lang": "de",
    "example": {
-    "text": "Beide Mädchen haben blaue Augen.",
-    "translation": "Ambas as meninas têm olhos azuis."
+    "text": "Es gibt gute Menschen auf der Welt.",
+    "translation": "Há pessoas boas no mundo."
    }
   },
   {
@@ -395,7 +386,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Beide Mädchen haben blaue Augen.\nKönnen Sie mich bitte zum Flughafen bringen?\nIch kann Tom dabei nicht helfen.",
+  "model": "Es gibt gute Menschen auf der Welt.\nEine andere Welt ist möglich.\nKönnen Sie mich bitte zum Flughafen bringen?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -405,31 +396,31 @@
  "vocabulary": [
   {
    "id": "de-w07-a7-v1",
-   "term": "Mädchen",
-   "translation": "menina",
-   "example": "Beide Mädchen haben blaue Augen.",
-   "exampleTranslation": "Ambas as meninas têm olhos azuis."
+   "term": "Welt",
+   "translation": "mundo",
+   "example": "Es gibt gute Menschen auf der Welt.",
+   "exampleTranslation": "Há pessoas boas no mundo."
   },
   {
    "id": "de-w07-a7-v2",
+   "term": "andere",
+   "translation": "outros, outra",
+   "example": "Eine andere Welt ist möglich.",
+   "exampleTranslation": "Um outro mundo é possível."
+  },
+  {
+   "id": "de-w07-a7-v3",
    "term": "bringen",
    "translation": "levar, trazer",
    "example": "Können Sie mich bitte zum Flughafen bringen?",
    "exampleTranslation": "Poderia me levar ao aeroporto, por favor?"
   },
   {
-   "id": "de-w07-a7-v3",
+   "id": "de-w07-a7-v4",
    "term": "dabei",
    "translation": "junto, presente",
    "example": "Ich kann Tom dabei nicht helfen.",
    "exampleTranslation": "Não posso ajudar o Tom com isso."
-  },
-  {
-   "id": "de-w07-a7-v4",
-   "term": "wahr",
-   "translation": "verdadeiro",
-   "example": "Du bist einsam, nicht wahr?",
-   "exampleTranslation": "Você se sente sozinho, não é mesmo?"
   },
   {
    "id": "de-w07-a7-v5",
@@ -440,31 +431,31 @@
   },
   {
    "id": "de-w07-a7-v6",
-   "term": "irgendwie",
-   "translation": "de algum jeito",
-   "example": "Können wir irgendwie helfen?",
-   "exampleTranslation": "Podemos ajudá-lo de algum modo?"
+   "term": "der Kopf",
+   "translation": "cabeça",
+   "example": "Mein Kopf tut weh.",
+   "exampleTranslation": "Minha cabeça dói."
   },
   {
    "id": "de-w07-a7-v7",
-   "term": "Mama",
-   "translation": "mamãe",
-   "example": "Wann gibt es Abendessen, Mama?",
-   "exampleTranslation": "Quando vamos jantar, mamãe?"
+   "term": "draußen",
+   "translation": "lá fora",
+   "example": "Draußen ist es kalt.",
+   "exampleTranslation": "Lá fora está frio."
   },
   {
    "id": "de-w07-a7-v8",
-   "term": "nächsten",
-   "translation": "próximo",
-   "example": "Kommen Sie bitte am nächsten Freitag!",
-   "exampleTranslation": "Por favor, venha na próxima sexta-feira."
+   "term": "Sorgen",
+   "translation": "preocupações",
+   "example": "Ich mache mir um sie große Sorgen.",
+   "exampleTranslation": "Preocupo-me muito com ela."
   },
   {
    "id": "de-w07-a7-v9",
-   "term": "Interessant",
-   "translation": "interessante",
-   "example": "Interessant, nicht wahr?",
-   "exampleTranslation": "É interessante, não é?"
+   "term": "einzige",
+   "translation": "única",
+   "example": "Das ist unsere einzige Chance.",
+   "exampleTranslation": "Esta é a nossa única chance."
   },
   {
    "id": "de-w07-a7-x1",
@@ -489,13 +480,6 @@
   },
   {
    "id": "de-w07-a7-x4",
-   "term": "die",
-   "translation": "a, as, os",
-   "example": "Sie nimmt die blaue Jacke.",
-   "exampleTranslation": "Ela leva a jaqueta azul."
-  },
-  {
-   "id": "de-w07-a7-x5",
    "term": "für",
    "translation": "para, por",
    "example": "Leider hat sie keine Zeit für die Schuhe.",
@@ -503,14 +487,12 @@
   }
  ],
  "sources": [
-  "2390650",
+  "1210477",
+  "3138585",
   "2981913",
   "1952691",
-  "641110",
   "718471",
-  "3243445",
-  "1422972",
-  "2121378",
-  "10685681"
+  "3464346",
+  "6175930"
  ]
 }

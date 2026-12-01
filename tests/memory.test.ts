@@ -1,3 +1,4 @@
+import Dexie from 'dexie'
 import { describe, it, expect, beforeEach } from 'vitest'
 import { db, type ReviewLog } from '../src/lib/db'
 import { dueCards, ensureCards, gradeCard, NEW_PER_DAY } from '../src/lib/srs'
@@ -29,6 +30,33 @@ describe('review history', () => {
     delete old.tables.reviews
     await importBackup(old)
     expect(await db.reviews.count()).toBe(0)
+  })
+})
+
+describe('restoring from a file', () => {
+  it('cards come back due, and can be graded', async () => {
+    await ensureCards(1, ['a', 'b'])
+    const t = now()
+    await gradeCard((await dueCards(1, t))[0], 'again', t)
+    const file = JSON.parse(JSON.stringify(await exportBackup()))
+    await importBackup(file)
+    const later = new Date(t.getTime() + 2 * 86_400_000)
+    const due = await dueCards(1, later)
+    expect(due.map((c) => c.vocabId).sort()).toEqual(['a', 'b'])
+    expect(due.every((c) => c.due instanceof Date)).toBe(true)
+    expect((await gradeCard(due[0], 'good', later)).due.getTime()).toBeGreaterThan(later.getTime())
+  })
+})
+
+describe('devices that restored with the old version', () => {
+  it('get their cards repaired when the app opens', async () => {
+    await db.delete()
+    const old = new Dexie('curso-idiomas')
+    old.version(3).stores({ profile: 'id', enrollments: '++id, language', attempts: '++id', errors: '++id', cards: '++id, enrollmentId, vocabId, [enrollmentId+vocabId], [enrollmentId+due]', completions: '++id', studyDays: '++id', assessments: '++id', reviews: '++id' })
+    await old.table('cards').add({ enrollmentId: 1, vocabId: 'a', due: '2026-01-01T00:00:00.000Z', last_review: '2025-12-01T00:00:00.000Z', stability: 2, difficulty: 5, elapsed_days: 0, scheduled_days: 1, learning_steps: 0, reps: 1, lapses: 0, state: 2 })
+    old.close()
+    await db.open()
+    expect((await dueCards(1, now())).map((c) => c.vocabId)).toEqual(['a'])
   })
 })
 

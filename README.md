@@ -97,3 +97,5 @@ Segredos do repositório: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE
 **Aulas extras (a7, a8):** `scripts/course/packs-*.json` (frases do Tatoeba) e `more-*.txt` (leitura e conversa), montadas por `scripts/build-more.mjs`. **Memória:** toda revisão é gravada em `reviews`; no máximo 15 cartões novos por dia. **Pular** só com prova (`SkipTest`). **Voz:** a gravação fica só na tela; "O app ouve" usa o reconhecimento do navegador.
 
 **Áudio:** `scripts/audio/` grava as vozes (Kokoro em inglês, Piper/Thorsten em alemão) em `public/audio/`. Mudou o conteúdo? Rode `list.mjs <pasta>`, grave o que falta e `list.mjs --index`. **Comemoração:** `src/components/Celebrate.tsx`.
+
+**Cópia na nuvem:** `src/lib/cloud.ts` (entra com código por e-mail; nunca sobrescreve um lado sem perguntar). Para ativar, rode `supabase/migrations/20261201_progress_backup.sql` e siga os passos no topo do arquivo.

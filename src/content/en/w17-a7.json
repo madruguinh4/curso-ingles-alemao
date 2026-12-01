@@ -13,16 +13,12 @@
      "translation": "pai ou mãe"
     },
     {
-     "term": "chain",
-     "translation": "corrente"
+     "term": "quietly",
+     "translation": "em silêncio"
     },
     {
-     "term": "wood",
-     "translation": "madeira"
-    },
-    {
-     "term": "romantic",
-     "translation": "romântico"
+     "term": "chalk",
+     "translation": "giz"
     }
    ]
   },
@@ -37,16 +33,12 @@
      "translation": "pai ou mãe"
     },
     {
-     "term": "chain",
-     "translation": "corrente"
+     "term": "quietly",
+     "translation": "em silêncio"
     },
     {
-     "term": "wood",
-     "translation": "madeira"
-    },
-    {
-     "term": "romantic",
-     "translation": "romântico"
+     "term": "chalk",
+     "translation": "giz"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -55,20 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "actually",
-     "translation": "na verdade"
+     "term": "reduce",
+     "translation": "reduzir"
     },
     {
-     "term": "force",
-     "translation": "força"
+     "term": "wire",
+     "translation": "fio"
     },
     {
-     "term": "license",
-     "translation": "licença"
+     "term": "needle",
+     "translation": "agulha"
     },
     {
-     "term": "Honey",
-     "translation": "mel"
+     "term": "width",
+     "translation": "largura"
     }
    ]
   },
@@ -79,20 +71,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "actually",
-     "translation": "na verdade"
+     "term": "reduce",
+     "translation": "reduzir"
     },
     {
-     "term": "force",
-     "translation": "força"
+     "term": "wire",
+     "translation": "fio"
     },
     {
-     "term": "license",
-     "translation": "licença"
+     "term": "needle",
+     "translation": "agulha"
     },
     {
-     "term": "Honey",
-     "translation": "mel"
+     "term": "width",
+     "translation": "largura"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -101,12 +93,12 @@
    "type": "words",
    "items": [
     {
-     "term": "magic",
-     "translation": "mágica"
+     "term": "Circle",
+     "translation": "círculo"
     },
     {
-     "term": "pepper",
-     "translation": "pimenta"
+     "term": "triangle",
+     "translation": "triângulo"
     },
     {
      "term": "world",
@@ -125,12 +117,12 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "magic",
-     "translation": "mágica"
+     "term": "Circle",
+     "translation": "círculo"
     },
     {
-     "term": "pepper",
-     "translation": "pimenta"
+     "term": "triangle",
+     "translation": "triângulo"
     },
     {
      "term": "world",
@@ -156,181 +148,159 @@
    "rate": 1.05,
    "options": [
     "Não é fácil ser mãe, é?",
-    "Eles formaram uma corrente humana.",
-    "Eu fiz uma mesa de madeira."
+    "Tom fechou a porta silenciosamente.",
+    "Isso é um pedaço de giz."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eles formaram uma corrente humana.” se diz “They formed a human chain.”.",
-    "“Eu fiz uma mesa de madeira.” se diz “I made a wood table.”."
+    "“Tom fechou a porta silenciosamente.” se diz “Tom closed the door quietly.”.",
+    "“Isso é um pedaço de giz.” se diz “That's a piece of chalk.”."
    ]
   },
   {
    "id": "en-w17-a7-s2",
-   "explanation": "chain = corrente",
+   "explanation": "quietly = em silêncio",
    "example": {
-    "text": "They formed a human chain.",
-    "translation": "Eles formaram uma corrente humana."
+    "text": "Tom closed the door quietly.",
+    "translation": "Tom fechou a porta silenciosamente."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eles formaram uma corrente humana.”",
+   "prompt": "Monte: “Tom fechou a porta silenciosamente.”",
    "tokens": [
-    "They",
-    "formed",
-    "a",
-    "human",
-    "chain"
+    "Tom",
+    "closed",
+    "the",
+    "door",
+    "quietly"
    ],
-   "answer": "They formed a human chain"
+   "answer": "Tom closed the door quietly"
   },
   {
    "id": "en-w17-a7-s3",
-   "explanation": "wood = madeira",
+   "explanation": "chalk = giz",
    "example": {
-    "text": "I made a wood table.",
-    "translation": "Eu fiz uma mesa de madeira."
+    "text": "That's a piece of chalk.",
+    "translation": "Isso é um pedaço de giz."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I made a ___ table. (Eu fiz uma mesa de madeira.)",
+   "prompt": "That's a piece of ___. (Isso é um pedaço de giz.)",
    "answers": [
-    "wood"
+    "chalk"
    ]
   },
   {
    "id": "en-w17-a7-s4",
-   "explanation": "romantic = romântico",
+   "explanation": "reduce = reduzir",
    "example": {
-    "text": "It's pretty romantic, isn't it?",
-    "translation": "É bem romântico, não é?"
+    "text": "He tried to reduce his weight.",
+    "translation": "Ele tentou reduzir o seu peso."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "It's pretty romantic, isn't it?",
+   "text": "He tried to reduce his weight.",
    "rate": 1.05,
    "options": [
-    "Na verdade, eu sou professor universitário.",
-    "É bem romântico, não é?",
-    "Você não pode me obrigar a nada."
+    "Esta jaula é feita de arame.",
+    "Ele tentou reduzir o seu peso.",
+    "Você tem agulha e linha?"
    ],
    "answer": 1,
    "why": [
-    "“Na verdade, eu sou professor universitário.” se diz “I'm actually a university teacher.”.",
+    "“Esta jaula é feita de arame.” se diz “This cage is made of wire.”.",
     "",
-    "“Você não pode me obrigar a nada.” se diz “You can't force me to do anything.”."
+    "“Você tem agulha e linha?” se diz “Do you have needle and thread?”."
    ]
   },
   {
    "id": "en-w17-a7-s5",
-   "explanation": "actually = na verdade",
+   "explanation": "wire = fio",
    "example": {
-    "text": "I'm actually a university teacher.",
-    "translation": "Na verdade, eu sou professor universitário."
+    "text": "This cage is made of wire.",
+    "translation": "Esta jaula é feita de arame."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Na verdade, eu sou professor universitário.”",
+   "prompt": "Monte: “Esta jaula é feita de arame.”",
    "tokens": [
-    "I'm",
-    "actually",
-    "a",
-    "university",
-    "teacher"
+    "This",
+    "cage",
+    "is",
+    "made",
+    "of",
+    "wire"
    ],
-   "answer": "I'm actually a university teacher"
+   "answer": "This cage is made of wire"
   },
   {
    "id": "en-w17-a7-s6",
-   "explanation": "force = força",
+   "explanation": "needle = agulha",
    "example": {
-    "text": "You can't force me to do anything.",
-    "translation": "Você não pode me obrigar a nada."
+    "text": "Do you have needle and thread?",
+    "translation": "Você tem agulha e linha?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "You can't ___ me to do anything. (Você não pode me obrigar a nada.)",
+   "prompt": "Do you have ___ and thread? (Você tem agulha e linha?)",
    "answers": [
-    "force"
+    "needle"
    ]
   },
   {
    "id": "en-w17-a7-s7",
-   "explanation": "license = licença",
+   "explanation": "width = largura",
    "example": {
-    "text": "Show me your driving license, please.",
-    "translation": "Mostre-me a sua carteira de habilitação, por favor."
+    "text": "What's the width of this road?",
+    "translation": "Qual é a largura desta rua?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Show me your driving license, please.",
+   "text": "What's the width of this road?",
    "rate": 1.05,
    "options": [
-    "Carinho, posso explicar.",
-    "Mostre-me a sua carteira de habilitação, por favor.",
-    "Você acredita em magia?"
+    "Circule com lápis vermelho.",
+    "Qual é a largura desta rua?",
+    "Isso é um triângulo."
    ],
    "answer": 1,
    "why": [
-    "“Carinho, posso explicar.” se diz “Honey, I can explain.”.",
+    "“Circule com lápis vermelho.” se diz “Circle in red pencil.”.",
     "",
-    "“Você acredita em magia?” se diz “Do you believe in magic?”."
+    "“Isso é um triângulo.” se diz “This is a triangle.”."
    ]
   },
   {
    "id": "en-w17-a7-s8",
-   "explanation": "Honey = mel",
+   "explanation": "Circle = círculo",
    "example": {
-    "text": "Honey, I can explain.",
-    "translation": "Carinho, posso explicar."
+    "text": "Circle in red pencil.",
+    "translation": "Circule com lápis vermelho."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Carinho, posso explicar.”",
+   "prompt": "Monte: “Circule com lápis vermelho.”",
    "tokens": [
-    "Honey",
-    "I",
-    "can",
-    "explain"
+    "Circle",
+    "in",
+    "red",
+    "pencil"
    ],
-   "answer": "Honey I can explain"
+   "answer": "Circle in red pencil"
   },
   {
    "id": "en-w17-a7-s9",
-   "explanation": "magic = mágica",
+   "explanation": "triangle = triângulo",
    "example": {
-    "text": "Do you believe in magic?",
-    "translation": "Você acredita em magia?"
+    "text": "This is a triangle.",
+    "translation": "Isso é um triângulo."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Do you believe in ___? (Você acredita em magia?)",
+   "prompt": "This is a ___. (Isso é um triângulo.)",
    "answers": [
-    "magic"
-   ]
-  },
-  {
-   "id": "en-w17-a7-s10",
-   "explanation": "pepper = pimenta",
-   "example": {
-    "text": "You put in too much pepper.",
-    "translation": "Você põe muita pimenta."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "You put in too much pepper.",
-   "rate": 1.05,
-   "options": [
-    "Você põe muita pimenta.",
-    "Não é fácil ser mãe, é?",
-    "Eles formaram uma corrente humana."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Não é fácil ser mãe, é?” se diz “It's not easy being a parent, is it?”.",
-    "“Eles formaram uma corrente humana.” se diz “They formed a human chain.”."
+    "triangle"
    ]
   },
   {
@@ -398,7 +368,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "It's not easy being a parent, is it?\nThey formed a human chain.\nI made a wood table.",
+  "model": "It's not easy being a parent, is it?\nTom closed the door quietly.\nThat's a piece of chalk.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -415,66 +385,59 @@
   },
   {
    "id": "en-w17-a7-v2",
-   "term": "chain",
-   "translation": "corrente",
-   "example": "They formed a human chain.",
-   "exampleTranslation": "Eles formaram uma corrente humana."
+   "term": "quietly",
+   "translation": "em silêncio",
+   "example": "Tom closed the door quietly.",
+   "exampleTranslation": "Tom fechou a porta silenciosamente."
   },
   {
    "id": "en-w17-a7-v3",
-   "term": "wood",
-   "translation": "madeira",
-   "example": "I made a wood table.",
-   "exampleTranslation": "Eu fiz uma mesa de madeira."
+   "term": "chalk",
+   "translation": "giz",
+   "example": "That's a piece of chalk.",
+   "exampleTranslation": "Isso é um pedaço de giz."
   },
   {
    "id": "en-w17-a7-v4",
-   "term": "romantic",
-   "translation": "romântico",
-   "example": "It's pretty romantic, isn't it?",
-   "exampleTranslation": "É bem romântico, não é?"
+   "term": "reduce",
+   "translation": "reduzir",
+   "example": "He tried to reduce his weight.",
+   "exampleTranslation": "Ele tentou reduzir o seu peso."
   },
   {
    "id": "en-w17-a7-v5",
-   "term": "actually",
-   "translation": "na verdade",
-   "example": "I'm actually a university teacher.",
-   "exampleTranslation": "Na verdade, eu sou professor universitário."
+   "term": "wire",
+   "translation": "fio",
+   "example": "This cage is made of wire.",
+   "exampleTranslation": "Esta jaula é feita de arame."
   },
   {
    "id": "en-w17-a7-v6",
-   "term": "force",
-   "translation": "força",
-   "example": "You can't force me to do anything.",
-   "exampleTranslation": "Você não pode me obrigar a nada."
+   "term": "needle",
+   "translation": "agulha",
+   "example": "Do you have needle and thread?",
+   "exampleTranslation": "Você tem agulha e linha?"
   },
   {
    "id": "en-w17-a7-v7",
-   "term": "license",
-   "translation": "licença",
-   "example": "Show me your driving license, please.",
-   "exampleTranslation": "Mostre-me a sua carteira de habilitação, por favor."
+   "term": "width",
+   "translation": "largura",
+   "example": "What's the width of this road?",
+   "exampleTranslation": "Qual é a largura desta rua?"
   },
   {
    "id": "en-w17-a7-v8",
-   "term": "Honey",
-   "translation": "mel",
-   "example": "Honey, I can explain.",
-   "exampleTranslation": "Carinho, posso explicar."
+   "term": "Circle",
+   "translation": "círculo",
+   "example": "Circle in red pencil.",
+   "exampleTranslation": "Circule com lápis vermelho."
   },
   {
    "id": "en-w17-a7-v9",
-   "term": "magic",
-   "translation": "mágica",
-   "example": "Do you believe in magic?",
-   "exampleTranslation": "Você acredita em magia?"
-  },
-  {
-   "id": "en-w17-a7-v10",
-   "term": "pepper",
-   "translation": "pimenta",
-   "example": "You put in too much pepper.",
-   "exampleTranslation": "Você põe muita pimenta."
+   "term": "triangle",
+   "translation": "triângulo",
+   "example": "This is a triangle.",
+   "exampleTranslation": "Isso é um triângulo."
   },
   {
    "id": "en-w17-a7-x1",
@@ -493,14 +456,13 @@
  ],
  "sources": [
   "4015004",
-  "1516154",
-  "5083513",
-  "4015000",
-  "496113",
-  "1951633",
-  "854428",
-  "1358653",
-  "1648612",
-  "986432"
+  "4013609",
+  "6192333",
+  "301163",
+  "61243",
+  "1017945",
+  "503848",
+  "272426",
+  "2294789"
  ]
 }

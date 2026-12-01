@@ -2,31 +2,23 @@
  "id": "de-w04-a8",
  "weekId": "de-w04",
  "language": "de",
- "title": "Mais palavras e conversa",
+ "title": "Mais palavras, frases reais 2",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "Kopf",
-     "translation": "cabeça"
+     "term": "sage",
+     "translation": "(eu) digo"
     },
     {
-     "term": "Tür",
-     "translation": "porta"
+     "term": "eigentlich",
+     "translation": "na verdade"
     },
     {
-     "term": "überhaupt",
-     "translation": "(überhaupt nicht) nem um pouco"
-    },
-    {
-     "term": "Versuchen",
-     "translation": "tentar"
-    },
-    {
-     "term": "wenig",
-     "translation": "pouco"
+     "term": "bereit",
+     "translation": "pronto, disposto"
     }
    ]
   },
@@ -37,24 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Kopf",
-     "translation": "cabeça"
+     "term": "sage",
+     "translation": "(eu) digo"
     },
     {
-     "term": "Tür",
-     "translation": "porta"
+     "term": "eigentlich",
+     "translation": "na verdade"
     },
     {
-     "term": "überhaupt",
-     "translation": "(überhaupt nicht) nem um pouco"
-    },
-    {
-     "term": "Versuchen",
-     "translation": "tentar"
-    },
-    {
-     "term": "wenig",
-     "translation": "pouco"
+     "term": "bereit",
+     "translation": "pronto, disposto"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "Herz",
-     "translation": "coração"
+     "term": "Tür",
+     "translation": "porta"
     },
     {
-     "term": "Wohin",
-     "translation": "para onde"
+     "term": "ruhig",
+     "translation": "calmo"
     },
     {
-     "term": "schaffen",
-     "translation": "conseguir"
+     "term": "lang",
+     "translation": "longo"
     },
     {
-     "term": "erinnern",
-     "translation": "lembrar"
-    },
-    {
-     "term": "Onkel",
-     "translation": "tio"
+     "term": "überhaupt",
+     "translation": "(überhaupt nicht) nem um pouco"
     }
    ]
   },
@@ -91,109 +71,207 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Herz",
-     "translation": "coração"
+     "term": "Tür",
+     "translation": "porta"
     },
     {
-     "term": "Wohin",
-     "translation": "para onde"
+     "term": "ruhig",
+     "translation": "calmo"
     },
     {
-     "term": "schaffen",
-     "translation": "conseguir"
+     "term": "lang",
+     "translation": "longo"
     },
     {
-     "term": "erinnern",
-     "translation": "lembrar"
+     "term": "überhaupt",
+     "translation": "(überhaupt nicht) nem um pouco"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wenig",
+     "translation": "pouco"
     },
     {
-     "term": "Onkel",
-     "translation": "tio"
+     "term": "bedeutet",
+     "translation": "significa"
+    },
+    {
+     "term": "viel",
+     "translation": "muito"
+    },
+    {
+     "term": "jeden",
+     "translation": "cada, todo"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wenig",
+     "translation": "pouco"
+    },
+    {
+     "term": "bedeutet",
+     "translation": "significa"
+    },
+    {
+     "term": "viel",
+     "translation": "muito"
+    },
+    {
+     "term": "jeden",
+     "translation": "cada, todo"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w04-a8-s1",
-   "explanation": "Kopf = cabeça",
+   "explanation": "sage = (eu) digo",
    "example": {
-    "text": "Ich denke mit dem Kopf.",
-    "translation": "Eu penso com a cabeça."
+    "text": "Ich sage das immer.",
+    "translation": "Eu sempre digo isso."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich denke mit dem Kopf.",
+   "text": "Ich sage das immer.",
    "rate": 0.8,
    "options": [
-    "Não abra esta porta, por favor.",
-    "Eu penso com a cabeça.",
-    "Eu não sei cozinhar, de jeito nenhum."
+    "Na verdade não tenho tempo.",
+    "Eu sempre digo isso.",
+    "Estamos prontos para isso?"
    ],
    "answer": 1,
    "why": [
-    "“Não abra esta porta, por favor.” se diz “Bitte diese Tür nicht öffnen.”.",
+    "“Na verdade não tenho tempo.” se diz “Eigentlich habe ich keine Zeit.”.",
     "",
-    "“Eu não sei cozinhar, de jeito nenhum.” se diz “Ich kann überhaupt nicht kochen.”."
+    "“Estamos prontos para isso?” se diz “Sind wir bereit dafür?”."
    ]
   },
   {
    "id": "de-w04-a8-s2",
+   "explanation": "eigentlich = na verdade",
+   "example": {
+    "text": "Eigentlich habe ich keine Zeit.",
+    "translation": "Na verdade não tenho tempo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Na verdade não tenho tempo.”",
+   "tokens": [
+    "Eigentlich",
+    "habe",
+    "ich",
+    "keine",
+    "Zeit"
+   ],
+   "answer": "Eigentlich habe ich keine Zeit"
+  },
+  {
+   "id": "de-w04-a8-s3",
+   "explanation": "bereit = pronto, disposto",
+   "example": {
+    "text": "Sind wir bereit dafür?",
+    "translation": "Estamos prontos para isso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sind wir ___ dafür? (Estamos prontos para isso?)",
+   "answers": [
+    "bereit"
+   ]
+  },
+  {
+   "id": "de-w04-a8-s4",
    "explanation": "Tür = porta",
    "example": {
     "text": "Bitte diese Tür nicht öffnen.",
     "translation": "Não abra esta porta, por favor."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Não abra esta porta, por favor.”",
-   "tokens": [
-    "Bitte",
-    "diese",
-    "Tür",
-    "nicht",
-    "öffnen"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Bitte diese Tür nicht öffnen.",
+   "rate": 0.8,
+   "options": [
+    "Meu pai é sempre calmo.",
+    "Não abra esta porta, por favor.",
+    "Seus cabelos são longos."
    ],
-   "answer": "Bitte diese Tür nicht öffnen"
+   "answer": 1,
+   "why": [
+    "“Meu pai é sempre calmo.” se diz “Mein Vater ist immer ruhig.”.",
+    "",
+    "“Seus cabelos são longos.” se diz “Ihr Haar ist lang.”."
+   ]
   },
   {
-   "id": "de-w04-a8-s3",
+   "id": "de-w04-a8-s5",
+   "explanation": "ruhig = calmo",
+   "example": {
+    "text": "Mein Vater ist immer ruhig.",
+    "translation": "Meu pai é sempre calmo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu pai é sempre calmo.”",
+   "tokens": [
+    "Mein",
+    "Vater",
+    "ist",
+    "immer",
+    "ruhig"
+   ],
+   "answer": "Mein Vater ist immer ruhig"
+  },
+  {
+   "id": "de-w04-a8-s6",
+   "explanation": "lang = longo",
+   "example": {
+    "text": "Ihr Haar ist lang.",
+    "translation": "Seus cabelos são longos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ihr Haar ist ___. (Seus cabelos são longos.)",
+   "answers": [
+    "lang"
+   ]
+  },
+  {
+   "id": "de-w04-a8-s7",
    "explanation": "überhaupt = (überhaupt nicht) nem um pouco",
    "example": {
     "text": "Ich kann überhaupt nicht kochen.",
     "translation": "Eu não sei cozinhar, de jeito nenhum."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich kann ___ nicht kochen. (Eu não sei cozinhar, de jeito nenhum.)",
-   "answers": [
-    "überhaupt"
-   ]
-  },
-  {
-   "id": "de-w04-a8-s4",
-   "explanation": "Versuchen = tentar",
-   "example": {
-    "text": "Versuchen Sie es selbst.",
-    "translation": "Tente o senhor mesmo!"
-   },
    "type": "listen",
    "skill": "listening",
-   "text": "Versuchen Sie es selbst.",
+   "text": "Ich kann überhaupt nicht kochen.",
    "rate": 0.8,
    "options": [
     "Eu como pouca carne.",
-    "Tente o senhor mesmo!",
-    "Você não tem coração."
+    "Eu não sei cozinhar, de jeito nenhum.",
+    "Com licença, o que isso significa?"
    ],
    "answer": 1,
    "why": [
     "“Eu como pouca carne.” se diz “Ich esse wenig Fleisch.”.",
     "",
-    "“Você não tem coração.” se diz “Sie haben kein Herz.”."
+    "“Com licença, o que isso significa?” se diz “Entschuldigung, was bedeutet das?”."
    ]
   },
   {
-   "id": "de-w04-a8-s5",
+   "id": "de-w04-a8-s8",
    "explanation": "wenig = pouco",
    "example": {
     "text": "Ich esse wenig Fleisch.",
@@ -211,155 +289,76 @@
    "answer": "Ich esse wenig Fleisch"
   },
   {
-   "id": "de-w04-a8-s6",
-   "explanation": "Herz = coração",
-   "example": {
-    "text": "Sie haben kein Herz.",
-    "translation": "Você não tem coração."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Sie haben kein ___. (Você não tem coração.)",
-   "answers": [
-    "Herz"
-   ]
-  },
-  {
-   "id": "de-w04-a8-s7",
-   "explanation": "Wohin = para onde",
-   "example": {
-    "text": "Wohin gehen wir morgen?",
-    "translation": "Aonde vamos amanhã?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Wohin gehen wir morgen?",
-   "rate": 0.8,
-   "options": [
-    "Juntos nós o faremos.",
-    "Aonde vamos amanhã?",
-    "Não consigo me lembrar dele."
-   ],
-   "answer": 1,
-   "why": [
-    "“Juntos nós o faremos.” se diz “Zusammen schaffen wir es.”.",
-    "",
-    "“Não consigo me lembrar dele.” se diz “Ich kann mich nicht an ihn erinnern.”."
-   ]
-  },
-  {
-   "id": "de-w04-a8-s8",
-   "explanation": "schaffen = conseguir",
-   "example": {
-    "text": "Zusammen schaffen wir es.",
-    "translation": "Juntos nós o faremos."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Juntos nós o faremos.”",
-   "tokens": [
-    "Zusammen",
-    "schaffen",
-    "wir",
-    "es"
-   ],
-   "answer": "Zusammen schaffen wir es"
-  },
-  {
    "id": "de-w04-a8-s9",
-   "explanation": "erinnern = lembrar",
+   "explanation": "bedeutet = significa",
    "example": {
-    "text": "Ich kann mich nicht an ihn erinnern.",
-    "translation": "Não consigo me lembrar dele."
+    "text": "Entschuldigung, was bedeutet das?",
+    "translation": "Com licença, o que isso significa?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich kann mich nicht an ihn ___. (Não consigo me lembrar dele.)",
+   "prompt": "Entschuldigung, was ___ das? (Com licença, o que isso significa?)",
    "answers": [
-    "erinnern"
-   ]
-  },
-  {
-   "id": "de-w04-a8-s10",
-   "explanation": "Onkel = tio",
-   "example": {
-    "text": "Ich wohne mit meinem Onkel zusammen.",
-    "translation": "Eu moro com meu tio."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich wohne mit meinem Onkel zusammen.",
-   "rate": 0.8,
-   "options": [
-    "Eu penso com a cabeça.",
-    "Eu moro com meu tio.",
-    "Não abra esta porta, por favor."
-   ],
-   "answer": 1,
-   "why": [
-    "“Eu penso com a cabeça.” se diz “Ich denke mit dem Kopf.”.",
-    "",
-    "“Não abra esta porta, por favor.” se diz “Bitte diese Tür nicht öffnen.”."
+    "bedeutet"
    ]
   },
   {
    "id": "de-w04-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich denke mit dem Kopf.",
+   "text": "Ich sage das immer.",
    "answers": [
-    "Ich denke mit dem Kopf."
+    "Ich sage das immer."
    ],
-   "explanation": "Eu penso com a cabeça.",
+   "explanation": "Eu sempre digo isso.",
    "lang": "de",
    "example": {
-    "text": "Ich denke mit dem Kopf.",
-    "translation": "Eu penso com a cabeça."
+    "text": "Ich sage das immer.",
+    "translation": "Eu sempre digo isso."
    }
   },
   {
-   "id": "de-w04-a8-chat",
-   "type": "chat",
-   "skill": "reading",
-   "explanation": "Responda ao que a pessoa disse.",
-   "speaker": "Ana",
-   "line": {
-    "text": "Wann stehst du auf?",
-    "translation": "Quando você se levanta?"
-   },
-   "options": [
+   "type": "reading",
+   "title": "Zwei Brüder",
+   "sentences": [
     {
-     "text": "Ich stehe um sechs auf.",
-     "translation": "Eu me levanto às seis.",
-     "ok": true,
-     "reply": {
-      "text": "Ich auch!",
-      "translation": "Eu também!"
-     }
+     "text": "Tom und Leo sind Brüder.",
+     "translation": "Tom e Leo são irmãos."
     },
     {
-     "text": "Am Sonntag um elf.",
-     "translation": "No domingo, às onze.",
-     "ok": true,
-     "reply": {
-      "text": "Um elf? Du hast Glück!",
-      "translation": "Às onze? Que sorte!"
-     }
+     "text": "Tom steht um sechs auf und fährt mit dem Bus.",
+     "translation": "Tom se levanta às seis e vai de ônibus."
     },
     {
-     "text": "Ich schlafe um elf.",
-     "translation": "Eu durmo às onze.",
-     "ok": false,
-     "reply": {
-      "text": "Und wann stehst du auf?",
-      "translation": "E quando você se levanta?"
-     },
-     "why": "Ela perguntou a hora de se levantar (aufstehen), não de dormir."
+     "text": "Leo schläft immer und isst viel.",
+     "translation": "Leo sempre dorme e come muito."
+    },
+    {
+     "text": "Jeden Tag kocht Tom, und Leo trinkt Kaffee.",
+     "translation": "Todo dia Tom cozinha, e Leo toma café."
     }
+   ]
+  },
+  {
+   "id": "de-w04-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que Tom faz todo dia?",
+   "options": [
+    "Cozinha",
+    "Dorme",
+    "Toma café"
+   ],
+   "answer": 0,
+   "explanation": "Cozinha.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
    ],
    "example": {
-    "text": "Ich stehe um sechs auf.",
-    "translation": "Eu me levanto às seis."
+    "text": "Jeden Tag kocht Tom, und Leo trinkt Kaffee.",
+    "translation": "Todo dia Tom cozinha, e Leo toma café."
    }
   }
  ],
@@ -368,7 +367,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich denke mit dem Kopf.\nBitte diese Tür nicht öffnen.\nIch kann überhaupt nicht kochen.",
+  "model": "Ich sage das immer.\nEigentlich habe ich keine Zeit.\nSind wir bereit dafür?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -378,85 +377,89 @@
  "vocabulary": [
   {
    "id": "de-w04-a8-v1",
-   "term": "Kopf",
-   "translation": "cabeça",
-   "example": "Ich denke mit dem Kopf.",
-   "exampleTranslation": "Eu penso com a cabeça."
+   "term": "sage",
+   "translation": "(eu) digo",
+   "example": "Ich sage das immer.",
+   "exampleTranslation": "Eu sempre digo isso."
   },
   {
    "id": "de-w04-a8-v2",
+   "term": "eigentlich",
+   "translation": "na verdade",
+   "example": "Eigentlich habe ich keine Zeit.",
+   "exampleTranslation": "Na verdade não tenho tempo."
+  },
+  {
+   "id": "de-w04-a8-v3",
+   "term": "bereit",
+   "translation": "pronto, disposto",
+   "example": "Sind wir bereit dafür?",
+   "exampleTranslation": "Estamos prontos para isso?"
+  },
+  {
+   "id": "de-w04-a8-v4",
    "term": "Tür",
    "translation": "porta",
    "example": "Bitte diese Tür nicht öffnen.",
    "exampleTranslation": "Não abra esta porta, por favor."
   },
   {
-   "id": "de-w04-a8-v3",
+   "id": "de-w04-a8-v5",
+   "term": "ruhig",
+   "translation": "calmo",
+   "example": "Mein Vater ist immer ruhig.",
+   "exampleTranslation": "Meu pai é sempre calmo."
+  },
+  {
+   "id": "de-w04-a8-v6",
+   "term": "lang",
+   "translation": "longo",
+   "example": "Ihr Haar ist lang.",
+   "exampleTranslation": "Seus cabelos são longos."
+  },
+  {
+   "id": "de-w04-a8-v7",
    "term": "überhaupt",
    "translation": "(überhaupt nicht) nem um pouco",
    "example": "Ich kann überhaupt nicht kochen.",
    "exampleTranslation": "Eu não sei cozinhar, de jeito nenhum."
   },
   {
-   "id": "de-w04-a8-v4",
-   "term": "Versuchen",
-   "translation": "tentar",
-   "example": "Versuchen Sie es selbst.",
-   "exampleTranslation": "Tente o senhor mesmo!"
-  },
-  {
-   "id": "de-w04-a8-v5",
+   "id": "de-w04-a8-v8",
    "term": "wenig",
    "translation": "pouco",
    "example": "Ich esse wenig Fleisch.",
    "exampleTranslation": "Eu como pouca carne."
   },
   {
-   "id": "de-w04-a8-v6",
-   "term": "Herz",
-   "translation": "coração",
-   "example": "Sie haben kein Herz.",
-   "exampleTranslation": "Você não tem coração."
-  },
-  {
-   "id": "de-w04-a8-v7",
-   "term": "Wohin",
-   "translation": "para onde",
-   "example": "Wohin gehen wir morgen?",
-   "exampleTranslation": "Aonde vamos amanhã?"
-  },
-  {
-   "id": "de-w04-a8-v8",
-   "term": "schaffen",
-   "translation": "conseguir",
-   "example": "Zusammen schaffen wir es.",
-   "exampleTranslation": "Juntos nós o faremos."
-  },
-  {
    "id": "de-w04-a8-v9",
-   "term": "erinnern",
-   "translation": "lembrar",
-   "example": "Ich kann mich nicht an ihn erinnern.",
-   "exampleTranslation": "Não consigo me lembrar dele."
+   "term": "bedeutet",
+   "translation": "significa",
+   "example": "Entschuldigung, was bedeutet das?",
+   "exampleTranslation": "Com licença, o que isso significa?"
   },
   {
-   "id": "de-w04-a8-v10",
-   "term": "Onkel",
-   "translation": "tio",
-   "example": "Ich wohne mit meinem Onkel zusammen.",
-   "exampleTranslation": "Eu moro com meu tio."
+   "id": "de-w04-a8-x1",
+   "term": "viel",
+   "translation": "muito",
+   "example": "Leo schläft immer und isst viel.",
+   "exampleTranslation": "Leo sempre dorme e come muito."
+  },
+  {
+   "id": "de-w04-a8-x2",
+   "term": "jeden",
+   "translation": "cada, todo",
+   "example": "Jeden Tag kocht Tom, und Leo trinkt Kaffee.",
+   "exampleTranslation": "Todo dia Tom cozinha, e Leo toma café."
   }
  ],
  "sources": [
-  "13388846",
+  "7684814",
+  "3609911",
   "532250",
+  "11477979",
   "6323923",
-  "1343605",
   "6173010",
-  "989089",
-  "7830828",
-  "6369922",
-  "6321672",
-  "358078"
+  "13972503"
  ]
 }

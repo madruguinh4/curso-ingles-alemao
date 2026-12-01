@@ -13,12 +13,16 @@
      "translation": "bem, provavelmente"
     },
     {
-     "term": "Sorgen",
-     "translation": "preocupações"
+     "term": "Spaß",
+     "translation": "diversão"
     },
     {
-     "term": "große",
-     "translation": "grande"
+     "term": "gedacht",
+     "translation": "pensado"
+    },
+    {
+     "term": "aufhören",
+     "translation": "parar"
     }
    ]
   },
@@ -33,12 +37,16 @@
      "translation": "bem, provavelmente"
     },
     {
-     "term": "Sorgen",
-     "translation": "preocupações"
+     "term": "Spaß",
+     "translation": "diversão"
     },
     {
-     "term": "große",
-     "translation": "grande"
+     "term": "gedacht",
+     "translation": "pensado"
+    },
+    {
+     "term": "aufhören",
+     "translation": "parar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "Spaß",
-     "translation": "diversão"
+     "term": "Sinn",
+     "translation": "sentido"
     },
     {
-     "term": "Glaubst",
-     "translation": "(você) acha"
+     "term": "lachen",
+     "translation": "rir"
     },
     {
-     "term": "Mensch",
-     "translation": "ser humano"
+     "term": "Schritt",
+     "translation": "passo"
     },
     {
-     "term": "gedacht",
-     "translation": "pensado"
+     "term": "Erinnerst",
+     "translation": "(te) lembras"
     }
    ]
   },
@@ -71,20 +79,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Spaß",
-     "translation": "diversão"
+     "term": "Sinn",
+     "translation": "sentido"
     },
     {
-     "term": "Glaubst",
-     "translation": "(você) acha"
+     "term": "lachen",
+     "translation": "rir"
     },
     {
-     "term": "Mensch",
-     "translation": "ser humano"
+     "term": "Schritt",
+     "translation": "passo"
     },
     {
-     "term": "gedacht",
-     "translation": "pensado"
+     "term": "Erinnerst",
+     "translation": "(te) lembras"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -92,6 +100,10 @@
   {
    "type": "words",
    "items": [
+    {
+     "term": "Versprechen",
+     "translation": "prometer"
+    },
     {
      "term": "Chef",
      "translation": "chefe"
@@ -116,6 +128,10 @@
    "skill": "reading",
    "prompt": "Ligue os pares.",
    "pairs": [
+    {
+     "term": "Versprechen",
+     "translation": "prometer"
+    },
     {
      "term": "Chef",
      "translation": "chefe"
@@ -148,128 +164,155 @@
    "rate": 0.95,
    "options": [
     "Eu não me sinto bem.",
-    "Não se preocupe conosco!",
-    "Preocupo-me muito com ela."
+    "Aprender é divertido.",
+    "Hoje, lembrei-me de você."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Não se preocupe conosco!” se diz “Mach dir um uns keine Sorgen!”.",
-    "“Preocupo-me muito com ela.” se diz “Ich mache mir um sie große Sorgen.”."
+    "“Aprender é divertido.” se diz “Lernen macht Spaß.”.",
+    "“Hoje, lembrei-me de você.” se diz “Heute habe ich an dich gedacht.”."
    ]
   },
   {
    "id": "de-w13-a7-s2",
-   "explanation": "Sorgen = preocupações",
-   "example": {
-    "text": "Mach dir um uns keine Sorgen!",
-    "translation": "Não se preocupe conosco!"
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Não se preocupe conosco!”",
-   "tokens": [
-    "Mach",
-    "dir",
-    "um",
-    "uns",
-    "keine",
-    "Sorgen"
-   ],
-   "answer": "Mach dir um uns keine Sorgen"
-  },
-  {
-   "id": "de-w13-a7-s3",
-   "explanation": "große = grande",
-   "example": {
-    "text": "Ich mache mir um sie große Sorgen.",
-    "translation": "Preocupo-me muito com ela."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich mache mir um sie ___ Sorgen. (Preocupo-me muito com ela.)",
-   "answers": [
-    "große"
-   ]
-  },
-  {
-   "id": "de-w13-a7-s4",
    "explanation": "Spaß = diversão",
    "example": {
     "text": "Lernen macht Spaß.",
     "translation": "Aprender é divertido."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Lernen macht Spaß.",
-   "rate": 0.95,
-   "options": [
-    "Você acha que a Mary gosta de você?",
-    "Aprender é divertido.",
-    "Você não é pessoa em quem se possa confiar."
-   ],
-   "answer": 1,
-   "why": [
-    "“Você acha que a Mary gosta de você?” se diz “Glaubst du, dass Maria dich mag?”.",
-    "",
-    "“Você não é pessoa em quem se possa confiar.” se diz “Du bist kein Mensch, dem man vertrauen kann.”."
-   ]
-  },
-  {
-   "id": "de-w13-a7-s5",
-   "explanation": "Glaubst = (você) acha",
-   "example": {
-    "text": "Glaubst du, dass Maria dich mag?",
-    "translation": "Você acha que a Mary gosta de você?"
-   },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você acha que a Mary gosta de você?”",
+   "prompt": "Monte: “Aprender é divertido.”",
    "tokens": [
-    "Glaubst",
-    "du",
-    "dass",
-    "Maria",
-    "dich",
-    "mag"
+    "Lernen",
+    "macht",
+    "Spaß"
    ],
-   "answer": "Glaubst du dass Maria dich mag"
+   "answer": "Lernen macht Spaß"
   },
   {
-   "id": "de-w13-a7-s6",
-   "explanation": "Mensch = ser humano",
-   "example": {
-    "text": "Du bist kein Mensch, dem man vertrauen kann.",
-    "translation": "Você não é pessoa em quem se possa confiar."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Du bist kein ___, dem man vertrauen kann. (Você não é pessoa em quem se possa confiar.)",
-   "answers": [
-    "Mensch"
-   ]
-  },
-  {
-   "id": "de-w13-a7-s7",
+   "id": "de-w13-a7-s3",
    "explanation": "gedacht = pensado",
    "example": {
     "text": "Heute habe ich an dich gedacht.",
     "translation": "Hoje, lembrei-me de você."
    },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Heute habe ich an dich ___. (Hoje, lembrei-me de você.)",
+   "answers": [
+    "gedacht"
+   ]
+  },
+  {
+   "id": "de-w13-a7-s4",
+   "explanation": "aufhören = parar",
+   "example": {
+    "text": "Warum sollte ich aufhören?",
+    "translation": "Porque é que eu deveria parar?"
+   },
    "type": "listen",
    "skill": "listening",
-   "text": "Heute habe ich an dich gedacht.",
+   "text": "Warum sollte ich aufhören?",
    "rate": 0.95,
    "options": [
-    "Eu não me sinto bem.",
-    "Hoje, lembrei-me de você.",
-    "Não se preocupe conosco!"
+    "Isso tem sentido.",
+    "Porque é que eu deveria parar?",
+    "Eu não consigo parar de rir."
    ],
    "answer": 1,
    "why": [
-    "“Eu não me sinto bem.” se diz “Ich fühle mich nicht wohl.”.",
+    "“Isso tem sentido.” se diz “Das macht Sinn.”.",
     "",
-    "“Não se preocupe conosco!” se diz “Mach dir um uns keine Sorgen!”."
+    "“Eu não consigo parar de rir.” se diz “Ich kann nicht aufhören zu lachen.”."
+   ]
+  },
+  {
+   "id": "de-w13-a7-s5",
+   "explanation": "Sinn = sentido",
+   "example": {
+    "text": "Das macht Sinn.",
+    "translation": "Isso tem sentido."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isso tem sentido.”",
+   "tokens": [
+    "Das",
+    "macht",
+    "Sinn"
+   ],
+   "answer": "Das macht Sinn"
+  },
+  {
+   "id": "de-w13-a7-s6",
+   "explanation": "lachen = rir",
+   "example": {
+    "text": "Ich kann nicht aufhören zu lachen.",
+    "translation": "Eu não consigo parar de rir."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich kann nicht aufhören zu ___. (Eu não consigo parar de rir.)",
+   "answers": [
+    "lachen"
+   ]
+  },
+  {
+   "id": "de-w13-a7-s7",
+   "explanation": "Schritt = passo",
+   "example": {
+    "text": "Mach den ersten Schritt.",
+    "translation": "Dê o primeiro passo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mach den ersten Schritt.",
+   "rate": 0.95,
+   "options": [
+    "Você lembra de mim?",
+    "Dê o primeiro passo.",
+    "Cumpra a sua palavra."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você lembra de mim?” se diz “Erinnerst du dich an mich?”.",
+    "",
+    "“Cumpra a sua palavra.” se diz “Halte dich an dein Versprechen.”."
+   ]
+  },
+  {
+   "id": "de-w13-a7-s8",
+   "explanation": "Erinnerst = (te) lembras",
+   "example": {
+    "text": "Erinnerst du dich an mich?",
+    "translation": "Você lembra de mim?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você lembra de mim?”",
+   "tokens": [
+    "Erinnerst",
+    "du",
+    "dich",
+    "an",
+    "mich"
+   ],
+   "answer": "Erinnerst du dich an mich"
+  },
+  {
+   "id": "de-w13-a7-s9",
+   "explanation": "Versprechen = prometer",
+   "example": {
+    "text": "Halte dich an dein Versprechen.",
+    "translation": "Cumpra a sua palavra."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Halte dich an dein ___. (Cumpra a sua palavra.)",
+   "answers": [
+    "Versprechen"
    ]
   },
   {
@@ -337,7 +380,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich fühle mich nicht wohl.\nMach dir um uns keine Sorgen!\nIch mache mir um sie große Sorgen.",
+  "model": "Ich fühle mich nicht wohl.\nLernen macht Spaß.\nHeute habe ich an dich gedacht.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -354,45 +397,59 @@
   },
   {
    "id": "de-w13-a7-v2",
-   "term": "Sorgen",
-   "translation": "preocupações",
-   "example": "Mach dir um uns keine Sorgen!",
-   "exampleTranslation": "Não se preocupe conosco!"
-  },
-  {
-   "id": "de-w13-a7-v3",
-   "term": "große",
-   "translation": "grande",
-   "example": "Ich mache mir um sie große Sorgen.",
-   "exampleTranslation": "Preocupo-me muito com ela."
-  },
-  {
-   "id": "de-w13-a7-v4",
    "term": "Spaß",
    "translation": "diversão",
    "example": "Lernen macht Spaß.",
    "exampleTranslation": "Aprender é divertido."
   },
   {
-   "id": "de-w13-a7-v5",
-   "term": "Glaubst",
-   "translation": "(você) acha",
-   "example": "Glaubst du, dass Maria dich mag?",
-   "exampleTranslation": "Você acha que a Mary gosta de você?"
-  },
-  {
-   "id": "de-w13-a7-v6",
-   "term": "Mensch",
-   "translation": "ser humano",
-   "example": "Du bist kein Mensch, dem man vertrauen kann.",
-   "exampleTranslation": "Você não é pessoa em quem se possa confiar."
-  },
-  {
-   "id": "de-w13-a7-v7",
+   "id": "de-w13-a7-v3",
    "term": "gedacht",
    "translation": "pensado",
    "example": "Heute habe ich an dich gedacht.",
    "exampleTranslation": "Hoje, lembrei-me de você."
+  },
+  {
+   "id": "de-w13-a7-v4",
+   "term": "aufhören",
+   "translation": "parar",
+   "example": "Warum sollte ich aufhören?",
+   "exampleTranslation": "Porque é que eu deveria parar?"
+  },
+  {
+   "id": "de-w13-a7-v5",
+   "term": "Sinn",
+   "translation": "sentido",
+   "example": "Das macht Sinn.",
+   "exampleTranslation": "Isso tem sentido."
+  },
+  {
+   "id": "de-w13-a7-v6",
+   "term": "lachen",
+   "translation": "rir",
+   "example": "Ich kann nicht aufhören zu lachen.",
+   "exampleTranslation": "Eu não consigo parar de rir."
+  },
+  {
+   "id": "de-w13-a7-v7",
+   "term": "Schritt",
+   "translation": "passo",
+   "example": "Mach den ersten Schritt.",
+   "exampleTranslation": "Dê o primeiro passo."
+  },
+  {
+   "id": "de-w13-a7-v8",
+   "term": "Erinnerst",
+   "translation": "(te) lembras",
+   "example": "Erinnerst du dich an mich?",
+   "exampleTranslation": "Você lembra de mim?"
+  },
+  {
+   "id": "de-w13-a7-v9",
+   "term": "Versprechen",
+   "translation": "prometer",
+   "example": "Halte dich an dein Versprechen.",
+   "exampleTranslation": "Cumpra a sua palavra."
   },
   {
    "id": "de-w13-a7-x1",
@@ -425,11 +482,13 @@
  ],
  "sources": [
   "1470884",
-  "6167180",
-  "3464346",
   "7761446",
-  "9942453",
-  "2911870",
-  "4542431"
+  "4542431",
+  "9387786",
+  "782049",
+  "1693288",
+  "13534430",
+  "338746",
+  "446626"
  ]
 }

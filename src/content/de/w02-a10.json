@@ -2,31 +2,31 @@
  "id": "de-w02-a10",
  "weekId": "de-w02",
  "language": "de",
- "title": "Mais palavras, frases reais 4",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "Professor",
-     "translation": "professor (universidade)"
+     "term": "Plan",
+     "translation": "plano"
     },
     {
-     "term": "wünschen",
-     "translation": "desejar"
+     "term": "geworden",
+     "translation": "tornado"
     },
     {
-     "term": "Nachmittag",
-     "translation": "tarde (período)"
+     "term": "rufen",
+     "translation": "chamar"
     },
     {
-     "term": "Deutsche",
-     "translation": "alemã, alemães"
+     "term": "lebt",
+     "translation": "(ele) vive"
     },
     {
-     "term": "sprichst",
-     "translation": "(você) fala"
+     "term": "erklären",
+     "translation": "explicar"
     }
    ]
   },
@@ -37,24 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Professor",
-     "translation": "professor (universidade)"
+     "term": "Plan",
+     "translation": "plano"
     },
     {
-     "term": "wünschen",
-     "translation": "desejar"
+     "term": "geworden",
+     "translation": "tornado"
     },
     {
-     "term": "Nachmittag",
-     "translation": "tarde (período)"
+     "term": "rufen",
+     "translation": "chamar"
     },
     {
-     "term": "Deutsche",
-     "translation": "alemã, alemães"
+     "term": "lebt",
+     "translation": "(ele) vive"
     },
     {
-     "term": "sprichst",
-     "translation": "(você) fala"
+     "term": "erklären",
+     "translation": "explicar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "morgens",
-     "translation": "de manhã"
+     "term": "interessiert",
+     "translation": "interessado"
     },
     {
-     "term": "ähnlich",
-     "translation": "parecido"
+     "term": "unglaublich",
+     "translation": "incrível"
     },
     {
-     "term": "Pferde",
-     "translation": "cavalos"
+     "term": "Zeig",
+     "translation": "mostre"
     },
     {
-     "term": "enttäuscht",
-     "translation": "decepcionado"
+     "term": "perfekt",
+     "translation": "perfeito"
     },
     {
-     "term": "Sprachen",
-     "translation": "línguas"
+     "term": "lernst",
+     "translation": "(você) aprende"
     }
    ]
   },
@@ -91,226 +91,256 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "morgens",
-     "translation": "de manhã"
+     "term": "interessiert",
+     "translation": "interessado"
     },
     {
-     "term": "ähnlich",
-     "translation": "parecido"
+     "term": "unglaublich",
+     "translation": "incrível"
     },
     {
-     "term": "Pferde",
-     "translation": "cavalos"
+     "term": "Zeig",
+     "translation": "mostre"
     },
     {
-     "term": "enttäuscht",
-     "translation": "decepcionado"
+     "term": "perfekt",
+     "translation": "perfeito"
     },
     {
-     "term": "Sprachen",
-     "translation": "línguas"
+     "term": "lernst",
+     "translation": "(você) aprende"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w02-a10-s1",
-   "explanation": "Professor = professor (universidade)",
+   "explanation": "Plan = plano",
    "example": {
-    "text": "Ich bin Professor.",
-    "translation": "Sou professor."
+    "text": "Das ist mein Plan.",
+    "translation": "Este é o meu plano."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich bin Professor.",
+   "text": "Das ist mein Plan.",
    "rate": 0.8,
    "options": [
-    "Sou professor.",
-    "Que deseja a senhora?",
-    "Me liga amanhã de tarde."
+    "Este é o meu plano.",
+    "Maria e eu nos tornamos bons amigos.",
+    "Nós ligamos."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Que deseja a senhora?” se diz “Was wünschen Sie?”.",
-    "“Me liga amanhã de tarde.” se diz “Ruf mich morgen Nachmittag an.”."
+    "“Maria e eu nos tornamos bons amigos.” se diz “Mary und ich sind gute Freunde geworden.”.",
+    "“Nós ligamos.” se diz “Wir rufen an.”."
    ]
   },
   {
    "id": "de-w02-a10-s2",
-   "explanation": "wünschen = desejar",
+   "explanation": "geworden = tornado",
    "example": {
-    "text": "Was wünschen Sie?",
-    "translation": "Que deseja a senhora?"
+    "text": "Mary und ich sind gute Freunde geworden.",
+    "translation": "Maria e eu nos tornamos bons amigos."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Que deseja a senhora?”",
+   "prompt": "Monte: “Maria e eu nos tornamos bons amigos.”",
    "tokens": [
-    "Was",
-    "wünschen",
-    "Sie"
+    "Mary",
+    "und",
+    "ich",
+    "sind",
+    "gute",
+    "Freunde",
+    "geworden"
    ],
-   "answer": "Was wünschen Sie"
+   "answer": "Mary und ich sind gute Freunde geworden"
   },
   {
    "id": "de-w02-a10-s3",
-   "explanation": "Nachmittag = tarde (período)",
+   "explanation": "rufen = chamar",
    "example": {
-    "text": "Ruf mich morgen Nachmittag an.",
-    "translation": "Me liga amanhã de tarde."
+    "text": "Wir rufen an.",
+    "translation": "Nós ligamos."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ruf mich morgen ___ an. (Me liga amanhã de tarde.)",
+   "prompt": "Wir ___ an. (Nós ligamos.)",
    "answers": [
-    "Nachmittag"
+    "rufen"
    ]
   },
   {
    "id": "de-w02-a10-s4",
-   "explanation": "Deutsche = alemã, alemães",
+   "explanation": "lebt = (ele) vive",
    "example": {
-    "text": "Ich bin Deutsche.",
-    "translation": "Eu sou alemã."
+    "text": "Er lebt allein.",
+    "translation": "Ele mora sozinho."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich bin Deutsche.",
+   "text": "Er lebt allein.",
    "rate": 0.8,
    "options": [
-    "Você fala alemão.",
-    "Eu sou alemã.",
-    "Eu trabalho de manhã."
+    "O senhor pode explicar isso?",
+    "Ele mora sozinho.",
+    "Isso me interessa."
    ],
    "answer": 1,
    "why": [
-    "“Você fala alemão.” se diz “Du sprichst Deutsch.”.",
+    "“O senhor pode explicar isso?” se diz “Können Sie das bitte erklären?”.",
     "",
-    "“Eu trabalho de manhã.” se diz “Ich arbeite morgens.”."
+    "“Isso me interessa.” se diz “Das interessiert mich.”."
    ]
   },
   {
    "id": "de-w02-a10-s5",
-   "explanation": "sprichst = (você) fala",
+   "explanation": "erklären = explicar",
    "example": {
-    "text": "Du sprichst Deutsch.",
-    "translation": "Você fala alemão."
+    "text": "Können Sie das bitte erklären?",
+    "translation": "O senhor pode explicar isso?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você fala alemão.”",
+   "prompt": "Monte: “O senhor pode explicar isso?”",
    "tokens": [
-    "Du",
-    "sprichst",
-    "Deutsch"
+    "Können",
+    "Sie",
+    "das",
+    "bitte",
+    "erklären"
    ],
-   "answer": "Du sprichst Deutsch"
+   "answer": "Können Sie das bitte erklären"
   },
   {
    "id": "de-w02-a10-s6",
-   "explanation": "morgens = de manhã",
+   "explanation": "interessiert = interessado",
    "example": {
-    "text": "Ich arbeite morgens.",
-    "translation": "Eu trabalho de manhã."
+    "text": "Das interessiert mich.",
+    "translation": "Isso me interessa."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich arbeite ___. (Eu trabalho de manhã.)",
+   "prompt": "Das ___ mich. (Isso me interessa.)",
    "answers": [
-    "morgens"
+    "interessiert"
    ]
   },
   {
    "id": "de-w02-a10-s7",
-   "explanation": "ähnlich = parecido",
+   "explanation": "unglaublich = incrível",
    "example": {
-    "text": "Tom sieht mir ähnlich.",
-    "translation": "Tom se parece comigo."
+    "text": "Es ist unglaublich!",
+    "translation": "Isso é incrível!"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Tom sieht mir ähnlich.",
+   "text": "Es ist unglaublich!",
    "rate": 0.8,
    "options": [
-    "Os cavalos são animais.",
-    "Tom se parece comigo.",
-    "Eu estou decepcionado."
+    "Me mostre do que você é capaz.",
+    "Isso é incrível!",
+    "Ela é perfeita!"
    ],
    "answer": 1,
    "why": [
-    "“Os cavalos são animais.” se diz “Pferde sind Tiere.”.",
+    "“Me mostre do que você é capaz.” se diz “Zeig mir, was du kannst.”.",
     "",
-    "“Eu estou decepcionado.” se diz “Ich bin enttäuscht.”."
+    "“Ela é perfeita!” se diz “Sie ist perfekt!”."
    ]
   },
   {
    "id": "de-w02-a10-s8",
-   "explanation": "Pferde = cavalos",
+   "explanation": "Zeig = mostre",
    "example": {
-    "text": "Pferde sind Tiere.",
-    "translation": "Os cavalos são animais."
+    "text": "Zeig mir, was du kannst.",
+    "translation": "Me mostre do que você é capaz."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Os cavalos são animais.”",
+   "prompt": "Monte: “Me mostre do que você é capaz.”",
    "tokens": [
-    "Pferde",
-    "sind",
-    "Tiere"
+    "Zeig",
+    "mir",
+    "was",
+    "du",
+    "kannst"
    ],
-   "answer": "Pferde sind Tiere"
+   "answer": "Zeig mir was du kannst"
   },
   {
    "id": "de-w02-a10-s9",
-   "explanation": "enttäuscht = decepcionado",
+   "explanation": "perfekt = perfeito",
    "example": {
-    "text": "Ich bin enttäuscht.",
-    "translation": "Eu estou decepcionado."
+    "text": "Sie ist perfekt!",
+    "translation": "Ela é perfeita!"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich bin ___. (Eu estou decepcionado.)",
+   "prompt": "Sie ist ___! (Ela é perfeita!)",
    "answers": [
-    "enttäuscht"
-   ]
-  },
-  {
-   "id": "de-w02-a10-s10",
-   "explanation": "Sprachen = línguas",
-   "example": {
-    "text": "Was lernen wir? Sprachen.",
-    "translation": "O que estudamos? Idiomas."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Was lernen wir? Sprachen.",
-   "rate": 0.8,
-   "options": [
-    "Sou professor.",
-    "Que deseja a senhora?",
-    "O que estudamos? Idiomas."
-   ],
-   "answer": 2,
-   "why": [
-    "“Sou professor.” se diz “Ich bin Professor.”.",
-    "“Que deseja a senhora?” se diz “Was wünschen Sie?”.",
-    ""
+    "perfekt"
    ]
   },
   {
    "id": "de-w02-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich bin Professor.",
+   "text": "Das ist mein Plan.",
    "answers": [
-    "Ich bin Professor."
+    "Das ist mein Plan."
    ],
-   "explanation": "Sou professor.",
+   "explanation": "Este é o meu plano.",
    "lang": "de",
    "example": {
-    "text": "Ich bin Professor.",
-    "translation": "Sou professor."
+    "text": "Das ist mein Plan.",
+    "translation": "Este é o meu plano."
+   }
+  },
+  {
+   "id": "de-w02-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Was machst du beruflich?",
+    "translation": "O que você faz profissionalmente?"
+   },
+   "options": [
+    {
+     "text": "Ich bin Lehrerin.",
+     "translation": "Eu sou professora.",
+     "ok": true,
+     "reply": {
+      "text": "Toll! Ich arbeite im Krankenhaus.",
+      "translation": "Que legal! Eu trabalho no hospital."
+     }
+    },
+    {
+     "text": "Ich bin Student.",
+     "translation": "Eu sou estudante.",
+     "ok": true,
+     "reply": {
+      "text": "Was lernst du?",
+      "translation": "O que você estuda?"
+     }
+    },
+    {
+     "text": "Ich bin zwanzig Jahre alt.",
+     "translation": "Eu tenho vinte anos.",
+     "ok": false,
+     "reply": {
+      "text": "Und was machst du?",
+      "translation": "E o que você faz?"
+     },
+     "why": "Ele perguntou o que você faz, não a sua idade."
+    }
+   ],
+   "example": {
+    "text": "Ich bin Lehrerin.",
+    "translation": "Eu sou professora."
    }
   }
  ],
@@ -319,7 +349,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich bin Professor.\nWas wünschen Sie?\nRuf mich morgen Nachmittag an.",
+  "model": "Das ist mein Plan.\nMary und ich sind gute Freunde geworden.\nWir rufen an.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -329,85 +359,83 @@
  "vocabulary": [
   {
    "id": "de-w02-a10-v1",
-   "term": "Professor",
-   "translation": "professor (universidade)",
-   "example": "Ich bin Professor.",
-   "exampleTranslation": "Sou professor."
+   "term": "Plan",
+   "translation": "plano",
+   "example": "Das ist mein Plan.",
+   "exampleTranslation": "Este é o meu plano."
   },
   {
    "id": "de-w02-a10-v2",
-   "term": "wünschen",
-   "translation": "desejar",
-   "example": "Was wünschen Sie?",
-   "exampleTranslation": "Que deseja a senhora?"
+   "term": "geworden",
+   "translation": "tornado",
+   "example": "Mary und ich sind gute Freunde geworden.",
+   "exampleTranslation": "Maria e eu nos tornamos bons amigos."
   },
   {
    "id": "de-w02-a10-v3",
-   "term": "Nachmittag",
-   "translation": "tarde (período)",
-   "example": "Ruf mich morgen Nachmittag an.",
-   "exampleTranslation": "Me liga amanhã de tarde."
+   "term": "rufen",
+   "translation": "chamar",
+   "example": "Wir rufen an.",
+   "exampleTranslation": "Nós ligamos."
   },
   {
    "id": "de-w02-a10-v4",
-   "term": "Deutsche",
-   "translation": "alemã, alemães",
-   "example": "Ich bin Deutsche.",
-   "exampleTranslation": "Eu sou alemã."
+   "term": "lebt",
+   "translation": "(ele) vive",
+   "example": "Er lebt allein.",
+   "exampleTranslation": "Ele mora sozinho."
   },
   {
    "id": "de-w02-a10-v5",
-   "term": "sprichst",
-   "translation": "(você) fala",
-   "example": "Du sprichst Deutsch.",
-   "exampleTranslation": "Você fala alemão."
+   "term": "erklären",
+   "translation": "explicar",
+   "example": "Können Sie das bitte erklären?",
+   "exampleTranslation": "O senhor pode explicar isso?"
   },
   {
    "id": "de-w02-a10-v6",
-   "term": "morgens",
-   "translation": "de manhã",
-   "example": "Ich arbeite morgens.",
-   "exampleTranslation": "Eu trabalho de manhã."
+   "term": "interessiert",
+   "translation": "interessado",
+   "example": "Das interessiert mich.",
+   "exampleTranslation": "Isso me interessa."
   },
   {
    "id": "de-w02-a10-v7",
-   "term": "ähnlich",
-   "translation": "parecido",
-   "example": "Tom sieht mir ähnlich.",
-   "exampleTranslation": "Tom se parece comigo."
+   "term": "unglaublich",
+   "translation": "incrível",
+   "example": "Es ist unglaublich!",
+   "exampleTranslation": "Isso é incrível!"
   },
   {
    "id": "de-w02-a10-v8",
-   "term": "Pferde",
-   "translation": "cavalos",
-   "example": "Pferde sind Tiere.",
-   "exampleTranslation": "Os cavalos são animais."
+   "term": "Zeig",
+   "translation": "mostre",
+   "example": "Zeig mir, was du kannst.",
+   "exampleTranslation": "Me mostre do que você é capaz."
   },
   {
    "id": "de-w02-a10-v9",
-   "term": "enttäuscht",
-   "translation": "decepcionado",
-   "example": "Ich bin enttäuscht.",
-   "exampleTranslation": "Eu estou decepcionado."
+   "term": "perfekt",
+   "translation": "perfeito",
+   "example": "Sie ist perfekt!",
+   "exampleTranslation": "Ela é perfeita!"
   },
   {
-   "id": "de-w02-a10-v10",
-   "term": "Sprachen",
-   "translation": "línguas",
-   "example": "Was lernen wir? Sprachen.",
-   "exampleTranslation": "O que estudamos? Idiomas."
+   "id": "de-w02-a10-x1",
+   "term": "lernst",
+   "translation": "(você) aprende",
+   "example": "Was lernst du?",
+   "exampleTranslation": "O que você estuda?"
   }
  ],
  "sources": [
-  "897646",
-  "1104131",
-  "3949660",
-  "5885511",
-  "3231965",
-  "1995522",
-  "6384028",
-  "1222817",
-  "423306",
-  "4921424"
+  "3767319",
+  "351712",
+  "9941854",
+  "375503",
+  "6171689",
+  "512218",
+  "9960378",
+  "9939996"
  ]
 }

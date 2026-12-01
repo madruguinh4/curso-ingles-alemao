@@ -1,0 +1,377 @@
+{
+ "id": "de-w07-a11",
+ "weekId": "de-w07",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Geschmack",
+     "translation": "sabor"
+    },
+    {
+     "term": "Holz",
+     "translation": "madeira"
+    },
+    {
+     "term": "grün",
+     "translation": "verde"
+    },
+    {
+     "term": "Unterricht",
+     "translation": "aula"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Geschmack",
+     "translation": "sabor"
+    },
+    {
+     "term": "Holz",
+     "translation": "madeira"
+    },
+    {
+     "term": "grün",
+     "translation": "verde"
+    },
+    {
+     "term": "Unterricht",
+     "translation": "aula"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "pünktlich",
+     "translation": "pontual"
+    },
+    {
+     "term": "Dienstag",
+     "translation": "terça-feira"
+    },
+    {
+     "term": "Donnerstag",
+     "translation": "quinta-feira"
+    },
+    {
+     "term": "Steine",
+     "translation": "pedras"
+    },
+    {
+     "term": "Universität",
+     "translation": "universidade"
+    }
+   ]
+  },
+  {
+   "id": "de-w07-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "pünktlich",
+     "translation": "pontual"
+    },
+    {
+     "term": "Dienstag",
+     "translation": "terça-feira"
+    },
+    {
+     "term": "Donnerstag",
+     "translation": "quinta-feira"
+    },
+    {
+     "term": "Steine",
+     "translation": "pedras"
+    },
+    {
+     "term": "Universität",
+     "translation": "universidade"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w07-a11-s1",
+   "explanation": "Geschmack = sabor",
+   "example": {
+    "text": "Der Geschmack ist sehr gut.",
+    "translation": "O sabor é muito bom."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Geschmack ist sehr gut.",
+   "rate": 0.8,
+   "options": [
+    "A mesa é de madeira.",
+    "A maçã não é verde.",
+    "O sabor é muito bom."
+   ],
+   "answer": 2,
+   "why": [
+    "“A mesa é de madeira.” se diz “Der Tisch ist aus Holz.”.",
+    "“A maçã não é verde.” se diz “Der Apfel ist nicht grün.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w07-a11-s2",
+   "explanation": "Holz = madeira",
+   "example": {
+    "text": "Der Tisch ist aus Holz.",
+    "translation": "A mesa é de madeira."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A mesa é de madeira.”",
+   "tokens": [
+    "Der",
+    "Tisch",
+    "ist",
+    "aus",
+    "Holz"
+   ],
+   "answer": "Der Tisch ist aus Holz"
+  },
+  {
+   "id": "de-w07-a11-s3",
+   "explanation": "grün = verde",
+   "example": {
+    "text": "Der Apfel ist nicht grün.",
+    "translation": "A maçã não é verde."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der Apfel ist nicht ___. (A maçã não é verde.)",
+   "answers": [
+    "grün"
+   ]
+  },
+  {
+   "id": "de-w07-a11-s4",
+   "explanation": "Unterricht = aula",
+   "example": {
+    "text": "Der Unterricht ist fast vorbei.",
+    "translation": "A aula está quase terminando."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Unterricht ist fast vorbei.",
+   "rate": 0.8,
+   "options": [
+    "A aula está quase terminando.",
+    "O ônibus está pontual hoje.",
+    "Hoje é terça-feira."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O ônibus está pontual hoje.” se diz “Der Bus ist heute pünktlich.”.",
+    "“Hoje é terça-feira.” se diz “Heute ist Dienstag.”."
+   ]
+  },
+  {
+   "id": "de-w07-a11-s5",
+   "explanation": "pünktlich = pontual",
+   "example": {
+    "text": "Der Bus ist heute pünktlich.",
+    "translation": "O ônibus está pontual hoje."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O ônibus está pontual hoje.”",
+   "tokens": [
+    "Der",
+    "Bus",
+    "ist",
+    "heute",
+    "pünktlich"
+   ],
+   "answer": "Der Bus ist heute pünktlich"
+  },
+  {
+   "id": "de-w07-a11-s6",
+   "explanation": "Dienstag = terça-feira",
+   "example": {
+    "text": "Heute ist Dienstag.",
+    "translation": "Hoje é terça-feira."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Heute ist ___. (Hoje é terça-feira.)",
+   "answers": [
+    "Dienstag"
+   ]
+  },
+  {
+   "id": "de-w07-a11-s7",
+   "explanation": "Donnerstag = quinta-feira",
+   "example": {
+    "text": "Nach dem Donnerstag kommt der Freitag.",
+    "translation": "Depois de quinta-feira, é sexta-feira."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Nach dem Donnerstag kommt der Freitag.",
+   "rate": 0.8,
+   "options": [
+    "Depois de quinta-feira, é sexta-feira.",
+    "Pedras não nadam.",
+    "Minha irmã está estudando na universidade."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Pedras não nadam.” se diz “Steine können nicht schwimmen.”.",
+    "“Minha irmã está estudando na universidade.” se diz “Meine Schwester studiert an der Universität.”."
+   ]
+  },
+  {
+   "id": "de-w07-a11-s8",
+   "explanation": "Steine = pedras",
+   "example": {
+    "text": "Steine können nicht schwimmen.",
+    "translation": "Pedras não nadam."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Pedras não nadam.”",
+   "tokens": [
+    "Steine",
+    "können",
+    "nicht",
+    "schwimmen"
+   ],
+   "answer": "Steine können nicht schwimmen"
+  },
+  {
+   "id": "de-w07-a11-s9",
+   "explanation": "Universität = universidade",
+   "example": {
+    "text": "Meine Schwester studiert an der Universität.",
+    "translation": "Minha irmã está estudando na universidade."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Meine Schwester studiert an der ___. (Minha irmã está estudando na universidade.)",
+   "answers": [
+    "Universität"
+   ]
+  },
+  {
+   "id": "de-w07-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Der Geschmack ist sehr gut.",
+   "answers": [
+    "Der Geschmack ist sehr gut."
+   ],
+   "explanation": "O sabor é muito bom.",
+   "lang": "de",
+   "example": {
+    "text": "Der Geschmack ist sehr gut.",
+    "translation": "O sabor é muito bom."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w07-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Der Geschmack ist sehr gut.\nDer Tisch ist aus Holz.\nDer Apfel ist nicht grün.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w07-a11-v1",
+   "term": "der Geschmack",
+   "translation": "sabor",
+   "example": "Der Geschmack ist sehr gut.",
+   "exampleTranslation": "O sabor é muito bom."
+  },
+  {
+   "id": "de-w07-a11-v2",
+   "term": "Holz",
+   "translation": "madeira",
+   "example": "Der Tisch ist aus Holz.",
+   "exampleTranslation": "A mesa é de madeira."
+  },
+  {
+   "id": "de-w07-a11-v3",
+   "term": "grün",
+   "translation": "verde",
+   "example": "Der Apfel ist nicht grün.",
+   "exampleTranslation": "A maçã não é verde."
+  },
+  {
+   "id": "de-w07-a11-v4",
+   "term": "Unterricht",
+   "translation": "aula",
+   "example": "Der Unterricht ist fast vorbei.",
+   "exampleTranslation": "A aula está quase terminando."
+  },
+  {
+   "id": "de-w07-a11-v5",
+   "term": "pünktlich",
+   "translation": "pontual",
+   "example": "Der Bus ist heute pünktlich.",
+   "exampleTranslation": "O ônibus está pontual hoje."
+  },
+  {
+   "id": "de-w07-a11-v6",
+   "term": "Dienstag",
+   "translation": "terça-feira",
+   "example": "Heute ist Dienstag.",
+   "exampleTranslation": "Hoje é terça-feira."
+  },
+  {
+   "id": "de-w07-a11-v7",
+   "term": "Donnerstag",
+   "translation": "quinta-feira",
+   "example": "Nach dem Donnerstag kommt der Freitag.",
+   "exampleTranslation": "Depois de quinta-feira, é sexta-feira."
+  },
+  {
+   "id": "de-w07-a11-v8",
+   "term": "Steine",
+   "translation": "pedras",
+   "example": "Steine können nicht schwimmen.",
+   "exampleTranslation": "Pedras não nadam."
+  },
+  {
+   "id": "de-w07-a11-v9",
+   "term": "Universität",
+   "translation": "universidade",
+   "example": "Meine Schwester studiert an der Universität.",
+   "exampleTranslation": "Minha irmã está estudando na universidade."
+  }
+ ],
+ "sources": [
+  "2592273",
+  "10063533",
+  "14026708",
+  "3321290",
+  "10694645",
+  "659535",
+  "6167534"
+ ]
+}

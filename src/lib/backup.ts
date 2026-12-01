@@ -19,6 +19,13 @@ export async function exportBackup(): Promise<Backup> {
   return { app: 'curso-idiomas', version: 1, exportedAt: new Date().toISOString(), tables }
 }
 
+/** No arquivo as datas viram texto; sem converter de volta, o cartão nunca mais venceria. */
+function revive(row: unknown): unknown {
+  const c = { ...(row as Record<string, unknown>) }
+  for (const k of ['due', 'last_review']) if (typeof c[k] === 'string') c[k] = new Date(c[k] as string)
+  return c
+}
+
 /** Valida e aplica a cópia numa transação: ou entra tudo, ou nada muda. */
 export async function importBackup(data: unknown): Promise<void> {
   const b = data as Partial<Backup> | null
@@ -29,7 +36,7 @@ export async function importBackup(data: unknown): Promise<void> {
   await db.transaction('rw', TABLES.map((t) => db.table(t)), async () => {
     for (const t of TABLES) {
       await db.table(t).clear()
-      await db.table(t).bulkAdd(b.tables![t])
+      await db.table(t).bulkAdd(t === 'cards' ? b.tables![t].map(revive) : b.tables![t])
     }
   })
 }

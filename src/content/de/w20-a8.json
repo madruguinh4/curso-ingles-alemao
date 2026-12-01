@@ -1,0 +1,195 @@
+{
+ "id": "de-w20-a8",
+ "weekId": "de-w20",
+ "language": "de",
+ "title": "Leitura: Das Geld zurück",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "beschwert",
+     "translation": "reclamado"
+    },
+    {
+     "term": "gelöst",
+     "translation": "resolvido"
+    }
+   ]
+  },
+  {
+   "id": "de-w20-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "beschwert",
+     "translation": "reclamado"
+    },
+    {
+     "term": "gelöst",
+     "translation": "resolvido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w20-a8-s1",
+   "explanation": "Letzten Monat habe ich eine Lampe im Internet bestellt. = No mês passado encomendei uma luminária na internet.",
+   "example": {
+    "text": "Letzten Monat habe ich eine Lampe im Internet bestellt.",
+    "translation": "No mês passado encomendei uma luminária na internet."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Letzten Monat habe ich eine Lampe im Internet bestellt.",
+   "rate": 1.05,
+   "options": [
+    "Ela estava quebrada, por isso reclamei.",
+    "Disseram que eu receberia meu dinheiro de volta.",
+    "No mês passado encomendei uma luminária na internet."
+   ],
+   "answer": 2,
+   "why": [
+    "“Ela estava quebrada, por isso reclamei.” se diz “Sie war kaputt, deshalb habe ich mich beschwert.”.",
+    "“Disseram que eu receberia meu dinheiro de volta.” se diz “Mir wurde gesagt, dass ich mein Geld zurückbekomme.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w20-a8-s2",
+   "explanation": "Sie war kaputt, deshalb habe ich mich beschwert. = Ela estava quebrada, por isso reclamei.",
+   "example": {
+    "text": "Sie war kaputt, deshalb habe ich mich beschwert.",
+    "translation": "Ela estava quebrada, por isso reclamei."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela estava quebrada, por isso reclamei.”",
+   "tokens": [
+    "Sie",
+    "war",
+    "kaputt",
+    "deshalb",
+    "habe",
+    "ich",
+    "mich",
+    "beschwert"
+   ],
+   "answer": "Sie war kaputt deshalb habe ich mich beschwert"
+  },
+  {
+   "id": "de-w20-a8-s3",
+   "explanation": "Mir wurde gesagt, dass ich mein Geld zurückbekomme. = Disseram que eu receberia meu dinheiro de volta.",
+   "example": {
+    "text": "Mir wurde gesagt, dass ich mein Geld zurückbekomme.",
+    "translation": "Disseram que eu receberia meu dinheiro de volta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mir wurde gesagt, dass ich mein Geld zurückbekomme.",
+   "rate": 1.05,
+   "options": [
+    "Disseram que eu receberia meu dinheiro de volta.",
+    "O problema foi resolvido, e o chefe foi muito simpático.",
+    "No mês passado encomendei uma luminária na internet."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O problema foi resolvido, e o chefe foi muito simpático.” se diz “Das Problem wurde gelöst, und der Chef war sehr nett.”.",
+    "“No mês passado encomendei uma luminária na internet.” se diz “Letzten Monat habe ich eine Lampe im Internet bestellt.”."
+   ]
+  },
+  {
+   "id": "de-w20-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Das Problem wurde gelöst, und der Chef war sehr nett.",
+   "answers": [
+    "Das Problem wurde gelöst, und der Chef war sehr nett."
+   ],
+   "explanation": "O problema foi resolvido, e o chefe foi muito simpático.",
+   "lang": "de",
+   "example": {
+    "text": "Das Problem wurde gelöst, und der Chef war sehr nett.",
+    "translation": "O problema foi resolvido, e o chefe foi muito simpático."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Das Geld zurück",
+   "sentences": [
+    {
+     "text": "Letzten Monat habe ich eine Lampe im Internet bestellt.",
+     "translation": "No mês passado encomendei uma luminária na internet."
+    },
+    {
+     "text": "Sie war kaputt, deshalb habe ich mich beschwert.",
+     "translation": "Ela estava quebrada, por isso reclamei."
+    },
+    {
+     "text": "Mir wurde gesagt, dass ich mein Geld zurückbekomme.",
+     "translation": "Disseram que eu receberia meu dinheiro de volta."
+    },
+    {
+     "text": "Das Problem wurde gelöst, und der Chef war sehr nett.",
+     "translation": "O problema foi resolvido, e o chefe foi muito simpático."
+    }
+   ]
+  },
+  {
+   "id": "de-w20-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Como terminou?",
+   "options": [
+    "Não devolveram o dinheiro",
+    "Mandaram outra luminária",
+    "O problema foi resolvido"
+   ],
+   "answer": 2,
+   "explanation": "O problema foi resolvido.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Das Problem wurde gelöst, und der Chef war sehr nett.",
+    "translation": "O problema foi resolvido, e o chefe foi muito simpático."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w20-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Letzten Monat habe ich eine Lampe im Internet bestellt.\nSie war kaputt, deshalb habe ich mich beschwert.\nMir wurde gesagt, dass ich mein Geld zurückbekomme.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w20-a8-x1",
+   "term": "beschwert",
+   "translation": "reclamado",
+   "example": "Sie war kaputt, deshalb habe ich mich beschwert.",
+   "exampleTranslation": "Ela estava quebrada, por isso reclamei."
+  },
+  {
+   "id": "de-w20-a8-x2",
+   "term": "gelöst",
+   "translation": "resolvido",
+   "example": "Das Problem wurde gelöst, und der Chef war sehr nett.",
+   "exampleTranslation": "O problema foi resolvido, e o chefe foi muito simpático."
+  }
+ ],
+ "sources": []
+}

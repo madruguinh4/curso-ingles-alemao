@@ -1,0 +1,380 @@
+{
+ "id": "en-w16-a12",
+ "weekId": "en-w16",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "experiment",
+     "translation": "experimento"
+    },
+    {
+     "term": "hammer",
+     "translation": "martelo"
+    },
+    {
+     "term": "nail",
+     "translation": "prego, unha"
+    },
+    {
+     "term": "screw",
+     "translation": "parafuso"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "experiment",
+     "translation": "experimento"
+    },
+    {
+     "term": "hammer",
+     "translation": "martelo"
+    },
+    {
+     "term": "nail",
+     "translation": "prego, unha"
+    },
+    {
+     "term": "screw",
+     "translation": "parafuso"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "string",
+     "translation": "barbante"
+    },
+    {
+     "term": "thread",
+     "translation": "linha"
+    },
+    {
+     "term": "cloth",
+     "translation": "pano"
+    },
+    {
+     "term": "leather",
+     "translation": "couro"
+    },
+    {
+     "term": "cotton",
+     "translation": "algodão"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "string",
+     "translation": "barbante"
+    },
+    {
+     "term": "thread",
+     "translation": "linha"
+    },
+    {
+     "term": "cloth",
+     "translation": "pano"
+    },
+    {
+     "term": "leather",
+     "translation": "couro"
+    },
+    {
+     "term": "cotton",
+     "translation": "algodão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w16-a12-s1",
+   "explanation": "experiment = experimento",
+   "example": {
+    "text": "The experiment has to begin.",
+    "translation": "O experimento tem de começar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "The experiment has to begin.",
+   "rate": 1.05,
+   "options": [
+    "Olha aquele martelão.",
+    "Quebrei uma unha.",
+    "O experimento tem de começar."
+   ],
+   "answer": 2,
+   "why": [
+    "“Olha aquele martelão.” se diz “Look at that big hammer.”.",
+    "“Quebrei uma unha.” se diz “I broke a nail.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w16-a12-s2",
+   "explanation": "hammer = martelo",
+   "example": {
+    "text": "Look at that big hammer.",
+    "translation": "Olha aquele martelão."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Olha aquele martelão.”",
+   "tokens": [
+    "Look",
+    "at",
+    "that",
+    "big",
+    "hammer"
+   ],
+   "answer": "Look at that big hammer"
+  },
+  {
+   "id": "en-w16-a12-s3",
+   "explanation": "nail = prego, unha",
+   "example": {
+    "text": "I broke a nail.",
+    "translation": "Quebrei uma unha."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I broke a ___. (Quebrei uma unha.)",
+   "answers": [
+    "nail"
+   ]
+  },
+  {
+   "id": "en-w16-a12-s4",
+   "explanation": "screw = parafuso",
+   "example": {
+    "text": "This screw is loose.",
+    "translation": "Este parafuso está solto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "This screw is loose.",
+   "rate": 1.05,
+   "options": [
+    "A corda é muito fraca.",
+    "Eu iniciei este tópico.",
+    "Este parafuso está solto."
+   ],
+   "answer": 2,
+   "why": [
+    "“A corda é muito fraca.” se diz “The string is very weak.”.",
+    "“Eu iniciei este tópico.” se diz “I started this thread.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w16-a12-s5",
+   "explanation": "string = barbante",
+   "example": {
+    "text": "The string is very weak.",
+    "translation": "A corda é muito fraca."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A corda é muito fraca.”",
+   "tokens": [
+    "The",
+    "string",
+    "is",
+    "very",
+    "weak"
+   ],
+   "answer": "The string is very weak"
+  },
+  {
+   "id": "en-w16-a12-s6",
+   "explanation": "thread = linha",
+   "example": {
+    "text": "I started this thread.",
+    "translation": "Eu iniciei este tópico."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I started this ___. (Eu iniciei este tópico.)",
+   "answers": [
+    "thread"
+   ]
+  },
+  {
+   "id": "en-w16-a12-s7",
+   "explanation": "cloth = pano",
+   "example": {
+    "text": "She spread a cloth over the table.",
+    "translation": "Ela estendeu uma toalha na mesa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She spread a cloth over the table.",
+   "rate": 1.05,
+   "options": [
+    "Isso é um cinto de couro.",
+    "Esta é uma toalha de algodão?",
+    "Ela estendeu uma toalha na mesa."
+   ],
+   "answer": 2,
+   "why": [
+    "“Isso é um cinto de couro.” se diz “That is a leather belt.”.",
+    "“Esta é uma toalha de algodão?” se diz “Is this a cotton towel?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w16-a12-s8",
+   "explanation": "leather = couro",
+   "example": {
+    "text": "That is a leather belt.",
+    "translation": "Isso é um cinto de couro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isso é um cinto de couro.”",
+   "tokens": [
+    "That",
+    "is",
+    "a",
+    "leather",
+    "belt"
+   ],
+   "answer": "That is a leather belt"
+  },
+  {
+   "id": "en-w16-a12-s9",
+   "explanation": "cotton = algodão",
+   "example": {
+    "text": "Is this a cotton towel?",
+    "translation": "Esta é uma toalha de algodão?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Is this a ___ towel? (Esta é uma toalha de algodão?)",
+   "answers": [
+    "cotton"
+   ]
+  },
+  {
+   "id": "en-w16-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "The experiment has to begin.",
+   "answers": [
+    "The experiment has to begin."
+   ],
+   "explanation": "O experimento tem de começar.",
+   "lang": "en",
+   "example": {
+    "text": "The experiment has to begin.",
+    "translation": "O experimento tem de começar."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w16-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "The experiment has to begin.\nLook at that big hammer.\nI broke a nail.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w16-a12-v1",
+   "term": "experiment",
+   "translation": "experimento",
+   "example": "The experiment has to begin.",
+   "exampleTranslation": "O experimento tem de começar."
+  },
+  {
+   "id": "en-w16-a12-v2",
+   "term": "hammer",
+   "translation": "martelo",
+   "example": "Look at that big hammer.",
+   "exampleTranslation": "Olha aquele martelão."
+  },
+  {
+   "id": "en-w16-a12-v3",
+   "term": "nail",
+   "translation": "prego, unha",
+   "example": "I broke a nail.",
+   "exampleTranslation": "Quebrei uma unha."
+  },
+  {
+   "id": "en-w16-a12-v4",
+   "term": "screw",
+   "translation": "parafuso",
+   "example": "This screw is loose.",
+   "exampleTranslation": "Este parafuso está solto."
+  },
+  {
+   "id": "en-w16-a12-v5",
+   "term": "string",
+   "translation": "barbante",
+   "example": "The string is very weak.",
+   "exampleTranslation": "A corda é muito fraca."
+  },
+  {
+   "id": "en-w16-a12-v6",
+   "term": "thread",
+   "translation": "linha",
+   "example": "I started this thread.",
+   "exampleTranslation": "Eu iniciei este tópico."
+  },
+  {
+   "id": "en-w16-a12-v7",
+   "term": "cloth",
+   "translation": "pano",
+   "example": "She spread a cloth over the table.",
+   "exampleTranslation": "Ela estendeu uma toalha na mesa."
+  },
+  {
+   "id": "en-w16-a12-v8",
+   "term": "leather",
+   "translation": "couro",
+   "example": "That is a leather belt.",
+   "exampleTranslation": "Isso é um cinto de couro."
+  },
+  {
+   "id": "en-w16-a12-v9",
+   "term": "cotton",
+   "translation": "algodão",
+   "example": "Is this a cotton towel?",
+   "exampleTranslation": "Esta é uma toalha de algodão?"
+  }
+ ],
+ "sources": [
+  "1510226",
+  "68002",
+  "1318534",
+  "1225943",
+  "49979",
+  "556795",
+  "311622",
+  "67079",
+  "8549730"
+ ]
+}

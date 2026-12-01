@@ -9,16 +9,24 @@
    "type": "words",
    "items": [
     {
-     "term": "genau",
-     "translation": "exato"
-    },
-    {
      "term": "bekommen",
      "translation": "receber"
     },
     {
-     "term": "Augen",
-     "translation": "olhos"
+     "term": "große",
+     "translation": "grande"
+    },
+    {
+     "term": "gewesen",
+     "translation": "sido, estado"
+    },
+    {
+     "term": "sagst",
+     "translation": "(você) diz"
+    },
+    {
+     "term": "Chance",
+     "translation": "chance"
     }
    ]
   },
@@ -29,16 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "genau",
-     "translation": "exato"
-    },
-    {
      "term": "bekommen",
      "translation": "receber"
     },
     {
-     "term": "Augen",
-     "translation": "olhos"
+     "term": "große",
+     "translation": "grande"
+    },
+    {
+     "term": "gewesen",
+     "translation": "sido, estado"
+    },
+    {
+     "term": "sagst",
+     "translation": "(você) diz"
+    },
+    {
+     "term": "Chance",
+     "translation": "chance"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "sagst",
-     "translation": "(você) diz"
+     "term": "Mama",
+     "translation": "mamãe"
     },
     {
-     "term": "Chance",
-     "translation": "chance"
+     "term": "laufen",
+     "translation": "correr, andar"
     },
     {
      "term": "Probleme",
      "translation": "problemas"
     },
     {
-     "term": "sitzen",
-     "translation": "estar sentado"
+     "term": "ziehen",
+     "translation": "puxar"
+    },
+    {
+     "term": "der",
+     "translation": "o (palavra masculina)"
     }
    ]
   },
@@ -71,62 +91,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "sagst",
-     "translation": "(você) diz"
+     "term": "Mama",
+     "translation": "mamãe"
     },
     {
-     "term": "Chance",
-     "translation": "chance"
+     "term": "laufen",
+     "translation": "correr, andar"
     },
     {
      "term": "Probleme",
      "translation": "problemas"
     },
     {
-     "term": "sitzen",
-     "translation": "estar sentado"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "großes",
-     "translation": "grande"
-    },
-    {
-     "term": "Fotos",
-     "translation": "fotos"
-    },
-    {
-     "term": "sauber",
-     "translation": "limpo"
-    },
-    {
-     "term": "der",
-     "translation": "o (palavra masculina)"
-    }
-   ]
-  },
-  {
-   "id": "de-w06-a7-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "großes",
-     "translation": "grande"
-    },
-    {
-     "term": "Fotos",
-     "translation": "fotos"
-    },
-    {
-     "term": "sauber",
-     "translation": "limpo"
+     "term": "ziehen",
+     "translation": "puxar"
     },
     {
      "term": "der",
@@ -137,60 +115,58 @@
   },
   {
    "id": "de-w06-a7-s1",
-   "explanation": "genau = exato",
-   "example": {
-    "text": "Ich erinnere mich nicht genau.",
-    "translation": "Eu não recordo com precisão."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich erinnere mich nicht genau.",
-   "rate": 0.8,
-   "options": [
-    "Eu não recordo com precisão.",
-    "De mim ele ganhou um livro.",
-    "Abram os olhos."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“De mim ele ganhou um livro.” se diz “Von mir hat er ein Buch bekommen.”.",
-    "“Abram os olhos.” se diz “Öffnet eure Augen.”."
-   ]
-  },
-  {
-   "id": "de-w06-a7-s2",
    "explanation": "bekommen = receber",
    "example": {
     "text": "Von mir hat er ein Buch bekommen.",
     "translation": "De mim ele ganhou um livro."
    },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Von mir hat er ein Buch bekommen.",
+   "rate": 0.8,
+   "options": [
+    "De mim ele ganhou um livro.",
+    "Ele tem uma família grande.",
+    "Tom tem sido legal com todo o mundo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ele tem uma família grande.” se diz “Er hat eine große Familie.”.",
+    "“Tom tem sido legal com todo o mundo.” se diz “Tom ist zu allen nett gewesen.”."
+   ]
+  },
+  {
+   "id": "de-w06-a7-s2",
+   "explanation": "große = grande",
+   "example": {
+    "text": "Er hat eine große Familie.",
+    "translation": "Ele tem uma família grande."
+   },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “De mim ele ganhou um livro.”",
+   "prompt": "Monte: “Ele tem uma família grande.”",
    "tokens": [
-    "Von",
-    "mir",
+    "Er",
     "hat",
-    "er",
-    "ein",
-    "Buch",
-    "bekommen"
+    "eine",
+    "große",
+    "Familie"
    ],
-   "answer": "Von mir hat er ein Buch bekommen"
+   "answer": "Er hat eine große Familie"
   },
   {
    "id": "de-w06-a7-s3",
-   "explanation": "Augen = olhos",
+   "explanation": "gewesen = sido, estado",
    "example": {
-    "text": "Öffnet eure Augen.",
-    "translation": "Abram os olhos."
+    "text": "Tom ist zu allen nett gewesen.",
+    "translation": "Tom tem sido legal com todo o mundo."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Öffnet eure ___. (Abram os olhos.)",
+   "prompt": "Tom ist zu allen nett ___. (Tom tem sido legal com todo o mundo.)",
    "answers": [
-    "Augen"
+    "gewesen"
    ]
   },
   {
@@ -207,13 +183,13 @@
    "options": [
     "O que é que você está dizendo?",
     "Não há chances.",
-    "Não tem problema."
+    "Eu gostaria de viver com meu pai e minha mãe."
    ],
    "answer": 0,
    "why": [
     "",
     "“Não há chances.” se diz “Es gibt keine Chance.”.",
-    "“Não tem problema.” se diz “Es gibt keine Probleme.”."
+    "“Eu gostaria de viver com meu pai e minha mãe.” se diz “Ich möchte mit Papa und Mama leben.”."
    ]
   },
   {
@@ -236,111 +212,86 @@
   },
   {
    "id": "de-w06-a7-s6",
+   "explanation": "Mama = mamãe",
+   "example": {
+    "text": "Ich möchte mit Papa und Mama leben.",
+    "translation": "Eu gostaria de viver com meu pai e minha mãe."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich möchte mit Papa und ___ leben. (Eu gostaria de viver com meu pai e minha mãe.)",
+   "answers": [
+    "Mama"
+   ]
+  },
+  {
+   "id": "de-w06-a7-s7",
+   "explanation": "laufen = correr, andar",
+   "example": {
+    "text": "Ist es zu weit, um zu laufen?",
+    "translation": "É muito longe pra ir caminhando?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ist es zu weit, um zu laufen?",
+   "rate": 0.8,
+   "options": [
+    "É muito longe pra ir caminhando?",
+    "Não tem problema.",
+    "O senhor tem que puxar a porta."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não tem problema.” se diz “Es gibt keine Probleme.”.",
+    "“O senhor tem que puxar a porta.” se diz “Sie müssen die Tür ziehen.”."
+   ]
+  },
+  {
+   "id": "de-w06-a7-s8",
    "explanation": "Probleme = problemas",
    "example": {
     "text": "Es gibt keine Probleme.",
     "translation": "Não tem problema."
    },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Es gibt keine ___. (Não tem problema.)",
-   "answers": [
-    "Probleme"
-   ]
-  },
-  {
-   "id": "de-w06-a7-s7",
-   "explanation": "sitzen = estar sentado",
-   "example": {
-    "text": "Kann ich hier sitzen?",
-    "translation": "Posso me sentar aqui?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Kann ich hier sitzen?",
-   "rate": 0.8,
-   "options": [
-    "Posso me sentar aqui?",
-    "Há um grande problema.",
-    "Por favor, não tirem fotos aqui."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Há um grande problema.” se diz “Es gibt da ein großes Problem.”.",
-    "“Por favor, não tirem fotos aqui.” se diz “Bitte machen Sie hier keine Fotos.”."
-   ]
-  },
-  {
-   "id": "de-w06-a7-s8",
-   "explanation": "großes = grande",
-   "example": {
-    "text": "Es gibt da ein großes Problem.",
-    "translation": "Há um grande problema."
-   },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Há um grande problema.”",
+   "prompt": "Monte: “Não tem problema.”",
    "tokens": [
     "Es",
     "gibt",
-    "da",
-    "ein",
-    "großes",
-    "Problem"
+    "keine",
+    "Probleme"
    ],
-   "answer": "Es gibt da ein großes Problem"
+   "answer": "Es gibt keine Probleme"
   },
   {
    "id": "de-w06-a7-s9",
-   "explanation": "Fotos = fotos",
+   "explanation": "ziehen = puxar",
    "example": {
-    "text": "Bitte machen Sie hier keine Fotos.",
-    "translation": "Por favor, não tirem fotos aqui."
+    "text": "Sie müssen die Tür ziehen.",
+    "translation": "O senhor tem que puxar a porta."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Bitte machen Sie hier keine ___. (Por favor, não tirem fotos aqui.)",
+   "prompt": "Sie müssen die Tür ___. (O senhor tem que puxar a porta.)",
    "answers": [
-    "Fotos"
-   ]
-  },
-  {
-   "id": "de-w06-a7-s10",
-   "explanation": "sauber = limpo",
-   "example": {
-    "text": "Du musst dein Zimmer sauber machen.",
-    "translation": "Você tem que limpar seu quarto."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Du musst dein Zimmer sauber machen.",
-   "rate": 0.8,
-   "options": [
-    "Eu não recordo com precisão.",
-    "Você tem que limpar seu quarto.",
-    "De mim ele ganhou um livro."
-   ],
-   "answer": 1,
-   "why": [
-    "“Eu não recordo com precisão.” se diz “Ich erinnere mich nicht genau.”.",
-    "",
-    "“De mim ele ganhou um livro.” se diz “Von mir hat er ein Buch bekommen.”."
+    "ziehen"
    ]
   },
   {
    "id": "de-w06-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich erinnere mich nicht genau.",
+   "text": "Von mir hat er ein Buch bekommen.",
    "answers": [
-    "Ich erinnere mich nicht genau."
+    "Von mir hat er ein Buch bekommen."
    ],
-   "explanation": "Eu não recordo com precisão.",
+   "explanation": "De mim ele ganhou um livro.",
    "lang": "de",
    "example": {
-    "text": "Ich erinnere mich nicht genau.",
-    "translation": "Eu não recordo com precisão."
+    "text": "Von mir hat er ein Buch bekommen.",
+    "translation": "De mim ele ganhou um livro."
    }
   },
   {
@@ -393,7 +344,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich erinnere mich nicht genau.\nVon mir hat er ein Buch bekommen.\nÖffnet eure Augen.",
+  "model": "Von mir hat er ein Buch bekommen.\nEr hat eine große Familie.\nTom ist zu allen nett gewesen.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -403,24 +354,24 @@
  "vocabulary": [
   {
    "id": "de-w06-a7-v1",
-   "term": "genau",
-   "translation": "exato",
-   "example": "Ich erinnere mich nicht genau.",
-   "exampleTranslation": "Eu não recordo com precisão."
-  },
-  {
-   "id": "de-w06-a7-v2",
    "term": "bekommen",
    "translation": "receber",
    "example": "Von mir hat er ein Buch bekommen.",
    "exampleTranslation": "De mim ele ganhou um livro."
   },
   {
+   "id": "de-w06-a7-v2",
+   "term": "große",
+   "translation": "grande",
+   "example": "Er hat eine große Familie.",
+   "exampleTranslation": "Ele tem uma família grande."
+  },
+  {
    "id": "de-w06-a7-v3",
-   "term": "Augen",
-   "translation": "olhos",
-   "example": "Öffnet eure Augen.",
-   "exampleTranslation": "Abram os olhos."
+   "term": "gewesen",
+   "translation": "sido, estado",
+   "example": "Tom ist zu allen nett gewesen.",
+   "exampleTranslation": "Tom tem sido legal com todo o mundo."
   },
   {
    "id": "de-w06-a7-v4",
@@ -438,38 +389,31 @@
   },
   {
    "id": "de-w06-a7-v6",
+   "term": "Mama",
+   "translation": "mamãe",
+   "example": "Ich möchte mit Papa und Mama leben.",
+   "exampleTranslation": "Eu gostaria de viver com meu pai e minha mãe."
+  },
+  {
+   "id": "de-w06-a7-v7",
+   "term": "laufen",
+   "translation": "correr, andar",
+   "example": "Ist es zu weit, um zu laufen?",
+   "exampleTranslation": "É muito longe pra ir caminhando?"
+  },
+  {
+   "id": "de-w06-a7-v8",
    "term": "Probleme",
    "translation": "problemas",
    "example": "Es gibt keine Probleme.",
    "exampleTranslation": "Não tem problema."
   },
   {
-   "id": "de-w06-a7-v7",
-   "term": "sitzen",
-   "translation": "estar sentado",
-   "example": "Kann ich hier sitzen?",
-   "exampleTranslation": "Posso me sentar aqui?"
-  },
-  {
-   "id": "de-w06-a7-v8",
-   "term": "großes",
-   "translation": "grande",
-   "example": "Es gibt da ein großes Problem.",
-   "exampleTranslation": "Há um grande problema."
-  },
-  {
    "id": "de-w06-a7-v9",
-   "term": "Fotos",
-   "translation": "fotos",
-   "example": "Bitte machen Sie hier keine Fotos.",
-   "exampleTranslation": "Por favor, não tirem fotos aqui."
-  },
-  {
-   "id": "de-w06-a7-v10",
-   "term": "sauber",
-   "translation": "limpo",
-   "example": "Du musst dein Zimmer sauber machen.",
-   "exampleTranslation": "Você tem que limpar seu quarto."
+   "term": "ziehen",
+   "translation": "puxar",
+   "example": "Sie müssen die Tür ziehen.",
+   "exampleTranslation": "O senhor tem que puxar a porta."
   },
   {
    "id": "de-w06-a7-x1",
@@ -480,15 +424,13 @@
   }
  ],
  "sources": [
-  "557307",
   "566221",
-  "359620",
+  "353122",
+  "6774739",
   "952423",
   "769462",
-  "957477",
-  "804487",
-  "3386821",
-  "6084",
-  "483205"
+  "6686018",
+  "714083",
+  "957477"
  ]
 }

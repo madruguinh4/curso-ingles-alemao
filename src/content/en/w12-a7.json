@@ -9,24 +9,24 @@
    "type": "words",
    "items": [
     {
-     "term": "sea",
-     "translation": "mar"
+     "term": "ear",
+     "translation": "orelha"
     },
     {
-     "term": "January",
-     "translation": "janeiro"
+     "term": "ability",
+     "translation": "habilidade"
     },
     {
-     "term": "button",
-     "translation": "botão"
+     "term": "produce",
+     "translation": "produzir"
     },
     {
-     "term": "myself",
-     "translation": "eu mesmo"
+     "term": "material",
+     "translation": "material"
     },
     {
-     "term": "enter",
-     "translation": "entrar"
+     "term": "treasure",
+     "translation": "tesouro"
     }
    ]
   },
@@ -37,24 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "sea",
-     "translation": "mar"
+     "term": "ear",
+     "translation": "orelha"
     },
     {
-     "term": "January",
-     "translation": "janeiro"
+     "term": "ability",
+     "translation": "habilidade"
     },
     {
-     "term": "button",
-     "translation": "botão"
+     "term": "produce",
+     "translation": "produzir"
     },
     {
-     "term": "myself",
-     "translation": "eu mesmo"
+     "term": "material",
+     "translation": "material"
     },
     {
-     "term": "enter",
-     "translation": "entrar"
+     "term": "treasure",
+     "translation": "tesouro"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "stomach",
-     "translation": "estômago"
+     "term": "ankle",
+     "translation": "tornozelo"
     },
     {
-     "term": "part",
-     "translation": "parte"
+     "term": "pill",
+     "translation": "comprimido"
     },
     {
-     "term": "rope",
-     "translation": "corda"
+     "term": "cure",
+     "translation": "cura"
     },
     {
-     "term": "rent",
-     "translation": "aluguel"
+     "term": "disease",
+     "translation": "doença"
     },
     {
-     "term": "another",
-     "translation": "outro"
+     "term": "told",
+     "translation": "contou, disse a"
     }
    ]
   },
@@ -91,231 +91,252 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "stomach",
-     "translation": "estômago"
+     "term": "ankle",
+     "translation": "tornozelo"
     },
     {
-     "term": "part",
-     "translation": "parte"
+     "term": "pill",
+     "translation": "comprimido"
     },
     {
-     "term": "rope",
-     "translation": "corda"
+     "term": "cure",
+     "translation": "cura"
     },
     {
-     "term": "rent",
-     "translation": "aluguel"
+     "term": "disease",
+     "translation": "doença"
     },
     {
-     "term": "another",
-     "translation": "outro"
+     "term": "told",
+     "translation": "contou, disse a"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w12-a7-s1",
-   "explanation": "sea = mar",
+   "explanation": "ear = orelha",
    "example": {
-    "text": "I've never seen a red sea.",
-    "translation": "Eu nunca vi um mar vermelho."
+    "text": "What have you done to your ear?",
+    "translation": "O que você fez no ouvido?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I've never seen a red sea.",
+   "text": "What have you done to your ear?",
    "rate": 0.95,
    "options": [
-    "Eu nunca vi um mar vermelho.",
-    "Eu o encontrei em janeiro.",
-    "Sua camisa está sem um botão."
+    "O que você fez no ouvido?",
+    "Confio muito em minha habilidade.",
+    "Onde posso encontrar hortifrutigranjeiros?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eu o encontrei em janeiro.” se diz “I met him in January.”.",
-    "“Sua camisa está sem um botão.” se diz “Your shirt has a button missing.”."
+    "“Confio muito em minha habilidade.” se diz “I have much confidence in my ability.”.",
+    "“Onde posso encontrar hortifrutigranjeiros?” se diz “Where can I find the produce?”."
    ]
   },
   {
    "id": "en-w12-a7-s2",
-   "explanation": "January = janeiro",
+   "explanation": "ability = habilidade",
    "example": {
-    "text": "I met him in January.",
-    "translation": "Eu o encontrei em janeiro."
+    "text": "I have much confidence in my ability.",
+    "translation": "Confio muito em minha habilidade."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu o encontrei em janeiro.”",
+   "prompt": "Monte: “Confio muito em minha habilidade.”",
    "tokens": [
     "I",
-    "met",
-    "him",
+    "have",
+    "much",
+    "confidence",
     "in",
-    "January"
+    "my",
+    "ability"
    ],
-   "answer": "I met him in January"
+   "answer": "I have much confidence in my ability"
   },
   {
    "id": "en-w12-a7-s3",
-   "explanation": "button = botão",
+   "explanation": "produce = produzir",
    "example": {
-    "text": "Your shirt has a button missing.",
-    "translation": "Sua camisa está sem um botão."
+    "text": "Where can I find the produce?",
+    "translation": "Onde posso encontrar hortifrutigranjeiros?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Your shirt has a ___ missing. (Sua camisa está sem um botão.)",
+   "prompt": "Where can I find the ___? (Onde posso encontrar hortifrutigranjeiros?)",
    "answers": [
-    "button"
+    "produce"
    ]
   },
   {
    "id": "en-w12-a7-s4",
-   "explanation": "myself = eu mesmo",
+   "explanation": "material = material",
    "example": {
-    "text": "I will do it myself.",
-    "translation": "Farei eu mesmo."
+    "text": "We've already seen this material.",
+    "translation": "Já vimos essa matéria."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I will do it myself.",
+   "text": "We've already seen this material.",
    "rate": 0.95,
    "options": [
-    "Farei eu mesmo.",
-    "Você pode entrar agora.",
-    "Doutor, meu estômago dói."
+    "Já vimos essa matéria.",
+    "Ninguém vai encontrar aquele tesouro.",
+    "Machuquei o tornozelo."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você pode entrar agora.” se diz “You may enter now.”.",
-    "“Doutor, meu estômago dói.” se diz “Doctor, my stomach hurts.”."
+    "“Ninguém vai encontrar aquele tesouro.” se diz “Nobody will find that treasure.”.",
+    "“Machuquei o tornozelo.” se diz “I've hurt my ankle.”."
    ]
   },
   {
    "id": "en-w12-a7-s5",
-   "explanation": "enter = entrar",
+   "explanation": "treasure = tesouro",
    "example": {
-    "text": "You may enter now.",
-    "translation": "Você pode entrar agora."
+    "text": "Nobody will find that treasure.",
+    "translation": "Ninguém vai encontrar aquele tesouro."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você pode entrar agora.”",
+   "prompt": "Monte: “Ninguém vai encontrar aquele tesouro.”",
    "tokens": [
-    "You",
-    "may",
-    "enter",
-    "now"
+    "Nobody",
+    "will",
+    "find",
+    "that",
+    "treasure"
    ],
-   "answer": "You may enter now"
+   "answer": "Nobody will find that treasure"
   },
   {
    "id": "en-w12-a7-s6",
-   "explanation": "stomach = estômago",
+   "explanation": "ankle = tornozelo",
    "example": {
-    "text": "Doctor, my stomach hurts.",
-    "translation": "Doutor, meu estômago dói."
+    "text": "I've hurt my ankle.",
+    "translation": "Machuquei o tornozelo."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Doctor, my ___ hurts. (Doutor, meu estômago dói.)",
+   "prompt": "I've hurt my ___. (Machuquei o tornozelo.)",
    "answers": [
-    "stomach"
+    "ankle"
    ]
   },
   {
    "id": "en-w12-a7-s7",
-   "explanation": "part = parte",
+   "explanation": "pill = comprimido",
    "example": {
-    "text": "I play an important part.",
-    "translation": "Eu sou uma parte importante."
+    "text": "Take your pill.",
+    "translation": "Tome sua pílula."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I play an important part.",
+   "text": "Take your pill.",
    "rate": 0.95,
    "options": [
-    "Eu sou uma parte importante.",
-    "Esta corda não é forte o suficiente.",
-    "Não posso pagar o meu aluguel."
+    "Tome sua pílula.",
+    "Esse medicamento vai curar o seu resfriado.",
+    "Que doença eu tenho?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Esta corda não é forte o suficiente.” se diz “This rope isn't strong enough.”.",
-    "“Não posso pagar o meu aluguel.” se diz “I can't pay my rent.”."
+    "“Esse medicamento vai curar o seu resfriado.” se diz “This medicine will cure your cold.”.",
+    "“Que doença eu tenho?” se diz “What disease do I have?”."
    ]
   },
   {
    "id": "en-w12-a7-s8",
-   "explanation": "rope = corda",
+   "explanation": "cure = cura",
    "example": {
-    "text": "This rope isn't strong enough.",
-    "translation": "Esta corda não é forte o suficiente."
+    "text": "This medicine will cure your cold.",
+    "translation": "Esse medicamento vai curar o seu resfriado."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Esta corda não é forte o suficiente.”",
+   "prompt": "Monte: “Esse medicamento vai curar o seu resfriado.”",
    "tokens": [
     "This",
-    "rope",
-    "isn't",
-    "strong",
-    "enough"
+    "medicine",
+    "will",
+    "cure",
+    "your",
+    "cold"
    ],
-   "answer": "This rope isn't strong enough"
+   "answer": "This medicine will cure your cold"
   },
   {
    "id": "en-w12-a7-s9",
-   "explanation": "rent = aluguel",
+   "explanation": "disease = doença",
    "example": {
-    "text": "I can't pay my rent.",
-    "translation": "Não posso pagar o meu aluguel."
+    "text": "What disease do I have?",
+    "translation": "Que doença eu tenho?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I can't pay my ___. (Não posso pagar o meu aluguel.)",
+   "prompt": "What ___ do I have? (Que doença eu tenho?)",
    "answers": [
-    "rent"
-   ]
-  },
-  {
-   "id": "en-w12-a7-s10",
-   "explanation": "another = outro",
-   "example": {
-    "text": "Let's do it another time.",
-    "translation": "Vamos deixar para fazer isso em outra ocasião."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Let's do it another time.",
-   "rate": 0.95,
-   "options": [
-    "Eu nunca vi um mar vermelho.",
-    "Eu o encontrei em janeiro.",
-    "Vamos deixar para fazer isso em outra ocasião."
-   ],
-   "answer": 2,
-   "why": [
-    "“Eu nunca vi um mar vermelho.” se diz “I've never seen a red sea.”.",
-    "“Eu o encontrei em janeiro.” se diz “I met him in January.”.",
-    ""
+    "disease"
    ]
   },
   {
    "id": "en-w12-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I've never seen a red sea.",
+   "text": "What have you done to your ear?",
    "answers": [
-    "I've never seen a red sea."
+    "What have you done to your ear?"
    ],
-   "explanation": "Eu nunca vi um mar vermelho.",
+   "explanation": "O que você fez no ouvido?",
    "lang": "en",
    "example": {
-    "text": "I've never seen a red sea.",
-    "translation": "Eu nunca vi um mar vermelho."
+    "text": "What have you done to your ear?",
+    "translation": "O que você fez no ouvido?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Ten years here",
+   "sentences": [
+    {
+     "text": "I've lived in this flat for ten years.",
+     "translation": "Moro neste apartamento há dez anos."
+    },
+    {
+     "text": "I've worked in the same school since 2015. I have never been to London, but I've already bought a ticket.",
+     "translation": "Trabalho na mesma escola desde 2015. Nunca estive em Londres, mas já comprei uma passagem."
+    },
+    {
+     "text": "I haven't told my boss yet!",
+     "translation": "Ainda não contei ao meu chefe!"
+    }
+   ]
+  },
+  {
+   "id": "en-w12-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que a pessoa ainda não fez?",
+   "options": [
+    "Comprar a passagem",
+    "Contar ao chefe",
+    "Trabalhar na escola"
+   ],
+   "answer": 1,
+   "explanation": "Contar ao chefe.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "I haven't told my boss yet!",
+    "translation": "Ainda não contei ao meu chefe!"
    }
   }
  ],
@@ -324,7 +345,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I've never seen a red sea.\nI met him in January.\nYour shirt has a button missing.",
+  "model": "What have you done to your ear?\nI have much confidence in my ability.\nWhere can I find the produce?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -334,85 +355,84 @@
  "vocabulary": [
   {
    "id": "en-w12-a7-v1",
-   "term": "sea",
-   "translation": "mar",
-   "example": "I've never seen a red sea.",
-   "exampleTranslation": "Eu nunca vi um mar vermelho."
+   "term": "ear",
+   "translation": "orelha",
+   "example": "What have you done to your ear?",
+   "exampleTranslation": "O que você fez no ouvido?"
   },
   {
    "id": "en-w12-a7-v2",
-   "term": "January",
-   "translation": "janeiro",
-   "example": "I met him in January.",
-   "exampleTranslation": "Eu o encontrei em janeiro."
+   "term": "ability",
+   "translation": "habilidade",
+   "example": "I have much confidence in my ability.",
+   "exampleTranslation": "Confio muito em minha habilidade."
   },
   {
    "id": "en-w12-a7-v3",
-   "term": "button",
-   "translation": "botão",
-   "example": "Your shirt has a button missing.",
-   "exampleTranslation": "Sua camisa está sem um botão."
+   "term": "produce",
+   "translation": "produzir",
+   "example": "Where can I find the produce?",
+   "exampleTranslation": "Onde posso encontrar hortifrutigranjeiros?"
   },
   {
    "id": "en-w12-a7-v4",
-   "term": "myself",
-   "translation": "eu mesmo",
-   "example": "I will do it myself.",
-   "exampleTranslation": "Farei eu mesmo."
+   "term": "material",
+   "translation": "material",
+   "example": "We've already seen this material.",
+   "exampleTranslation": "Já vimos essa matéria."
   },
   {
    "id": "en-w12-a7-v5",
-   "term": "enter",
-   "translation": "entrar",
-   "example": "You may enter now.",
-   "exampleTranslation": "Você pode entrar agora."
+   "term": "treasure",
+   "translation": "tesouro",
+   "example": "Nobody will find that treasure.",
+   "exampleTranslation": "Ninguém vai encontrar aquele tesouro."
   },
   {
    "id": "en-w12-a7-v6",
-   "term": "stomach",
-   "translation": "estômago",
-   "example": "Doctor, my stomach hurts.",
-   "exampleTranslation": "Doutor, meu estômago dói."
+   "term": "ankle",
+   "translation": "tornozelo",
+   "example": "I've hurt my ankle.",
+   "exampleTranslation": "Machuquei o tornozelo."
   },
   {
    "id": "en-w12-a7-v7",
-   "term": "part",
-   "translation": "parte",
-   "example": "I play an important part.",
-   "exampleTranslation": "Eu sou uma parte importante."
+   "term": "pill",
+   "translation": "comprimido",
+   "example": "Take your pill.",
+   "exampleTranslation": "Tome sua pílula."
   },
   {
    "id": "en-w12-a7-v8",
-   "term": "rope",
-   "translation": "corda",
-   "example": "This rope isn't strong enough.",
-   "exampleTranslation": "Esta corda não é forte o suficiente."
+   "term": "cure",
+   "translation": "cura",
+   "example": "This medicine will cure your cold.",
+   "exampleTranslation": "Esse medicamento vai curar o seu resfriado."
   },
   {
    "id": "en-w12-a7-v9",
-   "term": "rent",
-   "translation": "aluguel",
-   "example": "I can't pay my rent.",
-   "exampleTranslation": "Não posso pagar o meu aluguel."
+   "term": "disease",
+   "translation": "doença",
+   "example": "What disease do I have?",
+   "exampleTranslation": "Que doença eu tenho?"
   },
   {
-   "id": "en-w12-a7-v10",
-   "term": "another",
-   "translation": "outro",
-   "example": "Let's do it another time.",
-   "exampleTranslation": "Vamos deixar para fazer isso em outra ocasião."
+   "id": "en-w12-a7-x1",
+   "term": "told",
+   "translation": "contou, disse a",
+   "example": "I haven't told my boss yet!",
+   "exampleTranslation": "Ainda não contei ao meu chefe!"
   }
  ],
  "sources": [
-  "2808618",
-  "641118",
-  "2433506",
-  "254816",
-  "3330991",
-  "707331",
-  "266602",
-  "6842947",
-  "2548421",
-  "32652"
+  "1632057",
+  "264774",
+  "687584",
+  "1552272",
+  "4436863",
+  "2359876",
+  "11497410",
+  "56626",
+  "435201"
  ]
 }

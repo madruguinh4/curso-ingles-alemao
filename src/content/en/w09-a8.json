@@ -9,24 +9,24 @@
    "type": "words",
    "items": [
     {
-     "term": "partner",
-     "translation": "parceiro"
+     "term": "truly",
+     "translation": "verdadeiramente"
     },
     {
-     "term": "celebrate",
-     "translation": "comemorar"
+     "term": "reflect",
+     "translation": "refletir"
     },
     {
-     "term": "character",
-     "translation": "personagem"
+     "term": "century",
+     "translation": "século"
     },
     {
-     "term": "cow",
-     "translation": "vaca"
+     "term": "fact",
+     "translation": "fato"
     },
     {
-     "term": "middle",
-     "translation": "meio"
+     "term": "simple",
+     "translation": "simples"
     }
    ]
   },
@@ -37,24 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "partner",
-     "translation": "parceiro"
+     "term": "truly",
+     "translation": "verdadeiramente"
     },
     {
-     "term": "celebrate",
-     "translation": "comemorar"
+     "term": "reflect",
+     "translation": "refletir"
     },
     {
-     "term": "character",
-     "translation": "personagem"
+     "term": "century",
+     "translation": "século"
     },
     {
-     "term": "cow",
-     "translation": "vaca"
+     "term": "fact",
+     "translation": "fato"
     },
     {
-     "term": "middle",
-     "translation": "meio"
+     "term": "simple",
+     "translation": "simples"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "event",
-     "translation": "evento"
+     "term": "garage",
+     "translation": "garagem"
     },
     {
-     "term": "potato",
-     "translation": "batata"
+     "term": "fall",
+     "translation": "cair"
     },
     {
-     "term": "neighbor",
-     "translation": "vizinho"
+     "term": "manage",
+     "translation": "conseguir, administrar"
     },
     {
-     "term": "social",
-     "translation": "social"
+     "term": "queen",
+     "translation": "rainha"
     },
     {
-     "term": "group",
-     "translation": "grupo"
+     "term": "walked",
+     "translation": "andou"
     }
    ]
   },
@@ -91,233 +91,253 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "event",
-     "translation": "evento"
+     "term": "garage",
+     "translation": "garagem"
     },
     {
-     "term": "potato",
-     "translation": "batata"
+     "term": "fall",
+     "translation": "cair"
     },
     {
-     "term": "neighbor",
-     "translation": "vizinho"
+     "term": "manage",
+     "translation": "conseguir, administrar"
     },
     {
-     "term": "social",
-     "translation": "social"
+     "term": "queen",
+     "translation": "rainha"
     },
     {
-     "term": "group",
-     "translation": "grupo"
+     "term": "walked",
+     "translation": "andou"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w09-a8-s1",
-   "explanation": "partner = parceiro",
+   "explanation": "truly = verdadeiramente",
    "example": {
-    "text": "I have a business partner.",
-    "translation": "Eu tenho um parceiro de negócios."
+    "text": "He is truly sick.",
+    "translation": "Ele está verdadeiramente doente."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I have a business partner.",
+   "text": "He is truly sick.",
    "rate": 0.95,
    "options": [
-    "Como você celebrou o seu aniversário?",
-    "Por favor, escolha o seu personagem.",
-    "Eu tenho um parceiro de negócios."
+    "Tome o tempo para refletir.",
+    "Eu tenho meio século de idade.",
+    "Ele está verdadeiramente doente."
    ],
    "answer": 2,
    "why": [
-    "“Como você celebrou o seu aniversário?” se diz “How did you celebrate your birthday?”.",
-    "“Por favor, escolha o seu personagem.” se diz “Please choose your character.”.",
+    "“Tome o tempo para refletir.” se diz “Take the time to reflect.”.",
+    "“Eu tenho meio século de idade.” se diz “I'm over a half century old.”.",
     ""
    ]
   },
   {
    "id": "en-w09-a8-s2",
-   "explanation": "celebrate = comemorar",
+   "explanation": "reflect = refletir",
    "example": {
-    "text": "How did you celebrate your birthday?",
-    "translation": "Como você celebrou o seu aniversário?"
+    "text": "Take the time to reflect.",
+    "translation": "Tome o tempo para refletir."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Como você celebrou o seu aniversário?”",
+   "prompt": "Monte: “Tome o tempo para refletir.”",
    "tokens": [
-    "How",
-    "did",
-    "you",
-    "celebrate",
-    "your",
-    "birthday"
+    "Take",
+    "the",
+    "time",
+    "to",
+    "reflect"
    ],
-   "answer": "How did you celebrate your birthday"
+   "answer": "Take the time to reflect"
   },
   {
    "id": "en-w09-a8-s3",
-   "explanation": "character = personagem",
+   "explanation": "century = século",
    "example": {
-    "text": "Please choose your character.",
-    "translation": "Por favor, escolha o seu personagem."
+    "text": "I'm over a half century old.",
+    "translation": "Eu tenho meio século de idade."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Please choose your ___. (Por favor, escolha o seu personagem.)",
+   "prompt": "I'm over a half ___ old. (Eu tenho meio século de idade.)",
    "answers": [
-    "character"
+    "century"
    ]
   },
   {
    "id": "en-w09-a8-s4",
-   "explanation": "cow = vaca",
+   "explanation": "fact = fato",
    "example": {
-    "text": "This is my cow.",
-    "translation": "Esta é a minha vaca."
+    "text": "I know it for a fact.",
+    "translation": "Eu não tenho nenhuma dúvida."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is my cow.",
+   "text": "I know it for a fact.",
    "rate": 0.95,
    "options": [
-    "Esta é a minha vaca.",
-    "Eu não tenho um nome do meio.",
-    "Este é um evento importante."
+    "Eu não tenho nenhuma dúvida.",
+    "Ele viveu uma vida simples.",
+    "Estou pintando a garagem."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eu não tenho um nome do meio.” se diz “I don't have a middle name.”.",
-    "“Este é um evento importante.” se diz “This is an important event.”."
+    "“Ele viveu uma vida simples.” se diz “He lived a simple life.”.",
+    "“Estou pintando a garagem.” se diz “I am painting the garage.”."
    ]
   },
   {
    "id": "en-w09-a8-s5",
-   "explanation": "middle = meio",
+   "explanation": "simple = simples",
    "example": {
-    "text": "I don't have a middle name.",
-    "translation": "Eu não tenho um nome do meio."
+    "text": "He lived a simple life.",
+    "translation": "Ele viveu uma vida simples."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu não tenho um nome do meio.”",
+   "prompt": "Monte: “Ele viveu uma vida simples.”",
    "tokens": [
-    "I",
-    "don't",
-    "have",
+    "He",
+    "lived",
     "a",
-    "middle",
-    "name"
+    "simple",
+    "life"
    ],
-   "answer": "I don't have a middle name"
+   "answer": "He lived a simple life"
   },
   {
    "id": "en-w09-a8-s6",
-   "explanation": "event = evento",
+   "explanation": "garage = garagem",
    "example": {
-    "text": "This is an important event.",
-    "translation": "Este é um evento importante."
+    "text": "I am painting the garage.",
+    "translation": "Estou pintando a garagem."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "This is an important ___. (Este é um evento importante.)",
+   "prompt": "I am painting the ___. (Estou pintando a garagem.)",
    "answers": [
-    "event"
+    "garage"
    ]
   },
   {
    "id": "en-w09-a8-s7",
-   "explanation": "potato = batata",
+   "explanation": "fall = cair",
    "example": {
-    "text": "I like potato salad.",
-    "translation": "Eu gosto de salada de batatas."
+    "text": "I didn't fall in love.",
+    "translation": "Eu não me apaixonei."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I like potato salad.",
+   "text": "I didn't fall in love.",
    "rate": 0.95,
    "options": [
-    "Eu gosto de salada de batatas.",
-    "O meu vizinho é bacana.",
-    "Isso é um problema social?"
+    "Eu não me apaixonei.",
+    "Como você lidou com isso?",
+    "Vejo a rainha."
    ],
    "answer": 0,
    "why": [
     "",
-    "“O meu vizinho é bacana.” se diz “My neighbor is nice.”.",
-    "“Isso é um problema social?” se diz “Is it a social problem?”."
+    "“Como você lidou com isso?” se diz “How did you manage that?”.",
+    "“Vejo a rainha.” se diz “I see the queen.”."
    ]
   },
   {
    "id": "en-w09-a8-s8",
-   "explanation": "neighbor = vizinho",
+   "explanation": "manage = conseguir, administrar",
    "example": {
-    "text": "My neighbor is nice.",
-    "translation": "O meu vizinho é bacana."
+    "text": "How did you manage that?",
+    "translation": "Como você lidou com isso?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O meu vizinho é bacana.”",
+   "prompt": "Monte: “Como você lidou com isso?”",
    "tokens": [
-    "My",
-    "neighbor",
-    "is",
-    "nice"
+    "How",
+    "did",
+    "you",
+    "manage",
+    "that"
    ],
-   "answer": "My neighbor is nice"
+   "answer": "How did you manage that"
   },
   {
    "id": "en-w09-a8-s9",
-   "explanation": "social = social",
+   "explanation": "queen = rainha",
    "example": {
-    "text": "Is it a social problem?",
-    "translation": "Isso é um problema social?"
+    "text": "I see the queen.",
+    "translation": "Vejo a rainha."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Is it a ___ problem? (Isso é um problema social?)",
+   "prompt": "I see the ___. (Vejo a rainha.)",
    "answers": [
-    "social"
-   ]
-  },
-  {
-   "id": "en-w09-a8-s10",
-   "explanation": "group = grupo",
-   "example": {
-    "text": "I love this group.",
-    "translation": "Eu adoro este grupo."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I love this group.",
-   "rate": 0.95,
-   "options": [
-    "Eu adoro este grupo.",
-    "Eu tenho um parceiro de negócios.",
-    "Como você celebrou o seu aniversário?"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu tenho um parceiro de negócios.” se diz “I have a business partner.”.",
-    "“Como você celebrou o seu aniversário?” se diz “How did you celebrate your birthday?”."
+    "queen"
    ]
   },
   {
    "id": "en-w09-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I have a business partner.",
+   "text": "He is truly sick.",
    "answers": [
-    "I have a business partner."
+    "He is truly sick."
    ],
-   "explanation": "Eu tenho um parceiro de negócios.",
+   "explanation": "Ele está verdadeiramente doente.",
    "lang": "en",
    "example": {
-    "text": "I have a business partner.",
-    "translation": "Eu tenho um parceiro de negócios."
+    "text": "He is truly sick.",
+    "translation": "Ele está verdadeiramente doente."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "When I was five",
+   "sentences": [
+    {
+     "text": "When I was five, I used to live in a village.",
+     "translation": "Quando eu tinha cinco anos, morava em um vilarejo."
+    },
+    {
+     "text": "I used to play in the street with my sister.",
+     "translation": "Eu brincava na rua com minha irmã."
+    },
+    {
+     "text": "We didn't have a car, so we walked everywhere.",
+     "translation": "Não tínhamos carro, então andávamos para todo lado."
+    },
+    {
+     "text": "Life was very different.",
+     "translation": "A vida era muito diferente."
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Por que eles andavam?",
+   "options": [
+    "Não tinham carro",
+    "Gostavam de andar",
+    "Não tinha ônibus"
+   ],
+   "answer": 0,
+   "explanation": "Não tinham carro.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "We didn't have a car, so we walked everywhere.",
+    "translation": "Não tínhamos carro, então andávamos para todo lado."
    }
   }
  ],
@@ -326,7 +346,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I have a business partner.\nHow did you celebrate your birthday?\nPlease choose your character.",
+  "model": "He is truly sick.\nTake the time to reflect.\nI'm over a half century old.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -336,85 +356,84 @@
  "vocabulary": [
   {
    "id": "en-w09-a8-v1",
-   "term": "partner",
-   "translation": "parceiro",
-   "example": "I have a business partner.",
-   "exampleTranslation": "Eu tenho um parceiro de negócios."
+   "term": "truly",
+   "translation": "verdadeiramente",
+   "example": "He is truly sick.",
+   "exampleTranslation": "Ele está verdadeiramente doente."
   },
   {
    "id": "en-w09-a8-v2",
-   "term": "celebrate",
-   "translation": "comemorar",
-   "example": "How did you celebrate your birthday?",
-   "exampleTranslation": "Como você celebrou o seu aniversário?"
+   "term": "reflect",
+   "translation": "refletir",
+   "example": "Take the time to reflect.",
+   "exampleTranslation": "Tome o tempo para refletir."
   },
   {
    "id": "en-w09-a8-v3",
-   "term": "character",
-   "translation": "personagem",
-   "example": "Please choose your character.",
-   "exampleTranslation": "Por favor, escolha o seu personagem."
+   "term": "century",
+   "translation": "século",
+   "example": "I'm over a half century old.",
+   "exampleTranslation": "Eu tenho meio século de idade."
   },
   {
    "id": "en-w09-a8-v4",
-   "term": "cow",
-   "translation": "vaca",
-   "example": "This is my cow.",
-   "exampleTranslation": "Esta é a minha vaca."
+   "term": "fact",
+   "translation": "fato",
+   "example": "I know it for a fact.",
+   "exampleTranslation": "Eu não tenho nenhuma dúvida."
   },
   {
    "id": "en-w09-a8-v5",
-   "term": "middle",
-   "translation": "meio",
-   "example": "I don't have a middle name.",
-   "exampleTranslation": "Eu não tenho um nome do meio."
+   "term": "simple",
+   "translation": "simples",
+   "example": "He lived a simple life.",
+   "exampleTranslation": "Ele viveu uma vida simples."
   },
   {
    "id": "en-w09-a8-v6",
-   "term": "event",
-   "translation": "evento",
-   "example": "This is an important event.",
-   "exampleTranslation": "Este é um evento importante."
+   "term": "garage",
+   "translation": "garagem",
+   "example": "I am painting the garage.",
+   "exampleTranslation": "Estou pintando a garagem."
   },
   {
    "id": "en-w09-a8-v7",
-   "term": "potato",
-   "translation": "batata",
-   "example": "I like potato salad.",
-   "exampleTranslation": "Eu gosto de salada de batatas."
+   "term": "fall",
+   "translation": "cair",
+   "example": "I didn't fall in love.",
+   "exampleTranslation": "Eu não me apaixonei."
   },
   {
    "id": "en-w09-a8-v8",
-   "term": "neighbor",
-   "translation": "vizinho",
-   "example": "My neighbor is nice.",
-   "exampleTranslation": "O meu vizinho é bacana."
+   "term": "manage",
+   "translation": "conseguir, administrar",
+   "example": "How did you manage that?",
+   "exampleTranslation": "Como você lidou com isso?"
   },
   {
    "id": "en-w09-a8-v9",
-   "term": "social",
-   "translation": "social",
-   "example": "Is it a social problem?",
-   "exampleTranslation": "Isso é um problema social?"
+   "term": "queen",
+   "translation": "rainha",
+   "example": "I see the queen.",
+   "exampleTranslation": "Vejo a rainha."
   },
   {
-   "id": "en-w09-a8-v10",
-   "term": "group",
-   "translation": "grupo",
-   "example": "I love this group.",
-   "exampleTranslation": "Eu adoro este grupo."
+   "id": "en-w09-a8-x1",
+   "term": "walked",
+   "translation": "andou",
+   "example": "We didn't have a car, so we walked everywhere.",
+   "exampleTranslation": "Não tínhamos carro, então andávamos para todo lado."
   }
  ],
  "sources": [
-  "2358671",
-  "276751",
-  "5172607",
-  "2626687",
-  "2891379",
-  "55578",
-  "1721095",
-  "4132623",
-  "3214500",
-  "5157789"
+  "970169",
+  "264000",
+  "5737062",
+  "258102",
+  "294939",
+  "1661153",
+  "2275843",
+  "2928214",
+  "1912223"
  ]
 }

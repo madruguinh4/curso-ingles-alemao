@@ -1,0 +1,381 @@
+{
+ "id": "en-w15-a14",
+ "weekId": "en-w15",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "refuse",
+     "translation": "recusar"
+    },
+    {
+     "term": "confess",
+     "translation": "confessar"
+    },
+    {
+     "term": "suspect",
+     "translation": "suspeitar"
+    },
+    {
+     "term": "recognize",
+     "translation": "reconhecer"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "refuse",
+     "translation": "recusar"
+    },
+    {
+     "term": "confess",
+     "translation": "confessar"
+    },
+    {
+     "term": "suspect",
+     "translation": "suspeitar"
+    },
+    {
+     "term": "recognize",
+     "translation": "reconhecer"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "desire",
+     "translation": "desejo"
+    },
+    {
+     "term": "envy",
+     "translation": "inveja"
+    },
+    {
+     "term": "punish",
+     "translation": "punir"
+    },
+    {
+     "term": "protect",
+     "translation": "proteger"
+    },
+    {
+     "term": "defend",
+     "translation": "defender"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "desire",
+     "translation": "desejo"
+    },
+    {
+     "term": "envy",
+     "translation": "inveja"
+    },
+    {
+     "term": "punish",
+     "translation": "punir"
+    },
+    {
+     "term": "protect",
+     "translation": "proteger"
+    },
+    {
+     "term": "defend",
+     "translation": "defender"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w15-a14-s1",
+   "explanation": "refuse = recusar",
+   "example": {
+    "text": "I refuse to do it.",
+    "translation": "Eu me recuso a fazê-lo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I refuse to do it.",
+   "rate": 1.05,
+   "options": [
+    "Confesso que não o entendo.",
+    "De quem você suspeita?",
+    "Eu me recuso a fazê-lo."
+   ],
+   "answer": 2,
+   "why": [
+    "“Confesso que não o entendo.” se diz “I confess that I don't understand.”.",
+    "“De quem você suspeita?” se diz “Who do you suspect?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w15-a14-s2",
+   "explanation": "confess = confessar",
+   "example": {
+    "text": "I confess that I don't understand.",
+    "translation": "Confesso que não o entendo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Confesso que não o entendo.”",
+   "tokens": [
+    "I",
+    "confess",
+    "that",
+    "I",
+    "don't",
+    "understand"
+   ],
+   "answer": "I confess that I don't understand"
+  },
+  {
+   "id": "en-w15-a14-s3",
+   "explanation": "suspect = suspeitar",
+   "example": {
+    "text": "Who do you suspect?",
+    "translation": "De quem você suspeita?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Who do you ___? (De quem você suspeita?)",
+   "answers": [
+    "suspect"
+   ]
+  },
+  {
+   "id": "en-w15-a14-s4",
+   "explanation": "recognize = reconhecer",
+   "example": {
+    "text": "Don't you recognize that guy?",
+    "translation": "Não reconhece aquele cara?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Don't you recognize that guy?",
+   "rate": 1.05,
+   "options": [
+    "Ela é a mulher dos meus desejos.",
+    "Eu não o invejo.",
+    "Não reconhece aquele cara?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Ela é a mulher dos meus desejos.” se diz “She's the woman I desire.”.",
+    "“Eu não o invejo.” se diz “I don't envy him.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w15-a14-s5",
+   "explanation": "desire = desejo",
+   "example": {
+    "text": "She's the woman I desire.",
+    "translation": "Ela é a mulher dos meus desejos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela é a mulher dos meus desejos.”",
+   "tokens": [
+    "She's",
+    "the",
+    "woman",
+    "I",
+    "desire"
+   ],
+   "answer": "She's the woman I desire"
+  },
+  {
+   "id": "en-w15-a14-s6",
+   "explanation": "envy = inveja",
+   "example": {
+    "text": "I don't envy him.",
+    "translation": "Eu não o invejo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't ___ him. (Eu não o invejo.)",
+   "answers": [
+    "envy"
+   ]
+  },
+  {
+   "id": "en-w15-a14-s7",
+   "explanation": "punish = punir",
+   "example": {
+    "text": "Why would we want to punish you?",
+    "translation": "Por que nós quereríamos punir você?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Why would we want to punish you?",
+   "rate": 1.05,
+   "options": [
+    "Por que você não me protegeu?",
+    "Meus amigos me defenderão.",
+    "Por que nós quereríamos punir você?"
+   ],
+   "answer": 2,
+   "why": [
+    "“Por que você não me protegeu?” se diz “Why didn't you protect me?”.",
+    "“Meus amigos me defenderão.” se diz “My friends will defend me.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w15-a14-s8",
+   "explanation": "protect = proteger",
+   "example": {
+    "text": "Why didn't you protect me?",
+    "translation": "Por que você não me protegeu?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Por que você não me protegeu?”",
+   "tokens": [
+    "Why",
+    "didn't",
+    "you",
+    "protect",
+    "me"
+   ],
+   "answer": "Why didn't you protect me"
+  },
+  {
+   "id": "en-w15-a14-s9",
+   "explanation": "defend = defender",
+   "example": {
+    "text": "My friends will defend me.",
+    "translation": "Meus amigos me defenderão."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "My friends will ___ me. (Meus amigos me defenderão.)",
+   "answers": [
+    "defend"
+   ]
+  },
+  {
+   "id": "en-w15-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I refuse to do it.",
+   "answers": [
+    "I refuse to do it."
+   ],
+   "explanation": "Eu me recuso a fazê-lo.",
+   "lang": "en",
+   "example": {
+    "text": "I refuse to do it.",
+    "translation": "Eu me recuso a fazê-lo."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w15-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I refuse to do it.\nI confess that I don't understand.\nWho do you suspect?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w15-a14-v1",
+   "term": "refuse",
+   "translation": "recusar",
+   "example": "I refuse to do it.",
+   "exampleTranslation": "Eu me recuso a fazê-lo."
+  },
+  {
+   "id": "en-w15-a14-v2",
+   "term": "confess",
+   "translation": "confessar",
+   "example": "I confess that I don't understand.",
+   "exampleTranslation": "Confesso que não o entendo."
+  },
+  {
+   "id": "en-w15-a14-v3",
+   "term": "suspect",
+   "translation": "suspeitar",
+   "example": "Who do you suspect?",
+   "exampleTranslation": "De quem você suspeita?"
+  },
+  {
+   "id": "en-w15-a14-v4",
+   "term": "recognize",
+   "translation": "reconhecer",
+   "example": "Don't you recognize that guy?",
+   "exampleTranslation": "Não reconhece aquele cara?"
+  },
+  {
+   "id": "en-w15-a14-v5",
+   "term": "desire",
+   "translation": "desejo",
+   "example": "She's the woman I desire.",
+   "exampleTranslation": "Ela é a mulher dos meus desejos."
+  },
+  {
+   "id": "en-w15-a14-v6",
+   "term": "envy",
+   "translation": "inveja",
+   "example": "I don't envy him.",
+   "exampleTranslation": "Eu não o invejo."
+  },
+  {
+   "id": "en-w15-a14-v7",
+   "term": "punish",
+   "translation": "punir",
+   "example": "Why would we want to punish you?",
+   "exampleTranslation": "Por que nós quereríamos punir você?"
+  },
+  {
+   "id": "en-w15-a14-v8",
+   "term": "protect",
+   "translation": "proteger",
+   "example": "Why didn't you protect me?",
+   "exampleTranslation": "Por que você não me protegeu?"
+  },
+  {
+   "id": "en-w15-a14-v9",
+   "term": "defend",
+   "translation": "defender",
+   "example": "My friends will defend me.",
+   "exampleTranslation": "Meus amigos me defenderão."
+  }
+ ],
+ "sources": [
+  "2267094",
+  "620890",
+  "1495882",
+  "2275399",
+  "3803091",
+  "1325857",
+  "2014783",
+  "3822515",
+  "12540168"
+ ]
+}

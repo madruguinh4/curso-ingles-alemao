@@ -1,0 +1,368 @@
+{
+ "id": "de-w05-a14",
+ "weekId": "de-w05",
+ "language": "de",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Wurst",
+     "translation": "linguiça, frios"
+    },
+    {
+     "term": "das Hähnchen",
+     "translation": "frango"
+    },
+    {
+     "term": "der Schinken",
+     "translation": "presunto"
+    },
+    {
+     "term": "das Öl",
+     "translation": "óleo"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Wurst",
+     "translation": "linguiça, frios"
+    },
+    {
+     "term": "das Hähnchen",
+     "translation": "frango"
+    },
+    {
+     "term": "der Schinken",
+     "translation": "presunto"
+    },
+    {
+     "term": "das Öl",
+     "translation": "óleo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Marmelade",
+     "translation": "geleia"
+    },
+    {
+     "term": "lecker",
+     "translation": "gostoso"
+    },
+    {
+     "term": "satt",
+     "translation": "satisfeito (de comer)"
+    },
+    {
+     "term": "durstig",
+     "translation": "com sede"
+    },
+    {
+     "term": "das Regal",
+     "translation": "estante"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Marmelade",
+     "translation": "geleia"
+    },
+    {
+     "term": "lecker",
+     "translation": "gostoso"
+    },
+    {
+     "term": "satt",
+     "translation": "satisfeito (de comer)"
+    },
+    {
+     "term": "durstig",
+     "translation": "com sede"
+    },
+    {
+     "term": "das Regal",
+     "translation": "estante"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w05-a14-s1",
+   "explanation": "Wurst = linguiça, frios",
+   "example": {
+    "text": "Ich esse keine Wurst.",
+    "translation": "Não como linguiça."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich esse keine Wurst.",
+   "rate": 0.8,
+   "options": [
+    "O frango está gostoso.",
+    "Não como linguiça.",
+    "Como pão com presunto."
+   ],
+   "answer": 1,
+   "why": [
+    "“O frango está gostoso.” se diz “Das Hähnchen schmeckt gut.”.",
+    "",
+    "“Como pão com presunto.” se diz “Ich esse Brot mit Schinken.”."
+   ]
+  },
+  {
+   "id": "de-w05-a14-s2",
+   "explanation": "Hähnchen = frango",
+   "example": {
+    "text": "Das Hähnchen schmeckt gut.",
+    "translation": "O frango está gostoso."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O frango está gostoso.”",
+   "tokens": [
+    "Das",
+    "Hähnchen",
+    "schmeckt",
+    "gut"
+   ],
+   "answer": "Das Hähnchen schmeckt gut"
+  },
+  {
+   "id": "de-w05-a14-s3",
+   "explanation": "Schinken = presunto",
+   "example": {
+    "text": "Ich esse Brot mit Schinken.",
+    "translation": "Como pão com presunto."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich esse Brot mit ___. (Como pão com presunto.)",
+   "answers": [
+    "Schinken"
+   ]
+  },
+  {
+   "id": "de-w05-a14-s4",
+   "explanation": "Öl = óleo",
+   "example": {
+    "text": "Wir haben kein Öl.",
+    "translation": "Não temos óleo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir haben kein Öl.",
+   "rate": 0.8,
+   "options": [
+    "Como pão com geleia.",
+    "A comida está muito gostosa.",
+    "Não temos óleo."
+   ],
+   "answer": 2,
+   "why": [
+    "“Como pão com geleia.” se diz “Ich esse Brot mit Marmelade.”.",
+    "“A comida está muito gostosa.” se diz “Das Essen ist sehr lecker.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w05-a14-s5",
+   "explanation": "Marmelade = geleia",
+   "example": {
+    "text": "Ich esse Brot mit Marmelade.",
+    "translation": "Como pão com geleia."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Como pão com geleia.”",
+   "tokens": [
+    "Ich",
+    "esse",
+    "Brot",
+    "mit",
+    "Marmelade"
+   ],
+   "answer": "Ich esse Brot mit Marmelade"
+  },
+  {
+   "id": "de-w05-a14-s6",
+   "explanation": "lecker = gostoso",
+   "example": {
+    "text": "Das Essen ist sehr lecker.",
+    "translation": "A comida está muito gostosa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Essen ist sehr ___. (A comida está muito gostosa.)",
+   "answers": [
+    "lecker"
+   ]
+  },
+  {
+   "id": "de-w05-a14-s7",
+   "explanation": "satt = satisfeito (de comer)",
+   "example": {
+    "text": "Danke, ich bin satt.",
+    "translation": "Obrigado, estou satisfeito."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Danke, ich bin satt.",
+   "rate": 0.8,
+   "options": [
+    "Estou com muita sede.",
+    "O livro está na estante.",
+    "Obrigado, estou satisfeito."
+   ],
+   "answer": 2,
+   "why": [
+    "“Estou com muita sede.” se diz “Ich bin sehr durstig.”.",
+    "“O livro está na estante.” se diz “Das Buch steht im Regal.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w05-a14-s8",
+   "explanation": "durstig = com sede",
+   "example": {
+    "text": "Ich bin sehr durstig.",
+    "translation": "Estou com muita sede."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou com muita sede.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "sehr",
+    "durstig"
+   ],
+   "answer": "Ich bin sehr durstig"
+  },
+  {
+   "id": "de-w05-a14-s9",
+   "explanation": "Regal = estante",
+   "example": {
+    "text": "Das Buch steht im Regal.",
+    "translation": "O livro está na estante."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das Buch steht im ___. (O livro está na estante.)",
+   "answers": [
+    "Regal"
+   ]
+  },
+  {
+   "id": "de-w05-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich esse keine Wurst.",
+   "answers": [
+    "Ich esse keine Wurst."
+   ],
+   "explanation": "Não como linguiça.",
+   "lang": "de",
+   "example": {
+    "text": "Ich esse keine Wurst.",
+    "translation": "Não como linguiça."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w05-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich esse keine Wurst.\nDas Hähnchen schmeckt gut.\nIch esse Brot mit Schinken.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w05-a14-v1",
+   "term": "die Wurst",
+   "translation": "linguiça, frios",
+   "example": "Ich esse keine Wurst.",
+   "exampleTranslation": "Não como linguiça."
+  },
+  {
+   "id": "de-w05-a14-v2",
+   "term": "das Hähnchen",
+   "translation": "frango",
+   "example": "Das Hähnchen schmeckt gut.",
+   "exampleTranslation": "O frango está gostoso."
+  },
+  {
+   "id": "de-w05-a14-v3",
+   "term": "der Schinken",
+   "translation": "presunto",
+   "example": "Ich esse Brot mit Schinken.",
+   "exampleTranslation": "Como pão com presunto."
+  },
+  {
+   "id": "de-w05-a14-v4",
+   "term": "das Öl",
+   "translation": "óleo",
+   "example": "Wir haben kein Öl.",
+   "exampleTranslation": "Não temos óleo."
+  },
+  {
+   "id": "de-w05-a14-v5",
+   "term": "die Marmelade",
+   "translation": "geleia",
+   "example": "Ich esse Brot mit Marmelade.",
+   "exampleTranslation": "Como pão com geleia."
+  },
+  {
+   "id": "de-w05-a14-v6",
+   "term": "lecker",
+   "translation": "gostoso",
+   "example": "Das Essen ist sehr lecker.",
+   "exampleTranslation": "A comida está muito gostosa."
+  },
+  {
+   "id": "de-w05-a14-v7",
+   "term": "satt",
+   "translation": "satisfeito (de comer)",
+   "example": "Danke, ich bin satt.",
+   "exampleTranslation": "Obrigado, estou satisfeito."
+  },
+  {
+   "id": "de-w05-a14-v8",
+   "term": "durstig",
+   "translation": "com sede",
+   "example": "Ich bin sehr durstig.",
+   "exampleTranslation": "Estou com muita sede."
+  },
+  {
+   "id": "de-w05-a14-v9",
+   "term": "das Regal",
+   "translation": "estante",
+   "example": "Das Buch steht im Regal.",
+   "exampleTranslation": "O livro está na estante."
+  }
+ ],
+ "sources": []
+}

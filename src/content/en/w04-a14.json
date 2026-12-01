@@ -1,0 +1,379 @@
+{
+ "id": "en-w04-a14",
+ "weekId": "en-w04",
+ "language": "en",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "musician",
+     "translation": "músico"
+    },
+    {
+     "term": "foreigner",
+     "translation": "estrangeiro (pessoa)"
+    },
+    {
+     "term": "clothes",
+     "translation": "roupas"
+    },
+    {
+     "term": "hide",
+     "translation": "esconder"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "musician",
+     "translation": "músico"
+    },
+    {
+     "term": "foreigner",
+     "translation": "estrangeiro (pessoa)"
+    },
+    {
+     "term": "clothes",
+     "translation": "roupas"
+    },
+    {
+     "term": "hide",
+     "translation": "esconder"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "guest",
+     "translation": "convidado"
+    },
+    {
+     "term": "breathe",
+     "translation": "respirar"
+    },
+    {
+     "term": "yellow",
+     "translation": "amarelo"
+    },
+    {
+     "term": "handsome",
+     "translation": "bonito (homem)"
+    },
+    {
+     "term": "tooth",
+     "translation": "dente"
+    }
+   ]
+  },
+  {
+   "id": "en-w04-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "guest",
+     "translation": "convidado"
+    },
+    {
+     "term": "breathe",
+     "translation": "respirar"
+    },
+    {
+     "term": "yellow",
+     "translation": "amarelo"
+    },
+    {
+     "term": "handsome",
+     "translation": "bonito (homem)"
+    },
+    {
+     "term": "tooth",
+     "translation": "dente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w04-a14-s1",
+   "explanation": "musician = músico",
+   "example": {
+    "text": "He is an excellent musician.",
+    "translation": "Ele é um músico excelente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "He is an excellent musician.",
+   "rate": 0.8,
+   "options": [
+    "Ele é um músico excelente.",
+    "Eu sou estrangeiro.",
+    "Vocês só vendem roupa?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu sou estrangeiro.” se diz “I am a foreigner.”.",
+    "“Vocês só vendem roupa?” se diz “Do you only sell clothes?”."
+   ]
+  },
+  {
+   "id": "en-w04-a14-s2",
+   "explanation": "foreigner = estrangeiro (pessoa)",
+   "example": {
+    "text": "I am a foreigner.",
+    "translation": "Eu sou estrangeiro."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu sou estrangeiro.”",
+   "tokens": [
+    "I",
+    "am",
+    "a",
+    "foreigner"
+   ],
+   "answer": "I am a foreigner"
+  },
+  {
+   "id": "en-w04-a14-s3",
+   "explanation": "clothes = roupas",
+   "example": {
+    "text": "Do you only sell clothes?",
+    "translation": "Vocês só vendem roupa?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you only sell ___? (Vocês só vendem roupa?)",
+   "answers": [
+    "clothes"
+   ]
+  },
+  {
+   "id": "en-w04-a14-s4",
+   "explanation": "hide = esconder",
+   "example": {
+    "text": "I have nothing to hide.",
+    "translation": "Não tenho nada a esconder."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have nothing to hide.",
+   "rate": 0.8,
+   "options": [
+    "Eu trabalho aqui. Não sou hóspede.",
+    "Não tenho nada a esconder.",
+    "Eu sempre me esqueço de respirar."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu trabalho aqui. Não sou hóspede.” se diz “I work here. I'm no guest.”.",
+    "",
+    "“Eu sempre me esqueço de respirar.” se diz “I always forget to breathe.”."
+   ]
+  },
+  {
+   "id": "en-w04-a14-s5",
+   "explanation": "guest = convidado",
+   "example": {
+    "text": "I work here. I'm no guest.",
+    "translation": "Eu trabalho aqui. Não sou hóspede."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu trabalho aqui. Não sou hóspede.”",
+   "tokens": [
+    "I",
+    "work",
+    "here.",
+    "I'm",
+    "no",
+    "guest"
+   ],
+   "answer": "I work here. I'm no guest"
+  },
+  {
+   "id": "en-w04-a14-s6",
+   "explanation": "breathe = respirar",
+   "example": {
+    "text": "I always forget to breathe.",
+    "translation": "Eu sempre me esqueço de respirar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I always forget to ___. (Eu sempre me esqueço de respirar.)",
+   "answers": [
+    "breathe"
+   ]
+  },
+  {
+   "id": "en-w04-a14-s7",
+   "explanation": "yellow = amarelo",
+   "example": {
+    "text": "Where is the yellow bird?",
+    "translation": "Onde está o passarinho amarelo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Where is the yellow bird?",
+   "rate": 0.8,
+   "options": [
+    "Ele é muito bonito.",
+    "Onde está o passarinho amarelo?",
+    "Isto é um dente de leite."
+   ],
+   "answer": 1,
+   "why": [
+    "“Ele é muito bonito.” se diz “He is very handsome.”.",
+    "",
+    "“Isto é um dente de leite.” se diz “This is a baby tooth.”."
+   ]
+  },
+  {
+   "id": "en-w04-a14-s8",
+   "explanation": "handsome = bonito (homem)",
+   "example": {
+    "text": "He is very handsome.",
+    "translation": "Ele é muito bonito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele é muito bonito.”",
+   "tokens": [
+    "He",
+    "is",
+    "very",
+    "handsome"
+   ],
+   "answer": "He is very handsome"
+  },
+  {
+   "id": "en-w04-a14-s9",
+   "explanation": "tooth = dente",
+   "example": {
+    "text": "This is a baby tooth.",
+    "translation": "Isto é um dente de leite."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This is a baby ___. (Isto é um dente de leite.)",
+   "answers": [
+    "tooth"
+   ]
+  },
+  {
+   "id": "en-w04-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "He is an excellent musician.",
+   "answers": [
+    "He is an excellent musician."
+   ],
+   "explanation": "Ele é um músico excelente.",
+   "lang": "en",
+   "example": {
+    "text": "He is an excellent musician.",
+    "translation": "Ele é um músico excelente."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w04-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "He is an excellent musician.\nI am a foreigner.\nDo you only sell clothes?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w04-a14-v1",
+   "term": "musician",
+   "translation": "músico",
+   "example": "He is an excellent musician.",
+   "exampleTranslation": "Ele é um músico excelente."
+  },
+  {
+   "id": "en-w04-a14-v2",
+   "term": "foreigner",
+   "translation": "estrangeiro (pessoa)",
+   "example": "I am a foreigner.",
+   "exampleTranslation": "Eu sou estrangeiro."
+  },
+  {
+   "id": "en-w04-a14-v3",
+   "term": "clothes",
+   "translation": "roupas",
+   "example": "Do you only sell clothes?",
+   "exampleTranslation": "Vocês só vendem roupa?"
+  },
+  {
+   "id": "en-w04-a14-v4",
+   "term": "hide",
+   "translation": "esconder",
+   "example": "I have nothing to hide.",
+   "exampleTranslation": "Não tenho nada a esconder."
+  },
+  {
+   "id": "en-w04-a14-v5",
+   "term": "guest",
+   "translation": "convidado",
+   "example": "I work here. I'm no guest.",
+   "exampleTranslation": "Eu trabalho aqui. Não sou hóspede."
+  },
+  {
+   "id": "en-w04-a14-v6",
+   "term": "breathe",
+   "translation": "respirar",
+   "example": "I always forget to breathe.",
+   "exampleTranslation": "Eu sempre me esqueço de respirar."
+  },
+  {
+   "id": "en-w04-a14-v7",
+   "term": "yellow",
+   "translation": "amarelo",
+   "example": "Where is the yellow bird?",
+   "exampleTranslation": "Onde está o passarinho amarelo?"
+  },
+  {
+   "id": "en-w04-a14-v8",
+   "term": "handsome",
+   "translation": "bonito (homem)",
+   "example": "He is very handsome.",
+   "exampleTranslation": "Ele é muito bonito."
+  },
+  {
+   "id": "en-w04-a14-v9",
+   "term": "tooth",
+   "translation": "dente",
+   "example": "This is a baby tooth.",
+   "exampleTranslation": "Isto é um dente de leite."
+  }
+ ],
+ "sources": [
+  "2750269",
+  "780858",
+  "2810695",
+  "249781",
+  "455779",
+  "4142093",
+  "11159437",
+  "400911",
+  "9133557"
+ ]
+}

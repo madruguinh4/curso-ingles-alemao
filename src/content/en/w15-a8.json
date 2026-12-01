@@ -9,24 +9,24 @@
    "type": "words",
    "items": [
     {
-     "term": "style",
-     "translation": "estilo"
+     "term": "coward",
+     "translation": "covarde"
     },
     {
-     "term": "task",
-     "translation": "tarefa"
+     "term": "honest",
+     "translation": "honesto"
     },
     {
-     "term": "instead",
-     "translation": "em vez disso"
+     "term": "liar",
+     "translation": "mentiroso"
     },
     {
-     "term": "especially",
-     "translation": "especialmente"
+     "term": "selfish",
+     "translation": "egoísta"
     },
     {
-     "term": "effort",
-     "translation": "esforço"
+     "term": "generous",
+     "translation": "generoso"
     }
    ]
   },
@@ -37,24 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "style",
-     "translation": "estilo"
+     "term": "coward",
+     "translation": "covarde"
     },
     {
-     "term": "task",
-     "translation": "tarefa"
+     "term": "honest",
+     "translation": "honesto"
     },
     {
-     "term": "instead",
-     "translation": "em vez disso"
+     "term": "liar",
+     "translation": "mentiroso"
     },
     {
-     "term": "especially",
-     "translation": "especialmente"
+     "term": "selfish",
+     "translation": "egoísta"
     },
     {
-     "term": "effort",
-     "translation": "esforço"
+     "term": "generous",
+     "translation": "generoso"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "admit",
-     "translation": "admitir"
+     "term": "rude",
+     "translation": "grosseiro"
     },
     {
-     "term": "soft",
-     "translation": "macio"
+     "term": "jealous",
+     "translation": "ciumento"
     },
     {
-     "term": "assistant",
-     "translation": "assistente"
+     "term": "stubborn",
+     "translation": "teimoso"
     },
     {
-     "term": "escape",
-     "translation": "escapar"
+     "term": "calm",
+     "translation": "calmo"
     },
     {
-     "term": "society",
-     "translation": "sociedade"
+     "term": "countries",
+     "translation": "países"
     }
    ]
   },
@@ -91,233 +91,307 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "admit",
-     "translation": "admitir"
+     "term": "rude",
+     "translation": "grosseiro"
     },
     {
-     "term": "soft",
-     "translation": "macio"
+     "term": "jealous",
+     "translation": "ciumento"
     },
     {
-     "term": "assistant",
-     "translation": "assistente"
+     "term": "stubborn",
+     "translation": "teimoso"
     },
     {
-     "term": "escape",
-     "translation": "escapar"
+     "term": "calm",
+     "translation": "calmo"
     },
     {
-     "term": "society",
-     "translation": "sociedade"
+     "term": "countries",
+     "translation": "países"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "spoke",
+     "translation": "falou"
+    },
+    {
+     "term": "languages",
+     "translation": "línguas"
+    },
+    {
+     "term": "Japanese",
+     "translation": "japonês"
+    },
+    {
+     "term": "felt",
+     "translation": "sentiu"
+    },
+    {
+     "term": "young",
+     "translation": "jovem"
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "spoke",
+     "translation": "falou"
+    },
+    {
+     "term": "languages",
+     "translation": "línguas"
+    },
+    {
+     "term": "Japanese",
+     "translation": "japonês"
+    },
+    {
+     "term": "felt",
+     "translation": "sentiu"
+    },
+    {
+     "term": "young",
+     "translation": "jovem"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w15-a8-s1",
-   "explanation": "style = estilo",
+   "explanation": "coward = covarde",
    "example": {
-    "text": "What's your favorite hair style?",
-    "translation": "Qual é o seu penteado favorito?"
+    "text": "He called me a coward.",
+    "translation": "Ele me chamou de covarde."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "What's your favorite hair style?",
+   "text": "He called me a coward.",
    "rate": 1.05,
    "options": [
-    "Esta é uma tarefa impossível.",
-    "O que você quer em vez disso?",
-    "Qual é o seu penteado favorito?"
+    "Para mim ele é honesto.",
+    "Eu acho que você é um mentiroso.",
+    "Ele me chamou de covarde."
    ],
    "answer": 2,
    "why": [
-    "“Esta é uma tarefa impossível.” se diz “This is an impossible task.”.",
-    "“O que você quer em vez disso?” se diz “What do you want instead?”.",
+    "“Para mim ele é honesto.” se diz “I think he is honest.”.",
+    "“Eu acho que você é um mentiroso.” se diz “I think you're a liar.”.",
     ""
    ]
   },
   {
    "id": "en-w15-a8-s2",
-   "explanation": "task = tarefa",
+   "explanation": "honest = honesto",
    "example": {
-    "text": "This is an impossible task.",
-    "translation": "Esta é uma tarefa impossível."
+    "text": "I think he is honest.",
+    "translation": "Para mim ele é honesto."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Esta é uma tarefa impossível.”",
+   "prompt": "Monte: “Para mim ele é honesto.”",
    "tokens": [
-    "This",
+    "I",
+    "think",
+    "he",
     "is",
-    "an",
-    "impossible",
-    "task"
+    "honest"
    ],
-   "answer": "This is an impossible task"
+   "answer": "I think he is honest"
   },
   {
    "id": "en-w15-a8-s3",
-   "explanation": "instead = em vez disso",
+   "explanation": "liar = mentiroso",
    "example": {
-    "text": "What do you want instead?",
-    "translation": "O que você quer em vez disso?"
+    "text": "I think you're a liar.",
+    "translation": "Eu acho que você é um mentiroso."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "What do you want ___? (O que você quer em vez disso?)",
+   "prompt": "I think you're a ___. (Eu acho que você é um mentiroso.)",
    "answers": [
-    "instead"
+    "liar"
    ]
   },
   {
    "id": "en-w15-a8-s4",
-   "explanation": "especially = especialmente",
+   "explanation": "selfish = egoísta",
    "example": {
-    "text": "I love music, especially rock.",
-    "translation": "Eu gosto de música, especialmente de rock."
+    "text": "He's a very selfish person.",
+    "translation": "Ele é uma pessoa muito egoísta."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I love music, especially rock.",
+   "text": "He's a very selfish person.",
    "rate": 1.05,
    "options": [
-    "Foi um trabalho de equipe.",
-    "Eu admito ter ficado surpreso.",
-    "Eu gosto de música, especialmente de rock."
+    "Este homem é muito generoso.",
+    "Algumas pessoas são muito grosseiras.",
+    "Ele é uma pessoa muito egoísta."
    ],
    "answer": 2,
    "why": [
-    "“Foi um trabalho de equipe.” se diz “It was a group effort.”.",
-    "“Eu admito ter ficado surpreso.” se diz “I admit I was surprised.”.",
+    "“Este homem é muito generoso.” se diz “This man is very generous.”.",
+    "“Algumas pessoas são muito grosseiras.” se diz “Some people are very rude.”.",
     ""
    ]
   },
   {
    "id": "en-w15-a8-s5",
-   "explanation": "effort = esforço",
+   "explanation": "generous = generoso",
    "example": {
-    "text": "It was a group effort.",
-    "translation": "Foi um trabalho de equipe."
+    "text": "This man is very generous.",
+    "translation": "Este homem é muito generoso."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Foi um trabalho de equipe.”",
+   "prompt": "Monte: “Este homem é muito generoso.”",
    "tokens": [
-    "It",
-    "was",
-    "a",
-    "group",
-    "effort"
+    "This",
+    "man",
+    "is",
+    "very",
+    "generous"
    ],
-   "answer": "It was a group effort"
+   "answer": "This man is very generous"
   },
   {
    "id": "en-w15-a8-s6",
-   "explanation": "admit = admitir",
+   "explanation": "rude = grosseiro",
    "example": {
-    "text": "I admit I was surprised.",
-    "translation": "Eu admito ter ficado surpreso."
+    "text": "Some people are very rude.",
+    "translation": "Algumas pessoas são muito grosseiras."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I ___ I was surprised. (Eu admito ter ficado surpreso.)",
+   "prompt": "Some people are very ___. (Algumas pessoas são muito grosseiras.)",
    "answers": [
-    "admit"
+    "rude"
    ]
   },
   {
    "id": "en-w15-a8-s7",
-   "explanation": "soft = macio",
+   "explanation": "jealous = ciumento",
    "example": {
-    "text": "I only buy soft toilet paper.",
-    "translation": "Eu só compro papel higiênico macio."
+    "text": "I was jealous of her.",
+    "translation": "Eu tinha ciúmes dela."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I only buy soft toilet paper.",
+   "text": "I was jealous of her.",
    "rate": 1.05,
    "options": [
-    "Eu só compro papel higiênico macio.",
-    "Estou procurando um assistente.",
-    "Eu não o ajudei a fugir."
+    "Eu tinha ciúmes dela.",
+    "Você acha que eu sou teimoso?",
+    "Você precisa se acalmar."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Estou procurando um assistente.” se diz “I am looking for an assistant.”.",
-    "“Eu não o ajudei a fugir.” se diz “I didn't help him escape.”."
+    "“Você acha que eu sou teimoso?” se diz “Do you think I'm stubborn?”.",
+    "“Você precisa se acalmar.” se diz “You need to calm down.”."
    ]
   },
   {
    "id": "en-w15-a8-s8",
-   "explanation": "assistant = assistente",
+   "explanation": "stubborn = teimoso",
    "example": {
-    "text": "I am looking for an assistant.",
-    "translation": "Estou procurando um assistente."
+    "text": "Do you think I'm stubborn?",
+    "translation": "Você acha que eu sou teimoso?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Estou procurando um assistente.”",
+   "prompt": "Monte: “Você acha que eu sou teimoso?”",
    "tokens": [
-    "I",
-    "am",
-    "looking",
-    "for",
-    "an",
-    "assistant"
+    "Do",
+    "you",
+    "think",
+    "I'm",
+    "stubborn"
    ],
-   "answer": "I am looking for an assistant"
+   "answer": "Do you think I'm stubborn"
   },
   {
    "id": "en-w15-a8-s9",
-   "explanation": "escape = escapar",
+   "explanation": "calm = calmo",
    "example": {
-    "text": "I didn't help him escape.",
-    "translation": "Eu não o ajudei a fugir."
+    "text": "You need to calm down.",
+    "translation": "Você precisa se acalmar."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I didn't help him ___. (Eu não o ajudei a fugir.)",
+   "prompt": "You need to ___ down. (Você precisa se acalmar.)",
    "answers": [
-    "escape"
-   ]
-  },
-  {
-   "id": "en-w15-a8-s10",
-   "explanation": "society = sociedade",
-   "example": {
-    "text": "We live in a society.",
-    "translation": "Vivemos em uma sociedade."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "We live in a society.",
-   "rate": 1.05,
-   "options": [
-    "Vivemos em uma sociedade.",
-    "Qual é o seu penteado favorito?",
-    "Esta é uma tarefa impossível."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Qual é o seu penteado favorito?” se diz “What's your favorite hair style?”.",
-    "“Esta é uma tarefa impossível.” se diz “This is an impossible task.”."
+    "calm"
    ]
   },
   {
    "id": "en-w15-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "What's your favorite hair style?",
+   "text": "He called me a coward.",
    "answers": [
-    "What's your favorite hair style?"
+    "He called me a coward."
    ],
-   "explanation": "Qual é o seu penteado favorito?",
+   "explanation": "Ele me chamou de covarde.",
    "lang": "en",
    "example": {
-    "text": "What's your favorite hair style?",
-    "translation": "Qual é o seu penteado favorito?"
+    "text": "He called me a coward.",
+    "translation": "Ele me chamou de covarde."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The old man",
+   "sentences": [
+    {
+     "text": "While I was walking in the park, I met an old man.",
+     "translation": "Enquanto eu caminhava no parque, conheci um senhor."
+    },
+    {
+     "text": "He had lived in many countries and he spoke five languages.",
+     "translation": "Ele tinha morado em muitos países e falava cinco línguas."
+    },
+    {
+     "text": "He told me that he had been learning Japanese for a year.",
+     "translation": "Ele me contou que estava aprendendo japonês há um ano."
+    },
+    {
+     "text": "Suddenly I felt very young.",
+     "translation": "De repente me senti muito jovem."
+    }
+   ]
+  },
+  {
+   "id": "en-w15-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que o senhor está aprendendo?",
+   "options": [
+    "Japonês",
+    "Inglês",
+    "A andar"
+   ],
+   "answer": 0,
+   "explanation": "Japonês.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "He told me that he had been learning Japanese for a year.",
+    "translation": "Ele me contou que estava aprendendo japonês há um ano."
    }
   }
  ],
@@ -326,7 +400,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "What's your favorite hair style?\nThis is an impossible task.\nWhat do you want instead?",
+  "model": "He called me a coward.\nI think he is honest.\nI think you're a liar.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -336,85 +410,119 @@
  "vocabulary": [
   {
    "id": "en-w15-a8-v1",
-   "term": "style",
-   "translation": "estilo",
-   "example": "What's your favorite hair style?",
-   "exampleTranslation": "Qual é o seu penteado favorito?"
+   "term": "coward",
+   "translation": "covarde",
+   "example": "He called me a coward.",
+   "exampleTranslation": "Ele me chamou de covarde."
   },
   {
    "id": "en-w15-a8-v2",
-   "term": "task",
-   "translation": "tarefa",
-   "example": "This is an impossible task.",
-   "exampleTranslation": "Esta é uma tarefa impossível."
+   "term": "honest",
+   "translation": "honesto",
+   "example": "I think he is honest.",
+   "exampleTranslation": "Para mim ele é honesto."
   },
   {
    "id": "en-w15-a8-v3",
-   "term": "instead",
-   "translation": "em vez disso",
-   "example": "What do you want instead?",
-   "exampleTranslation": "O que você quer em vez disso?"
+   "term": "liar",
+   "translation": "mentiroso",
+   "example": "I think you're a liar.",
+   "exampleTranslation": "Eu acho que você é um mentiroso."
   },
   {
    "id": "en-w15-a8-v4",
-   "term": "especially",
-   "translation": "especialmente",
-   "example": "I love music, especially rock.",
-   "exampleTranslation": "Eu gosto de música, especialmente de rock."
+   "term": "selfish",
+   "translation": "egoísta",
+   "example": "He's a very selfish person.",
+   "exampleTranslation": "Ele é uma pessoa muito egoísta."
   },
   {
    "id": "en-w15-a8-v5",
-   "term": "effort",
-   "translation": "esforço",
-   "example": "It was a group effort.",
-   "exampleTranslation": "Foi um trabalho de equipe."
+   "term": "generous",
+   "translation": "generoso",
+   "example": "This man is very generous.",
+   "exampleTranslation": "Este homem é muito generoso."
   },
   {
    "id": "en-w15-a8-v6",
-   "term": "admit",
-   "translation": "admitir",
-   "example": "I admit I was surprised.",
-   "exampleTranslation": "Eu admito ter ficado surpreso."
+   "term": "rude",
+   "translation": "grosseiro",
+   "example": "Some people are very rude.",
+   "exampleTranslation": "Algumas pessoas são muito grosseiras."
   },
   {
    "id": "en-w15-a8-v7",
-   "term": "soft",
-   "translation": "macio",
-   "example": "I only buy soft toilet paper.",
-   "exampleTranslation": "Eu só compro papel higiênico macio."
+   "term": "jealous",
+   "translation": "ciumento",
+   "example": "I was jealous of her.",
+   "exampleTranslation": "Eu tinha ciúmes dela."
   },
   {
    "id": "en-w15-a8-v8",
-   "term": "assistant",
-   "translation": "assistente",
-   "example": "I am looking for an assistant.",
-   "exampleTranslation": "Estou procurando um assistente."
+   "term": "stubborn",
+   "translation": "teimoso",
+   "example": "Do you think I'm stubborn?",
+   "exampleTranslation": "Você acha que eu sou teimoso?"
   },
   {
    "id": "en-w15-a8-v9",
-   "term": "escape",
-   "translation": "escapar",
-   "example": "I didn't help him escape.",
-   "exampleTranslation": "Eu não o ajudei a fugir."
+   "term": "calm",
+   "translation": "calmo",
+   "example": "You need to calm down.",
+   "exampleTranslation": "Você precisa se acalmar."
   },
   {
-   "id": "en-w15-a8-v10",
-   "term": "society",
-   "translation": "sociedade",
-   "example": "We live in a society.",
-   "exampleTranslation": "Vivemos em uma sociedade."
+   "id": "en-w15-a8-x1",
+   "term": "countries",
+   "translation": "países",
+   "example": "He had lived in many countries and he spoke five languages.",
+   "exampleTranslation": "Ele tinha morado em muitos países e falava cinco línguas."
+  },
+  {
+   "id": "en-w15-a8-x2",
+   "term": "spoke",
+   "translation": "falou",
+   "example": "He had lived in many countries and he spoke five languages.",
+   "exampleTranslation": "Ele tinha morado em muitos países e falava cinco línguas."
+  },
+  {
+   "id": "en-w15-a8-x3",
+   "term": "languages",
+   "translation": "línguas",
+   "example": "He had lived in many countries and he spoke five languages.",
+   "exampleTranslation": "Ele tinha morado em muitos países e falava cinco línguas."
+  },
+  {
+   "id": "en-w15-a8-x4",
+   "term": "Japanese",
+   "translation": "japonês",
+   "example": "He told me that he had been learning Japanese for a year.",
+   "exampleTranslation": "Ele me contou que estava aprendendo japonês há um ano."
+  },
+  {
+   "id": "en-w15-a8-x5",
+   "term": "felt",
+   "translation": "sentiu",
+   "example": "Suddenly I felt very young.",
+   "exampleTranslation": "De repente me senti muito jovem."
+  },
+  {
+   "id": "en-w15-a8-x6",
+   "term": "young",
+   "translation": "jovem",
+   "example": "Suddenly I felt very young.",
+   "exampleTranslation": "De repente me senti muito jovem."
   }
  ],
  "sources": [
-  "906771",
-  "2630557",
-  "2731668",
-  "256344",
-  "3518551",
-  "2291589",
-  "2468916",
-  "258601",
-  "3915284",
-  "7958052"
+  "298099",
+  "300395",
+  "2458565",
+  "292173",
+  "3658560",
+  "4880139",
+  "1166738",
+  "3820533",
+  "1855159"
  ]
 }

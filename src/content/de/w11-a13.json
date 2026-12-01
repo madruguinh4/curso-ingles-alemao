@@ -1,0 +1,370 @@
+{
+ "id": "de-w11-a13",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Drucker",
+     "translation": "impressora"
+    },
+    {
+     "term": "die Datei",
+     "translation": "arquivo (digital)"
+    },
+    {
+     "term": "herunterladen",
+     "translation": "baixar (arquivo)"
+    },
+    {
+     "term": "speichern",
+     "translation": "salvar (arquivo)"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Drucker",
+     "translation": "impressora"
+    },
+    {
+     "term": "die Datei",
+     "translation": "arquivo (digital)"
+    },
+    {
+     "term": "herunterladen",
+     "translation": "baixar (arquivo)"
+    },
+    {
+     "term": "speichern",
+     "translation": "salvar (arquivo)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "löschen",
+     "translation": "apagar (arquivo)"
+    },
+    {
+     "term": "drucken",
+     "translation": "imprimir"
+    },
+    {
+     "term": "der Umschlag",
+     "translation": "envelope"
+    },
+    {
+     "term": "die Briefmarke",
+     "translation": "selo"
+    },
+    {
+     "term": "unterschreiben",
+     "translation": "assinar"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "löschen",
+     "translation": "apagar (arquivo)"
+    },
+    {
+     "term": "drucken",
+     "translation": "imprimir"
+    },
+    {
+     "term": "der Umschlag",
+     "translation": "envelope"
+    },
+    {
+     "term": "die Briefmarke",
+     "translation": "selo"
+    },
+    {
+     "term": "unterschreiben",
+     "translation": "assinar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w11-a13-s1",
+   "explanation": "Drucker = impressora",
+   "example": {
+    "text": "Der Drucker hat kein Papier.",
+    "translation": "A impressora está sem papel."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Drucker hat kein Papier.",
+   "rate": 0.95,
+   "options": [
+    "A impressora está sem papel.",
+    "Não acho o arquivo.",
+    "Tenho que baixar o arquivo."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não acho o arquivo.” se diz “Ich finde die Datei nicht.”.",
+    "“Tenho que baixar o arquivo.” se diz “Ich muss die Datei herunterladen.”."
+   ]
+  },
+  {
+   "id": "de-w11-a13-s2",
+   "explanation": "Datei = arquivo (digital)",
+   "example": {
+    "text": "Ich finde die Datei nicht.",
+    "translation": "Não acho o arquivo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não acho o arquivo.”",
+   "tokens": [
+    "Ich",
+    "finde",
+    "die",
+    "Datei",
+    "nicht"
+   ],
+   "answer": "Ich finde die Datei nicht"
+  },
+  {
+   "id": "de-w11-a13-s3",
+   "explanation": "herunterladen = baixar (arquivo)",
+   "example": {
+    "text": "Ich muss die Datei herunterladen.",
+    "translation": "Tenho que baixar o arquivo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich muss die Datei ___. (Tenho que baixar o arquivo.)",
+   "answers": [
+    "herunterladen"
+   ]
+  },
+  {
+   "id": "de-w11-a13-s4",
+   "explanation": "speichern = salvar (arquivo)",
+   "example": {
+    "text": "Du musst die Datei speichern.",
+    "translation": "Você tem que salvar o arquivo."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du musst die Datei speichern.",
+   "rate": 0.95,
+   "options": [
+    "Você tem que salvar o arquivo.",
+    "Quero apagar a foto.",
+    "Você pode imprimir isso?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Quero apagar a foto.” se diz “Ich will das Foto löschen.”.",
+    "“Você pode imprimir isso?” se diz “Kannst du das bitte drucken?”."
+   ]
+  },
+  {
+   "id": "de-w11-a13-s5",
+   "explanation": "löschen = apagar (arquivo)",
+   "example": {
+    "text": "Ich will das Foto löschen.",
+    "translation": "Quero apagar a foto."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Quero apagar a foto.”",
+   "tokens": [
+    "Ich",
+    "will",
+    "das",
+    "Foto",
+    "löschen"
+   ],
+   "answer": "Ich will das Foto löschen"
+  },
+  {
+   "id": "de-w11-a13-s6",
+   "explanation": "drucken = imprimir",
+   "example": {
+    "text": "Kannst du das bitte drucken?",
+    "translation": "Você pode imprimir isso?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Kannst du das bitte ___? (Você pode imprimir isso?)",
+   "answers": [
+    "drucken"
+   ]
+  },
+  {
+   "id": "de-w11-a13-s7",
+   "explanation": "Umschlag = envelope",
+   "example": {
+    "text": "Der Umschlag ist leer.",
+    "translation": "O envelope está vazio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Umschlag ist leer.",
+   "rate": 0.95,
+   "options": [
+    "Preciso de mais um selo.",
+    "O envelope está vazio.",
+    "O senhor tem que assinar aqui."
+   ],
+   "answer": 1,
+   "why": [
+    "“Preciso de mais um selo.” se diz “Ich brauche noch eine Briefmarke.”.",
+    "",
+    "“O senhor tem que assinar aqui.” se diz “Sie müssen hier unterschreiben.”."
+   ]
+  },
+  {
+   "id": "de-w11-a13-s8",
+   "explanation": "Briefmarke = selo",
+   "example": {
+    "text": "Ich brauche noch eine Briefmarke.",
+    "translation": "Preciso de mais um selo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Preciso de mais um selo.”",
+   "tokens": [
+    "Ich",
+    "brauche",
+    "noch",
+    "eine",
+    "Briefmarke"
+   ],
+   "answer": "Ich brauche noch eine Briefmarke"
+  },
+  {
+   "id": "de-w11-a13-s9",
+   "explanation": "unterschreiben = assinar",
+   "example": {
+    "text": "Sie müssen hier unterschreiben.",
+    "translation": "O senhor tem que assinar aqui."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie müssen hier ___. (O senhor tem que assinar aqui.)",
+   "answers": [
+    "unterschreiben"
+   ]
+  },
+  {
+   "id": "de-w11-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Der Drucker hat kein Papier.",
+   "answers": [
+    "Der Drucker hat kein Papier."
+   ],
+   "explanation": "A impressora está sem papel.",
+   "lang": "de",
+   "example": {
+    "text": "Der Drucker hat kein Papier.",
+    "translation": "A impressora está sem papel."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w11-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Der Drucker hat kein Papier.\nIch finde die Datei nicht.\nIch muss die Datei herunterladen.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w11-a13-v1",
+   "term": "der Drucker",
+   "translation": "impressora",
+   "example": "Der Drucker hat kein Papier.",
+   "exampleTranslation": "A impressora está sem papel."
+  },
+  {
+   "id": "de-w11-a13-v2",
+   "term": "die Datei",
+   "translation": "arquivo (digital)",
+   "example": "Ich finde die Datei nicht.",
+   "exampleTranslation": "Não acho o arquivo."
+  },
+  {
+   "id": "de-w11-a13-v3",
+   "term": "herunterladen",
+   "translation": "baixar (arquivo)",
+   "example": "Ich muss die Datei herunterladen.",
+   "exampleTranslation": "Tenho que baixar o arquivo."
+  },
+  {
+   "id": "de-w11-a13-v4",
+   "term": "speichern",
+   "translation": "salvar (arquivo)",
+   "example": "Du musst die Datei speichern.",
+   "exampleTranslation": "Você tem que salvar o arquivo."
+  },
+  {
+   "id": "de-w11-a13-v5",
+   "term": "löschen",
+   "translation": "apagar (arquivo)",
+   "example": "Ich will das Foto löschen.",
+   "exampleTranslation": "Quero apagar a foto."
+  },
+  {
+   "id": "de-w11-a13-v6",
+   "term": "drucken",
+   "translation": "imprimir",
+   "example": "Kannst du das bitte drucken?",
+   "exampleTranslation": "Você pode imprimir isso?"
+  },
+  {
+   "id": "de-w11-a13-v7",
+   "term": "der Umschlag",
+   "translation": "envelope",
+   "example": "Der Umschlag ist leer.",
+   "exampleTranslation": "O envelope está vazio."
+  },
+  {
+   "id": "de-w11-a13-v8",
+   "term": "die Briefmarke",
+   "translation": "selo",
+   "example": "Ich brauche noch eine Briefmarke.",
+   "exampleTranslation": "Preciso de mais um selo."
+  },
+  {
+   "id": "de-w11-a13-v9",
+   "term": "unterschreiben",
+   "translation": "assinar",
+   "example": "Sie müssen hier unterschreiben.",
+   "exampleTranslation": "O senhor tem que assinar aqui."
+  }
+ ],
+ "sources": []
+}

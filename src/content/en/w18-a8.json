@@ -2,31 +2,23 @@
  "id": "en-w18-a8",
  "weekId": "en-w18",
  "language": "en",
- "title": "Mais palavras e conversa",
+ "title": "Leitura: The interview",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "planet",
-     "translation": "planeta"
+     "term": "border",
+     "translation": "fronteira"
     },
     {
-     "term": "pull",
-     "translation": "puxar"
+     "term": "valley",
+     "translation": "vale"
     },
     {
-     "term": "panic",
-     "translation": "pânico"
-    },
-    {
-     "term": "joy",
-     "translation": "alegria"
-    },
-    {
-     "term": "Silver",
-     "translation": "prata"
+     "term": "wool",
+     "translation": "lã"
     }
    ]
   },
@@ -37,330 +29,152 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "planet",
-     "translation": "planeta"
+     "term": "border",
+     "translation": "fronteira"
     },
     {
-     "term": "pull",
-     "translation": "puxar"
+     "term": "valley",
+     "translation": "vale"
     },
     {
-     "term": "panic",
-     "translation": "pânico"
-    },
-    {
-     "term": "joy",
-     "translation": "alegria"
-    },
-    {
-     "term": "Silver",
-     "translation": "prata"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "model",
-     "translation": "modelo"
-    },
-    {
-     "term": "illegal",
-     "translation": "ilegal"
-    },
-    {
-     "term": "fork",
-     "translation": "garfo"
-    },
-    {
-     "term": "chart",
-     "translation": "gráfico"
-    },
-    {
-     "term": "north",
-     "translation": "norte"
-    }
-   ]
-  },
-  {
-   "id": "en-w18-a8-m2",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "model",
-     "translation": "modelo"
-    },
-    {
-     "term": "illegal",
-     "translation": "ilegal"
-    },
-    {
-     "term": "fork",
-     "translation": "garfo"
-    },
-    {
-     "term": "chart",
-     "translation": "gráfico"
-    },
-    {
-     "term": "north",
-     "translation": "norte"
+     "term": "wool",
+     "translation": "lã"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w18-a8-s1",
-   "explanation": "planet = planeta",
+   "explanation": "Yesterday Ana had an interview. = Ontem Ana teve uma entrevista.",
    "example": {
-    "text": "Earth is a beautiful planet.",
-    "translation": "A Terra é um belo planeta."
+    "text": "Yesterday Ana had an interview.",
+    "translation": "Ontem Ana teve uma entrevista."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Earth is a beautiful planet.",
+   "text": "Yesterday Ana had an interview.",
    "rate": 1.05,
    "options": [
-    "Não brinque comigo!",
-    "Eu não quero que você entre em pânico.",
-    "A Terra é um belo planeta."
+    "Perguntaram por que ela queria a vaga e se podia começar na segunda.",
+    "Ela disse que estava pronta.",
+    "Ontem Ana teve uma entrevista."
    ],
    "answer": 2,
    "why": [
-    "“Não brinque comigo!” se diz “Don't pull my leg!”.",
-    "“Eu não quero que você entre em pânico.” se diz “I don't want you to panic.”.",
+    "“Perguntaram por que ela queria a vaga e se podia começar na segunda.” se diz “They asked her why she wanted the job and if she could start on Monday.”.",
+    "“Ela disse que estava pronta.” se diz “She told them that she was ready.”.",
     ""
    ]
   },
   {
    "id": "en-w18-a8-s2",
-   "explanation": "pull = puxar",
+   "explanation": "They asked her why she wanted the job and if she could start on Monday. = Perguntaram por que ela queria a vaga e se podia começar na segunda.",
    "example": {
-    "text": "Don't pull my leg!",
-    "translation": "Não brinque comigo!"
+    "text": "They asked her why she wanted the job and if she could start on Monday.",
+    "translation": "Perguntaram por que ela queria a vaga e se podia começar na segunda."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Não brinque comigo!”",
+   "prompt": "Monte: “Perguntaram por que ela queria a vaga e se podia começar na segunda.”",
    "tokens": [
-    "Don't",
-    "pull",
-    "my",
-    "leg"
+    "They",
+    "asked",
+    "her",
+    "why",
+    "she",
+    "wanted",
+    "the",
+    "job",
+    "and",
+    "if",
+    "she",
+    "could",
+    "start",
+    "on",
+    "Monday"
    ],
-   "answer": "Don't pull my leg"
+   "answer": "They asked her why she wanted the job and if she could start on Monday"
   },
   {
    "id": "en-w18-a8-s3",
-   "explanation": "panic = pânico",
+   "explanation": "She told them that she was ready. = Ela disse que estava pronta.",
    "example": {
-    "text": "I don't want you to panic.",
-    "translation": "Eu não quero que você entre em pânico."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "I don't want you to ___. (Eu não quero que você entre em pânico.)",
-   "answers": [
-    "panic"
-   ]
-  },
-  {
-   "id": "en-w18-a8-s4",
-   "explanation": "joy = alegria",
-   "example": {
-    "text": "Why not choose joy?",
-    "translation": "Por que não escolher a alegria?"
+    "text": "She told them that she was ready.",
+    "translation": "Ela disse que estava pronta."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Why not choose joy?",
+   "text": "She told them that she was ready.",
    "rate": 1.05,
    "options": [
-    "Por que não escolher a alegria?",
-    "A prata é mais barata do que o ouro.",
-    "Você devia ser modelo."
+    "Ela disse que estava pronta.",
+    "Prometeram ligar para ela nesta semana.",
+    "Ontem Ana teve uma entrevista."
    ],
    "answer": 0,
    "why": [
     "",
-    "“A prata é mais barata do que o ouro.” se diz “Silver is cheaper than gold.”.",
-    "“Você devia ser modelo.” se diz “You should be a model.”."
-   ]
-  },
-  {
-   "id": "en-w18-a8-s5",
-   "explanation": "Silver = prata",
-   "example": {
-    "text": "Silver is cheaper than gold.",
-    "translation": "A prata é mais barata do que o ouro."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “A prata é mais barata do que o ouro.”",
-   "tokens": [
-    "Silver",
-    "is",
-    "cheaper",
-    "than",
-    "gold"
-   ],
-   "answer": "Silver is cheaper than gold"
-  },
-  {
-   "id": "en-w18-a8-s6",
-   "explanation": "model = modelo",
-   "example": {
-    "text": "You should be a model.",
-    "translation": "Você devia ser modelo."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "You should be a ___. (Você devia ser modelo.)",
-   "answers": [
-    "model"
-   ]
-  },
-  {
-   "id": "en-w18-a8-s7",
-   "explanation": "illegal = ilegal",
-   "example": {
-    "text": "What you did is illegal.",
-    "translation": "O que você fez é ilegal."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "What you did is illegal.",
-   "rate": 1.05,
-   "options": [
-    "O que você fez é ilegal.",
-    "Um garfo está faltando.",
-    "Não entendo este esquema."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Um garfo está faltando.” se diz “There is a fork missing.”.",
-    "“Não entendo este esquema.” se diz “I don't understand this chart.”."
-   ]
-  },
-  {
-   "id": "en-w18-a8-s8",
-   "explanation": "fork = garfo",
-   "example": {
-    "text": "There is a fork missing.",
-    "translation": "Um garfo está faltando."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Um garfo está faltando.”",
-   "tokens": [
-    "There",
-    "is",
-    "a",
-    "fork",
-    "missing"
-   ],
-   "answer": "There is a fork missing"
-  },
-  {
-   "id": "en-w18-a8-s9",
-   "explanation": "chart = gráfico",
-   "example": {
-    "text": "I don't understand this chart.",
-    "translation": "Não entendo este esquema."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "I don't understand this ___. (Não entendo este esquema.)",
-   "answers": [
-    "chart"
-   ]
-  },
-  {
-   "id": "en-w18-a8-s10",
-   "explanation": "north = norte",
-   "example": {
-    "text": "We're going north.",
-    "translation": "Estamos indo para o norte."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "We're going north.",
-   "rate": 1.05,
-   "options": [
-    "Estamos indo para o norte.",
-    "A Terra é um belo planeta.",
-    "Não brinque comigo!"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“A Terra é um belo planeta.” se diz “Earth is a beautiful planet.”.",
-    "“Não brinque comigo!” se diz “Don't pull my leg!”."
+    "“Prometeram ligar para ela nesta semana.” se diz “They promised to call her this week.”.",
+    "“Ontem Ana teve uma entrevista.” se diz “Yesterday Ana had an interview.”."
    ]
   },
   {
    "id": "en-w18-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Earth is a beautiful planet.",
+   "text": "They promised to call her this week.",
    "answers": [
-    "Earth is a beautiful planet."
+    "They promised to call her this week."
    ],
-   "explanation": "A Terra é um belo planeta.",
+   "explanation": "Prometeram ligar para ela nesta semana.",
    "lang": "en",
    "example": {
-    "text": "Earth is a beautiful planet.",
-    "translation": "A Terra é um belo planeta."
+    "text": "They promised to call her this week.",
+    "translation": "Prometeram ligar para ela nesta semana."
    }
   },
   {
-   "id": "en-w18-a8-chat",
-   "type": "chat",
-   "skill": "reading",
-   "explanation": "Responda ao que a pessoa disse.",
-   "speaker": "Tom",
-   "line": {
-    "text": "What did the doctor say?",
-    "translation": "O que o médico disse?"
-   },
-   "options": [
+   "type": "reading",
+   "title": "The interview",
+   "sentences": [
     {
-     "text": "She told me to rest.",
-     "translation": "Ela me disse para descansar.",
-     "ok": true,
-     "reply": {
-      "text": "Then go home!",
-      "translation": "Então vá para casa!"
-     }
+     "text": "Yesterday Ana had an interview.",
+     "translation": "Ontem Ana teve uma entrevista."
     },
     {
-     "text": "She said I was fine.",
-     "translation": "Ela disse que eu estava bem.",
-     "ok": true,
-     "reply": {
-      "text": "Great news!",
-      "translation": "Ótima notícia!"
-     }
+     "text": "They asked her why she wanted the job and if she could start on Monday.",
+     "translation": "Perguntaram por que ela queria a vaga e se podia começar na segunda."
     },
     {
-     "text": "She said me to rest.",
-     "translation": "(frase com erro)",
-     "ok": false,
-     "reply": {
-      "text": "Sorry?",
-      "translation": "Como?"
-     },
-     "why": "Com a pessoa logo depois, use told: She told me to rest."
+     "text": "She told them that she was ready.",
+     "translation": "Ela disse que estava pronta."
+    },
+    {
+     "text": "They promised to call her this week.",
+     "translation": "Prometeram ligar para ela nesta semana."
     }
+   ]
+  },
+  {
+   "id": "en-w18-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que prometeram a Ana?",
+   "options": [
+    "Ligar nesta semana",
+    "O emprego",
+    "Um salário melhor"
+   ],
+   "answer": 0,
+   "explanation": "Ligar nesta semana.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
    ],
    "example": {
-    "text": "She told me to rest.",
-    "translation": "Ela me disse para descansar."
+    "text": "They promised to call her this week.",
+    "translation": "Prometeram ligar para ela nesta semana."
    }
   }
  ],
@@ -369,95 +183,13 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Earth is a beautiful planet.\nDon't pull my leg!\nI don't want you to panic.",
+  "model": "Yesterday Ana had an interview.\nThey asked her why she wanted the job and if she could start on Monday.\nShe told them that she was ready.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
    "Ouvi o modelo e repeti"
   ]
  },
- "vocabulary": [
-  {
-   "id": "en-w18-a8-v1",
-   "term": "planet",
-   "translation": "planeta",
-   "example": "Earth is a beautiful planet.",
-   "exampleTranslation": "A Terra é um belo planeta."
-  },
-  {
-   "id": "en-w18-a8-v2",
-   "term": "pull",
-   "translation": "puxar",
-   "example": "Don't pull my leg!",
-   "exampleTranslation": "Não brinque comigo!"
-  },
-  {
-   "id": "en-w18-a8-v3",
-   "term": "panic",
-   "translation": "pânico",
-   "example": "I don't want you to panic.",
-   "exampleTranslation": "Eu não quero que você entre em pânico."
-  },
-  {
-   "id": "en-w18-a8-v4",
-   "term": "joy",
-   "translation": "alegria",
-   "example": "Why not choose joy?",
-   "exampleTranslation": "Por que não escolher a alegria?"
-  },
-  {
-   "id": "en-w18-a8-v5",
-   "term": "Silver",
-   "translation": "prata",
-   "example": "Silver is cheaper than gold.",
-   "exampleTranslation": "A prata é mais barata do que o ouro."
-  },
-  {
-   "id": "en-w18-a8-v6",
-   "term": "model",
-   "translation": "modelo",
-   "example": "You should be a model.",
-   "exampleTranslation": "Você devia ser modelo."
-  },
-  {
-   "id": "en-w18-a8-v7",
-   "term": "illegal",
-   "translation": "ilegal",
-   "example": "What you did is illegal.",
-   "exampleTranslation": "O que você fez é ilegal."
-  },
-  {
-   "id": "en-w18-a8-v8",
-   "term": "fork",
-   "translation": "garfo",
-   "example": "There is a fork missing.",
-   "exampleTranslation": "Um garfo está faltando."
-  },
-  {
-   "id": "en-w18-a8-v9",
-   "term": "chart",
-   "translation": "gráfico",
-   "example": "I don't understand this chart.",
-   "exampleTranslation": "Não entendo este esquema."
-  },
-  {
-   "id": "en-w18-a8-v10",
-   "term": "north",
-   "translation": "norte",
-   "example": "We're going north.",
-   "exampleTranslation": "Estamos indo para o norte."
-  }
- ],
- "sources": [
-  "473816",
-  "268459",
-  "2012438",
-  "13401965",
-  "6330639",
-  "9126590",
-  "8269211",
-  "34390",
-  "1671720",
-  "2240772"
- ]
+ "vocabulary": [],
+ "sources": []
 }

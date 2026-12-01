@@ -1,0 +1,381 @@
+{
+ "id": "en-w11-a13",
+ "weekId": "en-w11",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "able",
+     "translation": "capaz"
+    },
+    {
+     "term": "loss",
+     "translation": "perda"
+    },
+    {
+     "term": "cave",
+     "translation": "caverna"
+    },
+    {
+     "term": "prove",
+     "translation": "provar"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "able",
+     "translation": "capaz"
+    },
+    {
+     "term": "loss",
+     "translation": "perda"
+    },
+    {
+     "term": "cave",
+     "translation": "caverna"
+    },
+    {
+     "term": "prove",
+     "translation": "provar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "progress",
+     "translation": "progresso"
+    },
+    {
+     "term": "suppose",
+     "translation": "supor"
+    },
+    {
+     "term": "narrow",
+     "translation": "estreito"
+    },
+    {
+     "term": "ordinary",
+     "translation": "comum"
+    },
+    {
+     "term": "elbow",
+     "translation": "cotovelo"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "progress",
+     "translation": "progresso"
+    },
+    {
+     "term": "suppose",
+     "translation": "supor"
+    },
+    {
+     "term": "narrow",
+     "translation": "estreito"
+    },
+    {
+     "term": "ordinary",
+     "translation": "comum"
+    },
+    {
+     "term": "elbow",
+     "translation": "cotovelo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w11-a13-s1",
+   "explanation": "able = capaz",
+   "example": {
+    "text": "Are you able to swim?",
+    "translation": "Você sabe nadar?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Are you able to swim?",
+   "rate": 0.95,
+   "options": [
+    "Meus pêsames.",
+    "Você sabe nadar?",
+    "Vamos nos esconder dentro desta caverna."
+   ],
+   "answer": 1,
+   "why": [
+    "“Meus pêsames.” se diz “I'm sorry for your loss.”.",
+    "",
+    "“Vamos nos esconder dentro desta caverna.” se diz “Let's hide inside this cave.”."
+   ]
+  },
+  {
+   "id": "en-w11-a13-s2",
+   "explanation": "loss = perda",
+   "example": {
+    "text": "I'm sorry for your loss.",
+    "translation": "Meus pêsames."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meus pêsames.”",
+   "tokens": [
+    "I'm",
+    "sorry",
+    "for",
+    "your",
+    "loss"
+   ],
+   "answer": "I'm sorry for your loss"
+  },
+  {
+   "id": "en-w11-a13-s3",
+   "explanation": "cave = caverna",
+   "example": {
+    "text": "Let's hide inside this cave.",
+    "translation": "Vamos nos esconder dentro desta caverna."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Let's hide inside this ___. (Vamos nos esconder dentro desta caverna.)",
+   "answers": [
+    "cave"
+   ]
+  },
+  {
+   "id": "en-w11-a13-s4",
+   "explanation": "prove = provar",
+   "example": {
+    "text": "How can I prove it?",
+    "translation": "Como posso prová-lo?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How can I prove it?",
+   "rate": 0.95,
+   "options": [
+    "O trabalho está em progresso agora.",
+    "Como posso prová-lo?",
+    "Eu suponho que você a ame."
+   ],
+   "answer": 1,
+   "why": [
+    "“O trabalho está em progresso agora.” se diz “The work is now in progress.”.",
+    "",
+    "“Eu suponho que você a ame.” se diz “I suppose you love her.”."
+   ]
+  },
+  {
+   "id": "en-w11-a13-s5",
+   "explanation": "progress = progresso",
+   "example": {
+    "text": "The work is now in progress.",
+    "translation": "O trabalho está em progresso agora."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O trabalho está em progresso agora.”",
+   "tokens": [
+    "The",
+    "work",
+    "is",
+    "now",
+    "in",
+    "progress"
+   ],
+   "answer": "The work is now in progress"
+  },
+  {
+   "id": "en-w11-a13-s6",
+   "explanation": "suppose = supor",
+   "example": {
+    "text": "I suppose you love her.",
+    "translation": "Eu suponho que você a ame."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ you love her. (Eu suponho que você a ame.)",
+   "answers": [
+    "suppose"
+   ]
+  },
+  {
+   "id": "en-w11-a13-s7",
+   "explanation": "narrow = estreito",
+   "example": {
+    "text": "It's too narrow.",
+    "translation": "É muito estreito."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's too narrow.",
+   "rate": 0.95,
+   "options": [
+    "Ele não é um estudante comum.",
+    "Machuquei o cotovelo.",
+    "É muito estreito."
+   ],
+   "answer": 2,
+   "why": [
+    "“Ele não é um estudante comum.” se diz “He is no ordinary student.”.",
+    "“Machuquei o cotovelo.” se diz “I hurt my elbow.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w11-a13-s8",
+   "explanation": "ordinary = comum",
+   "example": {
+    "text": "He is no ordinary student.",
+    "translation": "Ele não é um estudante comum."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele não é um estudante comum.”",
+   "tokens": [
+    "He",
+    "is",
+    "no",
+    "ordinary",
+    "student"
+   ],
+   "answer": "He is no ordinary student"
+  },
+  {
+   "id": "en-w11-a13-s9",
+   "explanation": "elbow = cotovelo",
+   "example": {
+    "text": "I hurt my elbow.",
+    "translation": "Machuquei o cotovelo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I hurt my ___. (Machuquei o cotovelo.)",
+   "answers": [
+    "elbow"
+   ]
+  },
+  {
+   "id": "en-w11-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Are you able to swim?",
+   "answers": [
+    "Are you able to swim?"
+   ],
+   "explanation": "Você sabe nadar?",
+   "lang": "en",
+   "example": {
+    "text": "Are you able to swim?",
+    "translation": "Você sabe nadar?"
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w11-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Are you able to swim?\nI'm sorry for your loss.\nLet's hide inside this cave.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w11-a13-v1",
+   "term": "able",
+   "translation": "capaz",
+   "example": "Are you able to swim?",
+   "exampleTranslation": "Você sabe nadar?"
+  },
+  {
+   "id": "en-w11-a13-v2",
+   "term": "loss",
+   "translation": "perda",
+   "example": "I'm sorry for your loss.",
+   "exampleTranslation": "Meus pêsames."
+  },
+  {
+   "id": "en-w11-a13-v3",
+   "term": "cave",
+   "translation": "caverna",
+   "example": "Let's hide inside this cave.",
+   "exampleTranslation": "Vamos nos esconder dentro desta caverna."
+  },
+  {
+   "id": "en-w11-a13-v4",
+   "term": "prove",
+   "translation": "provar",
+   "example": "How can I prove it?",
+   "exampleTranslation": "Como posso prová-lo?"
+  },
+  {
+   "id": "en-w11-a13-v5",
+   "term": "progress",
+   "translation": "progresso",
+   "example": "The work is now in progress.",
+   "exampleTranslation": "O trabalho está em progresso agora."
+  },
+  {
+   "id": "en-w11-a13-v6",
+   "term": "suppose",
+   "translation": "supor",
+   "example": "I suppose you love her.",
+   "exampleTranslation": "Eu suponho que você a ame."
+  },
+  {
+   "id": "en-w11-a13-v7",
+   "term": "narrow",
+   "translation": "estreito",
+   "example": "It's too narrow.",
+   "exampleTranslation": "É muito estreito."
+  },
+  {
+   "id": "en-w11-a13-v8",
+   "term": "ordinary",
+   "translation": "comum",
+   "example": "He is no ordinary student.",
+   "exampleTranslation": "Ele não é um estudante comum."
+  },
+  {
+   "id": "en-w11-a13-v9",
+   "term": "elbow",
+   "translation": "cotovelo",
+   "example": "I hurt my elbow.",
+   "exampleTranslation": "Machuquei o cotovelo."
+  }
+ ],
+ "sources": [
+  "69668",
+  "2545914",
+  "9365511",
+  "3439470",
+  "47639",
+  "984619",
+  "2249330",
+  "295845",
+  "34779"
+ ]
+}

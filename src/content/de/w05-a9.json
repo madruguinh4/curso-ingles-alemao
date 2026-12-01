@@ -2,31 +2,27 @@
  "id": "de-w05-a9",
  "weekId": "de-w05",
  "language": "de",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "höre",
-     "translation": "(eu) ouço"
+     "term": "Doktor",
+     "translation": "doutor"
     },
     {
-     "term": "Möchtest",
-     "translation": "(você) gostaria"
+     "term": "wem",
+     "translation": "a quem"
     },
     {
-     "term": "bezahlt",
-     "translation": "pago"
+     "term": "wert",
+     "translation": "valor"
     },
     {
-     "term": "Traum",
-     "translation": "sonho"
-    },
-    {
-     "term": "gehabt",
-     "translation": "tido"
+     "term": "gutes",
+     "translation": "bom"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "höre",
-     "translation": "(eu) ouço"
+     "term": "Doktor",
+     "translation": "doutor"
     },
     {
-     "term": "Möchtest",
-     "translation": "(você) gostaria"
+     "term": "wem",
+     "translation": "a quem"
     },
     {
-     "term": "bezahlt",
-     "translation": "pago"
+     "term": "wert",
+     "translation": "valor"
     },
     {
-     "term": "Traum",
-     "translation": "sonho"
-    },
-    {
-     "term": "gehabt",
-     "translation": "tido"
+     "term": "gutes",
+     "translation": "bom"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "Fuß",
-     "translation": "pé"
+     "term": "Vertrauen",
+     "translation": "confiar"
     },
     {
-     "term": "Gold",
-     "translation": "ouro"
+     "term": "leicht",
+     "translation": "fácil, leve"
     },
     {
-     "term": "Glas",
-     "translation": "copo, vidro"
+     "term": "halte",
+     "translation": "(eu) seguro, paro"
     },
     {
-     "term": "danken",
-     "translation": "agradecer"
+     "term": "hält",
+     "translation": "(ele) segura, para"
     },
     {
-     "term": "eure",
-     "translation": "de vocês"
+     "term": "großer",
+     "translation": "grande"
     }
    ]
   },
@@ -91,227 +83,255 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Fuß",
-     "translation": "pé"
+     "term": "Vertrauen",
+     "translation": "confiar"
     },
     {
-     "term": "Gold",
-     "translation": "ouro"
+     "term": "leicht",
+     "translation": "fácil, leve"
     },
     {
-     "term": "Glas",
-     "translation": "copo, vidro"
+     "term": "halte",
+     "translation": "(eu) seguro, paro"
     },
     {
-     "term": "danken",
-     "translation": "agradecer"
+     "term": "hält",
+     "translation": "(ele) segura, para"
     },
     {
-     "term": "eure",
-     "translation": "de vocês"
+     "term": "großer",
+     "translation": "grande"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w05-a9-s1",
-   "explanation": "höre = (eu) ouço",
+   "explanation": "Doktor = doutor",
    "example": {
-    "text": "Ich höre alles.",
-    "translation": "Eu ouço tudo."
+    "text": "Guten Tag, Doktor!",
+    "translation": "Bom dia, doutor!"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich höre alles.",
+   "text": "Guten Tag, Doktor!",
    "rate": 0.8,
    "options": [
-    "Você gostaria de gelo?",
-    "Eu ouço tudo.",
-    "Quanto você pagou por isto?"
+    "Bom dia. Com quem eu falo?",
+    "Bom dia, doutor!",
+    "Não vale muito."
    ],
    "answer": 1,
    "why": [
-    "“Você gostaria de gelo?” se diz “Möchtest du Eis?”.",
+    "“Bom dia. Com quem eu falo?” se diz “Guten Tag, mit wem spreche ich?”.",
     "",
-    "“Quanto você pagou por isto?” se diz “Was hast du dafür bezahlt?”."
+    "“Não vale muito.” se diz “Es ist nicht viel wert.”."
    ]
   },
   {
    "id": "de-w05-a9-s2",
-   "explanation": "Möchtest = (você) gostaria",
+   "explanation": "wem = a quem",
    "example": {
-    "text": "Möchtest du Eis?",
-    "translation": "Você gostaria de gelo?"
+    "text": "Guten Tag, mit wem spreche ich?",
+    "translation": "Bom dia. Com quem eu falo?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você gostaria de gelo?”",
+   "prompt": "Monte: “Bom dia. Com quem eu falo?”",
    "tokens": [
-    "Möchtest",
-    "du",
-    "Eis"
+    "Guten",
+    "Tag",
+    "mit",
+    "wem",
+    "spreche",
+    "ich"
    ],
-   "answer": "Möchtest du Eis"
+   "answer": "Guten Tag mit wem spreche ich"
   },
   {
    "id": "de-w05-a9-s3",
-   "explanation": "bezahlt = pago",
+   "explanation": "wert = valor",
    "example": {
-    "text": "Was hast du dafür bezahlt?",
-    "translation": "Quanto você pagou por isto?"
+    "text": "Es ist nicht viel wert.",
+    "translation": "Não vale muito."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Was hast du dafür ___? (Quanto você pagou por isto?)",
+   "prompt": "Es ist nicht viel ___. (Não vale muito.)",
    "answers": [
-    "bezahlt"
+    "wert"
    ]
   },
   {
    "id": "de-w05-a9-s4",
-   "explanation": "Traum = sonho",
+   "explanation": "gutes = bom",
    "example": {
-    "text": "Du bist ein Traum.",
-    "translation": "Você é um sonho."
+    "text": "Sie ist ein gutes Mädchen.",
+    "translation": "Ela é uma boa garota."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Du bist ein Traum.",
+   "text": "Sie ist ein gutes Mädchen.",
    "rate": 0.8,
    "options": [
-    "Tudo como antes.",
-    "Você é um sonho.",
-    "Meu pé adormeceu de novo!"
+    "O senhor ainda não confia em Tom?",
+    "Ela é uma boa garota.",
+    "O espanhol é fácil."
    ],
    "answer": 1,
    "why": [
-    "“Tudo como antes.” se diz “Alles wie gehabt.”.",
+    "“O senhor ainda não confia em Tom?” se diz “Vertrauen Sie Tom noch nicht?”.",
     "",
-    "“Meu pé adormeceu de novo!” se diz “Mein Fuß schläft wieder ein!”."
+    "“O espanhol é fácil.” se diz “Spanisch ist leicht.”."
    ]
   },
   {
    "id": "de-w05-a9-s5",
-   "explanation": "gehabt = tido",
+   "explanation": "Vertrauen = confiar",
    "example": {
-    "text": "Alles wie gehabt.",
-    "translation": "Tudo como antes."
+    "text": "Vertrauen Sie Tom noch nicht?",
+    "translation": "O senhor ainda não confia em Tom?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Tudo como antes.”",
+   "prompt": "Monte: “O senhor ainda não confia em Tom?”",
    "tokens": [
-    "Alles",
-    "wie",
-    "gehabt"
+    "Vertrauen",
+    "Sie",
+    "Tom",
+    "noch",
+    "nicht"
    ],
-   "answer": "Alles wie gehabt"
+   "answer": "Vertrauen Sie Tom noch nicht"
   },
   {
    "id": "de-w05-a9-s6",
-   "explanation": "Fuß = pé",
+   "explanation": "leicht = fácil, leve",
    "example": {
-    "text": "Mein Fuß schläft wieder ein!",
-    "translation": "Meu pé adormeceu de novo!"
+    "text": "Spanisch ist leicht.",
+    "translation": "O espanhol é fácil."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Mein ___ schläft wieder ein! (Meu pé adormeceu de novo!)",
+   "prompt": "Spanisch ist ___. (O espanhol é fácil.)",
    "answers": [
-    "Fuß"
+    "leicht"
    ]
   },
   {
    "id": "de-w05-a9-s7",
-   "explanation": "Gold = ouro",
+   "explanation": "halte = (eu) seguro, paro",
    "example": {
-    "text": "Sie hat ein Herz aus Gold.",
-    "translation": "Ela tem um coração de ouro."
+    "text": "Ich halte ein Buch.",
+    "translation": "Estou segurando um livro."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Sie hat ein Herz aus Gold.",
+   "text": "Ich halte ein Buch.",
    "rate": 0.8,
    "options": [
-    "Um copo de água, por favor.",
-    "Você não tem que me agradecer.",
-    "Ela tem um coração de ouro."
+    "Ele nunca mantém sua palavra.",
+    "Este é um grande cachorro.",
+    "Estou segurando um livro."
    ],
    "answer": 2,
    "why": [
-    "“Um copo de água, por favor.” se diz “Ein Glas Wasser, bitte!”.",
-    "“Você não tem que me agradecer.” se diz “Sie brauchen mir nicht zu danken.”.",
+    "“Ele nunca mantém sua palavra.” se diz “Er hält nie sein Wort.”.",
+    "“Este é um grande cachorro.” se diz “Das ist ein großer Hund.”.",
     ""
    ]
   },
   {
    "id": "de-w05-a9-s8",
-   "explanation": "Glas = copo, vidro",
+   "explanation": "hält = (ele) segura, para",
    "example": {
-    "text": "Ein Glas Wasser, bitte!",
-    "translation": "Um copo de água, por favor."
+    "text": "Er hält nie sein Wort.",
+    "translation": "Ele nunca mantém sua palavra."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Um copo de água, por favor.”",
+   "prompt": "Monte: “Ele nunca mantém sua palavra.”",
    "tokens": [
-    "Ein",
-    "Glas",
-    "Wasser",
-    "bitte"
+    "Er",
+    "hält",
+    "nie",
+    "sein",
+    "Wort"
    ],
-   "answer": "Ein Glas Wasser bitte"
+   "answer": "Er hält nie sein Wort"
   },
   {
    "id": "de-w05-a9-s9",
-   "explanation": "danken = agradecer",
+   "explanation": "großer = grande",
    "example": {
-    "text": "Sie brauchen mir nicht zu danken.",
-    "translation": "Você não tem que me agradecer."
+    "text": "Das ist ein großer Hund.",
+    "translation": "Este é um grande cachorro."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Sie brauchen mir nicht zu ___. (Você não tem que me agradecer.)",
+   "prompt": "Das ist ein ___ Hund. (Este é um grande cachorro.)",
    "answers": [
-    "danken"
-   ]
-  },
-  {
-   "id": "de-w05-a9-s10",
-   "explanation": "eure = de vocês",
-   "example": {
-    "text": "Ich mag eure Freunde nicht.",
-    "translation": "Eu não gosto de seus amigos."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich mag eure Freunde nicht.",
-   "rate": 0.8,
-   "options": [
-    "Eu ouço tudo.",
-    "Eu não gosto de seus amigos.",
-    "Você gostaria de gelo?"
-   ],
-   "answer": 1,
-   "why": [
-    "“Eu ouço tudo.” se diz “Ich höre alles.”.",
-    "",
-    "“Você gostaria de gelo?” se diz “Möchtest du Eis?”."
+    "großer"
    ]
   },
   {
    "id": "de-w05-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich höre alles.",
+   "text": "Guten Tag, Doktor!",
    "answers": [
-    "Ich höre alles."
+    "Guten Tag, Doktor!"
    ],
-   "explanation": "Eu ouço tudo.",
+   "explanation": "Bom dia, doutor!",
    "lang": "de",
    "example": {
-    "text": "Ich höre alles.",
-    "translation": "Eu ouço tudo."
+    "text": "Guten Tag, Doktor!",
+    "translation": "Bom dia, doutor!"
+   }
+  },
+  {
+   "id": "de-w05-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Kellner",
+   "line": {
+    "text": "Guten Tag! Was möchten Sie?",
+    "translation": "Bom dia! O que o senhor gostaria?"
+   },
+   "options": [
+    {
+     "text": "Ich möchte einen Kaffee, bitte.",
+     "translation": "Eu queria um café, por favor.",
+     "ok": true,
+     "reply": {
+      "text": "Möchten Sie Milch?",
+      "translation": "Gostaria de leite?"
+     }
+    },
+    {
+     "text": "Die Rechnung, bitte.",
+     "translation": "A conta, por favor.",
+     "ok": true,
+     "reply": {
+      "text": "Natürlich.",
+      "translation": "Claro."
+     }
+    },
+    {
+     "text": "Stimmt so.",
+     "translation": "Fique com o troco.",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "Stimmt so se diz ao pagar, não ao pedir."
+    }
+   ],
+   "example": {
+    "text": "Ich möchte einen Kaffee, bitte.",
+    "translation": "Eu queria um café, por favor."
    }
   }
  ],
@@ -320,7 +340,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich höre alles.\nMöchtest du Eis?\nWas hast du dafür bezahlt?",
+  "model": "Guten Tag, Doktor!\nGuten Tag, mit wem spreche ich?\nEs ist nicht viel wert.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -330,85 +350,77 @@
  "vocabulary": [
   {
    "id": "de-w05-a9-v1",
-   "term": "höre",
-   "translation": "(eu) ouço",
-   "example": "Ich höre alles.",
-   "exampleTranslation": "Eu ouço tudo."
+   "term": "Doktor",
+   "translation": "doutor",
+   "example": "Guten Tag, Doktor!",
+   "exampleTranslation": "Bom dia, doutor!"
   },
   {
    "id": "de-w05-a9-v2",
-   "term": "Möchtest",
-   "translation": "(você) gostaria",
-   "example": "Möchtest du Eis?",
-   "exampleTranslation": "Você gostaria de gelo?"
+   "term": "wem",
+   "translation": "a quem",
+   "example": "Guten Tag, mit wem spreche ich?",
+   "exampleTranslation": "Bom dia. Com quem eu falo?"
   },
   {
    "id": "de-w05-a9-v3",
-   "term": "bezahlt",
-   "translation": "pago",
-   "example": "Was hast du dafür bezahlt?",
-   "exampleTranslation": "Quanto você pagou por isto?"
+   "term": "wert",
+   "translation": "valor",
+   "example": "Es ist nicht viel wert.",
+   "exampleTranslation": "Não vale muito."
   },
   {
    "id": "de-w05-a9-v4",
-   "term": "Traum",
-   "translation": "sonho",
-   "example": "Du bist ein Traum.",
-   "exampleTranslation": "Você é um sonho."
+   "term": "gutes",
+   "translation": "bom",
+   "example": "Sie ist ein gutes Mädchen.",
+   "exampleTranslation": "Ela é uma boa garota."
   },
   {
    "id": "de-w05-a9-v5",
-   "term": "gehabt",
-   "translation": "tido",
-   "example": "Alles wie gehabt.",
-   "exampleTranslation": "Tudo como antes."
+   "term": "Vertrauen",
+   "translation": "confiar",
+   "example": "Vertrauen Sie Tom noch nicht?",
+   "exampleTranslation": "O senhor ainda não confia em Tom?"
   },
   {
    "id": "de-w05-a9-v6",
-   "term": "Fuß",
-   "translation": "pé",
-   "example": "Mein Fuß schläft wieder ein!",
-   "exampleTranslation": "Meu pé adormeceu de novo!"
+   "term": "leicht",
+   "translation": "fácil, leve",
+   "example": "Spanisch ist leicht.",
+   "exampleTranslation": "O espanhol é fácil."
   },
   {
    "id": "de-w05-a9-v7",
-   "term": "Gold",
-   "translation": "ouro",
-   "example": "Sie hat ein Herz aus Gold.",
-   "exampleTranslation": "Ela tem um coração de ouro."
+   "term": "halte",
+   "translation": "(eu) seguro, paro",
+   "example": "Ich halte ein Buch.",
+   "exampleTranslation": "Estou segurando um livro."
   },
   {
    "id": "de-w05-a9-v8",
-   "term": "Glas",
-   "translation": "copo, vidro",
-   "example": "Ein Glas Wasser, bitte!",
-   "exampleTranslation": "Um copo de água, por favor."
+   "term": "hält",
+   "translation": "(ele) segura, para",
+   "example": "Er hält nie sein Wort.",
+   "exampleTranslation": "Ele nunca mantém sua palavra."
   },
   {
    "id": "de-w05-a9-v9",
-   "term": "danken",
-   "translation": "agradecer",
-   "example": "Sie brauchen mir nicht zu danken.",
-   "exampleTranslation": "Você não tem que me agradecer."
-  },
-  {
-   "id": "de-w05-a9-v10",
-   "term": "eure",
-   "translation": "de vocês",
-   "example": "Ich mag eure Freunde nicht.",
-   "exampleTranslation": "Eu não gosto de seus amigos."
+   "term": "großer",
+   "translation": "grande",
+   "example": "Das ist ein großer Hund.",
+   "exampleTranslation": "Este é um grande cachorro."
   }
  ],
  "sources": [
-  "7798693",
-  "1343494",
-  "2915014",
-  "10082236",
-  "6368149",
-  "862962",
-  "2217668",
-  "639761",
-  "1907365",
-  "5319668"
+  "1725817",
+  "3752166",
+  "593576",
+  "1991909",
+  "6218367",
+  "900496",
+  "726115",
+  "341239",
+  "10021151"
  ]
 }

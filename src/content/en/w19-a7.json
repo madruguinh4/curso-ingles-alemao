@@ -9,16 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "quietly",
-     "translation": "em silêncio"
-    },
-    {
      "term": "lip",
      "translation": "lábio"
     },
     {
-     "term": "vocabulary",
-     "translation": "vocabulário"
+     "term": "dirt",
+     "translation": "sujeira"
+    },
+    {
+     "term": "conflict",
+     "translation": "conflito"
     }
    ]
   },
@@ -29,16 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "quietly",
-     "translation": "em silêncio"
-    },
-    {
      "term": "lip",
      "translation": "lábio"
     },
     {
-     "term": "vocabulary",
-     "translation": "vocabulário"
+     "term": "dirt",
+     "translation": "sujeira"
+    },
+    {
+     "term": "conflict",
+     "translation": "conflito"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "separate",
-     "translation": "separado"
+     "term": "mosquito",
+     "translation": "mosquito"
     },
     {
-     "term": "source",
-     "translation": "fonte"
+     "term": "depth",
+     "translation": "profundidade"
     },
     {
-     "term": "communicate",
-     "translation": "comunicar"
+     "term": "partly",
+     "translation": "em parte"
     },
     {
-     "term": "image",
-     "translation": "imagem"
+     "term": "worth",
+     "translation": "valer (a pena)"
     }
    ]
   },
@@ -71,62 +71,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "separate",
-     "translation": "separado"
+     "term": "mosquito",
+     "translation": "mosquito"
     },
     {
-     "term": "source",
-     "translation": "fonte"
+     "term": "depth",
+     "translation": "profundidade"
     },
     {
-     "term": "communicate",
-     "translation": "comunicar"
-    },
-    {
-     "term": "image",
-     "translation": "imagem"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "create",
-     "translation": "criar"
-    },
-    {
-     "term": "metal",
-     "translation": "metal"
-    },
-    {
-     "term": "symbol",
-     "translation": "símbolo"
-    },
-    {
-     "term": "worth",
-     "translation": "valer (a pena)"
-    }
-   ]
-  },
-  {
-   "id": "en-w19-a7-m3",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "create",
-     "translation": "criar"
-    },
-    {
-     "term": "metal",
-     "translation": "metal"
-    },
-    {
-     "term": "symbol",
-     "translation": "símbolo"
+     "term": "partly",
+     "translation": "em parte"
     },
     {
      "term": "worth",
@@ -137,207 +91,132 @@
   },
   {
    "id": "en-w19-a7-s1",
-   "explanation": "quietly = em silêncio",
-   "example": {
-    "text": "Please talk more quietly.",
-    "translation": "Por favor, fale mais baixo."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Please talk more quietly.",
-   "rate": 1.05,
-   "options": [
-    "Por favor, fale mais baixo.",
-    "Mordi meu lábio.",
-    "Já era hora de você estudar vocabulário!"
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Mordi meu lábio.” se diz “I bit my lip.”.",
-    "“Já era hora de você estudar vocabulário!” se diz “It is about time you studied vocabulary!”."
-   ]
-  },
-  {
-   "id": "en-w19-a7-s2",
    "explanation": "lip = lábio",
    "example": {
     "text": "I bit my lip.",
     "translation": "Mordi meu lábio."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Mordi meu lábio.”",
-   "tokens": [
-    "I",
-    "bit",
-    "my",
-    "lip"
-   ],
-   "answer": "I bit my lip"
-  },
-  {
-   "id": "en-w19-a7-s3",
-   "explanation": "vocabulary = vocabulário",
-   "example": {
-    "text": "It is about time you studied vocabulary!",
-    "translation": "Já era hora de você estudar vocabulário!"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "It is about time you studied ___! (Já era hora de você estudar vocabulário!)",
-   "answers": [
-    "vocabulary"
-   ]
-  },
-  {
-   "id": "en-w19-a7-s4",
-   "explanation": "separate = separado",
-   "example": {
-    "text": "You can't separate time from space.",
-    "translation": "Não se pode separar o espaço do tempo."
-   },
    "type": "listen",
    "skill": "listening",
-   "text": "You can't separate time from space.",
+   "text": "I bit my lip.",
    "rate": 1.05,
    "options": [
-    "Cada rio tem uma nascente.",
-    "Não se pode separar o espaço do tempo.",
-    "É difícil comunicar."
-   ],
-   "answer": 1,
-   "why": [
-    "“Cada rio tem uma nascente.” se diz “Every river has a source.”.",
-    "",
-    "“É difícil comunicar.” se diz “It's hard to communicate.”."
-   ]
-  },
-  {
-   "id": "en-w19-a7-s5",
-   "explanation": "source = fonte",
-   "example": {
-    "text": "Every river has a source.",
-    "translation": "Cada rio tem uma nascente."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Cada rio tem uma nascente.”",
-   "tokens": [
-    "Every",
-    "river",
-    "has",
-    "a",
-    "source"
-   ],
-   "answer": "Every river has a source"
-  },
-  {
-   "id": "en-w19-a7-s6",
-   "explanation": "communicate = comunicar",
-   "example": {
-    "text": "It's hard to communicate.",
-    "translation": "É difícil comunicar."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "It's hard to ___. (É difícil comunicar.)",
-   "answers": [
-    "communicate"
-   ]
-  },
-  {
-   "id": "en-w19-a7-s7",
-   "explanation": "image = imagem",
-   "example": {
-    "text": "Is this image yours?",
-    "translation": "Essa imagem é sua?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Is this image yours?",
-   "rate": 1.05,
-   "options": [
-    "Pode fazer um gráfico?",
-    "Essa imagem é sua?",
-    "É uma caixa de metal."
-   ],
-   "answer": 1,
-   "why": [
-    "“Pode fazer um gráfico?” se diz “Can you create a chart?”.",
-    "",
-    "“É uma caixa de metal.” se diz “It's a metal box.”."
-   ]
-  },
-  {
-   "id": "en-w19-a7-s8",
-   "explanation": "create = criar",
-   "example": {
-    "text": "Can you create a chart?",
-    "translation": "Pode fazer um gráfico?"
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Pode fazer um gráfico?”",
-   "tokens": [
-    "Can",
-    "you",
-    "create",
-    "a",
-    "chart"
-   ],
-   "answer": "Can you create a chart"
-  },
-  {
-   "id": "en-w19-a7-s9",
-   "explanation": "metal = metal",
-   "example": {
-    "text": "It's a metal box.",
-    "translation": "É uma caixa de metal."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "It's a ___ box. (É uma caixa de metal.)",
-   "answers": [
-    "metal"
-   ]
-  },
-  {
-   "id": "en-w19-a7-s10",
-   "explanation": "symbol = símbolo",
-   "example": {
-    "text": "What does this symbol here mean?",
-    "translation": "O que este símbolo aqui quer dizer?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "What does this symbol here mean?",
-   "rate": 1.05,
-   "options": [
-    "O que este símbolo aqui quer dizer?",
-    "Por favor, fale mais baixo.",
-    "Mordi meu lábio."
+    "Mordi meu lábio.",
+    "Meu teclado está cheio de sujeira.",
+    "Eu tentei evitar um conflito."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Por favor, fale mais baixo.” se diz “Please talk more quietly.”.",
-    "“Mordi meu lábio.” se diz “I bit my lip.”."
+    "“Meu teclado está cheio de sujeira.” se diz “My keyboard is full of dirt.”.",
+    "“Eu tentei evitar um conflito.” se diz “I tried to avoid conflict.”."
+   ]
+  },
+  {
+   "id": "en-w19-a7-s2",
+   "explanation": "dirt = sujeira",
+   "example": {
+    "text": "My keyboard is full of dirt.",
+    "translation": "Meu teclado está cheio de sujeira."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu teclado está cheio de sujeira.”",
+   "tokens": [
+    "My",
+    "keyboard",
+    "is",
+    "full",
+    "of",
+    "dirt"
+   ],
+   "answer": "My keyboard is full of dirt"
+  },
+  {
+   "id": "en-w19-a7-s3",
+   "explanation": "conflict = conflito",
+   "example": {
+    "text": "I tried to avoid conflict.",
+    "translation": "Eu tentei evitar um conflito."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I tried to avoid ___. (Eu tentei evitar um conflito.)",
+   "answers": [
+    "conflict"
+   ]
+  },
+  {
+   "id": "en-w19-a7-s4",
+   "explanation": "mosquito = mosquito",
+   "example": {
+    "text": "A mosquito just bit me.",
+    "translation": "Um mosquito acabou de me picar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "A mosquito just bit me.",
+   "rate": 1.05,
+   "options": [
+    "Neste ponto a profundidade é pouca.",
+    "Um mosquito acabou de me picar.",
+    "Concordo parcialmente com você."
+   ],
+   "answer": 1,
+   "why": [
+    "“Neste ponto a profundidade é pouca.” se diz “At this point the depth is small.”.",
+    "",
+    "“Concordo parcialmente com você.” se diz “I partly agree with you.”."
+   ]
+  },
+  {
+   "id": "en-w19-a7-s5",
+   "explanation": "depth = profundidade",
+   "example": {
+    "text": "At this point the depth is small.",
+    "translation": "Neste ponto a profundidade é pouca."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Neste ponto a profundidade é pouca.”",
+   "tokens": [
+    "At",
+    "this",
+    "point",
+    "the",
+    "depth",
+    "is",
+    "small"
+   ],
+   "answer": "At this point the depth is small"
+  },
+  {
+   "id": "en-w19-a7-s6",
+   "explanation": "partly = em parte",
+   "example": {
+    "text": "I partly agree with you.",
+    "translation": "Concordo parcialmente com você."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ agree with you. (Concordo parcialmente com você.)",
+   "answers": [
+    "partly"
    ]
   },
   {
    "id": "en-w19-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Please talk more quietly.",
+   "text": "I bit my lip.",
    "answers": [
-    "Please talk more quietly."
+    "I bit my lip."
    ],
-   "explanation": "Por favor, fale mais baixo.",
+   "explanation": "Mordi meu lábio.",
    "lang": "en",
    "example": {
-    "text": "Please talk more quietly.",
-    "translation": "Por favor, fale mais baixo."
+    "text": "I bit my lip.",
+    "translation": "Mordi meu lábio."
    }
   },
   {
@@ -383,6 +262,51 @@
     "text": "In my opinion, that is worth more than money.",
     "translation": "Na minha opinião, isso vale mais que dinheiro."
    }
+  },
+  {
+   "id": "en-w19-a7-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "I think children shouldn't have phones.",
+    "translation": "Acho que crianças não deveriam ter celular."
+   },
+   "options": [
+    {
+     "text": "I agree with you.",
+     "translation": "Concordo com você.",
+     "ok": true,
+     "reply": {
+      "text": "They should play more.",
+      "translation": "Elas deveriam brincar mais."
+     }
+    },
+    {
+     "text": "I see your point, but phones can be useful.",
+     "translation": "Entendo, mas celulares podem ser úteis.",
+     "ok": true,
+     "reply": {
+      "text": "It depends on the age.",
+      "translation": "Depende da idade."
+     }
+    },
+    {
+     "text": "I am agree.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Sorry?",
+      "translation": "Como?"
+     },
+     "why": "Concordo é I agree, sem am."
+    }
+   ],
+   "example": {
+    "text": "I agree with you.",
+    "translation": "Concordo com você."
+   }
   }
  ],
  "production": {
@@ -390,7 +314,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Please talk more quietly.\nI bit my lip.\nIt is about time you studied vocabulary!",
+  "model": "I bit my lip.\nMy keyboard is full of dirt.\nI tried to avoid conflict.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -400,73 +324,45 @@
  "vocabulary": [
   {
    "id": "en-w19-a7-v1",
-   "term": "quietly",
-   "translation": "em silêncio",
-   "example": "Please talk more quietly.",
-   "exampleTranslation": "Por favor, fale mais baixo."
-  },
-  {
-   "id": "en-w19-a7-v2",
    "term": "lip",
    "translation": "lábio",
    "example": "I bit my lip.",
    "exampleTranslation": "Mordi meu lábio."
   },
   {
+   "id": "en-w19-a7-v2",
+   "term": "dirt",
+   "translation": "sujeira",
+   "example": "My keyboard is full of dirt.",
+   "exampleTranslation": "Meu teclado está cheio de sujeira."
+  },
+  {
    "id": "en-w19-a7-v3",
-   "term": "vocabulary",
-   "translation": "vocabulário",
-   "example": "It is about time you studied vocabulary!",
-   "exampleTranslation": "Já era hora de você estudar vocabulário!"
+   "term": "conflict",
+   "translation": "conflito",
+   "example": "I tried to avoid conflict.",
+   "exampleTranslation": "Eu tentei evitar um conflito."
   },
   {
    "id": "en-w19-a7-v4",
-   "term": "separate",
-   "translation": "separado",
-   "example": "You can't separate time from space.",
-   "exampleTranslation": "Não se pode separar o espaço do tempo."
+   "term": "mosquito",
+   "translation": "mosquito",
+   "example": "A mosquito just bit me.",
+   "exampleTranslation": "Um mosquito acabou de me picar."
   },
   {
    "id": "en-w19-a7-v5",
-   "term": "source",
-   "translation": "fonte",
-   "example": "Every river has a source.",
-   "exampleTranslation": "Cada rio tem uma nascente."
+   "term": "depth",
+   "translation": "profundidade",
+   "example": "At this point the depth is small.",
+   "exampleTranslation": "Neste ponto a profundidade é pouca."
   },
   {
    "id": "en-w19-a7-v6",
-   "term": "communicate",
-   "translation": "comunicar",
-   "example": "It's hard to communicate.",
-   "exampleTranslation": "É difícil comunicar."
-  },
-  {
-   "id": "en-w19-a7-v7",
-   "term": "image",
-   "translation": "imagem",
-   "example": "Is this image yours?",
-   "exampleTranslation": "Essa imagem é sua?"
-  },
-  {
-   "id": "en-w19-a7-v8",
-   "term": "create",
-   "translation": "criar",
-   "example": "Can you create a chart?",
-   "exampleTranslation": "Pode fazer um gráfico?"
-  },
-  {
-   "id": "en-w19-a7-v9",
-   "term": "metal",
-   "translation": "metal",
-   "example": "It's a metal box.",
-   "exampleTranslation": "É uma caixa de metal."
-  },
-  {
-   "id": "en-w19-a7-v10",
-   "term": "symbol",
-   "translation": "símbolo",
-   "example": "What does this symbol here mean?",
-   "exampleTranslation": "O que este símbolo aqui quer dizer?"
+   "term": "partly",
+   "translation": "em parte",
+   "example": "I partly agree with you.",
+   "exampleTranslation": "Concordo parcialmente com você."
   },
   {
    "id": "en-w19-a7-x1",
@@ -477,15 +373,11 @@
   }
  ],
  "sources": [
-  "10659733",
   "258760",
-  "6564618",
-  "11214913",
-  "3971727",
-  "9943365",
-  "11112644",
-  "6967282",
-  "3431129",
-  "1008658"
+  "8127699",
+  "259180",
+  "23597",
+  "3121988",
+  "27229"
  ]
 }

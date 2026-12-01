@@ -1,0 +1,380 @@
+{
+ "id": "en-w11-a12",
+ "weekId": "en-w11",
+ "language": "en",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "equal",
+     "translation": "igual"
+    },
+    {
+     "term": "breath",
+     "translation": "fôlego"
+    },
+    {
+     "term": "climate",
+     "translation": "clima"
+    },
+    {
+     "term": "artist",
+     "translation": "artista"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "equal",
+     "translation": "igual"
+    },
+    {
+     "term": "breath",
+     "translation": "fôlego"
+    },
+    {
+     "term": "climate",
+     "translation": "clima"
+    },
+    {
+     "term": "artist",
+     "translation": "artista"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "risk",
+     "translation": "risco"
+    },
+    {
+     "term": "pain",
+     "translation": "dor"
+    },
+    {
+     "term": "service",
+     "translation": "serviço"
+    },
+    {
+     "term": "season",
+     "translation": "estação do ano"
+    },
+    {
+     "term": "amount",
+     "translation": "quantidade"
+    }
+   ]
+  },
+  {
+   "id": "en-w11-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "risk",
+     "translation": "risco"
+    },
+    {
+     "term": "pain",
+     "translation": "dor"
+    },
+    {
+     "term": "service",
+     "translation": "serviço"
+    },
+    {
+     "term": "season",
+     "translation": "estação do ano"
+    },
+    {
+     "term": "amount",
+     "translation": "quantidade"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w11-a12-s1",
+   "explanation": "equal = igual",
+   "example": {
+    "text": "Four and five equal nine.",
+    "translation": "Quatro e cinco são nove."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Four and five equal nine.",
+   "rate": 0.95,
+   "options": [
+    "Quatro e cinco são nove.",
+    "Respire fundo, por favor.",
+    "Eu gosto do clima brasileiro."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Respire fundo, por favor.” se diz “Take a deep breath, please.”.",
+    "“Eu gosto do clima brasileiro.” se diz “I like the Brazilian climate.”."
+   ]
+  },
+  {
+   "id": "en-w11-a12-s2",
+   "explanation": "breath = fôlego",
+   "example": {
+    "text": "Take a deep breath, please.",
+    "translation": "Respire fundo, por favor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Respire fundo, por favor.”",
+   "tokens": [
+    "Take",
+    "a",
+    "deep",
+    "breath",
+    "please"
+   ],
+   "answer": "Take a deep breath please"
+  },
+  {
+   "id": "en-w11-a12-s3",
+   "explanation": "climate = clima",
+   "example": {
+    "text": "I like the Brazilian climate.",
+    "translation": "Eu gosto do clima brasileiro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I like the Brazilian ___. (Eu gosto do clima brasileiro.)",
+   "answers": [
+    "climate"
+   ]
+  },
+  {
+   "id": "en-w11-a12-s4",
+   "explanation": "artist = artista",
+   "example": {
+    "text": "He is a famous artist.",
+    "translation": "Ele é um artista famoso."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "He is a famous artist.",
+   "rate": 0.95,
+   "options": [
+    "Ele é um artista famoso.",
+    "O risco é muito grande.",
+    "Não aguento esta dor."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O risco é muito grande.” se diz “The risk is too great.”.",
+    "“Não aguento esta dor.” se diz “I can't bear this pain.”."
+   ]
+  },
+  {
+   "id": "en-w11-a12-s5",
+   "explanation": "risk = risco",
+   "example": {
+    "text": "The risk is too great.",
+    "translation": "O risco é muito grande."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O risco é muito grande.”",
+   "tokens": [
+    "The",
+    "risk",
+    "is",
+    "too",
+    "great"
+   ],
+   "answer": "The risk is too great"
+  },
+  {
+   "id": "en-w11-a12-s6",
+   "explanation": "pain = dor",
+   "example": {
+    "text": "I can't bear this pain.",
+    "translation": "Não aguento esta dor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I can't bear this ___. (Não aguento esta dor.)",
+   "answers": [
+    "pain"
+   ]
+  },
+  {
+   "id": "en-w11-a12-s7",
+   "explanation": "service = serviço",
+   "example": {
+    "text": "The service here is awful.",
+    "translation": "O serviço aqui é horrível."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "The service here is awful.",
+   "rate": 0.95,
+   "options": [
+    "O inverno é a minha estação favorita.",
+    "O serviço aqui é horrível.",
+    "Qual é o valor final?"
+   ],
+   "answer": 1,
+   "why": [
+    "“O inverno é a minha estação favorita.” se diz “Winter is my favorite season.”.",
+    "",
+    "“Qual é o valor final?” se diz “What is the final amount?”."
+   ]
+  },
+  {
+   "id": "en-w11-a12-s8",
+   "explanation": "season = estação do ano",
+   "example": {
+    "text": "Winter is my favorite season.",
+    "translation": "O inverno é a minha estação favorita."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O inverno é a minha estação favorita.”",
+   "tokens": [
+    "Winter",
+    "is",
+    "my",
+    "favorite",
+    "season"
+   ],
+   "answer": "Winter is my favorite season"
+  },
+  {
+   "id": "en-w11-a12-s9",
+   "explanation": "amount = quantidade",
+   "example": {
+    "text": "What is the final amount?",
+    "translation": "Qual é o valor final?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What is the final ___? (Qual é o valor final?)",
+   "answers": [
+    "amount"
+   ]
+  },
+  {
+   "id": "en-w11-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Four and five equal nine.",
+   "answers": [
+    "Four and five equal nine."
+   ],
+   "explanation": "Quatro e cinco são nove.",
+   "lang": "en",
+   "example": {
+    "text": "Four and five equal nine.",
+    "translation": "Quatro e cinco são nove."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w11-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Four and five equal nine.\nTake a deep breath, please.\nI like the Brazilian climate.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w11-a12-v1",
+   "term": "equal",
+   "translation": "igual",
+   "example": "Four and five equal nine.",
+   "exampleTranslation": "Quatro e cinco são nove."
+  },
+  {
+   "id": "en-w11-a12-v2",
+   "term": "breath",
+   "translation": "fôlego",
+   "example": "Take a deep breath, please.",
+   "exampleTranslation": "Respire fundo, por favor."
+  },
+  {
+   "id": "en-w11-a12-v3",
+   "term": "climate",
+   "translation": "clima",
+   "example": "I like the Brazilian climate.",
+   "exampleTranslation": "Eu gosto do clima brasileiro."
+  },
+  {
+   "id": "en-w11-a12-v4",
+   "term": "artist",
+   "translation": "artista",
+   "example": "He is a famous artist.",
+   "exampleTranslation": "Ele é um artista famoso."
+  },
+  {
+   "id": "en-w11-a12-v5",
+   "term": "risk",
+   "translation": "risco",
+   "example": "The risk is too great.",
+   "exampleTranslation": "O risco é muito grande."
+  },
+  {
+   "id": "en-w11-a12-v6",
+   "term": "pain",
+   "translation": "dor",
+   "example": "I can't bear this pain.",
+   "exampleTranslation": "Não aguento esta dor."
+  },
+  {
+   "id": "en-w11-a12-v7",
+   "term": "service",
+   "translation": "serviço",
+   "example": "The service here is awful.",
+   "exampleTranslation": "O serviço aqui é horrível."
+  },
+  {
+   "id": "en-w11-a12-v8",
+   "term": "season",
+   "translation": "estação do ano",
+   "example": "Winter is my favorite season.",
+   "exampleTranslation": "O inverno é a minha estação favorita."
+  },
+  {
+   "id": "en-w11-a12-v9",
+   "term": "amount",
+   "translation": "quantidade",
+   "example": "What is the final amount?",
+   "exampleTranslation": "Qual é o valor final?"
+  }
+ ],
+ "sources": [
+  "11161413",
+  "274366",
+  "973833",
+  "304450",
+  "497959",
+  "57812",
+  "4813091",
+  "2079",
+  "11172131"
+ ]
+}

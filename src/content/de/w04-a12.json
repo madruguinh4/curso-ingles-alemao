@@ -1,0 +1,374 @@
+{
+ "id": "de-w04-a12",
+ "weekId": "de-w04",
+ "language": "de",
+ "title": "Mais palavras, frases reais 6",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Termin",
+     "translation": "hora marcada"
+    },
+    {
+     "term": "Flughafen",
+     "translation": "aeroporto"
+    },
+    {
+     "term": "beantworten",
+     "translation": "responder a"
+    },
+    {
+     "term": "studiert",
+     "translation": "(ele) estuda"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a12-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Termin",
+     "translation": "hora marcada"
+    },
+    {
+     "term": "Flughafen",
+     "translation": "aeroporto"
+    },
+    {
+     "term": "beantworten",
+     "translation": "responder a"
+    },
+    {
+     "term": "studiert",
+     "translation": "(ele) estuda"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Sand",
+     "translation": "areia"
+    },
+    {
+     "term": "angenehm",
+     "translation": "agradável"
+    },
+    {
+     "term": "berühmt",
+     "translation": "famoso"
+    },
+    {
+     "term": "Schokolade",
+     "translation": "chocolate"
+    },
+    {
+     "term": "Satz",
+     "translation": "frase"
+    }
+   ]
+  },
+  {
+   "id": "de-w04-a12-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Sand",
+     "translation": "areia"
+    },
+    {
+     "term": "angenehm",
+     "translation": "agradável"
+    },
+    {
+     "term": "berühmt",
+     "translation": "famoso"
+    },
+    {
+     "term": "Schokolade",
+     "translation": "chocolate"
+    },
+    {
+     "term": "Satz",
+     "translation": "frase"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w04-a12-s1",
+   "explanation": "Termin = hora marcada",
+   "example": {
+    "text": "Ich habe um zehn einen Termin.",
+    "translation": "Tenho hora marcada às dez."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich habe um zehn einen Termin.",
+   "rate": 0.8,
+   "options": [
+    "Tenho hora marcada às dez.",
+    "Eu trabalho no aeroporto.",
+    "Tom não consegue responder isso."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Eu trabalho no aeroporto.” se diz “Ich arbeite am Flughafen.”.",
+    "“Tom não consegue responder isso.” se diz “Tom kann das nicht beantworten.”."
+   ]
+  },
+  {
+   "id": "de-w04-a12-s2",
+   "explanation": "Flughafen = aeroporto",
+   "example": {
+    "text": "Ich arbeite am Flughafen.",
+    "translation": "Eu trabalho no aeroporto."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu trabalho no aeroporto.”",
+   "tokens": [
+    "Ich",
+    "arbeite",
+    "am",
+    "Flughafen"
+   ],
+   "answer": "Ich arbeite am Flughafen"
+  },
+  {
+   "id": "de-w04-a12-s3",
+   "explanation": "beantworten = responder a",
+   "example": {
+    "text": "Tom kann das nicht beantworten.",
+    "translation": "Tom não consegue responder isso."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom kann das nicht ___. (Tom não consegue responder isso.)",
+   "answers": [
+    "beantworten"
+   ]
+  },
+  {
+   "id": "de-w04-a12-s4",
+   "explanation": "studiert = (ele) estuda",
+   "example": {
+    "text": "Sie studiert, lernt aber nicht.",
+    "translation": "Ela estuda, mas não aprende."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie studiert, lernt aber nicht.",
+   "rate": 0.8,
+   "options": [
+    "Ela estuda, mas não aprende.",
+    "Isso é areia.",
+    "Ele é muito agradável."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Isso é areia.” se diz “Das ist Sand.”.",
+    "“Ele é muito agradável.” se diz “Er ist sehr angenehm.”."
+   ]
+  },
+  {
+   "id": "de-w04-a12-s5",
+   "explanation": "Sand = areia",
+   "example": {
+    "text": "Das ist Sand.",
+    "translation": "Isso é areia."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Isso é areia.”",
+   "tokens": [
+    "Das",
+    "ist",
+    "Sand"
+   ],
+   "answer": "Das ist Sand"
+  },
+  {
+   "id": "de-w04-a12-s6",
+   "explanation": "angenehm = agradável",
+   "example": {
+    "text": "Er ist sehr angenehm.",
+    "translation": "Ele é muito agradável."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er ist sehr ___. (Ele é muito agradável.)",
+   "answers": [
+    "angenehm"
+   ]
+  },
+  {
+   "id": "de-w04-a12-s7",
+   "explanation": "berühmt = famoso",
+   "example": {
+    "text": "Meine Schwester ist berühmt.",
+    "translation": "Minha irmã é famosa."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Meine Schwester ist berühmt.",
+   "rate": 0.8,
+   "options": [
+    "Eles comem chocolate.",
+    "Minha irmã é famosa.",
+    "Isso não é uma frase."
+   ],
+   "answer": 1,
+   "why": [
+    "“Eles comem chocolate.” se diz “Sie essen Schokolade.”.",
+    "",
+    "“Isso não é uma frase.” se diz “Das ist kein Satz.”."
+   ]
+  },
+  {
+   "id": "de-w04-a12-s8",
+   "explanation": "Schokolade = chocolate",
+   "example": {
+    "text": "Sie essen Schokolade.",
+    "translation": "Eles comem chocolate."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles comem chocolate.”",
+   "tokens": [
+    "Sie",
+    "essen",
+    "Schokolade"
+   ],
+   "answer": "Sie essen Schokolade"
+  },
+  {
+   "id": "de-w04-a12-s9",
+   "explanation": "Satz = frase",
+   "example": {
+    "text": "Das ist kein Satz.",
+    "translation": "Isso não é uma frase."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist kein ___. (Isso não é uma frase.)",
+   "answers": [
+    "Satz"
+   ]
+  },
+  {
+   "id": "de-w04-a12-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich habe um zehn einen Termin.",
+   "answers": [
+    "Ich habe um zehn einen Termin."
+   ],
+   "explanation": "Tenho hora marcada às dez.",
+   "lang": "de",
+   "example": {
+    "text": "Ich habe um zehn einen Termin.",
+    "translation": "Tenho hora marcada às dez."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w04-a12-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich habe um zehn einen Termin.\nIch arbeite am Flughafen.\nTom kann das nicht beantworten.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w04-a12-v1",
+   "term": "der Termin",
+   "translation": "hora marcada",
+   "example": "Ich habe um zehn einen Termin.",
+   "exampleTranslation": "Tenho hora marcada às dez."
+  },
+  {
+   "id": "de-w04-a12-v2",
+   "term": "Flughafen",
+   "translation": "aeroporto",
+   "example": "Ich arbeite am Flughafen.",
+   "exampleTranslation": "Eu trabalho no aeroporto."
+  },
+  {
+   "id": "de-w04-a12-v3",
+   "term": "beantworten",
+   "translation": "responder a",
+   "example": "Tom kann das nicht beantworten.",
+   "exampleTranslation": "Tom não consegue responder isso."
+  },
+  {
+   "id": "de-w04-a12-v4",
+   "term": "studiert",
+   "translation": "(ele) estuda",
+   "example": "Sie studiert, lernt aber nicht.",
+   "exampleTranslation": "Ela estuda, mas não aprende."
+  },
+  {
+   "id": "de-w04-a12-v5",
+   "term": "Sand",
+   "translation": "areia",
+   "example": "Das ist Sand.",
+   "exampleTranslation": "Isso é areia."
+  },
+  {
+   "id": "de-w04-a12-v6",
+   "term": "angenehm",
+   "translation": "agradável",
+   "example": "Er ist sehr angenehm.",
+   "exampleTranslation": "Ele é muito agradável."
+  },
+  {
+   "id": "de-w04-a12-v7",
+   "term": "berühmt",
+   "translation": "famoso",
+   "example": "Meine Schwester ist berühmt.",
+   "exampleTranslation": "Minha irmã é famosa."
+  },
+  {
+   "id": "de-w04-a12-v8",
+   "term": "Schokolade",
+   "translation": "chocolate",
+   "example": "Sie essen Schokolade.",
+   "exampleTranslation": "Eles comem chocolate."
+  },
+  {
+   "id": "de-w04-a12-v9",
+   "term": "Satz",
+   "translation": "frase",
+   "example": "Das ist kein Satz.",
+   "exampleTranslation": "Isso não é uma frase."
+  }
+ ],
+ "sources": [
+  "4254402",
+  "8859994",
+  "11905371",
+  "9960294",
+  "1465451",
+  "563352",
+  "1070526",
+  "555783"
+ ]
+}

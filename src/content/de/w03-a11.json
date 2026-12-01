@@ -1,0 +1,376 @@
+{
+ "id": "de-w03-a11",
+ "weekId": "de-w03",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "jung",
+     "translation": "jovem"
+    },
+    {
+     "term": "ruft",
+     "translation": "(ele) chama"
+    },
+    {
+     "term": "singen",
+     "translation": "cantar"
+    },
+    {
+     "term": "beschäftigt",
+     "translation": "ocupado"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "jung",
+     "translation": "jovem"
+    },
+    {
+     "term": "ruft",
+     "translation": "(ele) chama"
+    },
+    {
+     "term": "singen",
+     "translation": "cantar"
+    },
+    {
+     "term": "beschäftigt",
+     "translation": "ocupado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Wein",
+     "translation": "vinho"
+    },
+    {
+     "term": "überrascht",
+     "translation": "surpreso"
+    },
+    {
+     "term": "angefangen",
+     "translation": "começado"
+    },
+    {
+     "term": "furchtbar",
+     "translation": "horrível"
+    },
+    {
+     "term": "erinnert",
+     "translation": "lembra"
+    }
+   ]
+  },
+  {
+   "id": "de-w03-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Wein",
+     "translation": "vinho"
+    },
+    {
+     "term": "überrascht",
+     "translation": "surpreso"
+    },
+    {
+     "term": "angefangen",
+     "translation": "começado"
+    },
+    {
+     "term": "furchtbar",
+     "translation": "horrível"
+    },
+    {
+     "term": "erinnert",
+     "translation": "lembra"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w03-a11-s1",
+   "explanation": "jung = jovem",
+   "example": {
+    "text": "Sie ist genauso jung wie ich.",
+    "translation": "Ela é tão jovem como eu."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie ist genauso jung wie ich.",
+   "rate": 0.8,
+   "options": [
+    "Ela é tão jovem como eu.",
+    "Por favor, liguem para ele.",
+    "Viver significa cantar e amar."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Por favor, liguem para ele.” se diz “Bitte ruft ihn an.”.",
+    "“Viver significa cantar e amar.” se diz “Leben heißt singen und lieben.”."
+   ]
+  },
+  {
+   "id": "de-w03-a11-s2",
+   "explanation": "ruft = (ele) chama",
+   "example": {
+    "text": "Bitte ruft ihn an.",
+    "translation": "Por favor, liguem para ele."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Por favor, liguem para ele.”",
+   "tokens": [
+    "Bitte",
+    "ruft",
+    "ihn",
+    "an"
+   ],
+   "answer": "Bitte ruft ihn an"
+  },
+  {
+   "id": "de-w03-a11-s3",
+   "explanation": "singen = cantar",
+   "example": {
+    "text": "Leben heißt singen und lieben.",
+    "translation": "Viver significa cantar e amar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Leben heißt ___ und lieben. (Viver significa cantar e amar.)",
+   "answers": [
+    "singen"
+   ]
+  },
+  {
+   "id": "de-w03-a11-s4",
+   "explanation": "beschäftigt = ocupado",
+   "example": {
+    "text": "Ich bin nicht beschäftigt.",
+    "translation": "Eu não estou ocupado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich bin nicht beschäftigt.",
+   "rate": 0.8,
+   "options": [
+    "Eu não estou ocupado.",
+    "Não bebo vinho.",
+    "Estamos muito surpresos."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Não bebo vinho.” se diz “Ich trinke keinen Wein.”.",
+    "“Estamos muito surpresos.” se diz “Wir sind sehr überrascht.”."
+   ]
+  },
+  {
+   "id": "de-w03-a11-s5",
+   "explanation": "Wein = vinho",
+   "example": {
+    "text": "Ich trinke keinen Wein.",
+    "translation": "Não bebo vinho."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não bebo vinho.”",
+   "tokens": [
+    "Ich",
+    "trinke",
+    "keinen",
+    "Wein"
+   ],
+   "answer": "Ich trinke keinen Wein"
+  },
+  {
+   "id": "de-w03-a11-s6",
+   "explanation": "überrascht = surpreso",
+   "example": {
+    "text": "Wir sind sehr überrascht.",
+    "translation": "Estamos muito surpresos."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir sind sehr ___. (Estamos muito surpresos.)",
+   "answers": [
+    "überrascht"
+   ]
+  },
+  {
+   "id": "de-w03-a11-s7",
+   "explanation": "angefangen = começado",
+   "example": {
+    "text": "Er hat angefangen!",
+    "translation": "Ele é que começou!"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Er hat angefangen!",
+   "rate": 0.8,
+   "options": [
+    "Ele é que começou!",
+    "Ela é terrivelmente tímida.",
+    "Essa música me lembra ela."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ela é terrivelmente tímida.” se diz “Sie ist furchtbar schüchtern.”.",
+    "“Essa música me lembra ela.” se diz “Diese Musik erinnert mich an sie.”."
+   ]
+  },
+  {
+   "id": "de-w03-a11-s8",
+   "explanation": "furchtbar = horrível",
+   "example": {
+    "text": "Sie ist furchtbar schüchtern.",
+    "translation": "Ela é terrivelmente tímida."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ela é terrivelmente tímida.”",
+   "tokens": [
+    "Sie",
+    "ist",
+    "furchtbar",
+    "schüchtern"
+   ],
+   "answer": "Sie ist furchtbar schüchtern"
+  },
+  {
+   "id": "de-w03-a11-s9",
+   "explanation": "erinnert = lembra",
+   "example": {
+    "text": "Diese Musik erinnert mich an sie.",
+    "translation": "Essa música me lembra ela."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Diese Musik ___ mich an sie. (Essa música me lembra ela.)",
+   "answers": [
+    "erinnert"
+   ]
+  },
+  {
+   "id": "de-w03-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sie ist genauso jung wie ich.",
+   "answers": [
+    "Sie ist genauso jung wie ich."
+   ],
+   "explanation": "Ela é tão jovem como eu.",
+   "lang": "de",
+   "example": {
+    "text": "Sie ist genauso jung wie ich.",
+    "translation": "Ela é tão jovem como eu."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w03-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Sie ist genauso jung wie ich.\nBitte ruft ihn an.\nLeben heißt singen und lieben.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w03-a11-v1",
+   "term": "jung",
+   "translation": "jovem",
+   "example": "Sie ist genauso jung wie ich.",
+   "exampleTranslation": "Ela é tão jovem como eu."
+  },
+  {
+   "id": "de-w03-a11-v2",
+   "term": "ruft",
+   "translation": "(ele) chama",
+   "example": "Bitte ruft ihn an.",
+   "exampleTranslation": "Por favor, liguem para ele."
+  },
+  {
+   "id": "de-w03-a11-v3",
+   "term": "singen",
+   "translation": "cantar",
+   "example": "Leben heißt singen und lieben.",
+   "exampleTranslation": "Viver significa cantar e amar."
+  },
+  {
+   "id": "de-w03-a11-v4",
+   "term": "beschäftigt",
+   "translation": "ocupado",
+   "example": "Ich bin nicht beschäftigt.",
+   "exampleTranslation": "Eu não estou ocupado."
+  },
+  {
+   "id": "de-w03-a11-v5",
+   "term": "Wein",
+   "translation": "vinho",
+   "example": "Ich trinke keinen Wein.",
+   "exampleTranslation": "Não bebo vinho."
+  },
+  {
+   "id": "de-w03-a11-v6",
+   "term": "überrascht",
+   "translation": "surpreso",
+   "example": "Wir sind sehr überrascht.",
+   "exampleTranslation": "Estamos muito surpresos."
+  },
+  {
+   "id": "de-w03-a11-v7",
+   "term": "angefangen",
+   "translation": "começado",
+   "example": "Er hat angefangen!",
+   "exampleTranslation": "Ele é que começou!"
+  },
+  {
+   "id": "de-w03-a11-v8",
+   "term": "furchtbar",
+   "translation": "horrível",
+   "example": "Sie ist furchtbar schüchtern.",
+   "exampleTranslation": "Ela é terrivelmente tímida."
+  },
+  {
+   "id": "de-w03-a11-v9",
+   "term": "erinnert",
+   "translation": "lembra",
+   "example": "Diese Musik erinnert mich an sie.",
+   "exampleTranslation": "Essa música me lembra ela."
+  }
+ ],
+ "sources": [
+  "410758",
+  "1314659",
+  "6134339",
+  "359103",
+  "1609235",
+  "2972223",
+  "6322433",
+  "9939185"
+ ]
+}

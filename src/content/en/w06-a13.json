@@ -1,0 +1,379 @@
+{
+ "id": "en-w06-a13",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "whole",
+     "translation": "inteiro"
+    },
+    {
+     "term": "furniture",
+     "translation": "móveis"
+    },
+    {
+     "term": "fix",
+     "translation": "consertar"
+    },
+    {
+     "term": "pass",
+     "translation": "passar"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "whole",
+     "translation": "inteiro"
+    },
+    {
+     "term": "furniture",
+     "translation": "móveis"
+    },
+    {
+     "term": "fix",
+     "translation": "consertar"
+    },
+    {
+     "term": "pass",
+     "translation": "passar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "purpose",
+     "translation": "propósito"
+    },
+    {
+     "term": "cause",
+     "translation": "causar"
+    },
+    {
+     "term": "missing",
+     "translation": "faltando"
+    },
+    {
+     "term": "solution",
+     "translation": "solução"
+    },
+    {
+     "term": "hero",
+     "translation": "herói"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "purpose",
+     "translation": "propósito"
+    },
+    {
+     "term": "cause",
+     "translation": "causar"
+    },
+    {
+     "term": "missing",
+     "translation": "faltando"
+    },
+    {
+     "term": "solution",
+     "translation": "solução"
+    },
+    {
+     "term": "hero",
+     "translation": "herói"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w06-a13-s1",
+   "explanation": "whole = inteiro",
+   "example": {
+    "text": "I know the whole story.",
+    "translation": "Eu conheço a história toda."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I know the whole story.",
+   "rate": 0.8,
+   "options": [
+    "Não tenho nenhuma mobília.",
+    "Eu conheço a história toda.",
+    "Eu tenho de consertar isto."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não tenho nenhuma mobília.” se diz “I don't have any furniture.”.",
+    "",
+    "“Eu tenho de consertar isto.” se diz “I have to fix this.”."
+   ]
+  },
+  {
+   "id": "en-w06-a13-s2",
+   "explanation": "furniture = móveis",
+   "example": {
+    "text": "I don't have any furniture.",
+    "translation": "Não tenho nenhuma mobília."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não tenho nenhuma mobília.”",
+   "tokens": [
+    "I",
+    "don't",
+    "have",
+    "any",
+    "furniture"
+   ],
+   "answer": "I don't have any furniture"
+  },
+  {
+   "id": "en-w06-a13-s3",
+   "explanation": "fix = consertar",
+   "example": {
+    "text": "I have to fix this.",
+    "translation": "Eu tenho de consertar isto."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I have to ___ this. (Eu tenho de consertar isto.)",
+   "answers": [
+    "fix"
+   ]
+  },
+  {
+   "id": "en-w06-a13-s4",
+   "explanation": "pass = passar",
+   "example": {
+    "text": "Please pass me the butter.",
+    "translation": "Por favor, me passe a manteiga."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Please pass me the butter.",
+   "rate": 0.8,
+   "options": [
+    "Qual é o seu real objetivo?",
+    "Por favor, me passe a manteiga.",
+    "Eu não sei o motivo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Qual é o seu real objetivo?” se diz “What's your real purpose?”.",
+    "",
+    "“Eu não sei o motivo.” se diz “I don't know the cause.”."
+   ]
+  },
+  {
+   "id": "en-w06-a13-s5",
+   "explanation": "purpose = propósito",
+   "example": {
+    "text": "What's your real purpose?",
+    "translation": "Qual é o seu real objetivo?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Qual é o seu real objetivo?”",
+   "tokens": [
+    "What's",
+    "your",
+    "real",
+    "purpose"
+   ],
+   "answer": "What's your real purpose"
+  },
+  {
+   "id": "en-w06-a13-s6",
+   "explanation": "cause = causar",
+   "example": {
+    "text": "I don't know the cause.",
+    "translation": "Eu não sei o motivo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I don't know the ___. (Eu não sei o motivo.)",
+   "answers": [
+    "cause"
+   ]
+  },
+  {
+   "id": "en-w06-a13-s7",
+   "explanation": "missing = faltando",
+   "example": {
+    "text": "There is a knife missing.",
+    "translation": "Está faltando uma faca."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There is a knife missing.",
+   "rate": 0.8,
+   "options": [
+    "Você tem uma solução?",
+    "Está faltando uma faca.",
+    "Ele foi um verdadeiro herói."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você tem uma solução?” se diz “Do you have a solution?”.",
+    "",
+    "“Ele foi um verdadeiro herói.” se diz “He was a real hero.”."
+   ]
+  },
+  {
+   "id": "en-w06-a13-s8",
+   "explanation": "solution = solução",
+   "example": {
+    "text": "Do you have a solution?",
+    "translation": "Você tem uma solução?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tem uma solução?”",
+   "tokens": [
+    "Do",
+    "you",
+    "have",
+    "a",
+    "solution"
+   ],
+   "answer": "Do you have a solution"
+  },
+  {
+   "id": "en-w06-a13-s9",
+   "explanation": "hero = herói",
+   "example": {
+    "text": "He was a real hero.",
+    "translation": "Ele foi um verdadeiro herói."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He was a real ___. (Ele foi um verdadeiro herói.)",
+   "answers": [
+    "hero"
+   ]
+  },
+  {
+   "id": "en-w06-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I know the whole story.",
+   "answers": [
+    "I know the whole story."
+   ],
+   "explanation": "Eu conheço a história toda.",
+   "lang": "en",
+   "example": {
+    "text": "I know the whole story.",
+    "translation": "Eu conheço a história toda."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w06-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I know the whole story.\nI don't have any furniture.\nI have to fix this.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w06-a13-v1",
+   "term": "whole",
+   "translation": "inteiro",
+   "example": "I know the whole story.",
+   "exampleTranslation": "Eu conheço a história toda."
+  },
+  {
+   "id": "en-w06-a13-v2",
+   "term": "furniture",
+   "translation": "móveis",
+   "example": "I don't have any furniture.",
+   "exampleTranslation": "Não tenho nenhuma mobília."
+  },
+  {
+   "id": "en-w06-a13-v3",
+   "term": "fix",
+   "translation": "consertar",
+   "example": "I have to fix this.",
+   "exampleTranslation": "Eu tenho de consertar isto."
+  },
+  {
+   "id": "en-w06-a13-v4",
+   "term": "pass",
+   "translation": "passar",
+   "example": "Please pass me the butter.",
+   "exampleTranslation": "Por favor, me passe a manteiga."
+  },
+  {
+   "id": "en-w06-a13-v5",
+   "term": "purpose",
+   "translation": "propósito",
+   "example": "What's your real purpose?",
+   "exampleTranslation": "Qual é o seu real objetivo?"
+  },
+  {
+   "id": "en-w06-a13-v6",
+   "term": "cause",
+   "translation": "causar",
+   "example": "I don't know the cause.",
+   "exampleTranslation": "Eu não sei o motivo."
+  },
+  {
+   "id": "en-w06-a13-v7",
+   "term": "missing",
+   "translation": "faltando",
+   "example": "There is a knife missing.",
+   "exampleTranslation": "Está faltando uma faca."
+  },
+  {
+   "id": "en-w06-a13-v8",
+   "term": "solution",
+   "translation": "solução",
+   "example": "Do you have a solution?",
+   "exampleTranslation": "Você tem uma solução?"
+  },
+  {
+   "id": "en-w06-a13-v9",
+   "term": "hero",
+   "translation": "herói",
+   "example": "He was a real hero.",
+   "exampleTranslation": "Ele foi um verdadeiro herói."
+  }
+ ],
+ "sources": [
+  "2376159",
+  "2276035",
+  "2360474",
+  "35194",
+  "16906",
+  "5490607",
+  "36555",
+  "631018",
+  "2869106"
+ ]
+}

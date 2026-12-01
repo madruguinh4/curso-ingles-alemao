@@ -1,0 +1,370 @@
+{
+ "id": "de-w11-a14",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Mais palavras, frases reais 8",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "ausfüllen",
+     "translation": "preencher"
+    },
+    {
+     "term": "das Formular",
+     "translation": "formulário"
+    },
+    {
+     "term": "das Bargeld",
+     "translation": "dinheiro vivo"
+    },
+    {
+     "term": "der Geldautomat",
+     "translation": "caixa eletrônico"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a14-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "ausfüllen",
+     "translation": "preencher"
+    },
+    {
+     "term": "das Formular",
+     "translation": "formulário"
+    },
+    {
+     "term": "das Bargeld",
+     "translation": "dinheiro vivo"
+    },
+    {
+     "term": "der Geldautomat",
+     "translation": "caixa eletrônico"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "das Portemonnaie",
+     "translation": "carteira"
+    },
+    {
+     "term": "die Kreditkarte",
+     "translation": "cartão de crédito"
+    },
+    {
+     "term": "die Steuer",
+     "translation": "imposto"
+    },
+    {
+     "term": "leihen",
+     "translation": "emprestar"
+    },
+    {
+     "term": "ausgeben",
+     "translation": "gastar"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a14-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Portemonnaie",
+     "translation": "carteira"
+    },
+    {
+     "term": "die Kreditkarte",
+     "translation": "cartão de crédito"
+    },
+    {
+     "term": "die Steuer",
+     "translation": "imposto"
+    },
+    {
+     "term": "leihen",
+     "translation": "emprestar"
+    },
+    {
+     "term": "ausgeben",
+     "translation": "gastar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w11-a14-s1",
+   "explanation": "ausfüllen = preencher",
+   "example": {
+    "text": "Sie müssen das bitte ausfüllen.",
+    "translation": "O senhor tem que preencher isto, por favor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie müssen das bitte ausfüllen.",
+   "rate": 0.95,
+   "options": [
+    "O formulário é muito longo.",
+    "O senhor tem que preencher isto, por favor.",
+    "Não tenho dinheiro vivo."
+   ],
+   "answer": 1,
+   "why": [
+    "“O formulário é muito longo.” se diz “Das Formular ist sehr lang.”.",
+    "",
+    "“Não tenho dinheiro vivo.” se diz “Ich habe kein Bargeld.”."
+   ]
+  },
+  {
+   "id": "de-w11-a14-s2",
+   "explanation": "Formular = formulário",
+   "example": {
+    "text": "Das Formular ist sehr lang.",
+    "translation": "O formulário é muito longo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O formulário é muito longo.”",
+   "tokens": [
+    "Das",
+    "Formular",
+    "ist",
+    "sehr",
+    "lang"
+   ],
+   "answer": "Das Formular ist sehr lang"
+  },
+  {
+   "id": "de-w11-a14-s3",
+   "explanation": "Bargeld = dinheiro vivo",
+   "example": {
+    "text": "Ich habe kein Bargeld.",
+    "translation": "Não tenho dinheiro vivo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe kein ___. (Não tenho dinheiro vivo.)",
+   "answers": [
+    "Bargeld"
+   ]
+  },
+  {
+   "id": "de-w11-a14-s4",
+   "explanation": "Geldautomat = caixa eletrônico",
+   "example": {
+    "text": "Wo ist der Geldautomat?",
+    "translation": "Onde fica o caixa eletrônico?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wo ist der Geldautomat?",
+   "rate": 0.95,
+   "options": [
+    "Perdi minha carteira.",
+    "Onde fica o caixa eletrônico?",
+    "Posso pagar com o cartão de crédito?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Perdi minha carteira.” se diz “Ich habe mein Portemonnaie verloren.”.",
+    "",
+    "“Posso pagar com o cartão de crédito?” se diz “Kann ich mit der Kreditkarte zahlen?”."
+   ]
+  },
+  {
+   "id": "de-w11-a14-s5",
+   "explanation": "Portemonnaie = carteira",
+   "example": {
+    "text": "Ich habe mein Portemonnaie verloren.",
+    "translation": "Perdi minha carteira."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Perdi minha carteira.”",
+   "tokens": [
+    "Ich",
+    "habe",
+    "mein",
+    "Portemonnaie",
+    "verloren"
+   ],
+   "answer": "Ich habe mein Portemonnaie verloren"
+  },
+  {
+   "id": "de-w11-a14-s6",
+   "explanation": "Kreditkarte = cartão de crédito",
+   "example": {
+    "text": "Kann ich mit der Kreditkarte zahlen?",
+    "translation": "Posso pagar com o cartão de crédito?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Kann ich mit der ___ zahlen? (Posso pagar com o cartão de crédito?)",
+   "answers": [
+    "Kreditkarte"
+   ]
+  },
+  {
+   "id": "de-w11-a14-s7",
+   "explanation": "Steuer = imposto",
+   "example": {
+    "text": "Die Steuer ist sehr hoch.",
+    "translation": "O imposto é muito alto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Steuer ist sehr hoch.",
+   "rate": 0.95,
+   "options": [
+    "Você pode me emprestar dinheiro?",
+    "Você não precisa gastar tanto.",
+    "O imposto é muito alto."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você pode me emprestar dinheiro?” se diz “Kannst du mir Geld leihen?”.",
+    "“Você não precisa gastar tanto.” se diz “Du musst nicht so viel ausgeben.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w11-a14-s8",
+   "explanation": "leihen = emprestar",
+   "example": {
+    "text": "Kannst du mir Geld leihen?",
+    "translation": "Você pode me emprestar dinheiro?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode me emprestar dinheiro?”",
+   "tokens": [
+    "Kannst",
+    "du",
+    "mir",
+    "Geld",
+    "leihen"
+   ],
+   "answer": "Kannst du mir Geld leihen"
+  },
+  {
+   "id": "de-w11-a14-s9",
+   "explanation": "ausgeben = gastar",
+   "example": {
+    "text": "Du musst nicht so viel ausgeben.",
+    "translation": "Você não precisa gastar tanto."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du musst nicht so viel ___. (Você não precisa gastar tanto.)",
+   "answers": [
+    "ausgeben"
+   ]
+  },
+  {
+   "id": "de-w11-a14-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Sie müssen das bitte ausfüllen.",
+   "answers": [
+    "Sie müssen das bitte ausfüllen."
+   ],
+   "explanation": "O senhor tem que preencher isto, por favor.",
+   "lang": "de",
+   "example": {
+    "text": "Sie müssen das bitte ausfüllen.",
+    "translation": "O senhor tem que preencher isto, por favor."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w11-a14-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Sie müssen das bitte ausfüllen.\nDas Formular ist sehr lang.\nIch habe kein Bargeld.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w11-a14-v1",
+   "term": "ausfüllen",
+   "translation": "preencher",
+   "example": "Sie müssen das bitte ausfüllen.",
+   "exampleTranslation": "O senhor tem que preencher isto, por favor."
+  },
+  {
+   "id": "de-w11-a14-v2",
+   "term": "das Formular",
+   "translation": "formulário",
+   "example": "Das Formular ist sehr lang.",
+   "exampleTranslation": "O formulário é muito longo."
+  },
+  {
+   "id": "de-w11-a14-v3",
+   "term": "das Bargeld",
+   "translation": "dinheiro vivo",
+   "example": "Ich habe kein Bargeld.",
+   "exampleTranslation": "Não tenho dinheiro vivo."
+  },
+  {
+   "id": "de-w11-a14-v4",
+   "term": "der Geldautomat",
+   "translation": "caixa eletrônico",
+   "example": "Wo ist der Geldautomat?",
+   "exampleTranslation": "Onde fica o caixa eletrônico?"
+  },
+  {
+   "id": "de-w11-a14-v5",
+   "term": "das Portemonnaie",
+   "translation": "carteira",
+   "example": "Ich habe mein Portemonnaie verloren.",
+   "exampleTranslation": "Perdi minha carteira."
+  },
+  {
+   "id": "de-w11-a14-v6",
+   "term": "die Kreditkarte",
+   "translation": "cartão de crédito",
+   "example": "Kann ich mit der Kreditkarte zahlen?",
+   "exampleTranslation": "Posso pagar com o cartão de crédito?"
+  },
+  {
+   "id": "de-w11-a14-v7",
+   "term": "die Steuer",
+   "translation": "imposto",
+   "example": "Die Steuer ist sehr hoch.",
+   "exampleTranslation": "O imposto é muito alto."
+  },
+  {
+   "id": "de-w11-a14-v8",
+   "term": "leihen",
+   "translation": "emprestar",
+   "example": "Kannst du mir Geld leihen?",
+   "exampleTranslation": "Você pode me emprestar dinheiro?"
+  },
+  {
+   "id": "de-w11-a14-v9",
+   "term": "ausgeben",
+   "translation": "gastar",
+   "example": "Du musst nicht so viel ausgeben.",
+   "exampleTranslation": "Você não precisa gastar tanto."
+  }
+ ],
+ "sources": []
+}

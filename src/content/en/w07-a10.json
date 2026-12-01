@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "grass",
-     "translation": "grama"
+     "term": "Perhaps",
+     "translation": "talvez"
     },
     {
-     "term": "animal",
-     "translation": "animal"
+     "term": "appreciate",
+     "translation": "apreciar"
     },
     {
-     "term": "ice",
-     "translation": "gelo"
+     "term": "scissors",
+     "translation": "tesoura"
     },
     {
-     "term": "star",
-     "translation": "estrela"
-    },
-    {
-     "term": "player",
-     "translation": "jogador"
+     "term": "sleepy",
+     "translation": "com sono"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "grass",
-     "translation": "grama"
+     "term": "Perhaps",
+     "translation": "talvez"
     },
     {
-     "term": "animal",
-     "translation": "animal"
+     "term": "appreciate",
+     "translation": "apreciar"
     },
     {
-     "term": "ice",
-     "translation": "gelo"
+     "term": "scissors",
+     "translation": "tesoura"
     },
     {
-     "term": "star",
-     "translation": "estrela"
-    },
-    {
-     "term": "player",
-     "translation": "jogador"
+     "term": "sleepy",
+     "translation": "com sono"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "excited",
-     "translation": "animado"
+     "term": "beginning",
+     "translation": "começo"
     },
     {
-     "term": "February",
-     "translation": "fevereiro"
+     "term": "thirsty",
+     "translation": "com sede"
     },
     {
-     "term": "brain",
-     "translation": "cérebro"
+     "term": "sound",
+     "translation": "som"
     },
     {
-     "term": "horse",
-     "translation": "cavalo"
+     "term": "view",
+     "translation": "vista"
     },
     {
-     "term": "king",
-     "translation": "rei"
+     "term": "fantastic",
+     "translation": "fantástico"
     }
    ]
   },
@@ -91,230 +83,209 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "excited",
-     "translation": "animado"
+     "term": "beginning",
+     "translation": "começo"
     },
     {
-     "term": "February",
-     "translation": "fevereiro"
+     "term": "thirsty",
+     "translation": "com sede"
     },
     {
-     "term": "brain",
-     "translation": "cérebro"
+     "term": "sound",
+     "translation": "som"
     },
     {
-     "term": "horse",
-     "translation": "cavalo"
+     "term": "view",
+     "translation": "vista"
     },
     {
-     "term": "king",
-     "translation": "rei"
+     "term": "fantastic",
+     "translation": "fantástico"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w07-a10-s1",
-   "explanation": "grass = grama",
+   "explanation": "Perhaps = talvez",
    "example": {
-    "text": "My dog sometimes eats grass.",
-    "translation": "Meu cachorro às vezes come mato."
+    "text": "Perhaps she doesn't remember my birthday.",
+    "translation": "Talvez ela não se lembre do meu aniversário."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "My dog sometimes eats grass.",
+   "text": "Perhaps she doesn't remember my birthday.",
    "rate": 0.8,
    "options": [
-    "Este animal é muito inteligente.",
-    "Tenho uma bolsa de gelo.",
-    "Meu cachorro às vezes come mato."
+    "Eu sei que você aprecia isso.",
+    "Posso pegar sua tesoura emprestada?",
+    "Talvez ela não se lembre do meu aniversário."
    ],
    "answer": 2,
    "why": [
-    "“Este animal é muito inteligente.” se diz “This animal is very clever.”.",
-    "“Tenho uma bolsa de gelo.” se diz “I have an ice bag.”.",
+    "“Eu sei que você aprecia isso.” se diz “I know you appreciate that.”.",
+    "“Posso pegar sua tesoura emprestada?” se diz “Can I borrow your scissors?”.",
     ""
    ]
   },
   {
    "id": "en-w07-a10-s2",
-   "explanation": "animal = animal",
+   "explanation": "appreciate = apreciar",
    "example": {
-    "text": "This animal is very clever.",
-    "translation": "Este animal é muito inteligente."
+    "text": "I know you appreciate that.",
+    "translation": "Eu sei que você aprecia isso."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Este animal é muito inteligente.”",
+   "prompt": "Monte: “Eu sei que você aprecia isso.”",
    "tokens": [
-    "This",
-    "animal",
-    "is",
-    "very",
-    "clever"
+    "I",
+    "know",
+    "you",
+    "appreciate",
+    "that"
    ],
-   "answer": "This animal is very clever"
+   "answer": "I know you appreciate that"
   },
   {
    "id": "en-w07-a10-s3",
-   "explanation": "ice = gelo",
+   "explanation": "scissors = tesoura",
    "example": {
-    "text": "I have an ice bag.",
-    "translation": "Tenho uma bolsa de gelo."
+    "text": "Can I borrow your scissors?",
+    "translation": "Posso pegar sua tesoura emprestada?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I have an ___ bag. (Tenho uma bolsa de gelo.)",
+   "prompt": "Can I borrow your ___? (Posso pegar sua tesoura emprestada?)",
    "answers": [
-    "ice"
+    "scissors"
    ]
   },
   {
    "id": "en-w07-a10-s4",
-   "explanation": "star = estrela",
+   "explanation": "sleepy = com sono",
    "example": {
-    "text": "Do you see that star?",
-    "translation": "Está vendo aquela estrela?"
+    "text": "I'm too sleepy to eat.",
+    "translation": "Estou sonolento demais para comer."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Do you see that star?",
+   "text": "I'm too sleepy to eat.",
    "rate": 0.8,
    "options": [
-    "Está vendo aquela estrela?",
-    "Você é jogador de tênis.",
-    "Estou muito animado para dormir."
+    "Estou sonolento demais para comer.",
+    "Vamos começar do começo.",
+    "Estava com fome e sede."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você é jogador de tênis.” se diz “You are a tennis player.”.",
-    "“Estou muito animado para dormir.” se diz “I'm too excited to sleep.”."
+    "“Vamos começar do começo.” se diz “Let's begin at the beginning.”.",
+    "“Estava com fome e sede.” se diz “I was hungry and thirsty.”."
    ]
   },
   {
    "id": "en-w07-a10-s5",
-   "explanation": "player = jogador",
+   "explanation": "beginning = começo",
    "example": {
-    "text": "You are a tennis player.",
-    "translation": "Você é jogador de tênis."
+    "text": "Let's begin at the beginning.",
+    "translation": "Vamos começar do começo."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você é jogador de tênis.”",
+   "prompt": "Monte: “Vamos começar do começo.”",
    "tokens": [
-    "You",
-    "are",
-    "a",
-    "tennis",
-    "player"
+    "Let's",
+    "begin",
+    "at",
+    "the",
+    "beginning"
    ],
-   "answer": "You are a tennis player"
+   "answer": "Let's begin at the beginning"
   },
   {
    "id": "en-w07-a10-s6",
-   "explanation": "excited = animado",
+   "explanation": "thirsty = com sede",
    "example": {
-    "text": "I'm too excited to sleep.",
-    "translation": "Estou muito animado para dormir."
+    "text": "I was hungry and thirsty.",
+    "translation": "Estava com fome e sede."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I'm too ___ to sleep. (Estou muito animado para dormir.)",
+   "prompt": "I was hungry and ___. (Estava com fome e sede.)",
    "answers": [
-    "excited"
+    "thirsty"
    ]
   },
   {
    "id": "en-w07-a10-s7",
-   "explanation": "February = fevereiro",
+   "explanation": "sound = som",
    "example": {
-    "text": "It's very cold here in February.",
-    "translation": "Faz muito frio aqui em fevereiro."
+    "text": "You don't sound very surprised.",
+    "translation": "Você não parece muito surpreso."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "It's very cold here in February.",
+   "text": "You don't sound very surprised.",
    "rate": 0.8,
    "options": [
-    "Faz muito frio aqui em fevereiro.",
-    "Meu cérebro dói.",
-    "Um cavalo é um animal."
+    "Você não parece muito surpreso.",
+    "Uma vista incrível, não é?",
+    "Eles são fantásticos, não são?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Meu cérebro dói.” se diz “My brain hurts.”.",
-    "“Um cavalo é um animal.” se diz “A horse is an animal.”."
+    "“Uma vista incrível, não é?” se diz “A wonderful view, isn't it?”.",
+    "“Eles são fantásticos, não são?” se diz “They're fantastic, aren't they?”."
    ]
   },
   {
    "id": "en-w07-a10-s8",
-   "explanation": "brain = cérebro",
+   "explanation": "view = vista",
    "example": {
-    "text": "My brain hurts.",
-    "translation": "Meu cérebro dói."
+    "text": "A wonderful view, isn't it?",
+    "translation": "Uma vista incrível, não é?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Meu cérebro dói.”",
+   "prompt": "Monte: “Uma vista incrível, não é?”",
    "tokens": [
-    "My",
-    "brain",
-    "hurts"
+    "A",
+    "wonderful",
+    "view",
+    "isn't",
+    "it"
    ],
-   "answer": "My brain hurts"
+   "answer": "A wonderful view isn't it"
   },
   {
    "id": "en-w07-a10-s9",
-   "explanation": "horse = cavalo",
+   "explanation": "fantastic = fantástico",
    "example": {
-    "text": "A horse is an animal.",
-    "translation": "Um cavalo é um animal."
+    "text": "They're fantastic, aren't they?",
+    "translation": "Eles são fantásticos, não são?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "A ___ is an animal. (Um cavalo é um animal.)",
+   "prompt": "They're ___, aren't they? (Eles são fantásticos, não são?)",
    "answers": [
-    "horse"
-   ]
-  },
-  {
-   "id": "en-w07-a10-s10",
-   "explanation": "king = rei",
-   "example": {
-    "text": "Do you need a king?",
-    "translation": "Você precisa de um rei?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Do you need a king?",
-   "rate": 0.8,
-   "options": [
-    "Meu cachorro às vezes come mato.",
-    "Este animal é muito inteligente.",
-    "Você precisa de um rei?"
-   ],
-   "answer": 2,
-   "why": [
-    "“Meu cachorro às vezes come mato.” se diz “My dog sometimes eats grass.”.",
-    "“Este animal é muito inteligente.” se diz “This animal is very clever.”.",
-    ""
+    "fantastic"
    ]
   },
   {
    "id": "en-w07-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "My dog sometimes eats grass.",
+   "text": "Perhaps she doesn't remember my birthday.",
    "answers": [
-    "My dog sometimes eats grass."
+    "Perhaps she doesn't remember my birthday."
    ],
-   "explanation": "Meu cachorro às vezes come mato.",
+   "explanation": "Talvez ela não se lembre do meu aniversário.",
    "lang": "en",
    "example": {
-    "text": "My dog sometimes eats grass.",
-    "translation": "Meu cachorro às vezes come mato."
+    "text": "Perhaps she doesn't remember my birthday.",
+    "translation": "Talvez ela não se lembre do meu aniversário."
    }
   }
  ],
@@ -323,7 +294,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "My dog sometimes eats grass.\nThis animal is very clever.\nI have an ice bag.",
+  "model": "Perhaps she doesn't remember my birthday.\nI know you appreciate that.\nCan I borrow your scissors?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -333,85 +304,77 @@
  "vocabulary": [
   {
    "id": "en-w07-a10-v1",
-   "term": "grass",
-   "translation": "grama",
-   "example": "My dog sometimes eats grass.",
-   "exampleTranslation": "Meu cachorro às vezes come mato."
+   "term": "Perhaps",
+   "translation": "talvez",
+   "example": "Perhaps she doesn't remember my birthday.",
+   "exampleTranslation": "Talvez ela não se lembre do meu aniversário."
   },
   {
    "id": "en-w07-a10-v2",
-   "term": "animal",
-   "translation": "animal",
-   "example": "This animal is very clever.",
-   "exampleTranslation": "Este animal é muito inteligente."
+   "term": "appreciate",
+   "translation": "apreciar",
+   "example": "I know you appreciate that.",
+   "exampleTranslation": "Eu sei que você aprecia isso."
   },
   {
    "id": "en-w07-a10-v3",
-   "term": "ice",
-   "translation": "gelo",
-   "example": "I have an ice bag.",
-   "exampleTranslation": "Tenho uma bolsa de gelo."
+   "term": "scissors",
+   "translation": "tesoura",
+   "example": "Can I borrow your scissors?",
+   "exampleTranslation": "Posso pegar sua tesoura emprestada?"
   },
   {
    "id": "en-w07-a10-v4",
-   "term": "star",
-   "translation": "estrela",
-   "example": "Do you see that star?",
-   "exampleTranslation": "Está vendo aquela estrela?"
+   "term": "sleepy",
+   "translation": "com sono",
+   "example": "I'm too sleepy to eat.",
+   "exampleTranslation": "Estou sonolento demais para comer."
   },
   {
    "id": "en-w07-a10-v5",
-   "term": "player",
-   "translation": "jogador",
-   "example": "You are a tennis player.",
-   "exampleTranslation": "Você é jogador de tênis."
+   "term": "beginning",
+   "translation": "começo",
+   "example": "Let's begin at the beginning.",
+   "exampleTranslation": "Vamos começar do começo."
   },
   {
    "id": "en-w07-a10-v6",
-   "term": "excited",
-   "translation": "animado",
-   "example": "I'm too excited to sleep.",
-   "exampleTranslation": "Estou muito animado para dormir."
+   "term": "thirsty",
+   "translation": "com sede",
+   "example": "I was hungry and thirsty.",
+   "exampleTranslation": "Estava com fome e sede."
   },
   {
    "id": "en-w07-a10-v7",
-   "term": "February",
-   "translation": "fevereiro",
-   "example": "It's very cold here in February.",
-   "exampleTranslation": "Faz muito frio aqui em fevereiro."
+   "term": "sound",
+   "translation": "som",
+   "example": "You don't sound very surprised.",
+   "exampleTranslation": "Você não parece muito surpreso."
   },
   {
    "id": "en-w07-a10-v8",
-   "term": "brain",
-   "translation": "cérebro",
-   "example": "My brain hurts.",
-   "exampleTranslation": "Meu cérebro dói."
+   "term": "view",
+   "translation": "vista",
+   "example": "A wonderful view, isn't it?",
+   "exampleTranslation": "Uma vista incrível, não é?"
   },
   {
    "id": "en-w07-a10-v9",
-   "term": "horse",
-   "translation": "cavalo",
-   "example": "A horse is an animal.",
-   "exampleTranslation": "Um cavalo é um animal."
-  },
-  {
-   "id": "en-w07-a10-v10",
-   "term": "king",
-   "translation": "rei",
-   "example": "Do you need a king?",
-   "exampleTranslation": "Você precisa de um rei?"
+   "term": "fantastic",
+   "translation": "fantástico",
+   "example": "They're fantastic, aren't they?",
+   "exampleTranslation": "Eles são fantásticos, não são?"
   }
  ],
  "sources": [
-  "954186",
-  "57637",
-  "436659",
-  "12058703",
-  "20127",
-  "2545268",
-  "280013",
-  "813322",
-  "282388",
-  "3395810"
+  "40565",
+  "2376521",
+  "35466",
+  "3154818",
+  "243985",
+  "475748",
+  "2283687",
+  "4629008",
+  "3396841"
  ]
 }

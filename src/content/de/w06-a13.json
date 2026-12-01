@@ -1,0 +1,369 @@
+{
+ "id": "de-w06-a13",
+ "weekId": "de-w06",
+ "language": "de",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "aufräumen",
+     "translation": "arrumar"
+    },
+    {
+     "term": "spülen",
+     "translation": "lavar louça"
+    },
+    {
+     "term": "die Socken",
+     "translation": "meias"
+    },
+    {
+     "term": "der Handschuh",
+     "translation": "luva"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "aufräumen",
+     "translation": "arrumar"
+    },
+    {
+     "term": "spülen",
+     "translation": "lavar louça"
+    },
+    {
+     "term": "die Socken",
+     "translation": "meias"
+    },
+    {
+     "term": "der Handschuh",
+     "translation": "luva"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "eng",
+     "translation": "apertado"
+    },
+    {
+     "term": "gelb",
+     "translation": "amarelo"
+    },
+    {
+     "term": "die Haltestelle",
+     "translation": "ponto (de ônibus)"
+    },
+    {
+     "term": "die Straßenbahn",
+     "translation": "bonde"
+    },
+    {
+     "term": "das Schiff",
+     "translation": "navio"
+    }
+   ]
+  },
+  {
+   "id": "de-w06-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "eng",
+     "translation": "apertado"
+    },
+    {
+     "term": "gelb",
+     "translation": "amarelo"
+    },
+    {
+     "term": "die Haltestelle",
+     "translation": "ponto (de ônibus)"
+    },
+    {
+     "term": "die Straßenbahn",
+     "translation": "bonde"
+    },
+    {
+     "term": "das Schiff",
+     "translation": "navio"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w06-a13-s1",
+   "explanation": "aufräumen = arrumar",
+   "example": {
+    "text": "Du musst dein Zimmer aufräumen.",
+    "translation": "Você tem que arrumar seu quarto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du musst dein Zimmer aufräumen.",
+   "rate": 0.8,
+   "options": [
+    "Você pode lavar a louça, por favor?",
+    "As meias estão molhadas.",
+    "Você tem que arrumar seu quarto."
+   ],
+   "answer": 2,
+   "why": [
+    "“Você pode lavar a louça, por favor?” se diz “Kannst du bitte spülen?”.",
+    "“As meias estão molhadas.” se diz “Die Socken sind nass.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w06-a13-s2",
+   "explanation": "spülen = lavar louça",
+   "example": {
+    "text": "Kannst du bitte spülen?",
+    "translation": "Você pode lavar a louça, por favor?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode lavar a louça, por favor?”",
+   "tokens": [
+    "Kannst",
+    "du",
+    "bitte",
+    "spülen"
+   ],
+   "answer": "Kannst du bitte spülen"
+  },
+  {
+   "id": "de-w06-a13-s3",
+   "explanation": "Socken = meias",
+   "example": {
+    "text": "Die Socken sind nass.",
+    "translation": "As meias estão molhadas."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ sind nass. (As meias estão molhadas.)",
+   "answers": [
+    "Socken"
+   ]
+  },
+  {
+   "id": "de-w06-a13-s4",
+   "explanation": "Handschuh = luva",
+   "example": {
+    "text": "Wo ist mein Handschuh?",
+    "translation": "Onde está minha luva?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wo ist mein Handschuh?",
+   "rate": 0.8,
+   "options": [
+    "Onde está minha luva?",
+    "A calça está apertada para mim.",
+    "A banana é amarela."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“A calça está apertada para mim.” se diz “Die Hose ist mir zu eng.”.",
+    "“A banana é amarela.” se diz “Die Banane ist gelb.”."
+   ]
+  },
+  {
+   "id": "de-w06-a13-s5",
+   "explanation": "eng = apertado",
+   "example": {
+    "text": "Die Hose ist mir zu eng.",
+    "translation": "A calça está apertada para mim."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A calça está apertada para mim.”",
+   "tokens": [
+    "Die",
+    "Hose",
+    "ist",
+    "mir",
+    "zu",
+    "eng"
+   ],
+   "answer": "Die Hose ist mir zu eng"
+  },
+  {
+   "id": "de-w06-a13-s6",
+   "explanation": "gelb = amarelo",
+   "example": {
+    "text": "Die Banane ist gelb.",
+    "translation": "A banana é amarela."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die Banane ist ___. (A banana é amarela.)",
+   "answers": [
+    "gelb"
+   ]
+  },
+  {
+   "id": "de-w06-a13-s7",
+   "explanation": "Haltestelle = ponto (de ônibus)",
+   "example": {
+    "text": "Die Haltestelle ist neben dem Park.",
+    "translation": "O ponto fica ao lado do parque."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Haltestelle ist neben dem Park.",
+   "rate": 0.8,
+   "options": [
+    "O ponto fica ao lado do parque.",
+    "O bonde já vem.",
+    "O navio é muito grande."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O bonde já vem.” se diz “Die Straßenbahn kommt gleich.”.",
+    "“O navio é muito grande.” se diz “Das Schiff ist sehr groß.”."
+   ]
+  },
+  {
+   "id": "de-w06-a13-s8",
+   "explanation": "Straßenbahn = bonde",
+   "example": {
+    "text": "Die Straßenbahn kommt gleich.",
+    "translation": "O bonde já vem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O bonde já vem.”",
+   "tokens": [
+    "Die",
+    "Straßenbahn",
+    "kommt",
+    "gleich"
+   ],
+   "answer": "Die Straßenbahn kommt gleich"
+  },
+  {
+   "id": "de-w06-a13-s9",
+   "explanation": "Schiff = navio",
+   "example": {
+    "text": "Das Schiff ist sehr groß.",
+    "translation": "O navio é muito grande."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist sehr groß. (O navio é muito grande.)",
+   "answers": [
+    "Schiff"
+   ]
+  },
+  {
+   "id": "de-w06-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Du musst dein Zimmer aufräumen.",
+   "answers": [
+    "Du musst dein Zimmer aufräumen."
+   ],
+   "explanation": "Você tem que arrumar seu quarto.",
+   "lang": "de",
+   "example": {
+    "text": "Du musst dein Zimmer aufräumen.",
+    "translation": "Você tem que arrumar seu quarto."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w06-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Du musst dein Zimmer aufräumen.\nKannst du bitte spülen?\nDie Socken sind nass.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w06-a13-v1",
+   "term": "aufräumen",
+   "translation": "arrumar",
+   "example": "Du musst dein Zimmer aufräumen.",
+   "exampleTranslation": "Você tem que arrumar seu quarto."
+  },
+  {
+   "id": "de-w06-a13-v2",
+   "term": "spülen",
+   "translation": "lavar louça",
+   "example": "Kannst du bitte spülen?",
+   "exampleTranslation": "Você pode lavar a louça, por favor?"
+  },
+  {
+   "id": "de-w06-a13-v3",
+   "term": "die Socken",
+   "translation": "meias",
+   "example": "Die Socken sind nass.",
+   "exampleTranslation": "As meias estão molhadas."
+  },
+  {
+   "id": "de-w06-a13-v4",
+   "term": "der Handschuh",
+   "translation": "luva",
+   "example": "Wo ist mein Handschuh?",
+   "exampleTranslation": "Onde está minha luva?"
+  },
+  {
+   "id": "de-w06-a13-v5",
+   "term": "eng",
+   "translation": "apertado",
+   "example": "Die Hose ist mir zu eng.",
+   "exampleTranslation": "A calça está apertada para mim."
+  },
+  {
+   "id": "de-w06-a13-v6",
+   "term": "gelb",
+   "translation": "amarelo",
+   "example": "Die Banane ist gelb.",
+   "exampleTranslation": "A banana é amarela."
+  },
+  {
+   "id": "de-w06-a13-v7",
+   "term": "die Haltestelle",
+   "translation": "ponto (de ônibus)",
+   "example": "Die Haltestelle ist neben dem Park.",
+   "exampleTranslation": "O ponto fica ao lado do parque."
+  },
+  {
+   "id": "de-w06-a13-v8",
+   "term": "die Straßenbahn",
+   "translation": "bonde",
+   "example": "Die Straßenbahn kommt gleich.",
+   "exampleTranslation": "O bonde já vem."
+  },
+  {
+   "id": "de-w06-a13-v9",
+   "term": "das Schiff",
+   "translation": "navio",
+   "example": "Das Schiff ist sehr groß.",
+   "exampleTranslation": "O navio é muito grande."
+  }
+ ],
+ "sources": []
+}

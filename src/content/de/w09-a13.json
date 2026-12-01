@@ -1,0 +1,368 @@
+{
+ "id": "de-w09-a13",
+ "weekId": "de-w09",
+ "language": "de",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der April",
+     "translation": "abril"
+    },
+    {
+     "term": "meistens",
+     "translation": "na maioria das vezes"
+    },
+    {
+     "term": "das Heft",
+     "translation": "caderno"
+    },
+    {
+     "term": "der Bleistift",
+     "translation": "lápis"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der April",
+     "translation": "abril"
+    },
+    {
+     "term": "meistens",
+     "translation": "na maioria das vezes"
+    },
+    {
+     "term": "das Heft",
+     "translation": "caderno"
+    },
+    {
+     "term": "der Bleistift",
+     "translation": "lápis"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "das Papier",
+     "translation": "papel"
+    },
+    {
+     "term": "das Wörterbuch",
+     "translation": "dicionário"
+    },
+    {
+     "term": "das Gedicht",
+     "translation": "poema"
+    },
+    {
+     "term": "die Fremdsprache",
+     "translation": "língua estrangeira"
+    },
+    {
+     "term": "die Grammatik",
+     "translation": "gramática"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Papier",
+     "translation": "papel"
+    },
+    {
+     "term": "das Wörterbuch",
+     "translation": "dicionário"
+    },
+    {
+     "term": "das Gedicht",
+     "translation": "poema"
+    },
+    {
+     "term": "die Fremdsprache",
+     "translation": "língua estrangeira"
+    },
+    {
+     "term": "die Grammatik",
+     "translation": "gramática"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w09-a13-s1",
+   "explanation": "April = abril",
+   "example": {
+    "text": "Im April regnet es oft.",
+    "translation": "Em abril chove muito."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Im April regnet es oft.",
+   "rate": 0.95,
+   "options": [
+    "Em abril chove muito.",
+    "À noite, na maioria das vezes, eu leio.",
+    "Meu caderno está em casa."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“À noite, na maioria das vezes, eu leio.” se diz “Am Abend lese ich meistens.”.",
+    "“Meu caderno está em casa.” se diz “Mein Heft ist zu Hause.”."
+   ]
+  },
+  {
+   "id": "de-w09-a13-s2",
+   "explanation": "meistens = na maioria das vezes",
+   "example": {
+    "text": "Am Abend lese ich meistens.",
+    "translation": "À noite, na maioria das vezes, eu leio."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “À noite, na maioria das vezes, eu leio.”",
+   "tokens": [
+    "Am",
+    "Abend",
+    "lese",
+    "ich",
+    "meistens"
+   ],
+   "answer": "Am Abend lese ich meistens"
+  },
+  {
+   "id": "de-w09-a13-s3",
+   "explanation": "Heft = caderno",
+   "example": {
+    "text": "Mein Heft ist zu Hause.",
+    "translation": "Meu caderno está em casa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Mein ___ ist zu Hause. (Meu caderno está em casa.)",
+   "answers": [
+    "Heft"
+   ]
+  },
+  {
+   "id": "de-w09-a13-s4",
+   "explanation": "Bleistift = lápis",
+   "example": {
+    "text": "Der Bleistift ist kurz.",
+    "translation": "O lápis é curto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Bleistift ist kurz.",
+   "rate": 0.95,
+   "options": [
+    "O lápis é curto.",
+    "Preciso de mais papel.",
+    "O dicionário é muito velho."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Preciso de mais papel.” se diz “Ich brauche noch Papier.”.",
+    "“O dicionário é muito velho.” se diz “Das Wörterbuch ist sehr alt.”."
+   ]
+  },
+  {
+   "id": "de-w09-a13-s5",
+   "explanation": "Papier = papel",
+   "example": {
+    "text": "Ich brauche noch Papier.",
+    "translation": "Preciso de mais papel."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Preciso de mais papel.”",
+   "tokens": [
+    "Ich",
+    "brauche",
+    "noch",
+    "Papier"
+   ],
+   "answer": "Ich brauche noch Papier"
+  },
+  {
+   "id": "de-w09-a13-s6",
+   "explanation": "Wörterbuch = dicionário",
+   "example": {
+    "text": "Das Wörterbuch ist sehr alt.",
+    "translation": "O dicionário é muito velho."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist sehr alt. (O dicionário é muito velho.)",
+   "answers": [
+    "Wörterbuch"
+   ]
+  },
+  {
+   "id": "de-w09-a13-s7",
+   "explanation": "Gedicht = poema",
+   "example": {
+    "text": "Das Gedicht ist kurz.",
+    "translation": "O poema é curto."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das Gedicht ist kurz.",
+   "rate": 0.95,
+   "options": [
+    "O poema é curto.",
+    "Estou aprendendo uma língua estrangeira.",
+    "A gramática não é fácil."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Estou aprendendo uma língua estrangeira.” se diz “Ich lerne eine Fremdsprache.”.",
+    "“A gramática não é fácil.” se diz “Die Grammatik ist nicht leicht.”."
+   ]
+  },
+  {
+   "id": "de-w09-a13-s8",
+   "explanation": "Fremdsprache = língua estrangeira",
+   "example": {
+    "text": "Ich lerne eine Fremdsprache.",
+    "translation": "Estou aprendendo uma língua estrangeira."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou aprendendo uma língua estrangeira.”",
+   "tokens": [
+    "Ich",
+    "lerne",
+    "eine",
+    "Fremdsprache"
+   ],
+   "answer": "Ich lerne eine Fremdsprache"
+  },
+  {
+   "id": "de-w09-a13-s9",
+   "explanation": "Grammatik = gramática",
+   "example": {
+    "text": "Die Grammatik ist nicht leicht.",
+    "translation": "A gramática não é fácil."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist nicht leicht. (A gramática não é fácil.)",
+   "answers": [
+    "Grammatik"
+   ]
+  },
+  {
+   "id": "de-w09-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Im April regnet es oft.",
+   "answers": [
+    "Im April regnet es oft."
+   ],
+   "explanation": "Em abril chove muito.",
+   "lang": "de",
+   "example": {
+    "text": "Im April regnet es oft.",
+    "translation": "Em abril chove muito."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w09-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Im April regnet es oft.\nAm Abend lese ich meistens.\nMein Heft ist zu Hause.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w09-a13-v1",
+   "term": "der April",
+   "translation": "abril",
+   "example": "Im April regnet es oft.",
+   "exampleTranslation": "Em abril chove muito."
+  },
+  {
+   "id": "de-w09-a13-v2",
+   "term": "meistens",
+   "translation": "na maioria das vezes",
+   "example": "Am Abend lese ich meistens.",
+   "exampleTranslation": "À noite, na maioria das vezes, eu leio."
+  },
+  {
+   "id": "de-w09-a13-v3",
+   "term": "das Heft",
+   "translation": "caderno",
+   "example": "Mein Heft ist zu Hause.",
+   "exampleTranslation": "Meu caderno está em casa."
+  },
+  {
+   "id": "de-w09-a13-v4",
+   "term": "der Bleistift",
+   "translation": "lápis",
+   "example": "Der Bleistift ist kurz.",
+   "exampleTranslation": "O lápis é curto."
+  },
+  {
+   "id": "de-w09-a13-v5",
+   "term": "das Papier",
+   "translation": "papel",
+   "example": "Ich brauche noch Papier.",
+   "exampleTranslation": "Preciso de mais papel."
+  },
+  {
+   "id": "de-w09-a13-v6",
+   "term": "das Wörterbuch",
+   "translation": "dicionário",
+   "example": "Das Wörterbuch ist sehr alt.",
+   "exampleTranslation": "O dicionário é muito velho."
+  },
+  {
+   "id": "de-w09-a13-v7",
+   "term": "das Gedicht",
+   "translation": "poema",
+   "example": "Das Gedicht ist kurz.",
+   "exampleTranslation": "O poema é curto."
+  },
+  {
+   "id": "de-w09-a13-v8",
+   "term": "die Fremdsprache",
+   "translation": "língua estrangeira",
+   "example": "Ich lerne eine Fremdsprache.",
+   "exampleTranslation": "Estou aprendendo uma língua estrangeira."
+  },
+  {
+   "id": "de-w09-a13-v9",
+   "term": "die Grammatik",
+   "translation": "gramática",
+   "example": "Die Grammatik ist nicht leicht.",
+   "exampleTranslation": "A gramática não é fácil."
+  }
+ ],
+ "sources": []
+}

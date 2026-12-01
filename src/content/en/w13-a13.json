@@ -1,0 +1,381 @@
+{
+ "id": "en-w13-a13",
+ "weekId": "en-w13",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "spider",
+     "translation": "aranha"
+    },
+    {
+     "term": "goat",
+     "translation": "cabra"
+    },
+    {
+     "term": "Sheep",
+     "translation": "ovelha"
+    },
+    {
+     "term": "donkey",
+     "translation": "burro (animal)"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "spider",
+     "translation": "aranha"
+    },
+    {
+     "term": "goat",
+     "translation": "cabra"
+    },
+    {
+     "term": "Sheep",
+     "translation": "ovelha"
+    },
+    {
+     "term": "donkey",
+     "translation": "burro (animal)"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wolf",
+     "translation": "lobo"
+    },
+    {
+     "term": "fox",
+     "translation": "raposa"
+    },
+    {
+     "term": "deer",
+     "translation": "veado"
+    },
+    {
+     "term": "whale",
+     "translation": "baleia"
+    },
+    {
+     "term": "shark",
+     "translation": "tubarão"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wolf",
+     "translation": "lobo"
+    },
+    {
+     "term": "fox",
+     "translation": "raposa"
+    },
+    {
+     "term": "deer",
+     "translation": "veado"
+    },
+    {
+     "term": "whale",
+     "translation": "baleia"
+    },
+    {
+     "term": "shark",
+     "translation": "tubarão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w13-a13-s1",
+   "explanation": "spider = aranha",
+   "example": {
+    "text": "I am a hungry spider.",
+    "translation": "Eu sou uma aranha faminta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I am a hungry spider.",
+   "rate": 0.95,
+   "options": [
+    "Eu tiro leite da minha cabra todas as manhãs.",
+    "Ovelhas se alimentam de grama.",
+    "Eu sou uma aranha faminta."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu tiro leite da minha cabra todas as manhãs.” se diz “I milk my goat every morning.”.",
+    "“Ovelhas se alimentam de grama.” se diz “Sheep feed on grass.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w13-a13-s2",
+   "explanation": "goat = cabra",
+   "example": {
+    "text": "I milk my goat every morning.",
+    "translation": "Eu tiro leite da minha cabra todas as manhãs."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu tiro leite da minha cabra todas as manhãs.”",
+   "tokens": [
+    "I",
+    "milk",
+    "my",
+    "goat",
+    "every",
+    "morning"
+   ],
+   "answer": "I milk my goat every morning"
+  },
+  {
+   "id": "en-w13-a13-s3",
+   "explanation": "Sheep = ovelha",
+   "example": {
+    "text": "Sheep feed on grass.",
+    "translation": "Ovelhas se alimentam de grama."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "___ feed on grass. (Ovelhas se alimentam de grama.)",
+   "answers": [
+    "Sheep"
+   ]
+  },
+  {
+   "id": "en-w13-a13-s4",
+   "explanation": "donkey = burro (animal)",
+   "example": {
+    "text": "I don't have a donkey.",
+    "translation": "Eu não tenho um burro."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't have a donkey.",
+   "rate": 0.95,
+   "options": [
+    "Eu não tenho um burro.",
+    "O que os lobos comem?",
+    "Ela é uma gata!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O que os lobos comem?” se diz “What does a wolf eat?”.",
+    "“Ela é uma gata!” se diz “She's a fox.”."
+   ]
+  },
+  {
+   "id": "en-w13-a13-s5",
+   "explanation": "wolf = lobo",
+   "example": {
+    "text": "What does a wolf eat?",
+    "translation": "O que os lobos comem?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O que os lobos comem?”",
+   "tokens": [
+    "What",
+    "does",
+    "a",
+    "wolf",
+    "eat"
+   ],
+   "answer": "What does a wolf eat"
+  },
+  {
+   "id": "en-w13-a13-s6",
+   "explanation": "fox = raposa",
+   "example": {
+    "text": "She's a fox.",
+    "translation": "Ela é uma gata!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She's a ___. (Ela é uma gata!)",
+   "answers": [
+    "fox"
+   ]
+  },
+  {
+   "id": "en-w13-a13-s7",
+   "explanation": "deer = veado",
+   "example": {
+    "text": "I cooked deer meat.",
+    "translation": "Cozinhei carne de veado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I cooked deer meat.",
+   "rate": 0.95,
+   "options": [
+    "Cozinhei carne de veado.",
+    "Nunca vi uma baleia.",
+    "Você já viu um tubarão?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Nunca vi uma baleia.” se diz “I've never seen a whale.”.",
+    "“Você já viu um tubarão?” se diz “Have you ever seen a shark?”."
+   ]
+  },
+  {
+   "id": "en-w13-a13-s8",
+   "explanation": "whale = baleia",
+   "example": {
+    "text": "I've never seen a whale.",
+    "translation": "Nunca vi uma baleia."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nunca vi uma baleia.”",
+   "tokens": [
+    "I've",
+    "never",
+    "seen",
+    "a",
+    "whale"
+   ],
+   "answer": "I've never seen a whale"
+  },
+  {
+   "id": "en-w13-a13-s9",
+   "explanation": "shark = tubarão",
+   "example": {
+    "text": "Have you ever seen a shark?",
+    "translation": "Você já viu um tubarão?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Have you ever seen a ___? (Você já viu um tubarão?)",
+   "answers": [
+    "shark"
+   ]
+  },
+  {
+   "id": "en-w13-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I am a hungry spider.",
+   "answers": [
+    "I am a hungry spider."
+   ],
+   "explanation": "Eu sou uma aranha faminta.",
+   "lang": "en",
+   "example": {
+    "text": "I am a hungry spider.",
+    "translation": "Eu sou uma aranha faminta."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w13-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I am a hungry spider.\nI milk my goat every morning.\nSheep feed on grass.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w13-a13-v1",
+   "term": "spider",
+   "translation": "aranha",
+   "example": "I am a hungry spider.",
+   "exampleTranslation": "Eu sou uma aranha faminta."
+  },
+  {
+   "id": "en-w13-a13-v2",
+   "term": "goat",
+   "translation": "cabra",
+   "example": "I milk my goat every morning.",
+   "exampleTranslation": "Eu tiro leite da minha cabra todas as manhãs."
+  },
+  {
+   "id": "en-w13-a13-v3",
+   "term": "Sheep",
+   "translation": "ovelha",
+   "example": "Sheep feed on grass.",
+   "exampleTranslation": "Ovelhas se alimentam de grama."
+  },
+  {
+   "id": "en-w13-a13-v4",
+   "term": "donkey",
+   "translation": "burro (animal)",
+   "example": "I don't have a donkey.",
+   "exampleTranslation": "Eu não tenho um burro."
+  },
+  {
+   "id": "en-w13-a13-v5",
+   "term": "wolf",
+   "translation": "lobo",
+   "example": "What does a wolf eat?",
+   "exampleTranslation": "O que os lobos comem?"
+  },
+  {
+   "id": "en-w13-a13-v6",
+   "term": "fox",
+   "translation": "raposa",
+   "example": "She's a fox.",
+   "exampleTranslation": "Ela é uma gata!"
+  },
+  {
+   "id": "en-w13-a13-v7",
+   "term": "deer",
+   "translation": "veado",
+   "example": "I cooked deer meat.",
+   "exampleTranslation": "Cozinhei carne de veado."
+  },
+  {
+   "id": "en-w13-a13-v8",
+   "term": "whale",
+   "translation": "baleia",
+   "example": "I've never seen a whale.",
+   "exampleTranslation": "Nunca vi uma baleia."
+  },
+  {
+   "id": "en-w13-a13-v9",
+   "term": "shark",
+   "translation": "tubarão",
+   "example": "Have you ever seen a shark?",
+   "exampleTranslation": "Você já viu um tubarão?"
+  }
+ ],
+ "sources": [
+  "257007",
+  "14118597",
+  "324871",
+  "7113852",
+  "8357521",
+  "3508008",
+  "4652151",
+  "5850390",
+  "5182624"
+ ]
+}

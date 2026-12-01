@@ -1,0 +1,379 @@
+{
+ "id": "en-w06-a11",
+ "weekId": "en-w06",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "traffic",
+     "translation": "trânsito"
+    },
+    {
+     "term": "alive",
+     "translation": "vivo"
+    },
+    {
+     "term": "pleasant",
+     "translation": "agradável"
+    },
+    {
+     "term": "doubt",
+     "translation": "dúvida"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "traffic",
+     "translation": "trânsito"
+    },
+    {
+     "term": "alive",
+     "translation": "vivo"
+    },
+    {
+     "term": "pleasant",
+     "translation": "agradável"
+    },
+    {
+     "term": "doubt",
+     "translation": "dúvida"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "human",
+     "translation": "humano"
+    },
+    {
+     "term": "patient",
+     "translation": "paciente"
+    },
+    {
+     "term": "temperature",
+     "translation": "temperatura"
+    },
+    {
+     "term": "mood",
+     "translation": "humor"
+    },
+    {
+     "term": "danger",
+     "translation": "perigo"
+    }
+   ]
+  },
+  {
+   "id": "en-w06-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "human",
+     "translation": "humano"
+    },
+    {
+     "term": "patient",
+     "translation": "paciente"
+    },
+    {
+     "term": "temperature",
+     "translation": "temperatura"
+    },
+    {
+     "term": "mood",
+     "translation": "humor"
+    },
+    {
+     "term": "danger",
+     "translation": "perigo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w06-a11-s1",
+   "explanation": "traffic = trânsito",
+   "example": {
+    "text": "There was plenty of traffic.",
+    "translation": "Houve bastante tráfego."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There was plenty of traffic.",
+   "rate": 0.8,
+   "options": [
+    "Muitos cachorros estão vivos.",
+    "Houve bastante tráfego.",
+    "Ela é uma pessoa agradável."
+   ],
+   "answer": 1,
+   "why": [
+    "“Muitos cachorros estão vivos.” se diz “Many dogs are alive.”.",
+    "",
+    "“Ela é uma pessoa agradável.” se diz “She is a pleasant person.”."
+   ]
+  },
+  {
+   "id": "en-w06-a11-s2",
+   "explanation": "alive = vivo",
+   "example": {
+    "text": "Many dogs are alive.",
+    "translation": "Muitos cachorros estão vivos."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Muitos cachorros estão vivos.”",
+   "tokens": [
+    "Many",
+    "dogs",
+    "are",
+    "alive"
+   ],
+   "answer": "Many dogs are alive"
+  },
+  {
+   "id": "en-w06-a11-s3",
+   "explanation": "pleasant = agradável",
+   "example": {
+    "text": "She is a pleasant person.",
+    "translation": "Ela é uma pessoa agradável."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She is a ___ person. (Ela é uma pessoa agradável.)",
+   "answers": [
+    "pleasant"
+   ]
+  },
+  {
+   "id": "en-w06-a11-s4",
+   "explanation": "doubt = dúvida",
+   "example": {
+    "text": "There is no doubt.",
+    "translation": "Não há dúvidas."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There is no doubt.",
+   "rate": 0.8,
+   "options": [
+    "Este cachorro parece gente.",
+    "O senhor é um professor muito paciente.",
+    "Não há dúvidas."
+   ],
+   "answer": 2,
+   "why": [
+    "“Este cachorro parece gente.” se diz “This dog is almost human.”.",
+    "“O senhor é um professor muito paciente.” se diz “You're a very patient teacher.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w06-a11-s5",
+   "explanation": "human = humano",
+   "example": {
+    "text": "This dog is almost human.",
+    "translation": "Este cachorro parece gente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este cachorro parece gente.”",
+   "tokens": [
+    "This",
+    "dog",
+    "is",
+    "almost",
+    "human"
+   ],
+   "answer": "This dog is almost human"
+  },
+  {
+   "id": "en-w06-a11-s6",
+   "explanation": "patient = paciente",
+   "example": {
+    "text": "You're a very patient teacher.",
+    "translation": "O senhor é um professor muito paciente."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "You're a very ___ teacher. (O senhor é um professor muito paciente.)",
+   "answers": [
+    "patient"
+   ]
+  },
+  {
+   "id": "en-w06-a11-s7",
+   "explanation": "temperature = temperatura",
+   "example": {
+    "text": "I have a high temperature.",
+    "translation": "Tenho febre."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have a high temperature.",
+   "rate": 0.8,
+   "options": [
+    "Estou de mau humor.",
+    "O paciente estava em perigo.",
+    "Tenho febre."
+   ],
+   "answer": 2,
+   "why": [
+    "“Estou de mau humor.” se diz “I'm not in the mood.”.",
+    "“O paciente estava em perigo.” se diz “The patient was in danger.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w06-a11-s8",
+   "explanation": "mood = humor",
+   "example": {
+    "text": "I'm not in the mood.",
+    "translation": "Estou de mau humor."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estou de mau humor.”",
+   "tokens": [
+    "I'm",
+    "not",
+    "in",
+    "the",
+    "mood"
+   ],
+   "answer": "I'm not in the mood"
+  },
+  {
+   "id": "en-w06-a11-s9",
+   "explanation": "danger = perigo",
+   "example": {
+    "text": "The patient was in danger.",
+    "translation": "O paciente estava em perigo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "The patient was in ___. (O paciente estava em perigo.)",
+   "answers": [
+    "danger"
+   ]
+  },
+  {
+   "id": "en-w06-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "There was plenty of traffic.",
+   "answers": [
+    "There was plenty of traffic."
+   ],
+   "explanation": "Houve bastante tráfego.",
+   "lang": "en",
+   "example": {
+    "text": "There was plenty of traffic.",
+    "translation": "Houve bastante tráfego."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w06-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "There was plenty of traffic.\nMany dogs are alive.\nShe is a pleasant person.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w06-a11-v1",
+   "term": "traffic",
+   "translation": "trânsito",
+   "example": "There was plenty of traffic.",
+   "exampleTranslation": "Houve bastante tráfego."
+  },
+  {
+   "id": "en-w06-a11-v2",
+   "term": "alive",
+   "translation": "vivo",
+   "example": "Many dogs are alive.",
+   "exampleTranslation": "Muitos cachorros estão vivos."
+  },
+  {
+   "id": "en-w06-a11-v3",
+   "term": "pleasant",
+   "translation": "agradável",
+   "example": "She is a pleasant person.",
+   "exampleTranslation": "Ela é uma pessoa agradável."
+  },
+  {
+   "id": "en-w06-a11-v4",
+   "term": "doubt",
+   "translation": "dúvida",
+   "example": "There is no doubt.",
+   "exampleTranslation": "Não há dúvidas."
+  },
+  {
+   "id": "en-w06-a11-v5",
+   "term": "human",
+   "translation": "humano",
+   "example": "This dog is almost human.",
+   "exampleTranslation": "Este cachorro parece gente."
+  },
+  {
+   "id": "en-w06-a11-v6",
+   "term": "patient",
+   "translation": "paciente",
+   "example": "You're a very patient teacher.",
+   "exampleTranslation": "O senhor é um professor muito paciente."
+  },
+  {
+   "id": "en-w06-a11-v7",
+   "term": "temperature",
+   "translation": "temperatura",
+   "example": "I have a high temperature.",
+   "exampleTranslation": "Tenho febre."
+  },
+  {
+   "id": "en-w06-a11-v8",
+   "term": "mood",
+   "translation": "humor",
+   "example": "I'm not in the mood.",
+   "exampleTranslation": "Estou de mau humor."
+  },
+  {
+   "id": "en-w06-a11-v9",
+   "term": "danger",
+   "translation": "perigo",
+   "example": "The patient was in danger.",
+   "exampleTranslation": "O paciente estava em perigo."
+  }
+ ],
+ "sources": [
+  "5090005",
+  "41051",
+  "707466",
+  "272636",
+  "48266",
+  "8555819",
+  "388564",
+  "20410",
+  "48881"
+ ]
+}

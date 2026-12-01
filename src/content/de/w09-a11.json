@@ -1,0 +1,377 @@
+{
+ "id": "de-w09-a11",
+ "weekId": "de-w09",
+ "language": "de",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Kühlschrank",
+     "translation": "geladeira"
+    },
+    {
+     "term": "Garage",
+     "translation": "garagem"
+    },
+    {
+     "term": "Feier",
+     "translation": "festa"
+    },
+    {
+     "term": "gewöhnlich",
+     "translation": "comum"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Kühlschrank",
+     "translation": "geladeira"
+    },
+    {
+     "term": "Garage",
+     "translation": "garagem"
+    },
+    {
+     "term": "Feier",
+     "translation": "festa"
+    },
+    {
+     "term": "gewöhnlich",
+     "translation": "comum"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "überraschen",
+     "translation": "surpreender"
+    },
+    {
+     "term": "jünger",
+     "translation": "mais jovem"
+    },
+    {
+     "term": "Verkehr",
+     "translation": "trânsito"
+    },
+    {
+     "term": "baden",
+     "translation": "tomar banho"
+    },
+    {
+     "term": "die Zitrone",
+     "translation": "limão"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "überraschen",
+     "translation": "surpreender"
+    },
+    {
+     "term": "jünger",
+     "translation": "mais jovem"
+    },
+    {
+     "term": "Verkehr",
+     "translation": "trânsito"
+    },
+    {
+     "term": "baden",
+     "translation": "tomar banho"
+    },
+    {
+     "term": "die Zitrone",
+     "translation": "limão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w09-a11-s1",
+   "explanation": "Kühlschrank = geladeira",
+   "example": {
+    "text": "Ich habe nichts in meinem Kühlschrank.",
+    "translation": "Eu não tenho nada na geladeira."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich habe nichts in meinem Kühlschrank.",
+   "rate": 0.95,
+   "options": [
+    "Eu não tenho nada na geladeira.",
+    "Ele não precisa de uma garagem.",
+    "Você está atrasado para a festa."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ele não precisa de uma garagem.” se diz “Er braucht keine Garage.”.",
+    "“Você está atrasado para a festa.” se diz “Du kommst spät zur Feier.”."
+   ]
+  },
+  {
+   "id": "de-w09-a11-s2",
+   "explanation": "Garage = garagem",
+   "example": {
+    "text": "Er braucht keine Garage.",
+    "translation": "Ele não precisa de uma garagem."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ele não precisa de uma garagem.”",
+   "tokens": [
+    "Er",
+    "braucht",
+    "keine",
+    "Garage"
+   ],
+   "answer": "Er braucht keine Garage"
+  },
+  {
+   "id": "de-w09-a11-s3",
+   "explanation": "Feier = festa",
+   "example": {
+    "text": "Du kommst spät zur Feier.",
+    "translation": "Você está atrasado para a festa."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Du kommst spät zur ___. (Você está atrasado para a festa.)",
+   "answers": [
+    "Feier"
+   ]
+  },
+  {
+   "id": "de-w09-a11-s4",
+   "explanation": "gewöhnlich = comum",
+   "example": {
+    "text": "Mein Vater kommt gewöhnlich um sechs nach Hause.",
+    "translation": "Meu pai geralmente volta às seis."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mein Vater kommt gewöhnlich um sechs nach Hause.",
+   "rate": 0.95,
+   "options": [
+    "Eu quis surpreendê-la.",
+    "Meu pai geralmente volta às seis.",
+    "Você é mais novo que ele?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu quis surpreendê-la.” se diz “Ich wollte sie überraschen.”.",
+    "",
+    "“Você é mais novo que ele?” se diz “Bist du jünger als er?”."
+   ]
+  },
+  {
+   "id": "de-w09-a11-s5",
+   "explanation": "überraschen = surpreender",
+   "example": {
+    "text": "Ich wollte sie überraschen.",
+    "translation": "Eu quis surpreendê-la."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu quis surpreendê-la.”",
+   "tokens": [
+    "Ich",
+    "wollte",
+    "sie",
+    "überraschen"
+   ],
+   "answer": "Ich wollte sie überraschen"
+  },
+  {
+   "id": "de-w09-a11-s6",
+   "explanation": "jünger = mais jovem",
+   "example": {
+    "text": "Bist du jünger als er?",
+    "translation": "Você é mais novo que ele?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Bist du ___ als er? (Você é mais novo que ele?)",
+   "answers": [
+    "jünger"
+   ]
+  },
+  {
+   "id": "de-w09-a11-s7",
+   "explanation": "Verkehr = trânsito",
+   "example": {
+    "text": "Es gab nicht viel Verkehr.",
+    "translation": "Não havia muito tráfego."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Es gab nicht viel Verkehr.",
+   "rate": 0.95,
+   "options": [
+    "Você pode banhar a criança?",
+    "Não havia muito tráfego.",
+    "O limão é azedo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você pode banhar a criança?” se diz “Kannst du das Kind baden?”.",
+    "",
+    "“O limão é azedo.” se diz “Die Zitrone ist sauer.”."
+   ]
+  },
+  {
+   "id": "de-w09-a11-s8",
+   "explanation": "baden = tomar banho",
+   "example": {
+    "text": "Kannst du das Kind baden?",
+    "translation": "Você pode banhar a criança?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você pode banhar a criança?”",
+   "tokens": [
+    "Kannst",
+    "du",
+    "das",
+    "Kind",
+    "baden"
+   ],
+   "answer": "Kannst du das Kind baden"
+  },
+  {
+   "id": "de-w09-a11-s9",
+   "explanation": "Zitrone = limão",
+   "example": {
+    "text": "Die Zitrone ist sauer.",
+    "translation": "O limão é azedo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist sauer. (O limão é azedo.)",
+   "answers": [
+    "Zitrone"
+   ]
+  },
+  {
+   "id": "de-w09-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Ich habe nichts in meinem Kühlschrank.",
+   "answers": [
+    "Ich habe nichts in meinem Kühlschrank."
+   ],
+   "explanation": "Eu não tenho nada na geladeira.",
+   "lang": "de",
+   "example": {
+    "text": "Ich habe nichts in meinem Kühlschrank.",
+    "translation": "Eu não tenho nada na geladeira."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w09-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Ich habe nichts in meinem Kühlschrank.\nEr braucht keine Garage.\nDu kommst spät zur Feier.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w09-a11-v1",
+   "term": "Kühlschrank",
+   "translation": "geladeira",
+   "example": "Ich habe nichts in meinem Kühlschrank.",
+   "exampleTranslation": "Eu não tenho nada na geladeira."
+  },
+  {
+   "id": "de-w09-a11-v2",
+   "term": "Garage",
+   "translation": "garagem",
+   "example": "Er braucht keine Garage.",
+   "exampleTranslation": "Ele não precisa de uma garagem."
+  },
+  {
+   "id": "de-w09-a11-v3",
+   "term": "Feier",
+   "translation": "festa",
+   "example": "Du kommst spät zur Feier.",
+   "exampleTranslation": "Você está atrasado para a festa."
+  },
+  {
+   "id": "de-w09-a11-v4",
+   "term": "gewöhnlich",
+   "translation": "comum",
+   "example": "Mein Vater kommt gewöhnlich um sechs nach Hause.",
+   "exampleTranslation": "Meu pai geralmente volta às seis."
+  },
+  {
+   "id": "de-w09-a11-v5",
+   "term": "überraschen",
+   "translation": "surpreender",
+   "example": "Ich wollte sie überraschen.",
+   "exampleTranslation": "Eu quis surpreendê-la."
+  },
+  {
+   "id": "de-w09-a11-v6",
+   "term": "jünger",
+   "translation": "mais jovem",
+   "example": "Bist du jünger als er?",
+   "exampleTranslation": "Você é mais novo que ele?"
+  },
+  {
+   "id": "de-w09-a11-v7",
+   "term": "Verkehr",
+   "translation": "trânsito",
+   "example": "Es gab nicht viel Verkehr.",
+   "exampleTranslation": "Não havia muito tráfego."
+  },
+  {
+   "id": "de-w09-a11-v8",
+   "term": "baden",
+   "translation": "tomar banho",
+   "example": "Kannst du das Kind baden?",
+   "exampleTranslation": "Você pode banhar a criança?"
+  },
+  {
+   "id": "de-w09-a11-v9",
+   "term": "die Zitrone",
+   "translation": "limão",
+   "example": "Die Zitrone ist sauer.",
+   "exampleTranslation": "O limão é azedo."
+  }
+ ],
+ "sources": [
+  "4567635",
+  "8469846",
+  "1712920",
+  "448643",
+  "360926",
+  "679386",
+  "8815440",
+  "8093236"
+ ]
+}

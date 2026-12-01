@@ -9,20 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "liebst",
-     "translation": "(você) ama"
-    },
-    {
-     "term": "Kamera",
-     "translation": "câmera"
+     "term": "schwierig",
+     "translation": "difícil"
     },
     {
      "term": "eingeladen",
      "translation": "convidado"
     },
     {
-     "term": "Blut",
-     "translation": "sangue"
+     "term": "Taxi",
+     "translation": "táxi"
     },
     {
      "term": "unbedingt",
@@ -37,20 +33,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "liebst",
-     "translation": "(você) ama"
-    },
-    {
-     "term": "Kamera",
-     "translation": "câmera"
+     "term": "schwierig",
+     "translation": "difícil"
     },
     {
      "term": "eingeladen",
      "translation": "convidado"
     },
     {
-     "term": "Blut",
-     "translation": "sangue"
+     "term": "Taxi",
+     "translation": "táxi"
     },
     {
      "term": "unbedingt",
@@ -75,12 +67,12 @@
      "translation": "eterno"
     },
     {
-     "term": "Polizist",
-     "translation": "policial"
+     "term": "aussieht",
+     "translation": "parece"
     },
     {
-     "term": "geheiratet",
-     "translation": "casado"
+     "term": "entschieden",
+     "translation": "decidido"
     }
    ]
   },
@@ -103,220 +95,299 @@
      "translation": "eterno"
     },
     {
-     "term": "Polizist",
-     "translation": "policial"
+     "term": "aussieht",
+     "translation": "parece"
     },
     {
-     "term": "geheiratet",
-     "translation": "casado"
+     "term": "entschieden",
+     "translation": "decidido"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "geschlafen",
+     "translation": "dormido"
+    },
+    {
+     "term": "plötzlich",
+     "translation": "de repente"
+    },
+    {
+     "term": "etwas",
+     "translation": "algo"
+    },
+    {
+     "term": "Angst",
+     "translation": "medo"
+    },
+    {
+     "term": "Fisch",
+     "translation": "peixe"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "geschlafen",
+     "translation": "dormido"
+    },
+    {
+     "term": "plötzlich",
+     "translation": "de repente"
+    },
+    {
+     "term": "etwas",
+     "translation": "algo"
+    },
+    {
+     "term": "Angst",
+     "translation": "medo"
+    },
+    {
+     "term": "Fisch",
+     "translation": "peixe"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w09-a9-s1",
-   "explanation": "liebst = (você) ama",
+   "explanation": "schwierig = difícil",
    "example": {
-    "text": "Warum liebst du mich?",
-    "translation": "Por que você me ama?"
+    "text": "Es ist schwierig, ruhig zu bleiben.",
+    "translation": "É difícil ficar calmo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Warum liebst du mich?",
+   "text": "Es ist schwierig, ruhig zu bleiben.",
    "rate": 0.95,
    "options": [
-    "Por que você me ama?",
-    "Perdi a minha câmera.",
-    "Seus filhos estão convidados, também."
+    "É difícil ficar calmo.",
+    "Seus filhos estão convidados, também.",
+    "Ela pega um táxi porque está chovendo."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Perdi a minha câmera.” se diz “Ich habe meine Kamera verloren.”.",
-    "“Seus filhos estão convidados, também.” se diz “Eure Kinder sind auch eingeladen.”."
+    "“Seus filhos estão convidados, também.” se diz “Eure Kinder sind auch eingeladen.”.",
+    "“Ela pega um táxi porque está chovendo.” se diz “Sie nimmt ein Taxi, weil es regnet.”."
    ]
   },
   {
    "id": "de-w09-a9-s2",
-   "explanation": "Kamera = câmera",
-   "example": {
-    "text": "Ich habe meine Kamera verloren.",
-    "translation": "Perdi a minha câmera."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Perdi a minha câmera.”",
-   "tokens": [
-    "Ich",
-    "habe",
-    "meine",
-    "Kamera",
-    "verloren"
-   ],
-   "answer": "Ich habe meine Kamera verloren"
-  },
-  {
-   "id": "de-w09-a9-s3",
    "explanation": "eingeladen = convidado",
    "example": {
     "text": "Eure Kinder sind auch eingeladen.",
     "translation": "Seus filhos estão convidados, também."
    },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Seus filhos estão convidados, também.”",
+   "tokens": [
+    "Eure",
+    "Kinder",
+    "sind",
+    "auch",
+    "eingeladen"
+   ],
+   "answer": "Eure Kinder sind auch eingeladen"
+  },
+  {
+   "id": "de-w09-a9-s3",
+   "explanation": "Taxi = táxi",
+   "example": {
+    "text": "Sie nimmt ein Taxi, weil es regnet.",
+    "translation": "Ela pega um táxi porque está chovendo."
+   },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Eure Kinder sind auch ___. (Seus filhos estão convidados, também.)",
+   "prompt": "Sie nimmt ein ___, weil es regnet. (Ela pega um táxi porque está chovendo.)",
    "answers": [
-    "eingeladen"
+    "Taxi"
    ]
   },
   {
    "id": "de-w09-a9-s4",
-   "explanation": "Blut = sangue",
-   "example": {
-    "text": "Du hast viel Blut verloren.",
-    "translation": "Você perdeu muito sangue."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Du hast viel Blut verloren.",
-   "rate": 0.95,
-   "options": [
-    "Eu tenho que ir ao banco sem falta.",
-    "Você perdeu muito sangue.",
-    "Eu mudei tanto assim?"
-   ],
-   "answer": 1,
-   "why": [
-    "“Eu tenho que ir ao banco sem falta.” se diz “Ich muss unbedingt zur Bank.”.",
-    "",
-    "“Eu mudei tanto assim?” se diz “Habe ich mich so sehr verändert?”."
-   ]
-  },
-  {
-   "id": "de-w09-a9-s5",
    "explanation": "unbedingt = sem falta",
    "example": {
     "text": "Ich muss unbedingt zur Bank.",
     "translation": "Eu tenho que ir ao banco sem falta."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Eu tenho que ir ao banco sem falta.”",
-   "tokens": [
-    "Ich",
-    "muss",
-    "unbedingt",
-    "zur",
-    "Bank"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich muss unbedingt zur Bank.",
+   "rate": 0.95,
+   "options": [
+    "Eu mudei tanto assim?",
+    "Eu tenho que ir ao banco sem falta.",
+    "Ela sempre conseguia o que queria."
    ],
-   "answer": "Ich muss unbedingt zur Bank"
+   "answer": 1,
+   "why": [
+    "“Eu mudei tanto assim?” se diz “Habe ich mich so sehr verändert?”.",
+    "",
+    "“Ela sempre conseguia o que queria.” se diz “Sie bekam immer, was sie wollte.”."
+   ]
   },
   {
-   "id": "de-w09-a9-s6",
+   "id": "de-w09-a9-s5",
    "explanation": "verändert = mudado",
    "example": {
     "text": "Habe ich mich so sehr verändert?",
     "translation": "Eu mudei tanto assim?"
    },
-   "type": "gap",
+   "type": "order",
    "skill": "writing",
-   "prompt": "Habe ich mich so sehr ___? (Eu mudei tanto assim?)",
-   "answers": [
+   "prompt": "Monte: “Eu mudei tanto assim?”",
+   "tokens": [
+    "Habe",
+    "ich",
+    "mich",
+    "so",
+    "sehr",
     "verändert"
-   ]
+   ],
+   "answer": "Habe ich mich so sehr verändert"
   },
   {
-   "id": "de-w09-a9-s7",
+   "id": "de-w09-a9-s6",
    "explanation": "bekam = recebeu",
    "example": {
     "text": "Sie bekam immer, was sie wollte.",
     "translation": "Ela sempre conseguia o que queria."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Sie bekam immer, was sie wollte.",
-   "rate": 0.95,
-   "options": [
-    "Eu não posso esperar eternamente.",
-    "Ela sempre conseguia o que queria.",
-    "Por que você é um policial, Tom?"
-   ],
-   "answer": 1,
-   "why": [
-    "“Eu não posso esperar eternamente.” se diz “Ich kann nicht ewig warten.”.",
-    "",
-    "“Por que você é um policial, Tom?” se diz “Warum bist du Polizist, Tom?”."
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Sie ___ immer, was sie wollte. (Ela sempre conseguia o que queria.)",
+   "answers": [
+    "bekam"
    ]
   },
   {
-   "id": "de-w09-a9-s8",
+   "id": "de-w09-a9-s7",
    "explanation": "ewig = eterno",
    "example": {
     "text": "Ich kann nicht ewig warten.",
     "translation": "Eu não posso esperar eternamente."
    },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Eu não posso esperar eternamente.”",
-   "tokens": [
-    "Ich",
-    "kann",
-    "nicht",
-    "ewig",
-    "warten"
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich kann nicht ewig warten.",
+   "rate": 0.95,
+   "options": [
+    "Tom não é tão velho quanto parece.",
+    "Eu não posso esperar eternamente.",
+    "Nada foi decidido ainda."
    ],
-   "answer": "Ich kann nicht ewig warten"
-  },
-  {
-   "id": "de-w09-a9-s9",
-   "explanation": "Polizist = policial",
-   "example": {
-    "text": "Warum bist du Polizist, Tom?",
-    "translation": "Por que você é um policial, Tom?"
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Warum bist du ___, Tom? (Por que você é um policial, Tom?)",
-   "answers": [
-    "Polizist"
+   "answer": 1,
+   "why": [
+    "“Tom não é tão velho quanto parece.” se diz “Tom ist nicht so alt, wie er aussieht.”.",
+    "",
+    "“Nada foi decidido ainda.” se diz “Noch ist nichts entschieden.”."
    ]
   },
   {
-   "id": "de-w09-a9-s10",
-   "explanation": "geheiratet = casado",
+   "id": "de-w09-a9-s8",
+   "explanation": "aussieht = parece",
    "example": {
-    "text": "Sie haben geheiratet, als sie jung waren.",
-    "translation": "Eles se casaram quando eram jovens."
+    "text": "Tom ist nicht so alt, wie er aussieht.",
+    "translation": "Tom não é tão velho quanto parece."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Sie haben geheiratet, als sie jung waren.",
-   "rate": 0.95,
-   "options": [
-    "Eles se casaram quando eram jovens.",
-    "Por que você me ama?",
-    "Perdi a minha câmera."
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tom não é tão velho quanto parece.”",
+   "tokens": [
+    "Tom",
+    "ist",
+    "nicht",
+    "so",
+    "alt",
+    "wie",
+    "er",
+    "aussieht"
    ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Por que você me ama?” se diz “Warum liebst du mich?”.",
-    "“Perdi a minha câmera.” se diz “Ich habe meine Kamera verloren.”."
+   "answer": "Tom ist nicht so alt wie er aussieht"
+  },
+  {
+   "id": "de-w09-a9-s9",
+   "explanation": "entschieden = decidido",
+   "example": {
+    "text": "Noch ist nichts entschieden.",
+    "translation": "Nada foi decidido ainda."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Noch ist nichts ___. (Nada foi decidido ainda.)",
+   "answers": [
+    "entschieden"
    ]
   },
   {
    "id": "de-w09-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Warum liebst du mich?",
+   "text": "Es ist schwierig, ruhig zu bleiben.",
    "answers": [
-    "Warum liebst du mich?"
+    "Es ist schwierig, ruhig zu bleiben."
    ],
-   "explanation": "Por que você me ama?",
+   "explanation": "É difícil ficar calmo.",
    "lang": "de",
    "example": {
-    "text": "Warum liebst du mich?",
-    "translation": "Por que você me ama?"
+    "text": "Es ist schwierig, ruhig zu bleiben.",
+    "translation": "É difícil ficar calmo."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "In der Nacht",
+   "sentences": [
+    {
+     "text": "Es war Nacht und Ana hat geschlafen.",
+     "translation": "Era noite e Ana estava dormindo."
+    },
+    {
+     "text": "Plötzlich hat sie etwas in der Küche gehört.",
+     "translation": "De repente ela ouviu algo na cozinha."
+    },
+    {
+     "text": "Sie hatte Angst, aber sie ist in die Küche gegangen.",
+     "translation": "Ela estava com medo, mas foi até a cozinha."
+    },
+    {
+     "text": "Die Katze hat den Fisch gegessen!",
+     "translation": "O gato comeu o peixe!"
+    }
+   ]
+  },
+  {
+   "id": "de-w09-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quem fez o barulho?",
+   "options": [
+    "Ana",
+    "O gato",
+    "O vizinho"
+   ],
+   "answer": 1,
+   "explanation": "O gato.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Die Katze hat den Fisch gegessen!",
+    "translation": "O gato comeu o peixe!"
    }
   }
  ],
@@ -325,7 +396,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Warum liebst du mich?\nIch habe meine Kamera verloren.\nEure Kinder sind auch eingeladen.",
+  "model": "Es ist schwierig, ruhig zu bleiben.\nEure Kinder sind auch eingeladen.\nSie nimmt ein Taxi, weil es regnet.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +406,112 @@
  "vocabulary": [
   {
    "id": "de-w09-a9-v1",
-   "term": "liebst",
-   "translation": "(você) ama",
-   "example": "Warum liebst du mich?",
-   "exampleTranslation": "Por que você me ama?"
+   "term": "schwierig",
+   "translation": "difícil",
+   "example": "Es ist schwierig, ruhig zu bleiben.",
+   "exampleTranslation": "É difícil ficar calmo."
   },
   {
    "id": "de-w09-a9-v2",
-   "term": "Kamera",
-   "translation": "câmera",
-   "example": "Ich habe meine Kamera verloren.",
-   "exampleTranslation": "Perdi a minha câmera."
-  },
-  {
-   "id": "de-w09-a9-v3",
    "term": "eingeladen",
    "translation": "convidado",
    "example": "Eure Kinder sind auch eingeladen.",
    "exampleTranslation": "Seus filhos estão convidados, também."
   },
   {
-   "id": "de-w09-a9-v4",
-   "term": "Blut",
-   "translation": "sangue",
-   "example": "Du hast viel Blut verloren.",
-   "exampleTranslation": "Você perdeu muito sangue."
+   "id": "de-w09-a9-v3",
+   "term": "Taxi",
+   "translation": "táxi",
+   "example": "Sie nimmt ein Taxi, weil es regnet.",
+   "exampleTranslation": "Ela pega um táxi porque está chovendo."
   },
   {
-   "id": "de-w09-a9-v5",
+   "id": "de-w09-a9-v4",
    "term": "unbedingt",
    "translation": "sem falta",
    "example": "Ich muss unbedingt zur Bank.",
    "exampleTranslation": "Eu tenho que ir ao banco sem falta."
   },
   {
-   "id": "de-w09-a9-v6",
+   "id": "de-w09-a9-v5",
    "term": "verändert",
    "translation": "mudado",
    "example": "Habe ich mich so sehr verändert?",
    "exampleTranslation": "Eu mudei tanto assim?"
   },
   {
-   "id": "de-w09-a9-v7",
+   "id": "de-w09-a9-v6",
    "term": "bekam",
    "translation": "recebeu",
    "example": "Sie bekam immer, was sie wollte.",
    "exampleTranslation": "Ela sempre conseguia o que queria."
   },
   {
-   "id": "de-w09-a9-v8",
+   "id": "de-w09-a9-v7",
    "term": "ewig",
    "translation": "eterno",
    "example": "Ich kann nicht ewig warten.",
    "exampleTranslation": "Eu não posso esperar eternamente."
   },
   {
-   "id": "de-w09-a9-v9",
-   "term": "Polizist",
-   "translation": "policial",
-   "example": "Warum bist du Polizist, Tom?",
-   "exampleTranslation": "Por que você é um policial, Tom?"
+   "id": "de-w09-a9-v8",
+   "term": "aussieht",
+   "translation": "parece",
+   "example": "Tom ist nicht so alt, wie er aussieht.",
+   "exampleTranslation": "Tom não é tão velho quanto parece."
   },
   {
-   "id": "de-w09-a9-v10",
-   "term": "geheiratet",
-   "translation": "casado",
-   "example": "Sie haben geheiratet, als sie jung waren.",
-   "exampleTranslation": "Eles se casaram quando eram jovens."
+   "id": "de-w09-a9-v9",
+   "term": "entschieden",
+   "translation": "decidido",
+   "example": "Noch ist nichts entschieden.",
+   "exampleTranslation": "Nada foi decidido ainda."
+  },
+  {
+   "id": "de-w09-a9-x1",
+   "term": "geschlafen",
+   "translation": "dormido",
+   "example": "Es war Nacht und Ana hat geschlafen.",
+   "exampleTranslation": "Era noite e Ana estava dormindo."
+  },
+  {
+   "id": "de-w09-a9-x2",
+   "term": "plötzlich",
+   "translation": "de repente",
+   "example": "Plötzlich hat sie etwas in der Küche gehört.",
+   "exampleTranslation": "De repente ela ouviu algo na cozinha."
+  },
+  {
+   "id": "de-w09-a9-x3",
+   "term": "etwas",
+   "translation": "algo",
+   "example": "Plötzlich hat sie etwas in der Küche gehört.",
+   "exampleTranslation": "De repente ela ouviu algo na cozinha."
+  },
+  {
+   "id": "de-w09-a9-x4",
+   "term": "Angst",
+   "translation": "medo",
+   "example": "Sie hatte Angst, aber sie ist in die Küche gegangen.",
+   "exampleTranslation": "Ela estava com medo, mas foi até a cozinha."
+  },
+  {
+   "id": "de-w09-a9-x5",
+   "term": "Fisch",
+   "translation": "peixe",
+   "example": "Die Katze hat den Fisch gegessen!",
+   "exampleTranslation": "O gato comeu o peixe!"
   }
  ],
  "sources": [
-  "703780",
-  "396503",
+  "4436353",
   "13992428",
-  "3359210",
+  "6672518",
   "2824645",
   "3385097",
   "966085",
   "2886467",
-  "4236540",
-  "662280"
+  "1938288",
+  "1825040"
  ]
 }

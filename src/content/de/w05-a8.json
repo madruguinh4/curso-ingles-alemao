@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
+     "term": "denkst",
+     "translation": "(você) pensa"
+    },
+    {
+     "term": "niemals",
+     "translation": "nunca, jamais"
+    },
+    {
+     "term": "guter",
+     "translation": "bom"
+    },
+    {
      "term": "gehst",
      "translation": "(você) vai"
-    },
-    {
-     "term": "Wort",
-     "translation": "palavra"
-    },
-    {
-     "term": "scheint",
-     "translation": "parece"
-    },
-    {
-     "term": "Plan",
-     "translation": "plano"
-    },
-    {
-     "term": "Wochen",
-     "translation": "semanas"
     }
    ]
   },
@@ -37,8 +33,30 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "denkst",
+     "translation": "(você) pensa"
+    },
+    {
+     "term": "niemals",
+     "translation": "nunca, jamais"
+    },
+    {
+     "term": "guter",
+     "translation": "bom"
+    },
+    {
      "term": "gehst",
      "translation": "(você) vai"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Allen",
+     "translation": "todos (depois de mit, von)"
     },
     {
      "term": "Wort",
@@ -49,38 +67,8 @@
      "translation": "parece"
     },
     {
-     "term": "Plan",
-     "translation": "plano"
-    },
-    {
-     "term": "Wochen",
-     "translation": "semanas"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "gutes",
-     "translation": "bom"
-    },
-    {
-     "term": "Wahl",
-     "translation": "escolha"
-    },
-    {
-     "term": "Vertrauen",
-     "translation": "confiar"
-    },
-    {
-     "term": "halte",
-     "translation": "(eu) seguro, paro"
-    },
-    {
-     "term": "hält",
-     "translation": "(ele) segura, para"
+     "term": "möglich",
+     "translation": "possível"
     }
    ]
   },
@@ -91,30 +79,128 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "gutes",
-     "translation": "bom"
+     "term": "Allen",
+     "translation": "todos (depois de mit, von)"
     },
     {
-     "term": "Wahl",
-     "translation": "escolha"
+     "term": "Wort",
+     "translation": "palavra"
     },
     {
-     "term": "Vertrauen",
-     "translation": "confiar"
+     "term": "scheint",
+     "translation": "parece"
     },
     {
-     "term": "halte",
-     "translation": "(eu) seguro, paro"
+     "term": "möglich",
+     "translation": "possível"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Wochen",
+     "translation": "semanas"
     },
     {
-     "term": "hält",
-     "translation": "(ele) segura, para"
+     "term": "die",
+     "translation": "a, as, os"
+    },
+    {
+     "term": "eine",
+     "translation": "uma"
+    },
+    {
+     "term": "zahlt",
+     "translation": "(ele) paga"
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Wochen",
+     "translation": "semanas"
+    },
+    {
+     "term": "die",
+     "translation": "a, as, os"
+    },
+    {
+     "term": "eine",
+     "translation": "uma"
+    },
+    {
+     "term": "zahlt",
+     "translation": "(ele) paga"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w05-a8-s1",
+   "explanation": "denkst = (você) pensa",
+   "example": {
+    "text": "Du denkst zu viel.",
+    "translation": "Você pensa demais."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Du denkst zu viel.",
+   "rate": 0.8,
+   "options": [
+    "Você pensa demais.",
+    "Nunca é tarde demais.",
+    "Este é um belo dia!"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Nunca é tarde demais.” se diz “Es ist niemals zu spät.”.",
+    "“Este é um belo dia!” se diz “Das ist ein guter Tag!”."
+   ]
+  },
+  {
+   "id": "de-w05-a8-s2",
+   "explanation": "niemals = nunca, jamais",
+   "example": {
+    "text": "Es ist niemals zu spät.",
+    "translation": "Nunca é tarde demais."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Nunca é tarde demais.”",
+   "tokens": [
+    "Es",
+    "ist",
+    "niemals",
+    "zu",
+    "spät"
+   ],
+   "answer": "Es ist niemals zu spät"
+  },
+  {
+   "id": "de-w05-a8-s3",
+   "explanation": "guter = bom",
+   "example": {
+    "text": "Das ist ein guter Tag!",
+    "translation": "Este é um belo dia!"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ist ein ___ Tag! (Este é um belo dia!)",
+   "answers": [
+    "guter"
+   ]
+  },
+  {
+   "id": "de-w05-a8-s4",
    "explanation": "gehst = (você) vai",
    "example": {
     "text": "Wohin gehst du?",
@@ -126,196 +212,159 @@
    "rate": 0.8,
    "options": [
     "Para onde você está indo?",
-    "Eu não falo uma palavra de alemão.",
-    "Ela parece estar feliz."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Eu não falo uma palavra de alemão.” se diz “Ich spreche kein Wort Deutsch.”.",
-    "“Ela parece estar feliz.” se diz “Sie scheint glücklich zu sein.”."
-   ]
-  },
-  {
-   "id": "de-w05-a8-s2",
-   "explanation": "Wort = palavra",
-   "example": {
-    "text": "Ich spreche kein Wort Deutsch.",
-    "translation": "Eu não falo uma palavra de alemão."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Eu não falo uma palavra de alemão.”",
-   "tokens": [
-    "Ich",
-    "spreche",
-    "kein",
-    "Wort",
-    "Deutsch"
-   ],
-   "answer": "Ich spreche kein Wort Deutsch"
-  },
-  {
-   "id": "de-w05-a8-s3",
-   "explanation": "scheint = parece",
-   "example": {
-    "text": "Sie scheint glücklich zu sein.",
-    "translation": "Ela parece estar feliz."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Sie ___ glücklich zu sein. (Ela parece estar feliz.)",
-   "answers": [
-    "scheint"
-   ]
-  },
-  {
-   "id": "de-w05-a8-s4",
-   "explanation": "Plan = plano",
-   "example": {
-    "text": "Wir brauchen einen Plan.",
-    "translation": "Nós precisamos de um plano."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Wir brauchen einen Plan.",
-   "rate": 0.8,
-   "options": [
-    "Nós precisamos de um plano.",
-    "Temos três semanas.",
-    "Agora estou lendo um livro muito bom."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Temos três semanas.” se diz “Wir haben drei Wochen.”.",
-    "“Agora estou lendo um livro muito bom.” se diz “Ich lese gerade ein sehr gutes Buch.”."
-   ]
-  },
-  {
-   "id": "de-w05-a8-s5",
-   "explanation": "Wochen = semanas",
-   "example": {
-    "text": "Wir haben drei Wochen.",
-    "translation": "Temos três semanas."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Temos três semanas.”",
-   "tokens": [
-    "Wir",
-    "haben",
-    "drei",
-    "Wochen"
-   ],
-   "answer": "Wir haben drei Wochen"
-  },
-  {
-   "id": "de-w05-a8-s6",
-   "explanation": "gutes = bom",
-   "example": {
-    "text": "Ich lese gerade ein sehr gutes Buch.",
-    "translation": "Agora estou lendo um livro muito bom."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich lese gerade ein sehr ___ Buch. (Agora estou lendo um livro muito bom.)",
-   "answers": [
-    "gutes"
-   ]
-  },
-  {
-   "id": "de-w05-a8-s7",
-   "explanation": "Wahl = escolha",
-   "example": {
-    "text": "Ich habe keine Wahl.",
-    "translation": "Eu não tenho escolha."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich habe keine Wahl.",
-   "rate": 0.8,
-   "options": [
-    "Eu não tenho escolha.",
-    "O senhor ainda não confia em Tom?",
-    "Estou segurando um livro."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“O senhor ainda não confia em Tom?” se diz “Vertrauen Sie Tom noch nicht?”.",
-    "“Estou segurando um livro.” se diz “Ich halte ein Buch.”."
-   ]
-  },
-  {
-   "id": "de-w05-a8-s8",
-   "explanation": "Vertrauen = confiar",
-   "example": {
-    "text": "Vertrauen Sie Tom noch nicht?",
-    "translation": "O senhor ainda não confia em Tom?"
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “O senhor ainda não confia em Tom?”",
-   "tokens": [
-    "Vertrauen",
-    "Sie",
-    "Tom",
-    "noch",
-    "nicht"
-   ],
-   "answer": "Vertrauen Sie Tom noch nicht"
-  },
-  {
-   "id": "de-w05-a8-s9",
-   "explanation": "halte = (eu) seguro, paro",
-   "example": {
-    "text": "Ich halte ein Buch.",
-    "translation": "Estou segurando um livro."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Ich ___ ein Buch. (Estou segurando um livro.)",
-   "answers": [
-    "halte"
-   ]
-  },
-  {
-   "id": "de-w05-a8-s10",
-   "explanation": "hält = (ele) segura, para",
-   "example": {
-    "text": "Er hält nie sein Wort.",
-    "translation": "Ele nunca mantém sua palavra."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Er hält nie sein Wort.",
-   "rate": 0.8,
-   "options": [
-    "Ele nunca mantém sua palavra.",
-    "Para onde você está indo?",
+    "Bom dia a todos!",
     "Eu não falo uma palavra de alemão."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Para onde você está indo?” se diz “Wohin gehst du?”.",
+    "“Bom dia a todos!” se diz “Allen einen guten Tag!”.",
     "“Eu não falo uma palavra de alemão.” se diz “Ich spreche kein Wort Deutsch.”."
+   ]
+  },
+  {
+   "id": "de-w05-a8-s5",
+   "explanation": "Allen = todos (depois de mit, von)",
+   "example": {
+    "text": "Allen einen guten Tag!",
+    "translation": "Bom dia a todos!"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Bom dia a todos!”",
+   "tokens": [
+    "Allen",
+    "einen",
+    "guten",
+    "Tag"
+   ],
+   "answer": "Allen einen guten Tag"
+  },
+  {
+   "id": "de-w05-a8-s6",
+   "explanation": "Wort = palavra",
+   "example": {
+    "text": "Ich spreche kein Wort Deutsch.",
+    "translation": "Eu não falo uma palavra de alemão."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich spreche kein ___ Deutsch. (Eu não falo uma palavra de alemão.)",
+   "answers": [
+    "Wort"
+   ]
+  },
+  {
+   "id": "de-w05-a8-s7",
+   "explanation": "scheint = parece",
+   "example": {
+    "text": "Sie scheint glücklich zu sein.",
+    "translation": "Ela parece estar feliz."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Sie scheint glücklich zu sein.",
+   "rate": 0.8,
+   "options": [
+    "Ela parece estar feliz.",
+    "Tudo é possível.",
+    "Temos três semanas."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Tudo é possível.” se diz “Alles ist möglich.”.",
+    "“Temos três semanas.” se diz “Wir haben drei Wochen.”."
+   ]
+  },
+  {
+   "id": "de-w05-a8-s8",
+   "explanation": "möglich = possível",
+   "example": {
+    "text": "Alles ist möglich.",
+    "translation": "Tudo é possível."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Tudo é possível.”",
+   "tokens": [
+    "Alles",
+    "ist",
+    "möglich"
+   ],
+   "answer": "Alles ist möglich"
+  },
+  {
+   "id": "de-w05-a8-s9",
+   "explanation": "Wochen = semanas",
+   "example": {
+    "text": "Wir haben drei Wochen.",
+    "translation": "Temos três semanas."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Wir haben drei ___. (Temos três semanas.)",
+   "answers": [
+    "Wochen"
    ]
   },
   {
    "id": "de-w05-a8-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Wohin gehst du?",
+   "text": "Du denkst zu viel.",
    "answers": [
-    "Wohin gehst du?"
+    "Du denkst zu viel."
    ],
-   "explanation": "Para onde você está indo?",
+   "explanation": "Você pensa demais.",
    "lang": "de",
    "example": {
-    "text": "Wohin gehst du?",
-    "translation": "Para onde você está indo?"
+    "text": "Du denkst zu viel.",
+    "translation": "Você pensa demais."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Die Suppe",
+   "sentences": [
+    {
+     "text": "Ana möchte eine Suppe.",
+     "translation": "Ana quer uma sopa."
+    },
+    {
+     "text": "Die Suppe schmeckt gut, aber sie ist zu salzig.",
+     "translation": "A sopa está gostosa, mas está salgada demais."
+    },
+    {
+     "text": "Ana trinkt Wasser und isst Brot.",
+     "translation": "Ana bebe água e come pão."
+    },
+    {
+     "text": "Sie zahlt mit Karte.",
+     "translation": "Ela paga com cartão."
+    }
+   ]
+  },
+  {
+   "id": "de-w05-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual é o problema da sopa?",
+   "options": [
+    "Está fria",
+    "Está salgada",
+    "É cara"
+   ],
+   "answer": 1,
+   "explanation": "Está salgada.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Die Suppe schmeckt gut, aber sie ist zu salzig.",
+    "translation": "A sopa está gostosa, mas está salgada demais."
    }
   }
  ],
@@ -324,7 +373,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Wohin gehst du?\nIch spreche kein Wort Deutsch.\nSie scheint glücklich zu sein.",
+  "model": "Du denkst zu viel.\nEs ist niemals zu spät.\nDas ist ein guter Tag!",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -334,85 +383,98 @@
  "vocabulary": [
   {
    "id": "de-w05-a8-v1",
+   "term": "denkst",
+   "translation": "(você) pensa",
+   "example": "Du denkst zu viel.",
+   "exampleTranslation": "Você pensa demais."
+  },
+  {
+   "id": "de-w05-a8-v2",
+   "term": "niemals",
+   "translation": "nunca, jamais",
+   "example": "Es ist niemals zu spät.",
+   "exampleTranslation": "Nunca é tarde demais."
+  },
+  {
+   "id": "de-w05-a8-v3",
+   "term": "guter",
+   "translation": "bom",
+   "example": "Das ist ein guter Tag!",
+   "exampleTranslation": "Este é um belo dia!"
+  },
+  {
+   "id": "de-w05-a8-v4",
    "term": "gehst",
    "translation": "(você) vai",
    "example": "Wohin gehst du?",
    "exampleTranslation": "Para onde você está indo?"
   },
   {
-   "id": "de-w05-a8-v2",
+   "id": "de-w05-a8-v5",
+   "term": "Allen",
+   "translation": "todos (depois de mit, von)",
+   "example": "Allen einen guten Tag!",
+   "exampleTranslation": "Bom dia a todos!"
+  },
+  {
+   "id": "de-w05-a8-v6",
    "term": "Wort",
    "translation": "palavra",
    "example": "Ich spreche kein Wort Deutsch.",
    "exampleTranslation": "Eu não falo uma palavra de alemão."
   },
   {
-   "id": "de-w05-a8-v3",
+   "id": "de-w05-a8-v7",
    "term": "scheint",
    "translation": "parece",
    "example": "Sie scheint glücklich zu sein.",
    "exampleTranslation": "Ela parece estar feliz."
   },
   {
-   "id": "de-w05-a8-v4",
-   "term": "Plan",
-   "translation": "plano",
-   "example": "Wir brauchen einen Plan.",
-   "exampleTranslation": "Nós precisamos de um plano."
+   "id": "de-w05-a8-v8",
+   "term": "möglich",
+   "translation": "possível",
+   "example": "Alles ist möglich.",
+   "exampleTranslation": "Tudo é possível."
   },
   {
-   "id": "de-w05-a8-v5",
+   "id": "de-w05-a8-v9",
    "term": "Wochen",
    "translation": "semanas",
    "example": "Wir haben drei Wochen.",
    "exampleTranslation": "Temos três semanas."
   },
   {
-   "id": "de-w05-a8-v6",
-   "term": "gutes",
-   "translation": "bom",
-   "example": "Ich lese gerade ein sehr gutes Buch.",
-   "exampleTranslation": "Agora estou lendo um livro muito bom."
+   "id": "de-w05-a8-x1",
+   "term": "die",
+   "translation": "a, as, os",
+   "example": "Die Suppe schmeckt gut, aber sie ist zu salzig.",
+   "exampleTranslation": "A sopa está gostosa, mas está salgada demais."
   },
   {
-   "id": "de-w05-a8-v7",
-   "term": "Wahl",
-   "translation": "escolha",
-   "example": "Ich habe keine Wahl.",
-   "exampleTranslation": "Eu não tenho escolha."
+   "id": "de-w05-a8-x2",
+   "term": "eine",
+   "translation": "uma",
+   "example": "Ana möchte eine Suppe.",
+   "exampleTranslation": "Ana quer uma sopa."
   },
   {
-   "id": "de-w05-a8-v8",
-   "term": "Vertrauen",
-   "translation": "confiar",
-   "example": "Vertrauen Sie Tom noch nicht?",
-   "exampleTranslation": "O senhor ainda não confia em Tom?"
-  },
-  {
-   "id": "de-w05-a8-v9",
-   "term": "halte",
-   "translation": "(eu) seguro, paro",
-   "example": "Ich halte ein Buch.",
-   "exampleTranslation": "Estou segurando um livro."
-  },
-  {
-   "id": "de-w05-a8-v10",
-   "term": "hält",
-   "translation": "(ele) segura, para",
-   "example": "Er hält nie sein Wort.",
-   "exampleTranslation": "Ele nunca mantém sua palavra."
+   "id": "de-w05-a8-x3",
+   "term": "zahlt",
+   "translation": "(ele) paga",
+   "example": "Sie zahlt mit Karte.",
+   "exampleTranslation": "Ela paga com cartão."
   }
  ],
  "sources": [
+  "404228",
+  "1332630",
+  "1925676",
   "970",
+  "3842677",
   "3688449",
   "347939",
-  "1039198",
-  "8454289",
-  "13723209",
-  "1453992",
-  "6218367",
-  "726115",
-  "341239"
+  "1690635",
+  "8454289"
  ]
 }

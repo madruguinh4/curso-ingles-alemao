@@ -9,24 +9,16 @@
    "type": "words",
    "items": [
     {
-     "term": "complete",
-     "translation": "completo"
+     "term": "crosswalk",
+     "translation": "faixa de pedestres"
     },
     {
-     "term": "noon",
-     "translation": "meio-dia"
+     "term": "parking",
+     "translation": "estacionamento"
     },
     {
-     "term": "plate",
-     "translation": "prato"
-    },
-    {
-     "term": "author",
-     "translation": "autor"
-    },
-    {
-     "term": "attractive",
-     "translation": "atraente"
+     "term": "tire",
+     "translation": "pneu"
     }
    ]
   },
@@ -37,24 +29,16 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "complete",
-     "translation": "completo"
+     "term": "crosswalk",
+     "translation": "faixa de pedestres"
     },
     {
-     "term": "noon",
-     "translation": "meio-dia"
+     "term": "parking",
+     "translation": "estacionamento"
     },
     {
-     "term": "plate",
-     "translation": "prato"
-    },
-    {
-     "term": "author",
-     "translation": "autor"
-    },
-    {
-     "term": "attractive",
-     "translation": "atraente"
+     "term": "tire",
+     "translation": "pneu"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +47,20 @@
    "type": "words",
    "items": [
     {
-     "term": "lake",
-     "translation": "lago"
+     "term": "engine",
+     "translation": "motor"
     },
     {
-     "term": "final",
-     "translation": "final"
+     "term": "brake",
+     "translation": "freio"
     },
     {
-     "term": "easily",
-     "translation": "facilmente"
+     "term": "passenger",
+     "translation": "passageiro"
     },
     {
-     "term": "account",
-     "translation": "conta"
-    },
-    {
-     "term": "realize",
-     "translation": "perceber"
+     "term": "pilot",
+     "translation": "piloto"
     }
    ]
   },
@@ -91,232 +71,297 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "lake",
-     "translation": "lago"
+     "term": "engine",
+     "translation": "motor"
     },
     {
-     "term": "final",
-     "translation": "final"
+     "term": "brake",
+     "translation": "freio"
     },
     {
-     "term": "easily",
-     "translation": "facilmente"
+     "term": "passenger",
+     "translation": "passageiro"
     },
     {
-     "term": "account",
-     "translation": "conta"
+     "term": "pilot",
+     "translation": "piloto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "captain",
+     "translation": "capitão"
     },
     {
-     "term": "realize",
-     "translation": "perceber"
+     "term": "airline",
+     "translation": "companhia aérea"
+    },
+    {
+     "term": "advice",
+     "translation": "conselho"
+    },
+    {
+     "term": "off",
+     "translation": "fora, desligado"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "captain",
+     "translation": "capitão"
+    },
+    {
+     "term": "airline",
+     "translation": "companhia aérea"
+    },
+    {
+     "term": "advice",
+     "translation": "conselho"
+    },
+    {
+     "term": "off",
+     "translation": "fora, desligado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w13-a9-s1",
-   "explanation": "complete = completo",
+   "explanation": "crosswalk = faixa de pedestres",
    "example": {
-    "text": "Let's complete this picture quickly.",
-    "translation": "Vamos completar esta imagem rapidamente."
+    "text": "You should be more careful at a crosswalk.",
+    "translation": "Você deveria ter mais cuidado ao cruzar a faixa para pedestres."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Let's complete this picture quickly.",
+   "text": "You should be more careful at a crosswalk.",
    "rate": 0.95,
    "options": [
-    "Vamos completar esta imagem rapidamente.",
-    "Eu almoço ao meio dia.",
-    "Lava seu prato, por favor."
+    "Você deveria ter mais cuidado ao cruzar a faixa para pedestres.",
+    "Isto era um estacionamento.",
+    "Estou com um pneu furado."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Eu almoço ao meio dia.” se diz “I have lunch at noon.”.",
-    "“Lava seu prato, por favor.” se diz “Wash your plate, please.”."
+    "“Isto era um estacionamento.” se diz “This used to be a parking lot.”.",
+    "“Estou com um pneu furado.” se diz “I got a flat tire.”."
    ]
   },
   {
    "id": "en-w13-a9-s2",
-   "explanation": "noon = meio-dia",
+   "explanation": "parking = estacionamento",
    "example": {
-    "text": "I have lunch at noon.",
-    "translation": "Eu almoço ao meio dia."
+    "text": "This used to be a parking lot.",
+    "translation": "Isto era um estacionamento."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu almoço ao meio dia.”",
+   "prompt": "Monte: “Isto era um estacionamento.”",
    "tokens": [
-    "I",
-    "have",
-    "lunch",
-    "at",
-    "noon"
+    "This",
+    "used",
+    "to",
+    "be",
+    "a",
+    "parking",
+    "lot"
    ],
-   "answer": "I have lunch at noon"
+   "answer": "This used to be a parking lot"
   },
   {
    "id": "en-w13-a9-s3",
-   "explanation": "plate = prato",
+   "explanation": "tire = pneu",
    "example": {
-    "text": "Wash your plate, please.",
-    "translation": "Lava seu prato, por favor."
+    "text": "I got a flat tire.",
+    "translation": "Estou com um pneu furado."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Wash your ___, please. (Lava seu prato, por favor.)",
+   "prompt": "I got a flat ___. (Estou com um pneu furado.)",
    "answers": [
-    "plate"
+    "tire"
    ]
   },
   {
    "id": "en-w13-a9-s4",
-   "explanation": "author = autor",
+   "explanation": "engine = motor",
    "example": {
-    "text": "I want to be an author.",
-    "translation": "Eu quero ser escritor."
+    "text": "The engine works well.",
+    "translation": "O motor funciona bem."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I want to be an author.",
+   "text": "The engine works well.",
    "rate": 0.95,
    "options": [
-    "Eu quero ser escritor.",
-    "Você acha que ela é atraente?",
-    "Posso nadar nesse lago?"
+    "O motor funciona bem.",
+    "Os freios não estão funcionando bem.",
+    "Tom estava no banco do passageiro."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você acha que ela é atraente?” se diz “Do you think she's attractive?”.",
-    "“Posso nadar nesse lago?” se diz “May I swim in this lake?”."
+    "“Os freios não estão funcionando bem.” se diz “The brake isn't working well.”.",
+    "“Tom estava no banco do passageiro.” se diz “Tom was is in the passenger seat.”."
    ]
   },
   {
    "id": "en-w13-a9-s5",
-   "explanation": "attractive = atraente",
+   "explanation": "brake = freio",
    "example": {
-    "text": "Do you think she's attractive?",
-    "translation": "Você acha que ela é atraente?"
+    "text": "The brake isn't working well.",
+    "translation": "Os freios não estão funcionando bem."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você acha que ela é atraente?”",
+   "prompt": "Monte: “Os freios não estão funcionando bem.”",
    "tokens": [
-    "Do",
-    "you",
-    "think",
-    "she's",
-    "attractive"
+    "The",
+    "brake",
+    "isn't",
+    "working",
+    "well"
    ],
-   "answer": "Do you think she's attractive"
+   "answer": "The brake isn't working well"
   },
   {
    "id": "en-w13-a9-s6",
-   "explanation": "lake = lago",
+   "explanation": "passenger = passageiro",
    "example": {
-    "text": "May I swim in this lake?",
-    "translation": "Posso nadar nesse lago?"
+    "text": "Tom was is in the passenger seat.",
+    "translation": "Tom estava no banco do passageiro."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "May I swim in this ___? (Posso nadar nesse lago?)",
+   "prompt": "Tom was is in the ___ seat. (Tom estava no banco do passageiro.)",
    "answers": [
-    "lake"
+    "passenger"
    ]
   },
   {
    "id": "en-w13-a9-s7",
-   "explanation": "final = final",
+   "explanation": "pilot = piloto",
    "example": {
-    "text": "This is my final offer.",
-    "translation": "Esta é a minha oferta final."
+    "text": "The pilot won't arrive late.",
+    "translation": "O piloto não vai chegar atrasado."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is my final offer.",
+   "text": "The pilot won't arrive late.",
    "rate": 0.95,
    "options": [
-    "Consigo ler em espanhol facilmente.",
-    "Esta é a minha oferta final.",
-    "Eu gostaria de abrir uma conta."
+    "Quantos anos tem o capitão?",
+    "O piloto não vai chegar atrasado.",
+    "A companhia aérea perdeu a minha mala."
    ],
    "answer": 1,
    "why": [
-    "“Consigo ler em espanhol facilmente.” se diz “I can read Spanish easily.”.",
+    "“Quantos anos tem o capitão?” se diz “How old is the captain?”.",
     "",
-    "“Eu gostaria de abrir uma conta.” se diz “I'd like to open an account.”."
+    "“A companhia aérea perdeu a minha mala.” se diz “The airline lost my suitcase.”."
    ]
   },
   {
    "id": "en-w13-a9-s8",
-   "explanation": "easily = facilmente",
+   "explanation": "captain = capitão",
    "example": {
-    "text": "I can read Spanish easily.",
-    "translation": "Consigo ler em espanhol facilmente."
+    "text": "How old is the captain?",
+    "translation": "Quantos anos tem o capitão?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Consigo ler em espanhol facilmente.”",
+   "prompt": "Monte: “Quantos anos tem o capitão?”",
    "tokens": [
-    "I",
-    "can",
-    "read",
-    "Spanish",
-    "easily"
+    "How",
+    "old",
+    "is",
+    "the",
+    "captain"
    ],
-   "answer": "I can read Spanish easily"
+   "answer": "How old is the captain"
   },
   {
    "id": "en-w13-a9-s9",
-   "explanation": "account = conta",
+   "explanation": "airline = companhia aérea",
    "example": {
-    "text": "I'd like to open an account.",
-    "translation": "Eu gostaria de abrir uma conta."
+    "text": "The airline lost my suitcase.",
+    "translation": "A companhia aérea perdeu a minha mala."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I'd like to open an ___. (Eu gostaria de abrir uma conta.)",
+   "prompt": "The ___ lost my suitcase. (A companhia aérea perdeu a minha mala.)",
    "answers": [
-    "account"
-   ]
-  },
-  {
-   "id": "en-w13-a9-s10",
-   "explanation": "realize = perceber",
-   "example": {
-    "text": "You realize it's very different?",
-    "translation": "Dá para perceber que é muito diferente?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "You realize it's very different?",
-   "rate": 0.95,
-   "options": [
-    "Dá para perceber que é muito diferente?",
-    "Vamos completar esta imagem rapidamente.",
-    "Eu almoço ao meio dia."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Vamos completar esta imagem rapidamente.” se diz “Let's complete this picture quickly.”.",
-    "“Eu almoço ao meio dia.” se diz “I have lunch at noon.”."
+    "airline"
    ]
   },
   {
    "id": "en-w13-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Let's complete this picture quickly.",
+   "text": "You should be more careful at a crosswalk.",
    "answers": [
-    "Let's complete this picture quickly."
+    "You should be more careful at a crosswalk."
    ],
-   "explanation": "Vamos completar esta imagem rapidamente.",
+   "explanation": "Você deveria ter mais cuidado ao cruzar a faixa para pedestres.",
    "lang": "en",
    "example": {
-    "text": "Let's complete this picture quickly.",
-    "translation": "Vamos completar esta imagem rapidamente."
+    "text": "You should be more careful at a crosswalk.",
+    "translation": "Você deveria ter mais cuidado ao cruzar a faixa para pedestres."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Good advice",
+   "sentences": [
+    {
+     "text": "Leo can't sleep at night.",
+     "translation": "Leo não consegue dormir à noite."
+    },
+    {
+     "text": "His mother says he should drink less coffee.",
+     "translation": "A mãe diz que ele deveria beber menos café."
+    },
+    {
+     "text": "His doctor says he has to walk every day.",
+     "translation": "O médico diz que ele tem que caminhar todo dia."
+    },
+    {
+     "text": "Maybe he should just turn off his phone!",
+     "translation": "Talvez ele devesse só desligar o telefone!"
+    }
+   ]
+  },
+  {
+   "id": "en-w13-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que o médico recomenda?",
+   "options": [
+    "Beber menos café",
+    "Desligar o telefone",
+    "Caminhar todo dia"
+   ],
+   "answer": 2,
+   "explanation": "Caminhar todo dia.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "His doctor says he has to walk every day.",
+    "translation": "O médico diz que ele tem que caminhar todo dia."
    }
   }
  ],
@@ -325,7 +370,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Let's complete this picture quickly.\nI have lunch at noon.\nWash your plate, please.",
+  "model": "You should be more careful at a crosswalk.\nThis used to be a parking lot.\nI got a flat tire.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +380,84 @@
  "vocabulary": [
   {
    "id": "en-w13-a9-v1",
-   "term": "complete",
-   "translation": "completo",
-   "example": "Let's complete this picture quickly.",
-   "exampleTranslation": "Vamos completar esta imagem rapidamente."
+   "term": "crosswalk",
+   "translation": "faixa de pedestres",
+   "example": "You should be more careful at a crosswalk.",
+   "exampleTranslation": "Você deveria ter mais cuidado ao cruzar a faixa para pedestres."
   },
   {
    "id": "en-w13-a9-v2",
-   "term": "noon",
-   "translation": "meio-dia",
-   "example": "I have lunch at noon.",
-   "exampleTranslation": "Eu almoço ao meio dia."
+   "term": "parking",
+   "translation": "estacionamento",
+   "example": "This used to be a parking lot.",
+   "exampleTranslation": "Isto era um estacionamento."
   },
   {
    "id": "en-w13-a9-v3",
-   "term": "plate",
-   "translation": "prato",
-   "example": "Wash your plate, please.",
-   "exampleTranslation": "Lava seu prato, por favor."
+   "term": "tire",
+   "translation": "pneu",
+   "example": "I got a flat tire.",
+   "exampleTranslation": "Estou com um pneu furado."
   },
   {
    "id": "en-w13-a9-v4",
-   "term": "author",
-   "translation": "autor",
-   "example": "I want to be an author.",
-   "exampleTranslation": "Eu quero ser escritor."
+   "term": "engine",
+   "translation": "motor",
+   "example": "The engine works well.",
+   "exampleTranslation": "O motor funciona bem."
   },
   {
    "id": "en-w13-a9-v5",
-   "term": "attractive",
-   "translation": "atraente",
-   "example": "Do you think she's attractive?",
-   "exampleTranslation": "Você acha que ela é atraente?"
+   "term": "brake",
+   "translation": "freio",
+   "example": "The brake isn't working well.",
+   "exampleTranslation": "Os freios não estão funcionando bem."
   },
   {
    "id": "en-w13-a9-v6",
-   "term": "lake",
-   "translation": "lago",
-   "example": "May I swim in this lake?",
-   "exampleTranslation": "Posso nadar nesse lago?"
+   "term": "passenger",
+   "translation": "passageiro",
+   "example": "Tom was is in the passenger seat.",
+   "exampleTranslation": "Tom estava no banco do passageiro."
   },
   {
    "id": "en-w13-a9-v7",
-   "term": "final",
-   "translation": "final",
-   "example": "This is my final offer.",
-   "exampleTranslation": "Esta é a minha oferta final."
+   "term": "pilot",
+   "translation": "piloto",
+   "example": "The pilot won't arrive late.",
+   "exampleTranslation": "O piloto não vai chegar atrasado."
   },
   {
    "id": "en-w13-a9-v8",
-   "term": "easily",
-   "translation": "facilmente",
-   "example": "I can read Spanish easily.",
-   "exampleTranslation": "Consigo ler em espanhol facilmente."
+   "term": "captain",
+   "translation": "capitão",
+   "example": "How old is the captain?",
+   "exampleTranslation": "Quantos anos tem o capitão?"
   },
   {
    "id": "en-w13-a9-v9",
-   "term": "account",
-   "translation": "conta",
-   "example": "I'd like to open an account.",
-   "exampleTranslation": "Eu gostaria de abrir uma conta."
+   "term": "airline",
+   "translation": "companhia aérea",
+   "example": "The airline lost my suitcase.",
+   "exampleTranslation": "A companhia aérea perdeu a minha mala."
   },
   {
-   "id": "en-w13-a9-v10",
-   "term": "realize",
-   "translation": "perceber",
-   "example": "You realize it's very different?",
-   "exampleTranslation": "Dá para perceber que é muito diferente?"
+   "id": "en-w13-a9-x2",
+   "term": "off",
+   "translation": "fora, desligado",
+   "example": "Maybe he should just turn off his phone!",
+   "exampleTranslation": "Talvez ele devesse só desligar o telefone!"
   }
  ],
  "sources": [
-  "54095",
-  "258971",
-  "6694819",
-  "5193600",
-  "705027",
-  "3327642",
-  "2182816",
-  "256728",
-  "240564",
-  "1581883"
+  "69634",
+  "5189300",
+  "41127",
+  "2877175",
+  "34109",
+  "6260177",
+  "9505066",
+  "3825903",
+  "6262094"
  ]
 }

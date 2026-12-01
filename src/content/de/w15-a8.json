@@ -13,20 +13,16 @@
      "translation": "engraçado, estranho"
     },
     {
-     "term": "Unfall",
+     "term": "der Unfall",
      "translation": "acidente"
     },
     {
-     "term": "Weihnachten",
-     "translation": "Natal"
+     "term": "das Glas",
+     "translation": "copo"
     },
     {
-     "term": "Entscheiden",
-     "translation": "decidir"
-    },
-    {
-     "term": "leer",
-     "translation": "vazio"
+     "term": "Besonderes",
+     "translation": "especial"
     }
    ]
   },
@@ -41,20 +37,16 @@
      "translation": "engraçado, estranho"
     },
     {
-     "term": "Unfall",
+     "term": "der Unfall",
      "translation": "acidente"
     },
     {
-     "term": "Weihnachten",
-     "translation": "Natal"
+     "term": "das Glas",
+     "translation": "copo"
     },
     {
-     "term": "Entscheiden",
-     "translation": "decidir"
-    },
-    {
-     "term": "leer",
-     "translation": "vazio"
+     "term": "Besonderes",
+     "translation": "especial"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "Ehemann",
-     "translation": "marido"
+     "term": "Seiten",
+     "translation": "páginas"
     },
     {
      "term": "Geduld",
      "translation": "paciência"
     },
     {
-     "term": "Dienstag",
-     "translation": "terça-feira"
+     "term": "Europa",
+     "translation": "Europa"
     },
     {
-     "term": "Maus",
-     "translation": "rato"
-    },
-    {
-     "term": "häufig",
-     "translation": "frequente"
+     "term": "langsamer",
+     "translation": "mais devagar"
     }
    ]
   },
@@ -91,24 +79,66 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Ehemann",
-     "translation": "marido"
+     "term": "Seiten",
+     "translation": "páginas"
     },
     {
      "term": "Geduld",
      "translation": "paciência"
     },
     {
-     "term": "Dienstag",
-     "translation": "terça-feira"
+     "term": "Europa",
+     "translation": "Europa"
     },
     {
-     "term": "Maus",
-     "translation": "rato"
+     "term": "langsamer",
+     "translation": "mais devagar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "Ländern",
+     "translation": "países (depois de in)"
     },
     {
-     "term": "häufig",
-     "translation": "frequente"
+     "term": "gewohnt",
+     "translation": "morado"
+    },
+    {
+     "term": "erzählte",
+     "translation": "contou"
+    },
+    {
+     "term": "fühlte",
+     "translation": "(me) senti"
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "Ländern",
+     "translation": "países (depois de in)"
+    },
+    {
+     "term": "gewohnt",
+     "translation": "morado"
+    },
+    {
+     "term": "erzählte",
+     "translation": "contou"
+    },
+    {
+     "term": "fühlte",
+     "translation": "(me) senti"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -125,14 +155,14 @@
    "text": "Alle sagen, dass ich komisch bin.",
    "rate": 1.05,
    "options": [
-    "Dirija devagar, ou pode acontecer um acidente.",
-    "Já é Natal novamente?",
+    "O acidente foi muito grave.",
+    "O copo está cheio.",
     "Todo mundo diz que sou estranho."
    ],
    "answer": 2,
    "why": [
-    "“Dirija devagar, ou pode acontecer um acidente.” se diz “Fahre langsam, oder es kann ein Unfall passieren.”.",
-    "“Já é Natal novamente?” se diz “Haben wir schon wieder Weihnachten?”.",
+    "“O acidente foi muito grave.” se diz “Der Unfall war sehr schwer.”.",
+    "“O copo está cheio.” se diz “Das Glas ist voll.”.",
     ""
    ]
   },
@@ -140,172 +170,134 @@
    "id": "de-w15-a8-s2",
    "explanation": "Unfall = acidente",
    "example": {
-    "text": "Fahre langsam, oder es kann ein Unfall passieren.",
-    "translation": "Dirija devagar, ou pode acontecer um acidente."
+    "text": "Der Unfall war sehr schwer.",
+    "translation": "O acidente foi muito grave."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Dirija devagar, ou pode acontecer um acidente.”",
+   "prompt": "Monte: “O acidente foi muito grave.”",
    "tokens": [
-    "Fahre",
-    "langsam",
-    "oder",
-    "es",
-    "kann",
-    "ein",
+    "Der",
     "Unfall",
-    "passieren"
+    "war",
+    "sehr",
+    "schwer"
    ],
-   "answer": "Fahre langsam oder es kann ein Unfall passieren"
+   "answer": "Der Unfall war sehr schwer"
   },
   {
    "id": "de-w15-a8-s3",
-   "explanation": "Weihnachten = Natal",
+   "explanation": "Glas = copo",
    "example": {
-    "text": "Haben wir schon wieder Weihnachten?",
-    "translation": "Já é Natal novamente?"
+    "text": "Das Glas ist voll.",
+    "translation": "O copo está cheio."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Haben wir schon wieder ___? (Já é Natal novamente?)",
+   "prompt": "Das ___ ist voll. (O copo está cheio.)",
    "answers": [
-    "Weihnachten"
+    "Glas"
    ]
   },
   {
    "id": "de-w15-a8-s4",
-   "explanation": "Entscheiden = decidir",
+   "explanation": "Besonderes = especial",
    "example": {
-    "text": "Entscheiden Sie sich schon!",
-    "translation": "Decida-se!"
+    "text": "Das ist etwas Besonderes.",
+    "translation": "Aquilo é algo especial."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Entscheiden Sie sich schon!",
+   "text": "Das ist etwas Besonderes.",
    "rate": 1.05,
    "options": [
-    "Quase todos os ônibus estão vazios.",
-    "Será um bom marido.",
-    "Decida-se!"
+    "Esse livro tinha muitas páginas.",
+    "Já não tenho paciência.",
+    "Aquilo é algo especial."
    ],
    "answer": 2,
    "why": [
-    "“Quase todos os ônibus estão vazios.” se diz “Fast alle Busse sind leer.”.",
-    "“Será um bom marido.” se diz “Er wird ein guter Ehemann sein.”.",
+    "“Esse livro tinha muitas páginas.” se diz “Das Buch hatte viele Seiten.”.",
+    "“Já não tenho paciência.” se diz “Ich habe schon keine Geduld mehr.”.",
     ""
    ]
   },
   {
    "id": "de-w15-a8-s5",
-   "explanation": "leer = vazio",
+   "explanation": "Seiten = páginas",
    "example": {
-    "text": "Fast alle Busse sind leer.",
-    "translation": "Quase todos os ônibus estão vazios."
+    "text": "Das Buch hatte viele Seiten.",
+    "translation": "Esse livro tinha muitas páginas."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Quase todos os ônibus estão vazios.”",
+   "prompt": "Monte: “Esse livro tinha muitas páginas.”",
    "tokens": [
-    "Fast",
-    "alle",
-    "Busse",
-    "sind",
-    "leer"
+    "Das",
+    "Buch",
+    "hatte",
+    "viele",
+    "Seiten"
    ],
-   "answer": "Fast alle Busse sind leer"
+   "answer": "Das Buch hatte viele Seiten"
   },
   {
    "id": "de-w15-a8-s6",
-   "explanation": "Ehemann = marido",
-   "example": {
-    "text": "Er wird ein guter Ehemann sein.",
-    "translation": "Será um bom marido."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Er wird ein guter ___ sein. (Será um bom marido.)",
-   "answers": [
-    "Ehemann"
-   ]
-  },
-  {
-   "id": "de-w15-a8-s7",
    "explanation": "Geduld = paciência",
    "example": {
     "text": "Ich habe schon keine Geduld mehr.",
     "translation": "Já não tenho paciência."
    },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich habe schon keine ___ mehr. (Já não tenho paciência.)",
+   "answers": [
+    "Geduld"
+   ]
+  },
+  {
+   "id": "de-w15-a8-s7",
+   "explanation": "Europa = Europa",
+   "example": {
+    "text": "In Europa ist es schon Weihnachten.",
+    "translation": "Já é Natal na Europa."
+   },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich habe schon keine Geduld mehr.",
+   "text": "In Europa ist es schon Weihnachten.",
    "rate": 1.05,
    "options": [
-    "Já não tenho paciência.",
-    "Você está livre na terça?",
-    "Ele viu um rato."
+    "Já é Natal na Europa.",
+    "O senhor pode repetir um pouco mais devagar?",
+    "Todo mundo diz que sou estranho."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você está livre na terça?” se diz “Hast du am Dienstag frei?”.",
-    "“Ele viu um rato.” se diz “Er sah eine Maus.”."
+    "“O senhor pode repetir um pouco mais devagar?” se diz “Könnten Sie das bitte etwas langsamer wiederholen?”.",
+    "“Todo mundo diz que sou estranho.” se diz “Alle sagen, dass ich komisch bin.”."
    ]
   },
   {
    "id": "de-w15-a8-s8",
-   "explanation": "Dienstag = terça-feira",
+   "explanation": "langsamer = mais devagar",
    "example": {
-    "text": "Hast du am Dienstag frei?",
-    "translation": "Você está livre na terça?"
+    "text": "Könnten Sie das bitte etwas langsamer wiederholen?",
+    "translation": "O senhor pode repetir um pouco mais devagar?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você está livre na terça?”",
+   "prompt": "Monte: “O senhor pode repetir um pouco mais devagar?”",
    "tokens": [
-    "Hast",
-    "du",
-    "am",
-    "Dienstag",
-    "frei"
+    "Könnten",
+    "Sie",
+    "das",
+    "bitte",
+    "etwas",
+    "langsamer",
+    "wiederholen"
    ],
-   "answer": "Hast du am Dienstag frei"
-  },
-  {
-   "id": "de-w15-a8-s9",
-   "explanation": "Maus = rato",
-   "example": {
-    "text": "Er sah eine Maus.",
-    "translation": "Ele viu um rato."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Er sah eine ___. (Ele viu um rato.)",
-   "answers": [
-    "Maus"
-   ]
-  },
-  {
-   "id": "de-w15-a8-s10",
-   "explanation": "häufig = frequente",
-   "example": {
-    "text": "So etwas kommt häufig vor.",
-    "translation": "Algo assim acontece com frequência."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "So etwas kommt häufig vor.",
-   "rate": 1.05,
-   "options": [
-    "Todo mundo diz que sou estranho.",
-    "Dirija devagar, ou pode acontecer um acidente.",
-    "Algo assim acontece com frequência."
-   ],
-   "answer": 2,
-   "why": [
-    "“Todo mundo diz que sou estranho.” se diz “Alle sagen, dass ich komisch bin.”.",
-    "“Dirija devagar, ou pode acontecer um acidente.” se diz “Fahre langsam, oder es kann ein Unfall passieren.”.",
-    ""
-   ]
+   "answer": "Könnten Sie das bitte etwas langsamer wiederholen"
   },
   {
    "id": "de-w15-a8-d",
@@ -321,6 +313,50 @@
     "text": "Alle sagen, dass ich komisch bin.",
     "translation": "Todo mundo diz que sou estranho."
    }
+  },
+  {
+   "type": "reading",
+   "title": "Der alte Mann",
+   "sentences": [
+    {
+     "text": "Als ich gestern durch den Park ging, sah ich einen alten Mann.",
+     "translation": "Quando eu andava pelo parque ontem, vi um senhor."
+    },
+    {
+     "text": "Er hatte in vielen Ländern gewohnt und sprach fünf Sprachen.",
+     "translation": "Ele tinha morado em muitos países e falava cinco línguas."
+    },
+    {
+     "text": "Er erzählte, dass er jetzt Spanisch lernt.",
+     "translation": "Ele contou que agora está aprendendo espanhol."
+    },
+    {
+     "text": "Plötzlich fühlte ich mich sehr jung.",
+     "translation": "De repente me senti muito jovem."
+    }
+   ]
+  },
+  {
+   "id": "de-w15-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que o senhor está aprendendo?",
+   "options": [
+    "Espanhol",
+    "Alemão",
+    "A andar"
+   ],
+   "answer": 0,
+   "explanation": "Espanhol.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Er erzählte, dass er jetzt Spanisch lernt.",
+    "translation": "Ele contou que agora está aprendendo espanhol."
+   }
   }
  ],
  "production": {
@@ -328,7 +364,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Alle sagen, dass ich komisch bin.\nFahre langsam, oder es kann ein Unfall passieren.\nHaben wir schon wieder Weihnachten?",
+  "model": "Alle sagen, dass ich komisch bin.\nDer Unfall war sehr schwer.\nDas Glas ist voll.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -345,78 +381,88 @@
   },
   {
    "id": "de-w15-a8-v2",
-   "term": "Unfall",
+   "term": "der Unfall",
    "translation": "acidente",
-   "example": "Fahre langsam, oder es kann ein Unfall passieren.",
-   "exampleTranslation": "Dirija devagar, ou pode acontecer um acidente."
+   "example": "Der Unfall war sehr schwer.",
+   "exampleTranslation": "O acidente foi muito grave."
   },
   {
    "id": "de-w15-a8-v3",
-   "term": "Weihnachten",
-   "translation": "Natal",
-   "example": "Haben wir schon wieder Weihnachten?",
-   "exampleTranslation": "Já é Natal novamente?"
+   "term": "das Glas",
+   "translation": "copo",
+   "example": "Das Glas ist voll.",
+   "exampleTranslation": "O copo está cheio."
   },
   {
    "id": "de-w15-a8-v4",
-   "term": "Entscheiden",
-   "translation": "decidir",
-   "example": "Entscheiden Sie sich schon!",
-   "exampleTranslation": "Decida-se!"
+   "term": "Besonderes",
+   "translation": "especial",
+   "example": "Das ist etwas Besonderes.",
+   "exampleTranslation": "Aquilo é algo especial."
   },
   {
    "id": "de-w15-a8-v5",
-   "term": "leer",
-   "translation": "vazio",
-   "example": "Fast alle Busse sind leer.",
-   "exampleTranslation": "Quase todos os ônibus estão vazios."
+   "term": "Seiten",
+   "translation": "páginas",
+   "example": "Das Buch hatte viele Seiten.",
+   "exampleTranslation": "Esse livro tinha muitas páginas."
   },
   {
    "id": "de-w15-a8-v6",
-   "term": "Ehemann",
-   "translation": "marido",
-   "example": "Er wird ein guter Ehemann sein.",
-   "exampleTranslation": "Será um bom marido."
-  },
-  {
-   "id": "de-w15-a8-v7",
    "term": "Geduld",
    "translation": "paciência",
    "example": "Ich habe schon keine Geduld mehr.",
    "exampleTranslation": "Já não tenho paciência."
   },
   {
+   "id": "de-w15-a8-v7",
+   "term": "Europa",
+   "translation": "Europa",
+   "example": "In Europa ist es schon Weihnachten.",
+   "exampleTranslation": "Já é Natal na Europa."
+  },
+  {
    "id": "de-w15-a8-v8",
-   "term": "Dienstag",
-   "translation": "terça-feira",
-   "example": "Hast du am Dienstag frei?",
-   "exampleTranslation": "Você está livre na terça?"
+   "term": "langsamer",
+   "translation": "mais devagar",
+   "example": "Könnten Sie das bitte etwas langsamer wiederholen?",
+   "exampleTranslation": "O senhor pode repetir um pouco mais devagar?"
   },
   {
-   "id": "de-w15-a8-v9",
-   "term": "Maus",
-   "translation": "rato",
-   "example": "Er sah eine Maus.",
-   "exampleTranslation": "Ele viu um rato."
+   "id": "de-w15-a8-x1",
+   "term": "Ländern",
+   "translation": "países (depois de in)",
+   "example": "Er hatte in vielen Ländern gewohnt und sprach fünf Sprachen.",
+   "exampleTranslation": "Ele tinha morado em muitos países e falava cinco línguas."
   },
   {
-   "id": "de-w15-a8-v10",
-   "term": "häufig",
-   "translation": "frequente",
-   "example": "So etwas kommt häufig vor.",
-   "exampleTranslation": "Algo assim acontece com frequência."
+   "id": "de-w15-a8-x2",
+   "term": "gewohnt",
+   "translation": "morado",
+   "example": "Er hatte in vielen Ländern gewohnt und sprach fünf Sprachen.",
+   "exampleTranslation": "Ele tinha morado em muitos países e falava cinco línguas."
+  },
+  {
+   "id": "de-w15-a8-x3",
+   "term": "erzählte",
+   "translation": "contou",
+   "example": "Er erzählte, dass er jetzt Spanisch lernt.",
+   "exampleTranslation": "Ele contou que agora está aprendendo espanhol."
+  },
+  {
+   "id": "de-w15-a8-x4",
+   "term": "fühlte",
+   "translation": "(me) senti",
+   "example": "Plötzlich fühlte ich mich sehr jung.",
+   "exampleTranslation": "De repente me senti muito jovem."
   }
  ],
  "sources": [
   "6042367",
-  "1428391",
-  "7121525",
-  "6311760",
-  "11406138",
-  "464144",
+  "2982919",
+  "362731",
   "13666577",
-  "399776",
-  "6741666",
-  "2354858"
+  "1358583",
+  "14071514"
  ]
 }

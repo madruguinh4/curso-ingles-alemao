@@ -1,0 +1,369 @@
+{
+ "id": "de-w08-a13",
+ "weekId": "de-w08",
+ "language": "de",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "windig",
+     "translation": "com vento"
+    },
+    {
+     "term": "bewölkt",
+     "translation": "nublado"
+    },
+    {
+     "term": "der Affe",
+     "translation": "macaco"
+    },
+    {
+     "term": "der Löwe",
+     "translation": "leão"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "windig",
+     "translation": "com vento"
+    },
+    {
+     "term": "bewölkt",
+     "translation": "nublado"
+    },
+    {
+     "term": "der Affe",
+     "translation": "macaco"
+    },
+    {
+     "term": "der Löwe",
+     "translation": "leão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "der Elefant",
+     "translation": "elefante"
+    },
+    {
+     "term": "der Mittwoch",
+     "translation": "quarta-feira"
+    },
+    {
+     "term": "der Januar",
+     "translation": "janeiro"
+    },
+    {
+     "term": "der Mai",
+     "translation": "maio"
+    },
+    {
+     "term": "der August",
+     "translation": "agosto"
+    }
+   ]
+  },
+  {
+   "id": "de-w08-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "der Elefant",
+     "translation": "elefante"
+    },
+    {
+     "term": "der Mittwoch",
+     "translation": "quarta-feira"
+    },
+    {
+     "term": "der Januar",
+     "translation": "janeiro"
+    },
+    {
+     "term": "der Mai",
+     "translation": "maio"
+    },
+    {
+     "term": "der August",
+     "translation": "agosto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w08-a13-s1",
+   "explanation": "windig = com vento",
+   "example": {
+    "text": "Am Meer ist es oft windig.",
+    "translation": "No mar venta muito."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Am Meer ist es oft windig.",
+   "rate": 0.8,
+   "options": [
+    "Hoje está nublado.",
+    "No mar venta muito.",
+    "O macaco come uma banana."
+   ],
+   "answer": 1,
+   "why": [
+    "“Hoje está nublado.” se diz “Heute ist es bewölkt.”.",
+    "",
+    "“O macaco come uma banana.” se diz “Der Affe isst eine Banane.”."
+   ]
+  },
+  {
+   "id": "de-w08-a13-s2",
+   "explanation": "bewölkt = nublado",
+   "example": {
+    "text": "Heute ist es bewölkt.",
+    "translation": "Hoje está nublado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Hoje está nublado.”",
+   "tokens": [
+    "Heute",
+    "ist",
+    "es",
+    "bewölkt"
+   ],
+   "answer": "Heute ist es bewölkt"
+  },
+  {
+   "id": "de-w08-a13-s3",
+   "explanation": "Affe = macaco",
+   "example": {
+    "text": "Der Affe isst eine Banane.",
+    "translation": "O macaco come uma banana."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ isst eine Banane. (O macaco come uma banana.)",
+   "answers": [
+    "Affe"
+   ]
+  },
+  {
+   "id": "de-w08-a13-s4",
+   "explanation": "Löwe = leão",
+   "example": {
+    "text": "Der Löwe schläft viel.",
+    "translation": "O leão dorme muito."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Löwe schläft viel.",
+   "rate": 0.8,
+   "options": [
+    "O elefante é muito grande.",
+    "O leão dorme muito.",
+    "Na quarta tenho tempo."
+   ],
+   "answer": 1,
+   "why": [
+    "“O elefante é muito grande.” se diz “Der Elefant ist sehr groß.”.",
+    "",
+    "“Na quarta tenho tempo.” se diz “Am Mittwoch habe ich Zeit.”."
+   ]
+  },
+  {
+   "id": "de-w08-a13-s5",
+   "explanation": "Elefant = elefante",
+   "example": {
+    "text": "Der Elefant ist sehr groß.",
+    "translation": "O elefante é muito grande."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O elefante é muito grande.”",
+   "tokens": [
+    "Der",
+    "Elefant",
+    "ist",
+    "sehr",
+    "groß"
+   ],
+   "answer": "Der Elefant ist sehr groß"
+  },
+  {
+   "id": "de-w08-a13-s6",
+   "explanation": "Mittwoch = quarta-feira",
+   "example": {
+    "text": "Am Mittwoch habe ich Zeit.",
+    "translation": "Na quarta tenho tempo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Am ___ habe ich Zeit. (Na quarta tenho tempo.)",
+   "answers": [
+    "Mittwoch"
+   ]
+  },
+  {
+   "id": "de-w08-a13-s7",
+   "explanation": "Januar = janeiro",
+   "example": {
+    "text": "Im Januar ist es sehr kalt.",
+    "translation": "Em janeiro faz muito frio."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Im Januar ist es sehr kalt.",
+   "rate": 0.8,
+   "options": [
+    "Em maio é bonito.",
+    "Em janeiro faz muito frio.",
+    "Em agosto faz calor."
+   ],
+   "answer": 1,
+   "why": [
+    "“Em maio é bonito.” se diz “Im Mai ist es schön.”.",
+    "",
+    "“Em agosto faz calor.” se diz “Im August ist es heiß.”."
+   ]
+  },
+  {
+   "id": "de-w08-a13-s8",
+   "explanation": "Mai = maio",
+   "example": {
+    "text": "Im Mai ist es schön.",
+    "translation": "Em maio é bonito."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Em maio é bonito.”",
+   "tokens": [
+    "Im",
+    "Mai",
+    "ist",
+    "es",
+    "schön"
+   ],
+   "answer": "Im Mai ist es schön"
+  },
+  {
+   "id": "de-w08-a13-s9",
+   "explanation": "August = agosto",
+   "example": {
+    "text": "Im August ist es heiß.",
+    "translation": "Em agosto faz calor."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Im ___ ist es heiß. (Em agosto faz calor.)",
+   "answers": [
+    "August"
+   ]
+  },
+  {
+   "id": "de-w08-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Am Meer ist es oft windig.",
+   "answers": [
+    "Am Meer ist es oft windig."
+   ],
+   "explanation": "No mar venta muito.",
+   "lang": "de",
+   "example": {
+    "text": "Am Meer ist es oft windig.",
+    "translation": "No mar venta muito."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w08-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Am Meer ist es oft windig.\nHeute ist es bewölkt.\nDer Affe isst eine Banane.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w08-a13-v1",
+   "term": "windig",
+   "translation": "com vento",
+   "example": "Am Meer ist es oft windig.",
+   "exampleTranslation": "No mar venta muito."
+  },
+  {
+   "id": "de-w08-a13-v2",
+   "term": "bewölkt",
+   "translation": "nublado",
+   "example": "Heute ist es bewölkt.",
+   "exampleTranslation": "Hoje está nublado."
+  },
+  {
+   "id": "de-w08-a13-v3",
+   "term": "der Affe",
+   "translation": "macaco",
+   "example": "Der Affe isst eine Banane.",
+   "exampleTranslation": "O macaco come uma banana."
+  },
+  {
+   "id": "de-w08-a13-v4",
+   "term": "der Löwe",
+   "translation": "leão",
+   "example": "Der Löwe schläft viel.",
+   "exampleTranslation": "O leão dorme muito."
+  },
+  {
+   "id": "de-w08-a13-v5",
+   "term": "der Elefant",
+   "translation": "elefante",
+   "example": "Der Elefant ist sehr groß.",
+   "exampleTranslation": "O elefante é muito grande."
+  },
+  {
+   "id": "de-w08-a13-v6",
+   "term": "der Mittwoch",
+   "translation": "quarta-feira",
+   "example": "Am Mittwoch habe ich Zeit.",
+   "exampleTranslation": "Na quarta tenho tempo."
+  },
+  {
+   "id": "de-w08-a13-v7",
+   "term": "der Januar",
+   "translation": "janeiro",
+   "example": "Im Januar ist es sehr kalt.",
+   "exampleTranslation": "Em janeiro faz muito frio."
+  },
+  {
+   "id": "de-w08-a13-v8",
+   "term": "der Mai",
+   "translation": "maio",
+   "example": "Im Mai ist es schön.",
+   "exampleTranslation": "Em maio é bonito."
+  },
+  {
+   "id": "de-w08-a13-v9",
+   "term": "der August",
+   "translation": "agosto",
+   "example": "Im August ist es heiß.",
+   "exampleTranslation": "Em agosto faz calor."
+  }
+ ],
+ "sources": []
+}

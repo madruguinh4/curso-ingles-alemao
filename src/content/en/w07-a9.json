@@ -2,31 +2,31 @@
  "id": "en-w07-a9",
  "weekId": "en-w07",
  "language": "en",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "pool",
-     "translation": "piscina"
+     "term": "fear",
+     "translation": "medo"
     },
     {
-     "term": "classmate",
-     "translation": "colega de classe"
+     "term": "menu",
+     "translation": "cardápio"
     },
     {
-     "term": "writer",
-     "translation": "escritor"
+     "term": "boss",
+     "translation": "chefe"
     },
     {
-     "term": "girlfriend",
-     "translation": "namorada"
+     "term": "seriously",
+     "translation": "a sério"
     },
     {
-     "term": "boyfriend",
-     "translation": "namorado"
+     "term": "indeed",
+     "translation": "de fato"
     }
    ]
   },
@@ -37,24 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "pool",
-     "translation": "piscina"
+     "term": "fear",
+     "translation": "medo"
     },
     {
-     "term": "classmate",
-     "translation": "colega de classe"
+     "term": "menu",
+     "translation": "cardápio"
     },
     {
-     "term": "writer",
-     "translation": "escritor"
+     "term": "boss",
+     "translation": "chefe"
     },
     {
-     "term": "girlfriend",
-     "translation": "namorada"
+     "term": "seriously",
+     "translation": "a sério"
     },
     {
-     "term": "boyfriend",
-     "translation": "namorado"
+     "term": "indeed",
+     "translation": "de fato"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "borrow",
-     "translation": "pegar emprestado"
+     "term": "scene",
+     "translation": "cena"
     },
     {
-     "term": "excellent",
-     "translation": "excelente"
+     "term": "public",
+     "translation": "público"
     },
     {
-     "term": "Autumn",
-     "translation": "outono"
+     "term": "bench",
+     "translation": "banco (de praça)"
     },
     {
-     "term": "clever",
-     "translation": "inteligente"
+     "term": "return",
+     "translation": "voltar"
     },
     {
-     "term": "history",
-     "translation": "história (matéria)"
+     "term": "idea",
+     "translation": "ideia"
     }
    ]
   },
@@ -91,230 +91,254 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "borrow",
-     "translation": "pegar emprestado"
+     "term": "scene",
+     "translation": "cena"
     },
     {
-     "term": "excellent",
-     "translation": "excelente"
+     "term": "public",
+     "translation": "público"
     },
     {
-     "term": "Autumn",
-     "translation": "outono"
+     "term": "bench",
+     "translation": "banco (de praça)"
     },
     {
-     "term": "clever",
-     "translation": "inteligente"
+     "term": "return",
+     "translation": "voltar"
     },
     {
-     "term": "history",
-     "translation": "história (matéria)"
+     "term": "idea",
+     "translation": "ideia"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w07-a9-s1",
-   "explanation": "pool = piscina",
+   "explanation": "fear = medo",
    "example": {
-    "text": "We don't have a pool.",
-    "translation": "Nós não temos piscina."
+    "text": "You have nothing to fear.",
+    "translation": "Você não tem nada a temer."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "We don't have a pool.",
+   "text": "You have nothing to fear.",
    "rate": 0.8,
    "options": [
-    "Nós não temos piscina.",
-    "Ela é minha colega de classe.",
-    "Eu não sou um bom escritor."
+    "Você não tem nada a temer.",
+    "Aqui está o seu cardápio.",
+    "Você gosta do diretor?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Ela é minha colega de classe.” se diz “She is my classmate.”.",
-    "“Eu não sou um bom escritor.” se diz “I'm not much of a writer.”."
+    "“Aqui está o seu cardápio.” se diz “Here is your menu.”.",
+    "“Você gosta do diretor?” se diz “Do you like your boss?”."
    ]
   },
   {
    "id": "en-w07-a9-s2",
-   "explanation": "classmate = colega de classe",
+   "explanation": "menu = cardápio",
    "example": {
-    "text": "She is my classmate.",
-    "translation": "Ela é minha colega de classe."
+    "text": "Here is your menu.",
+    "translation": "Aqui está o seu cardápio."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Ela é minha colega de classe.”",
+   "prompt": "Monte: “Aqui está o seu cardápio.”",
    "tokens": [
-    "She",
+    "Here",
     "is",
-    "my",
-    "classmate"
+    "your",
+    "menu"
    ],
-   "answer": "She is my classmate"
+   "answer": "Here is your menu"
   },
   {
    "id": "en-w07-a9-s3",
-   "explanation": "writer = escritor",
+   "explanation": "boss = chefe",
    "example": {
-    "text": "I'm not much of a writer.",
-    "translation": "Eu não sou um bom escritor."
+    "text": "Do you like your boss?",
+    "translation": "Você gosta do diretor?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I'm not much of a ___. (Eu não sou um bom escritor.)",
+   "prompt": "Do you like your ___? (Você gosta do diretor?)",
    "answers": [
-    "writer"
+    "boss"
    ]
   },
   {
    "id": "en-w07-a9-s4",
-   "explanation": "girlfriend = namorada",
+   "explanation": "seriously = a sério",
    "example": {
-    "text": "Do you have a girlfriend?",
-    "translation": "Você tem namorada?"
+    "text": "I take my health seriously.",
+    "translation": "Eu levo minha saúde a sério."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Do you have a girlfriend?",
+   "text": "I take my health seriously.",
    "rate": 0.8,
    "options": [
-    "Você tem namorado?",
-    "Você tem namorada?",
-    "Posso pegar a sua caneta emprestada?"
+    "Muito obrigado mesmo.",
+    "Eu levo minha saúde a sério.",
+    "Ele ficou muito empolgado com a cena."
    ],
    "answer": 1,
    "why": [
-    "“Você tem namorado?” se diz “Do you have a boyfriend?”.",
+    "“Muito obrigado mesmo.” se diz “Thank you very much indeed.”.",
     "",
-    "“Posso pegar a sua caneta emprestada?” se diz “Can I borrow your pen?”."
+    "“Ele ficou muito empolgado com a cena.” se diz “He was very excited by the scene.”."
    ]
   },
   {
    "id": "en-w07-a9-s5",
-   "explanation": "boyfriend = namorado",
+   "explanation": "indeed = de fato",
    "example": {
-    "text": "Do you have a boyfriend?",
-    "translation": "Você tem namorado?"
+    "text": "Thank you very much indeed.",
+    "translation": "Muito obrigado mesmo."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você tem namorado?”",
+   "prompt": "Monte: “Muito obrigado mesmo.”",
    "tokens": [
-    "Do",
+    "Thank",
     "you",
-    "have",
-    "a",
-    "boyfriend"
+    "very",
+    "much",
+    "indeed"
    ],
-   "answer": "Do you have a boyfriend"
+   "answer": "Thank you very much indeed"
   },
   {
    "id": "en-w07-a9-s6",
-   "explanation": "borrow = pegar emprestado",
+   "explanation": "scene = cena",
    "example": {
-    "text": "Can I borrow your pen?",
-    "translation": "Posso pegar a sua caneta emprestada?"
+    "text": "He was very excited by the scene.",
+    "translation": "Ele ficou muito empolgado com a cena."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Can I ___ your pen? (Posso pegar a sua caneta emprestada?)",
+   "prompt": "He was very excited by the ___. (Ele ficou muito empolgado com a cena.)",
    "answers": [
-    "borrow"
+    "scene"
    ]
   },
   {
    "id": "en-w07-a9-s7",
-   "explanation": "excellent = excelente",
+   "explanation": "public = público",
    "example": {
-    "text": "She is an excellent student.",
-    "translation": "Ela é uma excelente estudante."
+    "text": "He has surprised the public.",
+    "translation": "Ele surpreendeu o público."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "She is an excellent student.",
+   "text": "He has surprised the public.",
    "rate": 0.8,
    "options": [
-    "O outono está quase chegando.",
-    "Ela é uma excelente estudante.",
-    "Eu sei que você é inteligente."
+    "Os livros estão no banco.",
+    "Ele surpreendeu o público.",
+    "Gostaria de devolver isto."
    ],
    "answer": 1,
    "why": [
-    "“O outono está quase chegando.” se diz “Autumn is almost here.”.",
+    "“Os livros estão no banco.” se diz “The books are on the bench.”.",
     "",
-    "“Eu sei que você é inteligente.” se diz “I know you are clever.”."
+    "“Gostaria de devolver isto.” se diz “I'd like to return this.”."
    ]
   },
   {
    "id": "en-w07-a9-s8",
-   "explanation": "Autumn = outono",
+   "explanation": "bench = banco (de praça)",
    "example": {
-    "text": "Autumn is almost here.",
-    "translation": "O outono está quase chegando."
+    "text": "The books are on the bench.",
+    "translation": "Os livros estão no banco."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O outono está quase chegando.”",
+   "prompt": "Monte: “Os livros estão no banco.”",
    "tokens": [
-    "Autumn",
-    "is",
-    "almost",
-    "here"
+    "The",
+    "books",
+    "are",
+    "on",
+    "the",
+    "bench"
    ],
-   "answer": "Autumn is almost here"
+   "answer": "The books are on the bench"
   },
   {
    "id": "en-w07-a9-s9",
-   "explanation": "clever = inteligente",
+   "explanation": "return = voltar",
    "example": {
-    "text": "I know you are clever.",
-    "translation": "Eu sei que você é inteligente."
+    "text": "I'd like to return this.",
+    "translation": "Gostaria de devolver isto."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I know you are ___. (Eu sei que você é inteligente.)",
+   "prompt": "I'd like to ___ this. (Gostaria de devolver isto.)",
    "answers": [
-    "clever"
-   ]
-  },
-  {
-   "id": "en-w07-a9-s10",
-   "explanation": "history = história (matéria)",
-   "example": {
-    "text": "I don't need a history lesson.",
-    "translation": "Não preciso de uma lição de História."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I don't need a history lesson.",
-   "rate": 0.8,
-   "options": [
-    "Não preciso de uma lição de História.",
-    "Nós não temos piscina.",
-    "Ela é minha colega de classe."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Nós não temos piscina.” se diz “We don't have a pool.”.",
-    "“Ela é minha colega de classe.” se diz “She is my classmate.”."
+    "return"
    ]
   },
   {
    "id": "en-w07-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "We don't have a pool.",
+   "text": "You have nothing to fear.",
    "answers": [
-    "We don't have a pool."
+    "You have nothing to fear."
    ],
-   "explanation": "Nós não temos piscina.",
+   "explanation": "Você não tem nada a temer.",
    "lang": "en",
    "example": {
-    "text": "We don't have a pool.",
-    "translation": "Nós não temos piscina."
+    "text": "You have nothing to fear.",
+    "translation": "Você não tem nada a temer."
+   }
+  },
+  {
+   "id": "en-w07-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Are you free on Friday?",
+    "translation": "Você está livre na sexta?"
+   },
+   "options": [
+    {
+     "text": "Yes! Let's go to the cinema.",
+     "translation": "Sim! Vamos ao cinema.",
+     "ok": true,
+     "reply": {
+      "text": "Great idea!",
+      "translation": "Ótima ideia!"
+     }
+    },
+    {
+     "text": "Sorry, I'm busy on Friday.",
+     "translation": "Desculpe, estou ocupado na sexta.",
+     "ok": true,
+     "reply": {
+      "text": "Can you come on Sunday?",
+      "translation": "Você pode vir no domingo?"
+     }
+    },
+    {
+     "text": "How much is it?",
+     "translation": "Quanto custa?",
+     "ok": false,
+     "reply": {
+      "text": "What?",
+      "translation": "O quê?"
+     },
+     "why": "Ele está convidando você; How much pergunta o preço."
+    }
+   ],
+   "example": {
+    "text": "Yes! Let's go to the cinema.",
+    "translation": "Sim! Vamos ao cinema."
    }
   }
  ],
@@ -323,7 +347,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "We don't have a pool.\nShe is my classmate.\nI'm not much of a writer.",
+  "model": "You have nothing to fear.\nHere is your menu.\nDo you like your boss?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -333,85 +357,84 @@
  "vocabulary": [
   {
    "id": "en-w07-a9-v1",
-   "term": "pool",
-   "translation": "piscina",
-   "example": "We don't have a pool.",
-   "exampleTranslation": "Nós não temos piscina."
+   "term": "fear",
+   "translation": "medo",
+   "example": "You have nothing to fear.",
+   "exampleTranslation": "Você não tem nada a temer."
   },
   {
    "id": "en-w07-a9-v2",
-   "term": "classmate",
-   "translation": "colega de classe",
-   "example": "She is my classmate.",
-   "exampleTranslation": "Ela é minha colega de classe."
+   "term": "menu",
+   "translation": "cardápio",
+   "example": "Here is your menu.",
+   "exampleTranslation": "Aqui está o seu cardápio."
   },
   {
    "id": "en-w07-a9-v3",
-   "term": "writer",
-   "translation": "escritor",
-   "example": "I'm not much of a writer.",
-   "exampleTranslation": "Eu não sou um bom escritor."
+   "term": "boss",
+   "translation": "chefe",
+   "example": "Do you like your boss?",
+   "exampleTranslation": "Você gosta do diretor?"
   },
   {
    "id": "en-w07-a9-v4",
-   "term": "girlfriend",
-   "translation": "namorada",
-   "example": "Do you have a girlfriend?",
-   "exampleTranslation": "Você tem namorada?"
+   "term": "seriously",
+   "translation": "a sério",
+   "example": "I take my health seriously.",
+   "exampleTranslation": "Eu levo minha saúde a sério."
   },
   {
    "id": "en-w07-a9-v5",
-   "term": "boyfriend",
-   "translation": "namorado",
-   "example": "Do you have a boyfriend?",
-   "exampleTranslation": "Você tem namorado?"
+   "term": "indeed",
+   "translation": "de fato",
+   "example": "Thank you very much indeed.",
+   "exampleTranslation": "Muito obrigado mesmo."
   },
   {
    "id": "en-w07-a9-v6",
-   "term": "borrow",
-   "translation": "pegar emprestado",
-   "example": "Can I borrow your pen?",
-   "exampleTranslation": "Posso pegar a sua caneta emprestada?"
+   "term": "scene",
+   "translation": "cena",
+   "example": "He was very excited by the scene.",
+   "exampleTranslation": "Ele ficou muito empolgado com a cena."
   },
   {
    "id": "en-w07-a9-v7",
-   "term": "excellent",
-   "translation": "excelente",
-   "example": "She is an excellent student.",
-   "exampleTranslation": "Ela é uma excelente estudante."
+   "term": "public",
+   "translation": "público",
+   "example": "He has surprised the public.",
+   "exampleTranslation": "Ele surpreendeu o público."
   },
   {
    "id": "en-w07-a9-v8",
-   "term": "Autumn",
-   "translation": "outono",
-   "example": "Autumn is almost here.",
-   "exampleTranslation": "O outono está quase chegando."
+   "term": "bench",
+   "translation": "banco (de praça)",
+   "example": "The books are on the bench.",
+   "exampleTranslation": "Os livros estão no banco."
   },
   {
    "id": "en-w07-a9-v9",
-   "term": "clever",
-   "translation": "inteligente",
-   "example": "I know you are clever.",
-   "exampleTranslation": "Eu sei que você é inteligente."
+   "term": "return",
+   "translation": "voltar",
+   "example": "I'd like to return this.",
+   "exampleTranslation": "Gostaria de devolver isto."
   },
   {
-   "id": "en-w07-a9-v10",
-   "term": "history",
-   "translation": "história (matéria)",
-   "example": "I don't need a history lesson.",
-   "exampleTranslation": "Não preciso de uma lição de História."
+   "id": "en-w07-a9-x1",
+   "term": "idea",
+   "translation": "ideia",
+   "example": "Great idea!",
+   "exampleTranslation": "Ótima ideia!"
   }
  ],
  "sources": [
-  "5205857",
-  "314281",
-  "953840",
-  "1096514",
-  "540088",
-  "33772",
-  "317255",
-  "3638514",
-  "71467",
-  "1669941"
+  "24803",
+  "435098",
+  "1098243",
+  "257225",
+  "13300459",
+  "290783",
+  "2750424",
+  "4731157",
+  "726537"
  ]
 }

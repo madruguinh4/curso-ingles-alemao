@@ -2,31 +2,31 @@
  "id": "en-w12-a9",
  "weekId": "en-w12",
  "language": "en",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "return",
-     "translation": "voltar"
+     "term": "stove",
+     "translation": "fogão"
     },
     {
-     "term": "usual",
-     "translation": "habitual"
+     "term": "pot",
+     "translation": "panela"
     },
     {
-     "term": "Perhaps",
-     "translation": "talvez"
+     "term": "pan",
+     "translation": "frigideira"
     },
     {
-     "term": "appreciate",
-     "translation": "apreciar"
+     "term": "jar",
+     "translation": "pote"
     },
     {
-     "term": "scissors",
-     "translation": "tesoura"
+     "term": "mug",
+     "translation": "caneca"
     }
    ]
   },
@@ -37,24 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "return",
-     "translation": "voltar"
+     "term": "stove",
+     "translation": "fogão"
     },
     {
-     "term": "usual",
-     "translation": "habitual"
+     "term": "pot",
+     "translation": "panela"
     },
     {
-     "term": "Perhaps",
-     "translation": "talvez"
+     "term": "pan",
+     "translation": "frigideira"
     },
     {
-     "term": "appreciate",
-     "translation": "apreciar"
+     "term": "jar",
+     "translation": "pote"
     },
     {
-     "term": "scissors",
-     "translation": "tesoura"
+     "term": "mug",
+     "translation": "caneca"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "sleepy",
-     "translation": "com sono"
+     "term": "napkin",
+     "translation": "guardanapo"
     },
     {
-     "term": "beginning",
-     "translation": "começo"
+     "term": "Garlic",
+     "translation": "alho"
     },
     {
-     "term": "thirsty",
-     "translation": "com sede"
+     "term": "carrot",
+     "translation": "cenoura"
     },
     {
-     "term": "sound",
-     "translation": "som"
+     "term": "lettuce",
+     "translation": "alface"
     },
     {
-     "term": "view",
-     "translation": "vista"
+     "term": "why",
+     "translation": "por que"
     }
    ]
   },
@@ -91,232 +91,255 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "sleepy",
-     "translation": "com sono"
+     "term": "napkin",
+     "translation": "guardanapo"
     },
     {
-     "term": "beginning",
-     "translation": "começo"
+     "term": "Garlic",
+     "translation": "alho"
     },
     {
-     "term": "thirsty",
-     "translation": "com sede"
+     "term": "carrot",
+     "translation": "cenoura"
     },
     {
-     "term": "sound",
-     "translation": "som"
+     "term": "lettuce",
+     "translation": "alface"
     },
     {
-     "term": "view",
-     "translation": "vista"
+     "term": "why",
+     "translation": "por que"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w12-a9-s1",
-   "explanation": "return = voltar",
+   "explanation": "stove = fogão",
    "example": {
-    "text": "Please return to your seat.",
-    "translation": "Por favor, volte ao seu lugar."
+    "text": "What's cooking on the stove?",
+    "translation": "O que está cozinhando no fogão?"
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Please return to your seat.",
+   "text": "What's cooking on the stove?",
    "rate": 0.95,
    "options": [
-    "Você estava certo, como sempre.",
-    "Talvez ela não se lembre do meu aniversário.",
-    "Por favor, volte ao seu lugar."
+    "A panela está no fogão.",
+    "Coloque a forma no forno.",
+    "O que está cozinhando no fogão?"
    ],
    "answer": 2,
    "why": [
-    "“Você estava certo, como sempre.” se diz “You were right as usual.”.",
-    "“Talvez ela não se lembre do meu aniversário.” se diz “Perhaps she doesn't remember my birthday.”.",
+    "“A panela está no fogão.” se diz “The pot is on the stove.”.",
+    "“Coloque a forma no forno.” se diz “Place the pan in the oven.”.",
     ""
    ]
   },
   {
    "id": "en-w12-a9-s2",
-   "explanation": "usual = habitual",
+   "explanation": "pot = panela",
    "example": {
-    "text": "You were right as usual.",
-    "translation": "Você estava certo, como sempre."
+    "text": "The pot is on the stove.",
+    "translation": "A panela está no fogão."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você estava certo, como sempre.”",
+   "prompt": "Monte: “A panela está no fogão.”",
    "tokens": [
-    "You",
-    "were",
-    "right",
-    "as",
-    "usual"
+    "The",
+    "pot",
+    "is",
+    "on",
+    "the",
+    "stove"
    ],
-   "answer": "You were right as usual"
+   "answer": "The pot is on the stove"
   },
   {
    "id": "en-w12-a9-s3",
-   "explanation": "Perhaps = talvez",
+   "explanation": "pan = frigideira",
    "example": {
-    "text": "Perhaps she doesn't remember my birthday.",
-    "translation": "Talvez ela não se lembre do meu aniversário."
+    "text": "Place the pan in the oven.",
+    "translation": "Coloque a forma no forno."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "___ she doesn't remember my birthday. (Talvez ela não se lembre do meu aniversário.)",
+   "prompt": "Place the ___ in the oven. (Coloque a forma no forno.)",
    "answers": [
-    "Perhaps"
+    "pan"
    ]
   },
   {
    "id": "en-w12-a9-s4",
-   "explanation": "appreciate = apreciar",
+   "explanation": "jar = pote",
    "example": {
-    "text": "I appreciate you coming here.",
-    "translation": "Muito obrigado por ter vindo."
+    "text": "I can't open this jar.",
+    "translation": "Não consigo abrir este frasco."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I appreciate you coming here.",
+   "text": "I can't open this jar.",
    "rate": 0.95,
    "options": [
-    "Posso pegar sua tesoura emprestada?",
-    "Estou muito sonolento para dirigir.",
-    "Muito obrigado por ter vindo."
+    "Aquela é a minha caneca?",
+    "Posso pegar um guardanapo?",
+    "Não consigo abrir este frasco."
    ],
    "answer": 2,
    "why": [
-    "“Posso pegar sua tesoura emprestada?” se diz “Can I borrow your scissors?”.",
-    "“Estou muito sonolento para dirigir.” se diz “I'm too sleepy to drive.”.",
+    "“Aquela é a minha caneca?” se diz “Is that my mug?”.",
+    "“Posso pegar um guardanapo?” se diz “May I have a napkin?”.",
     ""
    ]
   },
   {
    "id": "en-w12-a9-s5",
-   "explanation": "scissors = tesoura",
+   "explanation": "mug = caneca",
    "example": {
-    "text": "Can I borrow your scissors?",
-    "translation": "Posso pegar sua tesoura emprestada?"
+    "text": "Is that my mug?",
+    "translation": "Aquela é a minha caneca?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Posso pegar sua tesoura emprestada?”",
+   "prompt": "Monte: “Aquela é a minha caneca?”",
    "tokens": [
-    "Can",
-    "I",
-    "borrow",
-    "your",
-    "scissors"
+    "Is",
+    "that",
+    "my",
+    "mug"
    ],
-   "answer": "Can I borrow your scissors"
+   "answer": "Is that my mug"
   },
   {
    "id": "en-w12-a9-s6",
-   "explanation": "sleepy = com sono",
+   "explanation": "napkin = guardanapo",
    "example": {
-    "text": "I'm too sleepy to drive.",
-    "translation": "Estou muito sonolento para dirigir."
+    "text": "May I have a napkin?",
+    "translation": "Posso pegar um guardanapo?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I'm too ___ to drive. (Estou muito sonolento para dirigir.)",
+   "prompt": "May I have a ___? (Posso pegar um guardanapo?)",
    "answers": [
-    "sleepy"
+    "napkin"
    ]
   },
   {
    "id": "en-w12-a9-s7",
-   "explanation": "beginning = começo",
+   "explanation": "Garlic = alho",
    "example": {
-    "text": "My work is just beginning.",
-    "translation": "Meu trabalho está só começando."
+    "text": "Garlic is not a fruit.",
+    "translation": "O alho não é fruta."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "My work is just beginning.",
+   "text": "Garlic is not a fruit.",
    "rate": 0.95,
    "options": [
-    "Meu trabalho está só começando.",
-    "Estava com fome e sede.",
-    "Você não parece muito surpreso."
+    "O alho não é fruta.",
+    "A cenoura é boa para sopa.",
+    "Devo lavar a alface?"
    ],
    "answer": 0,
    "why": [
     "",
-    "“Estava com fome e sede.” se diz “I was hungry and thirsty.”.",
-    "“Você não parece muito surpreso.” se diz “You don't sound very surprised.”."
+    "“A cenoura é boa para sopa.” se diz “The carrot is good for soup.”.",
+    "“Devo lavar a alface?” se diz “Should I wash the lettuce?”."
    ]
   },
   {
    "id": "en-w12-a9-s8",
-   "explanation": "thirsty = com sede",
+   "explanation": "carrot = cenoura",
    "example": {
-    "text": "I was hungry and thirsty.",
-    "translation": "Estava com fome e sede."
+    "text": "The carrot is good for soup.",
+    "translation": "A cenoura é boa para sopa."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Estava com fome e sede.”",
+   "prompt": "Monte: “A cenoura é boa para sopa.”",
    "tokens": [
-    "I",
-    "was",
-    "hungry",
-    "and",
-    "thirsty"
+    "The",
+    "carrot",
+    "is",
+    "good",
+    "for",
+    "soup"
    ],
-   "answer": "I was hungry and thirsty"
+   "answer": "The carrot is good for soup"
   },
   {
    "id": "en-w12-a9-s9",
-   "explanation": "sound = som",
+   "explanation": "lettuce = alface",
    "example": {
-    "text": "You don't sound very surprised.",
-    "translation": "Você não parece muito surpreso."
+    "text": "Should I wash the lettuce?",
+    "translation": "Devo lavar a alface?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "You don't ___ very surprised. (Você não parece muito surpreso.)",
+   "prompt": "Should I wash the ___? (Devo lavar a alface?)",
    "answers": [
-    "sound"
-   ]
-  },
-  {
-   "id": "en-w12-a9-s10",
-   "explanation": "view = vista",
-   "example": {
-    "text": "A wonderful view, isn't it?",
-    "translation": "Uma vista incrível, não é?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "A wonderful view, isn't it?",
-   "rate": 0.95,
-   "options": [
-    "Por favor, volte ao seu lugar.",
-    "Uma vista incrível, não é?",
-    "Você estava certo, como sempre."
-   ],
-   "answer": 1,
-   "why": [
-    "“Por favor, volte ao seu lugar.” se diz “Please return to your seat.”.",
-    "",
-    "“Você estava certo, como sempre.” se diz “You were right as usual.”."
+    "lettuce"
    ]
   },
   {
    "id": "en-w12-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Please return to your seat.",
+   "text": "What's cooking on the stove?",
    "answers": [
-    "Please return to your seat."
+    "What's cooking on the stove?"
    ],
-   "explanation": "Por favor, volte ao seu lugar.",
+   "explanation": "O que está cozinhando no fogão?",
    "lang": "en",
    "example": {
-    "text": "Please return to your seat.",
-    "translation": "Por favor, volte ao seu lugar."
+    "text": "What's cooking on the stove?",
+    "translation": "O que está cozinhando no fogão?"
+   }
+  },
+  {
+   "id": "en-w12-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Have you ever been to London?",
+    "translation": "Você já esteve em Londres?"
+   },
+   "options": [
+    {
+     "text": "Yes, I went there last year.",
+     "translation": "Sim, fui lá no ano passado.",
+     "ok": true,
+     "reply": {
+      "text": "Did you like it?",
+      "translation": "Você gostou?"
+     }
+    },
+    {
+     "text": "No, I've never been there.",
+     "translation": "Não, nunca estive lá.",
+     "ok": true,
+     "reply": {
+      "text": "Why don't we go together?",
+      "translation": "Por que não vamos juntos?"
+     }
+    },
+    {
+     "text": "Yes, I've been there last year.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "When?",
+      "translation": "Quando?"
+     },
+     "why": "Com data (last year), use o passado simples: I went there last year."
+    }
+   ],
+   "example": {
+    "text": "Yes, I went there last year.",
+    "translation": "Sim, fui lá no ano passado."
    }
   }
  ],
@@ -325,7 +348,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Please return to your seat.\nYou were right as usual.\nPerhaps she doesn't remember my birthday.",
+  "model": "What's cooking on the stove?\nThe pot is on the stove.\nPlace the pan in the oven.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +358,84 @@
  "vocabulary": [
   {
    "id": "en-w12-a9-v1",
-   "term": "return",
-   "translation": "voltar",
-   "example": "Please return to your seat.",
-   "exampleTranslation": "Por favor, volte ao seu lugar."
+   "term": "stove",
+   "translation": "fogão",
+   "example": "What's cooking on the stove?",
+   "exampleTranslation": "O que está cozinhando no fogão?"
   },
   {
    "id": "en-w12-a9-v2",
-   "term": "usual",
-   "translation": "habitual",
-   "example": "You were right as usual.",
-   "exampleTranslation": "Você estava certo, como sempre."
+   "term": "pot",
+   "translation": "panela",
+   "example": "The pot is on the stove.",
+   "exampleTranslation": "A panela está no fogão."
   },
   {
    "id": "en-w12-a9-v3",
-   "term": "Perhaps",
-   "translation": "talvez",
-   "example": "Perhaps she doesn't remember my birthday.",
-   "exampleTranslation": "Talvez ela não se lembre do meu aniversário."
+   "term": "pan",
+   "translation": "frigideira",
+   "example": "Place the pan in the oven.",
+   "exampleTranslation": "Coloque a forma no forno."
   },
   {
    "id": "en-w12-a9-v4",
-   "term": "appreciate",
-   "translation": "apreciar",
-   "example": "I appreciate you coming here.",
-   "exampleTranslation": "Muito obrigado por ter vindo."
+   "term": "jar",
+   "translation": "pote",
+   "example": "I can't open this jar.",
+   "exampleTranslation": "Não consigo abrir este frasco."
   },
   {
    "id": "en-w12-a9-v5",
-   "term": "scissors",
-   "translation": "tesoura",
-   "example": "Can I borrow your scissors?",
-   "exampleTranslation": "Posso pegar sua tesoura emprestada?"
+   "term": "mug",
+   "translation": "caneca",
+   "example": "Is that my mug?",
+   "exampleTranslation": "Aquela é a minha caneca?"
   },
   {
    "id": "en-w12-a9-v6",
-   "term": "sleepy",
-   "translation": "com sono",
-   "example": "I'm too sleepy to drive.",
-   "exampleTranslation": "Estou muito sonolento para dirigir."
+   "term": "napkin",
+   "translation": "guardanapo",
+   "example": "May I have a napkin?",
+   "exampleTranslation": "Posso pegar um guardanapo?"
   },
   {
    "id": "en-w12-a9-v7",
-   "term": "beginning",
-   "translation": "começo",
-   "example": "My work is just beginning.",
-   "exampleTranslation": "Meu trabalho está só começando."
+   "term": "Garlic",
+   "translation": "alho",
+   "example": "Garlic is not a fruit.",
+   "exampleTranslation": "O alho não é fruta."
   },
   {
    "id": "en-w12-a9-v8",
-   "term": "thirsty",
-   "translation": "com sede",
-   "example": "I was hungry and thirsty.",
-   "exampleTranslation": "Estava com fome e sede."
+   "term": "carrot",
+   "translation": "cenoura",
+   "example": "The carrot is good for soup.",
+   "exampleTranslation": "A cenoura é boa para sopa."
   },
   {
    "id": "en-w12-a9-v9",
-   "term": "sound",
-   "translation": "som",
-   "example": "You don't sound very surprised.",
-   "exampleTranslation": "Você não parece muito surpreso."
+   "term": "lettuce",
+   "translation": "alface",
+   "example": "Should I wash the lettuce?",
+   "exampleTranslation": "Devo lavar a alface?"
   },
   {
-   "id": "en-w12-a9-v10",
-   "term": "view",
-   "translation": "vista",
-   "example": "A wonderful view, isn't it?",
-   "exampleTranslation": "Uma vista incrível, não é?"
+   "id": "en-w12-a9-x1",
+   "term": "why",
+   "translation": "por que",
+   "example": "Why don't we go together?",
+   "exampleTranslation": "Por que não vamos juntos?"
   }
  ],
  "sources": [
-  "1898261",
-  "3356295",
-  "40565",
-  "1933601",
-  "35466",
-  "1091984",
-  "3831265",
-  "475748",
-  "2283687",
-  "4629008"
+  "13973156",
+  "10779639",
+  "591270",
+  "4401078",
+  "2649138",
+  "5506624",
+  "11142633",
+  "11689779",
+  "3932276"
  ]
 }

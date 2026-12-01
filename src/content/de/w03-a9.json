@@ -2,31 +2,31 @@
  "id": "de-w03-a9",
  "weekId": "de-w03",
  "language": "de",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "verstehst",
-     "translation": "(você) entende"
+     "term": "oft",
+     "translation": "muitas vezes"
     },
     {
-     "term": "lebt",
-     "translation": "(ele) vive"
+     "term": "außer",
+     "translation": "exceto"
     },
     {
-     "term": "interessiert",
-     "translation": "interessado"
+     "term": "wahrscheinlich",
+     "translation": "provavelmente"
     },
     {
-     "term": "genauso",
-     "translation": "do mesmo jeito"
+     "term": "lieben",
+     "translation": "amar"
     },
     {
-     "term": "kennt",
-     "translation": "(ele) conhece"
+     "term": "alleine",
+     "translation": "sozinho"
     }
    ]
   },
@@ -37,24 +37,24 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "verstehst",
-     "translation": "(você) entende"
+     "term": "oft",
+     "translation": "muitas vezes"
     },
     {
-     "term": "lebt",
-     "translation": "(ele) vive"
+     "term": "außer",
+     "translation": "exceto"
     },
     {
-     "term": "interessiert",
-     "translation": "interessado"
+     "term": "wahrscheinlich",
+     "translation": "provavelmente"
     },
     {
-     "term": "genauso",
-     "translation": "do mesmo jeito"
+     "term": "lieben",
+     "translation": "amar"
     },
     {
-     "term": "kennt",
-     "translation": "(ele) conhece"
+     "term": "alleine",
+     "translation": "sozinho"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +63,24 @@
    "type": "words",
    "items": [
     {
-     "term": "getroffen",
-     "translation": "encontrado"
+     "term": "fand",
+     "translation": "achou"
     },
     {
-     "term": "sagten",
-     "translation": "disseram"
+     "term": "verstehst",
+     "translation": "(você) entende"
     },
     {
-     "term": "Schreiben",
-     "translation": "escrever"
+     "term": "geschafft",
+     "translation": "conseguido"
     },
     {
-     "term": "stark",
-     "translation": "forte"
+     "term": "genauso",
+     "translation": "do mesmo jeito"
     },
     {
-     "term": "liebt",
-     "translation": "(ele) ama"
+     "term": "keine",
+     "translation": "nenhuma"
     }
    ]
   },
@@ -91,30 +91,141 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "getroffen",
-     "translation": "encontrado"
+     "term": "fand",
+     "translation": "achou"
     },
     {
-     "term": "sagten",
-     "translation": "disseram"
+     "term": "verstehst",
+     "translation": "(você) entende"
     },
     {
-     "term": "Schreiben",
-     "translation": "escrever"
+     "term": "geschafft",
+     "translation": "conseguido"
     },
     {
-     "term": "stark",
-     "translation": "forte"
+     "term": "genauso",
+     "translation": "do mesmo jeito"
     },
     {
-     "term": "liebt",
-     "translation": "(ele) ama"
+     "term": "keine",
+     "translation": "nenhuma"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w03-a9-s1",
+   "explanation": "oft = muitas vezes",
+   "example": {
+    "text": "Ich lese oft.",
+    "translation": "Eu leio frequentemente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ich lese oft.",
+   "rate": 0.8,
+   "options": [
+    "Estamos livres de perigo.",
+    "Eu leio frequentemente.",
+    "Ele provavelmente está dormindo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Estamos livres de perigo.” se diz “Wir sind außer Gefahr.”.",
+    "",
+    "“Ele provavelmente está dormindo.” se diz “Er schläft wahrscheinlich gerade.”."
+   ]
+  },
+  {
+   "id": "de-w03-a9-s2",
+   "explanation": "außer = exceto",
+   "example": {
+    "text": "Wir sind außer Gefahr.",
+    "translation": "Estamos livres de perigo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Estamos livres de perigo.”",
+   "tokens": [
+    "Wir",
+    "sind",
+    "außer",
+    "Gefahr"
+   ],
+   "answer": "Wir sind außer Gefahr"
+  },
+  {
+   "id": "de-w03-a9-s3",
+   "explanation": "wahrscheinlich = provavelmente",
+   "example": {
+    "text": "Er schläft wahrscheinlich gerade.",
+    "translation": "Ele provavelmente está dormindo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er schläft ___ gerade. (Ele provavelmente está dormindo.)",
+   "answers": [
+    "wahrscheinlich"
+   ]
+  },
+  {
+   "id": "de-w03-a9-s4",
+   "explanation": "lieben = amar",
+   "example": {
+    "text": "Wir lieben Kaffee.",
+    "translation": "Nós adoramos café."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Wir lieben Kaffee.",
+   "rate": 0.8,
+   "options": [
+    "Não gosto de ficar só.",
+    "Nós adoramos café.",
+    "Achei o livro muito interessante."
+   ],
+   "answer": 1,
+   "why": [
+    "“Não gosto de ficar só.” se diz “Ich bin nicht gerne alleine.”.",
+    "",
+    "“Achei o livro muito interessante.” se diz “Ich fand das Buch sehr interessant.”."
+   ]
+  },
+  {
+   "id": "de-w03-a9-s5",
+   "explanation": "alleine = sozinho",
+   "example": {
+    "text": "Ich bin nicht gerne alleine.",
+    "translation": "Não gosto de ficar só."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Não gosto de ficar só.”",
+   "tokens": [
+    "Ich",
+    "bin",
+    "nicht",
+    "gerne",
+    "alleine"
+   ],
+   "answer": "Ich bin nicht gerne alleine"
+  },
+  {
+   "id": "de-w03-a9-s6",
+   "explanation": "fand = achou",
+   "example": {
+    "text": "Ich fand das Buch sehr interessant.",
+    "translation": "Achei o livro muito interessante."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Ich ___ das Buch sehr interessant. (Achei o livro muito interessante.)",
+   "answers": [
+    "fand"
+   ]
+  },
+  {
+   "id": "de-w03-a9-s7",
    "explanation": "verstehst = (você) entende",
    "example": {
     "text": "Du verstehst nicht.",
@@ -125,193 +236,107 @@
    "text": "Du verstehst nicht.",
    "rate": 0.8,
    "options": [
-    "Ele mora sozinho.",
+    "Nós conseguimos.",
     "Você não entende.",
-    "Está interessada na música."
+    "Sou tão alta quanto Tom."
    ],
    "answer": 1,
    "why": [
-    "“Ele mora sozinho.” se diz “Er lebt allein.”.",
+    "“Nós conseguimos.” se diz “Wir haben es geschafft!”.",
     "",
-    "“Está interessada na música.” se diz “Musik interessiert sie.”."
+    "“Sou tão alta quanto Tom.” se diz “Ich bin genauso groß wie Tom.”."
    ]
   },
   {
-   "id": "de-w03-a9-s2",
-   "explanation": "lebt = (ele) vive",
+   "id": "de-w03-a9-s8",
+   "explanation": "geschafft = conseguido",
    "example": {
-    "text": "Er lebt allein.",
-    "translation": "Ele mora sozinho."
+    "text": "Wir haben es geschafft!",
+    "translation": "Nós conseguimos."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Ele mora sozinho.”",
+   "prompt": "Monte: “Nós conseguimos.”",
    "tokens": [
-    "Er",
-    "lebt",
-    "allein"
+    "Wir",
+    "haben",
+    "es",
+    "geschafft"
    ],
-   "answer": "Er lebt allein"
+   "answer": "Wir haben es geschafft"
   },
   {
-   "id": "de-w03-a9-s3",
-   "explanation": "interessiert = interessado",
-   "example": {
-    "text": "Musik interessiert sie.",
-    "translation": "Está interessada na música."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Musik ___ sie. (Está interessada na música.)",
-   "answers": [
-    "interessiert"
-   ]
-  },
-  {
-   "id": "de-w03-a9-s4",
+   "id": "de-w03-a9-s9",
    "explanation": "genauso = do mesmo jeito",
    "example": {
     "text": "Ich bin genauso groß wie Tom.",
     "translation": "Sou tão alta quanto Tom."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich bin genauso groß wie Tom.",
-   "rate": 0.8,
-   "options": [
-    "Ele não me conhece.",
-    "Sou tão alta quanto Tom.",
-    "Acabei de me encontrar com ela."
-   ],
-   "answer": 1,
-   "why": [
-    "“Ele não me conhece.” se diz “Er kennt mich nicht.”.",
-    "",
-    "“Acabei de me encontrar com ela.” se diz “Ich habe sie gerade getroffen.”."
-   ]
-  },
-  {
-   "id": "de-w03-a9-s5",
-   "explanation": "kennt = (ele) conhece",
-   "example": {
-    "text": "Er kennt mich nicht.",
-    "translation": "Ele não me conhece."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Ele não me conhece.”",
-   "tokens": [
-    "Er",
-    "kennt",
-    "mich",
-    "nicht"
-   ],
-   "answer": "Er kennt mich nicht"
-  },
-  {
-   "id": "de-w03-a9-s6",
-   "explanation": "getroffen = encontrado",
-   "example": {
-    "text": "Ich habe sie gerade getroffen.",
-    "translation": "Acabei de me encontrar com ela."
-   },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich habe sie gerade ___. (Acabei de me encontrar com ela.)",
+   "prompt": "Ich bin ___ groß wie Tom. (Sou tão alta quanto Tom.)",
    "answers": [
-    "getroffen"
-   ]
-  },
-  {
-   "id": "de-w03-a9-s7",
-   "explanation": "sagten = disseram",
-   "example": {
-    "text": "Sie sagten ja.",
-    "translation": "Eles disseram sim."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Sie sagten ja.",
-   "rate": 0.8,
-   "options": [
-    "Você gosta de escrever?",
-    "Eles disseram sim.",
-    "Você está forte mesmo."
-   ],
-   "answer": 1,
-   "why": [
-    "“Você gosta de escrever?” se diz “Schreiben Sie gern?”.",
-    "",
-    "“Você está forte mesmo.” se diz “Du bist ja stark.”."
-   ]
-  },
-  {
-   "id": "de-w03-a9-s8",
-   "explanation": "Schreiben = escrever",
-   "example": {
-    "text": "Schreiben Sie gern?",
-    "translation": "Você gosta de escrever?"
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Você gosta de escrever?”",
-   "tokens": [
-    "Schreiben",
-    "Sie",
-    "gern"
-   ],
-   "answer": "Schreiben Sie gern"
-  },
-  {
-   "id": "de-w03-a9-s9",
-   "explanation": "stark = forte",
-   "example": {
-    "text": "Du bist ja stark.",
-    "translation": "Você está forte mesmo."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Du bist ja ___. (Você está forte mesmo.)",
-   "answers": [
-    "stark"
-   ]
-  },
-  {
-   "id": "de-w03-a9-s10",
-   "explanation": "liebt = (ele) ama",
-   "example": {
-    "text": "Mein Vater liebt meine Mutter.",
-    "translation": "Meu pai ama minha mãe."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Mein Vater liebt meine Mutter.",
-   "rate": 0.8,
-   "options": [
-    "Meu pai ama minha mãe.",
-    "Você não entende.",
-    "Ele mora sozinho."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Você não entende.” se diz “Du verstehst nicht.”.",
-    "“Ele mora sozinho.” se diz “Er lebt allein.”."
+    "genauso"
    ]
   },
   {
    "id": "de-w03-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Du verstehst nicht.",
+   "text": "Ich lese oft.",
    "answers": [
-    "Du verstehst nicht."
+    "Ich lese oft."
    ],
-   "explanation": "Você não entende.",
+   "explanation": "Eu leio frequentemente.",
    "lang": "de",
    "example": {
-    "text": "Du verstehst nicht.",
-    "translation": "Você não entende."
+    "text": "Ich lese oft.",
+    "translation": "Eu leio frequentemente."
+   }
+  },
+  {
+   "id": "de-w03-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Magst du Hunde?",
+    "translation": "Você gosta de cachorros?"
+   },
+   "options": [
+    {
+     "text": "Ja, ich mag Hunde und Musik.",
+     "translation": "Sim, gosto de cachorros e de música.",
+     "ok": true,
+     "reply": {
+      "text": "Ich auch!",
+      "translation": "Eu também!"
+     }
+    },
+    {
+     "text": "Nein, ich mag keine Hunde.",
+     "translation": "Não, não gosto de cachorros.",
+     "ok": true,
+     "reply": {
+      "text": "Was magst du?",
+      "translation": "Do que você gosta?"
+     }
+    },
+    {
+     "text": "Sie liest gern Bücher.",
+     "translation": "Ela gosta de ler livros.",
+     "ok": false,
+     "reply": {
+      "text": "Und du?",
+      "translation": "E você?"
+     },
+     "why": "A pergunta é sobre você: responda com ich mag."
+    }
+   ],
+   "example": {
+    "text": "Ja, ich mag Hunde und Musik.",
+    "translation": "Sim, gosto de cachorros e de música."
    }
   }
  ],
@@ -320,7 +345,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Du verstehst nicht.\nEr lebt allein.\nMusik interessiert sie.",
+  "model": "Ich lese oft.\nWir sind außer Gefahr.\nEr schläft wahrscheinlich gerade.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -330,85 +355,84 @@
  "vocabulary": [
   {
    "id": "de-w03-a9-v1",
+   "term": "oft",
+   "translation": "muitas vezes",
+   "example": "Ich lese oft.",
+   "exampleTranslation": "Eu leio frequentemente."
+  },
+  {
+   "id": "de-w03-a9-v2",
+   "term": "außer",
+   "translation": "exceto",
+   "example": "Wir sind außer Gefahr.",
+   "exampleTranslation": "Estamos livres de perigo."
+  },
+  {
+   "id": "de-w03-a9-v3",
+   "term": "wahrscheinlich",
+   "translation": "provavelmente",
+   "example": "Er schläft wahrscheinlich gerade.",
+   "exampleTranslation": "Ele provavelmente está dormindo."
+  },
+  {
+   "id": "de-w03-a9-v4",
+   "term": "lieben",
+   "translation": "amar",
+   "example": "Wir lieben Kaffee.",
+   "exampleTranslation": "Nós adoramos café."
+  },
+  {
+   "id": "de-w03-a9-v5",
+   "term": "alleine",
+   "translation": "sozinho",
+   "example": "Ich bin nicht gerne alleine.",
+   "exampleTranslation": "Não gosto de ficar só."
+  },
+  {
+   "id": "de-w03-a9-v6",
+   "term": "fand",
+   "translation": "achou",
+   "example": "Ich fand das Buch sehr interessant.",
+   "exampleTranslation": "Achei o livro muito interessante."
+  },
+  {
+   "id": "de-w03-a9-v7",
    "term": "verstehst",
    "translation": "(você) entende",
    "example": "Du verstehst nicht.",
    "exampleTranslation": "Você não entende."
   },
   {
-   "id": "de-w03-a9-v2",
-   "term": "lebt",
-   "translation": "(ele) vive",
-   "example": "Er lebt allein.",
-   "exampleTranslation": "Ele mora sozinho."
+   "id": "de-w03-a9-v8",
+   "term": "geschafft",
+   "translation": "conseguido",
+   "example": "Wir haben es geschafft!",
+   "exampleTranslation": "Nós conseguimos."
   },
   {
-   "id": "de-w03-a9-v3",
-   "term": "interessiert",
-   "translation": "interessado",
-   "example": "Musik interessiert sie.",
-   "exampleTranslation": "Está interessada na música."
-  },
-  {
-   "id": "de-w03-a9-v4",
+   "id": "de-w03-a9-v9",
    "term": "genauso",
    "translation": "do mesmo jeito",
    "example": "Ich bin genauso groß wie Tom.",
    "exampleTranslation": "Sou tão alta quanto Tom."
   },
   {
-   "id": "de-w03-a9-v5",
-   "term": "kennt",
-   "translation": "(ele) conhece",
-   "example": "Er kennt mich nicht.",
-   "exampleTranslation": "Ele não me conhece."
-  },
-  {
-   "id": "de-w03-a9-v6",
-   "term": "getroffen",
-   "translation": "encontrado",
-   "example": "Ich habe sie gerade getroffen.",
-   "exampleTranslation": "Acabei de me encontrar com ela."
-  },
-  {
-   "id": "de-w03-a9-v7",
-   "term": "sagten",
-   "translation": "disseram",
-   "example": "Sie sagten ja.",
-   "exampleTranslation": "Eles disseram sim."
-  },
-  {
-   "id": "de-w03-a9-v8",
-   "term": "Schreiben",
-   "translation": "escrever",
-   "example": "Schreiben Sie gern?",
-   "exampleTranslation": "Você gosta de escrever?"
-  },
-  {
-   "id": "de-w03-a9-v9",
-   "term": "stark",
-   "translation": "forte",
-   "example": "Du bist ja stark.",
-   "exampleTranslation": "Você está forte mesmo."
-  },
-  {
-   "id": "de-w03-a9-v10",
-   "term": "liebt",
-   "translation": "(ele) ama",
-   "example": "Mein Vater liebt meine Mutter.",
-   "exampleTranslation": "Meu pai ama minha mãe."
+   "id": "de-w03-a9-x1",
+   "term": "keine",
+   "translation": "nenhuma",
+   "example": "Nein, ich mag keine Hunde.",
+   "exampleTranslation": "Não, não gosto de cachorros."
   }
  ],
  "sources": [
+  "621821",
+  "368612",
+  "1367837",
+  "4943117",
+  "826417",
+  "826939",
   "478075",
-  "375503",
-  "1742071",
-  "1312528",
-  "357771",
-  "6368417",
-  "4395653",
-  "4198968",
-  "762282",
-  "802903"
+  "1270",
+  "1312528"
  ]
 }

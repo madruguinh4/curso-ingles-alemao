@@ -22,4 +22,4 @@ export function askFor(v: VocabItem, reps: number): CardAsk {
 }
 
 /** Respostas aceitas: em alemão, o substantivo vale com ou sem artigo. */
-export const cardAnswers = (v: VocabItem): string[] => (v.article ? [`${v.article} ${v.term}`, v.term] : [v.term])
+export const cardAnswers = (v: VocabItem): string[] => (v.article ? [`${v.article} ${v.term}`, v.term] : /^(der|die|das) \S+$/.test(v.term) ? [v.term, v.term.slice(4)] : [v.term])

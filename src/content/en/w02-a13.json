@@ -1,0 +1,378 @@
+{
+ "id": "en-w02-a13",
+ "weekId": "en-w02",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "angry",
+     "translation": "bravo"
+    },
+    {
+     "term": "strong",
+     "translation": "forte"
+    },
+    {
+     "term": "paper",
+     "translation": "papel"
+    },
+    {
+     "term": "fever",
+     "translation": "febre"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "angry",
+     "translation": "bravo"
+    },
+    {
+     "term": "strong",
+     "translation": "forte"
+    },
+    {
+     "term": "paper",
+     "translation": "papel"
+    },
+    {
+     "term": "fever",
+     "translation": "febre"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "favorite",
+     "translation": "favorito"
+    },
+    {
+     "term": "sport",
+     "translation": "esporte"
+    },
+    {
+     "term": "guitar",
+     "translation": "violão"
+    },
+    {
+     "term": "practice",
+     "translation": "praticar"
+    },
+    {
+     "term": "hat",
+     "translation": "chapéu"
+    }
+   ]
+  },
+  {
+   "id": "en-w02-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "favorite",
+     "translation": "favorito"
+    },
+    {
+     "term": "sport",
+     "translation": "esporte"
+    },
+    {
+     "term": "guitar",
+     "translation": "violão"
+    },
+    {
+     "term": "practice",
+     "translation": "praticar"
+    },
+    {
+     "term": "hat",
+     "translation": "chapéu"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w02-a13-s1",
+   "explanation": "angry = bravo",
+   "example": {
+    "text": "I'm hungry. I'm not angry.",
+    "translation": "Estou com fome; não estou zangado."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I'm hungry. I'm not angry.",
+   "rate": 0.8,
+   "options": [
+    "Eles têm um programa forte.",
+    "Você tem papel?",
+    "Estou com fome; não estou zangado."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eles têm um programa forte.” se diz “They have a strong program.”.",
+    "“Você tem papel?” se diz “Do you have paper?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w02-a13-s2",
+   "explanation": "strong = forte",
+   "example": {
+    "text": "They have a strong program.",
+    "translation": "Eles têm um programa forte."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eles têm um programa forte.”",
+   "tokens": [
+    "They",
+    "have",
+    "a",
+    "strong",
+    "program"
+   ],
+   "answer": "They have a strong program"
+  },
+  {
+   "id": "en-w02-a13-s3",
+   "explanation": "paper = papel",
+   "example": {
+    "text": "Do you have paper?",
+    "translation": "Você tem papel?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Do you have ___? (Você tem papel?)",
+   "answers": [
+    "paper"
+   ]
+  },
+  {
+   "id": "en-w02-a13-s4",
+   "explanation": "fever = febre",
+   "example": {
+    "text": "I have a high fever.",
+    "translation": "Tenho uma febre alta."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I have a high fever.",
+   "rate": 0.8,
+   "options": [
+    "Qual é a sua comida pronta favorita?",
+    "Qual é o seu esporte favorito?",
+    "Tenho uma febre alta."
+   ],
+   "answer": 2,
+   "why": [
+    "“Qual é a sua comida pronta favorita?” se diz “What's your favorite fast food?”.",
+    "“Qual é o seu esporte favorito?” se diz “What's your favorite sport?”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w02-a13-s5",
+   "explanation": "favorite = favorito",
+   "example": {
+    "text": "What's your favorite fast food?",
+    "translation": "Qual é a sua comida pronta favorita?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Qual é a sua comida pronta favorita?”",
+   "tokens": [
+    "What's",
+    "your",
+    "favorite",
+    "fast",
+    "food"
+   ],
+   "answer": "What's your favorite fast food"
+  },
+  {
+   "id": "en-w02-a13-s6",
+   "explanation": "sport = esporte",
+   "example": {
+    "text": "What's your favorite sport?",
+    "translation": "Qual é o seu esporte favorito?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "What's your favorite ___? (Qual é o seu esporte favorito?)",
+   "answers": [
+    "sport"
+   ]
+  },
+  {
+   "id": "en-w02-a13-s7",
+   "explanation": "guitar = violão",
+   "example": {
+    "text": "How old is your guitar?",
+    "translation": "Qual a idade do seu violão?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "How old is your guitar?",
+   "rate": 0.8,
+   "options": [
+    "Qual a idade do seu violão?",
+    "Deixe-me praticar.",
+    "Aquele é o meu chapéu?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Deixe-me praticar.” se diz “Let me practice.”.",
+    "“Aquele é o meu chapéu?” se diz “Is that my hat?”."
+   ]
+  },
+  {
+   "id": "en-w02-a13-s8",
+   "explanation": "practice = praticar",
+   "example": {
+    "text": "Let me practice.",
+    "translation": "Deixe-me praticar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Deixe-me praticar.”",
+   "tokens": [
+    "Let",
+    "me",
+    "practice"
+   ],
+   "answer": "Let me practice"
+  },
+  {
+   "id": "en-w02-a13-s9",
+   "explanation": "hat = chapéu",
+   "example": {
+    "text": "Is that my hat?",
+    "translation": "Aquele é o meu chapéu?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Is that my ___? (Aquele é o meu chapéu?)",
+   "answers": [
+    "hat"
+   ]
+  },
+  {
+   "id": "en-w02-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I'm hungry. I'm not angry.",
+   "answers": [
+    "I'm hungry. I'm not angry."
+   ],
+   "explanation": "Estou com fome; não estou zangado.",
+   "lang": "en",
+   "example": {
+    "text": "I'm hungry. I'm not angry.",
+    "translation": "Estou com fome; não estou zangado."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w02-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I'm hungry. I'm not angry.\nThey have a strong program.\nDo you have paper?",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w02-a13-v1",
+   "term": "angry",
+   "translation": "bravo",
+   "example": "I'm hungry. I'm not angry.",
+   "exampleTranslation": "Estou com fome; não estou zangado."
+  },
+  {
+   "id": "en-w02-a13-v2",
+   "term": "strong",
+   "translation": "forte",
+   "example": "They have a strong program.",
+   "exampleTranslation": "Eles têm um programa forte."
+  },
+  {
+   "id": "en-w02-a13-v3",
+   "term": "paper",
+   "translation": "papel",
+   "example": "Do you have paper?",
+   "exampleTranslation": "Você tem papel?"
+  },
+  {
+   "id": "en-w02-a13-v4",
+   "term": "fever",
+   "translation": "febre",
+   "example": "I have a high fever.",
+   "exampleTranslation": "Tenho uma febre alta."
+  },
+  {
+   "id": "en-w02-a13-v5",
+   "term": "favorite",
+   "translation": "favorito",
+   "example": "What's your favorite fast food?",
+   "exampleTranslation": "Qual é a sua comida pronta favorita?"
+  },
+  {
+   "id": "en-w02-a13-v6",
+   "term": "sport",
+   "translation": "esporte",
+   "example": "What's your favorite sport?",
+   "exampleTranslation": "Qual é o seu esporte favorito?"
+  },
+  {
+   "id": "en-w02-a13-v7",
+   "term": "guitar",
+   "translation": "violão",
+   "example": "How old is your guitar?",
+   "exampleTranslation": "Qual a idade do seu violão?"
+  },
+  {
+   "id": "en-w02-a13-v8",
+   "term": "practice",
+   "translation": "praticar",
+   "example": "Let me practice.",
+   "exampleTranslation": "Deixe-me praticar."
+  },
+  {
+   "id": "en-w02-a13-v9",
+   "term": "hat",
+   "translation": "chapéu",
+   "example": "Is that my hat?",
+   "exampleTranslation": "Aquele é o meu chapéu?"
+  }
+ ],
+ "sources": [
+  "1840675",
+  "5737815",
+  "430161",
+  "387437",
+  "906757",
+  "406626",
+  "8242132",
+  "2249523",
+  "2649139"
+ ]
+}

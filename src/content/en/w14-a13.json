@@ -1,0 +1,380 @@
+{
+ "id": "en-w14-a13",
+ "weekId": "en-w14",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "mechanic",
+     "translation": "mecânico"
+    },
+    {
+     "term": "plumber",
+     "translation": "encanador"
+    },
+    {
+     "term": "fireman",
+     "translation": "bombeiro"
+    },
+    {
+     "term": "policeman",
+     "translation": "policial"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "mechanic",
+     "translation": "mecânico"
+    },
+    {
+     "term": "plumber",
+     "translation": "encanador"
+    },
+    {
+     "term": "fireman",
+     "translation": "bombeiro"
+    },
+    {
+     "term": "policeman",
+     "translation": "policial"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "soldier",
+     "translation": "soldado"
+    },
+    {
+     "term": "president",
+     "translation": "presidente"
+    },
+    {
+     "term": "mayor",
+     "translation": "prefeito"
+    },
+    {
+     "term": "prince",
+     "translation": "príncipe"
+    },
+    {
+     "term": "princess",
+     "translation": "princesa"
+    }
+   ]
+  },
+  {
+   "id": "en-w14-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "soldier",
+     "translation": "soldado"
+    },
+    {
+     "term": "president",
+     "translation": "presidente"
+    },
+    {
+     "term": "mayor",
+     "translation": "prefeito"
+    },
+    {
+     "term": "prince",
+     "translation": "príncipe"
+    },
+    {
+     "term": "princess",
+     "translation": "princesa"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w14-a13-s1",
+   "explanation": "mechanic = mecânico",
+   "example": {
+    "text": "I am a mechanic.",
+    "translation": "Eu sou mecânico."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I am a mechanic.",
+   "rate": 0.95,
+   "options": [
+    "Ligou para o encanador?",
+    "Eu sou mecânico.",
+    "Tom não queria ser bombeiro."
+   ],
+   "answer": 1,
+   "why": [
+    "“Ligou para o encanador?” se diz “Did you call the plumber?”.",
+    "",
+    "“Tom não queria ser bombeiro.” se diz “Tom didn't want to be a fireman.”."
+   ]
+  },
+  {
+   "id": "en-w14-a13-s2",
+   "explanation": "plumber = encanador",
+   "example": {
+    "text": "Did you call the plumber?",
+    "translation": "Ligou para o encanador?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ligou para o encanador?”",
+   "tokens": [
+    "Did",
+    "you",
+    "call",
+    "the",
+    "plumber"
+   ],
+   "answer": "Did you call the plumber"
+  },
+  {
+   "id": "en-w14-a13-s3",
+   "explanation": "fireman = bombeiro",
+   "example": {
+    "text": "Tom didn't want to be a fireman.",
+    "translation": "Tom não queria ser bombeiro."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Tom didn't want to be a ___. (Tom não queria ser bombeiro.)",
+   "answers": [
+    "fireman"
+   ]
+  },
+  {
+   "id": "en-w14-a13-s4",
+   "explanation": "policeman = policial",
+   "example": {
+    "text": "Ask the policeman the way.",
+    "translation": "Pergunte ao policial o caminho."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Ask the policeman the way.",
+   "rate": 0.95,
+   "options": [
+    "Esse homem é um soldado.",
+    "Ele era um presidente engraçado.",
+    "Pergunte ao policial o caminho."
+   ],
+   "answer": 2,
+   "why": [
+    "“Esse homem é um soldado.” se diz “That man is a soldier.”.",
+    "“Ele era um presidente engraçado.” se diz “He was a funny president.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w14-a13-s5",
+   "explanation": "soldier = soldado",
+   "example": {
+    "text": "That man is a soldier.",
+    "translation": "Esse homem é um soldado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Esse homem é um soldado.”",
+   "tokens": [
+    "That",
+    "man",
+    "is",
+    "a",
+    "soldier"
+   ],
+   "answer": "That man is a soldier"
+  },
+  {
+   "id": "en-w14-a13-s6",
+   "explanation": "president = presidente",
+   "example": {
+    "text": "He was a funny president.",
+    "translation": "Ele era um presidente engraçado."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He was a funny ___. (Ele era um presidente engraçado.)",
+   "answers": [
+    "president"
+   ]
+  },
+  {
+   "id": "en-w14-a13-s7",
+   "explanation": "mayor = prefeito",
+   "example": {
+    "text": "She will be the next mayor.",
+    "translation": "Ela será o próximo prefeito."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "She will be the next mayor.",
+   "rate": 0.95,
+   "options": [
+    "Que queria o príncipe?",
+    "A princesa está no castelo.",
+    "Ela será o próximo prefeito."
+   ],
+   "answer": 2,
+   "why": [
+    "“Que queria o príncipe?” se diz “What would the prince like?”.",
+    "“A princesa está no castelo.” se diz “This princess is in the castle.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w14-a13-s8",
+   "explanation": "prince = príncipe",
+   "example": {
+    "text": "What would the prince like?",
+    "translation": "Que queria o príncipe?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Que queria o príncipe?”",
+   "tokens": [
+    "What",
+    "would",
+    "the",
+    "prince",
+    "like"
+   ],
+   "answer": "What would the prince like"
+  },
+  {
+   "id": "en-w14-a13-s9",
+   "explanation": "princess = princesa",
+   "example": {
+    "text": "This princess is in the castle.",
+    "translation": "A princesa está no castelo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "This ___ is in the castle. (A princesa está no castelo.)",
+   "answers": [
+    "princess"
+   ]
+  },
+  {
+   "id": "en-w14-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "I am a mechanic.",
+   "answers": [
+    "I am a mechanic."
+   ],
+   "explanation": "Eu sou mecânico.",
+   "lang": "en",
+   "example": {
+    "text": "I am a mechanic.",
+    "translation": "Eu sou mecânico."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w14-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "I am a mechanic.\nDid you call the plumber?\nTom didn't want to be a fireman.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w14-a13-v1",
+   "term": "mechanic",
+   "translation": "mecânico",
+   "example": "I am a mechanic.",
+   "exampleTranslation": "Eu sou mecânico."
+  },
+  {
+   "id": "en-w14-a13-v2",
+   "term": "plumber",
+   "translation": "encanador",
+   "example": "Did you call the plumber?",
+   "exampleTranslation": "Ligou para o encanador?"
+  },
+  {
+   "id": "en-w14-a13-v3",
+   "term": "fireman",
+   "translation": "bombeiro",
+   "example": "Tom didn't want to be a fireman.",
+   "exampleTranslation": "Tom não queria ser bombeiro."
+  },
+  {
+   "id": "en-w14-a13-v4",
+   "term": "policeman",
+   "translation": "policial",
+   "example": "Ask the policeman the way.",
+   "exampleTranslation": "Pergunte ao policial o caminho."
+  },
+  {
+   "id": "en-w14-a13-v5",
+   "term": "soldier",
+   "translation": "soldado",
+   "example": "That man is a soldier.",
+   "exampleTranslation": "Esse homem é um soldado."
+  },
+  {
+   "id": "en-w14-a13-v6",
+   "term": "president",
+   "translation": "presidente",
+   "example": "He was a funny president.",
+   "exampleTranslation": "Ele era um presidente engraçado."
+  },
+  {
+   "id": "en-w14-a13-v7",
+   "term": "mayor",
+   "translation": "prefeito",
+   "example": "She will be the next mayor.",
+   "exampleTranslation": "Ela será o próximo prefeito."
+  },
+  {
+   "id": "en-w14-a13-v8",
+   "term": "prince",
+   "translation": "príncipe",
+   "example": "What would the prince like?",
+   "exampleTranslation": "Que queria o príncipe?"
+  },
+  {
+   "id": "en-w14-a13-v9",
+   "term": "princess",
+   "translation": "princesa",
+   "example": "This princess is in the castle.",
+   "exampleTranslation": "A princesa está no castelo."
+  }
+ ],
+ "sources": [
+  "3276500",
+  "5794057",
+  "6530306",
+  "64857",
+  "2163147",
+  "5303296",
+  "11519662",
+  "2760316",
+  "1840580"
+ ]
+}

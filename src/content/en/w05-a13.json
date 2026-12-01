@@ -1,0 +1,380 @@
+{
+ "id": "en-w05-a13",
+ "weekId": "en-w05",
+ "language": "en",
+ "title": "Mais palavras, frases reais 7",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "wallet",
+     "translation": "carteira"
+    },
+    {
+     "term": "bored",
+     "translation": "entediado"
+    },
+    {
+     "term": "slowly",
+     "translation": "devagar"
+    },
+    {
+     "term": "police",
+     "translation": "polícia"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a13-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "wallet",
+     "translation": "carteira"
+    },
+    {
+     "term": "bored",
+     "translation": "entediado"
+    },
+    {
+     "term": "slowly",
+     "translation": "devagar"
+    },
+    {
+     "term": "police",
+     "translation": "polícia"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "understand",
+     "translation": "entender"
+    },
+    {
+     "term": "university",
+     "translation": "universidade"
+    },
+    {
+     "term": "plenty",
+     "translation": "bastante"
+    },
+    {
+     "term": "wide",
+     "translation": "largo"
+    },
+    {
+     "term": "suggest",
+     "translation": "sugerir"
+    }
+   ]
+  },
+  {
+   "id": "en-w05-a13-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "understand",
+     "translation": "entender"
+    },
+    {
+     "term": "university",
+     "translation": "universidade"
+    },
+    {
+     "term": "plenty",
+     "translation": "bastante"
+    },
+    {
+     "term": "wide",
+     "translation": "largo"
+    },
+    {
+     "term": "suggest",
+     "translation": "sugerir"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w05-a13-s1",
+   "explanation": "wallet = carteira",
+   "example": {
+    "text": "My wallet is brown.",
+    "translation": "Minha carteira é marrom."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "My wallet is brown.",
+   "rate": 0.8,
+   "options": [
+    "Você não está aborrecido, está?",
+    "Minha carteira é marrom.",
+    "Ela trabalha devagar."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você não está aborrecido, está?” se diz “You're not bored, are you?”.",
+    "",
+    "“Ela trabalha devagar.” se diz “She works slowly.”."
+   ]
+  },
+  {
+   "id": "en-w05-a13-s2",
+   "explanation": "bored = entediado",
+   "example": {
+    "text": "You're not bored, are you?",
+    "translation": "Você não está aborrecido, está?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você não está aborrecido, está?”",
+   "tokens": [
+    "You're",
+    "not",
+    "bored",
+    "are",
+    "you"
+   ],
+   "answer": "You're not bored are you"
+  },
+  {
+   "id": "en-w05-a13-s3",
+   "explanation": "slowly = devagar",
+   "example": {
+    "text": "She works slowly.",
+    "translation": "Ela trabalha devagar."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "She works ___. (Ela trabalha devagar.)",
+   "answers": [
+    "slowly"
+   ]
+  },
+  {
+   "id": "en-w05-a13-s4",
+   "explanation": "police = polícia",
+   "example": {
+    "text": "Please call the police.",
+    "translation": "Chama a polícia, por favor."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Please call the police.",
+   "rate": 0.8,
+   "options": [
+    "Eu entendo o que você está sentindo.",
+    "Ele trabalha na universidade.",
+    "Chama a polícia, por favor."
+   ],
+   "answer": 2,
+   "why": [
+    "“Eu entendo o que você está sentindo.” se diz “I understand how you feel.”.",
+    "“Ele trabalha na universidade.” se diz “He works in the university.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w05-a13-s5",
+   "explanation": "understand = entender",
+   "example": {
+    "text": "I understand how you feel.",
+    "translation": "Eu entendo o que você está sentindo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Eu entendo o que você está sentindo.”",
+   "tokens": [
+    "I",
+    "understand",
+    "how",
+    "you",
+    "feel"
+   ],
+   "answer": "I understand how you feel"
+  },
+  {
+   "id": "en-w05-a13-s6",
+   "explanation": "university = universidade",
+   "example": {
+    "text": "He works in the university.",
+    "translation": "Ele trabalha na universidade."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "He works in the ___. (Ele trabalha na universidade.)",
+   "answers": [
+    "university"
+   ]
+  },
+  {
+   "id": "en-w05-a13-s7",
+   "explanation": "plenty = bastante",
+   "example": {
+    "text": "There is plenty of food.",
+    "translation": "Há muita comida."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "There is plenty of food.",
+   "rate": 0.8,
+   "options": [
+    "A janela estava aberta de par em par.",
+    "Eu sugiro que você coma.",
+    "Há muita comida."
+   ],
+   "answer": 2,
+   "why": [
+    "“A janela estava aberta de par em par.” se diz “The window was wide open.”.",
+    "“Eu sugiro que você coma.” se diz “I suggest you eat it.”.",
+    ""
+   ]
+  },
+  {
+   "id": "en-w05-a13-s8",
+   "explanation": "wide = largo",
+   "example": {
+    "text": "The window was wide open.",
+    "translation": "A janela estava aberta de par em par."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “A janela estava aberta de par em par.”",
+   "tokens": [
+    "The",
+    "window",
+    "was",
+    "wide",
+    "open"
+   ],
+   "answer": "The window was wide open"
+  },
+  {
+   "id": "en-w05-a13-s9",
+   "explanation": "suggest = sugerir",
+   "example": {
+    "text": "I suggest you eat it.",
+    "translation": "Eu sugiro que você coma."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I ___ you eat it. (Eu sugiro que você coma.)",
+   "answers": [
+    "suggest"
+   ]
+  },
+  {
+   "id": "en-w05-a13-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "My wallet is brown.",
+   "answers": [
+    "My wallet is brown."
+   ],
+   "explanation": "Minha carteira é marrom.",
+   "lang": "en",
+   "example": {
+    "text": "My wallet is brown.",
+    "translation": "Minha carteira é marrom."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w05-a13-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "My wallet is brown.\nYou're not bored, are you?\nShe works slowly.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w05-a13-v1",
+   "term": "wallet",
+   "translation": "carteira",
+   "example": "My wallet is brown.",
+   "exampleTranslation": "Minha carteira é marrom."
+  },
+  {
+   "id": "en-w05-a13-v2",
+   "term": "bored",
+   "translation": "entediado",
+   "example": "You're not bored, are you?",
+   "exampleTranslation": "Você não está aborrecido, está?"
+  },
+  {
+   "id": "en-w05-a13-v3",
+   "term": "slowly",
+   "translation": "devagar",
+   "example": "She works slowly.",
+   "exampleTranslation": "Ela trabalha devagar."
+  },
+  {
+   "id": "en-w05-a13-v4",
+   "term": "police",
+   "translation": "polícia",
+   "example": "Please call the police.",
+   "exampleTranslation": "Chama a polícia, por favor."
+  },
+  {
+   "id": "en-w05-a13-v5",
+   "term": "understand",
+   "translation": "entender",
+   "example": "I understand how you feel.",
+   "exampleTranslation": "Eu entendo o que você está sentindo."
+  },
+  {
+   "id": "en-w05-a13-v6",
+   "term": "university",
+   "translation": "universidade",
+   "example": "He works in the university.",
+   "exampleTranslation": "Ele trabalha na universidade."
+  },
+  {
+   "id": "en-w05-a13-v7",
+   "term": "plenty",
+   "translation": "bastante",
+   "example": "There is plenty of food.",
+   "exampleTranslation": "Há muita comida."
+  },
+  {
+   "id": "en-w05-a13-v8",
+   "term": "wide",
+   "translation": "largo",
+   "example": "The window was wide open.",
+   "exampleTranslation": "A janela estava aberta de par em par."
+  },
+  {
+   "id": "en-w05-a13-v9",
+   "term": "suggest",
+   "translation": "sugerir",
+   "example": "I suggest you eat it.",
+   "exampleTranslation": "Eu sugiro que você coma."
+  }
+ ],
+ "sources": [
+  "9181439",
+  "4269260",
+  "1992475",
+  "238377",
+  "20315",
+  "3406331",
+  "268664",
+  "3725458",
+  "8926291"
+ ]
+}

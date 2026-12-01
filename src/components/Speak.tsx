@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Ear, Mic, Play, Square, Volume2 } from 'lucide-react'
 import type { Language } from '../lib/types'
 import { speak, stop } from '../lib/tts'
-import { closest, explainError } from '../lib/why'
+import { closest, explainError, understood } from '../lib/why'
 import { glossOf } from '../lib/content'
 import { matches } from '../lib/answers'
 import { canListen, hear } from '../lib/hear'
@@ -70,7 +70,7 @@ export function Speak({ text, lang }: { text: string; lang: Language }) {
             <p className="text-xs muted">Usa o reconhecimento de voz do navegador, que pode enviar o áudio ao fornecedor dele (no Chrome, o Google). Precisa de internet.</p>
             <div role="status">
               {heard === 'error' && <p className="text-sm">Não consegui ouvir. Tente mais perto do microfone.</p>}
-              {heard && typeof heard === 'object' && <p>Entendi: <b>{heard.text}</b>{ok ? ' ✓ Deu para entender tudo!' : ''}</p>}
+              {heard && typeof heard === 'object' && <p>Entendi: <b>{heard.text}</b><br />{ok ? 'Deu para entender tudo!' : `${understood(heard.text, text)} de ${understood(text, text)} palavras entendidas.`}</p>}
               {reasons.map((r) => <p key={r} className="text-sm">{r}</p>)}
             </div>
           </div>

@@ -2,31 +2,27 @@
  "id": "en-w14-a9",
  "weekId": "en-w14",
  "language": "en",
- "title": "Mais palavras, frases reais 3",
+ "title": "Mais palavras e conversa",
  "objective": "Aumentar o vocabulário com frases reais.",
  "steps": [
   {
    "type": "words",
    "items": [
     {
-     "term": "quality",
-     "translation": "qualidade"
+     "term": "lecture",
+     "translation": "palestra"
     },
     {
-     "term": "heat",
-     "translation": "calor"
+     "term": "degree",
+     "translation": "diploma, grau"
     },
     {
-     "term": "reply",
-     "translation": "responder"
+     "term": "scholarship",
+     "translation": "bolsa de estudos"
     },
     {
-     "term": "elevator",
-     "translation": "elevador"
-    },
-    {
-     "term": "certain",
-     "translation": "certo"
+     "term": "science",
+     "translation": "ciência"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "quality",
-     "translation": "qualidade"
+     "term": "lecture",
+     "translation": "palestra"
     },
     {
-     "term": "heat",
-     "translation": "calor"
+     "term": "degree",
+     "translation": "diploma, grau"
     },
     {
-     "term": "reply",
-     "translation": "responder"
+     "term": "scholarship",
+     "translation": "bolsa de estudos"
     },
     {
-     "term": "elevator",
-     "translation": "elevador"
-    },
-    {
-     "term": "certain",
-     "translation": "certo"
+     "term": "science",
+     "translation": "ciência"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "journey",
-     "translation": "viagem"
+     "term": "math",
+     "translation": "matemática"
     },
     {
-     "term": "apartment",
-     "translation": "apartamento"
+     "term": "geography",
+     "translation": "geografia"
     },
     {
-     "term": "nearly",
-     "translation": "quase"
+     "term": "biology",
+     "translation": "biologia"
     },
     {
-     "term": "remind",
-     "translation": "lembrar (alguém)"
+     "term": "chemistry",
+     "translation": "química"
     },
     {
-     "term": "admire",
-     "translation": "admirar"
+     "term": "physics",
+     "translation": "física"
     }
    ]
   },
@@ -91,232 +83,254 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "journey",
-     "translation": "viagem"
+     "term": "math",
+     "translation": "matemática"
     },
     {
-     "term": "apartment",
-     "translation": "apartamento"
+     "term": "geography",
+     "translation": "geografia"
     },
     {
-     "term": "nearly",
-     "translation": "quase"
+     "term": "biology",
+     "translation": "biologia"
     },
     {
-     "term": "remind",
-     "translation": "lembrar (alguém)"
+     "term": "chemistry",
+     "translation": "química"
     },
     {
-     "term": "admire",
-     "translation": "admirar"
+     "term": "physics",
+     "translation": "física"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w14-a9-s1",
-   "explanation": "quality = qualidade",
+   "explanation": "lecture = palestra",
    "example": {
-    "text": "We want a better quality of life.",
-    "translation": "Queremos uma melhor qualidade de vida."
+    "text": "His lecture started on time.",
+    "translation": "Sua palestra começou no tempo certo."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "We want a better quality of life.",
+   "text": "His lecture started on time.",
    "rate": 0.95,
    "options": [
-    "Eu não suporto este calor.",
-    "Queremos uma melhor qualidade de vida.",
-    "Como você respondeu?"
+    "Sou formado em Direito.",
+    "Sua palestra começou no tempo certo.",
+    "Consegui uma bolsa."
    ],
    "answer": 1,
    "why": [
-    "“Eu não suporto este calor.” se diz “I can't stand this heat.”.",
+    "“Sou formado em Direito.” se diz “I have a law degree.”.",
     "",
-    "“Como você respondeu?” se diz “How did you reply?”."
+    "“Consegui uma bolsa.” se diz “I got a scholarship.”."
    ]
   },
   {
    "id": "en-w14-a9-s2",
-   "explanation": "heat = calor",
+   "explanation": "degree = diploma, grau",
    "example": {
-    "text": "I can't stand this heat.",
-    "translation": "Eu não suporto este calor."
+    "text": "I have a law degree.",
+    "translation": "Sou formado em Direito."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu não suporto este calor.”",
+   "prompt": "Monte: “Sou formado em Direito.”",
    "tokens": [
     "I",
-    "can't",
-    "stand",
-    "this",
-    "heat"
+    "have",
+    "a",
+    "law",
+    "degree"
    ],
-   "answer": "I can't stand this heat"
+   "answer": "I have a law degree"
   },
   {
    "id": "en-w14-a9-s3",
-   "explanation": "reply = responder",
+   "explanation": "scholarship = bolsa de estudos",
    "example": {
-    "text": "How did you reply?",
-    "translation": "Como você respondeu?"
+    "text": "I got a scholarship.",
+    "translation": "Consegui uma bolsa."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "How did you ___? (Como você respondeu?)",
+   "prompt": "I got a ___. (Consegui uma bolsa.)",
    "answers": [
-    "reply"
+    "scholarship"
    ]
   },
   {
    "id": "en-w14-a9-s4",
-   "explanation": "elevator = elevador",
+   "explanation": "science = ciência",
    "example": {
-    "text": "I went down by elevator.",
-    "translation": "Eu desci de elevador."
+    "text": "I do not like science.",
+    "translation": "Não gosto da ciência."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I went down by elevator.",
+   "text": "I do not like science.",
    "rate": 0.95,
    "options": [
-    "Eu não sei ao certo.",
-    "Eu desci de elevador.",
-    "Que viagem agradável nós tivemos!"
+    "Preciso estudar matemática.",
+    "Não gosto da ciência.",
+    "Gosto de geografia e de história."
    ],
    "answer": 1,
    "why": [
-    "“Eu não sei ao certo.” se diz “I don't know for certain.”.",
+    "“Preciso estudar matemática.” se diz “I need to study math.”.",
     "",
-    "“Que viagem agradável nós tivemos!” se diz “What a pleasant journey we had!”."
+    "“Gosto de geografia e de história.” se diz “I like geography and history.”."
    ]
   },
   {
    "id": "en-w14-a9-s5",
-   "explanation": "certain = certo",
+   "explanation": "math = matemática",
    "example": {
-    "text": "I don't know for certain.",
-    "translation": "Eu não sei ao certo."
+    "text": "I need to study math.",
+    "translation": "Preciso estudar matemática."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu não sei ao certo.”",
+   "prompt": "Monte: “Preciso estudar matemática.”",
    "tokens": [
     "I",
-    "don't",
-    "know",
-    "for",
-    "certain"
+    "need",
+    "to",
+    "study",
+    "math"
    ],
-   "answer": "I don't know for certain"
+   "answer": "I need to study math"
   },
   {
    "id": "en-w14-a9-s6",
-   "explanation": "journey = viagem",
+   "explanation": "geography = geografia",
    "example": {
-    "text": "What a pleasant journey we had!",
-    "translation": "Que viagem agradável nós tivemos!"
+    "text": "I like geography and history.",
+    "translation": "Gosto de geografia e de história."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "What a pleasant ___ we had! (Que viagem agradável nós tivemos!)",
+   "prompt": "I like ___ and history. (Gosto de geografia e de história.)",
    "answers": [
-    "journey"
+    "geography"
    ]
   },
   {
    "id": "en-w14-a9-s7",
-   "explanation": "apartment = apartamento",
+   "explanation": "biology = biologia",
    "example": {
-    "text": "This is a great apartment.",
-    "translation": "Esse é um grande apartamento."
+    "text": "He is clever at biology.",
+    "translation": "Ele é bom em biologia."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is a great apartment.",
+   "text": "He is clever at biology.",
    "rate": 0.95,
    "options": [
-    "Minha tarefa está quase pronta.",
-    "Você me lembra alguém.",
-    "Esse é um grande apartamento."
+    "Ele é fraco em química.",
+    "Tenho problemas com a física.",
+    "Ele é bom em biologia."
    ],
    "answer": 2,
    "why": [
-    "“Minha tarefa está quase pronta.” se diz “My homework is nearly complete.”.",
-    "“Você me lembra alguém.” se diz “You remind me of someone.”.",
+    "“Ele é fraco em química.” se diz “He is poor at chemistry.”.",
+    "“Tenho problemas com a física.” se diz “I have trouble with physics.”.",
     ""
    ]
   },
   {
    "id": "en-w14-a9-s8",
-   "explanation": "nearly = quase",
+   "explanation": "chemistry = química",
    "example": {
-    "text": "My homework is nearly complete.",
-    "translation": "Minha tarefa está quase pronta."
+    "text": "He is poor at chemistry.",
+    "translation": "Ele é fraco em química."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Minha tarefa está quase pronta.”",
+   "prompt": "Monte: “Ele é fraco em química.”",
    "tokens": [
-    "My",
-    "homework",
+    "He",
     "is",
-    "nearly",
-    "complete"
+    "poor",
+    "at",
+    "chemistry"
    ],
-   "answer": "My homework is nearly complete"
+   "answer": "He is poor at chemistry"
   },
   {
    "id": "en-w14-a9-s9",
-   "explanation": "remind = lembrar (alguém)",
+   "explanation": "physics = física",
    "example": {
-    "text": "You remind me of someone.",
-    "translation": "Você me lembra alguém."
+    "text": "I have trouble with physics.",
+    "translation": "Tenho problemas com a física."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "You ___ me of someone. (Você me lembra alguém.)",
+   "prompt": "I have trouble with ___. (Tenho problemas com a física.)",
    "answers": [
-    "remind"
-   ]
-  },
-  {
-   "id": "en-w14-a9-s10",
-   "explanation": "admire = admirar",
-   "example": {
-    "text": "It's just that I admire you.",
-    "translation": "É só que eu admiro você."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "It's just that I admire you.",
-   "rate": 0.95,
-   "options": [
-    "Queremos uma melhor qualidade de vida.",
-    "Eu não suporto este calor.",
-    "É só que eu admiro você."
-   ],
-   "answer": 2,
-   "why": [
-    "“Queremos uma melhor qualidade de vida.” se diz “We want a better quality of life.”.",
-    "“Eu não suporto este calor.” se diz “I can't stand this heat.”.",
-    ""
+    "physics"
    ]
   },
   {
    "id": "en-w14-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "We want a better quality of life.",
+   "text": "His lecture started on time.",
    "answers": [
-    "We want a better quality of life."
+    "His lecture started on time."
    ],
-   "explanation": "Queremos uma melhor qualidade de vida.",
+   "explanation": "Sua palestra começou no tempo certo.",
    "lang": "en",
    "example": {
-    "text": "We want a better quality of life.",
-    "translation": "Queremos uma melhor qualidade de vida."
+    "text": "His lecture started on time.",
+    "translation": "Sua palestra começou no tempo certo."
+   }
+  },
+  {
+   "id": "en-w14-a9-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Man",
+   "line": {
+    "text": "Good evening. How can I help you?",
+    "translation": "Boa noite. Como posso ajudar?"
+   },
+   "options": [
+    {
+     "text": "The shower doesn't work.",
+     "translation": "O chuveiro não funciona.",
+     "ok": true,
+     "reply": {
+      "text": "I'm very sorry. We'll change your room.",
+      "translation": "Sinto muito. Vamos trocar o seu quarto."
+     }
+    },
+    {
+     "text": "I'd like to book a room.",
+     "translation": "Eu gostaria de reservar um quarto.",
+     "ok": true,
+     "reply": {
+      "text": "Of course. For how many days?",
+      "translation": "Claro. Para quantos dias?"
+     }
+    },
+    {
+     "text": "Give me a room now!",
+     "translation": "Me dê um quarto agora!",
+     "ok": false,
+     "reply": {
+      "text": "Excuse me?",
+      "translation": "Como é?"
+     },
+     "why": "A frase se entende, mas é grosseira. Use I'd like to… ou Could I…"
+    }
+   ],
+   "example": {
+    "text": "The shower doesn't work.",
+    "translation": "O chuveiro não funciona."
    }
   }
  ],
@@ -325,7 +339,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "We want a better quality of life.\nI can't stand this heat.\nHow did you reply?",
+  "model": "His lecture started on time.\nI have a law degree.\nI got a scholarship.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -335,85 +349,77 @@
  "vocabulary": [
   {
    "id": "en-w14-a9-v1",
-   "term": "quality",
-   "translation": "qualidade",
-   "example": "We want a better quality of life.",
-   "exampleTranslation": "Queremos uma melhor qualidade de vida."
+   "term": "lecture",
+   "translation": "palestra",
+   "example": "His lecture started on time.",
+   "exampleTranslation": "Sua palestra começou no tempo certo."
   },
   {
    "id": "en-w14-a9-v2",
-   "term": "heat",
-   "translation": "calor",
-   "example": "I can't stand this heat.",
-   "exampleTranslation": "Eu não suporto este calor."
+   "term": "degree",
+   "translation": "diploma, grau",
+   "example": "I have a law degree.",
+   "exampleTranslation": "Sou formado em Direito."
   },
   {
    "id": "en-w14-a9-v3",
-   "term": "reply",
-   "translation": "responder",
-   "example": "How did you reply?",
-   "exampleTranslation": "Como você respondeu?"
+   "term": "scholarship",
+   "translation": "bolsa de estudos",
+   "example": "I got a scholarship.",
+   "exampleTranslation": "Consegui uma bolsa."
   },
   {
    "id": "en-w14-a9-v4",
-   "term": "elevator",
-   "translation": "elevador",
-   "example": "I went down by elevator.",
-   "exampleTranslation": "Eu desci de elevador."
+   "term": "science",
+   "translation": "ciência",
+   "example": "I do not like science.",
+   "exampleTranslation": "Não gosto da ciência."
   },
   {
    "id": "en-w14-a9-v5",
-   "term": "certain",
-   "translation": "certo",
-   "example": "I don't know for certain.",
-   "exampleTranslation": "Eu não sei ao certo."
+   "term": "math",
+   "translation": "matemática",
+   "example": "I need to study math.",
+   "exampleTranslation": "Preciso estudar matemática."
   },
   {
    "id": "en-w14-a9-v6",
-   "term": "journey",
-   "translation": "viagem",
-   "example": "What a pleasant journey we had!",
-   "exampleTranslation": "Que viagem agradável nós tivemos!"
+   "term": "geography",
+   "translation": "geografia",
+   "example": "I like geography and history.",
+   "exampleTranslation": "Gosto de geografia e de história."
   },
   {
    "id": "en-w14-a9-v7",
-   "term": "apartment",
-   "translation": "apartamento",
-   "example": "This is a great apartment.",
-   "exampleTranslation": "Esse é um grande apartamento."
+   "term": "biology",
+   "translation": "biologia",
+   "example": "He is clever at biology.",
+   "exampleTranslation": "Ele é bom em biologia."
   },
   {
    "id": "en-w14-a9-v8",
-   "term": "nearly",
-   "translation": "quase",
-   "example": "My homework is nearly complete.",
-   "exampleTranslation": "Minha tarefa está quase pronta."
+   "term": "chemistry",
+   "translation": "química",
+   "example": "He is poor at chemistry.",
+   "exampleTranslation": "Ele é fraco em química."
   },
   {
    "id": "en-w14-a9-v9",
-   "term": "remind",
-   "translation": "lembrar (alguém)",
-   "example": "You remind me of someone.",
-   "exampleTranslation": "Você me lembra alguém."
-  },
-  {
-   "id": "en-w14-a9-v10",
-   "term": "admire",
-   "translation": "admirar",
-   "example": "It's just that I admire you.",
-   "exampleTranslation": "É só que eu admiro você."
+   "term": "physics",
+   "translation": "física",
+   "example": "I have trouble with physics.",
+   "exampleTranslation": "Tenho problemas com a física."
   }
  ],
  "sources": [
-  "8594527",
-  "433760",
-  "416890",
-  "253211",
-  "35179",
-  "36096",
-  "66822",
-  "251195",
-  "1060106",
-  "414942"
+  "430460",
+  "5859418",
+  "12118611",
+  "24007",
+  "258939",
+  "259416",
+  "300502",
+  "294218",
+  "261615"
  ]
 }

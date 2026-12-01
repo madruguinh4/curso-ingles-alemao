@@ -9,24 +9,24 @@
    "type": "words",
    "items": [
     {
+     "term": "December",
+     "translation": "dezembro"
+    },
+    {
      "term": "item",
      "translation": "item"
     },
     {
-     "term": "reflect",
-     "translation": "refletir"
+     "term": "fluently",
+     "translation": "fluentemente"
     },
     {
-     "term": "equal",
-     "translation": "igual"
+     "term": "gather",
+     "translation": "reunir"
     },
     {
-     "term": "breath",
-     "translation": "fôlego"
-    },
-    {
-     "term": "climate",
-     "translation": "clima"
+     "term": "praise",
+     "translation": "elogiar"
     }
    ]
   },
@@ -37,288 +37,232 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
+     "term": "December",
+     "translation": "dezembro"
+    },
+    {
      "term": "item",
      "translation": "item"
     },
     {
-     "term": "reflect",
-     "translation": "refletir"
+     "term": "fluently",
+     "translation": "fluentemente"
     },
     {
-     "term": "equal",
-     "translation": "igual"
+     "term": "gather",
+     "translation": "reunir"
     },
     {
-     "term": "breath",
-     "translation": "fôlego"
-    },
-    {
-     "term": "climate",
-     "translation": "clima"
-    }
-   ],
-   "explanation": "Essas palavras aparecem daqui a pouco."
-  },
-  {
-   "type": "words",
-   "items": [
-    {
-     "term": "artist",
-     "translation": "artista"
-    },
-    {
-     "term": "risk",
-     "translation": "risco"
-    },
-    {
-     "term": "pain",
-     "translation": "dor"
-    },
-    {
-     "term": "service",
-     "translation": "serviço"
-    },
-    {
-     "term": "season",
-     "translation": "estação do ano"
-    }
-   ]
-  },
-  {
-   "id": "en-w20-a7-m2",
-   "type": "match",
-   "skill": "reading",
-   "prompt": "Ligue os pares.",
-   "pairs": [
-    {
-     "term": "artist",
-     "translation": "artista"
-    },
-    {
-     "term": "risk",
-     "translation": "risco"
-    },
-    {
-     "term": "pain",
-     "translation": "dor"
-    },
-    {
-     "term": "service",
-     "translation": "serviço"
-    },
-    {
-     "term": "season",
-     "translation": "estação do ano"
+     "term": "praise",
+     "translation": "elogiar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w20-a7-s1",
+   "explanation": "December = dezembro",
+   "example": {
+    "text": "December is the last month of the year.",
+    "translation": "Dezembro é o último mês do ano."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "December is the last month of the year.",
+   "rate": 1.05,
+   "options": [
+    "Eu recebi um item que não encomendei.",
+    "Dezembro é o último mês do ano.",
+    "Você fala inglês fluentemente?"
+   ],
+   "answer": 1,
+   "why": [
+    "“Eu recebi um item que não encomendei.” se diz “I received an item that I didn't order.”.",
+    "",
+    "“Você fala inglês fluentemente?” se diz “Do you speak English fluently?”."
+   ]
+  },
+  {
+   "id": "en-w20-a7-s2",
    "explanation": "item = item",
    "example": {
     "text": "I received an item that I didn't order.",
     "translation": "Eu recebi um item que não encomendei."
    },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I received an item that I didn't order.",
-   "rate": 1.05,
-   "options": [
-    "Essa decisão se refletirá na sua carreira futura.",
-    "Eu recebi um item que não encomendei.",
-    "Quatro e cinco são nove."
-   ],
-   "answer": 1,
-   "why": [
-    "“Essa decisão se refletirá na sua carreira futura.” se diz “This decision will reflect on his future career.”.",
-    "",
-    "“Quatro e cinco são nove.” se diz “Four and five equal nine.”."
-   ]
-  },
-  {
-   "id": "en-w20-a7-s2",
-   "explanation": "reflect = refletir",
-   "example": {
-    "text": "This decision will reflect on his future career.",
-    "translation": "Essa decisão se refletirá na sua carreira futura."
-   },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Essa decisão se refletirá na sua carreira futura.”",
+   "prompt": "Monte: “Eu recebi um item que não encomendei.”",
    "tokens": [
-    "This",
-    "decision",
-    "will",
-    "reflect",
-    "on",
-    "his",
-    "future",
-    "career"
+    "I",
+    "received",
+    "an",
+    "item",
+    "that",
+    "I",
+    "didn't",
+    "order"
    ],
-   "answer": "This decision will reflect on his future career"
+   "answer": "I received an item that I didn't order"
   },
   {
    "id": "en-w20-a7-s3",
-   "explanation": "equal = igual",
+   "explanation": "fluently = fluentemente",
    "example": {
-    "text": "Four and five equal nine.",
-    "translation": "Quatro e cinco são nove."
+    "text": "Do you speak English fluently?",
+    "translation": "Você fala inglês fluentemente?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Four and five ___ nine. (Quatro e cinco são nove.)",
+   "prompt": "Do you speak English ___? (Você fala inglês fluentemente?)",
    "answers": [
-    "equal"
+    "fluently"
    ]
   },
   {
    "id": "en-w20-a7-s4",
-   "explanation": "breath = fôlego",
+   "explanation": "gather = reunir",
    "example": {
-    "text": "I ran out of breath.",
-    "translation": "Eu fiquei sem ar."
+    "text": "We have to gather information.",
+    "translation": "Temos que coletar informações."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I ran out of breath.",
+   "text": "We have to gather information.",
    "rate": 1.05,
    "options": [
-    "É um clima terrível.",
-    "O Brasil perdeu uma grande artista.",
-    "Eu fiquei sem ar."
+    "Ele recebeu muitos elogios.",
+    "Dezembro é o último mês do ano.",
+    "Temos que coletar informações."
    ],
    "answer": 2,
    "why": [
-    "“É um clima terrível.” se diz “It's a terrible climate.”.",
-    "“O Brasil perdeu uma grande artista.” se diz “Brazil lost a great artist.”.",
+    "“Ele recebeu muitos elogios.” se diz “He received a lot of praise.”.",
+    "“Dezembro é o último mês do ano.” se diz “December is the last month of the year.”.",
     ""
    ]
   },
   {
    "id": "en-w20-a7-s5",
-   "explanation": "climate = clima",
+   "explanation": "praise = elogiar",
    "example": {
-    "text": "It's a terrible climate.",
-    "translation": "É um clima terrível."
+    "text": "He received a lot of praise.",
+    "translation": "Ele recebeu muitos elogios."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “É um clima terrível.”",
+   "prompt": "Monte: “Ele recebeu muitos elogios.”",
    "tokens": [
-    "It's",
+    "He",
+    "received",
     "a",
-    "terrible",
-    "climate"
+    "lot",
+    "of",
+    "praise"
    ],
-   "answer": "It's a terrible climate"
-  },
-  {
-   "id": "en-w20-a7-s6",
-   "explanation": "artist = artista",
-   "example": {
-    "text": "Brazil lost a great artist.",
-    "translation": "O Brasil perdeu uma grande artista."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Brazil lost a great ___. (O Brasil perdeu uma grande artista.)",
-   "answers": [
-    "artist"
-   ]
-  },
-  {
-   "id": "en-w20-a7-s7",
-   "explanation": "risk = risco",
-   "example": {
-    "text": "I've taken a big risk.",
-    "translation": "Eu corri um grande risco."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I've taken a big risk.",
-   "rate": 1.05,
-   "options": [
-    "Não aguento esta dor.",
-    "O atendimento a clientes deles é ruim.",
-    "Eu corri um grande risco."
-   ],
-   "answer": 2,
-   "why": [
-    "“Não aguento esta dor.” se diz “I can't bear this pain.”.",
-    "“O atendimento a clientes deles é ruim.” se diz “Their customer service is poor.”.",
-    ""
-   ]
-  },
-  {
-   "id": "en-w20-a7-s8",
-   "explanation": "pain = dor",
-   "example": {
-    "text": "I can't bear this pain.",
-    "translation": "Não aguento esta dor."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Não aguento esta dor.”",
-   "tokens": [
-    "I",
-    "can't",
-    "bear",
-    "this",
-    "pain"
-   ],
-   "answer": "I can't bear this pain"
-  },
-  {
-   "id": "en-w20-a7-s9",
-   "explanation": "service = serviço",
-   "example": {
-    "text": "Their customer service is poor.",
-    "translation": "O atendimento a clientes deles é ruim."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Their customer ___ is poor. (O atendimento a clientes deles é ruim.)",
-   "answers": [
-    "service"
-   ]
-  },
-  {
-   "id": "en-w20-a7-s10",
-   "explanation": "season = estação do ano",
-   "example": {
-    "text": "Winter is my favorite season.",
-    "translation": "O inverno é a minha estação favorita."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Winter is my favorite season.",
-   "rate": 1.05,
-   "options": [
-    "Eu recebi um item que não encomendei.",
-    "Essa decisão se refletirá na sua carreira futura.",
-    "O inverno é a minha estação favorita."
-   ],
-   "answer": 2,
-   "why": [
-    "“Eu recebi um item que não encomendei.” se diz “I received an item that I didn't order.”.",
-    "“Essa decisão se refletirá na sua carreira futura.” se diz “This decision will reflect on his future career.”.",
-    ""
-   ]
+   "answer": "He received a lot of praise"
   },
   {
    "id": "en-w20-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "I received an item that I didn't order.",
+   "text": "December is the last month of the year.",
    "answers": [
-    "I received an item that I didn't order."
+    "December is the last month of the year."
    ],
-   "explanation": "Eu recebi um item que não encomendei.",
+   "explanation": "Dezembro é o último mês do ano.",
    "lang": "en",
    "example": {
-    "text": "I received an item that I didn't order.",
-    "translation": "Eu recebi um item que não encomendei."
+    "text": "December is the last month of the year.",
+    "translation": "Dezembro é o último mês do ano."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "A formal email",
+   "sentences": [
+    {
+     "text": "Dear Ms. Brown, I am writing about the job in your school.",
+     "translation": "Prezada Sra. Brown, escrevo a respeito da vaga na sua escola."
+    },
+    {
+     "text": "I have five years of experience and I am responsible for a team of six.",
+     "translation": "Tenho cinco anos de experiência e sou responsável por uma equipe de seis."
+    },
+    {
+     "text": "Please find my CV attached.",
+     "translation": "Segue meu currículo em anexo."
+    },
+    {
+     "text": "I look forward to hearing from you.",
+     "translation": "Aguardo sua resposta."
+    }
+   ]
+  },
+  {
+   "id": "en-w20-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que vai em anexo?",
+   "options": [
+    "Uma foto",
+    "O currículo",
+    "Um contrato"
+   ],
+   "answer": 1,
+   "explanation": "O currículo.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Please find my CV attached.",
+    "translation": "Segue meu currículo em anexo."
+   }
+  },
+  {
+   "id": "en-w20-a7-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Woman",
+   "line": {
+    "text": "Why do you want this job?",
+    "translation": "Por que você quer esta vaga?"
+   },
+   "options": [
+    {
+     "text": "I'd like to improve my English.",
+     "translation": "Gostaria de melhorar meu inglês.",
+     "ok": true,
+     "reply": {
+      "text": "Tell me about your experience.",
+      "translation": "Fale da sua experiência."
+     }
+    },
+    {
+     "text": "I'm used to working in a team.",
+     "translation": "Estou acostumado a trabalhar em equipe.",
+     "ok": true,
+     "reply": {
+      "text": "That's a strength.",
+      "translation": "Isso é um ponto forte."
+     }
+    },
+    {
+     "text": "Because I need money!",
+     "translation": "Porque preciso de dinheiro!",
+     "ok": false,
+     "reply": {
+      "text": "I see.",
+      "translation": "Entendo."
+     },
+     "why": "A frase está certa, mas em uma entrevista fale do que você oferece ou quer aprender."
+    }
+   ],
+   "example": {
+    "text": "I'd like to improve my English.",
+    "translation": "Gostaria de melhorar meu inglês."
    }
   }
  ],
@@ -327,7 +271,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "I received an item that I didn't order.\nThis decision will reflect on his future career.\nFour and five equal nine.",
+  "model": "December is the last month of the year.\nI received an item that I didn't order.\nDo you speak English fluently?",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -337,85 +281,45 @@
  "vocabulary": [
   {
    "id": "en-w20-a7-v1",
+   "term": "December",
+   "translation": "dezembro",
+   "example": "December is the last month of the year.",
+   "exampleTranslation": "Dezembro é o último mês do ano."
+  },
+  {
+   "id": "en-w20-a7-v2",
    "term": "item",
    "translation": "item",
    "example": "I received an item that I didn't order.",
    "exampleTranslation": "Eu recebi um item que não encomendei."
   },
   {
-   "id": "en-w20-a7-v2",
-   "term": "reflect",
-   "translation": "refletir",
-   "example": "This decision will reflect on his future career.",
-   "exampleTranslation": "Essa decisão se refletirá na sua carreira futura."
-  },
-  {
    "id": "en-w20-a7-v3",
-   "term": "equal",
-   "translation": "igual",
-   "example": "Four and five equal nine.",
-   "exampleTranslation": "Quatro e cinco são nove."
+   "term": "fluently",
+   "translation": "fluentemente",
+   "example": "Do you speak English fluently?",
+   "exampleTranslation": "Você fala inglês fluentemente?"
   },
   {
    "id": "en-w20-a7-v4",
-   "term": "breath",
-   "translation": "fôlego",
-   "example": "I ran out of breath.",
-   "exampleTranslation": "Eu fiquei sem ar."
+   "term": "gather",
+   "translation": "reunir",
+   "example": "We have to gather information.",
+   "exampleTranslation": "Temos que coletar informações."
   },
   {
    "id": "en-w20-a7-v5",
-   "term": "climate",
-   "translation": "clima",
-   "example": "It's a terrible climate.",
-   "exampleTranslation": "É um clima terrível."
-  },
-  {
-   "id": "en-w20-a7-v6",
-   "term": "artist",
-   "translation": "artista",
-   "example": "Brazil lost a great artist.",
-   "exampleTranslation": "O Brasil perdeu uma grande artista."
-  },
-  {
-   "id": "en-w20-a7-v7",
-   "term": "risk",
-   "translation": "risco",
-   "example": "I've taken a big risk.",
-   "exampleTranslation": "Eu corri um grande risco."
-  },
-  {
-   "id": "en-w20-a7-v8",
-   "term": "pain",
-   "translation": "dor",
-   "example": "I can't bear this pain.",
-   "exampleTranslation": "Não aguento esta dor."
-  },
-  {
-   "id": "en-w20-a7-v9",
-   "term": "service",
-   "translation": "serviço",
-   "example": "Their customer service is poor.",
-   "exampleTranslation": "O atendimento a clientes deles é ruim."
-  },
-  {
-   "id": "en-w20-a7-v10",
-   "term": "season",
-   "translation": "estação do ano",
-   "example": "Winter is my favorite season.",
-   "exampleTranslation": "O inverno é a minha estação favorita."
+   "term": "praise",
+   "translation": "elogiar",
+   "example": "He received a lot of praise.",
+   "exampleTranslation": "Ele recebeu muitos elogios."
   }
  ],
  "sources": [
+  "266506",
   "10533412",
-  "59499",
-  "11161413",
-  "259206",
-  "1190442",
-  "3064304",
-  "8400339",
-  "57812",
-  "5729827",
-  "2079"
+  "1230579",
+  "268519",
+  "301108"
  ]
 }

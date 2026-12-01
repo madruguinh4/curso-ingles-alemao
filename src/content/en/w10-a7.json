@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "vegetable",
-     "translation": "legume"
+     "term": "culture",
+     "translation": "cultura"
     },
     {
-     "term": "island",
-     "translation": "ilha"
+     "term": "review",
+     "translation": "revisão"
     },
     {
-     "term": "officer",
-     "translation": "policial, oficial"
+     "term": "usual",
+     "translation": "habitual"
     },
     {
-     "term": "professional",
-     "translation": "profissional"
-    },
-    {
-     "term": "tip",
-     "translation": "gorjeta, dica"
+     "term": "wood",
+     "translation": "madeira"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "vegetable",
-     "translation": "legume"
+     "term": "culture",
+     "translation": "cultura"
     },
     {
-     "term": "island",
-     "translation": "ilha"
+     "term": "review",
+     "translation": "revisão"
     },
     {
-     "term": "officer",
-     "translation": "policial, oficial"
+     "term": "usual",
+     "translation": "habitual"
     },
     {
-     "term": "professional",
-     "translation": "profissional"
-    },
-    {
-     "term": "tip",
-     "translation": "gorjeta, dica"
+     "term": "wood",
+     "translation": "madeira"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "truth",
-     "translation": "verdade"
+     "term": "habit",
+     "translation": "hábito"
     },
     {
-     "term": "even",
-     "translation": "até, mesmo"
+     "term": "Youth",
+     "translation": "juventude"
     },
     {
-     "term": "secret",
-     "translation": "segredo"
+     "term": "voice",
+     "translation": "voz"
     },
     {
-     "term": "attention",
-     "translation": "atenção"
-    },
-    {
-     "term": "diary",
-     "translation": "diário"
+     "term": "control",
+     "translation": "controlar"
     }
    ]
   },
@@ -91,233 +79,296 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "truth",
-     "translation": "verdade"
+     "term": "habit",
+     "translation": "hábito"
     },
     {
-     "term": "even",
-     "translation": "até, mesmo"
+     "term": "Youth",
+     "translation": "juventude"
     },
     {
-     "term": "secret",
-     "translation": "segredo"
+     "term": "voice",
+     "translation": "voz"
     },
     {
-     "term": "attention",
-     "translation": "atenção"
+     "term": "control",
+     "translation": "controlar"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "nature",
+     "translation": "natureza"
     },
     {
-     "term": "diary",
-     "translation": "diário"
+     "term": "cities",
+     "translation": "cidades"
+    },
+    {
+     "term": "bigger",
+     "translation": "maior"
+    },
+    {
+     "term": "think",
+     "translation": "achar, pensar"
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a7-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "nature",
+     "translation": "natureza"
+    },
+    {
+     "term": "cities",
+     "translation": "cidades"
+    },
+    {
+     "term": "bigger",
+     "translation": "maior"
+    },
+    {
+     "term": "think",
+     "translation": "achar, pensar"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w10-a7-s1",
-   "explanation": "vegetable = legume",
+   "explanation": "culture = cultura",
    "example": {
-    "text": "Is a tomato a fruit or a vegetable?",
-    "translation": "O tomate é uma fruta ou um legume?"
+    "text": "Dance is a beautiful part of every culture.",
+    "translation": "A dança é uma parte muito bonita de toda cultura."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Is a tomato a fruit or a vegetable?",
+   "text": "Dance is a beautiful part of every culture.",
    "rate": 0.95,
    "options": [
-    "Tom mora em uma pequena ilha.",
-    "Você é policial?",
-    "O tomate é uma fruta ou um legume?"
+    "Da próxima vez, revise com mais cuidado.",
+    "Você estava certo, como sempre.",
+    "A dança é uma parte muito bonita de toda cultura."
    ],
    "answer": 2,
    "why": [
-    "“Tom mora em uma pequena ilha.” se diz “Tom lives on a small island.”.",
-    "“Você é policial?” se diz “Are you a police officer?”.",
+    "“Da próxima vez, revise com mais cuidado.” se diz “Next time, review more carefully.”.",
+    "“Você estava certo, como sempre.” se diz “You were right as usual.”.",
     ""
    ]
   },
   {
    "id": "en-w10-a7-s2",
-   "explanation": "island = ilha",
+   "explanation": "review = revisão",
    "example": {
-    "text": "Tom lives on a small island.",
-    "translation": "Tom mora em uma pequena ilha."
+    "text": "Next time, review more carefully.",
+    "translation": "Da próxima vez, revise com mais cuidado."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Tom mora em uma pequena ilha.”",
+   "prompt": "Monte: “Da próxima vez, revise com mais cuidado.”",
    "tokens": [
-    "Tom",
-    "lives",
-    "on",
-    "a",
-    "small",
-    "island"
+    "Next",
+    "time",
+    "review",
+    "more",
+    "carefully"
    ],
-   "answer": "Tom lives on a small island"
+   "answer": "Next time review more carefully"
   },
   {
    "id": "en-w10-a7-s3",
-   "explanation": "officer = policial, oficial",
+   "explanation": "usual = habitual",
    "example": {
-    "text": "Are you a police officer?",
-    "translation": "Você é policial?"
+    "text": "You were right as usual.",
+    "translation": "Você estava certo, como sempre."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Are you a police ___? (Você é policial?)",
+   "prompt": "You were right as ___. (Você estava certo, como sempre.)",
    "answers": [
-    "officer"
+    "usual"
    ]
   },
   {
    "id": "en-w10-a7-s4",
-   "explanation": "professional = profissional",
+   "explanation": "wood = madeira",
    "example": {
-    "text": "Tom is a professional baseball player.",
-    "translation": "Tom é um jogador de beisebol profissional."
+    "text": "He doesn't have enough wood.",
+    "translation": "Ele não tem madeira suficiente."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Tom is a professional baseball player.",
+   "text": "He doesn't have enough wood.",
    "rate": 0.95,
    "options": [
-    "Tom é um jogador de beisebol profissional.",
-    "Você deixou gorjeta?",
-    "Existe apenas uma verdade!"
+    "Ele não tem madeira suficiente.",
+    "Grande é o poder do hábito.",
+    "A juventude é curta."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você deixou gorjeta?” se diz “Did you leave a tip?”.",
-    "“Existe apenas uma verdade!” se diz “There is only one truth!”."
+    "“Grande é o poder do hábito.” se diz “Great is the power of habit.”.",
+    "“A juventude é curta.” se diz “Youth is short.”."
    ]
   },
   {
    "id": "en-w10-a7-s5",
-   "explanation": "tip = gorjeta, dica",
+   "explanation": "habit = hábito",
    "example": {
-    "text": "Did you leave a tip?",
-    "translation": "Você deixou gorjeta?"
+    "text": "Great is the power of habit.",
+    "translation": "Grande é o poder do hábito."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você deixou gorjeta?”",
+   "prompt": "Monte: “Grande é o poder do hábito.”",
    "tokens": [
-    "Did",
-    "you",
-    "leave",
-    "a",
-    "tip"
+    "Great",
+    "is",
+    "the",
+    "power",
+    "of",
+    "habit"
    ],
-   "answer": "Did you leave a tip"
+   "answer": "Great is the power of habit"
   },
   {
    "id": "en-w10-a7-s6",
-   "explanation": "truth = verdade",
+   "explanation": "Youth = juventude",
    "example": {
-    "text": "There is only one truth!",
-    "translation": "Existe apenas uma verdade!"
+    "text": "Youth is short.",
+    "translation": "A juventude é curta."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "There is only one ___! (Existe apenas uma verdade!)",
+   "prompt": "___ is short. (A juventude é curta.)",
    "answers": [
-    "truth"
+    "Youth"
    ]
   },
   {
    "id": "en-w10-a7-s7",
-   "explanation": "even = até, mesmo",
+   "explanation": "voice = voz",
    "example": {
-    "text": "I work even on Sunday.",
-    "translation": "Eu trabalho até no domingo."
+    "text": "He has a deep voice.",
+    "translation": "Ele tem uma voz grave."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I work even on Sunday.",
+   "text": "He has a deep voice.",
    "rate": 0.95,
    "options": [
-    "Eu trabalho até no domingo.",
-    "Vamos manter isso em segredo.",
-    "Não prestem atenção ao que ela diz."
+    "Ele tem uma voz grave.",
+    "Tenho tudo sob controle.",
+    "Ele é bom por natureza."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Vamos manter isso em segredo.” se diz “Let's keep this a secret.”.",
-    "“Não prestem atenção ao que ela diz.” se diz “Don't pay attention to her.”."
+    "“Tenho tudo sob controle.” se diz “I have everything under control.”.",
+    "“Ele é bom por natureza.” se diz “He's good by nature.”."
    ]
   },
   {
    "id": "en-w10-a7-s8",
-   "explanation": "secret = segredo",
+   "explanation": "control = controlar",
    "example": {
-    "text": "Let's keep this a secret.",
-    "translation": "Vamos manter isso em segredo."
+    "text": "I have everything under control.",
+    "translation": "Tenho tudo sob controle."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Vamos manter isso em segredo.”",
+   "prompt": "Monte: “Tenho tudo sob controle.”",
    "tokens": [
-    "Let's",
-    "keep",
-    "this",
-    "a",
-    "secret"
+    "I",
+    "have",
+    "everything",
+    "under",
+    "control"
    ],
-   "answer": "Let's keep this a secret"
+   "answer": "I have everything under control"
   },
   {
    "id": "en-w10-a7-s9",
-   "explanation": "attention = atenção",
+   "explanation": "nature = natureza",
    "example": {
-    "text": "Don't pay attention to her.",
-    "translation": "Não prestem atenção ao que ela diz."
+    "text": "He's good by nature.",
+    "translation": "Ele é bom por natureza."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Don't pay ___ to her. (Não prestem atenção ao que ela diz.)",
+   "prompt": "He's good by ___. (Ele é bom por natureza.)",
    "answers": [
-    "attention"
-   ]
-  },
-  {
-   "id": "en-w10-a7-s10",
-   "explanation": "diary = diário",
-   "example": {
-    "text": "Do you keep a diary?",
-    "translation": "Você mantém um diário?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Do you keep a diary?",
-   "rate": 0.95,
-   "options": [
-    "Você mantém um diário?",
-    "O tomate é uma fruta ou um legume?",
-    "Tom mora em uma pequena ilha."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“O tomate é uma fruta ou um legume?” se diz “Is a tomato a fruit or a vegetable?”.",
-    "“Tom mora em uma pequena ilha.” se diz “Tom lives on a small island.”."
+    "nature"
    ]
   },
   {
    "id": "en-w10-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Is a tomato a fruit or a vegetable?",
+   "text": "Dance is a beautiful part of every culture.",
    "answers": [
-    "Is a tomato a fruit or a vegetable?"
+    "Dance is a beautiful part of every culture."
    ],
-   "explanation": "O tomate é uma fruta ou um legume?",
+   "explanation": "A dança é uma parte muito bonita de toda cultura.",
    "lang": "en",
    "example": {
-    "text": "Is a tomato a fruit or a vegetable?",
-    "translation": "O tomate é uma fruta ou um legume?"
+    "text": "Dance is a beautiful part of every culture.",
+    "translation": "A dança é uma parte muito bonita de toda cultura."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Three cities",
+   "sentences": [
+    {
+     "text": "London is bigger than Bristol, but Bristol is cheaper.",
+     "translation": "Londres é maior que Bristol, mas Bristol é mais barata."
+    },
+    {
+     "text": "Rio is the most beautiful city I know.",
+     "translation": "O Rio é a cidade mais bonita que conheço."
+    },
+    {
+     "text": "The weather in London is worse than in Rio.",
+     "translation": "O clima em Londres é pior que no Rio."
+    },
+    {
+     "text": "I think Rio is the best city for me.",
+     "translation": "Acho que o Rio é a melhor cidade para mim."
+    }
+   ]
+  },
+  {
+   "id": "en-w10-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Qual cidade é mais barata que Londres?",
+   "options": [
+    "Rio",
+    "Nenhuma",
+    "Bristol"
+   ],
+   "answer": 2,
+   "explanation": "Bristol.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "London is bigger than Bristol, but Bristol is cheaper.",
+    "translation": "Londres é maior que Bristol, mas Bristol é mais barata."
    }
   }
  ],
@@ -326,7 +377,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Is a tomato a fruit or a vegetable?\nTom lives on a small island.\nAre you a police officer?",
+  "model": "Dance is a beautiful part of every culture.\nNext time, review more carefully.\nYou were right as usual.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -336,85 +387,91 @@
  "vocabulary": [
   {
    "id": "en-w10-a7-v1",
-   "term": "vegetable",
-   "translation": "legume",
-   "example": "Is a tomato a fruit or a vegetable?",
-   "exampleTranslation": "O tomate é uma fruta ou um legume?"
+   "term": "culture",
+   "translation": "cultura",
+   "example": "Dance is a beautiful part of every culture.",
+   "exampleTranslation": "A dança é uma parte muito bonita de toda cultura."
   },
   {
    "id": "en-w10-a7-v2",
-   "term": "island",
-   "translation": "ilha",
-   "example": "Tom lives on a small island.",
-   "exampleTranslation": "Tom mora em uma pequena ilha."
+   "term": "review",
+   "translation": "revisão",
+   "example": "Next time, review more carefully.",
+   "exampleTranslation": "Da próxima vez, revise com mais cuidado."
   },
   {
    "id": "en-w10-a7-v3",
-   "term": "officer",
-   "translation": "policial, oficial",
-   "example": "Are you a police officer?",
-   "exampleTranslation": "Você é policial?"
+   "term": "usual",
+   "translation": "habitual",
+   "example": "You were right as usual.",
+   "exampleTranslation": "Você estava certo, como sempre."
   },
   {
    "id": "en-w10-a7-v4",
-   "term": "professional",
-   "translation": "profissional",
-   "example": "Tom is a professional baseball player.",
-   "exampleTranslation": "Tom é um jogador de beisebol profissional."
+   "term": "wood",
+   "translation": "madeira",
+   "example": "He doesn't have enough wood.",
+   "exampleTranslation": "Ele não tem madeira suficiente."
   },
   {
    "id": "en-w10-a7-v5",
-   "term": "tip",
-   "translation": "gorjeta, dica",
-   "example": "Did you leave a tip?",
-   "exampleTranslation": "Você deixou gorjeta?"
+   "term": "habit",
+   "translation": "hábito",
+   "example": "Great is the power of habit.",
+   "exampleTranslation": "Grande é o poder do hábito."
   },
   {
    "id": "en-w10-a7-v6",
-   "term": "truth",
-   "translation": "verdade",
-   "example": "There is only one truth!",
-   "exampleTranslation": "Existe apenas uma verdade!"
+   "term": "Youth",
+   "translation": "juventude",
+   "example": "Youth is short.",
+   "exampleTranslation": "A juventude é curta."
   },
   {
    "id": "en-w10-a7-v7",
-   "term": "even",
-   "translation": "até, mesmo",
-   "example": "I work even on Sunday.",
-   "exampleTranslation": "Eu trabalho até no domingo."
+   "term": "voice",
+   "translation": "voz",
+   "example": "He has a deep voice.",
+   "exampleTranslation": "Ele tem uma voz grave."
   },
   {
    "id": "en-w10-a7-v8",
-   "term": "secret",
-   "translation": "segredo",
-   "example": "Let's keep this a secret.",
-   "exampleTranslation": "Vamos manter isso em segredo."
+   "term": "control",
+   "translation": "controlar",
+   "example": "I have everything under control.",
+   "exampleTranslation": "Tenho tudo sob controle."
   },
   {
    "id": "en-w10-a7-v9",
-   "term": "attention",
-   "translation": "atenção",
-   "example": "Don't pay attention to her.",
-   "exampleTranslation": "Não prestem atenção ao que ela diz."
+   "term": "nature",
+   "translation": "natureza",
+   "example": "He's good by nature.",
+   "exampleTranslation": "Ele é bom por natureza."
   },
   {
-   "id": "en-w10-a7-v10",
-   "term": "diary",
-   "translation": "diário",
-   "example": "Do you keep a diary?",
-   "exampleTranslation": "Você mantém um diário?"
+   "id": "en-w10-a7-x2",
+   "term": "bigger",
+   "translation": "maior",
+   "example": "London is bigger than Bristol, but Bristol is cheaper.",
+   "exampleTranslation": "Londres é maior que Bristol, mas Bristol é mais barata."
+  },
+  {
+   "id": "en-w10-a7-x3",
+   "term": "think",
+   "translation": "achar, pensar",
+   "example": "I think Rio is the best city for me.",
+   "exampleTranslation": "Acho que o Rio é a melhor cidade para mim."
   }
  ],
  "sources": [
-  "37444",
-  "8233347",
-  "2784510",
-  "1494227",
-  "2423",
-  "182211",
-  "6019",
-  "55421",
-  "1533764",
-  "15872"
+  "680612",
+  "886288",
+  "3356295",
+  "8316620",
+  "369558",
+  "12313927",
+  "286978",
+  "1127839",
+  "528204"
  ]
 }

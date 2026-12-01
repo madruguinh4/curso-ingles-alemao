@@ -69,10 +69,6 @@
     {
      "term": "froh",
      "translation": "contente"
-    },
-    {
-     "term": "verheiratet",
-     "translation": "casado"
     }
    ]
   },
@@ -97,10 +93,6 @@
     {
      "term": "froh",
      "translation": "contente"
-    },
-    {
-     "term": "verheiratet",
-     "translation": "casado"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -109,8 +101,8 @@
    "type": "words",
    "items": [
     {
-     "term": "traurig",
-     "translation": "triste"
+     "term": "verheiratet",
+     "translation": "casado"
     },
     {
      "term": "zwei",
@@ -137,8 +129,8 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "traurig",
-     "translation": "triste"
+     "term": "verheiratet",
+     "translation": "casado"
     },
     {
      "term": "zwei",
@@ -322,29 +314,6 @@
    ]
   },
   {
-   "id": "de-w01-a7-s10",
-   "explanation": "traurig = triste",
-   "example": {
-    "text": "Bist du traurig?",
-    "translation": "Você está triste?"
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Bist du traurig?",
-   "rate": 0.8,
-   "options": [
-    "Você está triste?",
-    "Você tem certeza?",
-    "Ele vem logo."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Você tem certeza?” se diz “Bist du sicher?”.",
-    "“Ele vem logo.” se diz “Er kommt gleich.”."
-   ]
-  },
-  {
    "id": "de-w01-a7-d",
    "type": "dictation",
    "skill": "listening",
@@ -405,6 +374,51 @@
    "example": {
     "text": "Er kommt aus Japan.",
     "translation": "Ele vem do Japão."
+   }
+  },
+  {
+   "id": "de-w01-a7-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Lukas",
+   "line": {
+    "text": "Woher kommst du?",
+    "translation": "De onde você vem?"
+   },
+   "options": [
+    {
+     "text": "Ich komme aus Brasilien.",
+     "translation": "Eu venho do Brasil.",
+     "ok": true,
+     "reply": {
+      "text": "Freut mich!",
+      "translation": "Prazer!"
+     }
+    },
+    {
+     "text": "Aus Brasilien. Und du?",
+     "translation": "Do Brasil. E você?",
+     "ok": true,
+     "reply": {
+      "text": "Ich komme aus Japan.",
+      "translation": "Eu venho do Japão."
+     }
+    },
+    {
+     "text": "Auf Wiedersehen!",
+     "translation": "Até logo!",
+     "ok": false,
+     "reply": {
+      "text": "Woher kommst du?",
+      "translation": "De onde você vem?"
+     },
+     "why": "Ele perguntou de onde você vem; Auf Wiedersehen é para se despedir."
+    }
+   ],
+   "example": {
+    "text": "Ich komme aus Brasilien.",
+    "translation": "Eu venho do Brasil."
    }
   }
  ],
@@ -485,13 +499,6 @@
    "exampleTranslation": "É casado?"
   },
   {
-   "id": "de-w01-a7-v10",
-   "term": "traurig",
-   "translation": "triste",
-   "example": "Bist du traurig?",
-   "exampleTranslation": "Você está triste?"
-  },
-  {
    "id": "de-w01-a7-x3",
    "term": "das",
    "translation": "o, a, isso",
@@ -515,7 +522,6 @@
   "545360",
   "4164334",
   "1872040",
-  "501314",
-  "1872025"
+  "501314"
  ]
 }

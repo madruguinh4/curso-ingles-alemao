@@ -9,16 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "halten",
-     "translation": "segurar, parar"
-    },
-    {
      "term": "Entschuldigen",
      "translation": "desculpar"
     },
     {
-     "term": "versuche",
-     "translation": "(eu) tento"
+     "term": "Herrn",
+     "translation": "senhor (depois do verbo)"
+    },
+    {
+     "term": "Puppe",
+     "translation": "boneca"
+    },
+    {
+     "term": "Kartoffeln",
+     "translation": "batatas"
     }
    ]
   },
@@ -29,16 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "halten",
-     "translation": "segurar, parar"
-    },
-    {
      "term": "Entschuldigen",
      "translation": "desculpar"
     },
     {
-     "term": "versuche",
-     "translation": "(eu) tento"
+     "term": "Herrn",
+     "translation": "senhor (depois do verbo)"
+    },
+    {
+     "term": "Puppe",
+     "translation": "boneca"
+    },
+    {
+     "term": "Kartoffeln",
+     "translation": "batatas"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -47,20 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "Sinn",
-     "translation": "sentido"
+     "term": "die Unterkunft",
+     "translation": "hospedagem"
     },
     {
-     "term": "unglaublich",
-     "translation": "incrível"
+     "term": "die Wiese",
+     "translation": "gramado"
     },
     {
-     "term": "meint",
-     "translation": "(ele) acha"
+     "term": "die Mannschaft",
+     "translation": "time"
     },
     {
-     "term": "unserer",
-     "translation": "nossa (depois de in, mit)"
+     "term": "das Prozent",
+     "translation": "por cento"
+    },
+    {
+     "term": "Kollegen",
+     "translation": "colegas"
     }
    ]
   },
@@ -71,173 +83,284 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "Sinn",
-     "translation": "sentido"
+     "term": "die Unterkunft",
+     "translation": "hospedagem"
     },
     {
-     "term": "unglaublich",
-     "translation": "incrível"
+     "term": "die Wiese",
+     "translation": "gramado"
     },
     {
-     "term": "meint",
-     "translation": "(ele) acha"
+     "term": "die Mannschaft",
+     "translation": "time"
     },
     {
-     "term": "unserer",
-     "translation": "nossa (depois de in, mit)"
+     "term": "das Prozent",
+     "translation": "por cento"
+    },
+    {
+     "term": "Kollegen",
+     "translation": "colegas"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w19-a7-s1",
-   "explanation": "halten = segurar, parar",
-   "example": {
-    "text": "Nicht alle Menschen halten ihre Versprechen.",
-    "translation": "As pessoas nem sempre cumprem o que prometem."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Nicht alle Menschen halten ihre Versprechen.",
-   "rate": 1.05,
-   "options": [
-    "As pessoas nem sempre cumprem o que prometem.",
-    "Com licença, fala português?",
-    "Estou tentando aprender inglês."
-   ],
-   "answer": 0,
-   "why": [
-    "",
-    "“Com licença, fala português?” se diz “Entschuldigen Sie, sprechen Sie Portugiesisch?”.",
-    "“Estou tentando aprender inglês.” se diz “Ich versuche Englisch zu lernen.”."
-   ]
-  },
-  {
-   "id": "de-w19-a7-s2",
    "explanation": "Entschuldigen = desculpar",
    "example": {
     "text": "Entschuldigen Sie, sprechen Sie Portugiesisch?",
     "translation": "Com licença, fala português?"
    },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Entschuldigen Sie, sprechen Sie Portugiesisch?",
+   "rate": 1.05,
+   "options": [
+    "Com licença, fala português?",
+    "É o dia do Senhor.",
+    "A minha irmã brinca de boneca."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“É o dia do Senhor.” se diz “Das ist der Tag des Herrn.”.",
+    "“A minha irmã brinca de boneca.” se diz “Meine Schwester spielt mit einer Puppe.”."
+   ]
+  },
+  {
+   "id": "de-w19-a7-s2",
+   "explanation": "Herrn = senhor (depois do verbo)",
+   "example": {
+    "text": "Das ist der Tag des Herrn.",
+    "translation": "É o dia do Senhor."
+   },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Com licença, fala português?”",
+   "prompt": "Monte: “É o dia do Senhor.”",
    "tokens": [
-    "Entschuldigen",
-    "Sie",
-    "sprechen",
-    "Sie",
-    "Portugiesisch"
+    "Das",
+    "ist",
+    "der",
+    "Tag",
+    "des",
+    "Herrn"
    ],
-   "answer": "Entschuldigen Sie sprechen Sie Portugiesisch"
+   "answer": "Das ist der Tag des Herrn"
   },
   {
    "id": "de-w19-a7-s3",
-   "explanation": "versuche = (eu) tento",
+   "explanation": "Puppe = boneca",
    "example": {
-    "text": "Ich versuche Englisch zu lernen.",
-    "translation": "Estou tentando aprender inglês."
+    "text": "Meine Schwester spielt mit einer Puppe.",
+    "translation": "A minha irmã brinca de boneca."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich ___ Englisch zu lernen. (Estou tentando aprender inglês.)",
+   "prompt": "Meine Schwester spielt mit einer ___. (A minha irmã brinca de boneca.)",
    "answers": [
-    "versuche"
+    "Puppe"
    ]
   },
   {
    "id": "de-w19-a7-s4",
-   "explanation": "Sinn = sentido",
+   "explanation": "Kartoffeln = batatas",
    "example": {
-    "text": "Ich kann den Sinn nicht verstehen.",
-    "translation": "Não estou conseguindo entender o sentido."
+    "text": "Kartoffeln sind billig.",
+    "translation": "As batatas são baratas."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Ich kann den Sinn nicht verstehen.",
+   "text": "Kartoffeln sind billig.",
    "rate": 1.05,
    "options": [
-    "Ela aprendeu inglês incrivelmente rápido.",
-    "Não estou conseguindo entender o sentido.",
-    "Eu não entendo o que ele quer dizer."
+    "A hospedagem foi barata.",
+    "As batatas são baratas.",
+    "As crianças brincam no gramado."
    ],
    "answer": 1,
    "why": [
-    "“Ela aprendeu inglês incrivelmente rápido.” se diz “Sie hat unglaublich schnell Englisch gelernt.”.",
+    "“A hospedagem foi barata.” se diz “Die Unterkunft war billig.”.",
     "",
-    "“Eu não entendo o que ele quer dizer.” se diz “Ich verstehe nicht, was er meint.”."
+    "“As crianças brincam no gramado.” se diz “Die Kinder spielen auf der Wiese.”."
    ]
   },
   {
    "id": "de-w19-a7-s5",
-   "explanation": "unglaublich = incrível",
+   "explanation": "Unterkunft = hospedagem",
    "example": {
-    "text": "Sie hat unglaublich schnell Englisch gelernt.",
-    "translation": "Ela aprendeu inglês incrivelmente rápido."
+    "text": "Die Unterkunft war billig.",
+    "translation": "A hospedagem foi barata."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Ela aprendeu inglês incrivelmente rápido.”",
+   "prompt": "Monte: “A hospedagem foi barata.”",
    "tokens": [
-    "Sie",
-    "hat",
-    "unglaublich",
-    "schnell",
-    "Englisch",
-    "gelernt"
+    "Die",
+    "Unterkunft",
+    "war",
+    "billig"
    ],
-   "answer": "Sie hat unglaublich schnell Englisch gelernt"
+   "answer": "Die Unterkunft war billig"
   },
   {
    "id": "de-w19-a7-s6",
-   "explanation": "meint = (ele) acha",
+   "explanation": "Wiese = gramado",
    "example": {
-    "text": "Ich verstehe nicht, was er meint.",
-    "translation": "Eu não entendo o que ele quer dizer."
+    "text": "Die Kinder spielen auf der Wiese.",
+    "translation": "As crianças brincam no gramado."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Ich verstehe nicht, was er ___. (Eu não entendo o que ele quer dizer.)",
+   "prompt": "Die Kinder spielen auf der ___. (As crianças brincam no gramado.)",
    "answers": [
-    "meint"
+    "Wiese"
    ]
   },
   {
    "id": "de-w19-a7-s7",
-   "explanation": "unserer = nossa (depois de in, mit)",
+   "explanation": "Mannschaft = time",
    "example": {
-    "text": "Alle Schüler auf unserer Schule lernen Französisch.",
-    "translation": "Todos os alunos da nossa escola estudam francês."
+    "text": "Meine Mannschaft spielt heute.",
+    "translation": "Meu time joga hoje."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Alle Schüler auf unserer Schule lernen Französisch.",
+   "text": "Meine Mannschaft spielt heute.",
    "rate": 1.05,
    "options": [
-    "As pessoas nem sempre cumprem o que prometem.",
-    "Todos os alunos da nossa escola estudam francês.",
+    "Só um por cento está certo.",
+    "Meu time joga hoje.",
     "Com licença, fala português?"
    ],
    "answer": 1,
    "why": [
-    "“As pessoas nem sempre cumprem o que prometem.” se diz “Nicht alle Menschen halten ihre Versprechen.”.",
+    "“Só um por cento está certo.” se diz “Nur ein Prozent ist richtig.”.",
     "",
     "“Com licença, fala português?” se diz “Entschuldigen Sie, sprechen Sie Portugiesisch?”."
    ]
   },
   {
+   "id": "de-w19-a7-s8",
+   "explanation": "Prozent = por cento",
+   "example": {
+    "text": "Nur ein Prozent ist richtig.",
+    "translation": "Só um por cento está certo."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Só um por cento está certo.”",
+   "tokens": [
+    "Nur",
+    "ein",
+    "Prozent",
+    "ist",
+    "richtig"
+   ],
+   "answer": "Nur ein Prozent ist richtig"
+  },
+  {
    "id": "de-w19-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Nicht alle Menschen halten ihre Versprechen.",
+   "text": "Entschuldigen Sie, sprechen Sie Portugiesisch?",
    "answers": [
-    "Nicht alle Menschen halten ihre Versprechen."
+    "Entschuldigen Sie, sprechen Sie Portugiesisch?"
    ],
-   "explanation": "As pessoas nem sempre cumprem o que prometem.",
+   "explanation": "Com licença, fala português?",
    "lang": "de",
    "example": {
-    "text": "Nicht alle Menschen halten ihre Versprechen.",
-    "translation": "As pessoas nem sempre cumprem o que prometem."
+    "text": "Entschuldigen Sie, sprechen Sie Portugiesisch?",
+    "translation": "Com licença, fala português?"
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Arbeit zu Hause",
+   "sentences": [
+    {
+     "text": "Einige arbeiten gern zu Hause, weil es dort ruhig ist.",
+     "translation": "Alguns gostam de trabalhar em casa, porque lá é tranquilo."
+    },
+    {
+     "text": "Andere vermissen ihre Kollegen, deshalb gehen sie ins Büro.",
+     "translation": "Outros sentem falta dos colegas, por isso vão ao escritório."
+    },
+    {
+     "text": "Obwohl ich neben dem Büro wohne, bleibe ich lieber zu Hause.",
+     "translation": "Embora eu more ao lado do escritório, prefiro ficar em casa."
+    },
+    {
+     "text": "Trotzdem arbeite ich nie im Bett!",
+     "translation": "Mesmo assim, nunca trabalho na cama!"
+    }
+   ]
+  },
+  {
+   "id": "de-w19-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que a pessoa nunca faz?",
+   "options": [
+    "Fica em casa",
+    "Trabalha na cama",
+    "Vê os colegas"
+   ],
+   "answer": 1,
+   "explanation": "Trabalha na cama.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Trotzdem arbeite ich nie im Bett!",
+    "translation": "Mesmo assim, nunca trabalho na cama!"
+   }
+  },
+  {
+   "id": "de-w19-a7-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Kinder sollten keine Handys haben.",
+    "translation": "Crianças não deveriam ter celular."
+   },
+   "options": [
+    {
+     "text": "Da stimme ich dir zu.",
+     "translation": "Nisso concordo com você.",
+     "ok": true,
+     "reply": {
+      "text": "Sie sollten mehr spielen.",
+      "translation": "Elas deveriam brincar mais."
+     }
+    },
+    {
+     "text": "Das sehe ich anders.",
+     "translation": "Vejo de outro jeito.",
+     "ok": true,
+     "reply": {
+      "text": "Warum denn?",
+      "translation": "Por quê?"
+     }
+    },
+    {
+     "text": "Ich bin dir zu.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "Concordar é zustimmen: Da stimme ich dir zu."
+    }
+   ],
+   "example": {
+    "text": "Da stimme ich dir zu.",
+    "translation": "Nisso concordo com você."
    }
   }
  ],
@@ -246,7 +369,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Nicht alle Menschen halten ihre Versprechen.\nEntschuldigen Sie, sprechen Sie Portugiesisch?\nIch versuche Englisch zu lernen.",
+  "model": "Entschuldigen Sie, sprechen Sie Portugiesisch?\nDas ist der Tag des Herrn.\nMeine Schwester spielt mit einer Puppe.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -256,61 +379,72 @@
  "vocabulary": [
   {
    "id": "de-w19-a7-v1",
-   "term": "halten",
-   "translation": "segurar, parar",
-   "example": "Nicht alle Menschen halten ihre Versprechen.",
-   "exampleTranslation": "As pessoas nem sempre cumprem o que prometem."
-  },
-  {
-   "id": "de-w19-a7-v2",
    "term": "Entschuldigen",
    "translation": "desculpar",
    "example": "Entschuldigen Sie, sprechen Sie Portugiesisch?",
    "exampleTranslation": "Com licença, fala português?"
   },
   {
+   "id": "de-w19-a7-v2",
+   "term": "Herrn",
+   "translation": "senhor (depois do verbo)",
+   "example": "Das ist der Tag des Herrn.",
+   "exampleTranslation": "É o dia do Senhor."
+  },
+  {
    "id": "de-w19-a7-v3",
-   "term": "versuche",
-   "translation": "(eu) tento",
-   "example": "Ich versuche Englisch zu lernen.",
-   "exampleTranslation": "Estou tentando aprender inglês."
+   "term": "Puppe",
+   "translation": "boneca",
+   "example": "Meine Schwester spielt mit einer Puppe.",
+   "exampleTranslation": "A minha irmã brinca de boneca."
   },
   {
    "id": "de-w19-a7-v4",
-   "term": "Sinn",
-   "translation": "sentido",
-   "example": "Ich kann den Sinn nicht verstehen.",
-   "exampleTranslation": "Não estou conseguindo entender o sentido."
+   "term": "Kartoffeln",
+   "translation": "batatas",
+   "example": "Kartoffeln sind billig.",
+   "exampleTranslation": "As batatas são baratas."
   },
   {
    "id": "de-w19-a7-v5",
-   "term": "unglaublich",
-   "translation": "incrível",
-   "example": "Sie hat unglaublich schnell Englisch gelernt.",
-   "exampleTranslation": "Ela aprendeu inglês incrivelmente rápido."
+   "term": "die Unterkunft",
+   "translation": "hospedagem",
+   "example": "Die Unterkunft war billig.",
+   "exampleTranslation": "A hospedagem foi barata."
   },
   {
    "id": "de-w19-a7-v6",
-   "term": "meint",
-   "translation": "(ele) acha",
-   "example": "Ich verstehe nicht, was er meint.",
-   "exampleTranslation": "Eu não entendo o que ele quer dizer."
+   "term": "die Wiese",
+   "translation": "gramado",
+   "example": "Die Kinder spielen auf der Wiese.",
+   "exampleTranslation": "As crianças brincam no gramado."
   },
   {
    "id": "de-w19-a7-v7",
-   "term": "unserer",
-   "translation": "nossa (depois de in, mit)",
-   "example": "Alle Schüler auf unserer Schule lernen Französisch.",
-   "exampleTranslation": "Todos os alunos da nossa escola estudam francês."
+   "term": "die Mannschaft",
+   "translation": "time",
+   "example": "Meine Mannschaft spielt heute.",
+   "exampleTranslation": "Meu time joga hoje."
+  },
+  {
+   "id": "de-w19-a7-v8",
+   "term": "das Prozent",
+   "translation": "por cento",
+   "example": "Nur ein Prozent ist richtig.",
+   "exampleTranslation": "Só um por cento está certo."
+  },
+  {
+   "id": "de-w19-a7-x1",
+   "term": "Kollegen",
+   "translation": "colegas",
+   "example": "Andere vermissen ihre Kollegen, deshalb gehen sie ins Büro.",
+   "exampleTranslation": "Outros sentem falta dos colegas, por isso vão ao escritório."
   }
  ],
  "sources": [
-  "13685919",
   "9591306",
-  "714612",
-  "668252",
-  "10673634",
-  "9942097",
-  "2578039"
+  "1243534",
+  "811471",
+  "2158486"
  ]
 }

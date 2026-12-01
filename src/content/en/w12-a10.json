@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "fantastic",
-     "translation": "fantástico"
+     "term": "mushroom",
+     "translation": "cogumelo"
     },
     {
-     "term": "quit",
-     "translation": "largar"
+     "term": "pear",
+     "translation": "pera"
     },
     {
-     "term": "Anyway",
-     "translation": "de qualquer modo"
+     "term": "peach",
+     "translation": "pêssego"
     },
     {
-     "term": "cross",
-     "translation": "atravessar"
-    },
-    {
-     "term": "himself",
-     "translation": "ele mesmo"
+     "term": "cherry",
+     "translation": "cereja"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "fantastic",
-     "translation": "fantástico"
+     "term": "mushroom",
+     "translation": "cogumelo"
     },
     {
-     "term": "quit",
-     "translation": "largar"
+     "term": "pear",
+     "translation": "pera"
     },
     {
-     "term": "Anyway",
-     "translation": "de qualquer modo"
+     "term": "peach",
+     "translation": "pêssego"
     },
     {
-     "term": "cross",
-     "translation": "atravessar"
-    },
-    {
-     "term": "himself",
-     "translation": "ele mesmo"
+     "term": "cherry",
+     "translation": "cereja"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,24 @@
    "type": "words",
    "items": [
     {
-     "term": "ill",
-     "translation": "doente"
+     "term": "strawberry",
+     "translation": "morango"
     },
     {
-     "term": "violin",
-     "translation": "violino"
+     "term": "melon",
+     "translation": "melão"
     },
     {
-     "term": "gas",
-     "translation": "gasolina"
+     "term": "flour",
+     "translation": "farinha"
     },
     {
-     "term": "suit",
-     "translation": "terno"
+     "term": "pasta",
+     "translation": "massa"
     },
     {
-     "term": "somewhere",
-     "translation": "em algum lugar"
+     "term": "steak",
+     "translation": "bife"
     }
    ]
   },
@@ -91,231 +83,206 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "ill",
-     "translation": "doente"
+     "term": "strawberry",
+     "translation": "morango"
     },
     {
-     "term": "violin",
-     "translation": "violino"
+     "term": "melon",
+     "translation": "melão"
     },
     {
-     "term": "gas",
-     "translation": "gasolina"
+     "term": "flour",
+     "translation": "farinha"
     },
     {
-     "term": "suit",
-     "translation": "terno"
+     "term": "pasta",
+     "translation": "massa"
     },
     {
-     "term": "somewhere",
-     "translation": "em algum lugar"
+     "term": "steak",
+     "translation": "bife"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w12-a10-s1",
-   "explanation": "fantastic = fantástico",
+   "explanation": "mushroom = cogumelo",
    "example": {
-    "text": "This is a fantastic place.",
-    "translation": "Esse lugar é fantástico."
+    "text": "This mushroom isn't good to eat.",
+    "translation": "Este cogumelo não é bom para comer."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "This is a fantastic place.",
+   "text": "This mushroom isn't good to eat.",
    "rate": 0.95,
    "options": [
-    "Esse lugar é fantástico.",
-    "Você quer sair?",
-    "Enfim, eu não gosto."
+    "Este cogumelo não é bom para comer.",
+    "Isto é uma pera.",
+    "O pêssego é uma fruta deliciosa."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Você quer sair?” se diz “Do you want to quit?”.",
-    "“Enfim, eu não gosto.” se diz “Anyway, I don't like it.”."
+    "“Isto é uma pera.” se diz “This is a pear.”.",
+    "“O pêssego é uma fruta deliciosa.” se diz “The peach is a delicious fruit.”."
    ]
   },
   {
    "id": "en-w12-a10-s2",
-   "explanation": "quit = largar",
+   "explanation": "pear = pera",
    "example": {
-    "text": "Do you want to quit?",
-    "translation": "Você quer sair?"
+    "text": "This is a pear.",
+    "translation": "Isto é uma pera."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Você quer sair?”",
+   "prompt": "Monte: “Isto é uma pera.”",
    "tokens": [
-    "Do",
-    "you",
-    "want",
-    "to",
-    "quit"
+    "This",
+    "is",
+    "a",
+    "pear"
    ],
-   "answer": "Do you want to quit"
+   "answer": "This is a pear"
   },
   {
    "id": "en-w12-a10-s3",
-   "explanation": "Anyway = de qualquer modo",
+   "explanation": "peach = pêssego",
    "example": {
-    "text": "Anyway, I don't like it.",
-    "translation": "Enfim, eu não gosto."
+    "text": "The peach is a delicious fruit.",
+    "translation": "O pêssego é uma fruta deliciosa."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "___, I don't like it. (Enfim, eu não gosto.)",
+   "prompt": "The ___ is a delicious fruit. (O pêssego é uma fruta deliciosa.)",
    "answers": [
-    "Anyway"
+    "peach"
    ]
   },
   {
    "id": "en-w12-a10-s4",
-   "explanation": "cross = atravessar",
+   "explanation": "cherry = cereja",
    "example": {
-    "text": "Let's cross here.",
-    "translation": "Vamos atravessar aqui."
+    "text": "The cherry is red.",
+    "translation": "A cereja é vermelha."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Let's cross here.",
+   "text": "The cherry is red.",
    "rate": 0.95,
    "options": [
-    "Vamos atravessar aqui.",
-    "Ele está lá sozinho.",
-    "Estava doente ontem."
+    "A cereja é vermelha.",
+    "Eu gosto de sorvete de morango.",
+    "Há um melão sobre a mesa."
    ],
    "answer": 0,
    "why": [
     "",
-    "“Ele está lá sozinho.” se diz “He's there by himself.”.",
-    "“Estava doente ontem.” se diz “I was ill yesterday.”."
+    "“Eu gosto de sorvete de morango.” se diz “I like strawberry ice cream.”.",
+    "“Há um melão sobre a mesa.” se diz “There is a melon on the table.”."
    ]
   },
   {
    "id": "en-w12-a10-s5",
-   "explanation": "himself = ele mesmo",
+   "explanation": "strawberry = morango",
    "example": {
-    "text": "He's there by himself.",
-    "translation": "Ele está lá sozinho."
+    "text": "I like strawberry ice cream.",
+    "translation": "Eu gosto de sorvete de morango."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Ele está lá sozinho.”",
+   "prompt": "Monte: “Eu gosto de sorvete de morango.”",
    "tokens": [
-    "He's",
-    "there",
-    "by",
-    "himself"
+    "I",
+    "like",
+    "strawberry",
+    "ice",
+    "cream"
    ],
-   "answer": "He's there by himself"
+   "answer": "I like strawberry ice cream"
   },
   {
    "id": "en-w12-a10-s6",
-   "explanation": "ill = doente",
+   "explanation": "melon = melão",
    "example": {
-    "text": "I was ill yesterday.",
-    "translation": "Estava doente ontem."
+    "text": "There is a melon on the table.",
+    "translation": "Há um melão sobre a mesa."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I was ___ yesterday. (Estava doente ontem.)",
+   "prompt": "There is a ___ on the table. (Há um melão sobre a mesa.)",
    "answers": [
-    "ill"
+    "melon"
    ]
   },
   {
    "id": "en-w12-a10-s7",
-   "explanation": "violin = violino",
+   "explanation": "flour = farinha",
    "example": {
-    "text": "Do you have a violin?",
-    "translation": "Você tem um violino?"
+    "text": "Mix flour with two eggs.",
+    "translation": "Misture a farinha com dois ovos."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Do you have a violin?",
+   "text": "Mix flour with two eggs.",
    "rate": 0.95,
    "options": [
-    "Eu vou comprar gasolina.",
-    "Você tem um violino?",
-    "Não tenho terno."
+    "Eu quero macarrão.",
+    "Misture a farinha com dois ovos.",
+    "Esse bife esta bem passado."
    ],
    "answer": 1,
    "why": [
-    "“Eu vou comprar gasolina.” se diz “I'm going to buy gas.”.",
+    "“Eu quero macarrão.” se diz “I want pasta.”.",
     "",
-    "“Não tenho terno.” se diz “I don't have a suit.”."
+    "“Esse bife esta bem passado.” se diz “The steak is well done.”."
    ]
   },
   {
    "id": "en-w12-a10-s8",
-   "explanation": "gas = gasolina",
+   "explanation": "pasta = massa",
    "example": {
-    "text": "I'm going to buy gas.",
-    "translation": "Eu vou comprar gasolina."
+    "text": "I want pasta.",
+    "translation": "Eu quero macarrão."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu vou comprar gasolina.”",
+   "prompt": "Monte: “Eu quero macarrão.”",
    "tokens": [
-    "I'm",
-    "going",
-    "to",
-    "buy",
-    "gas"
+    "I",
+    "want",
+    "pasta"
    ],
-   "answer": "I'm going to buy gas"
+   "answer": "I want pasta"
   },
   {
    "id": "en-w12-a10-s9",
-   "explanation": "suit = terno",
+   "explanation": "steak = bife",
    "example": {
-    "text": "I don't have a suit.",
-    "translation": "Não tenho terno."
+    "text": "The steak is well done.",
+    "translation": "Esse bife esta bem passado."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "I don't have a ___. (Não tenho terno.)",
+   "prompt": "The ___ is well done. (Esse bife esta bem passado.)",
    "answers": [
-    "suit"
-   ]
-  },
-  {
-   "id": "en-w12-a10-s10",
-   "explanation": "somewhere = em algum lugar",
-   "example": {
-    "text": "I know it's there somewhere.",
-    "translation": "Eu sei que está lá em algum lugar."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "I know it's there somewhere.",
-   "rate": 0.95,
-   "options": [
-    "Esse lugar é fantástico.",
-    "Eu sei que está lá em algum lugar.",
-    "Você quer sair?"
-   ],
-   "answer": 1,
-   "why": [
-    "“Esse lugar é fantástico.” se diz “This is a fantastic place.”.",
-    "",
-    "“Você quer sair?” se diz “Do you want to quit?”."
+    "steak"
    ]
   },
   {
    "id": "en-w12-a10-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "This is a fantastic place.",
+   "text": "This mushroom isn't good to eat.",
    "answers": [
-    "This is a fantastic place."
+    "This mushroom isn't good to eat."
    ],
-   "explanation": "Esse lugar é fantástico.",
+   "explanation": "Este cogumelo não é bom para comer.",
    "lang": "en",
    "example": {
-    "text": "This is a fantastic place.",
-    "translation": "Esse lugar é fantástico."
+    "text": "This mushroom isn't good to eat.",
+    "translation": "Este cogumelo não é bom para comer."
    }
   }
  ],
@@ -324,7 +291,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "This is a fantastic place.\nDo you want to quit?\nAnyway, I don't like it.",
+  "model": "This mushroom isn't good to eat.\nThis is a pear.\nThe peach is a delicious fruit.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -334,85 +301,77 @@
  "vocabulary": [
   {
    "id": "en-w12-a10-v1",
-   "term": "fantastic",
-   "translation": "fantástico",
-   "example": "This is a fantastic place.",
-   "exampleTranslation": "Esse lugar é fantástico."
+   "term": "mushroom",
+   "translation": "cogumelo",
+   "example": "This mushroom isn't good to eat.",
+   "exampleTranslation": "Este cogumelo não é bom para comer."
   },
   {
    "id": "en-w12-a10-v2",
-   "term": "quit",
-   "translation": "largar",
-   "example": "Do you want to quit?",
-   "exampleTranslation": "Você quer sair?"
+   "term": "pear",
+   "translation": "pera",
+   "example": "This is a pear.",
+   "exampleTranslation": "Isto é uma pera."
   },
   {
    "id": "en-w12-a10-v3",
-   "term": "Anyway",
-   "translation": "de qualquer modo",
-   "example": "Anyway, I don't like it.",
-   "exampleTranslation": "Enfim, eu não gosto."
+   "term": "peach",
+   "translation": "pêssego",
+   "example": "The peach is a delicious fruit.",
+   "exampleTranslation": "O pêssego é uma fruta deliciosa."
   },
   {
    "id": "en-w12-a10-v4",
-   "term": "cross",
-   "translation": "atravessar",
-   "example": "Let's cross here.",
-   "exampleTranslation": "Vamos atravessar aqui."
+   "term": "cherry",
+   "translation": "cereja",
+   "example": "The cherry is red.",
+   "exampleTranslation": "A cereja é vermelha."
   },
   {
    "id": "en-w12-a10-v5",
-   "term": "himself",
-   "translation": "ele mesmo",
-   "example": "He's there by himself.",
-   "exampleTranslation": "Ele está lá sozinho."
+   "term": "strawberry",
+   "translation": "morango",
+   "example": "I like strawberry ice cream.",
+   "exampleTranslation": "Eu gosto de sorvete de morango."
   },
   {
    "id": "en-w12-a10-v6",
-   "term": "ill",
-   "translation": "doente",
-   "example": "I was ill yesterday.",
-   "exampleTranslation": "Estava doente ontem."
+   "term": "melon",
+   "translation": "melão",
+   "example": "There is a melon on the table.",
+   "exampleTranslation": "Há um melão sobre a mesa."
   },
   {
    "id": "en-w12-a10-v7",
-   "term": "violin",
-   "translation": "violino",
-   "example": "Do you have a violin?",
-   "exampleTranslation": "Você tem um violino?"
+   "term": "flour",
+   "translation": "farinha",
+   "example": "Mix flour with two eggs.",
+   "exampleTranslation": "Misture a farinha com dois ovos."
   },
   {
    "id": "en-w12-a10-v8",
-   "term": "gas",
-   "translation": "gasolina",
-   "example": "I'm going to buy gas.",
-   "exampleTranslation": "Eu vou comprar gasolina."
+   "term": "pasta",
+   "translation": "massa",
+   "example": "I want pasta.",
+   "exampleTranslation": "Eu quero macarrão."
   },
   {
    "id": "en-w12-a10-v9",
-   "term": "suit",
-   "translation": "terno",
-   "example": "I don't have a suit.",
-   "exampleTranslation": "Não tenho terno."
-  },
-  {
-   "id": "en-w12-a10-v10",
-   "term": "somewhere",
-   "translation": "em algum lugar",
-   "example": "I know it's there somewhere.",
-   "exampleTranslation": "Eu sei que está lá em algum lugar."
+   "term": "steak",
+   "translation": "bife",
+   "example": "The steak is well done.",
+   "exampleTranslation": "Esse bife esta bem passado."
   }
  ],
  "sources": [
-  "4013788",
-  "2011468",
-  "36979",
-  "61576",
-  "8526018",
-  "257804",
-  "69795",
-  "8926645",
-  "2276024",
-  "3820681"
+  "7492844",
+  "3084103",
+  "11142847",
+  "3660171",
+  "1129683",
+  "379048",
+  "2835471",
+  "8986623",
+  "50297"
  ]
 }

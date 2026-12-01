@@ -1,0 +1,432 @@
+{
+ "id": "de-w11-a10",
+ "weekId": "de-w11",
+ "language": "de",
+ "title": "Mais palavras e conversa",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "November",
+     "translation": "novembro"
+    },
+    {
+     "term": "häufig",
+     "translation": "frequente"
+    },
+    {
+     "term": "die Decke",
+     "translation": "teto, cobertor"
+    },
+    {
+     "term": "der Pullover",
+     "translation": "suéter"
+    },
+    {
+     "term": "sonnig",
+     "translation": "ensolarado"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a10-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "November",
+     "translation": "novembro"
+    },
+    {
+     "term": "häufig",
+     "translation": "frequente"
+    },
+    {
+     "term": "die Decke",
+     "translation": "teto, cobertor"
+    },
+    {
+     "term": "der Pullover",
+     "translation": "suéter"
+    },
+    {
+     "term": "sonnig",
+     "translation": "ensolarado"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "das Schaf",
+     "translation": "ovelha"
+    },
+    {
+     "term": "der Juni",
+     "translation": "junho"
+    },
+    {
+     "term": "der Oktober",
+     "translation": "outubro"
+    },
+    {
+     "term": "das Datum",
+     "translation": "data"
+    },
+    {
+     "term": "rufe",
+     "translation": "(eu) ligo"
+    }
+   ]
+  },
+  {
+   "id": "de-w11-a10-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Schaf",
+     "translation": "ovelha"
+    },
+    {
+     "term": "der Juni",
+     "translation": "junho"
+    },
+    {
+     "term": "der Oktober",
+     "translation": "outubro"
+    },
+    {
+     "term": "das Datum",
+     "translation": "data"
+    },
+    {
+     "term": "rufe",
+     "translation": "(eu) ligo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w11-a10-s1",
+   "explanation": "November = novembro",
+   "example": {
+    "text": "Im November werde ich heiraten.",
+    "translation": "Em novembro eu irei me casar."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Im November werde ich heiraten.",
+   "rate": 0.95,
+   "options": [
+    "Assim, brigaremos frequentemente.",
+    "O teto é branco.",
+    "Em novembro eu irei me casar."
+   ],
+   "answer": 2,
+   "why": [
+    "“Assim, brigaremos frequentemente.” se diz “Deshalb streiten wir uns häufig.”.",
+    "“O teto é branco.” se diz “Die Decke ist weiß.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w11-a10-s2",
+   "explanation": "häufig = frequente",
+   "example": {
+    "text": "Deshalb streiten wir uns häufig.",
+    "translation": "Assim, brigaremos frequentemente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Assim, brigaremos frequentemente.”",
+   "tokens": [
+    "Deshalb",
+    "streiten",
+    "wir",
+    "uns",
+    "häufig"
+   ],
+   "answer": "Deshalb streiten wir uns häufig"
+  },
+  {
+   "id": "de-w11-a10-s3",
+   "explanation": "Decke = teto, cobertor",
+   "example": {
+    "text": "Die Decke ist weiß.",
+    "translation": "O teto é branco."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist weiß. (O teto é branco.)",
+   "answers": [
+    "Decke"
+   ]
+  },
+  {
+   "id": "de-w11-a10-s4",
+   "explanation": "Pullover = suéter",
+   "example": {
+    "text": "Der Pullover ist sehr warm.",
+    "translation": "O suéter é muito quente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Der Pullover ist sehr warm.",
+   "rate": 0.95,
+   "options": [
+    "O suéter é muito quente.",
+    "Amanhã vai fazer sol.",
+    "A ovelha é branca."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Amanhã vai fazer sol.” se diz “Morgen wird es sonnig.”.",
+    "“A ovelha é branca.” se diz “Das Schaf ist weiß.”."
+   ]
+  },
+  {
+   "id": "de-w11-a10-s5",
+   "explanation": "sonnig = ensolarado",
+   "example": {
+    "text": "Morgen wird es sonnig.",
+    "translation": "Amanhã vai fazer sol."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Amanhã vai fazer sol.”",
+   "tokens": [
+    "Morgen",
+    "wird",
+    "es",
+    "sonnig"
+   ],
+   "answer": "Morgen wird es sonnig"
+  },
+  {
+   "id": "de-w11-a10-s6",
+   "explanation": "Schaf = ovelha",
+   "example": {
+    "text": "Das Schaf ist weiß.",
+    "translation": "A ovelha é branca."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Das ___ ist weiß. (A ovelha é branca.)",
+   "answers": [
+    "Schaf"
+   ]
+  },
+  {
+   "id": "de-w11-a10-s7",
+   "explanation": "Juni = junho",
+   "example": {
+    "text": "Im Juni habe ich Geburtstag.",
+    "translation": "Em junho é meu aniversário."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Im Juni habe ich Geburtstag.",
+   "rate": 0.95,
+   "options": [
+    "Em junho é meu aniversário.",
+    "Em outubro começa a esfriar.",
+    "Que data é hoje?"
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Em outubro começa a esfriar.” se diz “Im Oktober wird es kalt.”.",
+    "“Que data é hoje?” se diz “Welches Datum ist heute?”."
+   ]
+  },
+  {
+   "id": "de-w11-a10-s8",
+   "explanation": "Oktober = outubro",
+   "example": {
+    "text": "Im Oktober wird es kalt.",
+    "translation": "Em outubro começa a esfriar."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Em outubro começa a esfriar.”",
+   "tokens": [
+    "Im",
+    "Oktober",
+    "wird",
+    "es",
+    "kalt"
+   ],
+   "answer": "Im Oktober wird es kalt"
+  },
+  {
+   "id": "de-w11-a10-s9",
+   "explanation": "Datum = data",
+   "example": {
+    "text": "Welches Datum ist heute?",
+    "translation": "Que data é hoje?"
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Welches ___ ist heute? (Que data é hoje?)",
+   "answers": [
+    "Datum"
+   ]
+  },
+  {
+   "id": "de-w11-a10-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Im November werde ich heiraten.",
+   "answers": [
+    "Im November werde ich heiraten."
+   ],
+   "explanation": "Em novembro eu irei me casar.",
+   "lang": "de",
+   "example": {
+    "text": "Im November werde ich heiraten.",
+    "translation": "Em novembro eu irei me casar."
+   }
+  },
+  {
+   "id": "de-w11-a10-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Tom",
+   "line": {
+    "text": "Es regnet. Was machen wir?",
+    "translation": "Está chovendo. O que fazemos?"
+   },
+   "options": [
+    {
+     "text": "Wenn es regnet, bleiben wir zu Hause.",
+     "translation": "Se chove, ficamos em casa.",
+     "ok": true,
+     "reply": {
+      "text": "Gut, ich koche.",
+      "translation": "Certo, eu cozinho."
+     }
+    },
+    {
+     "text": "Gehen wir ins Museum!",
+     "translation": "Vamos ao museu!",
+     "ok": true,
+     "reply": {
+      "text": "Toll, ich rufe ein Taxi.",
+      "translation": "Legal, vou chamar um táxi."
+     }
+    },
+    {
+     "text": "Wenn es regnet, wir bleiben hier.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "Depois da parte com wenn vem logo o verbo: bleiben wir."
+    }
+   ],
+   "example": {
+    "text": "Wenn es regnet, bleiben wir zu Hause.",
+    "translation": "Se chove, ficamos em casa."
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w11-a10-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Im November werde ich heiraten.\nDeshalb streiten wir uns häufig.\nDie Decke ist weiß.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w11-a10-v1",
+   "term": "November",
+   "translation": "novembro",
+   "example": "Im November werde ich heiraten.",
+   "exampleTranslation": "Em novembro eu irei me casar."
+  },
+  {
+   "id": "de-w11-a10-v2",
+   "term": "häufig",
+   "translation": "frequente",
+   "example": "Deshalb streiten wir uns häufig.",
+   "exampleTranslation": "Assim, brigaremos frequentemente."
+  },
+  {
+   "id": "de-w11-a10-v3",
+   "term": "die Decke",
+   "translation": "teto, cobertor",
+   "example": "Die Decke ist weiß.",
+   "exampleTranslation": "O teto é branco."
+  },
+  {
+   "id": "de-w11-a10-v4",
+   "term": "der Pullover",
+   "translation": "suéter",
+   "example": "Der Pullover ist sehr warm.",
+   "exampleTranslation": "O suéter é muito quente."
+  },
+  {
+   "id": "de-w11-a10-v5",
+   "term": "sonnig",
+   "translation": "ensolarado",
+   "example": "Morgen wird es sonnig.",
+   "exampleTranslation": "Amanhã vai fazer sol."
+  },
+  {
+   "id": "de-w11-a10-v6",
+   "term": "das Schaf",
+   "translation": "ovelha",
+   "example": "Das Schaf ist weiß.",
+   "exampleTranslation": "A ovelha é branca."
+  },
+  {
+   "id": "de-w11-a10-v7",
+   "term": "der Juni",
+   "translation": "junho",
+   "example": "Im Juni habe ich Geburtstag.",
+   "exampleTranslation": "Em junho é meu aniversário."
+  },
+  {
+   "id": "de-w11-a10-v8",
+   "term": "der Oktober",
+   "translation": "outubro",
+   "example": "Im Oktober wird es kalt.",
+   "exampleTranslation": "Em outubro começa a esfriar."
+  },
+  {
+   "id": "de-w11-a10-v9",
+   "term": "das Datum",
+   "translation": "data",
+   "example": "Welches Datum ist heute?",
+   "exampleTranslation": "Que data é hoje?"
+  },
+  {
+   "id": "de-w11-a10-x1",
+   "term": "rufe",
+   "translation": "(eu) ligo",
+   "example": "Toll, ich rufe ein Taxi.",
+   "exampleTranslation": "Legal, vou chamar um táxi."
+  }
+ ],
+ "sources": [
+  "5173051",
+  "1241990"
+ ]
+}

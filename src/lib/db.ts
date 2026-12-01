@@ -124,6 +124,10 @@ export class AppDB extends Dexie {
       assessments: '++id, enrollmentId, [enrollmentId+weekNumber]',
     })
     this.version(3).stores({ reviews: '++id, enrollmentId, vocabId, at' })
+    // Cópias restauradas por versões antigas deixaram datas como texto: o cartão nunca vencia.
+    this.version(4).upgrade((tx) => tx.table('cards').toCollection().modify((c: Record<string, unknown>) => {
+      for (const k of ['due', 'last_review']) if (typeof c[k] === 'string') c[k] = new Date(c[k] as string)
+    }))
   }
 }
 
@@ -158,4 +162,5 @@ export async function recordStudyDay(enrollmentId: number, date: string): Promis
   if (!exists) await db.studyDays.add({ enrollmentId, date })
   // Avisa o servidor de lembretes (se o aluno ativou push). Nunca bloqueia nem quebra offline.
   import('./push').then((m) => m.syncStudy(date)).catch(() => {})
+  import('./cloud').then((m) => m.syncSoon()).catch(() => {})
 }

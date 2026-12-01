@@ -9,24 +9,20 @@
    "type": "words",
    "items": [
     {
-     "term": "design",
-     "translation": "projeto"
+     "term": "elephant",
+     "translation": "elefante"
     },
     {
-     "term": "October",
-     "translation": "outubro"
+     "term": "situation",
+     "translation": "situação"
     },
     {
-     "term": "purple",
-     "translation": "roxo"
+     "term": "lack",
+     "translation": "falta"
     },
     {
-     "term": "tomato",
-     "translation": "tomate"
-    },
-    {
-     "term": "shape",
-     "translation": "forma"
+     "term": "seem",
+     "translation": "parecer"
     }
    ]
   },
@@ -37,24 +33,20 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "design",
-     "translation": "projeto"
+     "term": "elephant",
+     "translation": "elefante"
     },
     {
-     "term": "October",
-     "translation": "outubro"
+     "term": "situation",
+     "translation": "situação"
     },
     {
-     "term": "purple",
-     "translation": "roxo"
+     "term": "lack",
+     "translation": "falta"
     },
     {
-     "term": "tomato",
-     "translation": "tomate"
-    },
-    {
-     "term": "shape",
-     "translation": "forma"
+     "term": "seem",
+     "translation": "parecer"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
@@ -63,24 +55,20 @@
    "type": "words",
    "items": [
     {
-     "term": "impatient",
-     "translation": "impaciente"
+     "term": "disappear",
+     "translation": "desaparecer"
     },
     {
-     "term": "crazy",
-     "translation": "louco"
+     "term": "Knowledge",
+     "translation": "conhecimento"
     },
     {
-     "term": "consider",
-     "translation": "considerar"
+     "term": "disappointed",
+     "translation": "decepcionado"
     },
     {
-     "term": "explanation",
-     "translation": "explicação"
-    },
-    {
-     "term": "freedom",
-     "translation": "liberdade"
+     "term": "record",
+     "translation": "registro"
     }
    ]
   },
@@ -91,234 +79,303 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "impatient",
-     "translation": "impaciente"
+     "term": "disappear",
+     "translation": "desaparecer"
     },
     {
-     "term": "crazy",
-     "translation": "louco"
+     "term": "Knowledge",
+     "translation": "conhecimento"
     },
     {
-     "term": "consider",
-     "translation": "considerar"
+     "term": "disappointed",
+     "translation": "decepcionado"
     },
     {
-     "term": "explanation",
-     "translation": "explicação"
+     "term": "record",
+     "translation": "registro"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "passage",
+     "translation": "trecho"
     },
     {
-     "term": "freedom",
-     "translation": "liberdade"
+     "term": "noise",
+     "translation": "barulho"
+    },
+    {
+     "term": "midnight",
+     "translation": "meia-noite"
+    },
+    {
+     "term": "heard",
+     "translation": "ouviu"
+    },
+    {
+     "term": "eating",
+     "translation": "comendo"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a9-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "passage",
+     "translation": "trecho"
+    },
+    {
+     "term": "noise",
+     "translation": "barulho"
+    },
+    {
+     "term": "midnight",
+     "translation": "meia-noite"
+    },
+    {
+     "term": "heard",
+     "translation": "ouviu"
+    },
+    {
+     "term": "eating",
+     "translation": "comendo"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "en-w09-a9-s1",
-   "explanation": "design = projeto",
+   "explanation": "elephant = elefante",
    "example": {
-    "text": "Did you design this?",
-    "translation": "Você projetou isto?"
+    "text": "An elephant is a strong animal.",
+    "translation": "O elefante é um animal forte."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "Did you design this?",
+   "text": "An elephant is a strong animal.",
    "rate": 0.95,
    "options": [
-    "O meu aniversário é em outubro.",
-    "Você projetou isto?",
-    "A saia dela é roxa."
+    "Esta é uma situação difícil.",
+    "O elefante é um animal forte.",
+    "Estou cansado por falta de dormir."
    ],
    "answer": 1,
    "why": [
-    "“O meu aniversário é em outubro.” se diz “My birthday is in October.”.",
+    "“Esta é uma situação difícil.” se diz “This is a difficult situation.”.",
     "",
-    "“A saia dela é roxa.” se diz “Her skirt is purple.”."
+    "“Estou cansado por falta de dormir.” se diz “I'm tired from lack of sleep.”."
    ]
   },
   {
    "id": "en-w09-a9-s2",
-   "explanation": "October = outubro",
+   "explanation": "situation = situação",
    "example": {
-    "text": "My birthday is in October.",
-    "translation": "O meu aniversário é em outubro."
+    "text": "This is a difficult situation.",
+    "translation": "Esta é uma situação difícil."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “O meu aniversário é em outubro.”",
+   "prompt": "Monte: “Esta é uma situação difícil.”",
    "tokens": [
-    "My",
-    "birthday",
+    "This",
     "is",
-    "in",
-    "October"
+    "a",
+    "difficult",
+    "situation"
    ],
-   "answer": "My birthday is in October"
+   "answer": "This is a difficult situation"
   },
   {
    "id": "en-w09-a9-s3",
-   "explanation": "purple = roxo",
+   "explanation": "lack = falta",
    "example": {
-    "text": "Her skirt is purple.",
-    "translation": "A saia dela é roxa."
+    "text": "I'm tired from lack of sleep.",
+    "translation": "Estou cansado por falta de dormir."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Her skirt is ___. (A saia dela é roxa.)",
+   "prompt": "I'm tired from ___ of sleep. (Estou cansado por falta de dormir.)",
    "answers": [
-    "purple"
+    "lack"
    ]
   },
   {
    "id": "en-w09-a9-s4",
-   "explanation": "tomato = tomate",
+   "explanation": "seem = parecer",
    "example": {
-    "text": "She was red like a tomato.",
-    "translation": "Ela ficou vermelha como um tomate."
+    "text": "You seem to like fruit.",
+    "translation": "Você parece gostar de frutas."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "She was red like a tomato.",
+   "text": "You seem to like fruit.",
    "rate": 0.95,
    "options": [
-    "Não estou em boa forma agora.",
-    "Ela ficou vermelha como um tomate.",
-    "Você é impaciente, né?"
+    "Eu não vou desaparecer.",
+    "Você parece gostar de frutas.",
+    "Conhecimento é tudo para mim."
    ],
    "answer": 1,
    "why": [
-    "“Não estou em boa forma agora.” se diz “I'm not in good shape now.”.",
+    "“Eu não vou desaparecer.” se diz “I'm not going to disappear.”.",
     "",
-    "“Você é impaciente, né?” se diz “You're impatient, aren't you?”."
+    "“Conhecimento é tudo para mim.” se diz “Knowledge is everything to me.”."
    ]
   },
   {
    "id": "en-w09-a9-s5",
-   "explanation": "shape = forma",
+   "explanation": "disappear = desaparecer",
    "example": {
-    "text": "I'm not in good shape now.",
-    "translation": "Não estou em boa forma agora."
+    "text": "I'm not going to disappear.",
+    "translation": "Eu não vou desaparecer."
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Não estou em boa forma agora.”",
+   "prompt": "Monte: “Eu não vou desaparecer.”",
    "tokens": [
     "I'm",
     "not",
-    "in",
-    "good",
-    "shape",
-    "now"
+    "going",
+    "to",
+    "disappear"
    ],
-   "answer": "I'm not in good shape now"
+   "answer": "I'm not going to disappear"
   },
   {
    "id": "en-w09-a9-s6",
-   "explanation": "impatient = impaciente",
+   "explanation": "Knowledge = conhecimento",
    "example": {
-    "text": "You're impatient, aren't you?",
-    "translation": "Você é impaciente, né?"
+    "text": "Knowledge is everything to me.",
+    "translation": "Conhecimento é tudo para mim."
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "You're ___, aren't you? (Você é impaciente, né?)",
+   "prompt": "___ is everything to me. (Conhecimento é tudo para mim.)",
    "answers": [
-    "impatient"
+    "Knowledge"
    ]
   },
   {
    "id": "en-w09-a9-s7",
-   "explanation": "crazy = louco",
+   "explanation": "disappointed = decepcionado",
    "example": {
-    "text": "I am crazy over you.",
-    "translation": "Eu sou maluco por você."
+    "text": "He was a little disappointed.",
+    "translation": "Ele ficou um pouco desapontado."
    },
    "type": "listen",
    "skill": "listening",
-   "text": "I am crazy over you.",
+   "text": "He was a little disappointed.",
    "rate": 0.95,
    "options": [
-    "Eu quero que você considere isso.",
-    "Eu sou maluco por você.",
-    "Você tem uma explicação?"
+    "Você gravou esse show?",
+    "Ele ficou um pouco desapontado.",
+    "Você sabia que havia uma passagem secreta?"
    ],
    "answer": 1,
    "why": [
-    "“Eu quero que você considere isso.” se diz “I want you to consider this.”.",
+    "“Você gravou esse show?” se diz “Did you record that concert?”.",
     "",
-    "“Você tem uma explicação?” se diz “Do you have an explanation?”."
+    "“Você sabia que havia uma passagem secreta?” se diz “Did you know there was a secret passage?”."
    ]
   },
   {
    "id": "en-w09-a9-s8",
-   "explanation": "consider = considerar",
+   "explanation": "record = registro",
    "example": {
-    "text": "I want you to consider this.",
-    "translation": "Eu quero que você considere isso."
+    "text": "Did you record that concert?",
+    "translation": "Você gravou esse show?"
    },
    "type": "order",
    "skill": "writing",
-   "prompt": "Monte: “Eu quero que você considere isso.”",
+   "prompt": "Monte: “Você gravou esse show?”",
    "tokens": [
-    "I",
-    "want",
+    "Did",
     "you",
-    "to",
-    "consider",
-    "this"
+    "record",
+    "that",
+    "concert"
    ],
-   "answer": "I want you to consider this"
+   "answer": "Did you record that concert"
   },
   {
    "id": "en-w09-a9-s9",
-   "explanation": "explanation = explicação",
+   "explanation": "passage = trecho",
    "example": {
-    "text": "Do you have an explanation?",
-    "translation": "Você tem uma explicação?"
+    "text": "Did you know there was a secret passage?",
+    "translation": "Você sabia que havia uma passagem secreta?"
    },
    "type": "gap",
    "skill": "writing",
-   "prompt": "Do you have an ___? (Você tem uma explicação?)",
+   "prompt": "Did you know there was a secret ___? (Você sabia que havia uma passagem secreta?)",
    "answers": [
-    "explanation"
-   ]
-  },
-  {
-   "id": "en-w09-a9-s10",
-   "explanation": "freedom = liberdade",
-   "example": {
-    "text": "What we want is freedom.",
-    "translation": "O que queremos é liberdade."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "What we want is freedom.",
-   "rate": 0.95,
-   "options": [
-    "Você projetou isto?",
-    "O meu aniversário é em outubro.",
-    "O que queremos é liberdade."
-   ],
-   "answer": 2,
-   "why": [
-    "“Você projetou isto?” se diz “Did you design this?”.",
-    "“O meu aniversário é em outubro.” se diz “My birthday is in October.”.",
-    ""
+    "passage"
    ]
   },
   {
    "id": "en-w09-a9-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Did you design this?",
+   "text": "An elephant is a strong animal.",
    "answers": [
-    "Did you design this?"
+    "An elephant is a strong animal."
    ],
-   "explanation": "Você projetou isto?",
+   "explanation": "O elefante é um animal forte.",
    "lang": "en",
    "example": {
-    "text": "Did you design this?",
-    "translation": "Você projetou isto?"
+    "text": "An elephant is a strong animal.",
+    "translation": "O elefante é um animal forte."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "The noise",
+   "sentences": [
+    {
+     "text": "It was midnight and Ana was sleeping.",
+     "translation": "Era meia-noite e Ana estava dormindo."
+    },
+    {
+     "text": "She heard a noise in the kitchen.",
+     "translation": "Ela ouviu um barulho na cozinha."
+    },
+    {
+     "text": "She was afraid, but she went to look.",
+     "translation": "Estava com medo, mas foi olhar."
+    },
+    {
+     "text": "The cat was eating the fish!",
+     "translation": "O gato estava comendo o peixe!"
+    }
+   ]
+  },
+  {
+   "id": "en-w09-a9-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Quem fez o barulho?",
+   "options": [
+    "Ana",
+    "O gato",
+    "O vizinho"
+   ],
+   "answer": 1,
+   "explanation": "O gato.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "The cat was eating the fish!",
+    "translation": "O gato estava comendo o peixe!"
    }
   }
  ],
@@ -327,7 +384,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Did you design this?\nMy birthday is in October.\nHer skirt is purple.",
+  "model": "An elephant is a strong animal.\nThis is a difficult situation.\nI'm tired from lack of sleep.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -337,85 +394,105 @@
  "vocabulary": [
   {
    "id": "en-w09-a9-v1",
-   "term": "design",
-   "translation": "projeto",
-   "example": "Did you design this?",
-   "exampleTranslation": "Você projetou isto?"
+   "term": "elephant",
+   "translation": "elefante",
+   "example": "An elephant is a strong animal.",
+   "exampleTranslation": "O elefante é um animal forte."
   },
   {
    "id": "en-w09-a9-v2",
-   "term": "October",
-   "translation": "outubro",
-   "example": "My birthday is in October.",
-   "exampleTranslation": "O meu aniversário é em outubro."
+   "term": "situation",
+   "translation": "situação",
+   "example": "This is a difficult situation.",
+   "exampleTranslation": "Esta é uma situação difícil."
   },
   {
    "id": "en-w09-a9-v3",
-   "term": "purple",
-   "translation": "roxo",
-   "example": "Her skirt is purple.",
-   "exampleTranslation": "A saia dela é roxa."
+   "term": "lack",
+   "translation": "falta",
+   "example": "I'm tired from lack of sleep.",
+   "exampleTranslation": "Estou cansado por falta de dormir."
   },
   {
    "id": "en-w09-a9-v4",
-   "term": "tomato",
-   "translation": "tomate",
-   "example": "She was red like a tomato.",
-   "exampleTranslation": "Ela ficou vermelha como um tomate."
+   "term": "seem",
+   "translation": "parecer",
+   "example": "You seem to like fruit.",
+   "exampleTranslation": "Você parece gostar de frutas."
   },
   {
    "id": "en-w09-a9-v5",
-   "term": "shape",
-   "translation": "forma",
-   "example": "I'm not in good shape now.",
-   "exampleTranslation": "Não estou em boa forma agora."
+   "term": "disappear",
+   "translation": "desaparecer",
+   "example": "I'm not going to disappear.",
+   "exampleTranslation": "Eu não vou desaparecer."
   },
   {
    "id": "en-w09-a9-v6",
-   "term": "impatient",
-   "translation": "impaciente",
-   "example": "You're impatient, aren't you?",
-   "exampleTranslation": "Você é impaciente, né?"
+   "term": "Knowledge",
+   "translation": "conhecimento",
+   "example": "Knowledge is everything to me.",
+   "exampleTranslation": "Conhecimento é tudo para mim."
   },
   {
    "id": "en-w09-a9-v7",
-   "term": "crazy",
-   "translation": "louco",
-   "example": "I am crazy over you.",
-   "exampleTranslation": "Eu sou maluco por você."
+   "term": "disappointed",
+   "translation": "decepcionado",
+   "example": "He was a little disappointed.",
+   "exampleTranslation": "Ele ficou um pouco desapontado."
   },
   {
    "id": "en-w09-a9-v8",
-   "term": "consider",
-   "translation": "considerar",
-   "example": "I want you to consider this.",
-   "exampleTranslation": "Eu quero que você considere isso."
+   "term": "record",
+   "translation": "registro",
+   "example": "Did you record that concert?",
+   "exampleTranslation": "Você gravou esse show?"
   },
   {
    "id": "en-w09-a9-v9",
-   "term": "explanation",
-   "translation": "explicação",
-   "example": "Do you have an explanation?",
-   "exampleTranslation": "Você tem uma explicação?"
+   "term": "passage",
+   "translation": "trecho",
+   "example": "Did you know there was a secret passage?",
+   "exampleTranslation": "Você sabia que havia uma passagem secreta?"
   },
   {
-   "id": "en-w09-a9-v10",
-   "term": "freedom",
-   "translation": "liberdade",
-   "example": "What we want is freedom.",
-   "exampleTranslation": "O que queremos é liberdade."
+   "id": "en-w09-a9-x1",
+   "term": "noise",
+   "translation": "barulho",
+   "example": "She heard a noise in the kitchen.",
+   "exampleTranslation": "Ela ouviu um barulho na cozinha."
+  },
+  {
+   "id": "en-w09-a9-x2",
+   "term": "midnight",
+   "translation": "meia-noite",
+   "example": "It was midnight and Ana was sleeping.",
+   "exampleTranslation": "Era meia-noite e Ana estava dormindo."
+  },
+  {
+   "id": "en-w09-a9-x3",
+   "term": "heard",
+   "translation": "ouviu",
+   "example": "She heard a noise in the kitchen.",
+   "exampleTranslation": "Ela ouviu um barulho na cozinha."
+  },
+  {
+   "id": "en-w09-a9-x4",
+   "term": "eating",
+   "translation": "comendo",
+   "example": "The cat was eating the fish!",
+   "exampleTranslation": "O gato estava comendo o peixe!"
   }
  ],
  "sources": [
-  "3573719",
-  "3821846",
-  "11146705",
-  "5006942",
-  "243872",
-  "3373030",
-  "4799074",
-  "2033398",
-  "2644142",
-  "2011977"
+  "268249",
+  "280804",
+  "268933",
+  "23942",
+  "4879975",
+  "8205586",
+  "8566588",
+  "8244241",
+  "5885803"
  ]
 }

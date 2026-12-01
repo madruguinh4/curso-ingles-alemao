@@ -1,0 +1,380 @@
+{
+ "id": "en-w16-a11",
+ "weekId": "en-w16",
+ "language": "en",
+ "title": "Mais palavras, frases reais 5",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "tradition",
+     "translation": "tradição"
+    },
+    {
+     "term": "custom",
+     "translation": "costume"
+    },
+    {
+     "term": "advertisement",
+     "translation": "anúncio"
+    },
+    {
+     "term": "television",
+     "translation": "televisão"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a11-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "tradition",
+     "translation": "tradição"
+    },
+    {
+     "term": "custom",
+     "translation": "costume"
+    },
+    {
+     "term": "advertisement",
+     "translation": "anúncio"
+    },
+    {
+     "term": "television",
+     "translation": "televisão"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "keyboard",
+     "translation": "teclado"
+    },
+    {
+     "term": "printer",
+     "translation": "impressora"
+    },
+    {
+     "term": "password",
+     "translation": "senha"
+    },
+    {
+     "term": "website",
+     "translation": "site"
+    },
+    {
+     "term": "file",
+     "translation": "arquivo"
+    }
+   ]
+  },
+  {
+   "id": "en-w16-a11-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "keyboard",
+     "translation": "teclado"
+    },
+    {
+     "term": "printer",
+     "translation": "impressora"
+    },
+    {
+     "term": "password",
+     "translation": "senha"
+    },
+    {
+     "term": "website",
+     "translation": "site"
+    },
+    {
+     "term": "file",
+     "translation": "arquivo"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "en-w16-a11-s1",
+   "explanation": "tradition = tradição",
+   "example": {
+    "text": "It's a family tradition.",
+    "translation": "Essa é uma tradição de família."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "It's a family tradition.",
+   "rate": 1.05,
+   "options": [
+    "Essa é uma tradição de família.",
+    "Este é um antigo costume alemão.",
+    "Isso não é propaganda."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Este é um antigo costume alemão.” se diz “That's an old German custom.”.",
+    "“Isso não é propaganda.” se diz “That's not an advertisement.”."
+   ]
+  },
+  {
+   "id": "en-w16-a11-s2",
+   "explanation": "custom = costume",
+   "example": {
+    "text": "That's an old German custom.",
+    "translation": "Este é um antigo costume alemão."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Este é um antigo costume alemão.”",
+   "tokens": [
+    "That's",
+    "an",
+    "old",
+    "German",
+    "custom"
+   ],
+   "answer": "That's an old German custom"
+  },
+  {
+   "id": "en-w16-a11-s3",
+   "explanation": "advertisement = anúncio",
+   "example": {
+    "text": "That's not an advertisement.",
+    "translation": "Isso não é propaganda."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "That's not an ___. (Isso não é propaganda.)",
+   "answers": [
+    "advertisement"
+   ]
+  },
+  {
+   "id": "en-w16-a11-s4",
+   "explanation": "television = televisão",
+   "example": {
+    "text": "Please turn on the television.",
+    "translation": "Por favor, ligue a TV."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Please turn on the television.",
+   "rate": 1.05,
+   "options": [
+    "Meu gato gosta do meu teclado.",
+    "Por favor, ligue a TV.",
+    "Eu comprei esta impressora ontem."
+   ],
+   "answer": 1,
+   "why": [
+    "“Meu gato gosta do meu teclado.” se diz “My cat likes my keyboard.”.",
+    "",
+    "“Eu comprei esta impressora ontem.” se diz “I bought this printer yesterday.”."
+   ]
+  },
+  {
+   "id": "en-w16-a11-s5",
+   "explanation": "keyboard = teclado",
+   "example": {
+    "text": "My cat likes my keyboard.",
+    "translation": "Meu gato gosta do meu teclado."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Meu gato gosta do meu teclado.”",
+   "tokens": [
+    "My",
+    "cat",
+    "likes",
+    "my",
+    "keyboard"
+   ],
+   "answer": "My cat likes my keyboard"
+  },
+  {
+   "id": "en-w16-a11-s6",
+   "explanation": "printer = impressora",
+   "example": {
+    "text": "I bought this printer yesterday.",
+    "translation": "Eu comprei esta impressora ontem."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "I bought this ___ yesterday. (Eu comprei esta impressora ontem.)",
+   "answers": [
+    "printer"
+   ]
+  },
+  {
+   "id": "en-w16-a11-s7",
+   "explanation": "password = senha",
+   "example": {
+    "text": "I don't know the password.",
+    "translation": "Eu não sei a senha."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "I don't know the password.",
+   "rate": 1.05,
+   "options": [
+    "Você tem uma página na internet?",
+    "Eu não sei a senha.",
+    "Me dê o arquivo."
+   ],
+   "answer": 1,
+   "why": [
+    "“Você tem uma página na internet?” se diz “Do you have a website?”.",
+    "",
+    "“Me dê o arquivo.” se diz “Give me the file.”."
+   ]
+  },
+  {
+   "id": "en-w16-a11-s8",
+   "explanation": "website = site",
+   "example": {
+    "text": "Do you have a website?",
+    "translation": "Você tem uma página na internet?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Você tem uma página na internet?”",
+   "tokens": [
+    "Do",
+    "you",
+    "have",
+    "a",
+    "website"
+   ],
+   "answer": "Do you have a website"
+  },
+  {
+   "id": "en-w16-a11-s9",
+   "explanation": "file = arquivo",
+   "example": {
+    "text": "Give me the file.",
+    "translation": "Me dê o arquivo."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Give me the ___. (Me dê o arquivo.)",
+   "answers": [
+    "file"
+   ]
+  },
+  {
+   "id": "en-w16-a11-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "It's a family tradition.",
+   "answers": [
+    "It's a family tradition."
+   ],
+   "explanation": "Essa é uma tradição de família.",
+   "lang": "en",
+   "example": {
+    "text": "It's a family tradition.",
+    "translation": "Essa é uma tradição de família."
+   }
+  }
+ ],
+ "production": {
+  "id": "en-w16-a11-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "It's a family tradition.\nThat's an old German custom.\nThat's not an advertisement.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "en-w16-a11-v1",
+   "term": "tradition",
+   "translation": "tradição",
+   "example": "It's a family tradition.",
+   "exampleTranslation": "Essa é uma tradição de família."
+  },
+  {
+   "id": "en-w16-a11-v2",
+   "term": "custom",
+   "translation": "costume",
+   "example": "That's an old German custom.",
+   "exampleTranslation": "Este é um antigo costume alemão."
+  },
+  {
+   "id": "en-w16-a11-v3",
+   "term": "advertisement",
+   "translation": "anúncio",
+   "example": "That's not an advertisement.",
+   "exampleTranslation": "Isso não é propaganda."
+  },
+  {
+   "id": "en-w16-a11-v4",
+   "term": "television",
+   "translation": "televisão",
+   "example": "Please turn on the television.",
+   "exampleTranslation": "Por favor, ligue a TV."
+  },
+  {
+   "id": "en-w16-a11-v5",
+   "term": "keyboard",
+   "translation": "teclado",
+   "example": "My cat likes my keyboard.",
+   "exampleTranslation": "Meu gato gosta do meu teclado."
+  },
+  {
+   "id": "en-w16-a11-v6",
+   "term": "printer",
+   "translation": "impressora",
+   "example": "I bought this printer yesterday.",
+   "exampleTranslation": "Eu comprei esta impressora ontem."
+  },
+  {
+   "id": "en-w16-a11-v7",
+   "term": "password",
+   "translation": "senha",
+   "example": "I don't know the password.",
+   "exampleTranslation": "Eu não sei a senha."
+  },
+  {
+   "id": "en-w16-a11-v8",
+   "term": "website",
+   "translation": "site",
+   "example": "Do you have a website?",
+   "exampleTranslation": "Você tem uma página na internet?"
+  },
+  {
+   "id": "en-w16-a11-v9",
+   "term": "file",
+   "translation": "arquivo",
+   "example": "Give me the file.",
+   "exampleTranslation": "Me dê o arquivo."
+  }
+ ],
+ "sources": [
+  "3314734",
+  "4429492",
+  "13579162",
+  "38525",
+  "1395952",
+  "253381",
+  "2276076",
+  "434552",
+  "3151478"
+ ]
+}

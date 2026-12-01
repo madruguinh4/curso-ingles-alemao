@@ -9,24 +9,24 @@
    "type": "words",
    "items": [
     {
-     "term": "gewesen",
-     "translation": "sido, estado"
-    },
-    {
-     "term": "Ziel",
-     "translation": "objetivo"
-    },
-    {
-     "term": "Taxi",
-     "translation": "táxi"
-    },
-    {
      "term": "Bein",
      "translation": "perna"
     },
     {
      "term": "bisher",
      "translation": "até agora"
+    },
+    {
+     "term": "Vorschlag",
+     "translation": "sugestão"
+    },
+    {
+     "term": "hilfreich",
+     "translation": "útil, prestativo"
+    },
+    {
+     "term": "die Telefonnummer",
+     "translation": "número de telefone"
     }
    ]
   },
@@ -37,89 +37,84 @@
    "prompt": "Ligue os pares.",
    "pairs": [
     {
-     "term": "gewesen",
-     "translation": "sido, estado"
-    },
-    {
-     "term": "Ziel",
-     "translation": "objetivo"
-    },
-    {
-     "term": "Taxi",
-     "translation": "táxi"
-    },
-    {
      "term": "Bein",
      "translation": "perna"
     },
     {
      "term": "bisher",
      "translation": "até agora"
+    },
+    {
+     "term": "Vorschlag",
+     "translation": "sugestão"
+    },
+    {
+     "term": "hilfreich",
+     "translation": "útil, prestativo"
+    },
+    {
+     "term": "die Telefonnummer",
+     "translation": "número de telefone"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "leiser",
+     "translation": "mais baixo (som)"
+    },
+    {
+     "term": "fröhlich",
+     "translation": "alegre"
+    },
+    {
+     "term": "die Unterschrift",
+     "translation": "assinatura"
+    },
+    {
+     "term": "gefreut",
+     "translation": "alegrado"
+    },
+    {
+     "term": "deiner",
+     "translation": "sua (depois de an, in, mit)"
+    }
+   ]
+  },
+  {
+   "id": "de-w16-a7-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "leiser",
+     "translation": "mais baixo (som)"
+    },
+    {
+     "term": "fröhlich",
+     "translation": "alegre"
+    },
+    {
+     "term": "die Unterschrift",
+     "translation": "assinatura"
+    },
+    {
+     "term": "gefreut",
+     "translation": "alegrado"
+    },
+    {
+     "term": "deiner",
+     "translation": "sua (depois de an, in, mit)"
     }
    ],
    "explanation": "Essas palavras aparecem daqui a pouco."
   },
   {
    "id": "de-w16-a7-s1",
-   "explanation": "gewesen = sido, estado",
-   "example": {
-    "text": "Ich wäre gern neben dir gewesen.",
-    "translation": "Eu gostaria de ter estado ao seu lado."
-   },
-   "type": "listen",
-   "skill": "listening",
-   "text": "Ich wäre gern neben dir gewesen.",
-   "rate": 1.05,
-   "options": [
-    "Só quem sabe qual é o seu objetivo encontra o caminho.",
-    "Tom provavelmente pegou um táxi.",
-    "Eu gostaria de ter estado ao seu lado."
-   ],
-   "answer": 2,
-   "why": [
-    "“Só quem sabe qual é o seu objetivo encontra o caminho.” se diz “Nur wer sein Ziel kennt, findet den Weg.”.",
-    "“Tom provavelmente pegou um táxi.” se diz “Tom hat wahrscheinlich ein Taxi genommen.”.",
-    ""
-   ]
-  },
-  {
-   "id": "de-w16-a7-s2",
-   "explanation": "Ziel = objetivo",
-   "example": {
-    "text": "Nur wer sein Ziel kennt, findet den Weg.",
-    "translation": "Só quem sabe qual é o seu objetivo encontra o caminho."
-   },
-   "type": "order",
-   "skill": "writing",
-   "prompt": "Monte: “Só quem sabe qual é o seu objetivo encontra o caminho.”",
-   "tokens": [
-    "Nur",
-    "wer",
-    "sein",
-    "Ziel",
-    "kennt",
-    "findet",
-    "den",
-    "Weg"
-   ],
-   "answer": "Nur wer sein Ziel kennt findet den Weg"
-  },
-  {
-   "id": "de-w16-a7-s3",
-   "explanation": "Taxi = táxi",
-   "example": {
-    "text": "Tom hat wahrscheinlich ein Taxi genommen.",
-    "translation": "Tom provavelmente pegou um táxi."
-   },
-   "type": "gap",
-   "skill": "writing",
-   "prompt": "Tom hat wahrscheinlich ein ___ genommen. (Tom provavelmente pegou um táxi.)",
-   "answers": [
-    "Taxi"
-   ]
-  },
-  {
-   "id": "de-w16-a7-s4",
    "explanation": "Bein = perna",
    "example": {
     "text": "Er hat nur ein Bein.",
@@ -131,18 +126,18 @@
    "rate": 1.05,
    "options": [
     "Você nunca me disse isso antes.",
-    "Eu gostaria de ter estado ao seu lado.",
+    "Ele aceitou a minha ideia.",
     "Ele só tem uma perna."
    ],
    "answer": 2,
    "why": [
     "“Você nunca me disse isso antes.” se diz “Du hast es mir bisher noch nie gesagt.”.",
-    "“Eu gostaria de ter estado ao seu lado.” se diz “Ich wäre gern neben dir gewesen.”.",
+    "“Ele aceitou a minha ideia.” se diz “Er nahm meinen Vorschlag an.”.",
     ""
    ]
   },
   {
-   "id": "de-w16-a7-s5",
+   "id": "de-w16-a7-s2",
    "explanation": "bisher = até agora",
    "example": {
     "text": "Du hast es mir bisher noch nie gesagt.",
@@ -164,18 +159,218 @@
    "answer": "Du hast es mir bisher noch nie gesagt"
   },
   {
+   "id": "de-w16-a7-s3",
+   "explanation": "Vorschlag = sugestão",
+   "example": {
+    "text": "Er nahm meinen Vorschlag an.",
+    "translation": "Ele aceitou a minha ideia."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Er nahm meinen ___ an. (Ele aceitou a minha ideia.)",
+   "answers": [
+    "Vorschlag"
+   ]
+  },
+  {
+   "id": "de-w16-a7-s4",
+   "explanation": "hilfreich = útil, prestativo",
+   "example": {
+    "text": "Eine zweite Meinung wäre sehr hilfreich.",
+    "translation": "Uma segunda opinião seria muito útil."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Eine zweite Meinung wäre sehr hilfreich.",
+   "rate": 1.05,
+   "options": [
+    "Qual é o seu telefone?",
+    "Por favor, abaixe o volume do rádio.",
+    "Uma segunda opinião seria muito útil."
+   ],
+   "answer": 2,
+   "why": [
+    "“Qual é o seu telefone?” se diz “Wie ist Ihre Telefonnummer?”.",
+    "“Por favor, abaixe o volume do rádio.” se diz “Bitte stelle das Radio leiser.”.",
+    ""
+   ]
+  },
+  {
+   "id": "de-w16-a7-s5",
+   "explanation": "Telefonnummer = número de telefone",
+   "example": {
+    "text": "Wie ist Ihre Telefonnummer?",
+    "translation": "Qual é o seu telefone?"
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Qual é o seu telefone?”",
+   "tokens": [
+    "Wie",
+    "ist",
+    "Ihre",
+    "Telefonnummer"
+   ],
+   "answer": "Wie ist Ihre Telefonnummer"
+  },
+  {
+   "id": "de-w16-a7-s6",
+   "explanation": "leiser = mais baixo (som)",
+   "example": {
+    "text": "Bitte stelle das Radio leiser.",
+    "translation": "Por favor, abaixe o volume do rádio."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Bitte stelle das Radio ___. (Por favor, abaixe o volume do rádio.)",
+   "answers": [
+    "leiser"
+   ]
+  },
+  {
+   "id": "de-w16-a7-s7",
+   "explanation": "fröhlich = alegre",
+   "example": {
+    "text": "Einen guten Morgen an alle, sagte sie fröhlich.",
+    "translation": "Bom dia a todos, disse ela alegremente."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Einen guten Morgen an alle, sagte sie fröhlich.",
+   "rate": 1.05,
+   "options": [
+    "Bom dia a todos, disse ela alegremente.",
+    "Ainda precisamos da sua assinatura.",
+    "Ele só tem uma perna."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“Ainda precisamos da sua assinatura.” se diz “Wir brauchen noch Ihre Unterschrift.”.",
+    "“Ele só tem uma perna.” se diz “Er hat nur ein Bein.”."
+   ]
+  },
+  {
+   "id": "de-w16-a7-s8",
+   "explanation": "Unterschrift = assinatura",
+   "example": {
+    "text": "Wir brauchen noch Ihre Unterschrift.",
+    "translation": "Ainda precisamos da sua assinatura."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “Ainda precisamos da sua assinatura.”",
+   "tokens": [
+    "Wir",
+    "brauchen",
+    "noch",
+    "Ihre",
+    "Unterschrift"
+   ],
+   "answer": "Wir brauchen noch Ihre Unterschrift"
+  },
+  {
    "id": "de-w16-a7-d",
    "type": "dictation",
    "skill": "listening",
-   "text": "Ich wäre gern neben dir gewesen.",
+   "text": "Er hat nur ein Bein.",
    "answers": [
-    "Ich wäre gern neben dir gewesen."
+    "Er hat nur ein Bein."
    ],
-   "explanation": "Eu gostaria de ter estado ao seu lado.",
+   "explanation": "Ele só tem uma perna.",
    "lang": "de",
    "example": {
-    "text": "Ich wäre gern neben dir gewesen.",
-    "translation": "Eu gostaria de ter estado ao seu lado."
+    "text": "Er hat nur ein Bein.",
+    "translation": "Ele só tem uma perna."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Wenn ich Zeit hätte",
+   "sentences": [
+    {
+     "text": "Wenn ich mehr Zeit hätte, würde ich Klavier lernen.",
+     "translation": "Se eu tivesse mais tempo, aprenderia piano."
+    },
+    {
+     "text": "Ich hätte schon als Kind anfangen sollen.",
+     "translation": "Eu deveria ter começado já quando criança."
+    },
+    {
+     "text": "Meine Mutter hätte sich gefreut.",
+     "translation": "Minha mãe teria ficado feliz."
+    },
+    {
+     "text": "Es wäre schön, heute zu beginnen.",
+     "translation": "Seria bom começar hoje."
+    }
+   ]
+  },
+  {
+   "id": "de-w16-a7-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "O que a pessoa gostaria de aprender?",
+   "options": [
+    "Piano",
+    "Espanhol",
+    "Violão"
+   ],
+   "answer": 0,
+   "explanation": "Piano.",
+   "why": [
+    "",
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo."
+   ],
+   "example": {
+    "text": "Wenn ich mehr Zeit hätte, würde ich Klavier lernen.",
+    "translation": "Se eu tivesse mais tempo, aprenderia piano."
+   }
+  },
+  {
+   "id": "de-w16-a7-chat",
+   "type": "chat",
+   "skill": "reading",
+   "explanation": "Responda ao que a pessoa disse.",
+   "speaker": "Ana",
+   "line": {
+    "text": "Ich bin immer müde. Was würdest du tun?",
+    "translation": "Estou sempre cansada. O que você faria?"
+   },
+   "options": [
+    {
+     "text": "An deiner Stelle würde ich mehr schlafen.",
+     "translation": "No seu lugar, eu dormiria mais.",
+     "ok": true,
+     "reply": {
+      "text": "Ja, du hast recht.",
+      "translation": "Sim, você tem razão."
+     }
+    },
+    {
+     "text": "Ich würde zum Arzt gehen.",
+     "translation": "Eu iria ao médico.",
+     "ok": true,
+     "reply": {
+      "text": "Gut, ich rufe morgen an.",
+      "translation": "Certo, ligo amanhã."
+     }
+    },
+    {
+     "text": "Wenn ich würde schlafen.",
+     "translation": "(frase com erro)",
+     "ok": false,
+     "reply": {
+      "text": "Wie bitte?",
+      "translation": "Como?"
+     },
+     "why": "Com wenn, o verbo vai para o fim: Wenn ich schlafen würde…"
+    }
+   ],
+   "example": {
+    "text": "An deiner Stelle würde ich mehr schlafen.",
+    "translation": "No seu lugar, eu dormiria mais."
    }
   }
  ],
@@ -184,7 +379,7 @@
   "type": "free",
   "skill": "speaking",
   "prompt": "Leia estas frases em voz alta, sem parar no meio.",
-  "model": "Ich wäre gern neben dir gewesen.\nNur wer sein Ziel kennt, findet den Weg.\nTom hat wahrscheinlich ein Taxi genommen.",
+  "model": "Er hat nur ein Bein.\nDu hast es mir bisher noch nie gesagt.\nEr nahm meinen Vorschlag an.",
   "checklist": [
    "Li todas",
    "Entendi o que eu disse",
@@ -194,45 +389,81 @@
  "vocabulary": [
   {
    "id": "de-w16-a7-v1",
-   "term": "gewesen",
-   "translation": "sido, estado",
-   "example": "Ich wäre gern neben dir gewesen.",
-   "exampleTranslation": "Eu gostaria de ter estado ao seu lado."
-  },
-  {
-   "id": "de-w16-a7-v2",
-   "term": "Ziel",
-   "translation": "objetivo",
-   "example": "Nur wer sein Ziel kennt, findet den Weg.",
-   "exampleTranslation": "Só quem sabe qual é o seu objetivo encontra o caminho."
-  },
-  {
-   "id": "de-w16-a7-v3",
-   "term": "Taxi",
-   "translation": "táxi",
-   "example": "Tom hat wahrscheinlich ein Taxi genommen.",
-   "exampleTranslation": "Tom provavelmente pegou um táxi."
-  },
-  {
-   "id": "de-w16-a7-v4",
    "term": "Bein",
    "translation": "perna",
    "example": "Er hat nur ein Bein.",
    "exampleTranslation": "Ele só tem uma perna."
   },
   {
-   "id": "de-w16-a7-v5",
+   "id": "de-w16-a7-v2",
    "term": "bisher",
    "translation": "até agora",
    "example": "Du hast es mir bisher noch nie gesagt.",
    "exampleTranslation": "Você nunca me disse isso antes."
+  },
+  {
+   "id": "de-w16-a7-v3",
+   "term": "Vorschlag",
+   "translation": "sugestão",
+   "example": "Er nahm meinen Vorschlag an.",
+   "exampleTranslation": "Ele aceitou a minha ideia."
+  },
+  {
+   "id": "de-w16-a7-v4",
+   "term": "hilfreich",
+   "translation": "útil, prestativo",
+   "example": "Eine zweite Meinung wäre sehr hilfreich.",
+   "exampleTranslation": "Uma segunda opinião seria muito útil."
+  },
+  {
+   "id": "de-w16-a7-v5",
+   "term": "die Telefonnummer",
+   "translation": "número de telefone",
+   "example": "Wie ist Ihre Telefonnummer?",
+   "exampleTranslation": "Qual é o seu telefone?"
+  },
+  {
+   "id": "de-w16-a7-v6",
+   "term": "leiser",
+   "translation": "mais baixo (som)",
+   "example": "Bitte stelle das Radio leiser.",
+   "exampleTranslation": "Por favor, abaixe o volume do rádio."
+  },
+  {
+   "id": "de-w16-a7-v7",
+   "term": "fröhlich",
+   "translation": "alegre",
+   "example": "Einen guten Morgen an alle, sagte sie fröhlich.",
+   "exampleTranslation": "Bom dia a todos, disse ela alegremente."
+  },
+  {
+   "id": "de-w16-a7-v8",
+   "term": "die Unterschrift",
+   "translation": "assinatura",
+   "example": "Wir brauchen noch Ihre Unterschrift.",
+   "exampleTranslation": "Ainda precisamos da sua assinatura."
+  },
+  {
+   "id": "de-w16-a7-x1",
+   "term": "gefreut",
+   "translation": "alegrado",
+   "example": "Meine Mutter hätte sich gefreut.",
+   "exampleTranslation": "Minha mãe teria ficado feliz."
+  },
+  {
+   "id": "de-w16-a7-x2",
+   "term": "deiner",
+   "translation": "sua (depois de an, in, mit)",
+   "example": "An deiner Stelle würde ich mehr schlafen.",
+   "exampleTranslation": "No seu lugar, eu dormiria mais."
   }
  ],
  "sources": [
-  "14032121",
-  "2298315",
-  "12910260",
   "8859586",
-  "6171442"
+  "6171442",
+  "789286",
+  "7879662",
+  "1559258",
+  "3844800"
  ]
 }

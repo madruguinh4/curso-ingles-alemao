@@ -1,0 +1,511 @@
+{
+ "id": "de-w14-a8",
+ "weekId": "de-w14",
+ "language": "de",
+ "title": "Mais palavras, frases reais 2",
+ "objective": "Aumentar o vocabulário com frases reais.",
+ "steps": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "das Schlafzimmer",
+     "translation": "quarto"
+    },
+    {
+     "term": "der Fahrplan",
+     "translation": "horário (de trem)"
+    },
+    {
+     "term": "die Insel",
+     "translation": "ilha"
+    },
+    {
+     "term": "der Enkel",
+     "translation": "neto"
+    }
+   ]
+  },
+  {
+   "id": "de-w14-a8-m1",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "das Schlafzimmer",
+     "translation": "quarto"
+    },
+    {
+     "term": "der Fahrplan",
+     "translation": "horário (de trem)"
+    },
+    {
+     "term": "die Insel",
+     "translation": "ilha"
+    },
+    {
+     "term": "der Enkel",
+     "translation": "neto"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Tastatur",
+     "translation": "teclado"
+    },
+    {
+     "term": "der Supermarkt",
+     "translation": "supermercado"
+    },
+    {
+     "term": "die Gesellschaft",
+     "translation": "sociedade"
+    },
+    {
+     "term": "vorne",
+     "translation": "na frente"
+    }
+   ]
+  },
+  {
+   "id": "de-w14-a8-m2",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Tastatur",
+     "translation": "teclado"
+    },
+    {
+     "term": "der Supermarkt",
+     "translation": "supermercado"
+    },
+    {
+     "term": "die Gesellschaft",
+     "translation": "sociedade"
+    },
+    {
+     "term": "vorne",
+     "translation": "na frente"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "term": "die Menge",
+     "translation": "quantidade"
+    },
+    {
+     "term": "erkennen",
+     "translation": "reconhecer"
+    },
+    {
+     "term": "ganzen",
+     "translation": "inteiro"
+    },
+    {
+     "term": "gesucht",
+     "translation": "procurado"
+    },
+    {
+     "term": "gesagt",
+     "translation": "dito"
+    }
+   ]
+  },
+  {
+   "id": "de-w14-a8-m3",
+   "type": "match",
+   "skill": "reading",
+   "prompt": "Ligue os pares.",
+   "pairs": [
+    {
+     "term": "die Menge",
+     "translation": "quantidade"
+    },
+    {
+     "term": "erkennen",
+     "translation": "reconhecer"
+    },
+    {
+     "term": "ganzen",
+     "translation": "inteiro"
+    },
+    {
+     "term": "gesucht",
+     "translation": "procurado"
+    },
+    {
+     "term": "gesagt",
+     "translation": "dito"
+    }
+   ],
+   "explanation": "Essas palavras aparecem daqui a pouco."
+  },
+  {
+   "id": "de-w14-a8-s1",
+   "explanation": "Schlafzimmer = quarto",
+   "example": {
+    "text": "Das Schlafzimmer ist klein.",
+    "translation": "O quarto é pequeno."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Das Schlafzimmer ist klein.",
+   "rate": 0.95,
+   "options": [
+    "O quarto é pequeno.",
+    "O horário está na internet.",
+    "A ilha é muito pequena."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O horário está na internet.” se diz “Der Fahrplan ist im Internet.”.",
+    "“A ilha é muito pequena.” se diz “Die Insel ist sehr klein.”."
+   ]
+  },
+  {
+   "id": "de-w14-a8-s2",
+   "explanation": "Fahrplan = horário (de trem)",
+   "example": {
+    "text": "Der Fahrplan ist im Internet.",
+    "translation": "O horário está na internet."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O horário está na internet.”",
+   "tokens": [
+    "Der",
+    "Fahrplan",
+    "ist",
+    "im",
+    "Internet"
+   ],
+   "answer": "Der Fahrplan ist im Internet"
+  },
+  {
+   "id": "de-w14-a8-s3",
+   "explanation": "Insel = ilha",
+   "example": {
+    "text": "Die Insel ist sehr klein.",
+    "translation": "A ilha é muito pequena."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist sehr klein. (A ilha é muito pequena.)",
+   "answers": [
+    "Insel"
+   ]
+  },
+  {
+   "id": "de-w14-a8-s4",
+   "explanation": "Enkel = neto",
+   "example": {
+    "text": "Mein Enkel ist noch klein.",
+    "translation": "Meu neto ainda é pequeno."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Mein Enkel ist noch klein.",
+   "rate": 0.95,
+   "options": [
+    "Meu neto ainda é pequeno.",
+    "O teclado não funciona.",
+    "O supermercado ainda está aberto."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O teclado não funciona.” se diz “Die Tastatur funktioniert nicht.”.",
+    "“O supermercado ainda está aberto.” se diz “Der Supermarkt ist noch offen.”."
+   ]
+  },
+  {
+   "id": "de-w14-a8-s5",
+   "explanation": "Tastatur = teclado",
+   "example": {
+    "text": "Die Tastatur funktioniert nicht.",
+    "translation": "O teclado não funciona."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O teclado não funciona.”",
+   "tokens": [
+    "Die",
+    "Tastatur",
+    "funktioniert",
+    "nicht"
+   ],
+   "answer": "Die Tastatur funktioniert nicht"
+  },
+  {
+   "id": "de-w14-a8-s6",
+   "explanation": "Supermarkt = supermercado",
+   "example": {
+    "text": "Der Supermarkt ist noch offen.",
+    "translation": "O supermercado ainda está aberto."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Der ___ ist noch offen. (O supermercado ainda está aberto.)",
+   "answers": [
+    "Supermarkt"
+   ]
+  },
+  {
+   "id": "de-w14-a8-s7",
+   "explanation": "Gesellschaft = sociedade",
+   "example": {
+    "text": "Die Gesellschaft verändert sich.",
+    "translation": "A sociedade está mudando."
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Die Gesellschaft verändert sich.",
+   "rate": 0.95,
+   "options": [
+    "A sociedade está mudando.",
+    "O chefe está sentado na frente.",
+    "A quantidade é pequena demais."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O chefe está sentado na frente.” se diz “Der Chef sitzt vorne.”.",
+    "“A quantidade é pequena demais.” se diz “Die Menge ist zu klein.”."
+   ]
+  },
+  {
+   "id": "de-w14-a8-s8",
+   "explanation": "vorne = na frente",
+   "example": {
+    "text": "Der Chef sitzt vorne.",
+    "translation": "O chefe está sentado na frente."
+   },
+   "type": "order",
+   "skill": "writing",
+   "prompt": "Monte: “O chefe está sentado na frente.”",
+   "tokens": [
+    "Der",
+    "Chef",
+    "sitzt",
+    "vorne"
+   ],
+   "answer": "Der Chef sitzt vorne"
+  },
+  {
+   "id": "de-w14-a8-s9",
+   "explanation": "Menge = quantidade",
+   "example": {
+    "text": "Die Menge ist zu klein.",
+    "translation": "A quantidade é pequena demais."
+   },
+   "type": "gap",
+   "skill": "writing",
+   "prompt": "Die ___ ist zu klein. (A quantidade é pequena demais.)",
+   "answers": [
+    "Menge"
+   ]
+  },
+  {
+   "id": "de-w14-a8-s10",
+   "explanation": "erkennen = reconhecer",
+   "example": {
+    "text": "Kannst du einen Unterschied erkennen?",
+    "translation": "Você pode encontrar uma diferença?"
+   },
+   "type": "listen",
+   "skill": "listening",
+   "text": "Kannst du einen Unterschied erkennen?",
+   "rate": 0.95,
+   "options": [
+    "Você pode encontrar uma diferença?",
+    "O quarto é pequeno.",
+    "O horário está na internet."
+   ],
+   "answer": 0,
+   "why": [
+    "",
+    "“O quarto é pequeno.” se diz “Das Schlafzimmer ist klein.”.",
+    "“O horário está na internet.” se diz “Der Fahrplan ist im Internet.”."
+   ]
+  },
+  {
+   "id": "de-w14-a8-d",
+   "type": "dictation",
+   "skill": "listening",
+   "text": "Das Schlafzimmer ist klein.",
+   "answers": [
+    "Das Schlafzimmer ist klein."
+   ],
+   "explanation": "O quarto é pequeno.",
+   "lang": "de",
+   "example": {
+    "text": "Das Schlafzimmer ist klein.",
+    "translation": "O quarto é pequeno."
+   }
+  },
+  {
+   "type": "reading",
+   "title": "Die Brille",
+   "sentences": [
+    {
+     "text": "Ich habe den ganzen Morgen meine Brille gesucht.",
+     "translation": "Procurei meus óculos a manhã toda."
+    },
+    {
+     "text": "Ich wusste nicht, wo sie war.",
+     "translation": "Eu não sabia onde estavam."
+    },
+    {
+     "text": "Ich habe meine Freundin angerufen, um sie zu fragen.",
+     "translation": "Liguei para a minha amiga para perguntar."
+    },
+    {
+     "text": "Sie hat gesagt: Sie ist auf deinem Kopf!",
+     "translation": "Ela disse: Estão na sua cabeça!"
+    }
+   ]
+  },
+  {
+   "id": "de-w14-a8-q",
+   "type": "choice",
+   "skill": "reading",
+   "prompt": "Onde estavam os óculos?",
+   "options": [
+    "Na cozinha",
+    "Com a amiga",
+    "Na cabeça"
+   ],
+   "answer": 2,
+   "explanation": "Na cabeça.",
+   "why": [
+    "A resposta está na frase do exemplo.",
+    "A resposta está na frase do exemplo.",
+    ""
+   ],
+   "example": {
+    "text": "Sie hat gesagt: Sie ist auf deinem Kopf!",
+    "translation": "Ela disse: Estão na sua cabeça!"
+   }
+  }
+ ],
+ "production": {
+  "id": "de-w14-a8-p",
+  "type": "free",
+  "skill": "speaking",
+  "prompt": "Leia estas frases em voz alta, sem parar no meio.",
+  "model": "Das Schlafzimmer ist klein.\nDer Fahrplan ist im Internet.\nDie Insel ist sehr klein.",
+  "checklist": [
+   "Li todas",
+   "Entendi o que eu disse",
+   "Ouvi o modelo e repeti"
+  ]
+ },
+ "vocabulary": [
+  {
+   "id": "de-w14-a8-v1",
+   "term": "das Schlafzimmer",
+   "translation": "quarto",
+   "example": "Das Schlafzimmer ist klein.",
+   "exampleTranslation": "O quarto é pequeno."
+  },
+  {
+   "id": "de-w14-a8-v2",
+   "term": "der Fahrplan",
+   "translation": "horário (de trem)",
+   "example": "Der Fahrplan ist im Internet.",
+   "exampleTranslation": "O horário está na internet."
+  },
+  {
+   "id": "de-w14-a8-v3",
+   "term": "die Insel",
+   "translation": "ilha",
+   "example": "Die Insel ist sehr klein.",
+   "exampleTranslation": "A ilha é muito pequena."
+  },
+  {
+   "id": "de-w14-a8-v4",
+   "term": "der Enkel",
+   "translation": "neto",
+   "example": "Mein Enkel ist noch klein.",
+   "exampleTranslation": "Meu neto ainda é pequeno."
+  },
+  {
+   "id": "de-w14-a8-v5",
+   "term": "die Tastatur",
+   "translation": "teclado",
+   "example": "Die Tastatur funktioniert nicht.",
+   "exampleTranslation": "O teclado não funciona."
+  },
+  {
+   "id": "de-w14-a8-v6",
+   "term": "der Supermarkt",
+   "translation": "supermercado",
+   "example": "Der Supermarkt ist noch offen.",
+   "exampleTranslation": "O supermercado ainda está aberto."
+  },
+  {
+   "id": "de-w14-a8-v7",
+   "term": "die Gesellschaft",
+   "translation": "sociedade",
+   "example": "Die Gesellschaft verändert sich.",
+   "exampleTranslation": "A sociedade está mudando."
+  },
+  {
+   "id": "de-w14-a8-v8",
+   "term": "vorne",
+   "translation": "na frente",
+   "example": "Der Chef sitzt vorne.",
+   "exampleTranslation": "O chefe está sentado na frente."
+  },
+  {
+   "id": "de-w14-a8-v9",
+   "term": "die Menge",
+   "translation": "quantidade",
+   "example": "Die Menge ist zu klein.",
+   "exampleTranslation": "A quantidade é pequena demais."
+  },
+  {
+   "id": "de-w14-a8-v10",
+   "term": "erkennen",
+   "translation": "reconhecer",
+   "example": "Kannst du einen Unterschied erkennen?",
+   "exampleTranslation": "Você pode encontrar uma diferença?"
+  },
+  {
+   "id": "de-w14-a8-x1",
+   "term": "ganzen",
+   "translation": "inteiro",
+   "example": "Ich habe den ganzen Morgen meine Brille gesucht.",
+   "exampleTranslation": "Procurei meus óculos a manhã toda."
+  },
+  {
+   "id": "de-w14-a8-x2",
+   "term": "gesucht",
+   "translation": "procurado",
+   "example": "Ich habe den ganzen Morgen meine Brille gesucht.",
+   "exampleTranslation": "Procurei meus óculos a manhã toda."
+  },
+  {
+   "id": "de-w14-a8-x3",
+   "term": "gesagt",
+   "translation": "dito",
+   "example": "Sie hat gesagt: Sie ist auf deinem Kopf!",
+   "exampleTranslation": "Ela disse: Estão na sua cabeça!"
+  }
+ ],
+ "sources": [
+  "6011941"
+ ]
+}
